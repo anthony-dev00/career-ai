@@ -1,0 +1,1892 @@
+{
+  "cluster": "Science & Health",
+  "role": "Hydrologist",
+  "variantIndex": 1,
+  "name": "Hydrology Basics: Field to Report",
+  "description": "You will learn hydrology workflow. You will log data, check quality, model flow, and explain results.",
+  "goal": "Build entry-level hydrology skills from field data to clear reporting.",
+  "hasImage": true,
+  "imageUrl": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/info_block/public/USGS_SB_field_work.JPG?itok=500ZmOYz",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T17:46:47.635Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Complete a safe site visit and produce clean, labeled data ready for analysis.",
+        "name": "Stream Gauge Visit and Data QA",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Hydrology Basics: Field to Report — Day 1 Orientation",
+            "markdown": "# Hydrology Basics: Field to Report — Day 1 Orientation\n\n{% stat label=\"Session Goal\" value=\"Field → Clean Data\" trend=\"up\" /%}\n\n## Who You Are and Where You Work\n\n{% role_snapshot title=\"Your Role\" role=\"Entry Hydrologist\" purpose=\"You collect stream data and keep it accurate and safe.\" %}\nYou work at RiverWatch Labs, a small hydrology team.\nYour Site Lead, Carlos Rivera, guides field work.\nYour Data Manager, Priya Shah, reviews files before upload.\n{% /role_snapshot %}\n\nYou support Site ST-12 on Pine Creek.\nYou complete a safe visit and deliver clean, labeled data.\nYou help your team make flood and drought decisions.\n\n---\n\n## Why This Task Matters\n\nYou protect people and habitat with correct numbers.\nYou prevent errors by using the same units and clear names.\nYou show your process in notes so others can trust your data.\n\n{% spotlight title=\"Safety First, Data Always\" eyebrow=\"Key Insight\" %}\nStop work if water rises fast or looks unsafe.\nCall Carlos Rivera if conditions change.\nThen record what you see and the time.\n{% /spotlight %}\n\n## Words You Will Use Today\n\n{% term_cards title=\"Key Hydrology Terms\" %}\n- **PPE** — personal protective equipment. Gear that keeps you safe, like boots and vest.\n- **Stage** — water level at a point. You read it from a fixed scale.\n- **Discharge** — water flow rate. You find it by velocity times area.\n- **QA** — quality assurance. Simple checks that your data make sense.\n- **Metadata** — notes that explain data. They include who, where, when, and how.\n- **Staff gage** — a ruler fixed in water. You read the water level from it.\n- **Hydrologists** — water scientists. You measure water and explain stream behavior.\n- **Priority** — the most important task. You do it before other tasks.\n{% /term_cards %}\n\n---\n\n## Your Shift Flow for Site ST-12\n\n{% day_flow title=\"A Typical Visit Timeline\" %}\n1. 07:30 — Check weather and flow advisories.\n2. 07:40 — Review the site map and access notes.\n3. 07:50 — Pack PPE, wading rod, current meter, spare batteries, and field forms.\n4. 09:00 — Arrive at Pine Creek. Do a 5-minute tailgate safety briefing.\n5. 09:10 — Read the staff gage and note the time.\n6. 09:20 — Measure velocity and area for discharge.\n7. 09:45 — Download data from the logger and note the file name.\n8. 10:15 — Run basic QA checks and update metadata.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Units Rule\" %}\nUse the same units within one dataset.\nIf you use centimeters, keep centimeters.\nDo not mix inches and centimeters.\n{% /callout %}\n\n## How to Do the Field Measurement\n\nYou record **Stage** from the **Staff gage** with date and time.\nYou measure **Discharge** by sections across the stream.\nYou write notes in your field form right away.\n\n{% scenario_walkthrough title=\"Measure Stage and Discharge\" scenario=\"You visit ST-12 after rain and must record stage and discharge.\" %}\n1. Stand where you can safely read the staff gage. Read to the nearest 0.01 m.\n2. Write the stage, site ID ST-12, and time 09:10 in your form.\n3. Set the wading rod at 0.6 depth and place the current meter.\n4. Measure velocity at 20 to 30 cm spacing. Record each section width and depth.\n5. Compute discharge by velocity times area for each section. Sum the sections.\n{% /scenario_walkthrough %}\n\nAt high water, keep at least 1.0 m from fast currents.\nWear PPE at all times, including boots, gloves, and a bright vest.\nStop work if depth is over 1.0 m or flow looks unsafe.\n\n---\n\n## How to Handle Data and QA\n\nYou download logger data to a laptop.\nYou save it in the shared folder right away.\nYou use clear names with site and date.\n\nExample file name: ST-12_20240618_v1.csv.\nRecord the instrument serial, like Meter SN 4582.\nRecord the last calibration date, like 2024-06-01.\n\nRun **QA** checks for gaps, spikes, and wrong units.\nFlag outliers and say why you keep or remove them.\nUpdate **Metadata** with methods, people, and conditions.\n\n{% do_dont title=\"Data QA: Do and Don't\" %}\n**Do:**\n- Use one unit system per file.\n- Note file time, like 09:45.\n- Store raw and processed data in the shared folder.\n\n**Don't:**\n- Mix meters and feet in one dataset.\n- Rename files without the site ID and date.\n- Delete outliers without a reason.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Safety Check\" %}\nDo a tailgate safety briefing before work starts.\nIf conditions change, stop and report to Carlos Rivera.\nThen document the time and what changed.\n{% /callout %}\n\n## Quick Check\n\n{% checkpoint title=\"What Comes First?\" prompt=\"What must you check before travel to the site?\" %}\nThink about the timeline steps.\nAnswer with the first step.\n{% /checkpoint %}\n\n{% cta href=\"#\" label=\"You are ready to try a practice visit.\" /%}",
+            "description": "Day 1 handbook for Entry Hydrologist visiting a stream gauge and running data QA."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz — Stream Gauge Visit and Data QA",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/thumbnails/image/xducer_dnload.jpg?itok=UxnqFnDw",
+                      "label": "First, check weather and flow advisories."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://attachments.clickup.com/284a2068-694b-4522-ba9b-785e10704f1e/Data%20Analysis%20Report%203.png",
+                      "label": "First, call Priya Shah to confirm upload."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://www.nextgentest.com/wp-content/uploads/2016/11/NG-Rock-Core-1.png",
+                      "label": "First, mix meters and feet in notes."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://www.neonscience.org/sites/default/files/styles/max_325x325/public/2020-12/2020-field-discharge-aquatic.png?itok=aS6VGMLB",
+                      "label": "First, measure discharge at the stream."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://media.coschedule.com/uploads/file-naming-conventions.png?w=3840&q=75",
+                      "label": "First, rename last month’s files."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-6",
+                      "image": "https://canto.com/cdn/2025/01/14203617/file-naming-convention.jpg",
+                      "label": "Name files like ST-12_20240618_v1.csv."
+                    },
+                    {
+                      "id": "opt-7",
+                      "image": "https://www.bionic-ads.com/wp-content/uploads/2017/10/naming-conventions-worksheet.jpg",
+                      "label": "Use date first, site last, any order."
+                    },
+                    {
+                      "id": "opt-8",
+                      "image": "https://rename.click/_next/static/media/renameclick-ai-file-renamer-main-interface.8e17533e.webp",
+                      "label": "Leave off the site ID to keep it short."
+                    },
+                    {
+                      "id": "opt-9",
+                      "image": "https://www.bionic-ads.com/wp-content/uploads/2017/10/placement-naming-formula.png",
+                      "label": "Use emojis to mark versions."
+                    },
+                    {
+                      "id": "opt-10",
+                      "image": "https://images.template.net/wp-content/uploads/2015/05/6-Data-Analysis-Report-Templates-%E2%80%93-PDF-Word-pages.jpg",
+                      "label": "Save only processed data locally."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-6"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-11",
+                      "image": "https://www.neonscience.org/sites/default/files/styles/max_325x325/public/2020-12/2020-field-discharge-aquatic.png?itok=aS6VGMLB",
+                      "label": "Discharge uses velocity times area by section."
+                    },
+                    {
+                      "id": "opt-12",
+                      "image": "https://cdn2.bigcommerce.com/server5500/12469/products/1768/images/2946/100_0115__89582.1455818799.1280.1280__12428.1540143255.150.150.jpg?c=2",
+                      "label": "Discharge uses depth minus width only."
+                    },
+                    {
+                      "id": "opt-13",
+                      "image": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/info_block/public/USGS_SB_field_work.JPG?itok=500ZmOYz",
+                      "label": "Priya Shah measures discharge on calls."
+                    },
+                    {
+                      "id": "opt-14",
+                      "image": "https://www.neonscience.org/sites/default/files/styles/max_325x325/public/2020-12/2020-field-discharge-aquatic.png?itok=aS6VGMLB",
+                      "label": "Use ADCP boat only at all sites."
+                    },
+                    {
+                      "id": "opt-15",
+                      "image": "https://www.ysi.com/image%20library/parameters/level/water-level-measurement-staff-gage.jpg",
+                      "label": "Estimate by eye to save time."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-11"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Read each fact. Pick the exact match."
+            },
+            "description": "You check key steps. You recall one fact per question. You build confidence."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Field Actions: Stream Gauge Visit and Data QA",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-1",
+                  "name": "Safety and Preparation",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EC",
+                  "borderColor": "#0B6E4F",
+                  "description": "Actions you do before or at arrival to stay safe and ready."
+                },
+                {
+                  "id": "bin-2",
+                  "name": "Measurement and QA",
+                  "color": "#1D4ED8",
+                  "bgColor": "#EAF2FF",
+                  "borderColor": "#1D4ED8",
+                  "description": "Actions you do to measure, download, check, and label data."
+                },
+                {
+                  "id": "task-1-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-1",
+                  "name": "Check weather and flow advisories",
+                  "binId": "bin-1",
+                  "image": "https://water.ca.gov/-/media/DWR-Website/Web-Pages/Work-With-Us/Technical-Assistance/Stream-Gage-Improvement-Program/Images/KG_water_gauge_23568_05_23_19.jpg?mw=500&hash=579DF1563C8F8DBFE43D9AE9917B2DD0"
+                },
+                {
+                  "id": "item-2",
+                  "name": "Pack PPE, wading rod, current meter, spare batteries, and field forms",
+                  "binId": "bin-1",
+                  "image": "https://images.contentstack.io/v3/assets/blte891c850d5781579/blt5f4d1053608ef971/62b0cc7234f22956975fddf7/PPE-basic.jpg?auto=webp&w=1080&q=75"
+                },
+                {
+                  "id": "item-3",
+                  "name": "Do a 5-minute tailgate safety briefing",
+                  "binId": "bin-1",
+                  "image": "https://www.safemt.com/wp-content/uploads/2021/03/MSF-ppe-300x200.jpg"
+                },
+                {
+                  "id": "item-4",
+                  "name": "Read the staff gage and note the time 09:10",
+                  "binId": "bin-2",
+                  "image": "https://www.ysi.com/image%20library/parameters/level/water-level-measurement-staff-gage.jpg"
+                },
+                {
+                  "id": "item-5",
+                  "name": "Measure velocity and area for discharge",
+                  "binId": "bin-2",
+                  "image": "https://cdn2.bigcommerce.com/server5500/12469/products/1764/images/1702/100_0115__89582.1455818799.150.150.JPG?c=2"
+                },
+                {
+                  "id": "item-6",
+                  "name": "Download data from the logger and note the file name 09:45",
+                  "binId": "bin-2",
+                  "image": "https://water.ca.gov/-/media/DWR-Website/Web-Pages/Work-With-Us/Technical-Assistance/Stream-Gage-Improvement-Program/Images/KG_water_gauge_23568_05_23_19.jpg?mw=500&hash=579DF1563C8F8DBFE43D9AE9917B2DD0"
+                },
+                {
+                  "id": "item-7",
+                  "name": "Run QA checks for gaps, spikes, and wrong units",
+                  "binId": "bin-2",
+                  "image": "https://lgpress.clemson.edu/wp-content/uploads/sites/3/2023/03/data-transmitting-stream-gage-and-ruler-like-staff-828x458.jpeg"
+                },
+                {
+                  "id": "item-8",
+                  "name": "Update metadata with methods, people, and conditions",
+                  "binId": "bin-2",
+                  "image": "https://water.ca.gov/-/media/DWR-Website/Web-Pages/Work-With-Us/Technical-Assistance/Stream-Gage-Improvement-Program/Images/KG_water_gauge_23568_05_23_19.jpg?mw=500&hash=579DF1563C8F8DBFE43D9AE9917B2DD0"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check My Sorting",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items left to sort."
+              },
+              "helpTip": "You use the timeline and glossary. Read each item. Drag to the best fit."
+            },
+            "description": "You sort clear actions into the right phase. This builds your confidence. You use exact terms from the handbook."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice Conversation — Stream Gauge Visit and Data QA",
+            "content": {
+              "limits": {
+                "maxTurns": 16,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner gives a clear attempt for each prompt."
+                },
+                {
+                  "id": "r2",
+                  "key": "recall_time",
+                  "weight": 1,
+                  "description": "Learner includes the correct time for stage or download."
+                },
+                {
+                  "id": "r3",
+                  "key": "method",
+                  "weight": 1,
+                  "description": "Learner uses the exact method phrase for discharge."
+                },
+                {
+                  "id": "r4",
+                  "key": "qa_item",
+                  "weight": 1,
+                  "description": "Learner states at least one listed QA check."
+                },
+                {
+                  "id": "r5",
+                  "key": "filename",
+                  "weight": 1,
+                  "description": "Learner states the exact file name with site ID and date in YYYYMMDD."
+                }
+              ],
+              "persona": {
+                "name": "Carlos Rivera",
+                "role": "Site Lead at RiverWatch Labs",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Praise effort.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, quick handoff from your ST-12 visit. I will ask for four facts. They are in your notes pane. I will help if you need it.",
+                "setting": "Phone check-in right after you return from Site ST-12. You have your field form and the description panel open.",
+                "summary": "You visited Site ST-12 on Pine Creek. You read **Stage** at 09:10. You measured **Discharge** by velocity times area. You downloaded at 09:45 and named the file with site and date. You ran **QA** checks for gaps, spikes, and wrong units. Safety comes first in all steps."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the recorded stage with date and time.",
+                  "description": "You say the stage value and include the date and time 09:10 from the visit.",
+                  "completionSignal": "Learner states stage with date and time, including 09:10."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State the discharge method you used.",
+                  "description": "You say you used velocity times area by section across the stream.",
+                  "completionSignal": "Learner says “velocity times area” for discharge."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State one QA check you ran.",
+                  "description": "You name one of these **QA** checks: gaps, spikes, or wrong units.",
+                  "completionSignal": "Learner states any one of the QA checks."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State the exact file name you uploaded.",
+                  "description": "You give the file name that uses site ID and date in YYYYMMDD format.",
+                  "completionSignal": "Learner states the correct file name string."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "A short coaching call after your Site ST-12 visit. You recall key facts from the visit and QA steps. Friendly, simple, and guided."
+          }
+        ],
+        "description": "You prepare, visit a stream gauge, collect discharge data, and run simple QA."
+      },
+      {
+        "goal": "Complete a safe site visit and produce clean, labeled data ready for analysis.",
+        "name": "Stream Gauge Visit and Data QA",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Hydrology Basics: Field to Report — Day 1 Orientation",
+            "markdown": "# Hydrology Basics: Field to Report — Day 1 Orientation\n\n{% stat label=\"Session Goal\" value=\"Field → Clean Data\" trend=\"up\" /%}\n\n## Who You Are and Where You Work\n\n{% role_snapshot title=\"Your Role\" role=\"Entry Hydrologist\" purpose=\"You collect stream data and keep it accurate and safe.\" %}\nYou work at RiverWatch Labs, a small hydrology team.\nYour Site Lead, Carlos Rivera, guides field work.\nYour Data Manager, Priya Shah, reviews files before upload.\n{% /role_snapshot %}\n\nYou support Site ST-12 on Pine Creek.\nYou complete a safe visit and deliver clean, labeled data.\nYou help your team make flood and drought decisions.\n\n---\n\n## Why This Task Matters\n\nYou protect people and habitat with correct numbers.\nYou prevent errors by using the same units and clear names.\nYou show your process in notes so others can trust your data.\n\n{% spotlight title=\"Safety First, Data Always\" eyebrow=\"Key Insight\" %}\nStop work if water rises fast or looks unsafe.\nCall Carlos Rivera if conditions change.\nThen record what you see and the time.\n{% /spotlight %}\n\n## Words You Will Use Today\n\n{% term_cards title=\"Key Hydrology Terms\" %}\n- **PPE** — personal protective equipment. Gear that keeps you safe, like boots and vest.\n- **Stage** — water level at a point. You read it from a fixed scale.\n- **Discharge** — water flow rate. You find it by velocity times area.\n- **QA** — quality assurance. Simple checks that your data make sense.\n- **Metadata** — notes that explain data. They include who, where, when, and how.\n- **Staff gage** — a ruler fixed in water. You read the water level from it.\n- **Hydrologists** — water scientists. You measure water and explain stream behavior.\n- **Priority** — the most important task. You do it before other tasks.\n{% /term_cards %}\n\n---\n\n## Your Shift Flow for Site ST-12\n\n{% day_flow title=\"A Typical Visit Timeline\" %}\n1. 07:30 — Check weather and flow advisories.\n2. 07:40 — Review the site map and access notes.\n3. 07:50 — Pack PPE, wading rod, current meter, spare batteries, and field forms.\n4. 09:00 — Arrive at Pine Creek. Do a 5-minute tailgate safety briefing.\n5. 09:10 — Read the staff gage and note the time.\n6. 09:20 — Measure velocity and area for discharge.\n7. 09:45 — Download data from the logger and note the file name.\n8. 10:15 — Run basic QA checks and update metadata.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Units Rule\" %}\nUse the same units within one dataset.\nIf you use centimeters, keep centimeters.\nDo not mix inches and centimeters.\n{% /callout %}\n\n## How to Do the Field Measurement\n\nYou record **Stage** from the **Staff gage** with date and time.\nYou measure **Discharge** by sections across the stream.\nYou write notes in your field form right away.\n\n{% scenario_walkthrough title=\"Measure Stage and Discharge\" scenario=\"You visit ST-12 after rain and must record stage and discharge.\" %}\n1. Stand where you can safely read the staff gage. Read to the nearest 0.01 m.\n2. Write the stage, site ID ST-12, and time 09:10 in your form.\n3. Set the wading rod at 0.6 depth and place the current meter.\n4. Measure velocity at 20 to 30 cm spacing. Record each section width and depth.\n5. Compute discharge by velocity times area for each section. Sum the sections.\n{% /scenario_walkthrough %}\n\nAt high water, keep at least 1.0 m from fast currents.\nWear PPE at all times, including boots, gloves, and a bright vest.\nStop work if depth is over 1.0 m or flow looks unsafe.\n\n---\n\n## How to Handle Data and QA\n\nYou download logger data to a laptop.\nYou save it in the shared folder right away.\nYou use clear names with site and date.\n\nExample file name: ST-12_20240618_v1.csv.\nRecord the instrument serial, like Meter SN 4582.\nRecord the last calibration date, like 2024-06-01.\n\nRun **QA** checks for gaps, spikes, and wrong units.\nFlag outliers and say why you keep or remove them.\nUpdate **Metadata** with methods, people, and conditions.\n\n{% do_dont title=\"Data QA: Do and Don't\" %}\n**Do:**\n- Use one unit system per file.\n- Note file time, like 09:45.\n- Store raw and processed data in the shared folder.\n\n**Don't:**\n- Mix meters and feet in one dataset.\n- Rename files without the site ID and date.\n- Delete outliers without a reason.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Safety Check\" %}\nDo a tailgate safety briefing before work starts.\nIf conditions change, stop and report to Carlos Rivera.\nThen document the time and what changed.\n{% /callout %}\n\n## Quick Check\n\n{% checkpoint title=\"What Comes First?\" prompt=\"What must you check before travel to the site?\" %}\nThink about the timeline steps.\nAnswer with the first step.\n{% /checkpoint %}\n\n{% cta href=\"#\" label=\"You are ready to try a practice visit.\" /%}",
+            "description": "Day 1 handbook for Entry Hydrologist visiting a stream gauge and running data QA."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz — Stream Gauge Visit and Data QA",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/thumbnails/image/xducer_dnload.jpg?itok=UxnqFnDw",
+                      "label": "First, check weather and flow advisories."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://attachments.clickup.com/284a2068-694b-4522-ba9b-785e10704f1e/Data%20Analysis%20Report%203.png",
+                      "label": "First, call Priya Shah to confirm upload."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://www.nextgentest.com/wp-content/uploads/2016/11/NG-Rock-Core-1.png",
+                      "label": "First, mix meters and feet in notes."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://www.neonscience.org/sites/default/files/styles/max_325x325/public/2020-12/2020-field-discharge-aquatic.png?itok=aS6VGMLB",
+                      "label": "First, measure discharge at the stream."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://media.coschedule.com/uploads/file-naming-conventions.png?w=3840&q=75",
+                      "label": "First, rename last month’s files."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-6",
+                      "image": "https://canto.com/cdn/2025/01/14203617/file-naming-convention.jpg",
+                      "label": "Name files like ST-12_20240618_v1.csv."
+                    },
+                    {
+                      "id": "opt-7",
+                      "image": "https://www.bionic-ads.com/wp-content/uploads/2017/10/naming-conventions-worksheet.jpg",
+                      "label": "Use date first, site last, any order."
+                    },
+                    {
+                      "id": "opt-8",
+                      "image": "https://rename.click/_next/static/media/renameclick-ai-file-renamer-main-interface.8e17533e.webp",
+                      "label": "Leave off the site ID to keep it short."
+                    },
+                    {
+                      "id": "opt-9",
+                      "image": "https://www.bionic-ads.com/wp-content/uploads/2017/10/placement-naming-formula.png",
+                      "label": "Use emojis to mark versions."
+                    },
+                    {
+                      "id": "opt-10",
+                      "image": "https://images.template.net/wp-content/uploads/2015/05/6-Data-Analysis-Report-Templates-%E2%80%93-PDF-Word-pages.jpg",
+                      "label": "Save only processed data locally."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-6"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-11",
+                      "image": "https://www.neonscience.org/sites/default/files/styles/max_325x325/public/2020-12/2020-field-discharge-aquatic.png?itok=aS6VGMLB",
+                      "label": "Discharge uses velocity times area by section."
+                    },
+                    {
+                      "id": "opt-12",
+                      "image": "https://cdn2.bigcommerce.com/server5500/12469/products/1768/images/2946/100_0115__89582.1455818799.1280.1280__12428.1540143255.150.150.jpg?c=2",
+                      "label": "Discharge uses depth minus width only."
+                    },
+                    {
+                      "id": "opt-13",
+                      "image": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/info_block/public/USGS_SB_field_work.JPG?itok=500ZmOYz",
+                      "label": "Priya Shah measures discharge on calls."
+                    },
+                    {
+                      "id": "opt-14",
+                      "image": "https://www.neonscience.org/sites/default/files/styles/max_325x325/public/2020-12/2020-field-discharge-aquatic.png?itok=aS6VGMLB",
+                      "label": "Use ADCP boat only at all sites."
+                    },
+                    {
+                      "id": "opt-15",
+                      "image": "https://www.ysi.com/image%20library/parameters/level/water-level-measurement-staff-gage.jpg",
+                      "label": "Estimate by eye to save time."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-11"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Read each fact. Pick the exact match."
+            },
+            "description": "You check key steps. You recall one fact per question. You build confidence."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Field Actions: Stream Gauge Visit and Data QA",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-1",
+                  "name": "Safety and Preparation",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EC",
+                  "borderColor": "#0B6E4F",
+                  "description": "Actions you do before or at arrival to stay safe and ready."
+                },
+                {
+                  "id": "bin-2",
+                  "name": "Measurement and QA",
+                  "color": "#1D4ED8",
+                  "bgColor": "#EAF2FF",
+                  "borderColor": "#1D4ED8",
+                  "description": "Actions you do to measure, download, check, and label data."
+                },
+                {
+                  "id": "task-1-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-1",
+                  "name": "Check weather and flow advisories",
+                  "binId": "bin-1",
+                  "image": "https://water.ca.gov/-/media/DWR-Website/Web-Pages/Work-With-Us/Technical-Assistance/Stream-Gage-Improvement-Program/Images/KG_water_gauge_23568_05_23_19.jpg?mw=500&hash=579DF1563C8F8DBFE43D9AE9917B2DD0"
+                },
+                {
+                  "id": "item-2",
+                  "name": "Pack PPE, wading rod, current meter, spare batteries, and field forms",
+                  "binId": "bin-1",
+                  "image": "https://images.contentstack.io/v3/assets/blte891c850d5781579/blt5f4d1053608ef971/62b0cc7234f22956975fddf7/PPE-basic.jpg?auto=webp&w=1080&q=75"
+                },
+                {
+                  "id": "item-3",
+                  "name": "Do a 5-minute tailgate safety briefing",
+                  "binId": "bin-1",
+                  "image": "https://www.safemt.com/wp-content/uploads/2021/03/MSF-ppe-300x200.jpg"
+                },
+                {
+                  "id": "item-4",
+                  "name": "Read the staff gage and note the time 09:10",
+                  "binId": "bin-2",
+                  "image": "https://www.ysi.com/image%20library/parameters/level/water-level-measurement-staff-gage.jpg"
+                },
+                {
+                  "id": "item-5",
+                  "name": "Measure velocity and area for discharge",
+                  "binId": "bin-2",
+                  "image": "https://cdn2.bigcommerce.com/server5500/12469/products/1764/images/1702/100_0115__89582.1455818799.150.150.JPG?c=2"
+                },
+                {
+                  "id": "item-6",
+                  "name": "Download data from the logger and note the file name 09:45",
+                  "binId": "bin-2",
+                  "image": "https://water.ca.gov/-/media/DWR-Website/Web-Pages/Work-With-Us/Technical-Assistance/Stream-Gage-Improvement-Program/Images/KG_water_gauge_23568_05_23_19.jpg?mw=500&hash=579DF1563C8F8DBFE43D9AE9917B2DD0"
+                },
+                {
+                  "id": "item-7",
+                  "name": "Run QA checks for gaps, spikes, and wrong units",
+                  "binId": "bin-2",
+                  "image": "https://lgpress.clemson.edu/wp-content/uploads/sites/3/2023/03/data-transmitting-stream-gage-and-ruler-like-staff-828x458.jpeg"
+                },
+                {
+                  "id": "item-8",
+                  "name": "Update metadata with methods, people, and conditions",
+                  "binId": "bin-2",
+                  "image": "https://water.ca.gov/-/media/DWR-Website/Web-Pages/Work-With-Us/Technical-Assistance/Stream-Gage-Improvement-Program/Images/KG_water_gauge_23568_05_23_19.jpg?mw=500&hash=579DF1563C8F8DBFE43D9AE9917B2DD0"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check My Sorting",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items left to sort."
+              },
+              "helpTip": "You use the timeline and glossary. Read each item. Drag to the best fit."
+            },
+            "description": "You sort clear actions into the right phase. This builds your confidence. You use exact terms from the handbook."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice Conversation — Stream Gauge Visit and Data QA",
+            "content": {
+              "limits": {
+                "maxTurns": 16,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner gives a clear attempt for each prompt."
+                },
+                {
+                  "id": "r2",
+                  "key": "recall_time",
+                  "weight": 1,
+                  "description": "Learner includes the correct time for stage or download."
+                },
+                {
+                  "id": "r3",
+                  "key": "method",
+                  "weight": 1,
+                  "description": "Learner uses the exact method phrase for discharge."
+                },
+                {
+                  "id": "r4",
+                  "key": "qa_item",
+                  "weight": 1,
+                  "description": "Learner states at least one listed QA check."
+                },
+                {
+                  "id": "r5",
+                  "key": "filename",
+                  "weight": 1,
+                  "description": "Learner states the exact file name with site ID and date in YYYYMMDD."
+                }
+              ],
+              "persona": {
+                "name": "Carlos Rivera",
+                "role": "Site Lead at RiverWatch Labs",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Praise effort.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, quick handoff from your ST-12 visit. I will ask for four facts. They are in your notes pane. I will help if you need it.",
+                "setting": "Phone check-in right after you return from Site ST-12. You have your field form and the description panel open.",
+                "summary": "You visited Site ST-12 on Pine Creek. You read **Stage** at 09:10. You measured **Discharge** by velocity times area. You downloaded at 09:45 and named the file with site and date. You ran **QA** checks for gaps, spikes, and wrong units. Safety comes first in all steps."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the recorded stage with date and time.",
+                  "description": "You say the stage value and include the date and time 09:10 from the visit.",
+                  "completionSignal": "Learner states stage with date and time, including 09:10."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State the discharge method you used.",
+                  "description": "You say you used velocity times area by section across the stream.",
+                  "completionSignal": "Learner says “velocity times area” for discharge."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State one QA check you ran.",
+                  "description": "You name one of these **QA** checks: gaps, spikes, or wrong units.",
+                  "completionSignal": "Learner states any one of the QA checks."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State the exact file name you uploaded.",
+                  "description": "You give the file name that uses site ID and date in YYYYMMDD format.",
+                  "completionSignal": "Learner states the correct file name string."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "A short coaching call after your Site ST-12 visit. You recall key facts from the visit and QA steps. Friendly, simple, and guided."
+          }
+        ],
+        "description": "You prepare, visit a stream gauge, collect discharge data, and run simple QA."
+      },
+      {
+        "goal": "Produce defensible groundwater samples with complete labels and forms.",
+        "name": "Groundwater Well Sampling Basics",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Hydrology Basics: Field to Report — Groundwater Well Sampling Basics",
+            "markdown": "## Hydrology Basics: Field to Report — Groundwater Well Sampling Basics\n\n{% role_snapshot title=\"Your Role\" role=\"Hydrologist Intern\" purpose=\"Collect defensible groundwater samples and complete forms correctly\" %}\nYou work at RiverStone Environmental Lab.\nYou support Project Manager Priya Nair and Field Lead Marcus Lee.\nYou collect samples that guide water quality decisions.\n{% /role_snapshot %}\n\nSampling supports safe water choices.\nYou follow the plan so results are trusted.\nYou use clean tools and record exact times.\n\n---\n\n## Why This Task Matters\n\nYour samples inform a school report.\nBad labels or times can block testing.\nYou protect data from **cross-contamination** which means mixing samples by mistake.\n\n{% spotlight title=\"Today’s Assignment\" eyebrow=\"Scenario\" %}\nYou sample Well GW-07 for nitrate and metals.\nYou meet the ship time of 3:00 PM.\nYou keep bottles cold at 4°C using ice.\n{% /spotlight %}\n\n{% stat label=\"Ship deadline\" value=\"3:00 PM\" trend=\"up\" /%}\n\n{% stat label=\"Cooler target\" value=\"4°C\" trend=\"neutral\" /%}\n\n## Key Tools and Terms\n\n{% term_cards title=\"Groundwater Terms\" %}\n- **Analyte** means the thing you test for.\n- **Purge** means pump out water to refresh the well.\n- **Chain-of-custody** means a form that tracks sample control.\n- **Hold time** means the max time before testing.\n- **Field parameters** means pH, temperature, and conductivity.\n- **Hydrologists** means scientists who study water movement and quality.\n- **Priority** means the order you do tasks based on time or risk.\n- **Handoff** means passing samples and forms to the next person.\n{% /term_cards %}\n\n---\n\n## Shift Flow for GW-07\n\n{% day_flow title=\"A Typical Sampling Morning\" %}\n1. 08:00 — Read the sampling plan and target analytes.\n2. 08:15 — Check bottles, preservatives, and hold times.\n3. 09:00 — Inspect the well and measure water level.\n4. 09:15 — Purge the well until field parameters stabilize.\n5. 09:45 — Record pH, temperature (°C), and conductivity (µS/cm).\n6. 10:00 — Fill bottles in the order in the plan.\n7. 10:20 — Label each bottle with site, date, time, and analyte.\n8. 10:30 — Complete chain-of-custody with signatures and times.\n9. 10:45 — Pack upright on ice for 4°C.\n10. 14:30 — Quality check and call courier.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Avoid Cross-Contamination\" %}\nUse new gloves every sample change.\nUse clean tubing for each well.\nKeep bottle caps face down and clean.\n{% /callout %}\n\n## Example: GW-07 for Nitrate and Metals\n\nYou need two bottles.\nOne 250 mL plastic bottle for nitrate.\nOne 500 mL acid-preserved plastic bottle for metals.\n\n{% scenario_walkthrough title=\"Step-by-Step Bottle Filling\" scenario=\"You collect GW-07 at 10:00 AM and ship by 3:00 PM.\" %}\n1. Put on clean gloves. Start the field sheet at 10:00.\n2. Purge the well for 10 minutes or 3 well volumes.\n3. Check field parameters every 2 minutes. Stop when readings change less than 10%.\n4. Rinse each bottle once with sample water, unless preserved.\n5. Fill nitrate bottle first. Then fill the metals bottle.\n{% /scenario_walkthrough %}\n\nWrite units clearly.\nRecord pH as a number like 7.2.\nRecord temperature as 12°C and conductivity as 550 µS/cm.\n\nLabel both bottles.\nWrite GW-07, 10:20, today’s date, and the analyte name.\nMatch labels to the **chain-of-custody** entry.\n\n{% do_dont title=\"Labeling and Forms\" %}\n**Do:**\n- Use permanent marker and block letters.\n- Include site, date, time (24-hour), and analyte.\n- Sign and time each chain-of-custody handoff.\n\n**Don't:**\n- Leave blanks on labels or forms.\n- Use pencil that can fade.\n- Mix bottle order from the plan.\n{% /do_dont %}\n\n## Decisions and Quality\n\nFollow **priority** rules.\nFill bottles in the plan order.\nIf time is short at 14:30, call the courier first.\n\nIf readings do not stabilize by 30 minutes, note a deviation.\nWrite the reason, such as low yield.\nTell Marcus Lee by phone and add the note to the form.\n\nKeep samples cold.\nUse ice to hold near 4°C.\nClose the cooler after each access.\n\n---\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What temperature should the cooler target during transport?\" %}\nAnswer from the page above.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"Practice the GW-07 walk-through next\" /%}",
+            "description": "Day 1 Orientation Handbook page for Hydrologist Interns on planning and collecting groundwater samples at a monitoring well, including chain-of-custody and QA steps."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz — Groundwater Well Sampling Basics",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://go2delivery.com/hs-fs/hubfs/Imported_Blog_Media/iStock-1183087615-1-1024x683.jpg?width=1024&height=683&name=iStock-1183087615-1-1024x683.jpg",
+                      "label": "Ship deadline is 3:00 PM."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://blog.chemistry-matters.com/hs-fs/hubfs/Imported_Blog_Media/Sampling_TransferTruck_crop-1024x612.jpg?width=859&height=513&name=Sampling_TransferTruck_crop-1024x612.jpg",
+                      "label": "Ship deadline is 5:00 PM."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://www.wetlaboratory.com/wp-content/themes/wetlabs/images/logo_footer2.png",
+                      "label": "The lab sets the deadline on arrival."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://adsurepackaging.com/wp-content/uploads/2025/12/Nurse-placing-tamper-evident-specimen-bag-with-biohazard-symbol-into-cooler.webp",
+                      "label": "You ship after the courier’s last run."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://arctic-warriors.com/cdn/shop/files/H41b0188a4a1b4f7c92caedcac03cb2355.webp?v=1708437045",
+                      "label": "Target cooler temperature is 4°C."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://uk.nuby.com/cdn/shop/files/3_4b96082e-bc4f-4d1a-9bef-36bf273fcab6.png?crop=center&format=pjpg&height=650&v=1770219140&width=650",
+                      "label": "Target cooler temperature is 14°C."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://therestaurantwarehouse.com/cdn/shop/articles/walk-in-cooler-racks-the-essential-buyers-guide-148854_1800x900_crop_center.webp?v=1767647452",
+                      "label": "Any temperature is fine if sealed."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://blog.unex.com/hs-fs/hubfs/UNEX-CAPITAL-CANDY-1006.jpg?width=600&name=UNEX-CAPITAL-CANDY-1006.jpg",
+                      "label": "Room temperature protects samples best."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://www.donghongscientific.com/uploads/201921809/water-sample-bottles57273148030.jpg",
+                      "label": "Fill the nitrate bottle first."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://cdn.prod.website-files.com/5bb8fae48848098d80dffd47/630e4877e7274bc85d32b5ee_Labeled%20Bottles.jpg",
+                      "label": "Fill the metals bottle first."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://images.template.net/wp-content/uploads/2016/03/03122636/Water-Bottles-Label-Sample-Example-Template.jpg",
+                      "label": "Fill in any order you prefer."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://www.milabels.com/Content/uploads/2020179877/202003171048449210701.jpg",
+                      "label": "Label first, then skip bottle order."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Read each option. Pick the one that matches the page."
+            },
+            "description": "You check key steps for GW-07. You use plan-first habits. You choose the one correct fact in each question."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Tasks: Plan and Prep vs Sampling and Documentation",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-plan",
+                  "name": "Plan and Prep",
+                  "color": "#0B6B8E",
+                  "bgColor": "#E6F4F9",
+                  "borderColor": "#0B6B8E",
+                  "description": "Tasks you do before you start sampling at the well."
+                },
+                {
+                  "id": "bin-sample",
+                  "name": "Sampling and Documentation",
+                  "color": "#2B7A0B",
+                  "bgColor": "#EEF8EA",
+                  "borderColor": "#2B7A0B",
+                  "description": "Tasks you do while collecting samples and completing forms."
+                },
+                {
+                  "id": "task-2-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-01",
+                  "name": "Read the sampling plan and target analytes",
+                  "binId": "bin-plan",
+                  "image": "https://www.ysi.com/image%20library/parameters/level/crest-stage-gage-water-level-measurement.jpg"
+                },
+                {
+                  "id": "item-02",
+                  "name": "Check bottles, preservatives, and hold times",
+                  "binId": "bin-plan",
+                  "image": "https://www.donghongscientific.com/uploads/201921809/water-sample-bottles57273148030.jpg"
+                },
+                {
+                  "id": "item-03",
+                  "name": "Purge the well for 10 minutes or 3 well volumes",
+                  "binId": "bin-sample",
+                  "image": "https://www.envirotech-online.com/assets/file_store/pr_files/54549/thumbnails/images/391w_Solinst-410.jpg"
+                },
+                {
+                  "id": "item-04",
+                  "name": "Record pH, temperature (°C), and conductivity (µS/cm)",
+                  "binId": "bin-sample",
+                  "image": "https://waterra.com/wp-content/uploads/2021/03/ezyflow-assembly-02-01-01.png"
+                },
+                {
+                  "id": "item-05",
+                  "name": "Fill nitrate bottle before metals bottle",
+                  "binId": "bin-sample",
+                  "image": "https://www.donghongscientific.com/uploads/201921809/water-sample-bottles57273148030.jpg"
+                },
+                {
+                  "id": "item-06",
+                  "name": "Label each bottle with site, date, time, and analyte",
+                  "binId": "bin-sample",
+                  "image": "https://images.template.net/wp-content/uploads/2016/03/03115813/Sample-Water-Bottle-Label-Template.jpg"
+                },
+                {
+                  "id": "item-07",
+                  "name": "Complete chain-of-custody with signatures and times",
+                  "binId": "bin-sample",
+                  "image": "https://i0.wp.com/chemistry-matters.com/wp-content/uploads/2020/08/Chemistry-Matters-Chain-of-Custody-Form-675.png?fit=675,487&ssl=1"
+                },
+                {
+                  "id": "item-08",
+                  "name": "Pack bottles upright on ice for 4°C",
+                  "binId": "bin-sample",
+                  "image": "https://therestaurantwarehouse.com/cdn/shop/articles/walk-in-cooler-racks-the-essential-buyers-guide-148854_1800x900_crop_center.webp?v=1767647452"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sort",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items left. Great job!"
+              },
+              "helpTip": "This keeps samples defensible. Sort planning tasks first. Then sort sampling and form tasks."
+            },
+            "description": "You practice a simple sort. You place each item in the right bin. This builds clear workflow skills."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Hydrology Basics: Field to Report — Practice Call: RiverStone Lab",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner answers or asks for a hint."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_analytes",
+                  "weight": 1,
+                  "description": "States both analytes with no extras."
+                },
+                {
+                  "id": "r3",
+                  "key": "accuracy_order",
+                  "weight": 1,
+                  "description": "States the exact order from the plan."
+                },
+                {
+                  "id": "r4",
+                  "key": "accuracy_hold",
+                  "weight": 1,
+                  "description": "States cooling to 4°C and ship by 3:00 PM."
+                },
+                {
+                  "id": "r5",
+                  "key": "accuracy_field",
+                  "weight": 1,
+                  "description": "Provides pH, or temperature in °C, or conductivity in µS/cm."
+                }
+              ],
+              "persona": {
+                "name": "RiverStone Environmental Lab — Lab Contact",
+                "role": "Lab Contact at RiverStone Environmental Lab",
+                "style": "Friendly and patient coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Keep sentences short. Use support-first wording: purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hi, this is RiverStone Lab. I am confirming your GW-07 shipment. I will ask about **Analyte**, bottle order, hold time steps, and one field parameter with units.",
+                "setting": "Phone call with a lab contact. You view the description in the side panel during the call.",
+                "summary": "You are the sampler at Well GW-07. You follow the plan. You sampled for nitrate and metals. You kept samples cold at 4°C. You will share one field parameter with units. You will confirm bottle order and timing steps."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-analytes",
+                  "label": "State the analytes you sampled.",
+                  "description": "Say you sampled nitrate and metals.",
+                  "completionSignal": "Learner states: nitrate and metals."
+                },
+                {
+                  "id": "obj-bottle-order",
+                  "label": "State the bottle order you followed.",
+                  "description": "Say you filled the nitrate bottle before the metals bottle.",
+                  "completionSignal": "Learner states: nitrate before metals."
+                },
+                {
+                  "id": "obj-hold-time",
+                  "label": "State how you kept samples within hold time.",
+                  "description": "Say you packed on ice to 4°C and shipped by 3:00 PM.",
+                  "completionSignal": "Learner mentions 4°C cooling and 3:00 PM ship time."
+                },
+                {
+                  "id": "obj-field-param",
+                  "label": "State one field parameter value with units.",
+                  "description": "Provide one value with units, like temperature in °C or conductivity in µS/cm.",
+                  "completionSignal": "Learner gives pH, or a temperature in °C, or conductivity in µS/cm."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "A short practice call with RiverStone Environmental Lab about Well GW-07 sampling and shipping."
+          }
+        ],
+        "description": "You plan and collect groundwater samples at a monitoring well. You follow chain-of-custody and QA steps."
+      }
+    ],
+    "session": {
+      "goal": "Build entry-level hydrology skills from field data to clear reporting.",
+      "name": "Hydrology Basics: Field to Report",
+      "role": "Hydrologists",
+      "cluster": "Science & Health",
+      "description": "You will learn hydrology workflow. You will log data, check quality, model flow, and explain results."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T17:46:47.635Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Complete a safe site visit and produce clean, labeled data ready for analysis.",
+          "name": "Stream Gauge Visit and Data QA",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Hydrology Basics: Field to Report — Day 1 Orientation",
+              "markdown": "# Hydrology Basics: Field to Report — Day 1 Orientation\n\n{% stat label=\"Session Goal\" value=\"Field → Clean Data\" trend=\"up\" /%}\n\n## Who You Are and Where You Work\n\n{% role_snapshot title=\"Your Role\" role=\"Entry Hydrologist\" purpose=\"You collect stream data and keep it accurate and safe.\" %}\nYou work at RiverWatch Labs, a small hydrology team.\nYour Site Lead, Carlos Rivera, guides field work.\nYour Data Manager, Priya Shah, reviews files before upload.\n{% /role_snapshot %}\n\nYou support Site ST-12 on Pine Creek.\nYou complete a safe visit and deliver clean, labeled data.\nYou help your team make flood and drought decisions.\n\n---\n\n## Why This Task Matters\n\nYou protect people and habitat with correct numbers.\nYou prevent errors by using the same units and clear names.\nYou show your process in notes so others can trust your data.\n\n{% spotlight title=\"Safety First, Data Always\" eyebrow=\"Key Insight\" %}\nStop work if water rises fast or looks unsafe.\nCall Carlos Rivera if conditions change.\nThen record what you see and the time.\n{% /spotlight %}\n\n## Words You Will Use Today\n\n{% term_cards title=\"Key Hydrology Terms\" %}\n- **PPE** — personal protective equipment. Gear that keeps you safe, like boots and vest.\n- **Stage** — water level at a point. You read it from a fixed scale.\n- **Discharge** — water flow rate. You find it by velocity times area.\n- **QA** — quality assurance. Simple checks that your data make sense.\n- **Metadata** — notes that explain data. They include who, where, when, and how.\n- **Staff gage** — a ruler fixed in water. You read the water level from it.\n- **Hydrologists** — water scientists. You measure water and explain stream behavior.\n- **Priority** — the most important task. You do it before other tasks.\n{% /term_cards %}\n\n---\n\n## Your Shift Flow for Site ST-12\n\n{% day_flow title=\"A Typical Visit Timeline\" %}\n1. 07:30 — Check weather and flow advisories.\n2. 07:40 — Review the site map and access notes.\n3. 07:50 — Pack PPE, wading rod, current meter, spare batteries, and field forms.\n4. 09:00 — Arrive at Pine Creek. Do a 5-minute tailgate safety briefing.\n5. 09:10 — Read the staff gage and note the time.\n6. 09:20 — Measure velocity and area for discharge.\n7. 09:45 — Download data from the logger and note the file name.\n8. 10:15 — Run basic QA checks and update metadata.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Units Rule\" %}\nUse the same units within one dataset.\nIf you use centimeters, keep centimeters.\nDo not mix inches and centimeters.\n{% /callout %}\n\n## How to Do the Field Measurement\n\nYou record **Stage** from the **Staff gage** with date and time.\nYou measure **Discharge** by sections across the stream.\nYou write notes in your field form right away.\n\n{% scenario_walkthrough title=\"Measure Stage and Discharge\" scenario=\"You visit ST-12 after rain and must record stage and discharge.\" %}\n1. Stand where you can safely read the staff gage. Read to the nearest 0.01 m.\n2. Write the stage, site ID ST-12, and time 09:10 in your form.\n3. Set the wading rod at 0.6 depth and place the current meter.\n4. Measure velocity at 20 to 30 cm spacing. Record each section width and depth.\n5. Compute discharge by velocity times area for each section. Sum the sections.\n{% /scenario_walkthrough %}\n\nAt high water, keep at least 1.0 m from fast currents.\nWear PPE at all times, including boots, gloves, and a bright vest.\nStop work if depth is over 1.0 m or flow looks unsafe.\n\n---\n\n## How to Handle Data and QA\n\nYou download logger data to a laptop.\nYou save it in the shared folder right away.\nYou use clear names with site and date.\n\nExample file name: ST-12_20240618_v1.csv.\nRecord the instrument serial, like Meter SN 4582.\nRecord the last calibration date, like 2024-06-01.\n\nRun **QA** checks for gaps, spikes, and wrong units.\nFlag outliers and say why you keep or remove them.\nUpdate **Metadata** with methods, people, and conditions.\n\n{% do_dont title=\"Data QA: Do and Don't\" %}\n**Do:**\n- Use one unit system per file.\n- Note file time, like 09:45.\n- Store raw and processed data in the shared folder.\n\n**Don't:**\n- Mix meters and feet in one dataset.\n- Rename files without the site ID and date.\n- Delete outliers without a reason.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Safety Check\" %}\nDo a tailgate safety briefing before work starts.\nIf conditions change, stop and report to Carlos Rivera.\nThen document the time and what changed.\n{% /callout %}\n\n## Quick Check\n\n{% checkpoint title=\"What Comes First?\" prompt=\"What must you check before travel to the site?\" %}\nThink about the timeline steps.\nAnswer with the first step.\n{% /checkpoint %}\n\n{% cta href=\"#\" label=\"You are ready to try a practice visit.\" /%}",
+              "description": "Day 1 handbook for Entry Hydrologist visiting a stream gauge and running data QA."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz — Stream Gauge Visit and Data QA",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/thumbnails/image/xducer_dnload.jpg?itok=UxnqFnDw",
+                        "label": "First, check weather and flow advisories."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://attachments.clickup.com/284a2068-694b-4522-ba9b-785e10704f1e/Data%20Analysis%20Report%203.png",
+                        "label": "First, call Priya Shah to confirm upload."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://www.nextgentest.com/wp-content/uploads/2016/11/NG-Rock-Core-1.png",
+                        "label": "First, mix meters and feet in notes."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://www.neonscience.org/sites/default/files/styles/max_325x325/public/2020-12/2020-field-discharge-aquatic.png?itok=aS6VGMLB",
+                        "label": "First, measure discharge at the stream."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://media.coschedule.com/uploads/file-naming-conventions.png?w=3840&q=75",
+                        "label": "First, rename last month’s files."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-6",
+                        "image": "https://canto.com/cdn/2025/01/14203617/file-naming-convention.jpg",
+                        "label": "Name files like ST-12_20240618_v1.csv."
+                      },
+                      {
+                        "id": "opt-7",
+                        "image": "https://www.bionic-ads.com/wp-content/uploads/2017/10/naming-conventions-worksheet.jpg",
+                        "label": "Use date first, site last, any order."
+                      },
+                      {
+                        "id": "opt-8",
+                        "image": "https://rename.click/_next/static/media/renameclick-ai-file-renamer-main-interface.8e17533e.webp",
+                        "label": "Leave off the site ID to keep it short."
+                      },
+                      {
+                        "id": "opt-9",
+                        "image": "https://www.bionic-ads.com/wp-content/uploads/2017/10/placement-naming-formula.png",
+                        "label": "Use emojis to mark versions."
+                      },
+                      {
+                        "id": "opt-10",
+                        "image": "https://images.template.net/wp-content/uploads/2015/05/6-Data-Analysis-Report-Templates-%E2%80%93-PDF-Word-pages.jpg",
+                        "label": "Save only processed data locally."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-6"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-11",
+                        "image": "https://www.neonscience.org/sites/default/files/styles/max_325x325/public/2020-12/2020-field-discharge-aquatic.png?itok=aS6VGMLB",
+                        "label": "Discharge uses velocity times area by section."
+                      },
+                      {
+                        "id": "opt-12",
+                        "image": "https://cdn2.bigcommerce.com/server5500/12469/products/1768/images/2946/100_0115__89582.1455818799.1280.1280__12428.1540143255.150.150.jpg?c=2",
+                        "label": "Discharge uses depth minus width only."
+                      },
+                      {
+                        "id": "opt-13",
+                        "image": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/info_block/public/USGS_SB_field_work.JPG?itok=500ZmOYz",
+                        "label": "Priya Shah measures discharge on calls."
+                      },
+                      {
+                        "id": "opt-14",
+                        "image": "https://www.neonscience.org/sites/default/files/styles/max_325x325/public/2020-12/2020-field-discharge-aquatic.png?itok=aS6VGMLB",
+                        "label": "Use ADCP boat only at all sites."
+                      },
+                      {
+                        "id": "opt-15",
+                        "image": "https://www.ysi.com/image%20library/parameters/level/water-level-measurement-staff-gage.jpg",
+                        "label": "Estimate by eye to save time."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-11"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Read each fact. Pick the exact match."
+              },
+              "description": "You check key steps. You recall one fact per question. You build confidence."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Field Actions: Stream Gauge Visit and Data QA",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-1",
+                    "name": "Safety and Preparation",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EC",
+                    "borderColor": "#0B6E4F",
+                    "description": "Actions you do before or at arrival to stay safe and ready."
+                  },
+                  {
+                    "id": "bin-2",
+                    "name": "Measurement and QA",
+                    "color": "#1D4ED8",
+                    "bgColor": "#EAF2FF",
+                    "borderColor": "#1D4ED8",
+                    "description": "Actions you do to measure, download, check, and label data."
+                  },
+                  {
+                    "id": "task-1-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-1",
+                    "name": "Check weather and flow advisories",
+                    "binId": "bin-1",
+                    "image": "https://water.ca.gov/-/media/DWR-Website/Web-Pages/Work-With-Us/Technical-Assistance/Stream-Gage-Improvement-Program/Images/KG_water_gauge_23568_05_23_19.jpg?mw=500&hash=579DF1563C8F8DBFE43D9AE9917B2DD0"
+                  },
+                  {
+                    "id": "item-2",
+                    "name": "Pack PPE, wading rod, current meter, spare batteries, and field forms",
+                    "binId": "bin-1",
+                    "image": "https://images.contentstack.io/v3/assets/blte891c850d5781579/blt5f4d1053608ef971/62b0cc7234f22956975fddf7/PPE-basic.jpg?auto=webp&w=1080&q=75"
+                  },
+                  {
+                    "id": "item-3",
+                    "name": "Do a 5-minute tailgate safety briefing",
+                    "binId": "bin-1",
+                    "image": "https://www.safemt.com/wp-content/uploads/2021/03/MSF-ppe-300x200.jpg"
+                  },
+                  {
+                    "id": "item-4",
+                    "name": "Read the staff gage and note the time 09:10",
+                    "binId": "bin-2",
+                    "image": "https://www.ysi.com/image%20library/parameters/level/water-level-measurement-staff-gage.jpg"
+                  },
+                  {
+                    "id": "item-5",
+                    "name": "Measure velocity and area for discharge",
+                    "binId": "bin-2",
+                    "image": "https://cdn2.bigcommerce.com/server5500/12469/products/1764/images/1702/100_0115__89582.1455818799.150.150.JPG?c=2"
+                  },
+                  {
+                    "id": "item-6",
+                    "name": "Download data from the logger and note the file name 09:45",
+                    "binId": "bin-2",
+                    "image": "https://water.ca.gov/-/media/DWR-Website/Web-Pages/Work-With-Us/Technical-Assistance/Stream-Gage-Improvement-Program/Images/KG_water_gauge_23568_05_23_19.jpg?mw=500&hash=579DF1563C8F8DBFE43D9AE9917B2DD0"
+                  },
+                  {
+                    "id": "item-7",
+                    "name": "Run QA checks for gaps, spikes, and wrong units",
+                    "binId": "bin-2",
+                    "image": "https://lgpress.clemson.edu/wp-content/uploads/sites/3/2023/03/data-transmitting-stream-gage-and-ruler-like-staff-828x458.jpeg"
+                  },
+                  {
+                    "id": "item-8",
+                    "name": "Update metadata with methods, people, and conditions",
+                    "binId": "bin-2",
+                    "image": "https://water.ca.gov/-/media/DWR-Website/Web-Pages/Work-With-Us/Technical-Assistance/Stream-Gage-Improvement-Program/Images/KG_water_gauge_23568_05_23_19.jpg?mw=500&hash=579DF1563C8F8DBFE43D9AE9917B2DD0"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check My Sorting",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items left to sort."
+                },
+                "helpTip": "You use the timeline and glossary. Read each item. Drag to the best fit."
+              },
+              "description": "You sort clear actions into the right phase. This builds your confidence. You use exact terms from the handbook."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice Conversation — Stream Gauge Visit and Data QA",
+              "content": {
+                "limits": {
+                  "maxTurns": 16,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner gives a clear attempt for each prompt."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "recall_time",
+                    "weight": 1,
+                    "description": "Learner includes the correct time for stage or download."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "method",
+                    "weight": 1,
+                    "description": "Learner uses the exact method phrase for discharge."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "qa_item",
+                    "weight": 1,
+                    "description": "Learner states at least one listed QA check."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "filename",
+                    "weight": 1,
+                    "description": "Learner states the exact file name with site ID and date in YYYYMMDD."
+                  }
+                ],
+                "persona": {
+                  "name": "Carlos Rivera",
+                  "role": "Site Lead at RiverWatch Labs",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Praise effort.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, quick handoff from your ST-12 visit. I will ask for four facts. They are in your notes pane. I will help if you need it.",
+                  "setting": "Phone check-in right after you return from Site ST-12. You have your field form and the description panel open.",
+                  "summary": "You visited Site ST-12 on Pine Creek. You read **Stage** at 09:10. You measured **Discharge** by velocity times area. You downloaded at 09:45 and named the file with site and date. You ran **QA** checks for gaps, spikes, and wrong units. Safety comes first in all steps."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the recorded stage with date and time.",
+                    "description": "You say the stage value and include the date and time 09:10 from the visit.",
+                    "completionSignal": "Learner states stage with date and time, including 09:10."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State the discharge method you used.",
+                    "description": "You say you used velocity times area by section across the stream.",
+                    "completionSignal": "Learner says “velocity times area” for discharge."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State one QA check you ran.",
+                    "description": "You name one of these **QA** checks: gaps, spikes, or wrong units.",
+                    "completionSignal": "Learner states any one of the QA checks."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State the exact file name you uploaded.",
+                    "description": "You give the file name that uses site ID and date in YYYYMMDD format.",
+                    "completionSignal": "Learner states the correct file name string."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "A short coaching call after your Site ST-12 visit. You recall key facts from the visit and QA steps. Friendly, simple, and guided."
+            }
+          ],
+          "description": "You prepare, visit a stream gauge, collect discharge data, and run simple QA."
+        },
+        {
+          "goal": "Complete a safe site visit and produce clean, labeled data ready for analysis.",
+          "name": "Stream Gauge Visit and Data QA",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Hydrology Basics: Field to Report — Day 1 Orientation",
+              "markdown": "# Hydrology Basics: Field to Report — Day 1 Orientation\n\n{% stat label=\"Session Goal\" value=\"Field → Clean Data\" trend=\"up\" /%}\n\n## Who You Are and Where You Work\n\n{% role_snapshot title=\"Your Role\" role=\"Entry Hydrologist\" purpose=\"You collect stream data and keep it accurate and safe.\" %}\nYou work at RiverWatch Labs, a small hydrology team.\nYour Site Lead, Carlos Rivera, guides field work.\nYour Data Manager, Priya Shah, reviews files before upload.\n{% /role_snapshot %}\n\nYou support Site ST-12 on Pine Creek.\nYou complete a safe visit and deliver clean, labeled data.\nYou help your team make flood and drought decisions.\n\n---\n\n## Why This Task Matters\n\nYou protect people and habitat with correct numbers.\nYou prevent errors by using the same units and clear names.\nYou show your process in notes so others can trust your data.\n\n{% spotlight title=\"Safety First, Data Always\" eyebrow=\"Key Insight\" %}\nStop work if water rises fast or looks unsafe.\nCall Carlos Rivera if conditions change.\nThen record what you see and the time.\n{% /spotlight %}\n\n## Words You Will Use Today\n\n{% term_cards title=\"Key Hydrology Terms\" %}\n- **PPE** — personal protective equipment. Gear that keeps you safe, like boots and vest.\n- **Stage** — water level at a point. You read it from a fixed scale.\n- **Discharge** — water flow rate. You find it by velocity times area.\n- **QA** — quality assurance. Simple checks that your data make sense.\n- **Metadata** — notes that explain data. They include who, where, when, and how.\n- **Staff gage** — a ruler fixed in water. You read the water level from it.\n- **Hydrologists** — water scientists. You measure water and explain stream behavior.\n- **Priority** — the most important task. You do it before other tasks.\n{% /term_cards %}\n\n---\n\n## Your Shift Flow for Site ST-12\n\n{% day_flow title=\"A Typical Visit Timeline\" %}\n1. 07:30 — Check weather and flow advisories.\n2. 07:40 — Review the site map and access notes.\n3. 07:50 — Pack PPE, wading rod, current meter, spare batteries, and field forms.\n4. 09:00 — Arrive at Pine Creek. Do a 5-minute tailgate safety briefing.\n5. 09:10 — Read the staff gage and note the time.\n6. 09:20 — Measure velocity and area for discharge.\n7. 09:45 — Download data from the logger and note the file name.\n8. 10:15 — Run basic QA checks and update metadata.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Units Rule\" %}\nUse the same units within one dataset.\nIf you use centimeters, keep centimeters.\nDo not mix inches and centimeters.\n{% /callout %}\n\n## How to Do the Field Measurement\n\nYou record **Stage** from the **Staff gage** with date and time.\nYou measure **Discharge** by sections across the stream.\nYou write notes in your field form right away.\n\n{% scenario_walkthrough title=\"Measure Stage and Discharge\" scenario=\"You visit ST-12 after rain and must record stage and discharge.\" %}\n1. Stand where you can safely read the staff gage. Read to the nearest 0.01 m.\n2. Write the stage, site ID ST-12, and time 09:10 in your form.\n3. Set the wading rod at 0.6 depth and place the current meter.\n4. Measure velocity at 20 to 30 cm spacing. Record each section width and depth.\n5. Compute discharge by velocity times area for each section. Sum the sections.\n{% /scenario_walkthrough %}\n\nAt high water, keep at least 1.0 m from fast currents.\nWear PPE at all times, including boots, gloves, and a bright vest.\nStop work if depth is over 1.0 m or flow looks unsafe.\n\n---\n\n## How to Handle Data and QA\n\nYou download logger data to a laptop.\nYou save it in the shared folder right away.\nYou use clear names with site and date.\n\nExample file name: ST-12_20240618_v1.csv.\nRecord the instrument serial, like Meter SN 4582.\nRecord the last calibration date, like 2024-06-01.\n\nRun **QA** checks for gaps, spikes, and wrong units.\nFlag outliers and say why you keep or remove them.\nUpdate **Metadata** with methods, people, and conditions.\n\n{% do_dont title=\"Data QA: Do and Don't\" %}\n**Do:**\n- Use one unit system per file.\n- Note file time, like 09:45.\n- Store raw and processed data in the shared folder.\n\n**Don't:**\n- Mix meters and feet in one dataset.\n- Rename files without the site ID and date.\n- Delete outliers without a reason.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Safety Check\" %}\nDo a tailgate safety briefing before work starts.\nIf conditions change, stop and report to Carlos Rivera.\nThen document the time and what changed.\n{% /callout %}\n\n## Quick Check\n\n{% checkpoint title=\"What Comes First?\" prompt=\"What must you check before travel to the site?\" %}\nThink about the timeline steps.\nAnswer with the first step.\n{% /checkpoint %}\n\n{% cta href=\"#\" label=\"You are ready to try a practice visit.\" /%}",
+              "description": "Day 1 handbook for Entry Hydrologist visiting a stream gauge and running data QA."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz — Stream Gauge Visit and Data QA",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/thumbnails/image/xducer_dnload.jpg?itok=UxnqFnDw",
+                        "label": "First, check weather and flow advisories."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://attachments.clickup.com/284a2068-694b-4522-ba9b-785e10704f1e/Data%20Analysis%20Report%203.png",
+                        "label": "First, call Priya Shah to confirm upload."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://www.nextgentest.com/wp-content/uploads/2016/11/NG-Rock-Core-1.png",
+                        "label": "First, mix meters and feet in notes."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://www.neonscience.org/sites/default/files/styles/max_325x325/public/2020-12/2020-field-discharge-aquatic.png?itok=aS6VGMLB",
+                        "label": "First, measure discharge at the stream."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://media.coschedule.com/uploads/file-naming-conventions.png?w=3840&q=75",
+                        "label": "First, rename last month’s files."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-6",
+                        "image": "https://canto.com/cdn/2025/01/14203617/file-naming-convention.jpg",
+                        "label": "Name files like ST-12_20240618_v1.csv."
+                      },
+                      {
+                        "id": "opt-7",
+                        "image": "https://www.bionic-ads.com/wp-content/uploads/2017/10/naming-conventions-worksheet.jpg",
+                        "label": "Use date first, site last, any order."
+                      },
+                      {
+                        "id": "opt-8",
+                        "image": "https://rename.click/_next/static/media/renameclick-ai-file-renamer-main-interface.8e17533e.webp",
+                        "label": "Leave off the site ID to keep it short."
+                      },
+                      {
+                        "id": "opt-9",
+                        "image": "https://www.bionic-ads.com/wp-content/uploads/2017/10/placement-naming-formula.png",
+                        "label": "Use emojis to mark versions."
+                      },
+                      {
+                        "id": "opt-10",
+                        "image": "https://images.template.net/wp-content/uploads/2015/05/6-Data-Analysis-Report-Templates-%E2%80%93-PDF-Word-pages.jpg",
+                        "label": "Save only processed data locally."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-6"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-11",
+                        "image": "https://www.neonscience.org/sites/default/files/styles/max_325x325/public/2020-12/2020-field-discharge-aquatic.png?itok=aS6VGMLB",
+                        "label": "Discharge uses velocity times area by section."
+                      },
+                      {
+                        "id": "opt-12",
+                        "image": "https://cdn2.bigcommerce.com/server5500/12469/products/1768/images/2946/100_0115__89582.1455818799.1280.1280__12428.1540143255.150.150.jpg?c=2",
+                        "label": "Discharge uses depth minus width only."
+                      },
+                      {
+                        "id": "opt-13",
+                        "image": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/info_block/public/USGS_SB_field_work.JPG?itok=500ZmOYz",
+                        "label": "Priya Shah measures discharge on calls."
+                      },
+                      {
+                        "id": "opt-14",
+                        "image": "https://www.neonscience.org/sites/default/files/styles/max_325x325/public/2020-12/2020-field-discharge-aquatic.png?itok=aS6VGMLB",
+                        "label": "Use ADCP boat only at all sites."
+                      },
+                      {
+                        "id": "opt-15",
+                        "image": "https://www.ysi.com/image%20library/parameters/level/water-level-measurement-staff-gage.jpg",
+                        "label": "Estimate by eye to save time."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-11"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Read each fact. Pick the exact match."
+              },
+              "description": "You check key steps. You recall one fact per question. You build confidence."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Field Actions: Stream Gauge Visit and Data QA",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-1",
+                    "name": "Safety and Preparation",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EC",
+                    "borderColor": "#0B6E4F",
+                    "description": "Actions you do before or at arrival to stay safe and ready."
+                  },
+                  {
+                    "id": "bin-2",
+                    "name": "Measurement and QA",
+                    "color": "#1D4ED8",
+                    "bgColor": "#EAF2FF",
+                    "borderColor": "#1D4ED8",
+                    "description": "Actions you do to measure, download, check, and label data."
+                  },
+                  {
+                    "id": "task-1-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-1",
+                    "name": "Check weather and flow advisories",
+                    "binId": "bin-1",
+                    "image": "https://water.ca.gov/-/media/DWR-Website/Web-Pages/Work-With-Us/Technical-Assistance/Stream-Gage-Improvement-Program/Images/KG_water_gauge_23568_05_23_19.jpg?mw=500&hash=579DF1563C8F8DBFE43D9AE9917B2DD0"
+                  },
+                  {
+                    "id": "item-2",
+                    "name": "Pack PPE, wading rod, current meter, spare batteries, and field forms",
+                    "binId": "bin-1",
+                    "image": "https://images.contentstack.io/v3/assets/blte891c850d5781579/blt5f4d1053608ef971/62b0cc7234f22956975fddf7/PPE-basic.jpg?auto=webp&w=1080&q=75"
+                  },
+                  {
+                    "id": "item-3",
+                    "name": "Do a 5-minute tailgate safety briefing",
+                    "binId": "bin-1",
+                    "image": "https://www.safemt.com/wp-content/uploads/2021/03/MSF-ppe-300x200.jpg"
+                  },
+                  {
+                    "id": "item-4",
+                    "name": "Read the staff gage and note the time 09:10",
+                    "binId": "bin-2",
+                    "image": "https://www.ysi.com/image%20library/parameters/level/water-level-measurement-staff-gage.jpg"
+                  },
+                  {
+                    "id": "item-5",
+                    "name": "Measure velocity and area for discharge",
+                    "binId": "bin-2",
+                    "image": "https://cdn2.bigcommerce.com/server5500/12469/products/1764/images/1702/100_0115__89582.1455818799.150.150.JPG?c=2"
+                  },
+                  {
+                    "id": "item-6",
+                    "name": "Download data from the logger and note the file name 09:45",
+                    "binId": "bin-2",
+                    "image": "https://water.ca.gov/-/media/DWR-Website/Web-Pages/Work-With-Us/Technical-Assistance/Stream-Gage-Improvement-Program/Images/KG_water_gauge_23568_05_23_19.jpg?mw=500&hash=579DF1563C8F8DBFE43D9AE9917B2DD0"
+                  },
+                  {
+                    "id": "item-7",
+                    "name": "Run QA checks for gaps, spikes, and wrong units",
+                    "binId": "bin-2",
+                    "image": "https://lgpress.clemson.edu/wp-content/uploads/sites/3/2023/03/data-transmitting-stream-gage-and-ruler-like-staff-828x458.jpeg"
+                  },
+                  {
+                    "id": "item-8",
+                    "name": "Update metadata with methods, people, and conditions",
+                    "binId": "bin-2",
+                    "image": "https://water.ca.gov/-/media/DWR-Website/Web-Pages/Work-With-Us/Technical-Assistance/Stream-Gage-Improvement-Program/Images/KG_water_gauge_23568_05_23_19.jpg?mw=500&hash=579DF1563C8F8DBFE43D9AE9917B2DD0"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check My Sorting",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items left to sort."
+                },
+                "helpTip": "You use the timeline and glossary. Read each item. Drag to the best fit."
+              },
+              "description": "You sort clear actions into the right phase. This builds your confidence. You use exact terms from the handbook."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice Conversation — Stream Gauge Visit and Data QA",
+              "content": {
+                "limits": {
+                  "maxTurns": 16,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner gives a clear attempt for each prompt."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "recall_time",
+                    "weight": 1,
+                    "description": "Learner includes the correct time for stage or download."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "method",
+                    "weight": 1,
+                    "description": "Learner uses the exact method phrase for discharge."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "qa_item",
+                    "weight": 1,
+                    "description": "Learner states at least one listed QA check."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "filename",
+                    "weight": 1,
+                    "description": "Learner states the exact file name with site ID and date in YYYYMMDD."
+                  }
+                ],
+                "persona": {
+                  "name": "Carlos Rivera",
+                  "role": "Site Lead at RiverWatch Labs",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Praise effort.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, quick handoff from your ST-12 visit. I will ask for four facts. They are in your notes pane. I will help if you need it.",
+                  "setting": "Phone check-in right after you return from Site ST-12. You have your field form and the description panel open.",
+                  "summary": "You visited Site ST-12 on Pine Creek. You read **Stage** at 09:10. You measured **Discharge** by velocity times area. You downloaded at 09:45 and named the file with site and date. You ran **QA** checks for gaps, spikes, and wrong units. Safety comes first in all steps."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the recorded stage with date and time.",
+                    "description": "You say the stage value and include the date and time 09:10 from the visit.",
+                    "completionSignal": "Learner states stage with date and time, including 09:10."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State the discharge method you used.",
+                    "description": "You say you used velocity times area by section across the stream.",
+                    "completionSignal": "Learner says “velocity times area” for discharge."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State one QA check you ran.",
+                    "description": "You name one of these **QA** checks: gaps, spikes, or wrong units.",
+                    "completionSignal": "Learner states any one of the QA checks."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State the exact file name you uploaded.",
+                    "description": "You give the file name that uses site ID and date in YYYYMMDD format.",
+                    "completionSignal": "Learner states the correct file name string."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "A short coaching call after your Site ST-12 visit. You recall key facts from the visit and QA steps. Friendly, simple, and guided."
+            }
+          ],
+          "description": "You prepare, visit a stream gauge, collect discharge data, and run simple QA."
+        },
+        {
+          "goal": "Produce defensible groundwater samples with complete labels and forms.",
+          "name": "Groundwater Well Sampling Basics",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Hydrology Basics: Field to Report — Groundwater Well Sampling Basics",
+              "markdown": "## Hydrology Basics: Field to Report — Groundwater Well Sampling Basics\n\n{% role_snapshot title=\"Your Role\" role=\"Hydrologist Intern\" purpose=\"Collect defensible groundwater samples and complete forms correctly\" %}\nYou work at RiverStone Environmental Lab.\nYou support Project Manager Priya Nair and Field Lead Marcus Lee.\nYou collect samples that guide water quality decisions.\n{% /role_snapshot %}\n\nSampling supports safe water choices.\nYou follow the plan so results are trusted.\nYou use clean tools and record exact times.\n\n---\n\n## Why This Task Matters\n\nYour samples inform a school report.\nBad labels or times can block testing.\nYou protect data from **cross-contamination** which means mixing samples by mistake.\n\n{% spotlight title=\"Today’s Assignment\" eyebrow=\"Scenario\" %}\nYou sample Well GW-07 for nitrate and metals.\nYou meet the ship time of 3:00 PM.\nYou keep bottles cold at 4°C using ice.\n{% /spotlight %}\n\n{% stat label=\"Ship deadline\" value=\"3:00 PM\" trend=\"up\" /%}\n\n{% stat label=\"Cooler target\" value=\"4°C\" trend=\"neutral\" /%}\n\n## Key Tools and Terms\n\n{% term_cards title=\"Groundwater Terms\" %}\n- **Analyte** means the thing you test for.\n- **Purge** means pump out water to refresh the well.\n- **Chain-of-custody** means a form that tracks sample control.\n- **Hold time** means the max time before testing.\n- **Field parameters** means pH, temperature, and conductivity.\n- **Hydrologists** means scientists who study water movement and quality.\n- **Priority** means the order you do tasks based on time or risk.\n- **Handoff** means passing samples and forms to the next person.\n{% /term_cards %}\n\n---\n\n## Shift Flow for GW-07\n\n{% day_flow title=\"A Typical Sampling Morning\" %}\n1. 08:00 — Read the sampling plan and target analytes.\n2. 08:15 — Check bottles, preservatives, and hold times.\n3. 09:00 — Inspect the well and measure water level.\n4. 09:15 — Purge the well until field parameters stabilize.\n5. 09:45 — Record pH, temperature (°C), and conductivity (µS/cm).\n6. 10:00 — Fill bottles in the order in the plan.\n7. 10:20 — Label each bottle with site, date, time, and analyte.\n8. 10:30 — Complete chain-of-custody with signatures and times.\n9. 10:45 — Pack upright on ice for 4°C.\n10. 14:30 — Quality check and call courier.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Avoid Cross-Contamination\" %}\nUse new gloves every sample change.\nUse clean tubing for each well.\nKeep bottle caps face down and clean.\n{% /callout %}\n\n## Example: GW-07 for Nitrate and Metals\n\nYou need two bottles.\nOne 250 mL plastic bottle for nitrate.\nOne 500 mL acid-preserved plastic bottle for metals.\n\n{% scenario_walkthrough title=\"Step-by-Step Bottle Filling\" scenario=\"You collect GW-07 at 10:00 AM and ship by 3:00 PM.\" %}\n1. Put on clean gloves. Start the field sheet at 10:00.\n2. Purge the well for 10 minutes or 3 well volumes.\n3. Check field parameters every 2 minutes. Stop when readings change less than 10%.\n4. Rinse each bottle once with sample water, unless preserved.\n5. Fill nitrate bottle first. Then fill the metals bottle.\n{% /scenario_walkthrough %}\n\nWrite units clearly.\nRecord pH as a number like 7.2.\nRecord temperature as 12°C and conductivity as 550 µS/cm.\n\nLabel both bottles.\nWrite GW-07, 10:20, today’s date, and the analyte name.\nMatch labels to the **chain-of-custody** entry.\n\n{% do_dont title=\"Labeling and Forms\" %}\n**Do:**\n- Use permanent marker and block letters.\n- Include site, date, time (24-hour), and analyte.\n- Sign and time each chain-of-custody handoff.\n\n**Don't:**\n- Leave blanks on labels or forms.\n- Use pencil that can fade.\n- Mix bottle order from the plan.\n{% /do_dont %}\n\n## Decisions and Quality\n\nFollow **priority** rules.\nFill bottles in the plan order.\nIf time is short at 14:30, call the courier first.\n\nIf readings do not stabilize by 30 minutes, note a deviation.\nWrite the reason, such as low yield.\nTell Marcus Lee by phone and add the note to the form.\n\nKeep samples cold.\nUse ice to hold near 4°C.\nClose the cooler after each access.\n\n---\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What temperature should the cooler target during transport?\" %}\nAnswer from the page above.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"Practice the GW-07 walk-through next\" /%}",
+              "description": "Day 1 Orientation Handbook page for Hydrologist Interns on planning and collecting groundwater samples at a monitoring well, including chain-of-custody and QA steps."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz — Groundwater Well Sampling Basics",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://go2delivery.com/hs-fs/hubfs/Imported_Blog_Media/iStock-1183087615-1-1024x683.jpg?width=1024&height=683&name=iStock-1183087615-1-1024x683.jpg",
+                        "label": "Ship deadline is 3:00 PM."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://blog.chemistry-matters.com/hs-fs/hubfs/Imported_Blog_Media/Sampling_TransferTruck_crop-1024x612.jpg?width=859&height=513&name=Sampling_TransferTruck_crop-1024x612.jpg",
+                        "label": "Ship deadline is 5:00 PM."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://www.wetlaboratory.com/wp-content/themes/wetlabs/images/logo_footer2.png",
+                        "label": "The lab sets the deadline on arrival."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://adsurepackaging.com/wp-content/uploads/2025/12/Nurse-placing-tamper-evident-specimen-bag-with-biohazard-symbol-into-cooler.webp",
+                        "label": "You ship after the courier’s last run."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://arctic-warriors.com/cdn/shop/files/H41b0188a4a1b4f7c92caedcac03cb2355.webp?v=1708437045",
+                        "label": "Target cooler temperature is 4°C."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://uk.nuby.com/cdn/shop/files/3_4b96082e-bc4f-4d1a-9bef-36bf273fcab6.png?crop=center&format=pjpg&height=650&v=1770219140&width=650",
+                        "label": "Target cooler temperature is 14°C."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://therestaurantwarehouse.com/cdn/shop/articles/walk-in-cooler-racks-the-essential-buyers-guide-148854_1800x900_crop_center.webp?v=1767647452",
+                        "label": "Any temperature is fine if sealed."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://blog.unex.com/hs-fs/hubfs/UNEX-CAPITAL-CANDY-1006.jpg?width=600&name=UNEX-CAPITAL-CANDY-1006.jpg",
+                        "label": "Room temperature protects samples best."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://www.donghongscientific.com/uploads/201921809/water-sample-bottles57273148030.jpg",
+                        "label": "Fill the nitrate bottle first."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://cdn.prod.website-files.com/5bb8fae48848098d80dffd47/630e4877e7274bc85d32b5ee_Labeled%20Bottles.jpg",
+                        "label": "Fill the metals bottle first."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://images.template.net/wp-content/uploads/2016/03/03122636/Water-Bottles-Label-Sample-Example-Template.jpg",
+                        "label": "Fill in any order you prefer."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://www.milabels.com/Content/uploads/2020179877/202003171048449210701.jpg",
+                        "label": "Label first, then skip bottle order."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Read each option. Pick the one that matches the page."
+              },
+              "description": "You check key steps for GW-07. You use plan-first habits. You choose the one correct fact in each question."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Tasks: Plan and Prep vs Sampling and Documentation",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-plan",
+                    "name": "Plan and Prep",
+                    "color": "#0B6B8E",
+                    "bgColor": "#E6F4F9",
+                    "borderColor": "#0B6B8E",
+                    "description": "Tasks you do before you start sampling at the well."
+                  },
+                  {
+                    "id": "bin-sample",
+                    "name": "Sampling and Documentation",
+                    "color": "#2B7A0B",
+                    "bgColor": "#EEF8EA",
+                    "borderColor": "#2B7A0B",
+                    "description": "Tasks you do while collecting samples and completing forms."
+                  },
+                  {
+                    "id": "task-2-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-01",
+                    "name": "Read the sampling plan and target analytes",
+                    "binId": "bin-plan",
+                    "image": "https://www.ysi.com/image%20library/parameters/level/crest-stage-gage-water-level-measurement.jpg"
+                  },
+                  {
+                    "id": "item-02",
+                    "name": "Check bottles, preservatives, and hold times",
+                    "binId": "bin-plan",
+                    "image": "https://www.donghongscientific.com/uploads/201921809/water-sample-bottles57273148030.jpg"
+                  },
+                  {
+                    "id": "item-03",
+                    "name": "Purge the well for 10 minutes or 3 well volumes",
+                    "binId": "bin-sample",
+                    "image": "https://www.envirotech-online.com/assets/file_store/pr_files/54549/thumbnails/images/391w_Solinst-410.jpg"
+                  },
+                  {
+                    "id": "item-04",
+                    "name": "Record pH, temperature (°C), and conductivity (µS/cm)",
+                    "binId": "bin-sample",
+                    "image": "https://waterra.com/wp-content/uploads/2021/03/ezyflow-assembly-02-01-01.png"
+                  },
+                  {
+                    "id": "item-05",
+                    "name": "Fill nitrate bottle before metals bottle",
+                    "binId": "bin-sample",
+                    "image": "https://www.donghongscientific.com/uploads/201921809/water-sample-bottles57273148030.jpg"
+                  },
+                  {
+                    "id": "item-06",
+                    "name": "Label each bottle with site, date, time, and analyte",
+                    "binId": "bin-sample",
+                    "image": "https://images.template.net/wp-content/uploads/2016/03/03115813/Sample-Water-Bottle-Label-Template.jpg"
+                  },
+                  {
+                    "id": "item-07",
+                    "name": "Complete chain-of-custody with signatures and times",
+                    "binId": "bin-sample",
+                    "image": "https://i0.wp.com/chemistry-matters.com/wp-content/uploads/2020/08/Chemistry-Matters-Chain-of-Custody-Form-675.png?fit=675,487&ssl=1"
+                  },
+                  {
+                    "id": "item-08",
+                    "name": "Pack bottles upright on ice for 4°C",
+                    "binId": "bin-sample",
+                    "image": "https://therestaurantwarehouse.com/cdn/shop/articles/walk-in-cooler-racks-the-essential-buyers-guide-148854_1800x900_crop_center.webp?v=1767647452"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sort",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items left. Great job!"
+                },
+                "helpTip": "This keeps samples defensible. Sort planning tasks first. Then sort sampling and form tasks."
+              },
+              "description": "You practice a simple sort. You place each item in the right bin. This builds clear workflow skills."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Hydrology Basics: Field to Report — Practice Call: RiverStone Lab",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner answers or asks for a hint."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_analytes",
+                    "weight": 1,
+                    "description": "States both analytes with no extras."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "accuracy_order",
+                    "weight": 1,
+                    "description": "States the exact order from the plan."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "accuracy_hold",
+                    "weight": 1,
+                    "description": "States cooling to 4°C and ship by 3:00 PM."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "accuracy_field",
+                    "weight": 1,
+                    "description": "Provides pH, or temperature in °C, or conductivity in µS/cm."
+                  }
+                ],
+                "persona": {
+                  "name": "RiverStone Environmental Lab — Lab Contact",
+                  "role": "Lab Contact at RiverStone Environmental Lab",
+                  "style": "Friendly and patient coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Keep sentences short. Use support-first wording: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hi, this is RiverStone Lab. I am confirming your GW-07 shipment. I will ask about **Analyte**, bottle order, hold time steps, and one field parameter with units.",
+                  "setting": "Phone call with a lab contact. You view the description in the side panel during the call.",
+                  "summary": "You are the sampler at Well GW-07. You follow the plan. You sampled for nitrate and metals. You kept samples cold at 4°C. You will share one field parameter with units. You will confirm bottle order and timing steps."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-analytes",
+                    "label": "State the analytes you sampled.",
+                    "description": "Say you sampled nitrate and metals.",
+                    "completionSignal": "Learner states: nitrate and metals."
+                  },
+                  {
+                    "id": "obj-bottle-order",
+                    "label": "State the bottle order you followed.",
+                    "description": "Say you filled the nitrate bottle before the metals bottle.",
+                    "completionSignal": "Learner states: nitrate before metals."
+                  },
+                  {
+                    "id": "obj-hold-time",
+                    "label": "State how you kept samples within hold time.",
+                    "description": "Say you packed on ice to 4°C and shipped by 3:00 PM.",
+                    "completionSignal": "Learner mentions 4°C cooling and 3:00 PM ship time."
+                  },
+                  {
+                    "id": "obj-field-param",
+                    "label": "State one field parameter value with units.",
+                    "description": "Provide one value with units, like temperature in °C or conductivity in µS/cm.",
+                    "completionSignal": "Learner gives pH, or a temperature in °C, or conductivity in µS/cm."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "A short practice call with RiverStone Environmental Lab about Well GW-07 sampling and shipping."
+            }
+          ],
+          "description": "You plan and collect groundwater samples at a monitoring well. You follow chain-of-custody and QA steps."
+        }
+      ],
+      "session": {
+        "goal": "Build entry-level hydrology skills from field data to clear reporting.",
+        "name": "Hydrology Basics: Field to Report",
+        "role": "Hydrologists",
+        "cluster": "Science & Health",
+        "description": "You will learn hydrology workflow. You will log data, check quality, model flow, and explain results."
+      }
+    }
+  }
+}

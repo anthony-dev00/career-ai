@@ -1,0 +1,77 @@
+{
+  "name": "@thorneai/types",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node -e \"const f=require('node:fs');f.mkdirSync('dist/simulations',{recursive:true});f.copyFileSync('src/simulations/work-simulation-data.json','dist/simulations/work-simulation-data.json');\"",
+    "dev": "tsc -w -p tsconfig.json",
+    "test:unit": "vitest run --config vitest.config.ts",
+    "check-types": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.13.1",
+  "dependencies": {
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.3"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./counseling/*": {
+      "types": "./dist/counseling/*.d.ts",
+      "import": "./dist/counseling/*.js",
+      "default": "./dist/counseling/*.js"
+    },
+    "./cv": {
+      "types": "./dist/cv/index.d.ts",
+      "import": "./dist/cv/index.js",
+      "default": "./dist/cv/index.js"
+    },
+    "./cv/schemas": {
+      "types": "./dist/cv/schemas.d.ts",
+      "import": "./dist/cv/schemas.js",
+      "default": "./dist/cv/schemas.js"
+    },
+    "./simulations": {
+      "types": "./dist/simulations/index.d.ts",
+      "import": "./dist/simulations/index.js",
+      "default": "./dist/simulations/index.js"
+    },
+    "./simulations/description-scene": {
+      "types": "./dist/simulations/description-scene/index.d.ts",
+      "import": "./dist/simulations/description-scene/index.js",
+      "default": "./dist/simulations/description-scene/index.js"
+    },
+    "./simulations/*": {
+      "types": "./dist/simulations/*.d.ts",
+      "import": "./dist/simulations/*.js",
+      "default": "./dist/simulations/*.js"
+    },
+    "./curriculum": {
+      "types": "./dist/curriculum.d.ts",
+      "import": "./dist/curriculum.js",
+      "default": "./dist/curriculum.js"
+    },
+    "./portfolio": {
+      "types": "./dist/portfolio.d.ts",
+      "import": "./dist/portfolio.js",
+      "default": "./dist/portfolio.js"
+    },
+    "./audit": {
+      "types": "./dist/audit/index.d.ts",
+      "import": "./dist/audit/index.js",
+      "default": "./dist/audit/index.js"
+    }
+  }
+}

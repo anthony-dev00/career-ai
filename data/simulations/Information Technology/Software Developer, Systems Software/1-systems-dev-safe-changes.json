@@ -1,0 +1,1696 @@
+{
+  "cluster": "Information Technology",
+  "role": "Software Developer, Systems Software",
+  "variantIndex": 1,
+  "name": "Systems Dev: Safe Changes",
+  "description": "Practise planning a change, using Git and CI, and speaking about a deploy plan.",
+  "goal": "Help you deliver safe, small, well-tested systems changes.",
+  "hasImage": true,
+  "imageUrl": "https://circadian.com/images/easyblog_shared/Title_Cards/b2ap3_large_hs_warehouse-safety-min.webp",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T17:57:57.177Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "You plan a ticket from goal to ready-to-code.",
+        "name": "Plan a Safe Code Change",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Systems Dev: Safe Changes — Plan a Safe Code Change",
+            "markdown": "## Welcome to BlueStar Logistics Warehouse — Systems Dev: Safe Changes\n\n{% role_snapshot title=\"Your Role\" role=\"Software Developers, Systems Software\" purpose=\"Ship small, safe code changes that meet goals\" %}\nYou work on core services at BlueStar Logistics Warehouse.\n\nYou plan, code, test, and ship small changes.\n\nYou report to Team Lead Jordan Wu.\n{% /role_snapshot %}\n\nYou learn a clear path to safe changes.\n\nThis helps you reduce mistakes and stress.\n\nYou keep systems stable while you move fast.\n\n---\n\n## Who you work with and tools you use\n\nYou work with Senior Engineer Priya Nair.\n\nYou also work with Team Lead Jordan Wu.\n\nYou share updates in ticket comments.\n\nYou use **Git** means version control that tracks code changes.\n\nYou use **CI** means continuous integration that runs tests on each commit.\n\nYou use **Scope** means what is in and out of the work.\n\n{% term_cards title=\"Key Planning Terms\" %}\n- **Acceptance criteria** — Pass or fail checks for success.\n- **Risk** — What might go wrong.\n- **Design note** — A short plan for your change.\n- **Rollback** — A safe way to undo a change.\n- **Definition of done** — The checklist before merge.\n- **Priority** — How important the work is compared to other work.\n{% /term_cards %}\n\n---\n\n## A typical planning flow\n\n{% day_flow title=\"Plan a Safe Code Change — Timeline\" %}\n1. 09:00 — Read the ticket and restate the goal in one sentence.\n2. 09:15 — Confirm scope and risks with a comment to Priya Nair.\n3. 09:30 — Write a design note with acceptance criteria and limits.\n4. 10:00 — Plan unit and integration tests in the ticket.\n5. 10:15 — Create a small Git branch name in 2-4 words.\n6. 10:30 — Define done: tests, docs, and one review.\n7. 11:00 — Plan rollback and how you communicate the deploy.\n{% /day_flow %}\n\nYou keep changes small.\n\nYou aim for 1 goal per branch.\n\nYou target 1-3 hours to finish planning.\n\n{% stat label=\"Max acceptance criteria\" value=\"5 checks\" /%}\n\n{% stat label=\"Branch name length\" value=\"2-4 words\" /%}\n\n---\n\n## Explain → Example → Ask: Add a timeout to the HTTP client\n\nWhy: A timeout stops slow calls from hanging.\n\nThis protects system health.\n\nIt reduces error cascades.\n\nWhat: You add a 3000 ms timeout to the service HTTP client.\n\nYou limit the change to one module.\n\nYou do not change retry logic today.\n\nHow: Follow the steps.\n\nKeep each step clear and testable.\n\nShare decisions in the ticket.\n\n{% scenario_walkthrough title=\"Safe Change Plan\" scenario=\"Ticket: Add a timeout to the HTTP client used by a service\" %}\n1. State the goal — \"Client times out after 3000 ms on external calls.\"\n2. List acceptance criteria — 3 to 5 pass/fail checks in the ticket.\n3. Identify risks and limits — note config impact and log visibility.\n4. Write a short design note — who, what, why, and how in 4-6 lines.\n5. Plan tests — 2 unit tests and 1 integration test with a fake server.\n{% /scenario_walkthrough %}\n\nExample acceptance criteria:\n\n- Calls longer than 3000 ms return a timeout error code.\n- Calls shorter than 3000 ms succeed with no timeout.\n- A log line records timeouts with service name and duration.\n\nSmall branch name example:\n\n- feature/http-timeout-3000ms\n\n{% do_dont title=\"Planning Quality\" %}\n**Do:**\n- Keep scope to one module.\n- Write 3-5 acceptance criteria.\n- Create a 2-4 word branch name.\n\n**Don't:**\n- Mix unrelated fixes.\n- Skip tests in CI.\n- Merge without a rollback plan.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Safety first\" %}\nYou test in CI before merge.\n\nYou plan rollback before deploy.\n\nYou confirm scope with your mentor if unclear.\n{% /callout %}\n\nDefinition of done checklist:\n\n- All tests pass in CI.\n- Docs updated with the new 3000 ms timeout.\n- Code review by Priya Nair is complete.\n\nRollback steps:\n\n1. Revert the feature branch merge using Git within 10 minutes.\n2. Deploy the last known good build from yesterday at 17:00.\n3. Post a comment with results and next steps.\n\nCommunication plan:\n\n- Add the plan and risks in the ticket by 10:30.\n- Tag Jordan Wu and Priya Nair for review.\n- Share deploy window: today 16:00-16:30.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What timeout value do you plan for the HTTP client?\" %}\nAnswer in milliseconds.\n{% /checkpoint %}",
+            "description": "Day 1 Orientation Handbook page for Software Developers, Systems Software at BlueStar Logistics Warehouse. Learn why safe, small changes matter; what tools and terms mean; and how to plan a change with acceptance criteri"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Quick Pop Quiz — Systems Dev: Safe Changes",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://images.prismic.io/hatica/5c3ec735-4355-4fb7-8a89-b6e092f5823c_git+mr-3.png?auto=compress,format&rect=0,0,722,412&w=1200&h=685",
+                      "label": "You work at BlueStar Logistics Warehouse."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://assets.linearb.io/image/upload/v1720000000/Frame_1_f54b2a6e50.jpg",
+                      "label": "You work at RedStar Delivery Center."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://storiesonboard.com/blog/wp-content/uploads/2023/05/acceptance-criteria-examples.png",
+                      "label": "You work on the sales floor."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://kollabe.com/_next/image?url=https://d4shkfji2h44x.cloudfront.net/public/blog-how-to-write-acceptance-criteria-1771470843631-144d07.jpg&w=1920&q=75",
+                      "label": "You work at a hospital ER."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://chisellabs.com/glossary/wp-content/uploads/2022/07/benefits-of-Acceptance-Criteria.png",
+                      "label": "Definition of done: tests, docs, one review."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://images.prismic.io/hatica/5c3ec735-4355-4fb7-8a89-b6e092f5823c_git+mr-3.png?auto=compress,format&rect=0,0,722,412&w=1200&h=685",
+                      "label": "Definition of done: merge without tests."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://www.altamira.ai/wp-content/uploads/2021/07/hand-drawn-business-planning_23-2149160764-768x480.jpg",
+                      "label": "Definition of done: marketing signs printed."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://www.groovypost.com/wp-content/uploads/2021/04/clock-calendar-schedule-featured.jpg",
+                      "label": "Definition of done: two deploy windows set."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://danlebrero.com/images/blog/http-client-timeout-configuration/http-client-timeouts.jpg",
+                      "label": "HTTP client timeout is 3000 ms."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://danlebrero.com/images/blog/http-client-timeout-configuration/asynchronous-http-client.jpg",
+                      "label": "HTTP client timeout is 30,000 ms."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://danlebrero.com/images/blog/http-client-timeout-configuration/connection-pool-full.jpg",
+                      "label": "Database timeout is 3000 ms."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://danlebrero.com/images/blog/http-client-timeout-configuration/connection-pool-connection-available.jpg",
+                      "label": "Retry logic changes today."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Read each item. Pick the one true fact from the page."
+            },
+            "description": "You check your reading. You recall one clear fact per question. You use the side panel if you need it."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Ticket Items: Timeout Change",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-in-scope",
+                  "name": "In Scope",
+                  "color": "#14532d",
+                  "bgColor": "#ecfdf5",
+                  "borderColor": "#34d399",
+                  "description": "Items that belong in the timeout change ticket today."
+                },
+                {
+                  "id": "bin-out-scope",
+                  "name": "Out of Scope",
+                  "color": "#7f1d1d",
+                  "bgColor": "#fef2f2",
+                  "borderColor": "#fca5a5",
+                  "description": "Items that do not belong in this ticket today."
+                },
+                {
+                  "id": "bin-best-fit",
+                  "name": "Best fit",
+                  "color": "#1e3a8a",
+                  "bgColor": "#eef2ff",
+                  "borderColor": "#93c5fd",
+                  "description": "Items that are the strongest match for this timeout change."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-timeout-3000",
+                  "name": "3000 ms timeout",
+                  "binId": "bin-best-fit",
+                  "image": "https://danlebrero.com/images/blog/http-client-timeout-configuration/http-client-timeouts.jpg"
+                },
+                {
+                  "id": "item-acceptance-criteria",
+                  "name": "Acceptance criteria",
+                  "binId": "bin-in-scope",
+                  "image": "https://www.productplan.com/uploads/Acceptance-Criteria-300x166.png"
+                },
+                {
+                  "id": "item-risk",
+                  "name": "Risk",
+                  "binId": "bin-in-scope",
+                  "image": "https://media.datacamp.com/cms/google/ad_4nxcrh4a8ubpqk-9azwfko2lmurcdcsipmq8hnpbbj86xnjaa9r_grp6yexno01adep67vinygjhtf2rzj8b5d7a_rpswwirmsb9cxefems-2osjcn9ygydfeu_wj4fz2ejhykmh1rl9vf6njb5j_vamadjmu.png"
+                },
+                {
+                  "id": "item-retry-logic",
+                  "name": "Retry logic",
+                  "binId": "bin-out-scope",
+                  "image": "https://danlebrero.com/images/blog/http-client-timeout-configuration/asynchronous-http-client.jpg"
+                },
+                {
+                  "id": "item-definition-of-done",
+                  "name": "Definition of done",
+                  "binId": "bin-in-scope",
+                  "image": "https://cdn.prod.website-files.com/660b7241cfe490c443ab3624/67ff0a27ff58088a11eff18e_AcceptanceCriteria2.png"
+                },
+                {
+                  "id": "item-ci",
+                  "name": "CI",
+                  "binId": "bin-in-scope",
+                  "image": "https://semaphore.io/wp-content/uploads/2020/02/preview-lightbox-Group-4439.jpg"
+                },
+                {
+                  "id": "item-rollback",
+                  "name": "Rollback",
+                  "binId": "bin-in-scope",
+                  "image": "https://media.datacamp.com/cms/google/ad_4nxcrh4a8ubpqk-9azwfko2lmurcdcsipmq8hnpbbj86xnjaa9r_grp6yexno01adep67vinygjhtf2rzj8b5d7a_rpswwirmsb9cxefems-2osjcn9ygydfeu_wj4fz2ejhykmh1rl9vf6njb5j_vamadjmu.png"
+                },
+                {
+                  "id": "task-1-item-8",
+                  "name": "Acceptance criteria list",
+                  "binId": "bin-out-scope",
+                  "image": "jira ticket planning screen"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my answers",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items yet. Drag items into bins."
+              },
+              "helpTip": "You sort by scope and best fit. Read each bin description first. You aim for safe, small changes."
+            },
+            "description": "You sort ticket items. This builds your planning muscle. You use exact terms from the page."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice Chat: Plan a Safe Code Change",
+            "content": {
+              "limits": {
+                "maxTurns": 10,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Makes a clear attempt on each turn."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_fact",
+                  "weight": 1,
+                  "description": "States the correct fact from the description."
+                },
+                {
+                  "id": "r3",
+                  "key": "clarity_short",
+                  "weight": 1,
+                  "description": "Keeps answers short and on topic."
+                },
+                {
+                  "id": "r4",
+                  "key": "support",
+                  "weight": 1,
+                  "description": "Uses hints to reach the right fact."
+                }
+              ],
+              "persona": {
+                "name": "Senior Engineer Priya Nair",
+                "role": "Senior Engineer",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea at a time. Encourage and confirm.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, I saw your plan for the HTTP timeout change. Let’s walk through a few checks together.",
+                "setting": "A short chat with Senior Engineer Priya Nair about your deploy plan today from 16:00-16:30.",
+                "summary": "You are a junior systems developer at BlueStar Logistics Warehouse. You planned a small change: set the HTTP client timeout to 3000 ms. You wrote a design note, picked acceptance criteria, listed risks, and planned rollback. You will answer short prompts. Each prompt maps to one fact in your plan."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State one acceptance criterion",
+                  "description": "Say one acceptance criterion from the list in the description.",
+                  "completionSignal": "Learner states a correct pass/fail check from the example list."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State the rollback step",
+                  "description": "Say the rollback step you planned to undo the change safely.",
+                  "completionSignal": "Learner states a correct rollback step from the list."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Name one risk",
+                  "description": "Say one risk that you listed for the change.",
+                  "completionSignal": "Learner names a correct risk noted in the description."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step",
+                  "description": "Say the best next step to plan a safe code change now.",
+                  "completionSignal": "Learner states a correct next step from the timeline or checklist."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "You practise speaking with Senior Engineer Priya Nair about your timeout change plan. You recall key facts from the description to complete simple goals."
+          }
+        ],
+        "description": "Learn how to plan a small change with clear steps and acceptance criteria."
+      },
+      {
+        "goal": "You practice clean Git flow and CI habits.",
+        "name": "Git and CI Basics",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Systems Dev: Safe Changes — Git and CI Basics",
+            "markdown": "## Systems Dev: Safe Changes — Day 1 Orientation at NorthBridge Systems\n\nWelcome to NorthBridge Systems. You join the Software Platform team today.\n\nYou work as a **Software Developers, Systems Software** professional. You build and ship safe changes.\n\nYou use **CI** means Continuous Integration that runs tests on pushes.\n\n---\n\n{% role_snapshot title=\"Your Role\" role=\"Software Developers, Systems Software\" purpose=\"Use Git and CI to ship safe, small, well-tested changes\" %}\nYou report to Engineering Manager Priya Desai. You also partner with Senior DevOps Engineer Marcus Lee.\n\nYou focus on one goal per change. You keep **CI** green before merge.\n\nYour task today is Git and CI Basics. You practice clean flow and habits.\n{% /role_snapshot %}\n\n{% spotlight title=\"Why this matters\" eyebrow=\"Safety first\" %}\nSmall, tested changes reduce risk. You move faster with fewer rollbacks.\n\nGreen **CI** protects production. Reviewers trust your work when checks pass.\n{% /spotlight %}\n\n## Key Terms\n\nYou use these words all day. Learn them now.\n\n{% term_cards title=\"Git and CI Vocabulary\" %}\n- **Branch** — A copy of code for your change.\n- **Commit** — A saved set of file changes.\n- **Pull request** — A request to merge your branch.\n- **Linter** — A tool that checks code style.\n- **Priority** — The order of importance for tasks.\n- **Handoff** — The clear transfer of work or status to another person.\n{% /term_cards %}\n\n## What You Will Do Today\n\nYou plan and deliver a small change. You keep checks green.\n\nYou work in the NorthBridge app repo. The default branch is main.\n\n{% day_flow title=\"A Typical 2-Hour Change Block\" %}\n1. 09:00 — Create a small branch from main.\n2. 09:10 — Write a focused commit with a clear message.\n3. 09:20 — Run tests and linters locally.\n4. 09:30 — Push and open a draft pull request.\n5. 09:35 — Link the pull request to the ticket.\n6. 09:40 — Watch CI status and fix failures.\n7. 10:00 — Request targeted reviewers.\n8. 10:10 — Update the ticket with status.\n{% /day_flow %}\n\n---\n\n## Explain → Example → Ask: Small Timeout Change\n\nYou add a safe default. You make the change small and testable.\n\nExample goal: add a 2-second default timeout. Add tests for it.\n\n{% scenario_walkthrough title=\"Plan and Deliver the Change\" scenario=\"Add a 2-second default timeout with tests\" %}\n1. Create a **Branch**: feature/timeout-2s. Start from main.\n2. Make one **Commit**. Message: \"Set default timeout to 2s; add unit tests.\"\n3. Run tests and the **Linter** locally. Aim for under 60 seconds.\n4. Push and open a **Pull request** as draft. Link ticket ABC-104.\n5. Watch **CI**. Fix any red checks before review.\n{% /scenario_walkthrough %}\n\n{% callout type=\"info\" title=\"Numbers that guide decisions\" %}\n- Keep the branch to one goal.\n- Keep the commit message to one line under 72 characters.\n- Keep test runtime under 5 minutes in **CI**.\n- Require green **CI** before merge.\n{% /callout %}\n\n{% do_dont title=\"Pull Request Habits\" %}\n**Do:**\n- Open a draft pull request early for feedback.\n- Link the pull request to the ticket.\n- Request reviewers Marcus Lee and Priya Desai for systems changes.\n\n**Don't:**\n- Push untested code.\n- Combine unrelated fixes into one pull request.\n- Request review while **CI** is red.\n{% /do_dont %}\n\n## How Decisions Are Made\n\nYou focus on **Priority** first. You finish one goal before extras.\n\nYou keep messages clear for a clean **Handoff**. You update the ticket at 10:10.\n\nGreen **CI** is the merge gate. No green, no merge.\n\n---\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What must be true before you request review?\" %}\nAnswer using one fact from this page.\n{% /checkpoint %}\n\n{% stat label=\"Default timeout in example\" value=\"2 seconds\" trend=\"up\" /%}\n\n{% stat label=\"Local test target time\" value=\"< 60 seconds\" trend=\"up\" /%}\n\n{% stat label=\"CI runtime limit\" value=\"< 5 minutes\" trend=\"up\" /%}\n\n{% cta href=\"#practice\" label=\"Start the practice for Git and CI Basics\" /%}",
+            "description": "Day 1 Orientation Handbook page for Software Developers, Systems Software at NorthBridge Systems. Focus: small branches, focused commits, local tests, draft PRs, CI status, linking tickets, targeted review, and clear han"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Quick Pop Quiz — Git and CI Basics",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://semaphore.io/wp-content/uploads/2020/02/preview-lightbox-Group-4439.jpg",
+                      "label": "Green CI is required before merge."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://images.prismic.io/hatica/5c3ec735-4355-4fb7-8a89-b6e092f5823c_git+mr-3.png?auto=compress,format&rect=0,0,722,412&w=1200&h=685",
+                      "label": "Merge while CI is red to save time."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://d1eipm3vz40hy0.cloudfront.net/ProProfs-Help-Desk-optimized.jpg",
+                      "label": "Only the Support team checks CI status."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://www.future-processing.com/blog/wp-content/uploads/2021/12/what_is_green_and_sustainable_software1.jpg",
+                      "label": "Design signs off CI instead of tests."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://launchdarkly.com/static/9d673c597e2ef1d895b9553747652a20/eb3e4/5d7d5153-5a66-46d7-8ea3-7e9fda5f97f8_Git+Branching+Strategies+vs.+Trunk-Based+Development.png",
+                      "label": "Skip CI for tiny branches."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can peek at the description panel anytime. Read each option slowly."
+            },
+            "description": "You keep changes small and safe. You use Git and CI. Answer one recall question to lock it in."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Git and CI Habits",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-good",
+                  "name": "Good Practice",
+                  "color": "#0B8F4D",
+                  "bgColor": "#E8F5EE",
+                  "borderColor": "#0B8F4D",
+                  "description": "Actions or terms that follow the guidance and keep CI green."
+                },
+                {
+                  "id": "bin-fix",
+                  "name": "Needs Fix",
+                  "color": "#C9342C",
+                  "bgColor": "#FDEDEC",
+                  "borderColor": "#C9342C",
+                  "description": "Actions that break the guidance and need correction."
+                },
+                {
+                  "id": "bin-steps",
+                  "name": "PR Steps",
+                  "color": "#195E9B",
+                  "bgColor": "#E9F2FB",
+                  "borderColor": "#195E9B",
+                  "description": "Exact steps you follow for the pull request timeline."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-branch-one-goal",
+                  "name": "Create a small branch from main for one goal.",
+                  "binId": "bin-good",
+                  "image": "https://b.thumbs.redditmedia.com/liU40tCuRmSE4hOLlr4fd7NgTBCI3KCPpMmqxvVlkhY.jpg"
+                },
+                {
+                  "id": "item-commit-72",
+                  "name": "A commit message under 72 characters.",
+                  "binId": "bin-good",
+                  "image": "https://b.thumbs.redditmedia.com/liU40tCuRmSE4hOLlr4fd7NgTBCI3KCPpMmqxvVlkhY.jpg"
+                },
+                {
+                  "id": "item-draft-pr-0930",
+                  "name": "Draft pull request opened by 09:30.",
+                  "binId": "bin-steps",
+                  "image": "https://resources.jetbrains.com/help/img/idea/2025.3/gh_merge_pr_no_review.png"
+                },
+                {
+                  "id": "item-link-abc104",
+                  "name": "Link PR to ticket ABC-104.",
+                  "binId": "bin-steps",
+                  "image": "https://storage.googleapis.com/cdn-website-bolddesk/2025/05/91b9077f-agent-ticket-queue-management.webp"
+                },
+                {
+                  "id": "item-green-before-merge",
+                  "name": "Green CI required before merge.",
+                  "binId": "bin-good",
+                  "image": "https://www.xalt.de/wp-content/uploads/2021/06/xalt_no_blue_green_deployment.png"
+                },
+                {
+                  "id": "item-skip-tests",
+                  "name": "Push untested code.",
+                  "binId": "bin-fix",
+                  "image": "https://cdn.prod.website-files.com/65b7ac22fd61413f7db83b81/65e7b9031ef6e65923b5d50a_GB%20Illustration%20Product%20Management%20Enable%20Feature@2x.png"
+                },
+                {
+                  "id": "item-request-while-red",
+                  "name": "Request review while CI is red.",
+                  "binId": "bin-fix",
+                  "image": "https://cdn.sanity.io/images/kqgmf0g2/production/e056a250a5ce7016df10e3939ee9f8f064296a34-1849x1154.jpg?w=3840&q=75&fit=clip&auto=format"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Small branch name",
+                  "binId": "bin-fix",
+                  "image": "continuous integration pipeline"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items left. Nice work."
+              },
+              "helpTip": "Use the reference panel. Match each exact term to the best bin."
+            },
+            "description": "You sort items into clear bins. This builds safe, steady habits."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Systems Dev: Safe Changes — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 300
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "accuracy",
+                  "weight": 1,
+                  "description": "Says the branch name, ticket ID, and CI rule exactly."
+                },
+                {
+                  "id": "r2",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Uses short, clear lines. Accepts gentle hints."
+                },
+                {
+                  "id": "r3",
+                  "key": "completion",
+                  "weight": 1,
+                  "description": "Completes each recall prompt with the correct fact or action."
+                }
+              ],
+              "persona": {
+                "name": "Marcus Lee",
+                "role": "Senior DevOps Engineer at NorthBridge Systems",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Morning. In standup, you share your small change plan. I will ask simple check-ins.",
+                "setting": "Quick standup chat with Marcus. You explain your **Branch**, **Commit**, and **Pull request** plan, and your **CI** checks.",
+                "summary": "You are a junior systems developer on the Software Platform team at NorthBridge Systems. You follow clean Git and **CI** habits. You make one small change, keep **CI** green, and share clear updates."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-branch",
+                  "label": "State the branch you created.",
+                  "description": "Say the example **Branch** name from the description: feature/timeout-2s.",
+                  "completionSignal": "Learner says: feature/timeout-2s."
+                },
+                {
+                  "id": "obj-ci-check",
+                  "label": "State one CI check you will watch.",
+                  "description": "Name one check to watch: tests or **Linter** in **CI**.",
+                  "completionSignal": "Learner mentions tests or Linter in CI."
+                },
+                {
+                  "id": "obj-link-pr",
+                  "label": "State how you link the pull request to the ticket.",
+                  "description": "Say you link the **Pull request** to ticket ABC-104.",
+                  "completionSignal": "Learner says: link PR to ABC-104."
+                },
+                {
+                  "id": "obj-next-step",
+                  "label": "Best next step for git and ci basics",
+                  "description": "Say you fix **CI** failures before requesting review. Green **CI** is required before merge.",
+                  "completionSignal": "Learner says: fix CI failures first or wait for green CI."
+                }
+              ],
+              "rubricMeta": {
+                "count": 3
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Role-play a short standup update about Git and CI basics. You recall facts from the description to complete each step."
+          }
+        ],
+        "description": "Learn branch, commit, and pull request steps that keep CI green."
+      },
+      {
+        "goal": "You communicate a simple deploy and rollback plan.",
+        "name": "Safe Deploy and Rollback",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Systems Dev: Safe Changes — Day 1 Orientation",
+            "markdown": "# Systems Dev: Safe Changes — Day 1 Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Software Developer, Systems Software\" purpose=\"Deploy small, safe changes and undo them fast\" %}\nYou work at Skyline Data Services.\nYou join a release that changes a timeout.\nYou report to Team Lead Jordan Wu.\nYou coordinate with SRE Maya Patel.\n{% /role_snapshot %}\n\n{% stat label=\"Monitoring period (minutes)\" value=\"15\" trend=\"up\" /%}\n\n## Why this matters\n\nSafe deploys protect users and uptime.\nFast rollback limits risk and stress.\nYou focus on one clear goal: deliver a safe, small, well-tested change.\n\n## Key terms for this task\n\n{% term_cards title=\"Staging, Deploy, and Observability Terms\" %}\n- **Staging** — a test environment like production. You test here before production.\n- **Deploy window** — the planned time to release. You choose it with SRE.\n- **Metrics** — numbers that show system health. Examples are error rate and latency.\n- **Feature flag** — a switch to turn a feature on or off. It reduces risk.\n- **Priority** — the order of importance. Higher priority tasks happen first.\n- **Handoff** — the moment you pass work to a teammate. You share exact next steps.\n- **Next step** — the single action that moves work forward. It must be clear.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Know your numbers\" %}\nYou monitor for 15 minutes after deploy.\nYou post two updates.\nYour updates go to the ticket and the team channel.\n{% /callout %}\n\n## A typical shift moment\n\nYou start at 09:00.\nYou push code by 10:30.\nYou plan to deploy at 14:00 during a low-traffic deploy window.\n\n{% day_flow title=\"Safe Deploy and Rollback Flow\" %}\n1. 09:00 — Review the ticket and tests.\n2. 11:00 — Run all staging tests.\n3. 13:30 — Confirm the 14:00 deploy window with SRE Maya Patel.\n4. 14:00 — Deploy to production behind a feature flag.\n5. 14:00–14:15 — Monitor logs and metrics.\n6. 14:16 — Post the second update and next step.\n{% /day_flow %}\n\n---\n\n## Explain → Example → Ask: Safe Deploy and Rollback\n\nYou pass **Staging** tests before any production deploy.\nThis reduces surprises.\nYou choose a **Deploy window** with SRE.\nThis avoids peak traffic.\nYou prepare a rollback plan.\nYou can undo fast.\n\nExample: you release the timeout change behind a **Feature flag**.\nYou set the flag to 10% at first.\nYou watch **Metrics** for errors.\nYou keep the flag off by default.\nYou turn it on when ready.\n\nAsk: What comes next after tests pass?\nYou confirm the deploy window.\nAsk: What stops impact fast?\nYou turn the feature flag off.\n\n{% scenario_walkthrough title=\"Deploy the timeout change behind a feature flag\" scenario=\"You increase the service timeout and need a safe release.\" %}\n1. Confirm staging tests pass at 11:00.\n2. Prepare a rollback command in Git by 13:00.\n3. Confirm a 14:00 deploy window with SRE Maya Patel.\n4. Deploy to staging, then production behind a feature flag.\n5. Monitor logs and metrics for 15 minutes. If errors rise, start rollback.\n{% /scenario_walkthrough %}\n\n## How decisions are made\n\nYou start rollback if the error rate rises by 2% or more.\nYou keep the change behind the **Feature flag** until errors stay at 0% for 15 minutes.\nYou post updates with exact times, steps, and the **Next step**.\n\n{% do_dont title=\"Communication updates\" %}\n**Do:**\n- Say the exact time, like \"Deployed at 14:00\".\n- State the next step, like \"Monitor until 14:15\".\n- Post in the ticket and the team channel.\n\n**Don't:**\n- Use vague words like \"soon\".\n- Skip the rollback plan.\n- Change the plan without telling Jordan Wu or Maya Patel.\n{% /do_dont %}\n\n## What to write after deploy\n\nYou write short release notes.\nYou include the change, impact, and rollback.\nYou add two links: the commit hash and the flag name.\nYou update the ticket and close it when checks pass.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Where do you post your two updates after deploy?\" %}\nThink about the communication rule above.\n{% /checkpoint %}",
+            "description": "Day 1 handbook for Software Developers, Systems Software: Safe Deploy and Rollback with staging, deploy windows, feature flags, monitoring, communication, and rollback steps."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Safe Deploy and Rollback",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-rollback-trigger",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-correct-rollback-2pct",
+                      "image": "https://www.dash0.com/_next/image?url=https://cdn.sanity.io/images/rdn92ihu/production/f092b4922fb601bb987a5e11e8df36db8146fdb6-1441x579.png?w=1441&h=579&fit=max&auto=format&w=3840&q=100",
+                      "label": "Start rollback at 2% error rise."
+                    },
+                    {
+                      "id": "opt-opposite-rollback-10pct",
+                      "image": "https://www.aiprm.com/ai-in-workplace-statistics/1_hu3bc82b4142becffa22121ffbdafb7bc9_84891_1024x0_resize_q85_h2_box_3.webp",
+                      "label": "Start rollback at 10% error rise."
+                    },
+                    {
+                      "id": "opt-context-security-incident",
+                      "image": "https://media.licdn.com/dms/image/D4E12AQHcG6b3rrF51A/article-cover_image-shrink_720_1280/0/1686175292992?e=2147483647&v=beta&t=6IYaH1kxQPaGAHMb4Q1PulpgyiJcSVscTEXqZ4b_XnE",
+                      "label": "Security team decides rollback timing."
+                    },
+                    {
+                      "id": "opt-fabricated-3-errors",
+                      "image": "https://stackify.com/wp-content/uploads/2018/03/monitoring-error-rates-1.png",
+                      "label": "Start rollback after three errors total."
+                    },
+                    {
+                      "id": "opt-fabricated-latency-only",
+                      "image": "https://signoz.io/img/guides/2024/07/docker-logs-location-Untitled.webp",
+                      "label": "Rollback only if latency rises."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-correct-rollback-2pct"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-monitoring-time",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-correct-15min",
+                      "image": "https://www.dash0.com/_next/image?url=https://cdn.sanity.io/images/rdn92ihu/production/f092b4922fb601bb987a5e11e8df36db8146fdb6-1441x579.png?w=1441&h=579&fit=max&auto=format&w=3840&q=100",
+                      "label": "Monitor for 15 minutes after deploy."
+                    },
+                    {
+                      "id": "opt-opposite-5min",
+                      "image": "https://octopus.com/devops/i/x/metrics.png",
+                      "label": "Monitor for 5 minutes after deploy."
+                    },
+                    {
+                      "id": "opt-context-sales-review",
+                      "image": "https://opensource.com/sites/default/files/styles/222x125/public/lead-images/team_dev_email_chat_video_work_wfm_desk_520.png?itok=H-wvpztI",
+                      "label": "Sales reviews metrics after deploy."
+                    },
+                    {
+                      "id": "opt-fabricated-next-day",
+                      "image": "https://www.nops.io/wp-content/uploads/2023/03/AppDynamics-Cloud-Observability-and-Application-Performance-Management.png",
+                      "label": "Monitor the next day only."
+                    },
+                    {
+                      "id": "opt-fabricated-while-flag-on",
+                      "image": "https://trackjs.com/assets/images/blog/2023/frontend-error-monitoring-tools/sentry.png",
+                      "label": "Monitor only while the flag is on."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-correct-15min"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-comm-channels",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-correct-ticket-channel",
+                      "image": "https://conclude.io/images/blog/how-to-connect-slack-microsoft-teams-4.webp",
+                      "label": "Post to the ticket and the team channel."
+                    },
+                    {
+                      "id": "opt-opposite-email-only",
+                      "image": "https://www.techtarget.com/rms/onlineimages/folder-files14_searchsitetablet_520X173.jpg",
+                      "label": "Post by email only."
+                    },
+                    {
+                      "id": "opt-context-hr-portal",
+                      "image": "https://www.helpwire.app/blog/wp-content/uploads/2024/12/zendesk_interface.png",
+                      "label": "Update the HR portal."
+                    },
+                    {
+                      "id": "opt-fabricated-wiki",
+                      "image": "https://support.bolddesk.com/kb/attachment/article/224/inline?token=eyJhbGciOiJodHRwOi8vd3d3LnczLm9yZy8yMDAxLzA0L3htbGRzaWctbW9yZSNobWFjLXNoYTI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjM3MjIxIiwib3JnaWQiOiIzIiwiaXNzIjoic3VwcG9ydC5ib2xkZGVzay5jb20ifQ.vyrrCp13zJUu_6Jn3tj9Lgp2S3jyvjM_GqpTZo1BGhY",
+                      "label": "Post only to the team wiki."
+                    },
+                    {
+                      "id": "opt-fabricated-manager-dm",
+                      "image": "https://slack.green/blog/slack-out-of-office-message/8-app-directory.png",
+                      "label": "Direct message Jordan Wu only."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-correct-ticket-channel"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can peek at the description anytime. Look for exact words like 15 minutes, 14:00, and 2%."
+            },
+            "description": "You check key steps for a safe deploy. Read carefully. Pick the one correct answer in each stage."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort the Safe Release Steps",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-pre",
+                  "name": "Pre-Deploy",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EE",
+                  "borderColor": "#0B6E4F",
+                  "description": "Steps you complete before you deploy to production."
+                },
+                {
+                  "id": "bin-post",
+                  "name": "Post-Deploy",
+                  "color": "#1D4ED8",
+                  "bgColor": "#E8F0FE",
+                  "borderColor": "#1D4ED8",
+                  "description": "Steps you complete after you deploy to production."
+                },
+                {
+                  "id": "bin-best",
+                  "name": "Best fit",
+                  "color": "#6B7280",
+                  "bgColor": "#F3F4F6",
+                  "borderColor": "#6B7280",
+                  "description": "If unsure, pick the best match based on the guide."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-staging-tests-pass",
+                  "name": "Staging tests pass before production",
+                  "binId": "bin-pre",
+                  "image": "https://thumbs.dreamstime.com/b/server-farm-data-center-rack-72331154.jpg"
+                },
+                {
+                  "id": "item-confirm-deploy-window-1400",
+                  "name": "Confirm the 14:00 deploy window with SRE Maya Patel",
+                  "binId": "bin-pre",
+                  "image": "https://digitaldisplay.com/wp-content/uploads/2019/01/multi-7-483x300.jpg"
+                },
+                {
+                  "id": "item-prepare-rollback-command",
+                  "name": "Prepare a rollback command in Git",
+                  "binId": "bin-pre",
+                  "image": "https://www.devopstraininginstitute.com/blog/uploads/images/202512/image_870x_69493b23bfe91.jpg"
+                },
+                {
+                  "id": "item-monitor-logs-and-metrics-15",
+                  "name": "Monitor logs and metrics for 15 minutes",
+                  "binId": "bin-post",
+                  "image": "https://stackify.com/wp-content/uploads/2018/03/monitoring-error-rates-1.png"
+                },
+                {
+                  "id": "item-start-rollback-at-2",
+                  "name": "Start rollback if the error rate rises by 2% or more",
+                  "binId": "bin-post",
+                  "image": "https://stackify.com/wp-content/uploads/2018/03/monitoring-error-rates-1.png"
+                },
+                {
+                  "id": "item-post-two-updates",
+                  "name": "Post two updates to the ticket and the team channel",
+                  "binId": "bin-post",
+                  "image": "https://storage.googleapis.com/cdn-website-bolddesk/2025/05/91b9077f-agent-ticket-queue-management.webp"
+                },
+                {
+                  "id": "item-feature-flag-off-stops-impact",
+                  "name": "Feature flag off stops impact",
+                  "binId": "bin-post",
+                  "image": "https://cdn.prod.website-files.com/64425c978745b453797839bb/66b103087d848df5f8aca519_illustration.svg"
+                },
+                {
+                  "id": "task-3-item-8",
+                  "name": "Staging first",
+                  "binId": "bin-post",
+                  "image": "deployment pipeline stages"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "You have sorted all items."
+              },
+              "helpTip": "You use the side panel. Match each item to the right bin."
+            },
+            "description": "You sort key steps for a safe release. You use the facts you just read. You build confidence and speed."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Systems Dev: Safe Deploy and Rollback — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Makes a clear attempt on each turn."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy",
+                  "weight": 1,
+                  "description": "States facts that match the description exactly."
+                },
+                {
+                  "id": "r3",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Uses short, plain sentences that fit the plan."
+                },
+                {
+                  "id": "r4",
+                  "key": "grounding",
+                  "weight": 1,
+                  "description": "Does not add new tools, people, or times."
+                }
+              ],
+              "persona": {
+                "name": "SRE Maya Patel",
+                "role": "Site Reliability Engineer at Skyline Data Services",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Keep sentences short. Use support-first wording: purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey. I am ready for your short plan. Let’s cover checks, time, flag, and rollback.",
+                "setting": "Release day. You and SRE Maya Patel chat in the team channel before the 14:00 deploy window.",
+                "summary": "You are a junior systems developer. You work at Skyline Data Services. You brief SRE Maya Patel on a safe deploy and rollback plan. You use staging, a deploy window, monitoring, a feature flag, and clear updates."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj1",
+                  "label": "State one pre-deploy check you completed.",
+                  "description": "You say one pre-deploy check, like staging tests pass or rollback command ready.",
+                  "completionSignal": "Learner names a valid pre-deploy check from the description."
+                },
+                {
+                  "id": "obj2",
+                  "label": "State when you will start rollback.",
+                  "description": "You state the error trigger to start rollback: 2% error rise.",
+                  "completionSignal": "Learner says “start rollback at 2% error rise” or close match."
+                },
+                {
+                  "id": "obj3",
+                  "label": "State how you will use the feature flag.",
+                  "description": "You explain that the feature flag controls impact and can be turned off.",
+                  "completionSignal": "Learner says the feature flag off stops impact or describes turning it on carefully."
+                },
+                {
+                  "id": "obj4",
+                  "label": "Best next step for safe deploy and rollback.",
+                  "description": "You choose the single next step that moves work forward now.",
+                  "completionSignal": "Learner states a clear next step from the flow."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "You brief SRE Maya Patel on your deploy and rollback plan using staging, a deploy window, monitoring, and a feature flag. You recall key steps and times from the description."
+          }
+        ],
+        "description": "Learn staging, deploy windows, and rollback steps for safe releases."
+      }
+    ],
+    "session": {
+      "goal": "Help you deliver safe, small, well-tested systems changes.",
+      "name": "Systems Dev: Safe Changes",
+      "role": "Software Developers, Systems Software",
+      "cluster": "Information Technology",
+      "description": "Practise planning a change, using Git and CI, and speaking about a deploy plan."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T17:57:57.177Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "You plan a ticket from goal to ready-to-code.",
+          "name": "Plan a Safe Code Change",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Systems Dev: Safe Changes — Plan a Safe Code Change",
+              "markdown": "## Welcome to BlueStar Logistics Warehouse — Systems Dev: Safe Changes\n\n{% role_snapshot title=\"Your Role\" role=\"Software Developers, Systems Software\" purpose=\"Ship small, safe code changes that meet goals\" %}\nYou work on core services at BlueStar Logistics Warehouse.\n\nYou plan, code, test, and ship small changes.\n\nYou report to Team Lead Jordan Wu.\n{% /role_snapshot %}\n\nYou learn a clear path to safe changes.\n\nThis helps you reduce mistakes and stress.\n\nYou keep systems stable while you move fast.\n\n---\n\n## Who you work with and tools you use\n\nYou work with Senior Engineer Priya Nair.\n\nYou also work with Team Lead Jordan Wu.\n\nYou share updates in ticket comments.\n\nYou use **Git** means version control that tracks code changes.\n\nYou use **CI** means continuous integration that runs tests on each commit.\n\nYou use **Scope** means what is in and out of the work.\n\n{% term_cards title=\"Key Planning Terms\" %}\n- **Acceptance criteria** — Pass or fail checks for success.\n- **Risk** — What might go wrong.\n- **Design note** — A short plan for your change.\n- **Rollback** — A safe way to undo a change.\n- **Definition of done** — The checklist before merge.\n- **Priority** — How important the work is compared to other work.\n{% /term_cards %}\n\n---\n\n## A typical planning flow\n\n{% day_flow title=\"Plan a Safe Code Change — Timeline\" %}\n1. 09:00 — Read the ticket and restate the goal in one sentence.\n2. 09:15 — Confirm scope and risks with a comment to Priya Nair.\n3. 09:30 — Write a design note with acceptance criteria and limits.\n4. 10:00 — Plan unit and integration tests in the ticket.\n5. 10:15 — Create a small Git branch name in 2-4 words.\n6. 10:30 — Define done: tests, docs, and one review.\n7. 11:00 — Plan rollback and how you communicate the deploy.\n{% /day_flow %}\n\nYou keep changes small.\n\nYou aim for 1 goal per branch.\n\nYou target 1-3 hours to finish planning.\n\n{% stat label=\"Max acceptance criteria\" value=\"5 checks\" /%}\n\n{% stat label=\"Branch name length\" value=\"2-4 words\" /%}\n\n---\n\n## Explain → Example → Ask: Add a timeout to the HTTP client\n\nWhy: A timeout stops slow calls from hanging.\n\nThis protects system health.\n\nIt reduces error cascades.\n\nWhat: You add a 3000 ms timeout to the service HTTP client.\n\nYou limit the change to one module.\n\nYou do not change retry logic today.\n\nHow: Follow the steps.\n\nKeep each step clear and testable.\n\nShare decisions in the ticket.\n\n{% scenario_walkthrough title=\"Safe Change Plan\" scenario=\"Ticket: Add a timeout to the HTTP client used by a service\" %}\n1. State the goal — \"Client times out after 3000 ms on external calls.\"\n2. List acceptance criteria — 3 to 5 pass/fail checks in the ticket.\n3. Identify risks and limits — note config impact and log visibility.\n4. Write a short design note — who, what, why, and how in 4-6 lines.\n5. Plan tests — 2 unit tests and 1 integration test with a fake server.\n{% /scenario_walkthrough %}\n\nExample acceptance criteria:\n\n- Calls longer than 3000 ms return a timeout error code.\n- Calls shorter than 3000 ms succeed with no timeout.\n- A log line records timeouts with service name and duration.\n\nSmall branch name example:\n\n- feature/http-timeout-3000ms\n\n{% do_dont title=\"Planning Quality\" %}\n**Do:**\n- Keep scope to one module.\n- Write 3-5 acceptance criteria.\n- Create a 2-4 word branch name.\n\n**Don't:**\n- Mix unrelated fixes.\n- Skip tests in CI.\n- Merge without a rollback plan.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Safety first\" %}\nYou test in CI before merge.\n\nYou plan rollback before deploy.\n\nYou confirm scope with your mentor if unclear.\n{% /callout %}\n\nDefinition of done checklist:\n\n- All tests pass in CI.\n- Docs updated with the new 3000 ms timeout.\n- Code review by Priya Nair is complete.\n\nRollback steps:\n\n1. Revert the feature branch merge using Git within 10 minutes.\n2. Deploy the last known good build from yesterday at 17:00.\n3. Post a comment with results and next steps.\n\nCommunication plan:\n\n- Add the plan and risks in the ticket by 10:30.\n- Tag Jordan Wu and Priya Nair for review.\n- Share deploy window: today 16:00-16:30.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What timeout value do you plan for the HTTP client?\" %}\nAnswer in milliseconds.\n{% /checkpoint %}",
+              "description": "Day 1 Orientation Handbook page for Software Developers, Systems Software at BlueStar Logistics Warehouse. Learn why safe, small changes matter; what tools and terms mean; and how to plan a change with acceptance criteri"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Quick Pop Quiz — Systems Dev: Safe Changes",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://images.prismic.io/hatica/5c3ec735-4355-4fb7-8a89-b6e092f5823c_git+mr-3.png?auto=compress,format&rect=0,0,722,412&w=1200&h=685",
+                        "label": "You work at BlueStar Logistics Warehouse."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://assets.linearb.io/image/upload/v1720000000/Frame_1_f54b2a6e50.jpg",
+                        "label": "You work at RedStar Delivery Center."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://storiesonboard.com/blog/wp-content/uploads/2023/05/acceptance-criteria-examples.png",
+                        "label": "You work on the sales floor."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://kollabe.com/_next/image?url=https://d4shkfji2h44x.cloudfront.net/public/blog-how-to-write-acceptance-criteria-1771470843631-144d07.jpg&w=1920&q=75",
+                        "label": "You work at a hospital ER."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://chisellabs.com/glossary/wp-content/uploads/2022/07/benefits-of-Acceptance-Criteria.png",
+                        "label": "Definition of done: tests, docs, one review."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://images.prismic.io/hatica/5c3ec735-4355-4fb7-8a89-b6e092f5823c_git+mr-3.png?auto=compress,format&rect=0,0,722,412&w=1200&h=685",
+                        "label": "Definition of done: merge without tests."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://www.altamira.ai/wp-content/uploads/2021/07/hand-drawn-business-planning_23-2149160764-768x480.jpg",
+                        "label": "Definition of done: marketing signs printed."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://www.groovypost.com/wp-content/uploads/2021/04/clock-calendar-schedule-featured.jpg",
+                        "label": "Definition of done: two deploy windows set."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://danlebrero.com/images/blog/http-client-timeout-configuration/http-client-timeouts.jpg",
+                        "label": "HTTP client timeout is 3000 ms."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://danlebrero.com/images/blog/http-client-timeout-configuration/asynchronous-http-client.jpg",
+                        "label": "HTTP client timeout is 30,000 ms."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://danlebrero.com/images/blog/http-client-timeout-configuration/connection-pool-full.jpg",
+                        "label": "Database timeout is 3000 ms."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://danlebrero.com/images/blog/http-client-timeout-configuration/connection-pool-connection-available.jpg",
+                        "label": "Retry logic changes today."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Read each item. Pick the one true fact from the page."
+              },
+              "description": "You check your reading. You recall one clear fact per question. You use the side panel if you need it."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Ticket Items: Timeout Change",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-in-scope",
+                    "name": "In Scope",
+                    "color": "#14532d",
+                    "bgColor": "#ecfdf5",
+                    "borderColor": "#34d399",
+                    "description": "Items that belong in the timeout change ticket today."
+                  },
+                  {
+                    "id": "bin-out-scope",
+                    "name": "Out of Scope",
+                    "color": "#7f1d1d",
+                    "bgColor": "#fef2f2",
+                    "borderColor": "#fca5a5",
+                    "description": "Items that do not belong in this ticket today."
+                  },
+                  {
+                    "id": "bin-best-fit",
+                    "name": "Best fit",
+                    "color": "#1e3a8a",
+                    "bgColor": "#eef2ff",
+                    "borderColor": "#93c5fd",
+                    "description": "Items that are the strongest match for this timeout change."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-timeout-3000",
+                    "name": "3000 ms timeout",
+                    "binId": "bin-best-fit",
+                    "image": "https://danlebrero.com/images/blog/http-client-timeout-configuration/http-client-timeouts.jpg"
+                  },
+                  {
+                    "id": "item-acceptance-criteria",
+                    "name": "Acceptance criteria",
+                    "binId": "bin-in-scope",
+                    "image": "https://www.productplan.com/uploads/Acceptance-Criteria-300x166.png"
+                  },
+                  {
+                    "id": "item-risk",
+                    "name": "Risk",
+                    "binId": "bin-in-scope",
+                    "image": "https://media.datacamp.com/cms/google/ad_4nxcrh4a8ubpqk-9azwfko2lmurcdcsipmq8hnpbbj86xnjaa9r_grp6yexno01adep67vinygjhtf2rzj8b5d7a_rpswwirmsb9cxefems-2osjcn9ygydfeu_wj4fz2ejhykmh1rl9vf6njb5j_vamadjmu.png"
+                  },
+                  {
+                    "id": "item-retry-logic",
+                    "name": "Retry logic",
+                    "binId": "bin-out-scope",
+                    "image": "https://danlebrero.com/images/blog/http-client-timeout-configuration/asynchronous-http-client.jpg"
+                  },
+                  {
+                    "id": "item-definition-of-done",
+                    "name": "Definition of done",
+                    "binId": "bin-in-scope",
+                    "image": "https://cdn.prod.website-files.com/660b7241cfe490c443ab3624/67ff0a27ff58088a11eff18e_AcceptanceCriteria2.png"
+                  },
+                  {
+                    "id": "item-ci",
+                    "name": "CI",
+                    "binId": "bin-in-scope",
+                    "image": "https://semaphore.io/wp-content/uploads/2020/02/preview-lightbox-Group-4439.jpg"
+                  },
+                  {
+                    "id": "item-rollback",
+                    "name": "Rollback",
+                    "binId": "bin-in-scope",
+                    "image": "https://media.datacamp.com/cms/google/ad_4nxcrh4a8ubpqk-9azwfko2lmurcdcsipmq8hnpbbj86xnjaa9r_grp6yexno01adep67vinygjhtf2rzj8b5d7a_rpswwirmsb9cxefems-2osjcn9ygydfeu_wj4fz2ejhykmh1rl9vf6njb5j_vamadjmu.png"
+                  },
+                  {
+                    "id": "task-1-item-8",
+                    "name": "Acceptance criteria list",
+                    "binId": "bin-out-scope",
+                    "image": "jira ticket planning screen"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my answers",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items yet. Drag items into bins."
+                },
+                "helpTip": "You sort by scope and best fit. Read each bin description first. You aim for safe, small changes."
+              },
+              "description": "You sort ticket items. This builds your planning muscle. You use exact terms from the page."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice Chat: Plan a Safe Code Change",
+              "content": {
+                "limits": {
+                  "maxTurns": 10,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Makes a clear attempt on each turn."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_fact",
+                    "weight": 1,
+                    "description": "States the correct fact from the description."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "clarity_short",
+                    "weight": 1,
+                    "description": "Keeps answers short and on topic."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "support",
+                    "weight": 1,
+                    "description": "Uses hints to reach the right fact."
+                  }
+                ],
+                "persona": {
+                  "name": "Senior Engineer Priya Nair",
+                  "role": "Senior Engineer",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea at a time. Encourage and confirm.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, I saw your plan for the HTTP timeout change. Let’s walk through a few checks together.",
+                  "setting": "A short chat with Senior Engineer Priya Nair about your deploy plan today from 16:00-16:30.",
+                  "summary": "You are a junior systems developer at BlueStar Logistics Warehouse. You planned a small change: set the HTTP client timeout to 3000 ms. You wrote a design note, picked acceptance criteria, listed risks, and planned rollback. You will answer short prompts. Each prompt maps to one fact in your plan."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State one acceptance criterion",
+                    "description": "Say one acceptance criterion from the list in the description.",
+                    "completionSignal": "Learner states a correct pass/fail check from the example list."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State the rollback step",
+                    "description": "Say the rollback step you planned to undo the change safely.",
+                    "completionSignal": "Learner states a correct rollback step from the list."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Name one risk",
+                    "description": "Say one risk that you listed for the change.",
+                    "completionSignal": "Learner names a correct risk noted in the description."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step",
+                    "description": "Say the best next step to plan a safe code change now.",
+                    "completionSignal": "Learner states a correct next step from the timeline or checklist."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "You practise speaking with Senior Engineer Priya Nair about your timeout change plan. You recall key facts from the description to complete simple goals."
+            }
+          ],
+          "description": "Learn how to plan a small change with clear steps and acceptance criteria."
+        },
+        {
+          "goal": "You practice clean Git flow and CI habits.",
+          "name": "Git and CI Basics",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Systems Dev: Safe Changes — Git and CI Basics",
+              "markdown": "## Systems Dev: Safe Changes — Day 1 Orientation at NorthBridge Systems\n\nWelcome to NorthBridge Systems. You join the Software Platform team today.\n\nYou work as a **Software Developers, Systems Software** professional. You build and ship safe changes.\n\nYou use **CI** means Continuous Integration that runs tests on pushes.\n\n---\n\n{% role_snapshot title=\"Your Role\" role=\"Software Developers, Systems Software\" purpose=\"Use Git and CI to ship safe, small, well-tested changes\" %}\nYou report to Engineering Manager Priya Desai. You also partner with Senior DevOps Engineer Marcus Lee.\n\nYou focus on one goal per change. You keep **CI** green before merge.\n\nYour task today is Git and CI Basics. You practice clean flow and habits.\n{% /role_snapshot %}\n\n{% spotlight title=\"Why this matters\" eyebrow=\"Safety first\" %}\nSmall, tested changes reduce risk. You move faster with fewer rollbacks.\n\nGreen **CI** protects production. Reviewers trust your work when checks pass.\n{% /spotlight %}\n\n## Key Terms\n\nYou use these words all day. Learn them now.\n\n{% term_cards title=\"Git and CI Vocabulary\" %}\n- **Branch** — A copy of code for your change.\n- **Commit** — A saved set of file changes.\n- **Pull request** — A request to merge your branch.\n- **Linter** — A tool that checks code style.\n- **Priority** — The order of importance for tasks.\n- **Handoff** — The clear transfer of work or status to another person.\n{% /term_cards %}\n\n## What You Will Do Today\n\nYou plan and deliver a small change. You keep checks green.\n\nYou work in the NorthBridge app repo. The default branch is main.\n\n{% day_flow title=\"A Typical 2-Hour Change Block\" %}\n1. 09:00 — Create a small branch from main.\n2. 09:10 — Write a focused commit with a clear message.\n3. 09:20 — Run tests and linters locally.\n4. 09:30 — Push and open a draft pull request.\n5. 09:35 — Link the pull request to the ticket.\n6. 09:40 — Watch CI status and fix failures.\n7. 10:00 — Request targeted reviewers.\n8. 10:10 — Update the ticket with status.\n{% /day_flow %}\n\n---\n\n## Explain → Example → Ask: Small Timeout Change\n\nYou add a safe default. You make the change small and testable.\n\nExample goal: add a 2-second default timeout. Add tests for it.\n\n{% scenario_walkthrough title=\"Plan and Deliver the Change\" scenario=\"Add a 2-second default timeout with tests\" %}\n1. Create a **Branch**: feature/timeout-2s. Start from main.\n2. Make one **Commit**. Message: \"Set default timeout to 2s; add unit tests.\"\n3. Run tests and the **Linter** locally. Aim for under 60 seconds.\n4. Push and open a **Pull request** as draft. Link ticket ABC-104.\n5. Watch **CI**. Fix any red checks before review.\n{% /scenario_walkthrough %}\n\n{% callout type=\"info\" title=\"Numbers that guide decisions\" %}\n- Keep the branch to one goal.\n- Keep the commit message to one line under 72 characters.\n- Keep test runtime under 5 minutes in **CI**.\n- Require green **CI** before merge.\n{% /callout %}\n\n{% do_dont title=\"Pull Request Habits\" %}\n**Do:**\n- Open a draft pull request early for feedback.\n- Link the pull request to the ticket.\n- Request reviewers Marcus Lee and Priya Desai for systems changes.\n\n**Don't:**\n- Push untested code.\n- Combine unrelated fixes into one pull request.\n- Request review while **CI** is red.\n{% /do_dont %}\n\n## How Decisions Are Made\n\nYou focus on **Priority** first. You finish one goal before extras.\n\nYou keep messages clear for a clean **Handoff**. You update the ticket at 10:10.\n\nGreen **CI** is the merge gate. No green, no merge.\n\n---\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What must be true before you request review?\" %}\nAnswer using one fact from this page.\n{% /checkpoint %}\n\n{% stat label=\"Default timeout in example\" value=\"2 seconds\" trend=\"up\" /%}\n\n{% stat label=\"Local test target time\" value=\"< 60 seconds\" trend=\"up\" /%}\n\n{% stat label=\"CI runtime limit\" value=\"< 5 minutes\" trend=\"up\" /%}\n\n{% cta href=\"#practice\" label=\"Start the practice for Git and CI Basics\" /%}",
+              "description": "Day 1 Orientation Handbook page for Software Developers, Systems Software at NorthBridge Systems. Focus: small branches, focused commits, local tests, draft PRs, CI status, linking tickets, targeted review, and clear han"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Quick Pop Quiz — Git and CI Basics",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://semaphore.io/wp-content/uploads/2020/02/preview-lightbox-Group-4439.jpg",
+                        "label": "Green CI is required before merge."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://images.prismic.io/hatica/5c3ec735-4355-4fb7-8a89-b6e092f5823c_git+mr-3.png?auto=compress,format&rect=0,0,722,412&w=1200&h=685",
+                        "label": "Merge while CI is red to save time."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://d1eipm3vz40hy0.cloudfront.net/ProProfs-Help-Desk-optimized.jpg",
+                        "label": "Only the Support team checks CI status."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://www.future-processing.com/blog/wp-content/uploads/2021/12/what_is_green_and_sustainable_software1.jpg",
+                        "label": "Design signs off CI instead of tests."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://launchdarkly.com/static/9d673c597e2ef1d895b9553747652a20/eb3e4/5d7d5153-5a66-46d7-8ea3-7e9fda5f97f8_Git+Branching+Strategies+vs.+Trunk-Based+Development.png",
+                        "label": "Skip CI for tiny branches."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can peek at the description panel anytime. Read each option slowly."
+              },
+              "description": "You keep changes small and safe. You use Git and CI. Answer one recall question to lock it in."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Git and CI Habits",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-good",
+                    "name": "Good Practice",
+                    "color": "#0B8F4D",
+                    "bgColor": "#E8F5EE",
+                    "borderColor": "#0B8F4D",
+                    "description": "Actions or terms that follow the guidance and keep CI green."
+                  },
+                  {
+                    "id": "bin-fix",
+                    "name": "Needs Fix",
+                    "color": "#C9342C",
+                    "bgColor": "#FDEDEC",
+                    "borderColor": "#C9342C",
+                    "description": "Actions that break the guidance and need correction."
+                  },
+                  {
+                    "id": "bin-steps",
+                    "name": "PR Steps",
+                    "color": "#195E9B",
+                    "bgColor": "#E9F2FB",
+                    "borderColor": "#195E9B",
+                    "description": "Exact steps you follow for the pull request timeline."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-branch-one-goal",
+                    "name": "Create a small branch from main for one goal.",
+                    "binId": "bin-good",
+                    "image": "https://b.thumbs.redditmedia.com/liU40tCuRmSE4hOLlr4fd7NgTBCI3KCPpMmqxvVlkhY.jpg"
+                  },
+                  {
+                    "id": "item-commit-72",
+                    "name": "A commit message under 72 characters.",
+                    "binId": "bin-good",
+                    "image": "https://b.thumbs.redditmedia.com/liU40tCuRmSE4hOLlr4fd7NgTBCI3KCPpMmqxvVlkhY.jpg"
+                  },
+                  {
+                    "id": "item-draft-pr-0930",
+                    "name": "Draft pull request opened by 09:30.",
+                    "binId": "bin-steps",
+                    "image": "https://resources.jetbrains.com/help/img/idea/2025.3/gh_merge_pr_no_review.png"
+                  },
+                  {
+                    "id": "item-link-abc104",
+                    "name": "Link PR to ticket ABC-104.",
+                    "binId": "bin-steps",
+                    "image": "https://storage.googleapis.com/cdn-website-bolddesk/2025/05/91b9077f-agent-ticket-queue-management.webp"
+                  },
+                  {
+                    "id": "item-green-before-merge",
+                    "name": "Green CI required before merge.",
+                    "binId": "bin-good",
+                    "image": "https://www.xalt.de/wp-content/uploads/2021/06/xalt_no_blue_green_deployment.png"
+                  },
+                  {
+                    "id": "item-skip-tests",
+                    "name": "Push untested code.",
+                    "binId": "bin-fix",
+                    "image": "https://cdn.prod.website-files.com/65b7ac22fd61413f7db83b81/65e7b9031ef6e65923b5d50a_GB%20Illustration%20Product%20Management%20Enable%20Feature@2x.png"
+                  },
+                  {
+                    "id": "item-request-while-red",
+                    "name": "Request review while CI is red.",
+                    "binId": "bin-fix",
+                    "image": "https://cdn.sanity.io/images/kqgmf0g2/production/e056a250a5ce7016df10e3939ee9f8f064296a34-1849x1154.jpg?w=3840&q=75&fit=clip&auto=format"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Small branch name",
+                    "binId": "bin-fix",
+                    "image": "continuous integration pipeline"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items left. Nice work."
+                },
+                "helpTip": "Use the reference panel. Match each exact term to the best bin."
+              },
+              "description": "You sort items into clear bins. This builds safe, steady habits."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Systems Dev: Safe Changes — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 300
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "accuracy",
+                    "weight": 1,
+                    "description": "Says the branch name, ticket ID, and CI rule exactly."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Uses short, clear lines. Accepts gentle hints."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "completion",
+                    "weight": 1,
+                    "description": "Completes each recall prompt with the correct fact or action."
+                  }
+                ],
+                "persona": {
+                  "name": "Marcus Lee",
+                  "role": "Senior DevOps Engineer at NorthBridge Systems",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Morning. In standup, you share your small change plan. I will ask simple check-ins.",
+                  "setting": "Quick standup chat with Marcus. You explain your **Branch**, **Commit**, and **Pull request** plan, and your **CI** checks.",
+                  "summary": "You are a junior systems developer on the Software Platform team at NorthBridge Systems. You follow clean Git and **CI** habits. You make one small change, keep **CI** green, and share clear updates."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-branch",
+                    "label": "State the branch you created.",
+                    "description": "Say the example **Branch** name from the description: feature/timeout-2s.",
+                    "completionSignal": "Learner says: feature/timeout-2s."
+                  },
+                  {
+                    "id": "obj-ci-check",
+                    "label": "State one CI check you will watch.",
+                    "description": "Name one check to watch: tests or **Linter** in **CI**.",
+                    "completionSignal": "Learner mentions tests or Linter in CI."
+                  },
+                  {
+                    "id": "obj-link-pr",
+                    "label": "State how you link the pull request to the ticket.",
+                    "description": "Say you link the **Pull request** to ticket ABC-104.",
+                    "completionSignal": "Learner says: link PR to ABC-104."
+                  },
+                  {
+                    "id": "obj-next-step",
+                    "label": "Best next step for git and ci basics",
+                    "description": "Say you fix **CI** failures before requesting review. Green **CI** is required before merge.",
+                    "completionSignal": "Learner says: fix CI failures first or wait for green CI."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 3
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Role-play a short standup update about Git and CI basics. You recall facts from the description to complete each step."
+            }
+          ],
+          "description": "Learn branch, commit, and pull request steps that keep CI green."
+        },
+        {
+          "goal": "You communicate a simple deploy and rollback plan.",
+          "name": "Safe Deploy and Rollback",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Systems Dev: Safe Changes — Day 1 Orientation",
+              "markdown": "# Systems Dev: Safe Changes — Day 1 Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Software Developer, Systems Software\" purpose=\"Deploy small, safe changes and undo them fast\" %}\nYou work at Skyline Data Services.\nYou join a release that changes a timeout.\nYou report to Team Lead Jordan Wu.\nYou coordinate with SRE Maya Patel.\n{% /role_snapshot %}\n\n{% stat label=\"Monitoring period (minutes)\" value=\"15\" trend=\"up\" /%}\n\n## Why this matters\n\nSafe deploys protect users and uptime.\nFast rollback limits risk and stress.\nYou focus on one clear goal: deliver a safe, small, well-tested change.\n\n## Key terms for this task\n\n{% term_cards title=\"Staging, Deploy, and Observability Terms\" %}\n- **Staging** — a test environment like production. You test here before production.\n- **Deploy window** — the planned time to release. You choose it with SRE.\n- **Metrics** — numbers that show system health. Examples are error rate and latency.\n- **Feature flag** — a switch to turn a feature on or off. It reduces risk.\n- **Priority** — the order of importance. Higher priority tasks happen first.\n- **Handoff** — the moment you pass work to a teammate. You share exact next steps.\n- **Next step** — the single action that moves work forward. It must be clear.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Know your numbers\" %}\nYou monitor for 15 minutes after deploy.\nYou post two updates.\nYour updates go to the ticket and the team channel.\n{% /callout %}\n\n## A typical shift moment\n\nYou start at 09:00.\nYou push code by 10:30.\nYou plan to deploy at 14:00 during a low-traffic deploy window.\n\n{% day_flow title=\"Safe Deploy and Rollback Flow\" %}\n1. 09:00 — Review the ticket and tests.\n2. 11:00 — Run all staging tests.\n3. 13:30 — Confirm the 14:00 deploy window with SRE Maya Patel.\n4. 14:00 — Deploy to production behind a feature flag.\n5. 14:00–14:15 — Monitor logs and metrics.\n6. 14:16 — Post the second update and next step.\n{% /day_flow %}\n\n---\n\n## Explain → Example → Ask: Safe Deploy and Rollback\n\nYou pass **Staging** tests before any production deploy.\nThis reduces surprises.\nYou choose a **Deploy window** with SRE.\nThis avoids peak traffic.\nYou prepare a rollback plan.\nYou can undo fast.\n\nExample: you release the timeout change behind a **Feature flag**.\nYou set the flag to 10% at first.\nYou watch **Metrics** for errors.\nYou keep the flag off by default.\nYou turn it on when ready.\n\nAsk: What comes next after tests pass?\nYou confirm the deploy window.\nAsk: What stops impact fast?\nYou turn the feature flag off.\n\n{% scenario_walkthrough title=\"Deploy the timeout change behind a feature flag\" scenario=\"You increase the service timeout and need a safe release.\" %}\n1. Confirm staging tests pass at 11:00.\n2. Prepare a rollback command in Git by 13:00.\n3. Confirm a 14:00 deploy window with SRE Maya Patel.\n4. Deploy to staging, then production behind a feature flag.\n5. Monitor logs and metrics for 15 minutes. If errors rise, start rollback.\n{% /scenario_walkthrough %}\n\n## How decisions are made\n\nYou start rollback if the error rate rises by 2% or more.\nYou keep the change behind the **Feature flag** until errors stay at 0% for 15 minutes.\nYou post updates with exact times, steps, and the **Next step**.\n\n{% do_dont title=\"Communication updates\" %}\n**Do:**\n- Say the exact time, like \"Deployed at 14:00\".\n- State the next step, like \"Monitor until 14:15\".\n- Post in the ticket and the team channel.\n\n**Don't:**\n- Use vague words like \"soon\".\n- Skip the rollback plan.\n- Change the plan without telling Jordan Wu or Maya Patel.\n{% /do_dont %}\n\n## What to write after deploy\n\nYou write short release notes.\nYou include the change, impact, and rollback.\nYou add two links: the commit hash and the flag name.\nYou update the ticket and close it when checks pass.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Where do you post your two updates after deploy?\" %}\nThink about the communication rule above.\n{% /checkpoint %}",
+              "description": "Day 1 handbook for Software Developers, Systems Software: Safe Deploy and Rollback with staging, deploy windows, feature flags, monitoring, communication, and rollback steps."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Safe Deploy and Rollback",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-rollback-trigger",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-correct-rollback-2pct",
+                        "image": "https://www.dash0.com/_next/image?url=https://cdn.sanity.io/images/rdn92ihu/production/f092b4922fb601bb987a5e11e8df36db8146fdb6-1441x579.png?w=1441&h=579&fit=max&auto=format&w=3840&q=100",
+                        "label": "Start rollback at 2% error rise."
+                      },
+                      {
+                        "id": "opt-opposite-rollback-10pct",
+                        "image": "https://www.aiprm.com/ai-in-workplace-statistics/1_hu3bc82b4142becffa22121ffbdafb7bc9_84891_1024x0_resize_q85_h2_box_3.webp",
+                        "label": "Start rollback at 10% error rise."
+                      },
+                      {
+                        "id": "opt-context-security-incident",
+                        "image": "https://media.licdn.com/dms/image/D4E12AQHcG6b3rrF51A/article-cover_image-shrink_720_1280/0/1686175292992?e=2147483647&v=beta&t=6IYaH1kxQPaGAHMb4Q1PulpgyiJcSVscTEXqZ4b_XnE",
+                        "label": "Security team decides rollback timing."
+                      },
+                      {
+                        "id": "opt-fabricated-3-errors",
+                        "image": "https://stackify.com/wp-content/uploads/2018/03/monitoring-error-rates-1.png",
+                        "label": "Start rollback after three errors total."
+                      },
+                      {
+                        "id": "opt-fabricated-latency-only",
+                        "image": "https://signoz.io/img/guides/2024/07/docker-logs-location-Untitled.webp",
+                        "label": "Rollback only if latency rises."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-correct-rollback-2pct"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-monitoring-time",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-correct-15min",
+                        "image": "https://www.dash0.com/_next/image?url=https://cdn.sanity.io/images/rdn92ihu/production/f092b4922fb601bb987a5e11e8df36db8146fdb6-1441x579.png?w=1441&h=579&fit=max&auto=format&w=3840&q=100",
+                        "label": "Monitor for 15 minutes after deploy."
+                      },
+                      {
+                        "id": "opt-opposite-5min",
+                        "image": "https://octopus.com/devops/i/x/metrics.png",
+                        "label": "Monitor for 5 minutes after deploy."
+                      },
+                      {
+                        "id": "opt-context-sales-review",
+                        "image": "https://opensource.com/sites/default/files/styles/222x125/public/lead-images/team_dev_email_chat_video_work_wfm_desk_520.png?itok=H-wvpztI",
+                        "label": "Sales reviews metrics after deploy."
+                      },
+                      {
+                        "id": "opt-fabricated-next-day",
+                        "image": "https://www.nops.io/wp-content/uploads/2023/03/AppDynamics-Cloud-Observability-and-Application-Performance-Management.png",
+                        "label": "Monitor the next day only."
+                      },
+                      {
+                        "id": "opt-fabricated-while-flag-on",
+                        "image": "https://trackjs.com/assets/images/blog/2023/frontend-error-monitoring-tools/sentry.png",
+                        "label": "Monitor only while the flag is on."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-correct-15min"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-comm-channels",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-correct-ticket-channel",
+                        "image": "https://conclude.io/images/blog/how-to-connect-slack-microsoft-teams-4.webp",
+                        "label": "Post to the ticket and the team channel."
+                      },
+                      {
+                        "id": "opt-opposite-email-only",
+                        "image": "https://www.techtarget.com/rms/onlineimages/folder-files14_searchsitetablet_520X173.jpg",
+                        "label": "Post by email only."
+                      },
+                      {
+                        "id": "opt-context-hr-portal",
+                        "image": "https://www.helpwire.app/blog/wp-content/uploads/2024/12/zendesk_interface.png",
+                        "label": "Update the HR portal."
+                      },
+                      {
+                        "id": "opt-fabricated-wiki",
+                        "image": "https://support.bolddesk.com/kb/attachment/article/224/inline?token=eyJhbGciOiJodHRwOi8vd3d3LnczLm9yZy8yMDAxLzA0L3htbGRzaWctbW9yZSNobWFjLXNoYTI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjM3MjIxIiwib3JnaWQiOiIzIiwiaXNzIjoic3VwcG9ydC5ib2xkZGVzay5jb20ifQ.vyrrCp13zJUu_6Jn3tj9Lgp2S3jyvjM_GqpTZo1BGhY",
+                        "label": "Post only to the team wiki."
+                      },
+                      {
+                        "id": "opt-fabricated-manager-dm",
+                        "image": "https://slack.green/blog/slack-out-of-office-message/8-app-directory.png",
+                        "label": "Direct message Jordan Wu only."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-correct-ticket-channel"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can peek at the description anytime. Look for exact words like 15 minutes, 14:00, and 2%."
+              },
+              "description": "You check key steps for a safe deploy. Read carefully. Pick the one correct answer in each stage."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort the Safe Release Steps",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-pre",
+                    "name": "Pre-Deploy",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EE",
+                    "borderColor": "#0B6E4F",
+                    "description": "Steps you complete before you deploy to production."
+                  },
+                  {
+                    "id": "bin-post",
+                    "name": "Post-Deploy",
+                    "color": "#1D4ED8",
+                    "bgColor": "#E8F0FE",
+                    "borderColor": "#1D4ED8",
+                    "description": "Steps you complete after you deploy to production."
+                  },
+                  {
+                    "id": "bin-best",
+                    "name": "Best fit",
+                    "color": "#6B7280",
+                    "bgColor": "#F3F4F6",
+                    "borderColor": "#6B7280",
+                    "description": "If unsure, pick the best match based on the guide."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-staging-tests-pass",
+                    "name": "Staging tests pass before production",
+                    "binId": "bin-pre",
+                    "image": "https://thumbs.dreamstime.com/b/server-farm-data-center-rack-72331154.jpg"
+                  },
+                  {
+                    "id": "item-confirm-deploy-window-1400",
+                    "name": "Confirm the 14:00 deploy window with SRE Maya Patel",
+                    "binId": "bin-pre",
+                    "image": "https://digitaldisplay.com/wp-content/uploads/2019/01/multi-7-483x300.jpg"
+                  },
+                  {
+                    "id": "item-prepare-rollback-command",
+                    "name": "Prepare a rollback command in Git",
+                    "binId": "bin-pre",
+                    "image": "https://www.devopstraininginstitute.com/blog/uploads/images/202512/image_870x_69493b23bfe91.jpg"
+                  },
+                  {
+                    "id": "item-monitor-logs-and-metrics-15",
+                    "name": "Monitor logs and metrics for 15 minutes",
+                    "binId": "bin-post",
+                    "image": "https://stackify.com/wp-content/uploads/2018/03/monitoring-error-rates-1.png"
+                  },
+                  {
+                    "id": "item-start-rollback-at-2",
+                    "name": "Start rollback if the error rate rises by 2% or more",
+                    "binId": "bin-post",
+                    "image": "https://stackify.com/wp-content/uploads/2018/03/monitoring-error-rates-1.png"
+                  },
+                  {
+                    "id": "item-post-two-updates",
+                    "name": "Post two updates to the ticket and the team channel",
+                    "binId": "bin-post",
+                    "image": "https://storage.googleapis.com/cdn-website-bolddesk/2025/05/91b9077f-agent-ticket-queue-management.webp"
+                  },
+                  {
+                    "id": "item-feature-flag-off-stops-impact",
+                    "name": "Feature flag off stops impact",
+                    "binId": "bin-post",
+                    "image": "https://cdn.prod.website-files.com/64425c978745b453797839bb/66b103087d848df5f8aca519_illustration.svg"
+                  },
+                  {
+                    "id": "task-3-item-8",
+                    "name": "Staging first",
+                    "binId": "bin-post",
+                    "image": "deployment pipeline stages"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "You have sorted all items."
+                },
+                "helpTip": "You use the side panel. Match each item to the right bin."
+              },
+              "description": "You sort key steps for a safe release. You use the facts you just read. You build confidence and speed."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Systems Dev: Safe Deploy and Rollback — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Makes a clear attempt on each turn."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy",
+                    "weight": 1,
+                    "description": "States facts that match the description exactly."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Uses short, plain sentences that fit the plan."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "grounding",
+                    "weight": 1,
+                    "description": "Does not add new tools, people, or times."
+                  }
+                ],
+                "persona": {
+                  "name": "SRE Maya Patel",
+                  "role": "Site Reliability Engineer at Skyline Data Services",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Keep sentences short. Use support-first wording: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey. I am ready for your short plan. Let’s cover checks, time, flag, and rollback.",
+                  "setting": "Release day. You and SRE Maya Patel chat in the team channel before the 14:00 deploy window.",
+                  "summary": "You are a junior systems developer. You work at Skyline Data Services. You brief SRE Maya Patel on a safe deploy and rollback plan. You use staging, a deploy window, monitoring, a feature flag, and clear updates."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj1",
+                    "label": "State one pre-deploy check you completed.",
+                    "description": "You say one pre-deploy check, like staging tests pass or rollback command ready.",
+                    "completionSignal": "Learner names a valid pre-deploy check from the description."
+                  },
+                  {
+                    "id": "obj2",
+                    "label": "State when you will start rollback.",
+                    "description": "You state the error trigger to start rollback: 2% error rise.",
+                    "completionSignal": "Learner says “start rollback at 2% error rise” or close match."
+                  },
+                  {
+                    "id": "obj3",
+                    "label": "State how you will use the feature flag.",
+                    "description": "You explain that the feature flag controls impact and can be turned off.",
+                    "completionSignal": "Learner says the feature flag off stops impact or describes turning it on carefully."
+                  },
+                  {
+                    "id": "obj4",
+                    "label": "Best next step for safe deploy and rollback.",
+                    "description": "You choose the single next step that moves work forward now.",
+                    "completionSignal": "Learner states a clear next step from the flow."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "You brief SRE Maya Patel on your deploy and rollback plan using staging, a deploy window, monitoring, and a feature flag. You recall key steps and times from the description."
+            }
+          ],
+          "description": "Learn staging, deploy windows, and rollback steps for safe releases."
+        }
+      ],
+      "session": {
+        "goal": "Help you deliver safe, small, well-tested systems changes.",
+        "name": "Systems Dev: Safe Changes",
+        "role": "Software Developers, Systems Software",
+        "cluster": "Information Technology",
+        "description": "Practise planning a change, using Git and CI, and speaking about a deploy plan."
+      }
+    }
+  }
+}

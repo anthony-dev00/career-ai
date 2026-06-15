@@ -1,0 +1,413 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main, staging]
+    paths-ignore:
+      - "**.md"
+      - "docs/**"
+      - ".agents/**"
+      - "LICENSE"
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  pull-requests: read
+
+env:
+  TURBO_TOKEN: ${{ secrets.TURBO_TOKEN }}
+  TURBO_TEAM: ${{ secrets.TURBO_TEAM }}
+  NODE_OPTIONS: "--max-old-space-size=8192"
+  DATABASE_URL: "postgresql://test:test@localhost:5433/thorneai_test"
+
+jobs:
+  changes:
+    name: Detect changed paths
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      node: ${{ steps.filter.outputs.node }}
+      web: ${{ steps.filter.outputs.web }}
+      web_only: ${{ steps.web_only.outputs.result }}
+      auth: ${{ steps.filter.outputs.auth }}
+      backend: ${{ steps.filter.outputs.backend }}
+      service: ${{ steps.filter.outputs.service }}
+    steps:
+      - name: Cleanup workspace before checkout
+        run: |
+          workspace="${GITHUB_WORKSPACE:-$PWD}"
+          find "$workspace" -mindepth 1 -maxdepth 1 -exec chmod -R u+w {} + 2>/dev/null || true
+          find "$workspace" -mindepth 1 -maxdepth 1 -exec rm -rf {} +
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: dorny/paths-filter@v3
+        id: filter
+        with:
+          filters: |
+            node:
+              - "apps/web/**"
+              - "apps/auth/**"
+              - "apps/ai/**"
+              - "apps/print/**"
+              - "packages/**"
+              - "prisma/**"
+              - "package.json"
+              - "pnpm-lock.yaml"
+              - "pnpm-workspace.yaml"
+              - "turbo.json"
+              - "tsconfig.json"
+            web:
+              - "apps/web/**"
+            auth:
+              - "apps/auth/**"
+            backend:
+              - "apps/service/**"
+              - "apps/auth/**"
+              - "packages/db/**"
+              - "packages/logger/**"
+              - "packages/test-utils/**"
+              - "prisma/**"
+              - "pnpm-lock.yaml"
+              - "package.json"
+            service:
+              - "apps/service/**"
+
+      - name: Check if web-only change
+        id: web_only
+        run: |
+          if [[ "${{ steps.filter.outputs.web }}" == "true" \
+             && "${{ steps.filter.outputs.auth }}" != "true" \
+             && "${{ steps.filter.outputs.backend }}" != "true" \
+             && "${{ steps.filter.outputs.service }}" != "true" ]]; then
+            echo "result=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "result=false" >> "$GITHUB_OUTPUT"
+          fi
+
+  lint:
+    name: Lint
+    if: needs.changes.outputs.node == 'true'
+    needs: changes
+    runs-on: blacksmith-4vcpu-ubuntu-2204
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+
+      - name: Lint
+        run: |
+          if [[ "${{ needs.changes.outputs.web_only }}" == "true" ]]; then
+            pnpm exec turbo run lint --filter=web --summarize
+          else
+            pnpm lint --summarize
+          fi
+
+  check-types:
+    name: Type check
+    if: needs.changes.outputs.node == 'true'
+    needs: changes
+    runs-on: blacksmith-4vcpu-ubuntu-2204
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+
+      - name: Type check
+        run: |
+          if [[ "${{ needs.changes.outputs.web_only }}" == "true" ]]; then
+            pnpm exec turbo run check-types --filter=web --summarize
+          else
+            pnpm check-types --summarize
+          fi
+
+  build:
+    name: Build
+    if: needs.changes.outputs.node == 'true'
+    runs-on: blacksmith-4vcpu-ubuntu-2204
+    needs: changes
+    timeout-minutes: 15
+    env:
+      PRINT_APP_URL: ${{ secrets.PRINT_APP_URL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+
+      - name: Cache Next.js build artifacts (web only)
+        if: needs.changes.outputs.web_only == 'true'
+        uses: actions/cache@v4
+        with:
+          path: apps/web/.next/cache
+          key: nextjs-web-${{ runner.os }}-${{ hashFiles('pnpm-lock.yaml') }}-${{ hashFiles('apps/web/**/*.[jt]s', 'apps/web/**/*.[jt]sx') }}
+          restore-keys: |
+            nextjs-web-${{ runner.os }}-${{ hashFiles('pnpm-lock.yaml') }}-
+
+      - name: Cache Next.js build artifacts (full)
+        if: needs.changes.outputs.web_only != 'true'
+        uses: actions/cache@v4
+        with:
+          path: |
+            apps/web/.next/cache
+            apps/print/.next/cache
+          key: nextjs-${{ runner.os }}-${{ hashFiles('pnpm-lock.yaml') }}-${{ hashFiles('apps/web/**/*.[jt]s', 'apps/web/**/*.[jt]sx', 'apps/print/**/*.[jt]s', 'apps/print/**/*.[jt]sx') }}
+          restore-keys: |
+            nextjs-${{ runner.os }}-${{ hashFiles('pnpm-lock.yaml') }}-
+
+      - name: Build
+        run: |
+          if [[ "${{ needs.changes.outputs.web_only }}" == "true" ]]; then
+            pnpm exec turbo run build --filter=web --summarize
+          else
+            pnpm build --summarize
+          fi
+
+  unit-tests-web:
+    name: Unit tests (web)
+    if: always() && needs.changes.outputs.web == 'true' && needs.build.result == 'success'
+    runs-on: blacksmith-4vcpu-ubuntu-2204
+    timeout-minutes: 10
+    needs: [changes, build]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+
+      - name: Unit tests (web)
+        run: pnpm exec turbo run test:unit --filter=web --summarize
+
+  unit-tests-backend:
+    name: Unit tests (backend)
+    if: always() && needs.changes.outputs.node == 'true' && needs.changes.outputs.web_only != 'true' && needs.build.result == 'success'
+    runs-on: blacksmith-4vcpu-ubuntu-2204
+    timeout-minutes: 10
+    needs: [changes, build]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+
+      - name: Unit tests (backend)
+        run: pnpm exec turbo run test:unit --filter=!web --summarize
+
+  integration-tests:
+    name: Integration tests
+    if: needs.changes.outputs.backend == 'true'
+    runs-on: blacksmith-4vcpu-ubuntu-2204
+    timeout-minutes: 20
+    needs: [changes]
+    services:
+      postgres-test:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_DB: thorneai_test
+          POSTGRES_USER: test
+          POSTGRES_PASSWORD: test
+        ports:
+          - 5433:5432
+        options: >-
+          --health-cmd "pg_isready -U test -d thorneai_test"
+          --health-interval 2s
+          --health-timeout 5s
+          --health-retries 10
+      redis-test:
+        image: redis:7-alpine
+        ports:
+          - 6380:6379
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 2s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+
+      - name: Integration tests
+        run: pnpm test:integration
+
+  service-tests:
+    name: Python tests
+    if: needs.changes.outputs.service == 'true'
+    runs-on: blacksmith-4vcpu-ubuntu-2204
+    timeout-minutes: 10
+    needs: [changes]
+    env:
+      SERVICE_DATABASE_URL: "postgresql://test:test@localhost:5433/thorneai_test"
+      REDIS_URL: "redis://localhost:6380/0"
+      R2_ENDPOINT_URL: ${{ secrets.R2_ENDPOINT_URL }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      R2_BUCKET_NAME: "thorneai"
+    services:
+      postgres-test:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_DB: thorneai_test
+          POSTGRES_USER: test
+          POSTGRES_PASSWORD: test
+        ports:
+          - 5433:5432
+        options: >-
+          --health-cmd "pg_isready -U test -d thorneai_test"
+          --health-interval 2s
+          --health-timeout 5s
+          --health-retries 10
+      redis-test:
+        image: redis:7-alpine
+        ports:
+          - 6380:6379
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 2s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: apps/service/requirements.txt
+
+      - name: Install dependencies
+        run: cd apps/service && pip install -r requirements.txt
+
+      - name: Run tests
+        run: cd apps/service && python -m pytest test -v
+
+  e2e-tests:
+    name: E2E tests
+    if: >-
+      always()
+      && (needs.changes.outputs.web == 'true' || needs.changes.outputs.auth == 'true' || needs.changes.outputs.backend == 'true')
+      && needs.build.result == 'success'
+    runs-on: blacksmith-4vcpu-ubuntu-2204
+    timeout-minutes: 20
+    needs: [build, changes]
+    env:
+      TEST_DATABASE_URL: "postgresql://test:test@localhost:5433/thorneai_test"
+      R2_ENDPOINT_URL: ${{ secrets.R2_ENDPOINT_URL }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      R2_BUCKET_NAME: "thorneai"
+    services:
+      postgres-test:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_DB: thorneai_test
+          POSTGRES_USER: test
+          POSTGRES_PASSWORD: test
+        ports:
+          - 5433:5432
+        options: >-
+          --health-cmd "pg_isready -U test -d thorneai_test"
+          --health-interval 2s
+          --health-timeout 5s
+          --health-retries 10
+      redis-test:
+        image: redis:7-alpine
+        ports:
+          - 6380:6379
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 2s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+
+      - name: Derive R2 account ID
+        if: needs.changes.outputs.web == 'true'
+        run: |
+          endpoint_host="${R2_ENDPOINT_URL#http://}"
+          endpoint_host="${endpoint_host#https://}"
+          endpoint_host="${endpoint_host%%/*}"
+          suffix=".r2.cloudflarestorage.com"
+          if [[ "$endpoint_host" != *"$suffix" ]]; then
+            echo "Unexpected R2 endpoint host: $endpoint_host" >&2
+            exit 1
+          fi
+          account_id="${endpoint_host%"$suffix"}"
+          if [[ -z "$account_id" ]]; then
+            echo "Unable to derive R2 account id from: $R2_ENDPOINT_URL" >&2
+            exit 1
+          fi
+          echo "R2_ACCOUNT_ID=$account_id" >> "$GITHUB_ENV"
+
+      - name: Auth service E2E tests
+        if: needs.changes.outputs.auth == 'true' || needs.changes.outputs.web == 'true'
+        env:
+          INTERNAL_API_KEY: test-internal-key
+          COOKIE_SIGNING_SECRET: test-cookie-secret
+          NODE_ENV: test
+          AUTH_PORT: "4001"
+          AUTH_HOST: "0.0.0.0"
+          JWT_PRIVATE_KEY_PATH: "./keys/private.pem"
+          JWT_PUBLIC_KEY_PATH: "./keys/public.pem"
+          WEB_APP_URL: http://localhost:3000
+          AUTH_APP_URL: http://localhost:4001
+          GOOGLE_CLIENT_ID: test-client-id
+          GOOGLE_CLIENT_SECRET: test-client-secret
+          GOOGLE_REDIRECT_URI: http://localhost:4001/api/auth/sso/google/callback
+          MICROSOFT_CLIENT_ID: test-ms-client-id
+          MICROSOFT_CLIENT_SECRET: test-ms-client-secret
+          MICROSOFT_TENANT_ID: test-ms-tenant-id
+          MICROSOFT_REDIRECT_URI: http://localhost:4001/api/auth/sso/microsoft/callback
+        run: pnpm exec turbo run test:e2e --filter=@thorneai/auth
+
+      - name: Web E2E tests
+        if: needs.changes.outputs.web == 'true'
+        run: |
+          docker run --rm \
+            --network host \
+            --ipc host \
+            --user "$(id -u):$(id -g)" \
+            -v "$PWD:/work" \
+            -w /work \
+            -e DATABASE_URL \
+            -e TEST_DATABASE_URL \
+            -e NODE_OPTIONS \
+            -e R2_ENDPOINT_URL \
+            -e R2_ACCESS_KEY_ID \
+            -e R2_SECRET_ACCESS_KEY \
+            -e R2_BUCKET_NAME \
+            -e R2_ACCOUNT_ID \
+            -e HOME=/tmp \
+            -e TURBO_TOKEN \
+            -e TURBO_TEAM \
+            mcr.microsoft.com/playwright:v1.58.2-noble \
+            bash -lc 'npx pnpm@10.13.1 exec turbo run test:e2e --filter=web'
+
+      # Upload Playwright failure artifacts BEFORE the cleanup step blows
+      # them away. `if: failure()` keeps storage cheap (~30 days retention
+      # × only red builds) while still capturing traces, screenshots, and
+      # error-context.md for every flake. The Playwright config writes
+      # `trace: "on-first-retry"` and the playwright-report directory.
+      - name: Upload Playwright artifacts
+        if: failure() && needs.changes.outputs.web == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-web-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            apps/web/test-results/
+            apps/web/playwright-report/
+          # 7 days covers the typical "PR opened, debugged later in the
+          # week" window without piling up against the 2 GB Team-plan
+          # quota. Auto-deleted on PR close by cleanup-pr-artifacts.yml,
+          # which fires earlier than this for merged/closed PRs.
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: Cleanup workspace artifacts after E2E
+        if: always()
+        run: |
+          docker run --rm -v "$PWD:/work" alpine sh -lc '
+            rm -rf /work/.pnpm-store /work/.turbo &&
+            find /work -type d \( -name node_modules -o -name .next -o -name test-results -o -name playwright-report \) -prune -exec rm -rf {} +
+          '

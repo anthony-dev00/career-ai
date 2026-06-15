@@ -1,0 +1,212 @@
+name: DB Migration Check
+
+# Fires once per merge to `staging`, not on PR open / sync / reopen. A
+# merge shows up here as a push event with the squash commit as
+# github.event.after, so we diff that against github.event.before to
+# detect schema or migration changes that just landed on staging.
+on:
+  push:
+    branches: [staging]
+    paths:
+      - "packages/db/prisma/schema.prisma"
+      - "packages/db/prisma/migrations/**"
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  notify:
+    name: Notify Slack of migration merged to staging
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      # ── Checkout ────────────────────────────────────────────────────
+      - name: Checkout staging (full history)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      # ── Detect ──────────────────────────────────────────────────────
+      # Diffs the merge commit against the previous staging tip and
+      # publishes three outputs:
+      #   - schema_changed   ("true" | "false")
+      #   - migration_added  ("true" | "false")
+      #   - new_migrations   (newline-delimited folder names)
+      - name: Detect schema and migration deltas
+        id: detect
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+          AFTER_SHA: ${{ github.event.after }}
+        run: |
+          set -euo pipefail
+
+          # schema.prisma — content hash diff. Catches in-place edits
+          # that didn't ship a matching migration folder.
+          base_schema_md5=$(
+            git show "$BEFORE_SHA:packages/db/prisma/schema.prisma" 2>/dev/null \
+              | md5sum | awk '{print $1}' \
+              || echo "missing"
+          )
+          head_schema_md5=$(
+            git show "$AFTER_SHA:packages/db/prisma/schema.prisma" 2>/dev/null \
+              | md5sum | awk '{print $1}' \
+              || echo "missing"
+          )
+
+          echo "Base schema md5 : $base_schema_md5"
+          echo "Head schema md5 : $head_schema_md5"
+
+          schema_changed="false"
+          if [ "$base_schema_md5" != "$head_schema_md5" ]; then
+            schema_changed="true"
+          fi
+
+          # New migration folders — set difference between before/after
+          # tree listings under prisma/migrations/.
+          base_migrations=$(
+            git ls-tree -d --name-only "$BEFORE_SHA" \
+              packages/db/prisma/migrations/ 2>/dev/null | sort \
+              || true
+          )
+          head_migrations=$(
+            git ls-tree -d --name-only "$AFTER_SHA" \
+              packages/db/prisma/migrations/ 2>/dev/null | sort \
+              || true
+          )
+          new_migrations=$(
+            comm -13 \
+              <(printf "%s\n" "$base_migrations") \
+              <(printf "%s\n" "$head_migrations")
+          )
+
+          migration_added="false"
+          if [ -n "$new_migrations" ]; then
+            migration_added="true"
+            echo "New migrations:"
+            printf "%s\n" "$new_migrations"
+          fi
+
+          {
+            echo "schema_changed=$schema_changed"
+            echo "migration_added=$migration_added"
+            echo "new_migrations<<EOF"
+            printf "%s\n" "$new_migrations"
+            echo "EOF"
+          } >> "$GITHUB_OUTPUT"
+
+      # ── Validate ────────────────────────────────────────────────────
+      # Post-merge audit: if schema changed but no migration folder
+      # landed, surface the breach loudly. Cannot block the merge
+      # (already happened) — fail the workflow so it shows red on the
+      # commit and someone investigates.
+      - name: Fail if schema changed without migration
+        if: |
+          steps.detect.outputs.schema_changed == 'true'
+            && steps.detect.outputs.migration_added == 'false'
+        run: |
+          echo "::error::schema.prisma changed but no new migration folder was added."
+          echo "Run 'pnpm -C packages/db prisma migrate dev' to generate the migration."
+          exit 1
+
+      # ── Resolve PR metadata ────────────────────────────────────────
+      # Squash-merge writes the merge commit, but Slack is more useful
+      # if it points at the originating PR. Look it up via gh CLI;
+      # falls back to the commit URL if the merge wasn't via PR (e.g.
+      # direct push from an admin).
+      - name: Resolve originating PR
+        id: pr
+        if: |
+          steps.detect.outputs.schema_changed == 'true'
+            || steps.detect.outputs.migration_added == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MERGE_SHA: ${{ github.event.after }}
+        run: |
+          set -euo pipefail
+
+          pr_json=$(
+            gh pr list \
+              --search "$MERGE_SHA" \
+              --state merged \
+              --base staging \
+              --json url,title,author \
+              --limit 1 \
+              || echo "[]"
+          )
+
+          pr_url=$(echo "$pr_json" | jq -r '.[0].url // empty')
+          pr_title=$(echo "$pr_json" | jq -r '.[0].title // empty')
+          pr_author=$(echo "$pr_json" | jq -r '.[0].author.login // empty')
+
+          # Fallback for direct-to-staging pushes (no PR).
+          if [ -z "$pr_url" ]; then
+            pr_url="${{ github.server_url }}/${{ github.repository }}/commit/$MERGE_SHA"
+            pr_title="Direct push to staging ($MERGE_SHA)"
+            pr_author="${{ github.actor }}"
+          fi
+
+          {
+            echo "url=$pr_url"
+            echo "title=$pr_title"
+            echo "author=$pr_author"
+          } >> "$GITHUB_OUTPUT"
+
+      # ── Notify Slack ───────────────────────────────────────────────
+      - name: Notify Slack
+        if: |
+          steps.detect.outputs.schema_changed == 'true'
+            || steps.detect.outputs.migration_added == 'true'
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_DB_MIGRATION_WEBHOOK_URL }}
+          PR_URL: ${{ steps.pr.outputs.url }}
+          PR_TITLE: ${{ steps.pr.outputs.title }}
+          PR_AUTHOR: ${{ steps.pr.outputs.author }}
+          NEW_MIGRATIONS: ${{ steps.detect.outputs.new_migrations }}
+        run: |
+          set -euo pipefail
+
+          if [ -n "$NEW_MIGRATIONS" ]; then
+            migration_list=$(echo "$NEW_MIGRATIONS" | sed 's/^/• /')
+            details="*New migrations added:*\n$migration_list"
+          else
+            details="⚠️ schema.prisma changed but no new migration folder detected — double-check."
+          fi
+
+          payload=$(
+            jq -n \
+              --arg pr_url "$PR_URL" \
+              --arg pr_title "$PR_TITLE" \
+              --arg pr_author "$PR_AUTHOR" \
+              --arg details "$details" \
+              '{
+                text: "<!here> :database: A DB migration landed on staging — run `prisma migrate deploy`.",
+                blocks: [
+                  {
+                    type: "section",
+                    text: {
+                      type: "mrkdwn",
+                      text: "<!here> :database: *A DB migration was merged into staging.*\nPlease run `prisma migrate deploy` against the staging database."
+                    }
+                  },
+                  {
+                    type: "section",
+                    fields: [
+                      { type: "mrkdwn", text: ("*PR:*\n<" + $pr_url + "|" + $pr_title + ">") },
+                      { type: "mrkdwn", text: ("*Author:*\n" + $pr_author) }
+                    ]
+                  },
+                  {
+                    type: "section",
+                    text: { type: "mrkdwn", text: $details }
+                  }
+                ]
+              }'
+          )
+
+          curl --fail \
+            -X POST \
+            -H "Content-Type: application/json" \
+            --data "$payload" \
+            "$SLACK_WEBHOOK_URL"

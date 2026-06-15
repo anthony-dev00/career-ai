@@ -1,0 +1,1860 @@
+{
+  "cluster": "Production & Manufacturing",
+  "role": "Chemical Plant and System Operator",
+  "variantIndex": 1,
+  "name": "Run a Safe Chemical Unit",
+  "description": "You will run a chemical unit. You will monitor, adjust, document, and communicate to keep the process safe and on-spec.",
+  "goal": "Guide learners through monitor → adjust → document → communicate in a chemical unit using simple steps and terms.",
+  "hasImage": true,
+  "imageUrl": "https://ushazmatstorage.com/wp-content/uploads/2024/06/MSDS-Material-Safety-Data-Sheet-On-Desk-1DD-1508x754-1-300x150.jpg",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T18:20:17.131Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Teach a simple DCS-guided reactor start and early monitoring.",
+        "name": "Start Up and Monitor a Reactor",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Run a Safe Chemical Unit: Start Up and Monitor a Reactor",
+            "markdown": "# Run a Safe Chemical Unit: Start Up and Monitor a Reactor\n\n{% stat label=\"Session Goal\" value=\"Monitor → Adjust → Document → Communicate\" trend=\"up\" /%}\n\n## Who You Are and Where You Work\n\n{% role_snapshot title=\"Your Role\" role=\"Chemical Plant and System Operator\" purpose=\"You keep the reactor safe and stable during start up.\" %}\nYou work at **Riverside Chemicals Plant**. You run equipment and follow rules.\n\nYour Shift Supervisor, **Maya Patel**, guides priorities. Your Process Engineer, **Luis Ortega**, supports technical questions.\n{% /role_snapshot %}\n\nYou start a morning cold start on Reactor R-201. You use the **DCS** means Distributed Control System. It shows tags, alarms, and trends.\n\nYou follow the **SOP** means Standard Operating Procedure. You do each step in order.\n\n---\n\n## Why This Task Matters\n\nA safe start protects people and equipment. It also protects product quality.\n\nYou prevent sudden heat or pressure spikes. You prevent off-spec batches.\n\nYou reach the right state before you add more heat or feed.\n\n{% spotlight title=\"Key Insight\" eyebrow=\"Safety First\" %}\nYou stop and escalate if a **permissive** means a condition that allows a step is not met.\n{% /spotlight %}\n\n## Tools, Words, and Flow\n\n{% term_cards title=\"Key Terms\" %}\n- **SOP** — Standard Operating Procedure. The written steps you follow exactly.\n- **DCS** — Distributed Control System. The screens where you watch and control the unit.\n- **Interlock** — A safety stop that blocks unsafe actions automatically.\n- **Permissive** — A green allow light when conditions are safe to act.\n- **Setpoint** — The target value you tell the DCS to reach.\n- **Trend** — The data line over time for a tag, like temperature.\n{% /term_cards %}\n\nYou use Reactor R-201 and Feed Tank T-15. The batch name is B-042.\n\nYou log data every 15 minutes. You record temperature, pressure, and level.\n\n{% day_flow title=\"A Typical Cold Start on R-201\" %}\n1. 07:00 — Read the SOP start section and the last shift log.\n2. 07:10 — Check **permissives** on the DCS. All boxes must show green.\n3. 07:15 — Confirm Feed Tank T-15 by tag. Verify valve line-up to the SOP diagram.\n4. 07:20 — Start the agitator at low speed. Then start jacket circulation.\n5. 07:25 — Open feed valve to charge to start level, for example 500 L.\n6. 07:30 — Raise temperature **setpoint** slowly in 5 °C steps.\n7. 07:45 — Log readings. Repeat logs at 08:00, 08:15, and 08:30.\n{% /day_flow %}\n\n---\n\n## Example: Start Up for Batch B-042\n\nYou handle a cold start on R-201 using T-15. You follow the SOP.\n\n{% scenario_walkthrough title=\"DCS-Guided Start\" scenario=\"Morning cold start for Reactor R-201 using Feed Tank T-15 to make Batch B-042.\" %}\n1. Open the SOP to the start section. Keep it on screen.\n2. Verify all **permissives** are green on the DCS. Do not start if any are red.\n3. Confirm the correct feed tank by tag number T-15. Cross-check the SOP line-up.\n4. Open the feed valve. Charge to the start level, such as 500 L.\n5. Start the agitator at low speed, for example 20%. Watch the **trend** for stable power.\n6. Start jacket circulation at low temperature, like 15 °C.\n7. Increase temperature **setpoint** in small steps, 5 °C every 5 minutes.\n8. Log temperature, pressure, and level every 15 minutes with time stamps.\n{% /scenario_walkthrough %}\n\n{% callout type=\"warning\" title=\"Respect Interlocks\" %}\nIf an **interlock** trips, acknowledge the alarm. Find and fix the cause before you continue.\n{% /callout %}\n\n## Decisions You Make\n\nYou make small, safe moves. You wait for the **trend** to respond.\n\n- Make 5 °C temperature changes. Wait 5 minutes.\n- Keep pressure under 2.0 bar during warm-up.\n- Keep start level near 500 L before more feed.\n- Take 4 logs in the first hour: 07:45, 08:00, 08:15, 08:30.\n\n{% do_dont title=\"Do and Don't During Start\" %}\n**Do:**\n- Follow the **SOP** word for word.\n- Verify tags and valve positions before opening.\n- Start jacket flow before raising temperature **setpoint**.\n\n**Don't:**\n- Bypass an **interlock**.\n- Make big setpoint jumps.\n- Ignore a red permissive.\n{% /do_dont %}\n\n## Communicate and Document\n\nUse clear, short notes. Write what changed, when, and why.\n\nAt 08:30, radio **Maya Patel** with a brief update. Say the next step.\n\nWrite the same update in the batch record. Include R-201, T-15, and B-042.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What do you confirm on the DCS before you start?\" %}\nAnswer this: All permissives are green.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"Ready to Practice the Start\" /%}",
+            "description": "Day 1 Orientation Handbook page for a Chemical Plant and System Operator starting and monitoring a stirred reactor via DCS, with SOP-driven steps, defined terms, concrete numbers, and clear decisions."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Start Up and Monitor a Reactor",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-tank",
+                      "image": "https://cdn-01-artemis.media-brady.com/Assets/ImageRoot/WPSAmericasWeb_Name/20/52/sprinkler-valve--line-id-svl33-lg_dam_3682052.gif",
+                      "label": "Confirm Feed Tank T-15 by tag."
+                    },
+                    {
+                      "id": "opt-t12",
+                      "image": "https://cdn-01-artemis.media-brady.com/Assets/ImageRoot/WPSAmericasWeb_Name/20/47/sprinkler-valve--line-id-sps221-adv-lg_dam_3682047.gif",
+                      "label": "Confirm Feed Tank T-12 by tag."
+                    },
+                    {
+                      "id": "opt-lab",
+                      "image": "https://occupations-container.r2.rolecatcher.com/2148_mobile.webp",
+                      "label": "Ask the lab tech to confirm tank."
+                    },
+                    {
+                      "id": "opt-scan",
+                      "image": "https://cdn-01-artemis.media-brady.com/Assets/ImageRoot/WPSAmericasWeb_Name/20/51/sprinkler-valve--line-id-svl31-lg_dam_3682051.gif",
+                      "label": "Scan a barcode on the hose label."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-tank"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-15min",
+                      "image": "https://www.processindustryinformer.com/wp-content/uploads/2026/02/centralised-control-panel-390x220.jpg",
+                      "label": "Log every 15 minutes."
+                    },
+                    {
+                      "id": "opt-5min",
+                      "image": "https://www.processindustryinformer.com/wp-content/uploads/2026/02/centralised-control-panel-220x150.jpg",
+                      "label": "Log every 5 minutes."
+                    },
+                    {
+                      "id": "opt-hour",
+                      "image": "https://appliedchemical.com/wp-content/uploads/skid-systems.jpg",
+                      "label": "Log once per hour."
+                    },
+                    {
+                      "id": "opt-end",
+                      "image": "https://learn.automationcommunity.com/wp-content/uploads/2022/10/Industrial-Control-System-Cybersecurity-Training-Course-624x351.jpg",
+                      "label": "Log only at the end."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-15min"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-perm",
+                      "image": "https://assets.technologynetworks.com/production/dynamic/images/content/368923/giving-the-green-light-to-smarter-traffic-control-systems-368923-960x540.jpg?cb=12109569",
+                      "label": "All permissives must be green before start."
+                    },
+                    {
+                      "id": "opt-ignore",
+                      "image": "https://external-preview.redd.it/give-me-the-green-light-part-1-hacking-traffic-control-v0-J_-Ge_Mz02uzew_iJktf7y6rU_vBs26ZO3KHUvYbBXQ.jpg?width=640&crop=smart&auto=webp&s=2577c82c22091ac004078b0d9eeb17a39e5a42db",
+                      "label": "Ignore red permissives during start."
+                    },
+                    {
+                      "id": "opt-maint",
+                      "image": "https://m.media-amazon.com/images/I/71OD1P8SWXL.jpg",
+                      "label": "Maintenance clears permissives for you."
+                    },
+                    {
+                      "id": "opt-operator",
+                      "image": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/5256701f-b996-4130-bef0-030bbaceb0a8.__AC_SR166,182___.jpg",
+                      "label": "The warehouse sets permissives."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-perm"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Read each line. Pick the exact match."
+            },
+            "description": "You check key steps for a safe cold start. You recall one clear fact per question. You answer by matching what you just read."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Actions and Readings for a Reactor Cold Start",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-start",
+                  "name": "Start Steps",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EA",
+                  "borderColor": "#0B6E4F",
+                  "description": "These are actions you do to start R-201 safely."
+                },
+                {
+                  "id": "bin-monitor",
+                  "name": "Monitor Items",
+                  "color": "#1E4DB7",
+                  "bgColor": "#E8F0FF",
+                  "borderColor": "#1E4DB7",
+                  "description": "These are readings or limits you watch on the DCS."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#6B7280",
+                  "bgColor": "#F3F4F6",
+                  "borderColor": "#6B7280",
+                  "description": "Use this only if an item does not match other bins."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-permissives",
+                  "name": "All permissives are green",
+                  "binId": "bin-start",
+                  "image": "https://cdn.prod.website-files.com/607f739c92f9cf647516b37b/66c35292b5e3cfcb972f9392_66bac20696be286aef846708_RAG%20Status%20Dashboard.avif"
+                },
+                {
+                  "id": "item-t15",
+                  "name": "Confirm Feed Tank T-15 by tag",
+                  "binId": "bin-start",
+                  "image": "https://resources.duralabel.com/hubfs/Imported_Blog_Media/pipe-labeling-done-right-1-1-1-1-1-1.jpg"
+                },
+                {
+                  "id": "item-agitator",
+                  "name": "Start the agitator at low speed",
+                  "binId": "bin-start",
+                  "image": "https://www.mixing-tank.com/wp-content/uploads/2024/10/DSC00608-768x511.jpg"
+                },
+                {
+                  "id": "item-jacket",
+                  "name": "Start jacket circulation",
+                  "binId": "bin-start",
+                  "image": "https://appliedchemical.com/wp-content/uploads/skid-systems.jpg"
+                },
+                {
+                  "id": "item-setpoint-steps",
+                  "name": "Increase temperature setpoint in 5 °C steps every 5 minutes",
+                  "binId": "bin-start",
+                  "image": "https://www.southernliving.com/thmb/1TTqHHP-8Klt0kkLd8e_11zhv4w=/282x188/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-104507784-2000-43c4de4557ba417cb83416471b6654fc.jpg"
+                },
+                {
+                  "id": "item-log-15",
+                  "name": "Log temperature, pressure, and level every 15 minutes",
+                  "binId": "bin-monitor",
+                  "image": "https://www.qimacros.com/control-chart/levey-jennings-template-excel.png"
+                },
+                {
+                  "id": "item-pressure-limit",
+                  "name": "Keep pressure under 2.0 bar",
+                  "binId": "bin-monitor",
+                  "image": "https://www.garbermetrology.com/wp-content/uploads/2023/02/Pressure-Vacuum-500x500-1.jpg"
+                },
+                {
+                  "id": "item-start-level",
+                  "name": "Charge to start level around 500 L",
+                  "binId": "bin-start",
+                  "image": "https://image.made-in-china.com/3f2j00RMnkZSjcNdoF/100-200-500-Liter-Liquid-Washing-Mixer-Industrial-Mixing-Tanks-Sugar-Melting-Dissolving-Mixing-Tank.webp"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check My Sort",
+                "itemsHeading": "Drag each item into a bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "Why: This keeps the start safe. What: Sort steps and readings. How: Drag each item to the best bin."
+            },
+            "description": "You sort each item into the right bin. This builds safe habits."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Run a Safe Chemical Unit — Practice Chat: Start Up and Monitor a Reactor",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner gives a short effort on each turn."
+                },
+                {
+                  "id": "r2",
+                  "key": "recall_perm",
+                  "weight": 1,
+                  "description": "States all permissives must be green before starting."
+                },
+                {
+                  "id": "r3",
+                  "key": "recall_tag",
+                  "weight": 1,
+                  "description": "Says confirm Feed Tank T-15 by tag before opening a valve."
+                },
+                {
+                  "id": "r4",
+                  "key": "recall_order",
+                  "weight": 1,
+                  "description": "States the safe order that jacket flow starts before raising the setpoint."
+                },
+                {
+                  "id": "r5",
+                  "key": "recall_logs",
+                  "weight": 1,
+                  "description": "States logging every 15 minutes and what to record."
+                }
+              ],
+              "persona": {
+                "name": "Control Room Operator",
+                "role": "Chemical Plant and System Operator",
+                "style": "Friendly coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Use support-first wording: purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, quick status check on Batch B-042. I will ask about key steps.",
+                "setting": "Morning cold start on R-201. Feed from T-15. Supervisor asks for a short update.",
+                "summary": "You are in the control room. You start R-201 using the **DCS** means Distributed Control System. You follow the **SOP** means Standard Operating Procedure. You make safe moves and log data."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State that all permissives are green before start.",
+                  "description": "Learner says: All permissives are green before starting.",
+                  "completionSignal": "Learner clearly says all permissives are green before start."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State that you confirmed the correct tank by tag.",
+                  "description": "Learner says: Confirm T-15 by tag before opening a valve.",
+                  "completionSignal": "Learner names T-15 and mentions tag check before opening."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State that you started jacket flow before raising temperature.",
+                  "description": "Learner says: Start agitator low, then start jacket flow, then raise setpoint.",
+                  "completionSignal": "Learner states jacket flow starts before raising setpoint."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State that you log readings every 15 minutes.",
+                  "description": "Learner says: Log temperature, pressure, and level every 15 minutes.",
+                  "completionSignal": "Learner states the 15-minute logging frequency and the three readings."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Friendly coaching chat to recall key start steps for Batch B-042 on R-201."
+          }
+        ],
+        "description": "Learn a safe cold start of a stirred reactor. You set permissives, start, ramp, and watch trends."
+      },
+      {
+        "goal": "Teach alarm priority, safe cooling steps, and when to escalate.",
+        "name": "Respond to a High-Temp Alarm",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Run a Safe Chemical Unit: Respond to a High-Temp Alarm",
+            "markdown": "# Run a Safe Chemical Unit: Respond to a High-Temp Alarm\n\n{% stat label=\"Session length (minutes)\" value=\"4-5\" trend=\"up\" /%}\n\n## Who You Are and Where You Work\n\n{% role_snapshot title=\"Your Role\" role=\"Chemical Plant and System Operator\" purpose=\"You protect people, equipment, and product during alarms.\" %}\nYou work at Riverbend Chemicals Unit 2 in Building A.\nYou monitor a reactor on the **DCS** means Distributed Control System.\nYou follow the **SOP** means Standard Operating Procedure for alarms.\nYour Shift Supervisor is Priya Shah. Your Lead Operator is Marcus Lee.\n{% /role_snapshot %}\n\n![Control room DCS alarm](https://occupations-container.r2.rolecatcher.com/2148_mobile.webp)\n\n---\n\n## Why This Matters\n\nHigh temperature can damage the reactor and create risk.\nYou act fast and in a safe order.\nYou keep the batch on-spec and everyone safe.\n\n{% spotlight title=\"Your Main Goal\" eyebrow=\"Stay Safe, Stay In Control\" %}\nRespond to a high-temperature **Alarm** means a warning of unsafe conditions.\nKeep temperature within limits and prevent a runaway reaction.\nMake one change at a time and watch the trend.\n{% /spotlight %}\n\n## Key Tools and Terms\n\n{% term_cards title=\"Important Terms\" %}\n- **DCS** — Distributed Control System. The screens and controls for the unit.\n- **SOP** — Standard Operating Procedure. The step-by-step rules you follow.\n- **Alarm** — Warns of unsafe conditions. It tells you where to look.\n- **Setpoint** — The target value. The control loop aims for this number.\n- **Cooling water** — Removes heat. It flows through the heat exchanger.\n- **Rate of rise** — How fast the value climbs. It shows urgency.\n- **Priority** — The order you handle tasks. Safety comes first.\n- **Handoff** — A clear update to the next person. It includes status and next step.\n{% /term_cards %}\n\n---\n\n## A Typical Moment on Shift\n\nAt 10:12, Reactor R-201 temperature rises from 70°C to 85°C and alarms high.\nThe **Setpoint** is 72°C. The high **Alarm** limit is 80°C.\nYou see a red banner and a beeping tone for 3 seconds.\n\n{% day_flow title=\"Fast Triage Flow\" %}\n1. 10:12 — Alarm banner shows High Temp on R-201.\n2. 10:12 — You acknowledge the **Alarm** on the **DCS**.\n3. 10:13 — You check the 15-minute trend for **Rate of rise**.\n4. 10:14 — You call Marcus Lee if readings disagree.\n5. 10:15 — You document the first actions in the log.\n{% /day_flow %}\n\n## Safe Order: Explain → Example → Ask\n\nYou use a safe order every time.\nYou acknowledge, assess, verify, cool, adjust, stop heat, communicate, and document.\nYou do not skip steps.\n\n{% scenario_walkthrough title=\"Respond to a High-Temp Alarm\" scenario=\"R-201 jumps from 70°C to 85°C.\" %}\n1. Acknowledge the **Alarm** on the **DCS**.\n2. Check the trend for **Rate of rise** and note the last 15 minutes.\n3. Verify with the field gauge. If it disagrees by more than 2°C, escalate.\n4. Increase **Cooling water** flow within **SOP** limits.\n5. Lower the **Setpoint** by 2°C, then wait 2 minutes.\n6. Stop heat input if the **Alarm** stays active after steps 4 and 5.\n7. Notify Supervisor Priya Shah with status, actions, and next step.\n8. Log the **Alarm**, actions, and times in the control log.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Do and Don't During Cooling\" %}\n**Do:**\n- Make one change at a time.\n- Stay within **SOP** limits for valves and **Setpoint**.\n- Use the second source to verify temperature.\n\n**Don't:**\n- Make big changes all at once.\n- Ignore a mismatch between **DCS** and the local gauge.\n- Delay your call to the supervisor after first actions.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"When to Escalate\" %}\nEscalate to Marcus Lee if the local gauge and **DCS** differ by more than 2°C.\nEscalate to Priya Shah if temperature stays above 80°C for 5 minutes.\nStop heat and prepare to isolate per **SOP** if cooling fails.\n{% /callout %}\n\n## Communication That Works\n\nUse short, clear words.\nSay what changed, size of change, actions, and next step.\nExample: \"10:14, R-201 at 83°C, increased cooling 10%, setpoint 70°C, watching trend, next step stop heat if no drop.\"\n\n## Documentation\n\nWrite times, values, and actions in the log.\nRecord at least 3 items: alarm time, actions, and results.\nYou finish entries within 10 minutes after the alarm clears.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What do you do first when R-201 alarms high?\" %}\nAnswer from the steps above.\n{% /checkpoint %}\n\n{% cta href=\"#practice\" label=\"Continue to practice the steps\" /%}",
+            "description": "Day 1 Orientation Handbook page for Chemical Plant and System Operator responding to a high-temperature alarm, using simple steps and terms."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Respond to a High-Temp Alarm",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-ack-first",
+                      "image": "https://occupations-container.r2.rolecatcher.com/2148_mobile.webp",
+                      "label": "Acknowledge the Alarm on the DCS first."
+                    },
+                    {
+                      "id": "opt-lower10",
+                      "image": "https://www.processindustryinformer.com/wp-content/uploads/2026/02/centralised-control-panel-390x220.jpg",
+                      "label": "Lower the setpoint by 10°C first."
+                    },
+                    {
+                      "id": "opt-call-maint",
+                      "image": "https://appliedchemical.com/wp-content/uploads/skid-systems.jpg",
+                      "label": "Call Maintenance to replace a valve first."
+                    },
+                    {
+                      "id": "opt-start-pump",
+                      "image": "https://t3.ftcdn.net/jpg/17/76/61/66/360_F_1776616618_UdpxLzFUfVmGJdGwXjlSRjEOmxSCtrAv.jpg",
+                      "label": "Start a new feed pump first."
+                    },
+                    {
+                      "id": "opt-email",
+                      "image": "https://www.processindustryinformer.com/wp-content/uploads/2026/02/centralised-control-panel-220x150.jpg",
+                      "label": "Send an email update first."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-ack-first"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2c",
+                      "image": "https://occupations-container.r2.rolecatcher.com/2148_mobile.webp",
+                      "label": "Lower the setpoint by 2°C, then wait 2 minutes."
+                    },
+                    {
+                      "id": "opt-5c",
+                      "image": "https://www.processindustryinformer.com/wp-content/uploads/2026/02/centralised-control-panel-390x220.jpg",
+                      "label": "Lower the setpoint by 5°C, then wait 5 minutes."
+                    },
+                    {
+                      "id": "opt-no-wait",
+                      "image": "https://www.processindustryinformer.com/wp-content/uploads/2026/02/centralised-control-panel-220x150.jpg",
+                      "label": "Lower the setpoint and do not wait."
+                    },
+                    {
+                      "id": "opt-raise",
+                      "image": "https://appliedchemical.com/wp-content/uploads/skid-systems.jpg",
+                      "label": "Raise the setpoint by 2°C to test control."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2c"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-80c5",
+                      "image": "https://occupations-container.r2.rolecatcher.com/2148_mobile.webp",
+                      "label": "Escalate if above 80°C for 5 minutes."
+                    },
+                    {
+                      "id": "opt-80c1",
+                      "image": "https://www.processindustryinformer.com/wp-content/uploads/2026/02/centralised-control-panel-390x220.jpg",
+                      "label": "Escalate if above 80°C for 1 minute."
+                    },
+                    {
+                      "id": "opt-pressure",
+                      "image": "https://appliedchemical.com/wp-content/uploads/skid-systems.jpg",
+                      "label": "Escalate only for high pressure, not temperature."
+                    },
+                    {
+                      "id": "opt-maint-email",
+                      "image": "https://www.processindustryinformer.com/wp-content/uploads/2026/02/centralised-control-panel-220x150.jpg",
+                      "label": "Email Maintenance after 10 minutes instead."
+                    },
+                    {
+                      "id": "opt-warehouse",
+                      "image": "https://media.gettyimages.com/id/1202249600/photo/supervisor-discussing-with-employees-at-warehouse.jpg?s=612x612&w=0&k=20&c=ELBQ3cLoot7rqIhaEejT71ha-p3-SYBkYalOJSMSChU=",
+                      "label": "Tell the warehouse lead right away."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-80c5"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can view the description on the side. Read each option slowly."
+            },
+            "description": "You check recall of the safe order. You pick the directly stated step. You build confidence with quick wins."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort High-Temp Alarm Steps and Log Details",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-immediate",
+                  "name": "Immediate Actions",
+                  "color": "#0B7",
+                  "bgColor": "#E6FFF6",
+                  "borderColor": "#0B7",
+                  "description": "Steps you do right away on the DCS and in the field to cool and control."
+                },
+                {
+                  "id": "bin-docs",
+                  "name": "Documentation Items",
+                  "color": "#06C",
+                  "bgColor": "#EAF4FF",
+                  "borderColor": "#06C",
+                  "description": "Details you write in the control log after the alarm."
+                },
+                {
+                  "id": "bin-comm",
+                  "name": "Communication and Escalation",
+                  "color": "#F60",
+                  "bgColor": "#FFF3E8",
+                  "borderColor": "#F60",
+                  "description": "People you notify and when you escalate based on rules."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-ack",
+                  "name": "Acknowledge the Alarm on the DCS",
+                  "binId": "bin-immediate",
+                  "image": "https://occupations-container.r2.rolecatcher.com/2148_mobile.webp"
+                },
+                {
+                  "id": "item-trend",
+                  "name": "Check the 15-minute trend for Rate of rise",
+                  "binId": "bin-immediate",
+                  "image": "https://docs.thoughtspot.com/software/10.10.0.sw/_images/kpi-viz-sparkline-dotted.png"
+                },
+                {
+                  "id": "item-verify",
+                  "name": "Verify temperature with the local gauge",
+                  "binId": "bin-immediate",
+                  "image": "https://fanovo.com/wp-content/uploads/SS-sight-glass-1.jpg"
+                },
+                {
+                  "id": "item-cooling",
+                  "name": "Increase Cooling water within SOP limits",
+                  "binId": "bin-immediate",
+                  "image": "https://t4.ftcdn.net/jpg/16/33/02/43/360_F_1633024305_sgC8wcSvsKNFAMLx9dgB7XeixWIi3V9x.jpg"
+                },
+                {
+                  "id": "item-setpoint",
+                  "name": "Lower Setpoint by 2°C, wait 2 minutes",
+                  "binId": "bin-immediate",
+                  "image": "https://occupations-container.r2.rolecatcher.com/2148_mobile.webp"
+                },
+                {
+                  "id": "item-stopheat",
+                  "name": "Stop heat if Alarm stays active",
+                  "binId": "bin-immediate",
+                  "image": "https://t3.ftcdn.net/jpg/17/76/61/66/360_F_1776616618_UdpxLzFUfVmGJdGwXjlSRjEOmxSCtrAv.jpg"
+                },
+                {
+                  "id": "item-notify",
+                  "name": "Notify Supervisor Priya Shah after first actions",
+                  "binId": "bin-comm",
+                  "image": "https://www.asset.edu.au/wp-content/uploads/2026/02/Radio-Communications-for-Security-Officers.jpg"
+                },
+                {
+                  "id": "item-escalate80",
+                  "name": "Escalate if temperature stays above 80°C for 5 minutes",
+                  "binId": "bin-comm",
+                  "image": "https://vidi-corp.com/wp-content/uploads/2025/01/Inventory-Management-Power-BI-dashboard.png"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "Use the reference panel. Match each item to the best bin."
+            },
+            "description": "You sort clear steps and log details. This keeps you safe and on-spec."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice Conversation: Respond to a High-Temp Alarm (R-201)",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 360
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner makes a clear attempt for each step."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy1",
+                  "weight": 1,
+                  "description": "Learner states verification with the local gauge."
+                },
+                {
+                  "id": "r3",
+                  "key": "accuracy2",
+                  "weight": 1,
+                  "description": "Learner states cooling water action within SOP limits."
+                },
+                {
+                  "id": "r4",
+                  "key": "accuracy3",
+                  "weight": 1,
+                  "description": "Learner states small steps with timing."
+                },
+                {
+                  "id": "r5",
+                  "key": "accuracy4",
+                  "weight": 1,
+                  "description": "Learner states control log details."
+                }
+              ],
+              "persona": {
+                "name": "Supervisor Priya Shah",
+                "role": "Shift Supervisor",
+                "style": "Friendly, calm coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea at a time. Praise small wins.",
+                "voice": {
+                  "energy": "low",
+                  "cadence": "even",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Radio check. Give me a quick update on R-201 after that high temperature.",
+                "setting": "You stand in the control room. You speak on the radio to Supervisor Priya Shah.",
+                "summary": "You stabilized the reactor. Now you report key actions in safe order. You recall the steps you used. Keep it short and clear."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-verify-gauge",
+                  "label": "State that you verified with a local gauge.",
+                  "description": "You say you verified the DCS reading with a local gauge.",
+                  "completionSignal": "Learner says they checked or verified with the local gauge."
+                },
+                {
+                  "id": "obj-cooling-first",
+                  "label": "State that you increased cooling within SOP limits first.",
+                  "description": "You say you increased cooling water flow within SOP limits first.",
+                  "completionSignal": "Learner says they increased cooling water within SOP limits."
+                },
+                {
+                  "id": "obj-setpoint-steps",
+                  "label": "State that you lowered the setpoint in small steps.",
+                  "description": "You say you lowered the setpoint by 2°C and waited 2 minutes.",
+                  "completionSignal": "Learner says 2°C step and 2 minutes wait."
+                },
+                {
+                  "id": "obj-document",
+                  "label": "State that you logged alarm time and actions.",
+                  "description": "You say you documented alarm time, actions, and results in the control log.",
+                  "completionSignal": "Learner mentions logging alarm time and actions, or results."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "You practice a short radio update to Supervisor Priya Shah after stabilizing a high-temperature alarm on R-201. You recall exact steps from the safe order and name what you did."
+          }
+        ],
+        "description": "Learn to triage a reactor high-temperature alarm. You act in a safe order and document."
+      },
+      {
+        "goal": "Teach safe sampling, chain of custody, and clear escalation for off-spec pH.",
+        "name": "Sample and Handle Off‑Spec pH",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Run a Safe Chemical Unit: Sample and Handle Off‑Spec pH",
+            "markdown": "## Run a Safe Chemical Unit: Sample and Handle Off‑Spec pH\n\n{% role_snapshot title=\"Your Role at Work\" role=\"Chemical Plant and System Operator\" purpose=\"You collect accurate samples and protect product quality.\" %}\nYou work at NorthRiver Polymers in Building 3.\nYou report to Shift Supervisor Priya Nair.\nYou partner with QA Chemist Marco Alvarez.\n{% /role_snapshot %}\n\nYou keep the batch safe and on‑spec.\nYou follow steps in order.\nYou record clear data so others can act.\n\n{% spotlight title=\"Why this task matters\" eyebrow=\"Purpose first\" %}\nOff‑spec pH can damage equipment and waste product.\nAccurate sampling prevents wrong decisions.\nYour clear records protect chain of custody.\n{% /spotlight %}\n\n---\n\n## Key Terms You Use Today\n\n{% term_cards title=\"Vocabulary for this task\" %}\n- **Spec** — the allowed range for a value.\n- **pH** — how acidic or basic a sample is on a 0–14 scale.\n- **Chain of custody** — the record of who handles the sample and when.\n- **SOP** — Standard Operating Procedure. The written steps you follow.\n- **PPE** — Personal Protective Equipment. Gear you wear for safety.\n- **Batch** — a single production lot with one tag and time window.\n- **Handoff** — the clear message when you pass information to the next role.\n- **Priority** — the order you handle work when time is tight.\n- **Next step** — the single action you do after this action.\n{% /term_cards %}\n\n{% stat label=\"Spec pH range (example batch)\" value=\"6.5–7.5\" trend=\"neutral\" /%}\n\n## What Happens During Sampling\n\nYou check the **Spec** before you touch the valve.\nYou wear **PPE** as written in the **SOP**.\nYou prepare the label to protect **Chain of custody**.\n\n{% day_flow title=\"A Typical 2‑Hour Window\" %}\n1. 08:00 — Review SOP S‑14 and the pH spec range.\n2. 08:10 — Put on PPE: goggles, gloves, face shield, lab coat.\n3. 08:15 — Label bottle with tag, batch, time, and your name.\n4. 08:20 — Flush sample line for 30 seconds.\n5. 08:25 — Fill to the 100 mL mark. Cap and wipe.\n6. 08:30 — Measure pH with a calibrated meter.\n7. 08:35 — Record pH and time on the form.\n8. 09:00 — If off‑spec, stop additions and call QA.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Meters need calibration\" %}\nYou use a calibrated pH meter before every shift.\nYou check calibration at 2 buffer points, pH 7.00 and pH 4.00.\nYou do not measure if calibration fails.\n{% /callout %}\n\n## Step‑by‑Step: Pull a Reactor Sample\n\n{% scenario_walkthrough title=\"Safe Sampling Procedure\" scenario=\"Reactor R‑12 batch B‑042 needs a pH check.\" %}\n1. Confirm the spec: pH 6.5 to 7.5 is the target range.\n2. Put on PPE per SOP: goggles, nitrile gloves, face shield, lab coat.\n3. Write label: tag R‑12, batch B‑042, 08:25, your name.\n4. Open sample valve and flush the line for 30 seconds.\n5. Fill bottle to 100 mL, cap firmly, and wipe the bottle.\n{% /scenario_walkthrough %}\n\nYou measure **pH** with the calibrated meter within 5 minutes.\nYou rinse the probe with deionized water for 5 seconds.\nYou record the pH value and time.\n\n---\n\n## Example: Handle Off‑Spec pH\n\nBatch B‑042 must be 6.5 to 7.5.\nYour reading is 8.2 at 08:32.\nThis is off‑spec and needs escalation.\n\n{% do_dont title=\"Responding to Off‑Spec pH\" %}\n**Do:**\n- Stop additions on R‑12 immediately.\n- Call QA Chemist Marco Alvarez within 5 minutes.\n- Tell Shift Supervisor Priya Nair right after you call QA.\n- Read your handoff from the form: batch, pH, time, meter ID.\n\n**Don't:**\n- Do not add acid or base without approval.\n- Do not skip recording the value and time.\n- Do not relabel the sample.\n- Do not leave the meter in the sample.\n{% /do_dont %}\n\nYou make a clear **Handoff**.\nSay: “Batch B‑042 pH is 8.2 at 08:32. Additions are stopped. Next step?”\nThis shares facts and asks for the **Next step**.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What four items must go on the sample label?\" %}\nAnswer from this page.\n{% /checkpoint %}\n\n{% callout type=\"warning\" title=\"Chain of custody rules\" %}\nKeep the bottle capped when not in use.\nKeep the form with the bottle at all times.\nStore the bottle in the sample rack position 12.\n{% /callout %}\n\n## Documentation You Complete\n\nYou record pH to one decimal place, like 7.3.\nYou record time in 24‑hour format, like 08:32.\nYou sign your name and print it.\n\nYou file the form in Slot 4 within 10 minutes.\nYou scan a copy to QA by 09:00.\nYou keep your notes readable and complete.\n\n{% cta href=\"#practice\" label=\"Continue to practice the steps\" /%}",
+            "description": "Day 1 orientation for Chemical Plant and System Operator at NorthRiver Polymers. Learn to pull a reactor sample, read pH, and respond to off-spec results with clear steps, labels, chain of custody, and escalation to QA."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Sample and Handle Off‑Spec pH",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-spec",
+                      "image": "https://cdn.prod.website-files.com/5bb8fae48848098d80dffd47/630e4877e7274bc85d32b5ee_Labeled%20Bottles.jpg",
+                      "label": "Spec pH range is 6.5–7.5."
+                    },
+                    {
+                      "id": "opt-opposite",
+                      "image": "https://static.vecteezy.com/system/resources/thumbnails/050/748/721/small/four-industrial-valves-regulating-gas-flow-in-pipeline-free-vector.jpg",
+                      "label": "Spec pH range is 7.6–8.6."
+                    },
+                    {
+                      "id": "opt-different-role",
+                      "image": "https://www.tangovalve.com/wp-content/uploads/2024/12/pipe-valve-system1.jpg",
+                      "label": "Maintenance sets the spec range."
+                    },
+                    {
+                      "id": "opt-fabricated1",
+                      "image": "https://www.milabels.com/Content/uploads/2020179877/202003171048449210701.jpg",
+                      "label": "Spec uses color bands, not numbers."
+                    },
+                    {
+                      "id": "opt-fabricated2",
+                      "image": "https://www.donghongscientific.com/uploads/201921809/water-sample-bottles57273148030.jpg",
+                      "label": "Spec changes every 10 minutes."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-spec"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-flush30",
+                      "image": "https://www.tangovalve.com/wp-content/uploads/2024/12/pipe-valve-system5.jpg",
+                      "label": "Flush the sample line 30 seconds."
+                    },
+                    {
+                      "id": "opt-opposite10",
+                      "image": "https://whatispiping.com/wp-content/uploads/2020/08/Valves-in-Piping-Valve-types.png",
+                      "label": "Flush the line 10 seconds."
+                    },
+                    {
+                      "id": "opt-different-lab",
+                      "image": "https://chemistrytalk.org/wp-content/uploads/2025/01/Chemistry-Public-Health-Careers-Physician-Scientist-1024x680.jpg",
+                      "label": "Lab staff flushes, not you."
+                    },
+                    {
+                      "id": "opt-fabricated3",
+                      "image": "https://www.ny-engineers.com/hubfs/2022/Home/Compress%20Images/Vent-pipe.jpg",
+                      "label": "Flush until water looks clear."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-flush30"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-stop",
+                      "image": "https://asgonlinestore.com/product_images/uploaded_images/rack-aisle-sign.jpg",
+                      "label": "Stop additions if pH is off‑spec."
+                    },
+                    {
+                      "id": "opt-opposite-continue",
+                      "image": "https://encoradvisors.com/wp-content/uploads/2024/10/Wordpress-cover-page-2-png.webp",
+                      "label": "Continue additions if pH is off‑spec."
+                    },
+                    {
+                      "id": "opt-different-hr",
+                      "image": "https://m.economictimes.com/thumb/height-450,width-600,imgsize-89668,msid-129042512/employee-uses-office-phone-to-call-friends-boss-and-hr-call-meeting-many-say-update-your-resume.jpg",
+                      "label": "Call HR for off‑spec pH."
+                    },
+                    {
+                      "id": "opt-fabricated-wait",
+                      "image": "https://media.gettyimages.com/id/1881292590/photo/server-room.jpg?s=612x612&w=0&k=20&c=lZv7_V-xvrsyAOCYgePwoT8lJ2ykTM8RYC6gMoMylN4=",
+                      "label": "Wait one hour, then decide."
+                    },
+                    {
+                      "id": "opt-fabricated-neutralize",
+                      "image": "https://cdn.labmanager.com/assets/image/56011/kcp-kimtech-polaris-ind-sample-linkedin-1080x1080-copy4-s.webp",
+                      "label": "Add base to neutralize right away."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-stop"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Read the question. Match it to one clear fact. Choose the best match."
+            },
+            "description": "You check one fact per question. You use the side panel if needed. You build confidence and accuracy."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Steps for Safe Sampling and Quality",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_sampling_steps",
+                  "name": "Sampling Steps",
+                  "color": "#0B7F3F",
+                  "bgColor": "#E6F4EA",
+                  "borderColor": "#0B7F3F",
+                  "description": "Actions you take to collect the sample safely and correctly."
+                },
+                {
+                  "id": "bin_quality_controls",
+                  "name": "Quality Controls",
+                  "color": "#1D39C4",
+                  "bgColor": "#EEF2FF",
+                  "borderColor": "#1D39C4",
+                  "description": "Actions and rules that protect data quality and chain of custody."
+                },
+                {
+                  "id": "bin_best_fit",
+                  "name": "Best fit",
+                  "color": "#8C8C8C",
+                  "bgColor": "#F5F5F5",
+                  "borderColor": "#8C8C8C",
+                  "description": "Use this only if an item does not match other bins."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_flush_line_30s",
+                  "name": "Flush sample line for 30 seconds",
+                  "binId": "bin_sampling_steps",
+                  "image": "https://pov-valve.com/wp-content/uploads/2025/11/Industrial-Valve-6-450x274.jpg"
+                },
+                {
+                  "id": "item_fill_100ml",
+                  "name": "Fill to the 100 mL mark. Cap and wipe.",
+                  "binId": "bin_sampling_steps",
+                  "image": "https://www.donghongscientific.com/uploads/201921809/water-sample-bottles57273148030.jpg"
+                },
+                {
+                  "id": "item_measure_ph_calibrated_meter",
+                  "name": "Measure pH with a calibrated meter",
+                  "binId": "bin_sampling_steps",
+                  "image": "https://labdepotinc.com/media/wysiwyg/Articles/Categories/ph/resource_header_image_2023-ph-electrode-cleaning.png"
+                },
+                {
+                  "id": "item_rinse_probe_5s_di",
+                  "name": "Rinse the pH probe with deionized water for 5 seconds",
+                  "binId": "bin_quality_controls",
+                  "image": "https://www.laballey.com/cdn/shop/products/platic-1LCS_400x.jpg?v=1743500151"
+                },
+                {
+                  "id": "item_label_requirements",
+                  "name": "Label bottle with tag, batch, time, and your name",
+                  "binId": "bin_quality_controls",
+                  "image": "https://formspal.com/pdf-forms/other/blank-chain-of-custody-form/filling-out-blank-chain-of-custody-form-part-2.webp"
+                },
+                {
+                  "id": "item_record_ph_time_form",
+                  "name": "Record pH and time on the form",
+                  "binId": "bin_quality_controls",
+                  "image": "https://i0.wp.com/chemistry-matters.com/wp-content/uploads/2020/08/Chemistry-Matters-Chain-of-Custody-Form-675.png?fit=675,487&ssl=1"
+                },
+                {
+                  "id": "item_stop_additions_off_spec",
+                  "name": "Stop additions if off‑spec",
+                  "binId": "bin_quality_controls",
+                  "image": "https://m.economictimes.com/thumb/height-450,width-600,imgsize-89668,msid-129042512/employee-uses-office-phone-to-call-friends-boss-and-hr-call-meeting-many-say-update-your-resume.jpg"
+                },
+                {
+                  "id": "item_call_qa_5min",
+                  "name": "Call QA within 5 minutes",
+                  "binId": "bin_quality_controls",
+                  "image": "https://chemistrytalk.org/wp-content/uploads/2024/12/Chemistry-Public-Health-Careers-Medical-Lab-Science-1024x681.jpg"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "You use facts from the page. You sort each item once."
+            },
+            "description": "You practice clear sorting. You build confidence with exact terms."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice: Sample and Handle Off‑Spec pH",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "accuracy_core_facts",
+                  "weight": 1,
+                  "description": "Says the **Spec** 6.5–7.5. Says **pH** 8.2 for Batch B‑042. Says additions are stopped."
+                },
+                {
+                  "id": "r2",
+                  "key": "safety_steps",
+                  "weight": 1,
+                  "description": "Says flush line 30 seconds. Says do not add acid or base without approval."
+                },
+                {
+                  "id": "r3",
+                  "key": "documentation",
+                  "weight": 1,
+                  "description": "Says label has tag, batch, time, name. Says form stays with bottle for **Chain of custody**."
+                },
+                {
+                  "id": "r4",
+                  "key": "effort_clarity",
+                  "weight": 1,
+                  "description": "Uses short, clear lines. Tries to answer each prompt."
+                }
+              ],
+              "persona": {
+                "name": "QA Chemist Marco Alvarez",
+                "role": "QA Chemist",
+                "style": "Friendly. Calm. Coach tone. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                "voice": {
+                  "energy": "warm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, this is Marco in QA. You are the operator on Batch B‑042, right? Tell me the key facts so I can help.",
+                "setting": "Phone call between the operator at Reactor R‑12 and QA Chemist Marco Alvarez in the lab.",
+                "summary": "You are the Chemical Plant and System Operator at NorthRiver Polymers. You call QA to report an off‑spec **pH** and ask for next steps. You share the **Spec**, your reading, and safety steps. You keep **Chain of custody** strong."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj1",
+                  "label": "State spec range and reading",
+                  "description": "State the **Spec** range 6.5–7.5 and your **pH** reading 8.2.",
+                  "completionSignal": "Learner says: Spec 6.5–7.5 and pH 8.2."
+                },
+                {
+                  "id": "obj2",
+                  "label": "State stopped additions",
+                  "description": "State that you stopped additions on the reactor when **pH** is off‑spec.",
+                  "completionSignal": "Learner says: Additions are stopped."
+                },
+                {
+                  "id": "obj3",
+                  "label": "State labels and forms complete",
+                  "description": "State that the label has tag, batch, time, and name, and the form is with the bottle to protect **Chain of custody**.",
+                  "completionSignal": "Learner says: Label items and form kept with bottle."
+                },
+                {
+                  "id": "obj4",
+                  "label": "State sample line flush",
+                  "description": "State that you flushed the sample line for 30 seconds before filling to 100 mL.",
+                  "completionSignal": "Learner says: Flushed 30 seconds."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "You will play the operator calling QA about an off‑spec pH for Batch B‑042 at NorthRiver Polymers. You report facts, show safe steps, and ask for next steps."
+          }
+        ],
+        "description": "Learn to pull a reactor sample, read pH, and respond to off-spec results."
+      }
+    ],
+    "session": {
+      "goal": "Guide learners through monitor → adjust → document → communicate in a chemical unit using simple steps and terms.",
+      "name": "Run a Safe Chemical Unit",
+      "role": "Chemical Plant and System Operator",
+      "cluster": "Production & Manufacturing",
+      "description": "You will run a chemical unit. You will monitor, adjust, document, and communicate to keep the process safe and on-spec."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T18:20:17.131Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Teach a simple DCS-guided reactor start and early monitoring.",
+          "name": "Start Up and Monitor a Reactor",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Run a Safe Chemical Unit: Start Up and Monitor a Reactor",
+              "markdown": "# Run a Safe Chemical Unit: Start Up and Monitor a Reactor\n\n{% stat label=\"Session Goal\" value=\"Monitor → Adjust → Document → Communicate\" trend=\"up\" /%}\n\n## Who You Are and Where You Work\n\n{% role_snapshot title=\"Your Role\" role=\"Chemical Plant and System Operator\" purpose=\"You keep the reactor safe and stable during start up.\" %}\nYou work at **Riverside Chemicals Plant**. You run equipment and follow rules.\n\nYour Shift Supervisor, **Maya Patel**, guides priorities. Your Process Engineer, **Luis Ortega**, supports technical questions.\n{% /role_snapshot %}\n\nYou start a morning cold start on Reactor R-201. You use the **DCS** means Distributed Control System. It shows tags, alarms, and trends.\n\nYou follow the **SOP** means Standard Operating Procedure. You do each step in order.\n\n---\n\n## Why This Task Matters\n\nA safe start protects people and equipment. It also protects product quality.\n\nYou prevent sudden heat or pressure spikes. You prevent off-spec batches.\n\nYou reach the right state before you add more heat or feed.\n\n{% spotlight title=\"Key Insight\" eyebrow=\"Safety First\" %}\nYou stop and escalate if a **permissive** means a condition that allows a step is not met.\n{% /spotlight %}\n\n## Tools, Words, and Flow\n\n{% term_cards title=\"Key Terms\" %}\n- **SOP** — Standard Operating Procedure. The written steps you follow exactly.\n- **DCS** — Distributed Control System. The screens where you watch and control the unit.\n- **Interlock** — A safety stop that blocks unsafe actions automatically.\n- **Permissive** — A green allow light when conditions are safe to act.\n- **Setpoint** — The target value you tell the DCS to reach.\n- **Trend** — The data line over time for a tag, like temperature.\n{% /term_cards %}\n\nYou use Reactor R-201 and Feed Tank T-15. The batch name is B-042.\n\nYou log data every 15 minutes. You record temperature, pressure, and level.\n\n{% day_flow title=\"A Typical Cold Start on R-201\" %}\n1. 07:00 — Read the SOP start section and the last shift log.\n2. 07:10 — Check **permissives** on the DCS. All boxes must show green.\n3. 07:15 — Confirm Feed Tank T-15 by tag. Verify valve line-up to the SOP diagram.\n4. 07:20 — Start the agitator at low speed. Then start jacket circulation.\n5. 07:25 — Open feed valve to charge to start level, for example 500 L.\n6. 07:30 — Raise temperature **setpoint** slowly in 5 °C steps.\n7. 07:45 — Log readings. Repeat logs at 08:00, 08:15, and 08:30.\n{% /day_flow %}\n\n---\n\n## Example: Start Up for Batch B-042\n\nYou handle a cold start on R-201 using T-15. You follow the SOP.\n\n{% scenario_walkthrough title=\"DCS-Guided Start\" scenario=\"Morning cold start for Reactor R-201 using Feed Tank T-15 to make Batch B-042.\" %}\n1. Open the SOP to the start section. Keep it on screen.\n2. Verify all **permissives** are green on the DCS. Do not start if any are red.\n3. Confirm the correct feed tank by tag number T-15. Cross-check the SOP line-up.\n4. Open the feed valve. Charge to the start level, such as 500 L.\n5. Start the agitator at low speed, for example 20%. Watch the **trend** for stable power.\n6. Start jacket circulation at low temperature, like 15 °C.\n7. Increase temperature **setpoint** in small steps, 5 °C every 5 minutes.\n8. Log temperature, pressure, and level every 15 minutes with time stamps.\n{% /scenario_walkthrough %}\n\n{% callout type=\"warning\" title=\"Respect Interlocks\" %}\nIf an **interlock** trips, acknowledge the alarm. Find and fix the cause before you continue.\n{% /callout %}\n\n## Decisions You Make\n\nYou make small, safe moves. You wait for the **trend** to respond.\n\n- Make 5 °C temperature changes. Wait 5 minutes.\n- Keep pressure under 2.0 bar during warm-up.\n- Keep start level near 500 L before more feed.\n- Take 4 logs in the first hour: 07:45, 08:00, 08:15, 08:30.\n\n{% do_dont title=\"Do and Don't During Start\" %}\n**Do:**\n- Follow the **SOP** word for word.\n- Verify tags and valve positions before opening.\n- Start jacket flow before raising temperature **setpoint**.\n\n**Don't:**\n- Bypass an **interlock**.\n- Make big setpoint jumps.\n- Ignore a red permissive.\n{% /do_dont %}\n\n## Communicate and Document\n\nUse clear, short notes. Write what changed, when, and why.\n\nAt 08:30, radio **Maya Patel** with a brief update. Say the next step.\n\nWrite the same update in the batch record. Include R-201, T-15, and B-042.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What do you confirm on the DCS before you start?\" %}\nAnswer this: All permissives are green.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"Ready to Practice the Start\" /%}",
+              "description": "Day 1 Orientation Handbook page for a Chemical Plant and System Operator starting and monitoring a stirred reactor via DCS, with SOP-driven steps, defined terms, concrete numbers, and clear decisions."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Start Up and Monitor a Reactor",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-tank",
+                        "image": "https://cdn-01-artemis.media-brady.com/Assets/ImageRoot/WPSAmericasWeb_Name/20/52/sprinkler-valve--line-id-svl33-lg_dam_3682052.gif",
+                        "label": "Confirm Feed Tank T-15 by tag."
+                      },
+                      {
+                        "id": "opt-t12",
+                        "image": "https://cdn-01-artemis.media-brady.com/Assets/ImageRoot/WPSAmericasWeb_Name/20/47/sprinkler-valve--line-id-sps221-adv-lg_dam_3682047.gif",
+                        "label": "Confirm Feed Tank T-12 by tag."
+                      },
+                      {
+                        "id": "opt-lab",
+                        "image": "https://occupations-container.r2.rolecatcher.com/2148_mobile.webp",
+                        "label": "Ask the lab tech to confirm tank."
+                      },
+                      {
+                        "id": "opt-scan",
+                        "image": "https://cdn-01-artemis.media-brady.com/Assets/ImageRoot/WPSAmericasWeb_Name/20/51/sprinkler-valve--line-id-svl31-lg_dam_3682051.gif",
+                        "label": "Scan a barcode on the hose label."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-tank"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-15min",
+                        "image": "https://www.processindustryinformer.com/wp-content/uploads/2026/02/centralised-control-panel-390x220.jpg",
+                        "label": "Log every 15 minutes."
+                      },
+                      {
+                        "id": "opt-5min",
+                        "image": "https://www.processindustryinformer.com/wp-content/uploads/2026/02/centralised-control-panel-220x150.jpg",
+                        "label": "Log every 5 minutes."
+                      },
+                      {
+                        "id": "opt-hour",
+                        "image": "https://appliedchemical.com/wp-content/uploads/skid-systems.jpg",
+                        "label": "Log once per hour."
+                      },
+                      {
+                        "id": "opt-end",
+                        "image": "https://learn.automationcommunity.com/wp-content/uploads/2022/10/Industrial-Control-System-Cybersecurity-Training-Course-624x351.jpg",
+                        "label": "Log only at the end."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-15min"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-perm",
+                        "image": "https://assets.technologynetworks.com/production/dynamic/images/content/368923/giving-the-green-light-to-smarter-traffic-control-systems-368923-960x540.jpg?cb=12109569",
+                        "label": "All permissives must be green before start."
+                      },
+                      {
+                        "id": "opt-ignore",
+                        "image": "https://external-preview.redd.it/give-me-the-green-light-part-1-hacking-traffic-control-v0-J_-Ge_Mz02uzew_iJktf7y6rU_vBs26ZO3KHUvYbBXQ.jpg?width=640&crop=smart&auto=webp&s=2577c82c22091ac004078b0d9eeb17a39e5a42db",
+                        "label": "Ignore red permissives during start."
+                      },
+                      {
+                        "id": "opt-maint",
+                        "image": "https://m.media-amazon.com/images/I/71OD1P8SWXL.jpg",
+                        "label": "Maintenance clears permissives for you."
+                      },
+                      {
+                        "id": "opt-operator",
+                        "image": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/5256701f-b996-4130-bef0-030bbaceb0a8.__AC_SR166,182___.jpg",
+                        "label": "The warehouse sets permissives."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-perm"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Read each line. Pick the exact match."
+              },
+              "description": "You check key steps for a safe cold start. You recall one clear fact per question. You answer by matching what you just read."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Actions and Readings for a Reactor Cold Start",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-start",
+                    "name": "Start Steps",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EA",
+                    "borderColor": "#0B6E4F",
+                    "description": "These are actions you do to start R-201 safely."
+                  },
+                  {
+                    "id": "bin-monitor",
+                    "name": "Monitor Items",
+                    "color": "#1E4DB7",
+                    "bgColor": "#E8F0FF",
+                    "borderColor": "#1E4DB7",
+                    "description": "These are readings or limits you watch on the DCS."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#6B7280",
+                    "bgColor": "#F3F4F6",
+                    "borderColor": "#6B7280",
+                    "description": "Use this only if an item does not match other bins."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-permissives",
+                    "name": "All permissives are green",
+                    "binId": "bin-start",
+                    "image": "https://cdn.prod.website-files.com/607f739c92f9cf647516b37b/66c35292b5e3cfcb972f9392_66bac20696be286aef846708_RAG%20Status%20Dashboard.avif"
+                  },
+                  {
+                    "id": "item-t15",
+                    "name": "Confirm Feed Tank T-15 by tag",
+                    "binId": "bin-start",
+                    "image": "https://resources.duralabel.com/hubfs/Imported_Blog_Media/pipe-labeling-done-right-1-1-1-1-1-1.jpg"
+                  },
+                  {
+                    "id": "item-agitator",
+                    "name": "Start the agitator at low speed",
+                    "binId": "bin-start",
+                    "image": "https://www.mixing-tank.com/wp-content/uploads/2024/10/DSC00608-768x511.jpg"
+                  },
+                  {
+                    "id": "item-jacket",
+                    "name": "Start jacket circulation",
+                    "binId": "bin-start",
+                    "image": "https://appliedchemical.com/wp-content/uploads/skid-systems.jpg"
+                  },
+                  {
+                    "id": "item-setpoint-steps",
+                    "name": "Increase temperature setpoint in 5 °C steps every 5 minutes",
+                    "binId": "bin-start",
+                    "image": "https://www.southernliving.com/thmb/1TTqHHP-8Klt0kkLd8e_11zhv4w=/282x188/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-104507784-2000-43c4de4557ba417cb83416471b6654fc.jpg"
+                  },
+                  {
+                    "id": "item-log-15",
+                    "name": "Log temperature, pressure, and level every 15 minutes",
+                    "binId": "bin-monitor",
+                    "image": "https://www.qimacros.com/control-chart/levey-jennings-template-excel.png"
+                  },
+                  {
+                    "id": "item-pressure-limit",
+                    "name": "Keep pressure under 2.0 bar",
+                    "binId": "bin-monitor",
+                    "image": "https://www.garbermetrology.com/wp-content/uploads/2023/02/Pressure-Vacuum-500x500-1.jpg"
+                  },
+                  {
+                    "id": "item-start-level",
+                    "name": "Charge to start level around 500 L",
+                    "binId": "bin-start",
+                    "image": "https://image.made-in-china.com/3f2j00RMnkZSjcNdoF/100-200-500-Liter-Liquid-Washing-Mixer-Industrial-Mixing-Tanks-Sugar-Melting-Dissolving-Mixing-Tank.webp"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check My Sort",
+                  "itemsHeading": "Drag each item into a bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "Why: This keeps the start safe. What: Sort steps and readings. How: Drag each item to the best bin."
+              },
+              "description": "You sort each item into the right bin. This builds safe habits."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Run a Safe Chemical Unit — Practice Chat: Start Up and Monitor a Reactor",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner gives a short effort on each turn."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "recall_perm",
+                    "weight": 1,
+                    "description": "States all permissives must be green before starting."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "recall_tag",
+                    "weight": 1,
+                    "description": "Says confirm Feed Tank T-15 by tag before opening a valve."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "recall_order",
+                    "weight": 1,
+                    "description": "States the safe order that jacket flow starts before raising the setpoint."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "recall_logs",
+                    "weight": 1,
+                    "description": "States logging every 15 minutes and what to record."
+                  }
+                ],
+                "persona": {
+                  "name": "Control Room Operator",
+                  "role": "Chemical Plant and System Operator",
+                  "style": "Friendly coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Use support-first wording: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, quick status check on Batch B-042. I will ask about key steps.",
+                  "setting": "Morning cold start on R-201. Feed from T-15. Supervisor asks for a short update.",
+                  "summary": "You are in the control room. You start R-201 using the **DCS** means Distributed Control System. You follow the **SOP** means Standard Operating Procedure. You make safe moves and log data."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State that all permissives are green before start.",
+                    "description": "Learner says: All permissives are green before starting.",
+                    "completionSignal": "Learner clearly says all permissives are green before start."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State that you confirmed the correct tank by tag.",
+                    "description": "Learner says: Confirm T-15 by tag before opening a valve.",
+                    "completionSignal": "Learner names T-15 and mentions tag check before opening."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State that you started jacket flow before raising temperature.",
+                    "description": "Learner says: Start agitator low, then start jacket flow, then raise setpoint.",
+                    "completionSignal": "Learner states jacket flow starts before raising setpoint."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State that you log readings every 15 minutes.",
+                    "description": "Learner says: Log temperature, pressure, and level every 15 minutes.",
+                    "completionSignal": "Learner states the 15-minute logging frequency and the three readings."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Friendly coaching chat to recall key start steps for Batch B-042 on R-201."
+            }
+          ],
+          "description": "Learn a safe cold start of a stirred reactor. You set permissives, start, ramp, and watch trends."
+        },
+        {
+          "goal": "Teach alarm priority, safe cooling steps, and when to escalate.",
+          "name": "Respond to a High-Temp Alarm",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Run a Safe Chemical Unit: Respond to a High-Temp Alarm",
+              "markdown": "# Run a Safe Chemical Unit: Respond to a High-Temp Alarm\n\n{% stat label=\"Session length (minutes)\" value=\"4-5\" trend=\"up\" /%}\n\n## Who You Are and Where You Work\n\n{% role_snapshot title=\"Your Role\" role=\"Chemical Plant and System Operator\" purpose=\"You protect people, equipment, and product during alarms.\" %}\nYou work at Riverbend Chemicals Unit 2 in Building A.\nYou monitor a reactor on the **DCS** means Distributed Control System.\nYou follow the **SOP** means Standard Operating Procedure for alarms.\nYour Shift Supervisor is Priya Shah. Your Lead Operator is Marcus Lee.\n{% /role_snapshot %}\n\n![Control room DCS alarm](https://occupations-container.r2.rolecatcher.com/2148_mobile.webp)\n\n---\n\n## Why This Matters\n\nHigh temperature can damage the reactor and create risk.\nYou act fast and in a safe order.\nYou keep the batch on-spec and everyone safe.\n\n{% spotlight title=\"Your Main Goal\" eyebrow=\"Stay Safe, Stay In Control\" %}\nRespond to a high-temperature **Alarm** means a warning of unsafe conditions.\nKeep temperature within limits and prevent a runaway reaction.\nMake one change at a time and watch the trend.\n{% /spotlight %}\n\n## Key Tools and Terms\n\n{% term_cards title=\"Important Terms\" %}\n- **DCS** — Distributed Control System. The screens and controls for the unit.\n- **SOP** — Standard Operating Procedure. The step-by-step rules you follow.\n- **Alarm** — Warns of unsafe conditions. It tells you where to look.\n- **Setpoint** — The target value. The control loop aims for this number.\n- **Cooling water** — Removes heat. It flows through the heat exchanger.\n- **Rate of rise** — How fast the value climbs. It shows urgency.\n- **Priority** — The order you handle tasks. Safety comes first.\n- **Handoff** — A clear update to the next person. It includes status and next step.\n{% /term_cards %}\n\n---\n\n## A Typical Moment on Shift\n\nAt 10:12, Reactor R-201 temperature rises from 70°C to 85°C and alarms high.\nThe **Setpoint** is 72°C. The high **Alarm** limit is 80°C.\nYou see a red banner and a beeping tone for 3 seconds.\n\n{% day_flow title=\"Fast Triage Flow\" %}\n1. 10:12 — Alarm banner shows High Temp on R-201.\n2. 10:12 — You acknowledge the **Alarm** on the **DCS**.\n3. 10:13 — You check the 15-minute trend for **Rate of rise**.\n4. 10:14 — You call Marcus Lee if readings disagree.\n5. 10:15 — You document the first actions in the log.\n{% /day_flow %}\n\n## Safe Order: Explain → Example → Ask\n\nYou use a safe order every time.\nYou acknowledge, assess, verify, cool, adjust, stop heat, communicate, and document.\nYou do not skip steps.\n\n{% scenario_walkthrough title=\"Respond to a High-Temp Alarm\" scenario=\"R-201 jumps from 70°C to 85°C.\" %}\n1. Acknowledge the **Alarm** on the **DCS**.\n2. Check the trend for **Rate of rise** and note the last 15 minutes.\n3. Verify with the field gauge. If it disagrees by more than 2°C, escalate.\n4. Increase **Cooling water** flow within **SOP** limits.\n5. Lower the **Setpoint** by 2°C, then wait 2 minutes.\n6. Stop heat input if the **Alarm** stays active after steps 4 and 5.\n7. Notify Supervisor Priya Shah with status, actions, and next step.\n8. Log the **Alarm**, actions, and times in the control log.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Do and Don't During Cooling\" %}\n**Do:**\n- Make one change at a time.\n- Stay within **SOP** limits for valves and **Setpoint**.\n- Use the second source to verify temperature.\n\n**Don't:**\n- Make big changes all at once.\n- Ignore a mismatch between **DCS** and the local gauge.\n- Delay your call to the supervisor after first actions.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"When to Escalate\" %}\nEscalate to Marcus Lee if the local gauge and **DCS** differ by more than 2°C.\nEscalate to Priya Shah if temperature stays above 80°C for 5 minutes.\nStop heat and prepare to isolate per **SOP** if cooling fails.\n{% /callout %}\n\n## Communication That Works\n\nUse short, clear words.\nSay what changed, size of change, actions, and next step.\nExample: \"10:14, R-201 at 83°C, increased cooling 10%, setpoint 70°C, watching trend, next step stop heat if no drop.\"\n\n## Documentation\n\nWrite times, values, and actions in the log.\nRecord at least 3 items: alarm time, actions, and results.\nYou finish entries within 10 minutes after the alarm clears.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What do you do first when R-201 alarms high?\" %}\nAnswer from the steps above.\n{% /checkpoint %}\n\n{% cta href=\"#practice\" label=\"Continue to practice the steps\" /%}",
+              "description": "Day 1 Orientation Handbook page for Chemical Plant and System Operator responding to a high-temperature alarm, using simple steps and terms."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Respond to a High-Temp Alarm",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-ack-first",
+                        "image": "https://occupations-container.r2.rolecatcher.com/2148_mobile.webp",
+                        "label": "Acknowledge the Alarm on the DCS first."
+                      },
+                      {
+                        "id": "opt-lower10",
+                        "image": "https://www.processindustryinformer.com/wp-content/uploads/2026/02/centralised-control-panel-390x220.jpg",
+                        "label": "Lower the setpoint by 10°C first."
+                      },
+                      {
+                        "id": "opt-call-maint",
+                        "image": "https://appliedchemical.com/wp-content/uploads/skid-systems.jpg",
+                        "label": "Call Maintenance to replace a valve first."
+                      },
+                      {
+                        "id": "opt-start-pump",
+                        "image": "https://t3.ftcdn.net/jpg/17/76/61/66/360_F_1776616618_UdpxLzFUfVmGJdGwXjlSRjEOmxSCtrAv.jpg",
+                        "label": "Start a new feed pump first."
+                      },
+                      {
+                        "id": "opt-email",
+                        "image": "https://www.processindustryinformer.com/wp-content/uploads/2026/02/centralised-control-panel-220x150.jpg",
+                        "label": "Send an email update first."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-ack-first"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2c",
+                        "image": "https://occupations-container.r2.rolecatcher.com/2148_mobile.webp",
+                        "label": "Lower the setpoint by 2°C, then wait 2 minutes."
+                      },
+                      {
+                        "id": "opt-5c",
+                        "image": "https://www.processindustryinformer.com/wp-content/uploads/2026/02/centralised-control-panel-390x220.jpg",
+                        "label": "Lower the setpoint by 5°C, then wait 5 minutes."
+                      },
+                      {
+                        "id": "opt-no-wait",
+                        "image": "https://www.processindustryinformer.com/wp-content/uploads/2026/02/centralised-control-panel-220x150.jpg",
+                        "label": "Lower the setpoint and do not wait."
+                      },
+                      {
+                        "id": "opt-raise",
+                        "image": "https://appliedchemical.com/wp-content/uploads/skid-systems.jpg",
+                        "label": "Raise the setpoint by 2°C to test control."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2c"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-80c5",
+                        "image": "https://occupations-container.r2.rolecatcher.com/2148_mobile.webp",
+                        "label": "Escalate if above 80°C for 5 minutes."
+                      },
+                      {
+                        "id": "opt-80c1",
+                        "image": "https://www.processindustryinformer.com/wp-content/uploads/2026/02/centralised-control-panel-390x220.jpg",
+                        "label": "Escalate if above 80°C for 1 minute."
+                      },
+                      {
+                        "id": "opt-pressure",
+                        "image": "https://appliedchemical.com/wp-content/uploads/skid-systems.jpg",
+                        "label": "Escalate only for high pressure, not temperature."
+                      },
+                      {
+                        "id": "opt-maint-email",
+                        "image": "https://www.processindustryinformer.com/wp-content/uploads/2026/02/centralised-control-panel-220x150.jpg",
+                        "label": "Email Maintenance after 10 minutes instead."
+                      },
+                      {
+                        "id": "opt-warehouse",
+                        "image": "https://media.gettyimages.com/id/1202249600/photo/supervisor-discussing-with-employees-at-warehouse.jpg?s=612x612&w=0&k=20&c=ELBQ3cLoot7rqIhaEejT71ha-p3-SYBkYalOJSMSChU=",
+                        "label": "Tell the warehouse lead right away."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-80c5"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can view the description on the side. Read each option slowly."
+              },
+              "description": "You check recall of the safe order. You pick the directly stated step. You build confidence with quick wins."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort High-Temp Alarm Steps and Log Details",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-immediate",
+                    "name": "Immediate Actions",
+                    "color": "#0B7",
+                    "bgColor": "#E6FFF6",
+                    "borderColor": "#0B7",
+                    "description": "Steps you do right away on the DCS and in the field to cool and control."
+                  },
+                  {
+                    "id": "bin-docs",
+                    "name": "Documentation Items",
+                    "color": "#06C",
+                    "bgColor": "#EAF4FF",
+                    "borderColor": "#06C",
+                    "description": "Details you write in the control log after the alarm."
+                  },
+                  {
+                    "id": "bin-comm",
+                    "name": "Communication and Escalation",
+                    "color": "#F60",
+                    "bgColor": "#FFF3E8",
+                    "borderColor": "#F60",
+                    "description": "People you notify and when you escalate based on rules."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-ack",
+                    "name": "Acknowledge the Alarm on the DCS",
+                    "binId": "bin-immediate",
+                    "image": "https://occupations-container.r2.rolecatcher.com/2148_mobile.webp"
+                  },
+                  {
+                    "id": "item-trend",
+                    "name": "Check the 15-minute trend for Rate of rise",
+                    "binId": "bin-immediate",
+                    "image": "https://docs.thoughtspot.com/software/10.10.0.sw/_images/kpi-viz-sparkline-dotted.png"
+                  },
+                  {
+                    "id": "item-verify",
+                    "name": "Verify temperature with the local gauge",
+                    "binId": "bin-immediate",
+                    "image": "https://fanovo.com/wp-content/uploads/SS-sight-glass-1.jpg"
+                  },
+                  {
+                    "id": "item-cooling",
+                    "name": "Increase Cooling water within SOP limits",
+                    "binId": "bin-immediate",
+                    "image": "https://t4.ftcdn.net/jpg/16/33/02/43/360_F_1633024305_sgC8wcSvsKNFAMLx9dgB7XeixWIi3V9x.jpg"
+                  },
+                  {
+                    "id": "item-setpoint",
+                    "name": "Lower Setpoint by 2°C, wait 2 minutes",
+                    "binId": "bin-immediate",
+                    "image": "https://occupations-container.r2.rolecatcher.com/2148_mobile.webp"
+                  },
+                  {
+                    "id": "item-stopheat",
+                    "name": "Stop heat if Alarm stays active",
+                    "binId": "bin-immediate",
+                    "image": "https://t3.ftcdn.net/jpg/17/76/61/66/360_F_1776616618_UdpxLzFUfVmGJdGwXjlSRjEOmxSCtrAv.jpg"
+                  },
+                  {
+                    "id": "item-notify",
+                    "name": "Notify Supervisor Priya Shah after first actions",
+                    "binId": "bin-comm",
+                    "image": "https://www.asset.edu.au/wp-content/uploads/2026/02/Radio-Communications-for-Security-Officers.jpg"
+                  },
+                  {
+                    "id": "item-escalate80",
+                    "name": "Escalate if temperature stays above 80°C for 5 minutes",
+                    "binId": "bin-comm",
+                    "image": "https://vidi-corp.com/wp-content/uploads/2025/01/Inventory-Management-Power-BI-dashboard.png"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "Use the reference panel. Match each item to the best bin."
+              },
+              "description": "You sort clear steps and log details. This keeps you safe and on-spec."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice Conversation: Respond to a High-Temp Alarm (R-201)",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 360
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner makes a clear attempt for each step."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy1",
+                    "weight": 1,
+                    "description": "Learner states verification with the local gauge."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "accuracy2",
+                    "weight": 1,
+                    "description": "Learner states cooling water action within SOP limits."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "accuracy3",
+                    "weight": 1,
+                    "description": "Learner states small steps with timing."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "accuracy4",
+                    "weight": 1,
+                    "description": "Learner states control log details."
+                  }
+                ],
+                "persona": {
+                  "name": "Supervisor Priya Shah",
+                  "role": "Shift Supervisor",
+                  "style": "Friendly, calm coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea at a time. Praise small wins.",
+                  "voice": {
+                    "energy": "low",
+                    "cadence": "even",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Radio check. Give me a quick update on R-201 after that high temperature.",
+                  "setting": "You stand in the control room. You speak on the radio to Supervisor Priya Shah.",
+                  "summary": "You stabilized the reactor. Now you report key actions in safe order. You recall the steps you used. Keep it short and clear."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-verify-gauge",
+                    "label": "State that you verified with a local gauge.",
+                    "description": "You say you verified the DCS reading with a local gauge.",
+                    "completionSignal": "Learner says they checked or verified with the local gauge."
+                  },
+                  {
+                    "id": "obj-cooling-first",
+                    "label": "State that you increased cooling within SOP limits first.",
+                    "description": "You say you increased cooling water flow within SOP limits first.",
+                    "completionSignal": "Learner says they increased cooling water within SOP limits."
+                  },
+                  {
+                    "id": "obj-setpoint-steps",
+                    "label": "State that you lowered the setpoint in small steps.",
+                    "description": "You say you lowered the setpoint by 2°C and waited 2 minutes.",
+                    "completionSignal": "Learner says 2°C step and 2 minutes wait."
+                  },
+                  {
+                    "id": "obj-document",
+                    "label": "State that you logged alarm time and actions.",
+                    "description": "You say you documented alarm time, actions, and results in the control log.",
+                    "completionSignal": "Learner mentions logging alarm time and actions, or results."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "You practice a short radio update to Supervisor Priya Shah after stabilizing a high-temperature alarm on R-201. You recall exact steps from the safe order and name what you did."
+            }
+          ],
+          "description": "Learn to triage a reactor high-temperature alarm. You act in a safe order and document."
+        },
+        {
+          "goal": "Teach safe sampling, chain of custody, and clear escalation for off-spec pH.",
+          "name": "Sample and Handle Off‑Spec pH",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Run a Safe Chemical Unit: Sample and Handle Off‑Spec pH",
+              "markdown": "## Run a Safe Chemical Unit: Sample and Handle Off‑Spec pH\n\n{% role_snapshot title=\"Your Role at Work\" role=\"Chemical Plant and System Operator\" purpose=\"You collect accurate samples and protect product quality.\" %}\nYou work at NorthRiver Polymers in Building 3.\nYou report to Shift Supervisor Priya Nair.\nYou partner with QA Chemist Marco Alvarez.\n{% /role_snapshot %}\n\nYou keep the batch safe and on‑spec.\nYou follow steps in order.\nYou record clear data so others can act.\n\n{% spotlight title=\"Why this task matters\" eyebrow=\"Purpose first\" %}\nOff‑spec pH can damage equipment and waste product.\nAccurate sampling prevents wrong decisions.\nYour clear records protect chain of custody.\n{% /spotlight %}\n\n---\n\n## Key Terms You Use Today\n\n{% term_cards title=\"Vocabulary for this task\" %}\n- **Spec** — the allowed range for a value.\n- **pH** — how acidic or basic a sample is on a 0–14 scale.\n- **Chain of custody** — the record of who handles the sample and when.\n- **SOP** — Standard Operating Procedure. The written steps you follow.\n- **PPE** — Personal Protective Equipment. Gear you wear for safety.\n- **Batch** — a single production lot with one tag and time window.\n- **Handoff** — the clear message when you pass information to the next role.\n- **Priority** — the order you handle work when time is tight.\n- **Next step** — the single action you do after this action.\n{% /term_cards %}\n\n{% stat label=\"Spec pH range (example batch)\" value=\"6.5–7.5\" trend=\"neutral\" /%}\n\n## What Happens During Sampling\n\nYou check the **Spec** before you touch the valve.\nYou wear **PPE** as written in the **SOP**.\nYou prepare the label to protect **Chain of custody**.\n\n{% day_flow title=\"A Typical 2‑Hour Window\" %}\n1. 08:00 — Review SOP S‑14 and the pH spec range.\n2. 08:10 — Put on PPE: goggles, gloves, face shield, lab coat.\n3. 08:15 — Label bottle with tag, batch, time, and your name.\n4. 08:20 — Flush sample line for 30 seconds.\n5. 08:25 — Fill to the 100 mL mark. Cap and wipe.\n6. 08:30 — Measure pH with a calibrated meter.\n7. 08:35 — Record pH and time on the form.\n8. 09:00 — If off‑spec, stop additions and call QA.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Meters need calibration\" %}\nYou use a calibrated pH meter before every shift.\nYou check calibration at 2 buffer points, pH 7.00 and pH 4.00.\nYou do not measure if calibration fails.\n{% /callout %}\n\n## Step‑by‑Step: Pull a Reactor Sample\n\n{% scenario_walkthrough title=\"Safe Sampling Procedure\" scenario=\"Reactor R‑12 batch B‑042 needs a pH check.\" %}\n1. Confirm the spec: pH 6.5 to 7.5 is the target range.\n2. Put on PPE per SOP: goggles, nitrile gloves, face shield, lab coat.\n3. Write label: tag R‑12, batch B‑042, 08:25, your name.\n4. Open sample valve and flush the line for 30 seconds.\n5. Fill bottle to 100 mL, cap firmly, and wipe the bottle.\n{% /scenario_walkthrough %}\n\nYou measure **pH** with the calibrated meter within 5 minutes.\nYou rinse the probe with deionized water for 5 seconds.\nYou record the pH value and time.\n\n---\n\n## Example: Handle Off‑Spec pH\n\nBatch B‑042 must be 6.5 to 7.5.\nYour reading is 8.2 at 08:32.\nThis is off‑spec and needs escalation.\n\n{% do_dont title=\"Responding to Off‑Spec pH\" %}\n**Do:**\n- Stop additions on R‑12 immediately.\n- Call QA Chemist Marco Alvarez within 5 minutes.\n- Tell Shift Supervisor Priya Nair right after you call QA.\n- Read your handoff from the form: batch, pH, time, meter ID.\n\n**Don't:**\n- Do not add acid or base without approval.\n- Do not skip recording the value and time.\n- Do not relabel the sample.\n- Do not leave the meter in the sample.\n{% /do_dont %}\n\nYou make a clear **Handoff**.\nSay: “Batch B‑042 pH is 8.2 at 08:32. Additions are stopped. Next step?”\nThis shares facts and asks for the **Next step**.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What four items must go on the sample label?\" %}\nAnswer from this page.\n{% /checkpoint %}\n\n{% callout type=\"warning\" title=\"Chain of custody rules\" %}\nKeep the bottle capped when not in use.\nKeep the form with the bottle at all times.\nStore the bottle in the sample rack position 12.\n{% /callout %}\n\n## Documentation You Complete\n\nYou record pH to one decimal place, like 7.3.\nYou record time in 24‑hour format, like 08:32.\nYou sign your name and print it.\n\nYou file the form in Slot 4 within 10 minutes.\nYou scan a copy to QA by 09:00.\nYou keep your notes readable and complete.\n\n{% cta href=\"#practice\" label=\"Continue to practice the steps\" /%}",
+              "description": "Day 1 orientation for Chemical Plant and System Operator at NorthRiver Polymers. Learn to pull a reactor sample, read pH, and respond to off-spec results with clear steps, labels, chain of custody, and escalation to QA."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Sample and Handle Off‑Spec pH",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-spec",
+                        "image": "https://cdn.prod.website-files.com/5bb8fae48848098d80dffd47/630e4877e7274bc85d32b5ee_Labeled%20Bottles.jpg",
+                        "label": "Spec pH range is 6.5–7.5."
+                      },
+                      {
+                        "id": "opt-opposite",
+                        "image": "https://static.vecteezy.com/system/resources/thumbnails/050/748/721/small/four-industrial-valves-regulating-gas-flow-in-pipeline-free-vector.jpg",
+                        "label": "Spec pH range is 7.6–8.6."
+                      },
+                      {
+                        "id": "opt-different-role",
+                        "image": "https://www.tangovalve.com/wp-content/uploads/2024/12/pipe-valve-system1.jpg",
+                        "label": "Maintenance sets the spec range."
+                      },
+                      {
+                        "id": "opt-fabricated1",
+                        "image": "https://www.milabels.com/Content/uploads/2020179877/202003171048449210701.jpg",
+                        "label": "Spec uses color bands, not numbers."
+                      },
+                      {
+                        "id": "opt-fabricated2",
+                        "image": "https://www.donghongscientific.com/uploads/201921809/water-sample-bottles57273148030.jpg",
+                        "label": "Spec changes every 10 minutes."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-spec"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-flush30",
+                        "image": "https://www.tangovalve.com/wp-content/uploads/2024/12/pipe-valve-system5.jpg",
+                        "label": "Flush the sample line 30 seconds."
+                      },
+                      {
+                        "id": "opt-opposite10",
+                        "image": "https://whatispiping.com/wp-content/uploads/2020/08/Valves-in-Piping-Valve-types.png",
+                        "label": "Flush the line 10 seconds."
+                      },
+                      {
+                        "id": "opt-different-lab",
+                        "image": "https://chemistrytalk.org/wp-content/uploads/2025/01/Chemistry-Public-Health-Careers-Physician-Scientist-1024x680.jpg",
+                        "label": "Lab staff flushes, not you."
+                      },
+                      {
+                        "id": "opt-fabricated3",
+                        "image": "https://www.ny-engineers.com/hubfs/2022/Home/Compress%20Images/Vent-pipe.jpg",
+                        "label": "Flush until water looks clear."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-flush30"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-stop",
+                        "image": "https://asgonlinestore.com/product_images/uploaded_images/rack-aisle-sign.jpg",
+                        "label": "Stop additions if pH is off‑spec."
+                      },
+                      {
+                        "id": "opt-opposite-continue",
+                        "image": "https://encoradvisors.com/wp-content/uploads/2024/10/Wordpress-cover-page-2-png.webp",
+                        "label": "Continue additions if pH is off‑spec."
+                      },
+                      {
+                        "id": "opt-different-hr",
+                        "image": "https://m.economictimes.com/thumb/height-450,width-600,imgsize-89668,msid-129042512/employee-uses-office-phone-to-call-friends-boss-and-hr-call-meeting-many-say-update-your-resume.jpg",
+                        "label": "Call HR for off‑spec pH."
+                      },
+                      {
+                        "id": "opt-fabricated-wait",
+                        "image": "https://media.gettyimages.com/id/1881292590/photo/server-room.jpg?s=612x612&w=0&k=20&c=lZv7_V-xvrsyAOCYgePwoT8lJ2ykTM8RYC6gMoMylN4=",
+                        "label": "Wait one hour, then decide."
+                      },
+                      {
+                        "id": "opt-fabricated-neutralize",
+                        "image": "https://cdn.labmanager.com/assets/image/56011/kcp-kimtech-polaris-ind-sample-linkedin-1080x1080-copy4-s.webp",
+                        "label": "Add base to neutralize right away."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-stop"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Read the question. Match it to one clear fact. Choose the best match."
+              },
+              "description": "You check one fact per question. You use the side panel if needed. You build confidence and accuracy."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Steps for Safe Sampling and Quality",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_sampling_steps",
+                    "name": "Sampling Steps",
+                    "color": "#0B7F3F",
+                    "bgColor": "#E6F4EA",
+                    "borderColor": "#0B7F3F",
+                    "description": "Actions you take to collect the sample safely and correctly."
+                  },
+                  {
+                    "id": "bin_quality_controls",
+                    "name": "Quality Controls",
+                    "color": "#1D39C4",
+                    "bgColor": "#EEF2FF",
+                    "borderColor": "#1D39C4",
+                    "description": "Actions and rules that protect data quality and chain of custody."
+                  },
+                  {
+                    "id": "bin_best_fit",
+                    "name": "Best fit",
+                    "color": "#8C8C8C",
+                    "bgColor": "#F5F5F5",
+                    "borderColor": "#8C8C8C",
+                    "description": "Use this only if an item does not match other bins."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_flush_line_30s",
+                    "name": "Flush sample line for 30 seconds",
+                    "binId": "bin_sampling_steps",
+                    "image": "https://pov-valve.com/wp-content/uploads/2025/11/Industrial-Valve-6-450x274.jpg"
+                  },
+                  {
+                    "id": "item_fill_100ml",
+                    "name": "Fill to the 100 mL mark. Cap and wipe.",
+                    "binId": "bin_sampling_steps",
+                    "image": "https://www.donghongscientific.com/uploads/201921809/water-sample-bottles57273148030.jpg"
+                  },
+                  {
+                    "id": "item_measure_ph_calibrated_meter",
+                    "name": "Measure pH with a calibrated meter",
+                    "binId": "bin_sampling_steps",
+                    "image": "https://labdepotinc.com/media/wysiwyg/Articles/Categories/ph/resource_header_image_2023-ph-electrode-cleaning.png"
+                  },
+                  {
+                    "id": "item_rinse_probe_5s_di",
+                    "name": "Rinse the pH probe with deionized water for 5 seconds",
+                    "binId": "bin_quality_controls",
+                    "image": "https://www.laballey.com/cdn/shop/products/platic-1LCS_400x.jpg?v=1743500151"
+                  },
+                  {
+                    "id": "item_label_requirements",
+                    "name": "Label bottle with tag, batch, time, and your name",
+                    "binId": "bin_quality_controls",
+                    "image": "https://formspal.com/pdf-forms/other/blank-chain-of-custody-form/filling-out-blank-chain-of-custody-form-part-2.webp"
+                  },
+                  {
+                    "id": "item_record_ph_time_form",
+                    "name": "Record pH and time on the form",
+                    "binId": "bin_quality_controls",
+                    "image": "https://i0.wp.com/chemistry-matters.com/wp-content/uploads/2020/08/Chemistry-Matters-Chain-of-Custody-Form-675.png?fit=675,487&ssl=1"
+                  },
+                  {
+                    "id": "item_stop_additions_off_spec",
+                    "name": "Stop additions if off‑spec",
+                    "binId": "bin_quality_controls",
+                    "image": "https://m.economictimes.com/thumb/height-450,width-600,imgsize-89668,msid-129042512/employee-uses-office-phone-to-call-friends-boss-and-hr-call-meeting-many-say-update-your-resume.jpg"
+                  },
+                  {
+                    "id": "item_call_qa_5min",
+                    "name": "Call QA within 5 minutes",
+                    "binId": "bin_quality_controls",
+                    "image": "https://chemistrytalk.org/wp-content/uploads/2024/12/Chemistry-Public-Health-Careers-Medical-Lab-Science-1024x681.jpg"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "You use facts from the page. You sort each item once."
+              },
+              "description": "You practice clear sorting. You build confidence with exact terms."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice: Sample and Handle Off‑Spec pH",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "accuracy_core_facts",
+                    "weight": 1,
+                    "description": "Says the **Spec** 6.5–7.5. Says **pH** 8.2 for Batch B‑042. Says additions are stopped."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "safety_steps",
+                    "weight": 1,
+                    "description": "Says flush line 30 seconds. Says do not add acid or base without approval."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "documentation",
+                    "weight": 1,
+                    "description": "Says label has tag, batch, time, name. Says form stays with bottle for **Chain of custody**."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "effort_clarity",
+                    "weight": 1,
+                    "description": "Uses short, clear lines. Tries to answer each prompt."
+                  }
+                ],
+                "persona": {
+                  "name": "QA Chemist Marco Alvarez",
+                  "role": "QA Chemist",
+                  "style": "Friendly. Calm. Coach tone. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                  "voice": {
+                    "energy": "warm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, this is Marco in QA. You are the operator on Batch B‑042, right? Tell me the key facts so I can help.",
+                  "setting": "Phone call between the operator at Reactor R‑12 and QA Chemist Marco Alvarez in the lab.",
+                  "summary": "You are the Chemical Plant and System Operator at NorthRiver Polymers. You call QA to report an off‑spec **pH** and ask for next steps. You share the **Spec**, your reading, and safety steps. You keep **Chain of custody** strong."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj1",
+                    "label": "State spec range and reading",
+                    "description": "State the **Spec** range 6.5–7.5 and your **pH** reading 8.2.",
+                    "completionSignal": "Learner says: Spec 6.5–7.5 and pH 8.2."
+                  },
+                  {
+                    "id": "obj2",
+                    "label": "State stopped additions",
+                    "description": "State that you stopped additions on the reactor when **pH** is off‑spec.",
+                    "completionSignal": "Learner says: Additions are stopped."
+                  },
+                  {
+                    "id": "obj3",
+                    "label": "State labels and forms complete",
+                    "description": "State that the label has tag, batch, time, and name, and the form is with the bottle to protect **Chain of custody**.",
+                    "completionSignal": "Learner says: Label items and form kept with bottle."
+                  },
+                  {
+                    "id": "obj4",
+                    "label": "State sample line flush",
+                    "description": "State that you flushed the sample line for 30 seconds before filling to 100 mL.",
+                    "completionSignal": "Learner says: Flushed 30 seconds."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "You will play the operator calling QA about an off‑spec pH for Batch B‑042 at NorthRiver Polymers. You report facts, show safe steps, and ask for next steps."
+            }
+          ],
+          "description": "Learn to pull a reactor sample, read pH, and respond to off-spec results."
+        }
+      ],
+      "session": {
+        "goal": "Guide learners through monitor → adjust → document → communicate in a chemical unit using simple steps and terms.",
+        "name": "Run a Safe Chemical Unit",
+        "role": "Chemical Plant and System Operator",
+        "cluster": "Production & Manufacturing",
+        "description": "You will run a chemical unit. You will monitor, adjust, document, and communicate to keep the process safe and on-spec."
+      }
+    }
+  }
+}

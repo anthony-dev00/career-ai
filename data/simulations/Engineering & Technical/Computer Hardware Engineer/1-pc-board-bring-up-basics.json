@@ -1,0 +1,1880 @@
+{
+  "cluster": "Engineering & Technical",
+  "role": "Computer Hardware Engineer",
+  "variantIndex": 1,
+  "name": "PC Board Bring-Up Basics",
+  "description": "You practice safe power-up, simple tests, defect notes, and a short status chat.",
+  "goal": "Build entry-level confidence in board bring-up, test logging, and team updates.",
+  "hasImage": true,
+  "imageUrl": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2014/03/motherboard-troubleshooting-tips.jpg?q=50&fit=crop&w=640&dpr=1.5",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T18:02:34.327Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Power up a prototype safely and record basic voltage checks.",
+        "name": "Safe Power-Up and ESD",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "PC Board Bring-Up Basics: Safe Power-Up and ESD",
+            "markdown": "# PC Board Bring-Up Basics: Safe Power-Up and ESD\n\n{% stat label=\"Session length (minutes)\" value=\"30\" trend=\"up\" /%}\n\nYou learn how to power up a new board safely. You also learn how to record numbers.\n\nThis helps you protect parts and share clear results.\n\nYou work at BlueStar Labs Hardware Bench. You report to Senior Engineer Priya Nair.\n\nYou also work with Test Lead Marcus Lee.\n\n---\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Hardware Engineer Intern\" purpose=\"Power up a prototype safely and record basic voltage checks\" %}\nYou design and test computer hardware. You keep boards safe and working.\n\nYou follow a first power-on checklist. You protect the board from static and overload.\n\nYou share clear notes so the team can act fast.\n{% /role_snapshot %}\n\n## Why Safe Power-Up Comes First\n\nA mistake during power-on can damage parts in 1 second. You prevent damage with setup and checks.\n\nYou stop power fast if numbers look wrong.\n\nAt BlueStar Labs Hardware Bench, safety steps happen before touch. This includes **ESD** and power setup.\n\n{% spotlight title=\"Goal for Today\" eyebrow=\"Stay focused\" %}\nPower up a prototype safely and record basic voltage checks.\n\nYour goal is clear notes and a working board.\n{% /spotlight %}\n\n## Key Tools and Words\n\nYou see these tools on the bench. You use them in order.\n\n{% term_cards title=\"Key Bring-Up Terms\" %}\n- **ESD** — Electrostatic discharge. A tiny spark that can damage chips.\n- **Wrist strap** — A band that grounds you to the **ESD** mat.\n- **Power supply** — A box that gives set voltage and current to the board.\n- **Current limit** — The safety cap for how much current can flow.\n- **Multimeter** — A meter that measures voltage and continuity.\n- **Revision** — The board version label, like Rev A or Rev B.\n- **Power rail** — A named voltage line, like 12V or 3.3V.\n{% /term_cards %}\n\n## What Happens on a Typical Bring-Up\n\nYou prepare the bench. You confirm **ESD** setup and label the board.\n\nYou set the **power supply** voltage and **current limit**. You connect ground first, then positive.\n\nYou watch the current after turn-on. You measure each **power rail** with the **multimeter**.\n\n{% day_flow title=\"A Typical 60-Minute Session\" %}\n1. 00:00–05:00 — Put on the **wrist strap** and clip to the mat.\n2. 05:00–10:00 — Label with **revision** and your name.\n3. 10:00–20:00 — Set input to 12.0 V. Set **current limit** to 0.50 A.\n4. 20:00–25:00 — Connect ground clip first. Then connect positive lead.\n5. 25:00–30:00 — Turn on power. Watch current for 10 seconds.\n6. 30:00–50:00 — Measure 12V, 5V, 3.3V, 1.8V, 1.2V rails.\n7. 50:00–60:00 — Log voltages, date, and **revision**. Tag as tested.\n{% /day_flow %}\n\n---\n\n## How To: First Power-On Steps\n\nHere is the sequence. Follow it every time.\n\n{% scenario_walkthrough title=\"Bring Up a New Rev A Board\" scenario=\"A new Rev A board arrives. You bring it up and log voltages.\" %}\n1. Confirm **ESD**: mat grounded and **wrist strap** snug.\n2. Label: write \"Rev A\" and your name on tape.\n3. Set **power supply** to 12.0 V. Set **current limit** to 0.50 A.\n4. Connect ground first. Then connect positive to the input jack.\n5. Turn on power. Watch current. If it hits 0.50 A, turn off.\n6. Set **multimeter** to DC volts. Black to ground. Red to test points.\n7. Measure **power rail** values: 12V, 5V, 3.3V, 1.8V, 1.2V.\n8. Log the numbers, time, date, and **revision**.\n{% /scenario_walkthrough %}\n\n{% callout type=\"warning\" title=\"Stop to Protect the Board\" %}\nTurn power off if current exceeds the **current limit**.\n\nDo not raise the limit yet. Find the cause first.\n{% /callout %}\n\n## Decisions You Make\n\nYou stop power if current jumps fast. You pause testing if a rail is low by 0.5 V or more.\n\nYou only change one setting at a time. You record every change and result.\n\n{% do_dont title=\"Handling Unexpected Current\" %}\n**Do:**\n- Turn power off within 1 second if current hits 0.50 A.\n- Check wiring and polarity before retry.\n- Tell Senior Engineer Priya Nair with your log.\n\n**Don't:**\n- Raise the **current limit** to push through a fault.\n- Skip the **ESD** setup.\n- Measure without the **multimeter** in DC volts mode.\n{% /do_dont %}\n\n## Example Notes to Log\n\nWrite short, clear lines. Use counts and units.\n\n- Date: 2026-03-09, Time: 10:35.\n- Board: Rev A, Owner: Your Name.\n- Input: 12.0 V, **current limit** 0.50 A, startup current 0.18 A.\n- Rails: 12.02 V, 5.01 V, 3.29 V, 1.79 V, 1.20 V.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which lead do you connect first: ground or positive?\" %}\nAnswer using the steps you just read.\n{% /checkpoint %}",
+            "description": "Day 1 handbook page for a Computer Hardware Engineer Intern at BlueStar Labs Hardware Bench. Learn ESD setup, safe first power-on, measuring rails, logging results, and when to stop power. Includes named teammates, concr"
+          },
+          {
+            "type": "CHOICE",
+            "title": "PC Board Bring-Up Basics: Quick Check",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-12v",
+                      "image": "https://c1.neweggimages.com/productimage/nb300/VARYD2203110R28OFA4.jpg",
+                      "label": "Set power supply to 12.0 V"
+                    },
+                    {
+                      "id": "opt-9v",
+                      "image": "https://c1.neweggimages.com/productimage/nb300/VARYD2203110R28OFA4.jpg",
+                      "label": "Set power supply to 9.0 V"
+                    },
+                    {
+                      "id": "opt-bios",
+                      "image": "https://www.timeelectronics.com/ate-bench-calibrators-multimeters/image/s/5065-65-digit-multimeter/5065-digital-multimeter_front.webp",
+                      "label": "Update BIOS before power-on"
+                    },
+                    {
+                      "id": "opt-raise-limit",
+                      "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699F1-247x247.jpg",
+                      "label": "Raise current limit to push through faults"
+                    },
+                    {
+                      "id": "opt-charge-battery",
+                      "image": "https://toolsweek.com/storage/2023/12/image-43-9.jpg",
+                      "label": "Charge a battery pack first"
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-12v"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-050a",
+                      "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699F1-247x247.jpg",
+                      "label": "Set current limit to 0.50 A"
+                    },
+                    {
+                      "id": "opt-500a",
+                      "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699F1-247x247.jpg",
+                      "label": "Set current limit to 5.00 A"
+                    },
+                    {
+                      "id": "opt-it-admin",
+                      "image": "https://www.timeelectronics.com/ate-bench-calibrators-multimeters/image/s/5065-65-digit-multimeter/5065-digital-multimeter_front.webp",
+                      "label": "Ask IT to raise server current"
+                    },
+                    {
+                      "id": "opt-raise-on-fault",
+                      "image": "https://m.media-amazon.com/images/I/61iMHrf69LL.jpg",
+                      "label": "Raise limit if current spikes"
+                    },
+                    {
+                      "id": "opt-auto-limit",
+                      "image": "https://m.media-amazon.com/images/I/61iMHrf69LL.jpg",
+                      "label": "Use auto current limit mode"
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-050a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-ground-first",
+                      "image": "https://itp.nyu.edu/physcomp/wp-content/uploads/check_powersupply-300x225.jpg",
+                      "label": "Connect ground first, then positive"
+                    },
+                    {
+                      "id": "opt-pos-first",
+                      "image": "https://itp.nyu.edu/physcomp/wp-content/uploads/check_powersupply-300x225.jpg",
+                      "label": "Connect positive first, then ground"
+                    },
+                    {
+                      "id": "opt-software-first",
+                      "image": "https://www.timeelectronics.com/ate-bench-calibrators-multimeters/image/s/5065-65-digit-multimeter/5065-digital-multimeter_front.webp",
+                      "label": "Install drivers before leads"
+                    },
+                    {
+                      "id": "opt-clip-anywhere",
+                      "image": "https://images.cdn-krs.com/cdn-cgi/image/fit=scale-down,width=316,height=316/upload/2025/07/04/20250704112924-f0a78222.jpg",
+                      "label": "Clip to any metal part"
+                    },
+                    {
+                      "id": "opt-battery-only",
+                      "image": "https://c1.neweggimages.com/productimage/nb300/VARYD2203110R28OFA4.jpg",
+                      "label": "Use a battery, not bench power"
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-ground-first"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can look at the side panel. Read, then pick the exact match."
+            },
+            "description": "You check safe power-up facts. You recall key numbers and steps."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Steps: ESD Setup vs Power-On Checks",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-esd",
+                  "name": "ESD Setup",
+                  "color": "#0B7F3F",
+                  "bgColor": "#E6F4EA",
+                  "borderColor": "#0B7F3F",
+                  "description": "Steps you do to control **ESD** before handling the board."
+                },
+                {
+                  "id": "bin-power",
+                  "name": "Power-On Checks",
+                  "color": "#1A56DB",
+                  "bgColor": "#E8F0FE",
+                  "borderColor": "#1A56DB",
+                  "description": "Steps you do when you set power and measure rails."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#6B7280",
+                  "bgColor": "#F3F4F6",
+                  "borderColor": "#6B7280",
+                  "description": "Use this only if you feel unsure. Then recheck the description."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-wrist-strap",
+                  "name": "Wrist strap",
+                  "binId": "bin-esd",
+                  "image": "https://elimstat.com/wp-content/uploads/2017/12/Grounding-Nylon-ESD-Wrist-Straps.jpg"
+                },
+                {
+                  "id": "item-esd-mat",
+                  "name": "ESD mat",
+                  "binId": "bin-esd",
+                  "image": "https://elimstat.com/wp-content/uploads/2015/09/Common-Point-Ground-for-ESD-Wrist-Strap-300x300.jpg"
+                },
+                {
+                  "id": "item-set-12v",
+                  "name": "Set power supply to 12.0 V",
+                  "binId": "bin-power",
+                  "image": "https://m.media-amazon.com/images/I/61iMHrf69LL.jpg"
+                },
+                {
+                  "id": "item-current-limit",
+                  "name": "Set current limit to 0.50 A",
+                  "binId": "bin-power",
+                  "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699F1-247x247.jpg"
+                },
+                {
+                  "id": "item-ground-first",
+                  "name": "Connect ground first, then positive",
+                  "binId": "bin-power",
+                  "image": "https://itp.nyu.edu/physcomp/wp-content/uploads/check_powersupply-300x225.jpg"
+                },
+                {
+                  "id": "item-multimeter-dc",
+                  "name": "Multimeter in DC volts mode",
+                  "binId": "bin-power",
+                  "image": "https://cdn.sparkfun.com/r/600-600/assets/parts/9/9/0/7/12966-01.jpg"
+                },
+                {
+                  "id": "item-measure-rails",
+                  "name": "Measure rails: 12V, 5V, 3.3V, 1.8V, 1.2V",
+                  "binId": "bin-power",
+                  "image": "https://www.911eda.com/wp-content/uploads/2022/10/pcb-test-point-explained-1.webp"
+                },
+                {
+                  "id": "item-label-revision",
+                  "name": "Label with revision and owner",
+                  "binId": "bin-esd",
+                  "image": "https://cdn11.bigcommerce.com/s-t5p1k71irj/images/stencil/500x659/products/1112/3400/image_file__17964.1623607624.1280.1280__65552_3341__12082.1639501049.jpg?c=1"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items left. Great job."
+              },
+              "helpTip": "You use ESD steps before you touch the board. You do power-on checks after ESD is set."
+            },
+            "description": "You sort steps into clear bins. This helps you follow the checklist fast."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "PC Board Bring-Up Basics — Practice Conversation: Safe Power-Up and ESD",
+            "content": {
+              "limits": {
+                "maxTurns": 14,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner makes a clear attempt on each item."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_esd",
+                  "weight": 1,
+                  "description": "Mentions both items used before handling the board."
+                },
+                {
+                  "id": "r3",
+                  "key": "accuracy_current",
+                  "weight": 1,
+                  "description": "States the exact current limit value set before turn-on."
+                },
+                {
+                  "id": "r4",
+                  "key": "accuracy_rail",
+                  "weight": 1,
+                  "description": "Reports one measured rail voltage with units."
+                },
+                {
+                  "id": "r5",
+                  "key": "accuracy_log",
+                  "weight": 1,
+                  "description": "Mentions logging results with date and board revision."
+                }
+              ],
+              "persona": {
+                "name": "Senior Engineer Priya Nair",
+                "role": "Senior Engineer",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Praise correct recall.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, quick bring-up check on Rev A. I care about safety first, then numbers.",
+                "setting": "Hallway chat at the lab bench. You give a short status to Senior Engineer Priya Nair.",
+                "summary": "You are a junior hardware engineer at BlueStar Labs Hardware Bench. You powered a new Rev A board for the first time. You followed the safe steps. You noted results."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State ESD setup used",
+                  "description": "State that you used a wrist strap and ESD mat.",
+                  "completionSignal": "Learner says they used a wrist strap and ESD mat."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State current limit value",
+                  "description": "State that you set a current limit before power-on.",
+                  "completionSignal": "Learner says the current limit was 0.50 A."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Report one rail voltage",
+                  "description": "Report one measured rail voltage with numbers.",
+                  "completionSignal": "Learner gives one rail reading, like 5.01 V on the 5V rail."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State logging details",
+                  "description": "State that you logged results with date and revision.",
+                  "completionSignal": "Learner says they logged voltages with date and board revision."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "A short, friendly role-play to recall key bring-up steps. You report quick status to your lead after first power-on of Rev A at BlueStar Labs Hardware Bench."
+          }
+        ],
+        "description": "You learn safe ESD setup and a first power-on checklist for a new board."
+      },
+      {
+        "goal": "Power up a prototype safely and record basic voltage checks.",
+        "name": "Safe Power-Up and ESD",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "PC Board Bring-Up Basics: Safe Power-Up and ESD",
+            "markdown": "# PC Board Bring-Up Basics: Safe Power-Up and ESD\n\n{% stat label=\"Session length (minutes)\" value=\"30\" trend=\"up\" /%}\n\nYou learn how to power up a new board safely. You also learn how to record numbers.\n\nThis helps you protect parts and share clear results.\n\nYou work at BlueStar Labs Hardware Bench. You report to Senior Engineer Priya Nair.\n\nYou also work with Test Lead Marcus Lee.\n\n---\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Hardware Engineer Intern\" purpose=\"Power up a prototype safely and record basic voltage checks\" %}\nYou design and test computer hardware. You keep boards safe and working.\n\nYou follow a first power-on checklist. You protect the board from static and overload.\n\nYou share clear notes so the team can act fast.\n{% /role_snapshot %}\n\n## Why Safe Power-Up Comes First\n\nA mistake during power-on can damage parts in 1 second. You prevent damage with setup and checks.\n\nYou stop power fast if numbers look wrong.\n\nAt BlueStar Labs Hardware Bench, safety steps happen before touch. This includes **ESD** and power setup.\n\n{% spotlight title=\"Goal for Today\" eyebrow=\"Stay focused\" %}\nPower up a prototype safely and record basic voltage checks.\n\nYour goal is clear notes and a working board.\n{% /spotlight %}\n\n## Key Tools and Words\n\nYou see these tools on the bench. You use them in order.\n\n{% term_cards title=\"Key Bring-Up Terms\" %}\n- **ESD** — Electrostatic discharge. A tiny spark that can damage chips.\n- **Wrist strap** — A band that grounds you to the **ESD** mat.\n- **Power supply** — A box that gives set voltage and current to the board.\n- **Current limit** — The safety cap for how much current can flow.\n- **Multimeter** — A meter that measures voltage and continuity.\n- **Revision** — The board version label, like Rev A or Rev B.\n- **Power rail** — A named voltage line, like 12V or 3.3V.\n{% /term_cards %}\n\n## What Happens on a Typical Bring-Up\n\nYou prepare the bench. You confirm **ESD** setup and label the board.\n\nYou set the **power supply** voltage and **current limit**. You connect ground first, then positive.\n\nYou watch the current after turn-on. You measure each **power rail** with the **multimeter**.\n\n{% day_flow title=\"A Typical 60-Minute Session\" %}\n1. 00:00–05:00 — Put on the **wrist strap** and clip to the mat.\n2. 05:00–10:00 — Label with **revision** and your name.\n3. 10:00–20:00 — Set input to 12.0 V. Set **current limit** to 0.50 A.\n4. 20:00–25:00 — Connect ground clip first. Then connect positive lead.\n5. 25:00–30:00 — Turn on power. Watch current for 10 seconds.\n6. 30:00–50:00 — Measure 12V, 5V, 3.3V, 1.8V, 1.2V rails.\n7. 50:00–60:00 — Log voltages, date, and **revision**. Tag as tested.\n{% /day_flow %}\n\n---\n\n## How To: First Power-On Steps\n\nHere is the sequence. Follow it every time.\n\n{% scenario_walkthrough title=\"Bring Up a New Rev A Board\" scenario=\"A new Rev A board arrives. You bring it up and log voltages.\" %}\n1. Confirm **ESD**: mat grounded and **wrist strap** snug.\n2. Label: write \"Rev A\" and your name on tape.\n3. Set **power supply** to 12.0 V. Set **current limit** to 0.50 A.\n4. Connect ground first. Then connect positive to the input jack.\n5. Turn on power. Watch current. If it hits 0.50 A, turn off.\n6. Set **multimeter** to DC volts. Black to ground. Red to test points.\n7. Measure **power rail** values: 12V, 5V, 3.3V, 1.8V, 1.2V.\n8. Log the numbers, time, date, and **revision**.\n{% /scenario_walkthrough %}\n\n{% callout type=\"warning\" title=\"Stop to Protect the Board\" %}\nTurn power off if current exceeds the **current limit**.\n\nDo not raise the limit yet. Find the cause first.\n{% /callout %}\n\n## Decisions You Make\n\nYou stop power if current jumps fast. You pause testing if a rail is low by 0.5 V or more.\n\nYou only change one setting at a time. You record every change and result.\n\n{% do_dont title=\"Handling Unexpected Current\" %}\n**Do:**\n- Turn power off within 1 second if current hits 0.50 A.\n- Check wiring and polarity before retry.\n- Tell Senior Engineer Priya Nair with your log.\n\n**Don't:**\n- Raise the **current limit** to push through a fault.\n- Skip the **ESD** setup.\n- Measure without the **multimeter** in DC volts mode.\n{% /do_dont %}\n\n## Example Notes to Log\n\nWrite short, clear lines. Use counts and units.\n\n- Date: 2026-03-09, Time: 10:35.\n- Board: Rev A, Owner: Your Name.\n- Input: 12.0 V, **current limit** 0.50 A, startup current 0.18 A.\n- Rails: 12.02 V, 5.01 V, 3.29 V, 1.79 V, 1.20 V.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which lead do you connect first: ground or positive?\" %}\nAnswer using the steps you just read.\n{% /checkpoint %}",
+            "description": "Day 1 handbook page for a Computer Hardware Engineer Intern at BlueStar Labs Hardware Bench. Learn ESD setup, safe first power-on, measuring rails, logging results, and when to stop power. Includes named teammates, concr"
+          },
+          {
+            "type": "CHOICE",
+            "title": "PC Board Bring-Up Basics: Quick Check",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-12v",
+                      "image": "https://c1.neweggimages.com/productimage/nb300/VARYD2203110R28OFA4.jpg",
+                      "label": "Set power supply to 12.0 V"
+                    },
+                    {
+                      "id": "opt-9v",
+                      "image": "https://c1.neweggimages.com/productimage/nb300/VARYD2203110R28OFA4.jpg",
+                      "label": "Set power supply to 9.0 V"
+                    },
+                    {
+                      "id": "opt-bios",
+                      "image": "https://www.timeelectronics.com/ate-bench-calibrators-multimeters/image/s/5065-65-digit-multimeter/5065-digital-multimeter_front.webp",
+                      "label": "Update BIOS before power-on"
+                    },
+                    {
+                      "id": "opt-raise-limit",
+                      "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699F1-247x247.jpg",
+                      "label": "Raise current limit to push through faults"
+                    },
+                    {
+                      "id": "opt-charge-battery",
+                      "image": "https://toolsweek.com/storage/2023/12/image-43-9.jpg",
+                      "label": "Charge a battery pack first"
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-12v"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-050a",
+                      "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699F1-247x247.jpg",
+                      "label": "Set current limit to 0.50 A"
+                    },
+                    {
+                      "id": "opt-500a",
+                      "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699F1-247x247.jpg",
+                      "label": "Set current limit to 5.00 A"
+                    },
+                    {
+                      "id": "opt-it-admin",
+                      "image": "https://www.timeelectronics.com/ate-bench-calibrators-multimeters/image/s/5065-65-digit-multimeter/5065-digital-multimeter_front.webp",
+                      "label": "Ask IT to raise server current"
+                    },
+                    {
+                      "id": "opt-raise-on-fault",
+                      "image": "https://m.media-amazon.com/images/I/61iMHrf69LL.jpg",
+                      "label": "Raise limit if current spikes"
+                    },
+                    {
+                      "id": "opt-auto-limit",
+                      "image": "https://m.media-amazon.com/images/I/61iMHrf69LL.jpg",
+                      "label": "Use auto current limit mode"
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-050a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-ground-first",
+                      "image": "https://itp.nyu.edu/physcomp/wp-content/uploads/check_powersupply-300x225.jpg",
+                      "label": "Connect ground first, then positive"
+                    },
+                    {
+                      "id": "opt-pos-first",
+                      "image": "https://itp.nyu.edu/physcomp/wp-content/uploads/check_powersupply-300x225.jpg",
+                      "label": "Connect positive first, then ground"
+                    },
+                    {
+                      "id": "opt-software-first",
+                      "image": "https://www.timeelectronics.com/ate-bench-calibrators-multimeters/image/s/5065-65-digit-multimeter/5065-digital-multimeter_front.webp",
+                      "label": "Install drivers before leads"
+                    },
+                    {
+                      "id": "opt-clip-anywhere",
+                      "image": "https://images.cdn-krs.com/cdn-cgi/image/fit=scale-down,width=316,height=316/upload/2025/07/04/20250704112924-f0a78222.jpg",
+                      "label": "Clip to any metal part"
+                    },
+                    {
+                      "id": "opt-battery-only",
+                      "image": "https://c1.neweggimages.com/productimage/nb300/VARYD2203110R28OFA4.jpg",
+                      "label": "Use a battery, not bench power"
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-ground-first"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can look at the side panel. Read, then pick the exact match."
+            },
+            "description": "You check safe power-up facts. You recall key numbers and steps."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Steps: ESD Setup vs Power-On Checks",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-esd",
+                  "name": "ESD Setup",
+                  "color": "#0B7F3F",
+                  "bgColor": "#E6F4EA",
+                  "borderColor": "#0B7F3F",
+                  "description": "Steps you do to control **ESD** before handling the board."
+                },
+                {
+                  "id": "bin-power",
+                  "name": "Power-On Checks",
+                  "color": "#1A56DB",
+                  "bgColor": "#E8F0FE",
+                  "borderColor": "#1A56DB",
+                  "description": "Steps you do when you set power and measure rails."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#6B7280",
+                  "bgColor": "#F3F4F6",
+                  "borderColor": "#6B7280",
+                  "description": "Use this only if you feel unsure. Then recheck the description."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-wrist-strap",
+                  "name": "Wrist strap",
+                  "binId": "bin-esd",
+                  "image": "https://elimstat.com/wp-content/uploads/2017/12/Grounding-Nylon-ESD-Wrist-Straps.jpg"
+                },
+                {
+                  "id": "item-esd-mat",
+                  "name": "ESD mat",
+                  "binId": "bin-esd",
+                  "image": "https://elimstat.com/wp-content/uploads/2015/09/Common-Point-Ground-for-ESD-Wrist-Strap-300x300.jpg"
+                },
+                {
+                  "id": "item-set-12v",
+                  "name": "Set power supply to 12.0 V",
+                  "binId": "bin-power",
+                  "image": "https://m.media-amazon.com/images/I/61iMHrf69LL.jpg"
+                },
+                {
+                  "id": "item-current-limit",
+                  "name": "Set current limit to 0.50 A",
+                  "binId": "bin-power",
+                  "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699F1-247x247.jpg"
+                },
+                {
+                  "id": "item-ground-first",
+                  "name": "Connect ground first, then positive",
+                  "binId": "bin-power",
+                  "image": "https://itp.nyu.edu/physcomp/wp-content/uploads/check_powersupply-300x225.jpg"
+                },
+                {
+                  "id": "item-multimeter-dc",
+                  "name": "Multimeter in DC volts mode",
+                  "binId": "bin-power",
+                  "image": "https://cdn.sparkfun.com/r/600-600/assets/parts/9/9/0/7/12966-01.jpg"
+                },
+                {
+                  "id": "item-measure-rails",
+                  "name": "Measure rails: 12V, 5V, 3.3V, 1.8V, 1.2V",
+                  "binId": "bin-power",
+                  "image": "https://www.911eda.com/wp-content/uploads/2022/10/pcb-test-point-explained-1.webp"
+                },
+                {
+                  "id": "item-label-revision",
+                  "name": "Label with revision and owner",
+                  "binId": "bin-esd",
+                  "image": "https://cdn11.bigcommerce.com/s-t5p1k71irj/images/stencil/500x659/products/1112/3400/image_file__17964.1623607624.1280.1280__65552_3341__12082.1639501049.jpg?c=1"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items left. Great job."
+              },
+              "helpTip": "You use ESD steps before you touch the board. You do power-on checks after ESD is set."
+            },
+            "description": "You sort steps into clear bins. This helps you follow the checklist fast."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "PC Board Bring-Up Basics — Practice Conversation: Safe Power-Up and ESD",
+            "content": {
+              "limits": {
+                "maxTurns": 14,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner makes a clear attempt on each item."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_esd",
+                  "weight": 1,
+                  "description": "Mentions both items used before handling the board."
+                },
+                {
+                  "id": "r3",
+                  "key": "accuracy_current",
+                  "weight": 1,
+                  "description": "States the exact current limit value set before turn-on."
+                },
+                {
+                  "id": "r4",
+                  "key": "accuracy_rail",
+                  "weight": 1,
+                  "description": "Reports one measured rail voltage with units."
+                },
+                {
+                  "id": "r5",
+                  "key": "accuracy_log",
+                  "weight": 1,
+                  "description": "Mentions logging results with date and board revision."
+                }
+              ],
+              "persona": {
+                "name": "Senior Engineer Priya Nair",
+                "role": "Senior Engineer",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Praise correct recall.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, quick bring-up check on Rev A. I care about safety first, then numbers.",
+                "setting": "Hallway chat at the lab bench. You give a short status to Senior Engineer Priya Nair.",
+                "summary": "You are a junior hardware engineer at BlueStar Labs Hardware Bench. You powered a new Rev A board for the first time. You followed the safe steps. You noted results."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State ESD setup used",
+                  "description": "State that you used a wrist strap and ESD mat.",
+                  "completionSignal": "Learner says they used a wrist strap and ESD mat."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State current limit value",
+                  "description": "State that you set a current limit before power-on.",
+                  "completionSignal": "Learner says the current limit was 0.50 A."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Report one rail voltage",
+                  "description": "Report one measured rail voltage with numbers.",
+                  "completionSignal": "Learner gives one rail reading, like 5.01 V on the 5V rail."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State logging details",
+                  "description": "State that you logged results with date and revision.",
+                  "completionSignal": "Learner says they logged voltages with date and board revision."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "A short, friendly role-play to recall key bring-up steps. You report quick status to your lead after first power-on of Rev A at BlueStar Labs Hardware Bench."
+          }
+        ],
+        "description": "You learn safe ESD setup and a first power-on checklist for a new board."
+      },
+      {
+        "goal": "Identify rails, read labels, and mark pass or fail with clear notes.",
+        "name": "Voltage Rails and Labels",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "PC Board Bring-Up Basics: Voltage Rails and Labels",
+            "markdown": "## PC Board Bring-Up Basics: Voltage Rails and Labels\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Hardware Engineer Intern\" purpose=\"Verify power rails and record clear results\" %}\nYou work at NorthBridge Labs. You help the team start new boards safely.\nYour lead is Priya Shah, Senior Hardware Engineer. Your manager is Miguel Torres, Lab Manager.\nYou prevent damage and save time by checking power early.\n{% /role_snapshot %}\n\n{% spotlight title=\"Why this task matters\" eyebrow=\"Purpose first\" %}\nPower problems can damage parts in under 1 second. You avoid that.\nYou confirm each rail is correct before any boot tests.\nYou share clear notes so teammates act fast.\n{% /spotlight %}\n\n---\n\n## What you check today\n\nYou verify named power rails on PCB Rev A. You match labels to points.\nYou read to two decimal places. You log pass or fail for each rail.\nYou stop and escalate if a rail fails tolerance.\n\n{% term_cards title=\"Key Terms\" %}\n- **Power rail** — A named voltage source that feeds parts on the board.\n- **Test point** — A small pad or loop used to take a measurement.\n- **Target** — The planned voltage value for a power rail.\n- **Tolerance** — The allowed range around the target value.\n- **Silkscreen** — Printed text on the PCB that labels parts and points.\n- **GND** — Ground. The zero-voltage reference point for measurements.\n- **Priority** — The order you handle tasks based on risk and time.\n- **Handoff** — A short status you give to the next person.\n{% /term_cards %}\n\n{% stat label=\"Tolerance rule\" value=\"±5%\" /%}\n\n## Tools and labels\n\nYou use a digital multimeter set to DC volts. You use black and red leads.\nYou find labels like TP1, TP2, TP3, TP4, and TP5 on the silkscreen.\nYou open the rail list: 12V, 5V, 3.30V, 1.80V, and 1.20V.\n\n{% callout type=\"info\" title=\"Set up safely\" %}\nSet current limit on the bench supply to 0.50 A for first power.\nAttach an ESD strap. Keep probes steady to avoid slips.\nAlways set the meter to DC volts before contacts.\n{% /callout %}\n\n---\n\n## How the work flows\n\nYou follow a clear sequence from start to finish. You do one rail at a time.\nYou record each value right after you read it. You keep rail names exact.\nYou compare each reading to the target using the ±5% tolerance.\n\n{% day_flow title=\"A Typical 60-Minute Bring-Up Block\" %}\n1. 00:00–00:05 — Review the rail list and test points.\n2. 00:05–00:10 — Set meter to DC volts and confirm leads.\n3. 00:10–00:40 — Measure rails and log results.\n4. 00:40–00:45 — If any fail, power off and note details.\n5. 00:45–01:00 — Share a handoff to Priya Shah.\n{% /day_flow %}\n\n## Example: measure and log five rails\n\nYou work on PCB Rev A at NorthBridge Labs. You use TP1 to TP5.\nYou log values to two decimal places like 3.29 V.\nYou stop if any reading is out of range.\n\n{% scenario_walkthrough title=\"Five-Rail Check\" scenario=\"You log 12V, 5V, 3.30V, 1.80V, 1.20V using TP1–TP5\" %}\n1. Open the rail list. Match each rail name to a labeled test point.\n2. Set the multimeter to DC volts. Check black to COM. Red to VΩ.\n3. Touch the black lead to GND. Touch the red lead to the test point.\n4. Read the voltage. Record two decimals. Example: 3.29 V.\n5. Compare to target with ±5% tolerance. Mark pass or fail.\n6. Write rail name, test point, target, reading, and pass or fail.\n7. If any fail, stop and power off. Tell Priya Shah with your note.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Safe measurement technique\" %}\n**Do:**\n- Keep black lead on GND while measuring.\n- Read to two decimal places like 1.19 V.\n- Measure one rail at a time and log right away.\n\n**Don't:**\n- Switch ranges while probes touch the board.\n- Guess readings from memory.\n- Move on after a fail without telling Miguel Torres.\n{% /do_dont %}\n\n## Pass limits with numbers\n\nUse ±5% around each target.\n\n- 12V passes from 11.40 V to 12.60 V.\n- 5V passes from 4.75 V to 5.25 V.\n- 3.30V passes from 3.14 V to 3.47 V.\n- 1.80V passes from 1.71 V to 1.89 V.\n- 1.20V passes from 1.14 V to 1.26 V.\n\n## Clear handoff example\n\nPriority is safety first, then speed. You stop on any fail.\nSay: \"3.30V at TP3 reads 3.29 V. Pass. 1.20V at TP5 reads 1.30 V. Fail. Powered off. Next step?\"\nKeep it under 20 seconds.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Where do you place the black lead during measurements?\" %}\nAnswer using the steps above.\n{% /checkpoint %}",
+            "description": "Day 1 orientation for Computer Hardware Engineer Interns at NorthBridge Labs on verifying voltage rails, reading labels, measuring safely, applying ±5% tolerance, logging to two decimals, and handing off clear status to"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Voltage Rails and Labels",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "o1",
+                      "image": "https://i.sstatic.net/KuXhL.jpg",
+                      "label": "Use ±5% for each rail."
+                    },
+                    {
+                      "id": "o2",
+                      "image": "https://i.redd.it/brlmr35gapx81.png",
+                      "label": "Use ±10% for each rail."
+                    },
+                    {
+                      "id": "o3",
+                      "image": "https://i.sstatic.net/zFlIP.png",
+                      "label": "Use ±2% only on 12V."
+                    },
+                    {
+                      "id": "o4",
+                      "image": "https://easy-peasy.ai/cdn-cgi/image/quality=70,format=auto,width=500/https://media.easy-peasy.ai/27feb2bb-aeb4-4a83-9fb6-8f3f2a15885e/5df248b7-06fb-465e-b6b4-2585c449818c.png",
+                      "label": "Skip tolerance on first power."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "o1",
+                      "image": "https://toolsweek.com/storage/2023/12/image-43-12.jpg",
+                      "label": "Place black lead on GND."
+                    },
+                    {
+                      "id": "o2",
+                      "image": "https://www.911eda.com/wp-content/uploads/2022/10/pcb-test-point-explained-1.webp",
+                      "label": "Place black lead on TP1."
+                    },
+                    {
+                      "id": "o3",
+                      "image": "https://toolsweek.com/storage/2023/12/image-43-11.jpg",
+                      "label": "Hold black lead in the air."
+                    },
+                    {
+                      "id": "o4",
+                      "image": "https://b.thumbs.redditmedia.com/l_aK9zVC4n9DDEYXC2ypTHXX5k_44T207uisjcz2mio.jpg",
+                      "label": "Clip black lead to +5V."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "o1",
+                      "image": "https://toolsweek.com/storage/2023/12/image-43-9.jpg",
+                      "label": "Record two decimals."
+                    },
+                    {
+                      "id": "o2",
+                      "image": "https://i.sstatic.net/KuXhL.jpg",
+                      "label": "Record whole volts only."
+                    },
+                    {
+                      "id": "o3",
+                      "image": "https://i.sstatic.net/zFlIP.png",
+                      "label": "Round to one decimal."
+                    },
+                    {
+                      "id": "o4",
+                      "image": "https://easy-peasy.ai/cdn-cgi/image/quality=70,format=auto,width=500/https://media.easy-peasy.ai/27feb2bb-aeb4-4a83-9fb6-8f3f2a15885e/5df248b7-06fb-465e-b6b4-2585c449818c.png",
+                      "label": "Write no numbers in logs."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can view the description on the side. Use it to confirm facts."
+            },
+            "description": "You check recall on safe steps, labels, and ±5% tolerance. Read each question. Pick the one correct answer."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Rail Readings: Pass or Fail",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-pass",
+                  "name": "Within Tolerance",
+                  "color": "#0F766E",
+                  "bgColor": "#ECFDF5",
+                  "borderColor": "#0F766E",
+                  "description": "Readings that sit inside the ±5% pass range for that target."
+                },
+                {
+                  "id": "bin-fail",
+                  "name": "Outside Tolerance",
+                  "color": "#991B1B",
+                  "bgColor": "#FEF2F2",
+                  "borderColor": "#991B1B",
+                  "description": "Readings that fall below or above the ±5% pass range."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#6B7280",
+                  "bgColor": "#F3F4F6",
+                  "borderColor": "#6B7280",
+                  "description": "Use this bin only if a reading does not match any other bin."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-12v-1165",
+                  "name": "12V reads 11.65 V at TP1",
+                  "binId": "bin-pass",
+                  "image": "https://www.911eda.com/wp-content/uploads/2022/10/pcb-test-point-explained-1.webp"
+                },
+                {
+                  "id": "item-5v-478",
+                  "name": "5V reads 4.78 V at TP2",
+                  "binId": "bin-pass",
+                  "image": "https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/4/2/8/01_Multimeter_Tutorial-02.jpg"
+                },
+                {
+                  "id": "item-33v-329",
+                  "name": "3.30V reads 3.29 V at TP3",
+                  "binId": "bin-pass",
+                  "image": "https://www.componentscorp.com/assets/images/banners/TP-108-series-banner.png"
+                },
+                {
+                  "id": "item-18v-169",
+                  "name": "1.80V reads 1.69 V at TP4",
+                  "binId": "bin-fail",
+                  "image": "https://preview.redd.it/accidentally-ripped-off-the-ground-pad-on-this-pcb-where-v0-e7ybbfczbnxa1.png?width=497&format=png&auto=webp&s=d4f93e905e6ab74ca4960f097a7bfa8575e1dc0b"
+                },
+                {
+                  "id": "item-12v-128",
+                  "name": "1.20V reads 1.28 V at TP5",
+                  "binId": "bin-fail",
+                  "image": "https://itp.nyu.edu/physcomp/wp-content/uploads/check_powersupply-300x225.jpg"
+                },
+                {
+                  "id": "item-5v-525",
+                  "name": "5V reads 5.25 V at TP2",
+                  "binId": "bin-pass",
+                  "image": "https://i.sstatic.net/zFlIP.png"
+                },
+                {
+                  "id": "item-12v-1139",
+                  "name": "12V reads 11.39 V at TP1",
+                  "binId": "bin-fail",
+                  "image": "https://i.sstatic.net/KuXhL.jpg"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Matching rail names to test points",
+                  "binId": "bin-fail",
+                  "image": "schematic snippet power rails 3.3V 1.8V"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit",
+                "itemsHeading": "Drag each reading to the right bin",
+                "emptyStateMessage": "No items yet. Drag a reading to begin."
+              },
+              "helpTip": "This keeps boards safe. Sort by the ±5% tolerance rule. Use the pass ranges shown in the side panel. You stop and power off on any fail."
+            },
+            "description": "You sort each reading by the ±5% rule. You build speed and confidence."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "PC Board Bring-Up Basics — Practice Chat: Voltage Rails and Labels",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "accuracy_pass",
+                  "weight": 1,
+                  "description": "Mentions the rail name, the target value, and a passing reading within the listed range."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_fail",
+                  "weight": 1,
+                  "description": "Mentions the rail name and a reading clearly out of the listed tolerance."
+                },
+                {
+                  "id": "r3",
+                  "key": "setup_ground",
+                  "weight": 1,
+                  "description": "Names DC volts mode and correct grounding on GND."
+                },
+                {
+                  "id": "r4",
+                  "key": "next_step",
+                  "weight": 1,
+                  "description": "Says stop and power off on fail, then share a short handoff to Priya."
+                }
+              ],
+              "persona": {
+                "name": "Priya Shah",
+                "role": "Senior Hardware Engineer (Lead) at NorthBridge Labs",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Reinforce key terms.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, quick rail check-in. Tell me one that passed, and one that failed.",
+                "setting": "Chat at the bench after first power. Your log is open. The description panel is on the side.",
+                "summary": "You are a junior hardware engineer. You report rail results for PCB Rev A at NorthBridge Labs. You used the meter in DC volts. You used GND on the black lead. You read to two decimals. You compare to the ±5% tolerance. You stop and power off on any fail. You hand off a short status to Priya Shah."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj1",
+                  "label": "State one passed rail with reading and target",
+                  "description": "Say one rail that passed. Include target and your reading to two decimals.",
+                  "completionSignal": "Learner states a correct rail name, its target, and an in-range reading."
+                },
+                {
+                  "id": "obj2",
+                  "label": "State one failed rail with reading and tolerance",
+                  "description": "Say one rail that failed. Include the reading and the ±5% rule.",
+                  "completionSignal": "Learner states a correct rail name and an out-of-range reading tied to ±5%."
+                },
+                {
+                  "id": "obj3",
+                  "label": "State meter setup and lead placement",
+                  "description": "Say you used DC volts mode and black lead on GND.",
+                  "completionSignal": "Learner says DC volts and black lead on GND."
+                },
+                {
+                  "id": "obj4",
+                  "label": "State best next step for voltage rails and labels",
+                  "description": "Say the next step after a fail: stop, power off, and notify Priya with log details.",
+                  "completionSignal": "Learner states stop and power off, then notify Priya with notes."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short, friendly role-play to recall rail checks, ranges, and safe steps."
+          }
+        ],
+        "description": "You learn named rails, test points, and simple pass limits for bring-up logs."
+      }
+    ],
+    "session": {
+      "goal": "Build entry-level confidence in board bring-up, test logging, and team updates.",
+      "name": "PC Board Bring-Up Basics",
+      "role": "Computer Hardware Engineers",
+      "cluster": "Engineering & Technical",
+      "description": "You practice safe power-up, simple tests, defect notes, and a short status chat."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T18:02:34.327Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Power up a prototype safely and record basic voltage checks.",
+          "name": "Safe Power-Up and ESD",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "PC Board Bring-Up Basics: Safe Power-Up and ESD",
+              "markdown": "# PC Board Bring-Up Basics: Safe Power-Up and ESD\n\n{% stat label=\"Session length (minutes)\" value=\"30\" trend=\"up\" /%}\n\nYou learn how to power up a new board safely. You also learn how to record numbers.\n\nThis helps you protect parts and share clear results.\n\nYou work at BlueStar Labs Hardware Bench. You report to Senior Engineer Priya Nair.\n\nYou also work with Test Lead Marcus Lee.\n\n---\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Hardware Engineer Intern\" purpose=\"Power up a prototype safely and record basic voltage checks\" %}\nYou design and test computer hardware. You keep boards safe and working.\n\nYou follow a first power-on checklist. You protect the board from static and overload.\n\nYou share clear notes so the team can act fast.\n{% /role_snapshot %}\n\n## Why Safe Power-Up Comes First\n\nA mistake during power-on can damage parts in 1 second. You prevent damage with setup and checks.\n\nYou stop power fast if numbers look wrong.\n\nAt BlueStar Labs Hardware Bench, safety steps happen before touch. This includes **ESD** and power setup.\n\n{% spotlight title=\"Goal for Today\" eyebrow=\"Stay focused\" %}\nPower up a prototype safely and record basic voltage checks.\n\nYour goal is clear notes and a working board.\n{% /spotlight %}\n\n## Key Tools and Words\n\nYou see these tools on the bench. You use them in order.\n\n{% term_cards title=\"Key Bring-Up Terms\" %}\n- **ESD** — Electrostatic discharge. A tiny spark that can damage chips.\n- **Wrist strap** — A band that grounds you to the **ESD** mat.\n- **Power supply** — A box that gives set voltage and current to the board.\n- **Current limit** — The safety cap for how much current can flow.\n- **Multimeter** — A meter that measures voltage and continuity.\n- **Revision** — The board version label, like Rev A or Rev B.\n- **Power rail** — A named voltage line, like 12V or 3.3V.\n{% /term_cards %}\n\n## What Happens on a Typical Bring-Up\n\nYou prepare the bench. You confirm **ESD** setup and label the board.\n\nYou set the **power supply** voltage and **current limit**. You connect ground first, then positive.\n\nYou watch the current after turn-on. You measure each **power rail** with the **multimeter**.\n\n{% day_flow title=\"A Typical 60-Minute Session\" %}\n1. 00:00–05:00 — Put on the **wrist strap** and clip to the mat.\n2. 05:00–10:00 — Label with **revision** and your name.\n3. 10:00–20:00 — Set input to 12.0 V. Set **current limit** to 0.50 A.\n4. 20:00–25:00 — Connect ground clip first. Then connect positive lead.\n5. 25:00–30:00 — Turn on power. Watch current for 10 seconds.\n6. 30:00–50:00 — Measure 12V, 5V, 3.3V, 1.8V, 1.2V rails.\n7. 50:00–60:00 — Log voltages, date, and **revision**. Tag as tested.\n{% /day_flow %}\n\n---\n\n## How To: First Power-On Steps\n\nHere is the sequence. Follow it every time.\n\n{% scenario_walkthrough title=\"Bring Up a New Rev A Board\" scenario=\"A new Rev A board arrives. You bring it up and log voltages.\" %}\n1. Confirm **ESD**: mat grounded and **wrist strap** snug.\n2. Label: write \"Rev A\" and your name on tape.\n3. Set **power supply** to 12.0 V. Set **current limit** to 0.50 A.\n4. Connect ground first. Then connect positive to the input jack.\n5. Turn on power. Watch current. If it hits 0.50 A, turn off.\n6. Set **multimeter** to DC volts. Black to ground. Red to test points.\n7. Measure **power rail** values: 12V, 5V, 3.3V, 1.8V, 1.2V.\n8. Log the numbers, time, date, and **revision**.\n{% /scenario_walkthrough %}\n\n{% callout type=\"warning\" title=\"Stop to Protect the Board\" %}\nTurn power off if current exceeds the **current limit**.\n\nDo not raise the limit yet. Find the cause first.\n{% /callout %}\n\n## Decisions You Make\n\nYou stop power if current jumps fast. You pause testing if a rail is low by 0.5 V or more.\n\nYou only change one setting at a time. You record every change and result.\n\n{% do_dont title=\"Handling Unexpected Current\" %}\n**Do:**\n- Turn power off within 1 second if current hits 0.50 A.\n- Check wiring and polarity before retry.\n- Tell Senior Engineer Priya Nair with your log.\n\n**Don't:**\n- Raise the **current limit** to push through a fault.\n- Skip the **ESD** setup.\n- Measure without the **multimeter** in DC volts mode.\n{% /do_dont %}\n\n## Example Notes to Log\n\nWrite short, clear lines. Use counts and units.\n\n- Date: 2026-03-09, Time: 10:35.\n- Board: Rev A, Owner: Your Name.\n- Input: 12.0 V, **current limit** 0.50 A, startup current 0.18 A.\n- Rails: 12.02 V, 5.01 V, 3.29 V, 1.79 V, 1.20 V.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which lead do you connect first: ground or positive?\" %}\nAnswer using the steps you just read.\n{% /checkpoint %}",
+              "description": "Day 1 handbook page for a Computer Hardware Engineer Intern at BlueStar Labs Hardware Bench. Learn ESD setup, safe first power-on, measuring rails, logging results, and when to stop power. Includes named teammates, concr"
+            },
+            {
+              "type": "CHOICE",
+              "title": "PC Board Bring-Up Basics: Quick Check",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-12v",
+                        "image": "https://c1.neweggimages.com/productimage/nb300/VARYD2203110R28OFA4.jpg",
+                        "label": "Set power supply to 12.0 V"
+                      },
+                      {
+                        "id": "opt-9v",
+                        "image": "https://c1.neweggimages.com/productimage/nb300/VARYD2203110R28OFA4.jpg",
+                        "label": "Set power supply to 9.0 V"
+                      },
+                      {
+                        "id": "opt-bios",
+                        "image": "https://www.timeelectronics.com/ate-bench-calibrators-multimeters/image/s/5065-65-digit-multimeter/5065-digital-multimeter_front.webp",
+                        "label": "Update BIOS before power-on"
+                      },
+                      {
+                        "id": "opt-raise-limit",
+                        "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699F1-247x247.jpg",
+                        "label": "Raise current limit to push through faults"
+                      },
+                      {
+                        "id": "opt-charge-battery",
+                        "image": "https://toolsweek.com/storage/2023/12/image-43-9.jpg",
+                        "label": "Charge a battery pack first"
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-12v"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-050a",
+                        "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699F1-247x247.jpg",
+                        "label": "Set current limit to 0.50 A"
+                      },
+                      {
+                        "id": "opt-500a",
+                        "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699F1-247x247.jpg",
+                        "label": "Set current limit to 5.00 A"
+                      },
+                      {
+                        "id": "opt-it-admin",
+                        "image": "https://www.timeelectronics.com/ate-bench-calibrators-multimeters/image/s/5065-65-digit-multimeter/5065-digital-multimeter_front.webp",
+                        "label": "Ask IT to raise server current"
+                      },
+                      {
+                        "id": "opt-raise-on-fault",
+                        "image": "https://m.media-amazon.com/images/I/61iMHrf69LL.jpg",
+                        "label": "Raise limit if current spikes"
+                      },
+                      {
+                        "id": "opt-auto-limit",
+                        "image": "https://m.media-amazon.com/images/I/61iMHrf69LL.jpg",
+                        "label": "Use auto current limit mode"
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-050a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-ground-first",
+                        "image": "https://itp.nyu.edu/physcomp/wp-content/uploads/check_powersupply-300x225.jpg",
+                        "label": "Connect ground first, then positive"
+                      },
+                      {
+                        "id": "opt-pos-first",
+                        "image": "https://itp.nyu.edu/physcomp/wp-content/uploads/check_powersupply-300x225.jpg",
+                        "label": "Connect positive first, then ground"
+                      },
+                      {
+                        "id": "opt-software-first",
+                        "image": "https://www.timeelectronics.com/ate-bench-calibrators-multimeters/image/s/5065-65-digit-multimeter/5065-digital-multimeter_front.webp",
+                        "label": "Install drivers before leads"
+                      },
+                      {
+                        "id": "opt-clip-anywhere",
+                        "image": "https://images.cdn-krs.com/cdn-cgi/image/fit=scale-down,width=316,height=316/upload/2025/07/04/20250704112924-f0a78222.jpg",
+                        "label": "Clip to any metal part"
+                      },
+                      {
+                        "id": "opt-battery-only",
+                        "image": "https://c1.neweggimages.com/productimage/nb300/VARYD2203110R28OFA4.jpg",
+                        "label": "Use a battery, not bench power"
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-ground-first"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can look at the side panel. Read, then pick the exact match."
+              },
+              "description": "You check safe power-up facts. You recall key numbers and steps."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Steps: ESD Setup vs Power-On Checks",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-esd",
+                    "name": "ESD Setup",
+                    "color": "#0B7F3F",
+                    "bgColor": "#E6F4EA",
+                    "borderColor": "#0B7F3F",
+                    "description": "Steps you do to control **ESD** before handling the board."
+                  },
+                  {
+                    "id": "bin-power",
+                    "name": "Power-On Checks",
+                    "color": "#1A56DB",
+                    "bgColor": "#E8F0FE",
+                    "borderColor": "#1A56DB",
+                    "description": "Steps you do when you set power and measure rails."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#6B7280",
+                    "bgColor": "#F3F4F6",
+                    "borderColor": "#6B7280",
+                    "description": "Use this only if you feel unsure. Then recheck the description."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-wrist-strap",
+                    "name": "Wrist strap",
+                    "binId": "bin-esd",
+                    "image": "https://elimstat.com/wp-content/uploads/2017/12/Grounding-Nylon-ESD-Wrist-Straps.jpg"
+                  },
+                  {
+                    "id": "item-esd-mat",
+                    "name": "ESD mat",
+                    "binId": "bin-esd",
+                    "image": "https://elimstat.com/wp-content/uploads/2015/09/Common-Point-Ground-for-ESD-Wrist-Strap-300x300.jpg"
+                  },
+                  {
+                    "id": "item-set-12v",
+                    "name": "Set power supply to 12.0 V",
+                    "binId": "bin-power",
+                    "image": "https://m.media-amazon.com/images/I/61iMHrf69LL.jpg"
+                  },
+                  {
+                    "id": "item-current-limit",
+                    "name": "Set current limit to 0.50 A",
+                    "binId": "bin-power",
+                    "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699F1-247x247.jpg"
+                  },
+                  {
+                    "id": "item-ground-first",
+                    "name": "Connect ground first, then positive",
+                    "binId": "bin-power",
+                    "image": "https://itp.nyu.edu/physcomp/wp-content/uploads/check_powersupply-300x225.jpg"
+                  },
+                  {
+                    "id": "item-multimeter-dc",
+                    "name": "Multimeter in DC volts mode",
+                    "binId": "bin-power",
+                    "image": "https://cdn.sparkfun.com/r/600-600/assets/parts/9/9/0/7/12966-01.jpg"
+                  },
+                  {
+                    "id": "item-measure-rails",
+                    "name": "Measure rails: 12V, 5V, 3.3V, 1.8V, 1.2V",
+                    "binId": "bin-power",
+                    "image": "https://www.911eda.com/wp-content/uploads/2022/10/pcb-test-point-explained-1.webp"
+                  },
+                  {
+                    "id": "item-label-revision",
+                    "name": "Label with revision and owner",
+                    "binId": "bin-esd",
+                    "image": "https://cdn11.bigcommerce.com/s-t5p1k71irj/images/stencil/500x659/products/1112/3400/image_file__17964.1623607624.1280.1280__65552_3341__12082.1639501049.jpg?c=1"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items left. Great job."
+                },
+                "helpTip": "You use ESD steps before you touch the board. You do power-on checks after ESD is set."
+              },
+              "description": "You sort steps into clear bins. This helps you follow the checklist fast."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "PC Board Bring-Up Basics — Practice Conversation: Safe Power-Up and ESD",
+              "content": {
+                "limits": {
+                  "maxTurns": 14,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner makes a clear attempt on each item."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_esd",
+                    "weight": 1,
+                    "description": "Mentions both items used before handling the board."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "accuracy_current",
+                    "weight": 1,
+                    "description": "States the exact current limit value set before turn-on."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "accuracy_rail",
+                    "weight": 1,
+                    "description": "Reports one measured rail voltage with units."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "accuracy_log",
+                    "weight": 1,
+                    "description": "Mentions logging results with date and board revision."
+                  }
+                ],
+                "persona": {
+                  "name": "Senior Engineer Priya Nair",
+                  "role": "Senior Engineer",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Praise correct recall.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, quick bring-up check on Rev A. I care about safety first, then numbers.",
+                  "setting": "Hallway chat at the lab bench. You give a short status to Senior Engineer Priya Nair.",
+                  "summary": "You are a junior hardware engineer at BlueStar Labs Hardware Bench. You powered a new Rev A board for the first time. You followed the safe steps. You noted results."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State ESD setup used",
+                    "description": "State that you used a wrist strap and ESD mat.",
+                    "completionSignal": "Learner says they used a wrist strap and ESD mat."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State current limit value",
+                    "description": "State that you set a current limit before power-on.",
+                    "completionSignal": "Learner says the current limit was 0.50 A."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Report one rail voltage",
+                    "description": "Report one measured rail voltage with numbers.",
+                    "completionSignal": "Learner gives one rail reading, like 5.01 V on the 5V rail."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State logging details",
+                    "description": "State that you logged results with date and revision.",
+                    "completionSignal": "Learner says they logged voltages with date and board revision."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "A short, friendly role-play to recall key bring-up steps. You report quick status to your lead after first power-on of Rev A at BlueStar Labs Hardware Bench."
+            }
+          ],
+          "description": "You learn safe ESD setup and a first power-on checklist for a new board."
+        },
+        {
+          "goal": "Power up a prototype safely and record basic voltage checks.",
+          "name": "Safe Power-Up and ESD",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "PC Board Bring-Up Basics: Safe Power-Up and ESD",
+              "markdown": "# PC Board Bring-Up Basics: Safe Power-Up and ESD\n\n{% stat label=\"Session length (minutes)\" value=\"30\" trend=\"up\" /%}\n\nYou learn how to power up a new board safely. You also learn how to record numbers.\n\nThis helps you protect parts and share clear results.\n\nYou work at BlueStar Labs Hardware Bench. You report to Senior Engineer Priya Nair.\n\nYou also work with Test Lead Marcus Lee.\n\n---\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Hardware Engineer Intern\" purpose=\"Power up a prototype safely and record basic voltage checks\" %}\nYou design and test computer hardware. You keep boards safe and working.\n\nYou follow a first power-on checklist. You protect the board from static and overload.\n\nYou share clear notes so the team can act fast.\n{% /role_snapshot %}\n\n## Why Safe Power-Up Comes First\n\nA mistake during power-on can damage parts in 1 second. You prevent damage with setup and checks.\n\nYou stop power fast if numbers look wrong.\n\nAt BlueStar Labs Hardware Bench, safety steps happen before touch. This includes **ESD** and power setup.\n\n{% spotlight title=\"Goal for Today\" eyebrow=\"Stay focused\" %}\nPower up a prototype safely and record basic voltage checks.\n\nYour goal is clear notes and a working board.\n{% /spotlight %}\n\n## Key Tools and Words\n\nYou see these tools on the bench. You use them in order.\n\n{% term_cards title=\"Key Bring-Up Terms\" %}\n- **ESD** — Electrostatic discharge. A tiny spark that can damage chips.\n- **Wrist strap** — A band that grounds you to the **ESD** mat.\n- **Power supply** — A box that gives set voltage and current to the board.\n- **Current limit** — The safety cap for how much current can flow.\n- **Multimeter** — A meter that measures voltage and continuity.\n- **Revision** — The board version label, like Rev A or Rev B.\n- **Power rail** — A named voltage line, like 12V or 3.3V.\n{% /term_cards %}\n\n## What Happens on a Typical Bring-Up\n\nYou prepare the bench. You confirm **ESD** setup and label the board.\n\nYou set the **power supply** voltage and **current limit**. You connect ground first, then positive.\n\nYou watch the current after turn-on. You measure each **power rail** with the **multimeter**.\n\n{% day_flow title=\"A Typical 60-Minute Session\" %}\n1. 00:00–05:00 — Put on the **wrist strap** and clip to the mat.\n2. 05:00–10:00 — Label with **revision** and your name.\n3. 10:00–20:00 — Set input to 12.0 V. Set **current limit** to 0.50 A.\n4. 20:00–25:00 — Connect ground clip first. Then connect positive lead.\n5. 25:00–30:00 — Turn on power. Watch current for 10 seconds.\n6. 30:00–50:00 — Measure 12V, 5V, 3.3V, 1.8V, 1.2V rails.\n7. 50:00–60:00 — Log voltages, date, and **revision**. Tag as tested.\n{% /day_flow %}\n\n---\n\n## How To: First Power-On Steps\n\nHere is the sequence. Follow it every time.\n\n{% scenario_walkthrough title=\"Bring Up a New Rev A Board\" scenario=\"A new Rev A board arrives. You bring it up and log voltages.\" %}\n1. Confirm **ESD**: mat grounded and **wrist strap** snug.\n2. Label: write \"Rev A\" and your name on tape.\n3. Set **power supply** to 12.0 V. Set **current limit** to 0.50 A.\n4. Connect ground first. Then connect positive to the input jack.\n5. Turn on power. Watch current. If it hits 0.50 A, turn off.\n6. Set **multimeter** to DC volts. Black to ground. Red to test points.\n7. Measure **power rail** values: 12V, 5V, 3.3V, 1.8V, 1.2V.\n8. Log the numbers, time, date, and **revision**.\n{% /scenario_walkthrough %}\n\n{% callout type=\"warning\" title=\"Stop to Protect the Board\" %}\nTurn power off if current exceeds the **current limit**.\n\nDo not raise the limit yet. Find the cause first.\n{% /callout %}\n\n## Decisions You Make\n\nYou stop power if current jumps fast. You pause testing if a rail is low by 0.5 V or more.\n\nYou only change one setting at a time. You record every change and result.\n\n{% do_dont title=\"Handling Unexpected Current\" %}\n**Do:**\n- Turn power off within 1 second if current hits 0.50 A.\n- Check wiring and polarity before retry.\n- Tell Senior Engineer Priya Nair with your log.\n\n**Don't:**\n- Raise the **current limit** to push through a fault.\n- Skip the **ESD** setup.\n- Measure without the **multimeter** in DC volts mode.\n{% /do_dont %}\n\n## Example Notes to Log\n\nWrite short, clear lines. Use counts and units.\n\n- Date: 2026-03-09, Time: 10:35.\n- Board: Rev A, Owner: Your Name.\n- Input: 12.0 V, **current limit** 0.50 A, startup current 0.18 A.\n- Rails: 12.02 V, 5.01 V, 3.29 V, 1.79 V, 1.20 V.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which lead do you connect first: ground or positive?\" %}\nAnswer using the steps you just read.\n{% /checkpoint %}",
+              "description": "Day 1 handbook page for a Computer Hardware Engineer Intern at BlueStar Labs Hardware Bench. Learn ESD setup, safe first power-on, measuring rails, logging results, and when to stop power. Includes named teammates, concr"
+            },
+            {
+              "type": "CHOICE",
+              "title": "PC Board Bring-Up Basics: Quick Check",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-12v",
+                        "image": "https://c1.neweggimages.com/productimage/nb300/VARYD2203110R28OFA4.jpg",
+                        "label": "Set power supply to 12.0 V"
+                      },
+                      {
+                        "id": "opt-9v",
+                        "image": "https://c1.neweggimages.com/productimage/nb300/VARYD2203110R28OFA4.jpg",
+                        "label": "Set power supply to 9.0 V"
+                      },
+                      {
+                        "id": "opt-bios",
+                        "image": "https://www.timeelectronics.com/ate-bench-calibrators-multimeters/image/s/5065-65-digit-multimeter/5065-digital-multimeter_front.webp",
+                        "label": "Update BIOS before power-on"
+                      },
+                      {
+                        "id": "opt-raise-limit",
+                        "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699F1-247x247.jpg",
+                        "label": "Raise current limit to push through faults"
+                      },
+                      {
+                        "id": "opt-charge-battery",
+                        "image": "https://toolsweek.com/storage/2023/12/image-43-9.jpg",
+                        "label": "Charge a battery pack first"
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-12v"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-050a",
+                        "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699F1-247x247.jpg",
+                        "label": "Set current limit to 0.50 A"
+                      },
+                      {
+                        "id": "opt-500a",
+                        "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699F1-247x247.jpg",
+                        "label": "Set current limit to 5.00 A"
+                      },
+                      {
+                        "id": "opt-it-admin",
+                        "image": "https://www.timeelectronics.com/ate-bench-calibrators-multimeters/image/s/5065-65-digit-multimeter/5065-digital-multimeter_front.webp",
+                        "label": "Ask IT to raise server current"
+                      },
+                      {
+                        "id": "opt-raise-on-fault",
+                        "image": "https://m.media-amazon.com/images/I/61iMHrf69LL.jpg",
+                        "label": "Raise limit if current spikes"
+                      },
+                      {
+                        "id": "opt-auto-limit",
+                        "image": "https://m.media-amazon.com/images/I/61iMHrf69LL.jpg",
+                        "label": "Use auto current limit mode"
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-050a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-ground-first",
+                        "image": "https://itp.nyu.edu/physcomp/wp-content/uploads/check_powersupply-300x225.jpg",
+                        "label": "Connect ground first, then positive"
+                      },
+                      {
+                        "id": "opt-pos-first",
+                        "image": "https://itp.nyu.edu/physcomp/wp-content/uploads/check_powersupply-300x225.jpg",
+                        "label": "Connect positive first, then ground"
+                      },
+                      {
+                        "id": "opt-software-first",
+                        "image": "https://www.timeelectronics.com/ate-bench-calibrators-multimeters/image/s/5065-65-digit-multimeter/5065-digital-multimeter_front.webp",
+                        "label": "Install drivers before leads"
+                      },
+                      {
+                        "id": "opt-clip-anywhere",
+                        "image": "https://images.cdn-krs.com/cdn-cgi/image/fit=scale-down,width=316,height=316/upload/2025/07/04/20250704112924-f0a78222.jpg",
+                        "label": "Clip to any metal part"
+                      },
+                      {
+                        "id": "opt-battery-only",
+                        "image": "https://c1.neweggimages.com/productimage/nb300/VARYD2203110R28OFA4.jpg",
+                        "label": "Use a battery, not bench power"
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-ground-first"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can look at the side panel. Read, then pick the exact match."
+              },
+              "description": "You check safe power-up facts. You recall key numbers and steps."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Steps: ESD Setup vs Power-On Checks",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-esd",
+                    "name": "ESD Setup",
+                    "color": "#0B7F3F",
+                    "bgColor": "#E6F4EA",
+                    "borderColor": "#0B7F3F",
+                    "description": "Steps you do to control **ESD** before handling the board."
+                  },
+                  {
+                    "id": "bin-power",
+                    "name": "Power-On Checks",
+                    "color": "#1A56DB",
+                    "bgColor": "#E8F0FE",
+                    "borderColor": "#1A56DB",
+                    "description": "Steps you do when you set power and measure rails."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#6B7280",
+                    "bgColor": "#F3F4F6",
+                    "borderColor": "#6B7280",
+                    "description": "Use this only if you feel unsure. Then recheck the description."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-wrist-strap",
+                    "name": "Wrist strap",
+                    "binId": "bin-esd",
+                    "image": "https://elimstat.com/wp-content/uploads/2017/12/Grounding-Nylon-ESD-Wrist-Straps.jpg"
+                  },
+                  {
+                    "id": "item-esd-mat",
+                    "name": "ESD mat",
+                    "binId": "bin-esd",
+                    "image": "https://elimstat.com/wp-content/uploads/2015/09/Common-Point-Ground-for-ESD-Wrist-Strap-300x300.jpg"
+                  },
+                  {
+                    "id": "item-set-12v",
+                    "name": "Set power supply to 12.0 V",
+                    "binId": "bin-power",
+                    "image": "https://m.media-amazon.com/images/I/61iMHrf69LL.jpg"
+                  },
+                  {
+                    "id": "item-current-limit",
+                    "name": "Set current limit to 0.50 A",
+                    "binId": "bin-power",
+                    "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699F1-247x247.jpg"
+                  },
+                  {
+                    "id": "item-ground-first",
+                    "name": "Connect ground first, then positive",
+                    "binId": "bin-power",
+                    "image": "https://itp.nyu.edu/physcomp/wp-content/uploads/check_powersupply-300x225.jpg"
+                  },
+                  {
+                    "id": "item-multimeter-dc",
+                    "name": "Multimeter in DC volts mode",
+                    "binId": "bin-power",
+                    "image": "https://cdn.sparkfun.com/r/600-600/assets/parts/9/9/0/7/12966-01.jpg"
+                  },
+                  {
+                    "id": "item-measure-rails",
+                    "name": "Measure rails: 12V, 5V, 3.3V, 1.8V, 1.2V",
+                    "binId": "bin-power",
+                    "image": "https://www.911eda.com/wp-content/uploads/2022/10/pcb-test-point-explained-1.webp"
+                  },
+                  {
+                    "id": "item-label-revision",
+                    "name": "Label with revision and owner",
+                    "binId": "bin-esd",
+                    "image": "https://cdn11.bigcommerce.com/s-t5p1k71irj/images/stencil/500x659/products/1112/3400/image_file__17964.1623607624.1280.1280__65552_3341__12082.1639501049.jpg?c=1"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items left. Great job."
+                },
+                "helpTip": "You use ESD steps before you touch the board. You do power-on checks after ESD is set."
+              },
+              "description": "You sort steps into clear bins. This helps you follow the checklist fast."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "PC Board Bring-Up Basics — Practice Conversation: Safe Power-Up and ESD",
+              "content": {
+                "limits": {
+                  "maxTurns": 14,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner makes a clear attempt on each item."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_esd",
+                    "weight": 1,
+                    "description": "Mentions both items used before handling the board."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "accuracy_current",
+                    "weight": 1,
+                    "description": "States the exact current limit value set before turn-on."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "accuracy_rail",
+                    "weight": 1,
+                    "description": "Reports one measured rail voltage with units."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "accuracy_log",
+                    "weight": 1,
+                    "description": "Mentions logging results with date and board revision."
+                  }
+                ],
+                "persona": {
+                  "name": "Senior Engineer Priya Nair",
+                  "role": "Senior Engineer",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Praise correct recall.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, quick bring-up check on Rev A. I care about safety first, then numbers.",
+                  "setting": "Hallway chat at the lab bench. You give a short status to Senior Engineer Priya Nair.",
+                  "summary": "You are a junior hardware engineer at BlueStar Labs Hardware Bench. You powered a new Rev A board for the first time. You followed the safe steps. You noted results."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State ESD setup used",
+                    "description": "State that you used a wrist strap and ESD mat.",
+                    "completionSignal": "Learner says they used a wrist strap and ESD mat."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State current limit value",
+                    "description": "State that you set a current limit before power-on.",
+                    "completionSignal": "Learner says the current limit was 0.50 A."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Report one rail voltage",
+                    "description": "Report one measured rail voltage with numbers.",
+                    "completionSignal": "Learner gives one rail reading, like 5.01 V on the 5V rail."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State logging details",
+                    "description": "State that you logged results with date and revision.",
+                    "completionSignal": "Learner says they logged voltages with date and board revision."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "A short, friendly role-play to recall key bring-up steps. You report quick status to your lead after first power-on of Rev A at BlueStar Labs Hardware Bench."
+            }
+          ],
+          "description": "You learn safe ESD setup and a first power-on checklist for a new board."
+        },
+        {
+          "goal": "Identify rails, read labels, and mark pass or fail with clear notes.",
+          "name": "Voltage Rails and Labels",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "PC Board Bring-Up Basics: Voltage Rails and Labels",
+              "markdown": "## PC Board Bring-Up Basics: Voltage Rails and Labels\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Hardware Engineer Intern\" purpose=\"Verify power rails and record clear results\" %}\nYou work at NorthBridge Labs. You help the team start new boards safely.\nYour lead is Priya Shah, Senior Hardware Engineer. Your manager is Miguel Torres, Lab Manager.\nYou prevent damage and save time by checking power early.\n{% /role_snapshot %}\n\n{% spotlight title=\"Why this task matters\" eyebrow=\"Purpose first\" %}\nPower problems can damage parts in under 1 second. You avoid that.\nYou confirm each rail is correct before any boot tests.\nYou share clear notes so teammates act fast.\n{% /spotlight %}\n\n---\n\n## What you check today\n\nYou verify named power rails on PCB Rev A. You match labels to points.\nYou read to two decimal places. You log pass or fail for each rail.\nYou stop and escalate if a rail fails tolerance.\n\n{% term_cards title=\"Key Terms\" %}\n- **Power rail** — A named voltage source that feeds parts on the board.\n- **Test point** — A small pad or loop used to take a measurement.\n- **Target** — The planned voltage value for a power rail.\n- **Tolerance** — The allowed range around the target value.\n- **Silkscreen** — Printed text on the PCB that labels parts and points.\n- **GND** — Ground. The zero-voltage reference point for measurements.\n- **Priority** — The order you handle tasks based on risk and time.\n- **Handoff** — A short status you give to the next person.\n{% /term_cards %}\n\n{% stat label=\"Tolerance rule\" value=\"±5%\" /%}\n\n## Tools and labels\n\nYou use a digital multimeter set to DC volts. You use black and red leads.\nYou find labels like TP1, TP2, TP3, TP4, and TP5 on the silkscreen.\nYou open the rail list: 12V, 5V, 3.30V, 1.80V, and 1.20V.\n\n{% callout type=\"info\" title=\"Set up safely\" %}\nSet current limit on the bench supply to 0.50 A for first power.\nAttach an ESD strap. Keep probes steady to avoid slips.\nAlways set the meter to DC volts before contacts.\n{% /callout %}\n\n---\n\n## How the work flows\n\nYou follow a clear sequence from start to finish. You do one rail at a time.\nYou record each value right after you read it. You keep rail names exact.\nYou compare each reading to the target using the ±5% tolerance.\n\n{% day_flow title=\"A Typical 60-Minute Bring-Up Block\" %}\n1. 00:00–00:05 — Review the rail list and test points.\n2. 00:05–00:10 — Set meter to DC volts and confirm leads.\n3. 00:10–00:40 — Measure rails and log results.\n4. 00:40–00:45 — If any fail, power off and note details.\n5. 00:45–01:00 — Share a handoff to Priya Shah.\n{% /day_flow %}\n\n## Example: measure and log five rails\n\nYou work on PCB Rev A at NorthBridge Labs. You use TP1 to TP5.\nYou log values to two decimal places like 3.29 V.\nYou stop if any reading is out of range.\n\n{% scenario_walkthrough title=\"Five-Rail Check\" scenario=\"You log 12V, 5V, 3.30V, 1.80V, 1.20V using TP1–TP5\" %}\n1. Open the rail list. Match each rail name to a labeled test point.\n2. Set the multimeter to DC volts. Check black to COM. Red to VΩ.\n3. Touch the black lead to GND. Touch the red lead to the test point.\n4. Read the voltage. Record two decimals. Example: 3.29 V.\n5. Compare to target with ±5% tolerance. Mark pass or fail.\n6. Write rail name, test point, target, reading, and pass or fail.\n7. If any fail, stop and power off. Tell Priya Shah with your note.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Safe measurement technique\" %}\n**Do:**\n- Keep black lead on GND while measuring.\n- Read to two decimal places like 1.19 V.\n- Measure one rail at a time and log right away.\n\n**Don't:**\n- Switch ranges while probes touch the board.\n- Guess readings from memory.\n- Move on after a fail without telling Miguel Torres.\n{% /do_dont %}\n\n## Pass limits with numbers\n\nUse ±5% around each target.\n\n- 12V passes from 11.40 V to 12.60 V.\n- 5V passes from 4.75 V to 5.25 V.\n- 3.30V passes from 3.14 V to 3.47 V.\n- 1.80V passes from 1.71 V to 1.89 V.\n- 1.20V passes from 1.14 V to 1.26 V.\n\n## Clear handoff example\n\nPriority is safety first, then speed. You stop on any fail.\nSay: \"3.30V at TP3 reads 3.29 V. Pass. 1.20V at TP5 reads 1.30 V. Fail. Powered off. Next step?\"\nKeep it under 20 seconds.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Where do you place the black lead during measurements?\" %}\nAnswer using the steps above.\n{% /checkpoint %}",
+              "description": "Day 1 orientation for Computer Hardware Engineer Interns at NorthBridge Labs on verifying voltage rails, reading labels, measuring safely, applying ±5% tolerance, logging to two decimals, and handing off clear status to"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Voltage Rails and Labels",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "o1",
+                        "image": "https://i.sstatic.net/KuXhL.jpg",
+                        "label": "Use ±5% for each rail."
+                      },
+                      {
+                        "id": "o2",
+                        "image": "https://i.redd.it/brlmr35gapx81.png",
+                        "label": "Use ±10% for each rail."
+                      },
+                      {
+                        "id": "o3",
+                        "image": "https://i.sstatic.net/zFlIP.png",
+                        "label": "Use ±2% only on 12V."
+                      },
+                      {
+                        "id": "o4",
+                        "image": "https://easy-peasy.ai/cdn-cgi/image/quality=70,format=auto,width=500/https://media.easy-peasy.ai/27feb2bb-aeb4-4a83-9fb6-8f3f2a15885e/5df248b7-06fb-465e-b6b4-2585c449818c.png",
+                        "label": "Skip tolerance on first power."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "o1",
+                        "image": "https://toolsweek.com/storage/2023/12/image-43-12.jpg",
+                        "label": "Place black lead on GND."
+                      },
+                      {
+                        "id": "o2",
+                        "image": "https://www.911eda.com/wp-content/uploads/2022/10/pcb-test-point-explained-1.webp",
+                        "label": "Place black lead on TP1."
+                      },
+                      {
+                        "id": "o3",
+                        "image": "https://toolsweek.com/storage/2023/12/image-43-11.jpg",
+                        "label": "Hold black lead in the air."
+                      },
+                      {
+                        "id": "o4",
+                        "image": "https://b.thumbs.redditmedia.com/l_aK9zVC4n9DDEYXC2ypTHXX5k_44T207uisjcz2mio.jpg",
+                        "label": "Clip black lead to +5V."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "o1",
+                        "image": "https://toolsweek.com/storage/2023/12/image-43-9.jpg",
+                        "label": "Record two decimals."
+                      },
+                      {
+                        "id": "o2",
+                        "image": "https://i.sstatic.net/KuXhL.jpg",
+                        "label": "Record whole volts only."
+                      },
+                      {
+                        "id": "o3",
+                        "image": "https://i.sstatic.net/zFlIP.png",
+                        "label": "Round to one decimal."
+                      },
+                      {
+                        "id": "o4",
+                        "image": "https://easy-peasy.ai/cdn-cgi/image/quality=70,format=auto,width=500/https://media.easy-peasy.ai/27feb2bb-aeb4-4a83-9fb6-8f3f2a15885e/5df248b7-06fb-465e-b6b4-2585c449818c.png",
+                        "label": "Write no numbers in logs."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can view the description on the side. Use it to confirm facts."
+              },
+              "description": "You check recall on safe steps, labels, and ±5% tolerance. Read each question. Pick the one correct answer."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Rail Readings: Pass or Fail",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-pass",
+                    "name": "Within Tolerance",
+                    "color": "#0F766E",
+                    "bgColor": "#ECFDF5",
+                    "borderColor": "#0F766E",
+                    "description": "Readings that sit inside the ±5% pass range for that target."
+                  },
+                  {
+                    "id": "bin-fail",
+                    "name": "Outside Tolerance",
+                    "color": "#991B1B",
+                    "bgColor": "#FEF2F2",
+                    "borderColor": "#991B1B",
+                    "description": "Readings that fall below or above the ±5% pass range."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#6B7280",
+                    "bgColor": "#F3F4F6",
+                    "borderColor": "#6B7280",
+                    "description": "Use this bin only if a reading does not match any other bin."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-12v-1165",
+                    "name": "12V reads 11.65 V at TP1",
+                    "binId": "bin-pass",
+                    "image": "https://www.911eda.com/wp-content/uploads/2022/10/pcb-test-point-explained-1.webp"
+                  },
+                  {
+                    "id": "item-5v-478",
+                    "name": "5V reads 4.78 V at TP2",
+                    "binId": "bin-pass",
+                    "image": "https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/4/2/8/01_Multimeter_Tutorial-02.jpg"
+                  },
+                  {
+                    "id": "item-33v-329",
+                    "name": "3.30V reads 3.29 V at TP3",
+                    "binId": "bin-pass",
+                    "image": "https://www.componentscorp.com/assets/images/banners/TP-108-series-banner.png"
+                  },
+                  {
+                    "id": "item-18v-169",
+                    "name": "1.80V reads 1.69 V at TP4",
+                    "binId": "bin-fail",
+                    "image": "https://preview.redd.it/accidentally-ripped-off-the-ground-pad-on-this-pcb-where-v0-e7ybbfczbnxa1.png?width=497&format=png&auto=webp&s=d4f93e905e6ab74ca4960f097a7bfa8575e1dc0b"
+                  },
+                  {
+                    "id": "item-12v-128",
+                    "name": "1.20V reads 1.28 V at TP5",
+                    "binId": "bin-fail",
+                    "image": "https://itp.nyu.edu/physcomp/wp-content/uploads/check_powersupply-300x225.jpg"
+                  },
+                  {
+                    "id": "item-5v-525",
+                    "name": "5V reads 5.25 V at TP2",
+                    "binId": "bin-pass",
+                    "image": "https://i.sstatic.net/zFlIP.png"
+                  },
+                  {
+                    "id": "item-12v-1139",
+                    "name": "12V reads 11.39 V at TP1",
+                    "binId": "bin-fail",
+                    "image": "https://i.sstatic.net/KuXhL.jpg"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Matching rail names to test points",
+                    "binId": "bin-fail",
+                    "image": "schematic snippet power rails 3.3V 1.8V"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit",
+                  "itemsHeading": "Drag each reading to the right bin",
+                  "emptyStateMessage": "No items yet. Drag a reading to begin."
+                },
+                "helpTip": "This keeps boards safe. Sort by the ±5% tolerance rule. Use the pass ranges shown in the side panel. You stop and power off on any fail."
+              },
+              "description": "You sort each reading by the ±5% rule. You build speed and confidence."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "PC Board Bring-Up Basics — Practice Chat: Voltage Rails and Labels",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "accuracy_pass",
+                    "weight": 1,
+                    "description": "Mentions the rail name, the target value, and a passing reading within the listed range."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_fail",
+                    "weight": 1,
+                    "description": "Mentions the rail name and a reading clearly out of the listed tolerance."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "setup_ground",
+                    "weight": 1,
+                    "description": "Names DC volts mode and correct grounding on GND."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "next_step",
+                    "weight": 1,
+                    "description": "Says stop and power off on fail, then share a short handoff to Priya."
+                  }
+                ],
+                "persona": {
+                  "name": "Priya Shah",
+                  "role": "Senior Hardware Engineer (Lead) at NorthBridge Labs",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Reinforce key terms.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, quick rail check-in. Tell me one that passed, and one that failed.",
+                  "setting": "Chat at the bench after first power. Your log is open. The description panel is on the side.",
+                  "summary": "You are a junior hardware engineer. You report rail results for PCB Rev A at NorthBridge Labs. You used the meter in DC volts. You used GND on the black lead. You read to two decimals. You compare to the ±5% tolerance. You stop and power off on any fail. You hand off a short status to Priya Shah."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj1",
+                    "label": "State one passed rail with reading and target",
+                    "description": "Say one rail that passed. Include target and your reading to two decimals.",
+                    "completionSignal": "Learner states a correct rail name, its target, and an in-range reading."
+                  },
+                  {
+                    "id": "obj2",
+                    "label": "State one failed rail with reading and tolerance",
+                    "description": "Say one rail that failed. Include the reading and the ±5% rule.",
+                    "completionSignal": "Learner states a correct rail name and an out-of-range reading tied to ±5%."
+                  },
+                  {
+                    "id": "obj3",
+                    "label": "State meter setup and lead placement",
+                    "description": "Say you used DC volts mode and black lead on GND.",
+                    "completionSignal": "Learner says DC volts and black lead on GND."
+                  },
+                  {
+                    "id": "obj4",
+                    "label": "State best next step for voltage rails and labels",
+                    "description": "Say the next step after a fail: stop, power off, and notify Priya with log details.",
+                    "completionSignal": "Learner states stop and power off, then notify Priya with notes."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short, friendly role-play to recall rail checks, ranges, and safe steps."
+            }
+          ],
+          "description": "You learn named rails, test points, and simple pass limits for bring-up logs."
+        }
+      ],
+      "session": {
+        "goal": "Build entry-level confidence in board bring-up, test logging, and team updates.",
+        "name": "PC Board Bring-Up Basics",
+        "role": "Computer Hardware Engineers",
+        "cluster": "Engineering & Technical",
+        "description": "You practice safe power-up, simple tests, defect notes, and a short status chat."
+      }
+    }
+  }
+}

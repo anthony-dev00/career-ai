@@ -1,0 +1,2 @@
+export const STANDALONE_BUILDER_SAMPLE_TEMPLATE_ID = "1";
+export const STANDALONE_BUILDER_SAMPLE_TITLE = "My Resume";

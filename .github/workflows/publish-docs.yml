@@ -1,0 +1,54 @@
+name: Publish Docs to Outline
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry-run:
+        description: "Build plan without making network writes"
+        required: false
+        default: false
+        type: boolean
+  push:
+    branches:
+      - main
+    paths:
+      - "docs/**"
+      - "scripts/docs/**"
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    name: Publish documentation to Outline
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Publish docs
+        env:
+          CI: true
+        run: |
+          DRY_RUN_ARGS=""
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry-run }}" = "true" ]; then
+            DRY_RUN_ARGS="--dry-run"
+          fi
+
+          node scripts/docs/index.js \
+            --docs-api-key "${{ secrets.DOCS_API_KEY }}" \
+            --docs-app-url "${{ secrets.DOCS_APP_URL }}" \
+            ${DRY_RUN_ARGS}

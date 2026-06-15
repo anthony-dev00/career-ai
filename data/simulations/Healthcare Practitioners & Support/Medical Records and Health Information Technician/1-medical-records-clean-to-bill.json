@@ -1,0 +1,1750 @@
+{
+  "cluster": "Healthcare Practitioners & Support",
+  "role": "Medical Records and Health Information Technician",
+  "variantIndex": 1,
+  "name": "Medical Records: Clean to Bill",
+  "description": "You practice chart intake, deficiency fixes, coding basics, and secure release steps. You read, recall, sort, and apply in short scenes.",
+  "goal": "Build accuracy and confidence in chart prep, coding, and privacy-safe release.",
+  "hasImage": true,
+  "imageUrl": "https://assets.ultimatemedical.edu/transform/ab4f23d3-83a6-4f20-8302-b515becf3d62/What_is_a_Medical_Billing_Specialist-MainImage",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T17:56:04.346Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Intake and index a chart so data is complete and easy to find.",
+        "name": "Chart Intake and Indexing Basics",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Medical Records: Clean to Bill — Chart Intake and Indexing Basics",
+            "markdown": "## Medical Records: Clean to Bill — Chart Intake and Indexing Basics\n\n{% role_snapshot title=\"Your Role\" role=\"Medical Records and Health Information Technician\" purpose=\"Keep charts complete, organized, and ready for coding and billing\" %}\nYou work at Riverbend Family Clinic. You support accurate charts for safe care.\n\nYou report to Team Lead Jordan Wu. You partner with Coder Priya Nair.\n{% /role_snapshot %}\n\n{% stat label=\"Average charts per morning\" value=\"22\" trend=\"up\" /%}\n\n## Why this task matters\n\nClean charts help patients and billing. Coders work faster and make fewer edits.\n\nYou reduce delays. You prevent privacy risk. You move charts forward on time.\n\nA clean intake takes about 8 to 12 minutes per chart.\n\n## Key tools and terms\n\n**EHR** means Electronic Health Record. It is the system that holds charts.\n\n**Work queue** means the list of charts to work. It shows status and due dates.\n\n**MRN** means Medical Record Number. It is the unique patient number.\n\n**PHI** means Protected Health Information. It is private patient data.\n\n**Indexing** means placing documents in the right tabs. This keeps data easy to find.\n\n{% term_cards title=\"Job Terms You Use Today\" %}\n- **Priority** — The order you work items based on time or risk.\n- **Handoff** — A short note that tells the next person what is done and what is next.\n- **Identifiers** — Patient name and date of birth that confirm identity.\n- **Encounter** — A single visit, like an ER trip on one date.\n{% /term_cards %}\n\n---\n\n## Your day flow\n\n{% day_flow title=\"A Typical Morning Shift at Riverbend Family Clinic\" %}\n1. **8:00 AM** — Log in and open the **work queue**. Sort by **priority**.\n2. **8:10 AM** — Open the first new **encounter**. Verify identifiers on every page.\n3. **8:30 AM** — Scan or import outside records. Start **indexing** to tabs.\n4. **9:30 AM** — Resolve any duplicate **MRN** alerts. Ask Jordan Wu if unsure.\n5. **10:00 AM** — Write a clear **handoff** note. Mark intake complete and continue.\n{% /day_flow %}\n\n## Explain → Example → Ask\n\nYou always match the right patient. This prevents mix-ups and claim denials.\n\nYou check name, date of birth, and **MRN** on every page before you file it.\n\nIf anything does not match, you stop and fix it first.\n\n### Example scenario: New ER encounter\n\nYou open an ER encounter from 06/14 at 8:45 AM.\n\nYou see lab results, a consent, and an external consult note.\n\nA duplicate **MRN** alert appears. You handle that before coding can start.\n\n{% scenario_walkthrough title=\"Intake and Indexing — Step by Step\" scenario=\"ER encounter with lab results, consent, external consult note, and duplicate MRN alert\" %}\n1. Open the **work queue** and pick the first new item by **priority**.\n2. Verify identifiers: name and date of birth on all 3 documents.\n3. Check the **MRN** on every page. Confirm the same 8-digit number.\n4. Resolve the duplicate **MRN** per policy. Merge only with approval from Jordan Wu.\n5. Import or scan the documents at 300 DPI. Name files with date and type.\n6. Index to tabs: consent to Consents, labs to Labs, consult to Notes.\n7. Update demographics in structured fields only. Add address and phone if missing.\n8. Write an intake **handoff** note: date, action, and status. Example: \"06/14 09:05 — verified identifiers, merged duplicate with approval, indexed labs/consent/consult, demographics updated. Ready for coding. — A.G.\"\n9. Mark intake complete in the **work queue**. Move to the next chart.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Privacy and Data Quality\" %}\n**Do:**\n- Use structured fields for address and phone.\n- Keep only the minimum necessary **PHI** visible on screen.\n- Lock your screen when you step away for more than 2 minutes.\n\n**Don't:**\n- Put **PHI** in unsecured notes or email.\n- Code an encounter before intake is complete.\n- Guess at missing data.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"When to stop and ask\" %}\nStop if identifiers do not match, if the **MRN** is unclear, or if a tab is missing. Ask Team Lead Jordan Wu or message Coder Priya Nair.\n{% /callout %}\n\n## Quick check\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which tab do you index a signed consent form to?\" %}\nThink about the tabs you saw in the steps.\n{% /checkpoint %}\n\n## What success looks like\n\nYou finish 6 charts by 10:30 AM with zero privacy errors.\n\nAll documents show the same **MRN**, name, and date of birth.\n\nYour **handoff** note is clear, short, and time stamped.",
+            "description": "Day 1 orientation for Medical Records and Health Information Technicians at Riverbend Family Clinic. Learn how to intake a new chart and index documents to the correct tabs with privacy-safe steps, concrete rules, and a"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz — Chart Intake and Indexing Basics",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-consents-tab",
+                      "image": "https://www.park.edu/wp-content/uploads/2024/09/Park-University-digital-health-records-Blog-Banner-1024x576.jpg",
+                      "label": "Index consent to the Consents tab."
+                    },
+                    {
+                      "id": "opt-labs-tab",
+                      "image": "https://mkt-cf.pdffiller.com/mrk/352/images/_pages/form/agreements/primary-content/pictures/screen-2-md.png",
+                      "label": "Index consent to the Labs tab."
+                    },
+                    {
+                      "id": "opt-billing-office",
+                      "image": "https://files.blueprism.com/uploads/thumbnails/resources-440x303.png",
+                      "label": "Mail consent to Billing."
+                    },
+                    {
+                      "id": "opt-free-text",
+                      "image": "https://media.istockphoto.com/id/2227022024/vector/electronic-health-record-displayed-on-laptop-screen.jpg?s=612x612&w=0&k=20&c=l3V965yeP34agSW2KS61bpBlqeUAZs2sB5VEn0lgoHs=",
+                      "label": "Paste consent text into free-text notes."
+                    },
+                    {
+                      "id": "opt-him-inbox",
+                      "image": "https://mkt-cf.pdffiller.com/mrk/352/images/_pages/form/agreements/primary-content/pictures/screen-4-md.png",
+                      "label": "Send consent to HIM inbox first."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-consents-tab"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-verify-two",
+                      "image": "https://p16-ehi-useast5.gauthstatic-us.com/tos-useast5-i-6e3a8cj6on-tx/e290caa89de542f79132b3814ef2b5d4~tplv-6e3a8cj6on-avif-scale:548:120.avif",
+                      "label": "Verify name and date of birth on every page."
+                    },
+                    {
+                      "id": "opt-verify-age-gender",
+                      "image": "https://res.cloudinary.com/broadcastmed/image/fetch/e_unsharp_mask:70,q_auto,c_fill,f_auto,w_170,h_230/dpr_auto/https://www.retinalphysician.com/media/letjr1jx/cover_june25.jpg",
+                      "label": "Verify age and gender only."
+                    },
+                    {
+                      "id": "opt-coder-checks",
+                      "image": "https://medlearnpublishing.s3.us-east-2.amazonaws.com/wp-content/uploads/troubled-businessman-in-formal-wear-using-smartpho-2024-11-18-15-31-34-utc-150x150.jpg",
+                      "label": "Let the coder verify identifiers later."
+                    },
+                    {
+                      "id": "opt-first-page-only",
+                      "image": "https://codewp-media.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/03/02153304/barcode_patient_id_header___responsive_1200_500-1080x542.webp",
+                      "label": "Check identifiers on the first page only."
+                    },
+                    {
+                      "id": "opt-barcode-scan",
+                      "image": "https://res.cloudinary.com/broadcastmed/image/fetch/e_unsharp_mask:70,q_auto,c_fill,f_auto,w_170,h_230/dpr_auto/https://www.retinalphysician.com/media/rnjiohrl/cover_june25_web.jpg",
+                      "label": "Scan barcodes instead of checking text."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-verify-two"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-resolve-dup",
+                      "image": "https://www.rightpatient.com/wp-content/uploads/2021/06/RightPatient-prevents-medical-record-errors.jpg",
+                      "label": "Resolve duplicate MRN before coding."
+                    },
+                    {
+                      "id": "opt-ignore-dup",
+                      "image": "https://www.rightpatient.com/wp-content/uploads/2022/04/RightPatient-combats-denials-in-healthcare-facilities.jpg",
+                      "label": "Ignore the alert and keep coding."
+                    },
+                    {
+                      "id": "opt-biller-fix",
+                      "image": "https://emeralddocument.com/wp-content/uploads/2025/11/Medical-Records-Merger-1024x683.jpg",
+                      "label": "Send to Billing to fix MRN."
+                    },
+                    {
+                      "id": "opt-email-phi",
+                      "image": "https://www.rightpatient.com/wp-content/uploads/2020/05/RightPatient-reduces-impact-of-duplicate-medical-records-in-healthcare-1200x423.png",
+                      "label": "Email PHI to ask about it."
+                    },
+                    {
+                      "id": "opt-wait-coder",
+                      "image": "https://www.rightpatient.com/wp-content/uploads/2021/09/Electronic-Medical-Record-Errors-reventable-with-Positive-Patient-Identification.jpg",
+                      "label": "Wait for coder to resolve it."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-resolve-dup"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Read each option. Pick the one that matches the scene words."
+            },
+            "description": "You check simple rules from the scene. You recall one clear fact. You pick the correct option."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort: Identity/Status Rules vs Document Tabs",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-identifiers-status",
+                  "name": "Identifiers and Status",
+                  "color": "#0B69A3",
+                  "bgColor": "#E6F4FF",
+                  "borderColor": "#0B69A3",
+                  "description": "Rules that confirm identity, protect **PHI**, or update intake status."
+                },
+                {
+                  "id": "bin-document-tabs",
+                  "name": "Document Tabs",
+                  "color": "#0D7A5F",
+                  "bgColor": "#E9FFF7",
+                  "borderColor": "#0D7A5F",
+                  "description": "Tabs where you index documents so data is easy to find."
+                },
+                {
+                  "id": "task-1-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-verify-identifiers",
+                  "name": "You verify patient name and date of birth match the encounter.",
+                  "binId": "bin-identifiers-status",
+                  "image": "https://www.rightpatient.com/wp-content/uploads/2022/04/RightPatient-combats-denials-in-healthcare-facilities.jpg"
+                },
+                {
+                  "id": "item-check-mrn",
+                  "name": "You check the MRN matches on every document.",
+                  "binId": "bin-identifiers-status",
+                  "image": "https://www.rightpatient.com/wp-content/uploads/2020/05/RightPatient-reduces-impact-of-duplicate-medical-records-in-healthcare-1200x423.png"
+                },
+                {
+                  "id": "item-mark-complete",
+                  "name": "You mark the chart intake status complete in the work queue.",
+                  "binId": "bin-identifiers-status",
+                  "image": "https://www.capminds.com/wp-content/uploads/2025/04/Blog-Featured-Images-2025-04-17T105827.058-1024x536.jpg"
+                },
+                {
+                  "id": "item-minimum-phi",
+                  "name": "You keep only the minimum necessary PHI visible.",
+                  "binId": "bin-identifiers-status",
+                  "image": "https://worktime.com/images/featured-image-how-to-monitor-employee-computer-activity-1008-447.webp"
+                },
+                {
+                  "id": "item-consent-tab",
+                  "name": "You index the consent to the Consents tab.",
+                  "binId": "bin-document-tabs",
+                  "image": "https://assets.visme.co/templates/banners/thumbnails/i_Employee-Consent-Form_full.jpg"
+                },
+                {
+                  "id": "item-labs-tab",
+                  "name": "You index lab results to the Labs tab.",
+                  "binId": "bin-document-tabs",
+                  "image": "https://images.drlogy.com/assets/uploads/lab/image/potassium-test-report-format-example-sample-template-drlogy-lab-report.webp"
+                },
+                {
+                  "id": "item-notes-tab",
+                  "name": "You index provider notes to the Notes tab.",
+                  "binId": "bin-document-tabs",
+                  "image": "https://www.icanotes.com/wp-content/uploads/2021/08/01-How-Much-Time-Are-You-Spending-Writing-Mental-Health-Notes.png"
+                },
+                {
+                  "id": "item-structured-fields",
+                  "name": "You use structured fields for address and phone.",
+                  "binId": "bin-identifiers-status",
+                  "image": "https://www.park.edu/wp-content/uploads/2024/09/Park-University-digital-health-records-Blog-Banner-1024x576.jpg"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items yet. Start sorting to practice."
+              },
+              "helpTip": "You can view the reference panel. Match each item to the best bin."
+            },
+            "description": "You sort clear statements. This helps you intake and index fast. You build strong habits."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice Chat — Chart Intake and Indexing Basics",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner responds to each cue with a clear attempt."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy",
+                  "weight": 1,
+                  "description": "Learner recalls the exact fact from the description."
+                },
+                {
+                  "id": "r3",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Learner keeps answers brief and direct."
+                },
+                {
+                  "id": "r4",
+                  "key": "privacy",
+                  "weight": 1,
+                  "description": "Learner uses the defined terms as written."
+                }
+              ],
+              "persona": {
+                "name": "Jordan Wu",
+                "role": "Team Lead, HIM intake technician in the **EHR** queue",
+                "style": "Warm, simple, and patient. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey. I saw the new ER chart in the **work queue**. A duplicate **MRN** alert popped up. Let’s walk it together.",
+                "setting": "You are at Riverbend Family Clinic. You process a new ER encounter in the **EHR** queue.",
+                "summary": "Why: This keeps charts clean and safe. What: You recall four key intake rules. How: I prompt. You answer in short lines. I guide if needed."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State that you resolve duplicate MRN before coding.",
+                  "description": "You say you resolve duplicate **MRN** records before coding.",
+                  "completionSignal": "Learner says: resolve duplicate **MRN** before coding."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State which tab holds a consent.",
+                  "description": "You say a consent goes to the Consents tab.",
+                  "completionSignal": "Learner says: consent to Consents tab."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State that you use structured fields for demographics.",
+                  "description": "You say you use structured fields for address and phone.",
+                  "completionSignal": "Learner says: use structured fields for address and phone."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State you keep only the minimum necessary PHI.",
+                  "description": "You say you keep only the minimum necessary **PHI** visible.",
+                  "completionSignal": "Learner says: keep only the minimum necessary **PHI** visible."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Friendly coaching chat to recall key intake and indexing rules."
+          }
+        ],
+        "description": "You intake new charts and index documents to the right tabs."
+      },
+      {
+        "goal": "Intake and index a chart so data is complete and easy to find.",
+        "name": "Chart Intake and Indexing Basics",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Medical Records: Clean to Bill — Chart Intake and Indexing Basics",
+            "markdown": "## Medical Records: Clean to Bill — Chart Intake and Indexing Basics\n\n{% role_snapshot title=\"Your Role\" role=\"Medical Records and Health Information Technician\" purpose=\"Keep charts complete, organized, and ready for coding and billing\" %}\nYou work at Riverbend Family Clinic. You support accurate charts for safe care.\n\nYou report to Team Lead Jordan Wu. You partner with Coder Priya Nair.\n{% /role_snapshot %}\n\n{% stat label=\"Average charts per morning\" value=\"22\" trend=\"up\" /%}\n\n## Why this task matters\n\nClean charts help patients and billing. Coders work faster and make fewer edits.\n\nYou reduce delays. You prevent privacy risk. You move charts forward on time.\n\nA clean intake takes about 8 to 12 minutes per chart.\n\n## Key tools and terms\n\n**EHR** means Electronic Health Record. It is the system that holds charts.\n\n**Work queue** means the list of charts to work. It shows status and due dates.\n\n**MRN** means Medical Record Number. It is the unique patient number.\n\n**PHI** means Protected Health Information. It is private patient data.\n\n**Indexing** means placing documents in the right tabs. This keeps data easy to find.\n\n{% term_cards title=\"Job Terms You Use Today\" %}\n- **Priority** — The order you work items based on time or risk.\n- **Handoff** — A short note that tells the next person what is done and what is next.\n- **Identifiers** — Patient name and date of birth that confirm identity.\n- **Encounter** — A single visit, like an ER trip on one date.\n{% /term_cards %}\n\n---\n\n## Your day flow\n\n{% day_flow title=\"A Typical Morning Shift at Riverbend Family Clinic\" %}\n1. **8:00 AM** — Log in and open the **work queue**. Sort by **priority**.\n2. **8:10 AM** — Open the first new **encounter**. Verify identifiers on every page.\n3. **8:30 AM** — Scan or import outside records. Start **indexing** to tabs.\n4. **9:30 AM** — Resolve any duplicate **MRN** alerts. Ask Jordan Wu if unsure.\n5. **10:00 AM** — Write a clear **handoff** note. Mark intake complete and continue.\n{% /day_flow %}\n\n## Explain → Example → Ask\n\nYou always match the right patient. This prevents mix-ups and claim denials.\n\nYou check name, date of birth, and **MRN** on every page before you file it.\n\nIf anything does not match, you stop and fix it first.\n\n### Example scenario: New ER encounter\n\nYou open an ER encounter from 06/14 at 8:45 AM.\n\nYou see lab results, a consent, and an external consult note.\n\nA duplicate **MRN** alert appears. You handle that before coding can start.\n\n{% scenario_walkthrough title=\"Intake and Indexing — Step by Step\" scenario=\"ER encounter with lab results, consent, external consult note, and duplicate MRN alert\" %}\n1. Open the **work queue** and pick the first new item by **priority**.\n2. Verify identifiers: name and date of birth on all 3 documents.\n3. Check the **MRN** on every page. Confirm the same 8-digit number.\n4. Resolve the duplicate **MRN** per policy. Merge only with approval from Jordan Wu.\n5. Import or scan the documents at 300 DPI. Name files with date and type.\n6. Index to tabs: consent to Consents, labs to Labs, consult to Notes.\n7. Update demographics in structured fields only. Add address and phone if missing.\n8. Write an intake **handoff** note: date, action, and status. Example: \"06/14 09:05 — verified identifiers, merged duplicate with approval, indexed labs/consent/consult, demographics updated. Ready for coding. — A.G.\"\n9. Mark intake complete in the **work queue**. Move to the next chart.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Privacy and Data Quality\" %}\n**Do:**\n- Use structured fields for address and phone.\n- Keep only the minimum necessary **PHI** visible on screen.\n- Lock your screen when you step away for more than 2 minutes.\n\n**Don't:**\n- Put **PHI** in unsecured notes or email.\n- Code an encounter before intake is complete.\n- Guess at missing data.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"When to stop and ask\" %}\nStop if identifiers do not match, if the **MRN** is unclear, or if a tab is missing. Ask Team Lead Jordan Wu or message Coder Priya Nair.\n{% /callout %}\n\n## Quick check\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which tab do you index a signed consent form to?\" %}\nThink about the tabs you saw in the steps.\n{% /checkpoint %}\n\n## What success looks like\n\nYou finish 6 charts by 10:30 AM with zero privacy errors.\n\nAll documents show the same **MRN**, name, and date of birth.\n\nYour **handoff** note is clear, short, and time stamped.",
+            "description": "Day 1 orientation for Medical Records and Health Information Technicians at Riverbend Family Clinic. Learn how to intake a new chart and index documents to the correct tabs with privacy-safe steps, concrete rules, and a"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz — Chart Intake and Indexing Basics",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-consents-tab",
+                      "image": "https://www.park.edu/wp-content/uploads/2024/09/Park-University-digital-health-records-Blog-Banner-1024x576.jpg",
+                      "label": "Index consent to the Consents tab."
+                    },
+                    {
+                      "id": "opt-labs-tab",
+                      "image": "https://mkt-cf.pdffiller.com/mrk/352/images/_pages/form/agreements/primary-content/pictures/screen-2-md.png",
+                      "label": "Index consent to the Labs tab."
+                    },
+                    {
+                      "id": "opt-billing-office",
+                      "image": "https://files.blueprism.com/uploads/thumbnails/resources-440x303.png",
+                      "label": "Mail consent to Billing."
+                    },
+                    {
+                      "id": "opt-free-text",
+                      "image": "https://media.istockphoto.com/id/2227022024/vector/electronic-health-record-displayed-on-laptop-screen.jpg?s=612x612&w=0&k=20&c=l3V965yeP34agSW2KS61bpBlqeUAZs2sB5VEn0lgoHs=",
+                      "label": "Paste consent text into free-text notes."
+                    },
+                    {
+                      "id": "opt-him-inbox",
+                      "image": "https://mkt-cf.pdffiller.com/mrk/352/images/_pages/form/agreements/primary-content/pictures/screen-4-md.png",
+                      "label": "Send consent to HIM inbox first."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-consents-tab"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-verify-two",
+                      "image": "https://p16-ehi-useast5.gauthstatic-us.com/tos-useast5-i-6e3a8cj6on-tx/e290caa89de542f79132b3814ef2b5d4~tplv-6e3a8cj6on-avif-scale:548:120.avif",
+                      "label": "Verify name and date of birth on every page."
+                    },
+                    {
+                      "id": "opt-verify-age-gender",
+                      "image": "https://res.cloudinary.com/broadcastmed/image/fetch/e_unsharp_mask:70,q_auto,c_fill,f_auto,w_170,h_230/dpr_auto/https://www.retinalphysician.com/media/letjr1jx/cover_june25.jpg",
+                      "label": "Verify age and gender only."
+                    },
+                    {
+                      "id": "opt-coder-checks",
+                      "image": "https://medlearnpublishing.s3.us-east-2.amazonaws.com/wp-content/uploads/troubled-businessman-in-formal-wear-using-smartpho-2024-11-18-15-31-34-utc-150x150.jpg",
+                      "label": "Let the coder verify identifiers later."
+                    },
+                    {
+                      "id": "opt-first-page-only",
+                      "image": "https://codewp-media.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/03/02153304/barcode_patient_id_header___responsive_1200_500-1080x542.webp",
+                      "label": "Check identifiers on the first page only."
+                    },
+                    {
+                      "id": "opt-barcode-scan",
+                      "image": "https://res.cloudinary.com/broadcastmed/image/fetch/e_unsharp_mask:70,q_auto,c_fill,f_auto,w_170,h_230/dpr_auto/https://www.retinalphysician.com/media/rnjiohrl/cover_june25_web.jpg",
+                      "label": "Scan barcodes instead of checking text."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-verify-two"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-resolve-dup",
+                      "image": "https://www.rightpatient.com/wp-content/uploads/2021/06/RightPatient-prevents-medical-record-errors.jpg",
+                      "label": "Resolve duplicate MRN before coding."
+                    },
+                    {
+                      "id": "opt-ignore-dup",
+                      "image": "https://www.rightpatient.com/wp-content/uploads/2022/04/RightPatient-combats-denials-in-healthcare-facilities.jpg",
+                      "label": "Ignore the alert and keep coding."
+                    },
+                    {
+                      "id": "opt-biller-fix",
+                      "image": "https://emeralddocument.com/wp-content/uploads/2025/11/Medical-Records-Merger-1024x683.jpg",
+                      "label": "Send to Billing to fix MRN."
+                    },
+                    {
+                      "id": "opt-email-phi",
+                      "image": "https://www.rightpatient.com/wp-content/uploads/2020/05/RightPatient-reduces-impact-of-duplicate-medical-records-in-healthcare-1200x423.png",
+                      "label": "Email PHI to ask about it."
+                    },
+                    {
+                      "id": "opt-wait-coder",
+                      "image": "https://www.rightpatient.com/wp-content/uploads/2021/09/Electronic-Medical-Record-Errors-reventable-with-Positive-Patient-Identification.jpg",
+                      "label": "Wait for coder to resolve it."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-resolve-dup"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Read each option. Pick the one that matches the scene words."
+            },
+            "description": "You check simple rules from the scene. You recall one clear fact. You pick the correct option."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort: Identity/Status Rules vs Document Tabs",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-identifiers-status",
+                  "name": "Identifiers and Status",
+                  "color": "#0B69A3",
+                  "bgColor": "#E6F4FF",
+                  "borderColor": "#0B69A3",
+                  "description": "Rules that confirm identity, protect **PHI**, or update intake status."
+                },
+                {
+                  "id": "bin-document-tabs",
+                  "name": "Document Tabs",
+                  "color": "#0D7A5F",
+                  "bgColor": "#E9FFF7",
+                  "borderColor": "#0D7A5F",
+                  "description": "Tabs where you index documents so data is easy to find."
+                },
+                {
+                  "id": "task-1-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-verify-identifiers",
+                  "name": "You verify patient name and date of birth match the encounter.",
+                  "binId": "bin-identifiers-status",
+                  "image": "https://www.rightpatient.com/wp-content/uploads/2022/04/RightPatient-combats-denials-in-healthcare-facilities.jpg"
+                },
+                {
+                  "id": "item-check-mrn",
+                  "name": "You check the MRN matches on every document.",
+                  "binId": "bin-identifiers-status",
+                  "image": "https://www.rightpatient.com/wp-content/uploads/2020/05/RightPatient-reduces-impact-of-duplicate-medical-records-in-healthcare-1200x423.png"
+                },
+                {
+                  "id": "item-mark-complete",
+                  "name": "You mark the chart intake status complete in the work queue.",
+                  "binId": "bin-identifiers-status",
+                  "image": "https://www.capminds.com/wp-content/uploads/2025/04/Blog-Featured-Images-2025-04-17T105827.058-1024x536.jpg"
+                },
+                {
+                  "id": "item-minimum-phi",
+                  "name": "You keep only the minimum necessary PHI visible.",
+                  "binId": "bin-identifiers-status",
+                  "image": "https://worktime.com/images/featured-image-how-to-monitor-employee-computer-activity-1008-447.webp"
+                },
+                {
+                  "id": "item-consent-tab",
+                  "name": "You index the consent to the Consents tab.",
+                  "binId": "bin-document-tabs",
+                  "image": "https://assets.visme.co/templates/banners/thumbnails/i_Employee-Consent-Form_full.jpg"
+                },
+                {
+                  "id": "item-labs-tab",
+                  "name": "You index lab results to the Labs tab.",
+                  "binId": "bin-document-tabs",
+                  "image": "https://images.drlogy.com/assets/uploads/lab/image/potassium-test-report-format-example-sample-template-drlogy-lab-report.webp"
+                },
+                {
+                  "id": "item-notes-tab",
+                  "name": "You index provider notes to the Notes tab.",
+                  "binId": "bin-document-tabs",
+                  "image": "https://www.icanotes.com/wp-content/uploads/2021/08/01-How-Much-Time-Are-You-Spending-Writing-Mental-Health-Notes.png"
+                },
+                {
+                  "id": "item-structured-fields",
+                  "name": "You use structured fields for address and phone.",
+                  "binId": "bin-identifiers-status",
+                  "image": "https://www.park.edu/wp-content/uploads/2024/09/Park-University-digital-health-records-Blog-Banner-1024x576.jpg"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items yet. Start sorting to practice."
+              },
+              "helpTip": "You can view the reference panel. Match each item to the best bin."
+            },
+            "description": "You sort clear statements. This helps you intake and index fast. You build strong habits."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice Chat — Chart Intake and Indexing Basics",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner responds to each cue with a clear attempt."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy",
+                  "weight": 1,
+                  "description": "Learner recalls the exact fact from the description."
+                },
+                {
+                  "id": "r3",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Learner keeps answers brief and direct."
+                },
+                {
+                  "id": "r4",
+                  "key": "privacy",
+                  "weight": 1,
+                  "description": "Learner uses the defined terms as written."
+                }
+              ],
+              "persona": {
+                "name": "Jordan Wu",
+                "role": "Team Lead, HIM intake technician in the **EHR** queue",
+                "style": "Warm, simple, and patient. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey. I saw the new ER chart in the **work queue**. A duplicate **MRN** alert popped up. Let’s walk it together.",
+                "setting": "You are at Riverbend Family Clinic. You process a new ER encounter in the **EHR** queue.",
+                "summary": "Why: This keeps charts clean and safe. What: You recall four key intake rules. How: I prompt. You answer in short lines. I guide if needed."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State that you resolve duplicate MRN before coding.",
+                  "description": "You say you resolve duplicate **MRN** records before coding.",
+                  "completionSignal": "Learner says: resolve duplicate **MRN** before coding."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State which tab holds a consent.",
+                  "description": "You say a consent goes to the Consents tab.",
+                  "completionSignal": "Learner says: consent to Consents tab."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State that you use structured fields for demographics.",
+                  "description": "You say you use structured fields for address and phone.",
+                  "completionSignal": "Learner says: use structured fields for address and phone."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State you keep only the minimum necessary PHI.",
+                  "description": "You say you keep only the minimum necessary **PHI** visible.",
+                  "completionSignal": "Learner says: keep only the minimum necessary **PHI** visible."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Friendly coaching chat to recall key intake and indexing rules."
+          }
+        ],
+        "description": "You intake new charts and index documents to the right tabs."
+      },
+      {
+        "goal": "Find chart gaps and send a non-leading query to fix them.",
+        "name": "Deficiency Management and Provider Queries",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Medical Records: Clean to Bill — Deficiency Management and Provider Queries",
+            "markdown": "## Medical Records: Clean to Bill — Deficiency Management and Provider Queries\n\n{% stat label=\"Session length (minutes)\" value=\"15\" trend=\"up\" /%}\n\n{% role_snapshot title=\"Your Role\" role=\"Medical Records and Health Information Technician\" purpose=\"Remove chart gaps so coding and billing are correct and on time\" %}\nYou work at Riverbend Community Hospital. You support safe, accurate billing.\n\nYou report to Supervisor Priya Nandan. You partner with Coding Lead Marcus Lee.\n\nYour goal today is simple. You find gaps and close them.\n{% /role_snapshot %}\n\n---\n\n## Why this task matters\n\nYou prevent claim delays and denials. Clean charts help patients and the hospital.\n\nYou fix each **deficiency** which means a missing required item.\n\nYou send a clear **provider query** which means a written question to clarify documentation.\n\n{% spotlight title=\"Main goal\" eyebrow=\"Focus first\" %}\nYou prepare the chart to bill. You remove gaps before coding. You keep notes polite and factual.\n{% /spotlight %}\n\n## Key tools and terms\n\nYou use the deficiency dashboard and the messaging tool in the EHR.\n\nYou place a **pre-bill hold** which means a stop before billing until fixed.\n\nYou assign the **responsible provider** which means the provider who must answer.\n\nYou set **priority** which means how urgent the task is.\n\nYou write a **handoff** which means a short status note for the next person.\n\nYou choose the **next step** which means the single action you take now.\n\n{% term_cards title=\"Vocabulary for today\" %}\n- **Deficiency** — A missing required item in the chart.\n- **Provider query** — A written question to clarify documentation.\n- **Pre-bill hold** — A stop before billing until fixed.\n- **Responsible provider** — The provider who must answer the query.\n- **Priority** — The urgency level you assign to work.\n- **Handoff** — A short status note to the next person.\n- **Next step** — The single action you choose to move work forward.\n{% /term_cards %}\n\n## A typical work flow\n\n{% day_flow title=\"Your morning flow (example times)\" %}\n1. 08:00 — Open the deficiency dashboard and your assigned queue.\n2. 08:10 — Check for missing signatures, orders, and dates.\n3. 08:20 — Decide if unclear items need a provider query.\n4. 08:30 — Place a pre-bill hold if a key item is missing.\n5. 09:00 — Send queries with due dates, like 48 hours.\n6. 10:00 — Track responses and update the chart.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Numbers to remember\" %}\nYou aim to review 12 charts before 12:00.\n\nUse a 48-hour due date on routine queries.\n\nLog every action within 5 minutes of doing it.\n{% /callout %}\n\n---\n\n## Scenario: signature missing and diagnosis unclear\n\nThe procedure note date is 03/12/2026 at 14:30. The note lacks a provider signature.\n\nThe diagnosis reads pneumonia, but aspiration pneumonia is also possible.\n\nDr. Elena Park is the responsible provider. Coding Lead Marcus Lee waits for clarity.\n\n{% scenario_walkthrough title=\"Send a non-leading provider query\" scenario=\"Procedure note without signature; diagnosis unclear: pneumonia vs. aspiration pneumonia\" %}\n1. Identify facts — \"Procedure note, 03/12/2026 14:30, Endoscopy, unsigned.\"\n2. State need — \"A signature and diagnosis clarification are required for coding.\"\n3. Ask neutrally — \"Based on the record, what is the final diagnosis?\"\n4. Assign — Send to Dr. Elena Park as the responsible provider.\n5. Set due date — Request response within 48 hours by 03/14/2026 14:30.\n6. Hold — Place a pre-bill hold for the missing signature.\n7. Log — Record the query, hold, and time stamp at 14:35.\n{% /scenario_walkthrough %}\n\n## Decision rules\n\nUse a provider query for unclear diagnoses, procedures, or locations.\n\nPlace a pre-bill hold for missing signatures, missing orders, or missing dates.\n\nUpdate codes only after the provider responds and signs.\n\n{% do_dont title=\"Queries and holds\" %}\n**Do:**\n- Use neutral, factual wording.\n- Include chart date and note title.\n- Send to the responsible provider.\n- Set a due date, like 48 hours.\n\n**Don't:**\n- Suggest an answer in the question.\n- Skip the pre-bill hold when a key item is missing.\n- Forget to log your actions in the chart.\n- Change codes before the response arrives.\n{% /do_dont %}\n\n## Close the loop\n\nWhen the provider responds, check the signature and the diagnosis.\n\nRemove the pre-bill hold. Update the codes. Add a handoff note.\n\nThen release the chart to billing. Record the completion time.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Who receives the query in this scenario?\" %}\nThink about the responsible provider you saw named.\n{% /checkpoint %}",
+            "description": "Day 1 Orientation Handbook page for Medical Records and Health Information Technicians on finding chart gaps and sending compliant, non-leading provider queries. Includes who/where, workflow, scenario, rules, terms, and"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Quick Check: Deficiency Management and Provider Queries",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://healthit.gov/data/wp-content/uploads/sites/2/2024/05/data-brief-71-figure-4.png?w=1024",
+                      "label": "You set a 48-hour due date."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://jtshealthpartners.com/wp-content/uploads/2023/02/DNFB-in-Healthcare-Billing.png",
+                      "label": "You skip holds for missing signatures."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://images.ctfassets.net/pm6vvj7qn8qn/5cJwXoPvqh3R6A4PfqoErZ/7d29c0b00ab9b0b18ff64e25a8849324/template-hipaa.webp",
+                      "label": "Nurses receive all queries."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://healthit.gov/data/wp-content/uploads/sites/2/2024/05/data-brief-71-figure-4.png?w=1024",
+                      "label": "You change codes before replies."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://images.ctfassets.net/pm6vvj7qn8qn/5cJwXoPvqh3R6A4PfqoErZ/7d29c0b00ab9b0b18ff64e25a8849324/template-hipaa.webp",
+                      "label": "You send queries without dates."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Look for the exact words used."
+            },
+            "description": "You show what you remember. Answer one clear recall question. You can peek at the side panel. You got this."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Issues: Hold Required or Query Only",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_hold",
+                  "name": "Hold Required",
+                  "color": "#9B1C31",
+                  "bgColor": "#FCE9EC",
+                  "borderColor": "#E7B2BB",
+                  "description": "You place a **pre-bill hold** for a missing required item."
+                },
+                {
+                  "id": "bin_query",
+                  "name": "Query Only",
+                  "color": "#0A5C91",
+                  "bgColor": "#E7F3FA",
+                  "borderColor": "#B6D6EC",
+                  "description": "You send a **provider query** to clarify documentation without a missing item."
+                },
+                {
+                  "id": "bin_bestfit",
+                  "name": "Best fit",
+                  "color": "#22543D",
+                  "bgColor": "#E6F4EA",
+                  "borderColor": "#B7E1C7",
+                  "description": "You choose the most accurate bin when unsure. Aim for the clearest match."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_missing_signature",
+                  "name": "missing signature",
+                  "binId": "bin_hold",
+                  "image": "https://belitsoft.com/uploads/images/blog/posts/previews/preview_image_173893081151-image(600x250-crop).jpg"
+                },
+                {
+                  "id": "item_missing_order",
+                  "name": "missing order",
+                  "binId": "bin_hold",
+                  "image": "https://practiceforces.com/wp-content/uploads/2023/08/what-is-dnfb-in-healthcare.jpg"
+                },
+                {
+                  "id": "item_unclear_diagnosis",
+                  "name": "unclear diagnosis",
+                  "binId": "bin_query",
+                  "image": "https://cdn.sanity.io/images/fq1n4a7f/production/03fcbae8838e7386048f5aef8f392284912550ec-1600x900.jpg"
+                },
+                {
+                  "id": "item_provider_query",
+                  "name": "provider query",
+                  "binId": "bin_query",
+                  "image": "https://www.providertech.com/wp-content/uploads/2024/12/Create-your-message-or-use-a-template.png"
+                },
+                {
+                  "id": "item_prebill_hold",
+                  "name": "pre-bill hold",
+                  "binId": "bin_hold",
+                  "image": "https://www.ensemblehp.com/wp-content/uploads/2022/08/10-tips-for-managing-your-hospital-billing-watch-list3.jpg"
+                },
+                {
+                  "id": "item_48hr_due",
+                  "name": "48-hour due date",
+                  "binId": "bin_query",
+                  "image": "https://talos360.co.uk/wp-content/uploads/2023/10/Talos360-HR-Calendar-for-2026-1024x576.png"
+                },
+                {
+                  "id": "task-2-item-7",
+                  "name": "Use non-leading, factual queries.",
+                  "binId": "bin_hold",
+                  "image": "deficiency dashboard"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Reference the chart date and location.",
+                  "binId": "bin_query",
+                  "image": "provider query template"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items yet. Your items appear here."
+              },
+              "helpTip": "You sort by what you do first. Read each item. Then drag it to the right bin."
+            },
+            "description": "You practice clear choices. You sort chart issues by action. You build speed and trust."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice Chat: Deficiency Management and Provider Queries",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner responds to each prompt with a clear attempt."
+                },
+                {
+                  "id": "r2",
+                  "key": "recall_signature",
+                  "weight": 1,
+                  "description": "States that a missing signature is a **deficiency**."
+                },
+                {
+                  "id": "r3",
+                  "key": "recall_hold",
+                  "weight": 1,
+                  "description": "States that you place a **pre-bill hold** for missing key items."
+                },
+                {
+                  "id": "r4",
+                  "key": "recall_query_fields",
+                  "weight": 1,
+                  "description": "States both the chart date and note title go in the **provider query**."
+                },
+                {
+                  "id": "r5",
+                  "key": "best_next_step",
+                  "weight": 1,
+                  "description": "Says to send a non-leading query to Dr. Elena Park with a 48-hour due date, document it, and hold until fixed."
+                }
+              ],
+              "persona": {
+                "name": "Priya Nandan",
+                "role": "Supervisor, Medical Records and Health Information Technicians at Riverbend Community Hospital",
+                "style": "Warm, clear coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, quick check-in. We have a pneumonia note with a missing signature. We also need diagnosis clarity. You remember our steps.",
+                "setting": "You are a HIM technician. You message a provider and update your supervisor. The chart has an unsigned procedure note dated 03/12/2026 14:30. The diagnosis says pneumonia. Aspiration pneumonia is also possible. Dr. Elena Park is the responsible provider. Marcus Lee waits for clarity.",
+                "summary": "You work at Riverbend Community Hospital. You report to Supervisor Priya Nandan. You partner with Coding Lead Marcus Lee. You fix each **deficiency**. **Deficiency** means a missing required item. You send a **provider query**. **Provider query** means a written question to clarify documentation. You place a **pre-bill hold**. **Pre-bill hold** means a stop before billing until fixed. You include the chart date and note title in the query. You assign the responsible provider. You use a 48-hour due date. You document the query and the hold. You update codes after the response. You remove the hold after the fix."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj1",
+                  "label": "State that a missing signature is a deficiency.",
+                  "description": "You say: A missing signature is a **deficiency**.",
+                  "completionSignal": "Learner states that a missing signature is a deficiency."
+                },
+                {
+                  "id": "obj2",
+                  "label": "State that you place a pre-bill hold for missing key items.",
+                  "description": "You say: You place a **pre-bill hold** for the missing signature.",
+                  "completionSignal": "Learner states you place a pre-bill hold due to missing signature."
+                },
+                {
+                  "id": "obj3",
+                  "label": "State that you include date and note title in the query.",
+                  "description": "You say: You include the chart date and note title in the **provider query**.",
+                  "completionSignal": "Learner states both date and note title are included."
+                },
+                {
+                  "id": "obj4",
+                  "label": "Best next step for deficiency management and provider queries.",
+                  "description": "You say: Send a non-leading **provider query** to Dr. Elena Park with a 48-hour due date, and document it. Hold billing until fixed.",
+                  "completionSignal": "Learner states the next step that matches the rule set."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "You practice a short, friendly conversation about missing signature and a pneumonia diagnosis query at Riverbend Community Hospital. You recall simple rules and say the exact next steps."
+          }
+        ],
+        "description": "You spot missing items and send a clear, compliant provider query."
+      }
+    ],
+    "session": {
+      "goal": "Build accuracy and confidence in chart prep, coding, and privacy-safe release.",
+      "name": "Medical Records: Clean to Bill",
+      "role": "Medical Records and Health Information Technicians",
+      "cluster": "Healthcare Practitioners & Support",
+      "description": "You practice chart intake, deficiency fixes, coding basics, and secure release steps. You read, recall, sort, and apply in short scenes."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T17:56:04.346Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Intake and index a chart so data is complete and easy to find.",
+          "name": "Chart Intake and Indexing Basics",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Medical Records: Clean to Bill — Chart Intake and Indexing Basics",
+              "markdown": "## Medical Records: Clean to Bill — Chart Intake and Indexing Basics\n\n{% role_snapshot title=\"Your Role\" role=\"Medical Records and Health Information Technician\" purpose=\"Keep charts complete, organized, and ready for coding and billing\" %}\nYou work at Riverbend Family Clinic. You support accurate charts for safe care.\n\nYou report to Team Lead Jordan Wu. You partner with Coder Priya Nair.\n{% /role_snapshot %}\n\n{% stat label=\"Average charts per morning\" value=\"22\" trend=\"up\" /%}\n\n## Why this task matters\n\nClean charts help patients and billing. Coders work faster and make fewer edits.\n\nYou reduce delays. You prevent privacy risk. You move charts forward on time.\n\nA clean intake takes about 8 to 12 minutes per chart.\n\n## Key tools and terms\n\n**EHR** means Electronic Health Record. It is the system that holds charts.\n\n**Work queue** means the list of charts to work. It shows status and due dates.\n\n**MRN** means Medical Record Number. It is the unique patient number.\n\n**PHI** means Protected Health Information. It is private patient data.\n\n**Indexing** means placing documents in the right tabs. This keeps data easy to find.\n\n{% term_cards title=\"Job Terms You Use Today\" %}\n- **Priority** — The order you work items based on time or risk.\n- **Handoff** — A short note that tells the next person what is done and what is next.\n- **Identifiers** — Patient name and date of birth that confirm identity.\n- **Encounter** — A single visit, like an ER trip on one date.\n{% /term_cards %}\n\n---\n\n## Your day flow\n\n{% day_flow title=\"A Typical Morning Shift at Riverbend Family Clinic\" %}\n1. **8:00 AM** — Log in and open the **work queue**. Sort by **priority**.\n2. **8:10 AM** — Open the first new **encounter**. Verify identifiers on every page.\n3. **8:30 AM** — Scan or import outside records. Start **indexing** to tabs.\n4. **9:30 AM** — Resolve any duplicate **MRN** alerts. Ask Jordan Wu if unsure.\n5. **10:00 AM** — Write a clear **handoff** note. Mark intake complete and continue.\n{% /day_flow %}\n\n## Explain → Example → Ask\n\nYou always match the right patient. This prevents mix-ups and claim denials.\n\nYou check name, date of birth, and **MRN** on every page before you file it.\n\nIf anything does not match, you stop and fix it first.\n\n### Example scenario: New ER encounter\n\nYou open an ER encounter from 06/14 at 8:45 AM.\n\nYou see lab results, a consent, and an external consult note.\n\nA duplicate **MRN** alert appears. You handle that before coding can start.\n\n{% scenario_walkthrough title=\"Intake and Indexing — Step by Step\" scenario=\"ER encounter with lab results, consent, external consult note, and duplicate MRN alert\" %}\n1. Open the **work queue** and pick the first new item by **priority**.\n2. Verify identifiers: name and date of birth on all 3 documents.\n3. Check the **MRN** on every page. Confirm the same 8-digit number.\n4. Resolve the duplicate **MRN** per policy. Merge only with approval from Jordan Wu.\n5. Import or scan the documents at 300 DPI. Name files with date and type.\n6. Index to tabs: consent to Consents, labs to Labs, consult to Notes.\n7. Update demographics in structured fields only. Add address and phone if missing.\n8. Write an intake **handoff** note: date, action, and status. Example: \"06/14 09:05 — verified identifiers, merged duplicate with approval, indexed labs/consent/consult, demographics updated. Ready for coding. — A.G.\"\n9. Mark intake complete in the **work queue**. Move to the next chart.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Privacy and Data Quality\" %}\n**Do:**\n- Use structured fields for address and phone.\n- Keep only the minimum necessary **PHI** visible on screen.\n- Lock your screen when you step away for more than 2 minutes.\n\n**Don't:**\n- Put **PHI** in unsecured notes or email.\n- Code an encounter before intake is complete.\n- Guess at missing data.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"When to stop and ask\" %}\nStop if identifiers do not match, if the **MRN** is unclear, or if a tab is missing. Ask Team Lead Jordan Wu or message Coder Priya Nair.\n{% /callout %}\n\n## Quick check\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which tab do you index a signed consent form to?\" %}\nThink about the tabs you saw in the steps.\n{% /checkpoint %}\n\n## What success looks like\n\nYou finish 6 charts by 10:30 AM with zero privacy errors.\n\nAll documents show the same **MRN**, name, and date of birth.\n\nYour **handoff** note is clear, short, and time stamped.",
+              "description": "Day 1 orientation for Medical Records and Health Information Technicians at Riverbend Family Clinic. Learn how to intake a new chart and index documents to the correct tabs with privacy-safe steps, concrete rules, and a"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz — Chart Intake and Indexing Basics",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-consents-tab",
+                        "image": "https://www.park.edu/wp-content/uploads/2024/09/Park-University-digital-health-records-Blog-Banner-1024x576.jpg",
+                        "label": "Index consent to the Consents tab."
+                      },
+                      {
+                        "id": "opt-labs-tab",
+                        "image": "https://mkt-cf.pdffiller.com/mrk/352/images/_pages/form/agreements/primary-content/pictures/screen-2-md.png",
+                        "label": "Index consent to the Labs tab."
+                      },
+                      {
+                        "id": "opt-billing-office",
+                        "image": "https://files.blueprism.com/uploads/thumbnails/resources-440x303.png",
+                        "label": "Mail consent to Billing."
+                      },
+                      {
+                        "id": "opt-free-text",
+                        "image": "https://media.istockphoto.com/id/2227022024/vector/electronic-health-record-displayed-on-laptop-screen.jpg?s=612x612&w=0&k=20&c=l3V965yeP34agSW2KS61bpBlqeUAZs2sB5VEn0lgoHs=",
+                        "label": "Paste consent text into free-text notes."
+                      },
+                      {
+                        "id": "opt-him-inbox",
+                        "image": "https://mkt-cf.pdffiller.com/mrk/352/images/_pages/form/agreements/primary-content/pictures/screen-4-md.png",
+                        "label": "Send consent to HIM inbox first."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-consents-tab"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-verify-two",
+                        "image": "https://p16-ehi-useast5.gauthstatic-us.com/tos-useast5-i-6e3a8cj6on-tx/e290caa89de542f79132b3814ef2b5d4~tplv-6e3a8cj6on-avif-scale:548:120.avif",
+                        "label": "Verify name and date of birth on every page."
+                      },
+                      {
+                        "id": "opt-verify-age-gender",
+                        "image": "https://res.cloudinary.com/broadcastmed/image/fetch/e_unsharp_mask:70,q_auto,c_fill,f_auto,w_170,h_230/dpr_auto/https://www.retinalphysician.com/media/letjr1jx/cover_june25.jpg",
+                        "label": "Verify age and gender only."
+                      },
+                      {
+                        "id": "opt-coder-checks",
+                        "image": "https://medlearnpublishing.s3.us-east-2.amazonaws.com/wp-content/uploads/troubled-businessman-in-formal-wear-using-smartpho-2024-11-18-15-31-34-utc-150x150.jpg",
+                        "label": "Let the coder verify identifiers later."
+                      },
+                      {
+                        "id": "opt-first-page-only",
+                        "image": "https://codewp-media.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/03/02153304/barcode_patient_id_header___responsive_1200_500-1080x542.webp",
+                        "label": "Check identifiers on the first page only."
+                      },
+                      {
+                        "id": "opt-barcode-scan",
+                        "image": "https://res.cloudinary.com/broadcastmed/image/fetch/e_unsharp_mask:70,q_auto,c_fill,f_auto,w_170,h_230/dpr_auto/https://www.retinalphysician.com/media/rnjiohrl/cover_june25_web.jpg",
+                        "label": "Scan barcodes instead of checking text."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-verify-two"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-resolve-dup",
+                        "image": "https://www.rightpatient.com/wp-content/uploads/2021/06/RightPatient-prevents-medical-record-errors.jpg",
+                        "label": "Resolve duplicate MRN before coding."
+                      },
+                      {
+                        "id": "opt-ignore-dup",
+                        "image": "https://www.rightpatient.com/wp-content/uploads/2022/04/RightPatient-combats-denials-in-healthcare-facilities.jpg",
+                        "label": "Ignore the alert and keep coding."
+                      },
+                      {
+                        "id": "opt-biller-fix",
+                        "image": "https://emeralddocument.com/wp-content/uploads/2025/11/Medical-Records-Merger-1024x683.jpg",
+                        "label": "Send to Billing to fix MRN."
+                      },
+                      {
+                        "id": "opt-email-phi",
+                        "image": "https://www.rightpatient.com/wp-content/uploads/2020/05/RightPatient-reduces-impact-of-duplicate-medical-records-in-healthcare-1200x423.png",
+                        "label": "Email PHI to ask about it."
+                      },
+                      {
+                        "id": "opt-wait-coder",
+                        "image": "https://www.rightpatient.com/wp-content/uploads/2021/09/Electronic-Medical-Record-Errors-reventable-with-Positive-Patient-Identification.jpg",
+                        "label": "Wait for coder to resolve it."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-resolve-dup"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Read each option. Pick the one that matches the scene words."
+              },
+              "description": "You check simple rules from the scene. You recall one clear fact. You pick the correct option."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort: Identity/Status Rules vs Document Tabs",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-identifiers-status",
+                    "name": "Identifiers and Status",
+                    "color": "#0B69A3",
+                    "bgColor": "#E6F4FF",
+                    "borderColor": "#0B69A3",
+                    "description": "Rules that confirm identity, protect **PHI**, or update intake status."
+                  },
+                  {
+                    "id": "bin-document-tabs",
+                    "name": "Document Tabs",
+                    "color": "#0D7A5F",
+                    "bgColor": "#E9FFF7",
+                    "borderColor": "#0D7A5F",
+                    "description": "Tabs where you index documents so data is easy to find."
+                  },
+                  {
+                    "id": "task-1-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-verify-identifiers",
+                    "name": "You verify patient name and date of birth match the encounter.",
+                    "binId": "bin-identifiers-status",
+                    "image": "https://www.rightpatient.com/wp-content/uploads/2022/04/RightPatient-combats-denials-in-healthcare-facilities.jpg"
+                  },
+                  {
+                    "id": "item-check-mrn",
+                    "name": "You check the MRN matches on every document.",
+                    "binId": "bin-identifiers-status",
+                    "image": "https://www.rightpatient.com/wp-content/uploads/2020/05/RightPatient-reduces-impact-of-duplicate-medical-records-in-healthcare-1200x423.png"
+                  },
+                  {
+                    "id": "item-mark-complete",
+                    "name": "You mark the chart intake status complete in the work queue.",
+                    "binId": "bin-identifiers-status",
+                    "image": "https://www.capminds.com/wp-content/uploads/2025/04/Blog-Featured-Images-2025-04-17T105827.058-1024x536.jpg"
+                  },
+                  {
+                    "id": "item-minimum-phi",
+                    "name": "You keep only the minimum necessary PHI visible.",
+                    "binId": "bin-identifiers-status",
+                    "image": "https://worktime.com/images/featured-image-how-to-monitor-employee-computer-activity-1008-447.webp"
+                  },
+                  {
+                    "id": "item-consent-tab",
+                    "name": "You index the consent to the Consents tab.",
+                    "binId": "bin-document-tabs",
+                    "image": "https://assets.visme.co/templates/banners/thumbnails/i_Employee-Consent-Form_full.jpg"
+                  },
+                  {
+                    "id": "item-labs-tab",
+                    "name": "You index lab results to the Labs tab.",
+                    "binId": "bin-document-tabs",
+                    "image": "https://images.drlogy.com/assets/uploads/lab/image/potassium-test-report-format-example-sample-template-drlogy-lab-report.webp"
+                  },
+                  {
+                    "id": "item-notes-tab",
+                    "name": "You index provider notes to the Notes tab.",
+                    "binId": "bin-document-tabs",
+                    "image": "https://www.icanotes.com/wp-content/uploads/2021/08/01-How-Much-Time-Are-You-Spending-Writing-Mental-Health-Notes.png"
+                  },
+                  {
+                    "id": "item-structured-fields",
+                    "name": "You use structured fields for address and phone.",
+                    "binId": "bin-identifiers-status",
+                    "image": "https://www.park.edu/wp-content/uploads/2024/09/Park-University-digital-health-records-Blog-Banner-1024x576.jpg"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items yet. Start sorting to practice."
+                },
+                "helpTip": "You can view the reference panel. Match each item to the best bin."
+              },
+              "description": "You sort clear statements. This helps you intake and index fast. You build strong habits."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice Chat — Chart Intake and Indexing Basics",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner responds to each cue with a clear attempt."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy",
+                    "weight": 1,
+                    "description": "Learner recalls the exact fact from the description."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Learner keeps answers brief and direct."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "privacy",
+                    "weight": 1,
+                    "description": "Learner uses the defined terms as written."
+                  }
+                ],
+                "persona": {
+                  "name": "Jordan Wu",
+                  "role": "Team Lead, HIM intake technician in the **EHR** queue",
+                  "style": "Warm, simple, and patient. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey. I saw the new ER chart in the **work queue**. A duplicate **MRN** alert popped up. Let’s walk it together.",
+                  "setting": "You are at Riverbend Family Clinic. You process a new ER encounter in the **EHR** queue.",
+                  "summary": "Why: This keeps charts clean and safe. What: You recall four key intake rules. How: I prompt. You answer in short lines. I guide if needed."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State that you resolve duplicate MRN before coding.",
+                    "description": "You say you resolve duplicate **MRN** records before coding.",
+                    "completionSignal": "Learner says: resolve duplicate **MRN** before coding."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State which tab holds a consent.",
+                    "description": "You say a consent goes to the Consents tab.",
+                    "completionSignal": "Learner says: consent to Consents tab."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State that you use structured fields for demographics.",
+                    "description": "You say you use structured fields for address and phone.",
+                    "completionSignal": "Learner says: use structured fields for address and phone."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State you keep only the minimum necessary PHI.",
+                    "description": "You say you keep only the minimum necessary **PHI** visible.",
+                    "completionSignal": "Learner says: keep only the minimum necessary **PHI** visible."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Friendly coaching chat to recall key intake and indexing rules."
+            }
+          ],
+          "description": "You intake new charts and index documents to the right tabs."
+        },
+        {
+          "goal": "Intake and index a chart so data is complete and easy to find.",
+          "name": "Chart Intake and Indexing Basics",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Medical Records: Clean to Bill — Chart Intake and Indexing Basics",
+              "markdown": "## Medical Records: Clean to Bill — Chart Intake and Indexing Basics\n\n{% role_snapshot title=\"Your Role\" role=\"Medical Records and Health Information Technician\" purpose=\"Keep charts complete, organized, and ready for coding and billing\" %}\nYou work at Riverbend Family Clinic. You support accurate charts for safe care.\n\nYou report to Team Lead Jordan Wu. You partner with Coder Priya Nair.\n{% /role_snapshot %}\n\n{% stat label=\"Average charts per morning\" value=\"22\" trend=\"up\" /%}\n\n## Why this task matters\n\nClean charts help patients and billing. Coders work faster and make fewer edits.\n\nYou reduce delays. You prevent privacy risk. You move charts forward on time.\n\nA clean intake takes about 8 to 12 minutes per chart.\n\n## Key tools and terms\n\n**EHR** means Electronic Health Record. It is the system that holds charts.\n\n**Work queue** means the list of charts to work. It shows status and due dates.\n\n**MRN** means Medical Record Number. It is the unique patient number.\n\n**PHI** means Protected Health Information. It is private patient data.\n\n**Indexing** means placing documents in the right tabs. This keeps data easy to find.\n\n{% term_cards title=\"Job Terms You Use Today\" %}\n- **Priority** — The order you work items based on time or risk.\n- **Handoff** — A short note that tells the next person what is done and what is next.\n- **Identifiers** — Patient name and date of birth that confirm identity.\n- **Encounter** — A single visit, like an ER trip on one date.\n{% /term_cards %}\n\n---\n\n## Your day flow\n\n{% day_flow title=\"A Typical Morning Shift at Riverbend Family Clinic\" %}\n1. **8:00 AM** — Log in and open the **work queue**. Sort by **priority**.\n2. **8:10 AM** — Open the first new **encounter**. Verify identifiers on every page.\n3. **8:30 AM** — Scan or import outside records. Start **indexing** to tabs.\n4. **9:30 AM** — Resolve any duplicate **MRN** alerts. Ask Jordan Wu if unsure.\n5. **10:00 AM** — Write a clear **handoff** note. Mark intake complete and continue.\n{% /day_flow %}\n\n## Explain → Example → Ask\n\nYou always match the right patient. This prevents mix-ups and claim denials.\n\nYou check name, date of birth, and **MRN** on every page before you file it.\n\nIf anything does not match, you stop and fix it first.\n\n### Example scenario: New ER encounter\n\nYou open an ER encounter from 06/14 at 8:45 AM.\n\nYou see lab results, a consent, and an external consult note.\n\nA duplicate **MRN** alert appears. You handle that before coding can start.\n\n{% scenario_walkthrough title=\"Intake and Indexing — Step by Step\" scenario=\"ER encounter with lab results, consent, external consult note, and duplicate MRN alert\" %}\n1. Open the **work queue** and pick the first new item by **priority**.\n2. Verify identifiers: name and date of birth on all 3 documents.\n3. Check the **MRN** on every page. Confirm the same 8-digit number.\n4. Resolve the duplicate **MRN** per policy. Merge only with approval from Jordan Wu.\n5. Import or scan the documents at 300 DPI. Name files with date and type.\n6. Index to tabs: consent to Consents, labs to Labs, consult to Notes.\n7. Update demographics in structured fields only. Add address and phone if missing.\n8. Write an intake **handoff** note: date, action, and status. Example: \"06/14 09:05 — verified identifiers, merged duplicate with approval, indexed labs/consent/consult, demographics updated. Ready for coding. — A.G.\"\n9. Mark intake complete in the **work queue**. Move to the next chart.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Privacy and Data Quality\" %}\n**Do:**\n- Use structured fields for address and phone.\n- Keep only the minimum necessary **PHI** visible on screen.\n- Lock your screen when you step away for more than 2 minutes.\n\n**Don't:**\n- Put **PHI** in unsecured notes or email.\n- Code an encounter before intake is complete.\n- Guess at missing data.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"When to stop and ask\" %}\nStop if identifiers do not match, if the **MRN** is unclear, or if a tab is missing. Ask Team Lead Jordan Wu or message Coder Priya Nair.\n{% /callout %}\n\n## Quick check\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which tab do you index a signed consent form to?\" %}\nThink about the tabs you saw in the steps.\n{% /checkpoint %}\n\n## What success looks like\n\nYou finish 6 charts by 10:30 AM with zero privacy errors.\n\nAll documents show the same **MRN**, name, and date of birth.\n\nYour **handoff** note is clear, short, and time stamped.",
+              "description": "Day 1 orientation for Medical Records and Health Information Technicians at Riverbend Family Clinic. Learn how to intake a new chart and index documents to the correct tabs with privacy-safe steps, concrete rules, and a"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz — Chart Intake and Indexing Basics",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-consents-tab",
+                        "image": "https://www.park.edu/wp-content/uploads/2024/09/Park-University-digital-health-records-Blog-Banner-1024x576.jpg",
+                        "label": "Index consent to the Consents tab."
+                      },
+                      {
+                        "id": "opt-labs-tab",
+                        "image": "https://mkt-cf.pdffiller.com/mrk/352/images/_pages/form/agreements/primary-content/pictures/screen-2-md.png",
+                        "label": "Index consent to the Labs tab."
+                      },
+                      {
+                        "id": "opt-billing-office",
+                        "image": "https://files.blueprism.com/uploads/thumbnails/resources-440x303.png",
+                        "label": "Mail consent to Billing."
+                      },
+                      {
+                        "id": "opt-free-text",
+                        "image": "https://media.istockphoto.com/id/2227022024/vector/electronic-health-record-displayed-on-laptop-screen.jpg?s=612x612&w=0&k=20&c=l3V965yeP34agSW2KS61bpBlqeUAZs2sB5VEn0lgoHs=",
+                        "label": "Paste consent text into free-text notes."
+                      },
+                      {
+                        "id": "opt-him-inbox",
+                        "image": "https://mkt-cf.pdffiller.com/mrk/352/images/_pages/form/agreements/primary-content/pictures/screen-4-md.png",
+                        "label": "Send consent to HIM inbox first."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-consents-tab"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-verify-two",
+                        "image": "https://p16-ehi-useast5.gauthstatic-us.com/tos-useast5-i-6e3a8cj6on-tx/e290caa89de542f79132b3814ef2b5d4~tplv-6e3a8cj6on-avif-scale:548:120.avif",
+                        "label": "Verify name and date of birth on every page."
+                      },
+                      {
+                        "id": "opt-verify-age-gender",
+                        "image": "https://res.cloudinary.com/broadcastmed/image/fetch/e_unsharp_mask:70,q_auto,c_fill,f_auto,w_170,h_230/dpr_auto/https://www.retinalphysician.com/media/letjr1jx/cover_june25.jpg",
+                        "label": "Verify age and gender only."
+                      },
+                      {
+                        "id": "opt-coder-checks",
+                        "image": "https://medlearnpublishing.s3.us-east-2.amazonaws.com/wp-content/uploads/troubled-businessman-in-formal-wear-using-smartpho-2024-11-18-15-31-34-utc-150x150.jpg",
+                        "label": "Let the coder verify identifiers later."
+                      },
+                      {
+                        "id": "opt-first-page-only",
+                        "image": "https://codewp-media.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/03/02153304/barcode_patient_id_header___responsive_1200_500-1080x542.webp",
+                        "label": "Check identifiers on the first page only."
+                      },
+                      {
+                        "id": "opt-barcode-scan",
+                        "image": "https://res.cloudinary.com/broadcastmed/image/fetch/e_unsharp_mask:70,q_auto,c_fill,f_auto,w_170,h_230/dpr_auto/https://www.retinalphysician.com/media/rnjiohrl/cover_june25_web.jpg",
+                        "label": "Scan barcodes instead of checking text."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-verify-two"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-resolve-dup",
+                        "image": "https://www.rightpatient.com/wp-content/uploads/2021/06/RightPatient-prevents-medical-record-errors.jpg",
+                        "label": "Resolve duplicate MRN before coding."
+                      },
+                      {
+                        "id": "opt-ignore-dup",
+                        "image": "https://www.rightpatient.com/wp-content/uploads/2022/04/RightPatient-combats-denials-in-healthcare-facilities.jpg",
+                        "label": "Ignore the alert and keep coding."
+                      },
+                      {
+                        "id": "opt-biller-fix",
+                        "image": "https://emeralddocument.com/wp-content/uploads/2025/11/Medical-Records-Merger-1024x683.jpg",
+                        "label": "Send to Billing to fix MRN."
+                      },
+                      {
+                        "id": "opt-email-phi",
+                        "image": "https://www.rightpatient.com/wp-content/uploads/2020/05/RightPatient-reduces-impact-of-duplicate-medical-records-in-healthcare-1200x423.png",
+                        "label": "Email PHI to ask about it."
+                      },
+                      {
+                        "id": "opt-wait-coder",
+                        "image": "https://www.rightpatient.com/wp-content/uploads/2021/09/Electronic-Medical-Record-Errors-reventable-with-Positive-Patient-Identification.jpg",
+                        "label": "Wait for coder to resolve it."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-resolve-dup"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Read each option. Pick the one that matches the scene words."
+              },
+              "description": "You check simple rules from the scene. You recall one clear fact. You pick the correct option."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort: Identity/Status Rules vs Document Tabs",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-identifiers-status",
+                    "name": "Identifiers and Status",
+                    "color": "#0B69A3",
+                    "bgColor": "#E6F4FF",
+                    "borderColor": "#0B69A3",
+                    "description": "Rules that confirm identity, protect **PHI**, or update intake status."
+                  },
+                  {
+                    "id": "bin-document-tabs",
+                    "name": "Document Tabs",
+                    "color": "#0D7A5F",
+                    "bgColor": "#E9FFF7",
+                    "borderColor": "#0D7A5F",
+                    "description": "Tabs where you index documents so data is easy to find."
+                  },
+                  {
+                    "id": "task-1-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-verify-identifiers",
+                    "name": "You verify patient name and date of birth match the encounter.",
+                    "binId": "bin-identifiers-status",
+                    "image": "https://www.rightpatient.com/wp-content/uploads/2022/04/RightPatient-combats-denials-in-healthcare-facilities.jpg"
+                  },
+                  {
+                    "id": "item-check-mrn",
+                    "name": "You check the MRN matches on every document.",
+                    "binId": "bin-identifiers-status",
+                    "image": "https://www.rightpatient.com/wp-content/uploads/2020/05/RightPatient-reduces-impact-of-duplicate-medical-records-in-healthcare-1200x423.png"
+                  },
+                  {
+                    "id": "item-mark-complete",
+                    "name": "You mark the chart intake status complete in the work queue.",
+                    "binId": "bin-identifiers-status",
+                    "image": "https://www.capminds.com/wp-content/uploads/2025/04/Blog-Featured-Images-2025-04-17T105827.058-1024x536.jpg"
+                  },
+                  {
+                    "id": "item-minimum-phi",
+                    "name": "You keep only the minimum necessary PHI visible.",
+                    "binId": "bin-identifiers-status",
+                    "image": "https://worktime.com/images/featured-image-how-to-monitor-employee-computer-activity-1008-447.webp"
+                  },
+                  {
+                    "id": "item-consent-tab",
+                    "name": "You index the consent to the Consents tab.",
+                    "binId": "bin-document-tabs",
+                    "image": "https://assets.visme.co/templates/banners/thumbnails/i_Employee-Consent-Form_full.jpg"
+                  },
+                  {
+                    "id": "item-labs-tab",
+                    "name": "You index lab results to the Labs tab.",
+                    "binId": "bin-document-tabs",
+                    "image": "https://images.drlogy.com/assets/uploads/lab/image/potassium-test-report-format-example-sample-template-drlogy-lab-report.webp"
+                  },
+                  {
+                    "id": "item-notes-tab",
+                    "name": "You index provider notes to the Notes tab.",
+                    "binId": "bin-document-tabs",
+                    "image": "https://www.icanotes.com/wp-content/uploads/2021/08/01-How-Much-Time-Are-You-Spending-Writing-Mental-Health-Notes.png"
+                  },
+                  {
+                    "id": "item-structured-fields",
+                    "name": "You use structured fields for address and phone.",
+                    "binId": "bin-identifiers-status",
+                    "image": "https://www.park.edu/wp-content/uploads/2024/09/Park-University-digital-health-records-Blog-Banner-1024x576.jpg"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items yet. Start sorting to practice."
+                },
+                "helpTip": "You can view the reference panel. Match each item to the best bin."
+              },
+              "description": "You sort clear statements. This helps you intake and index fast. You build strong habits."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice Chat — Chart Intake and Indexing Basics",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner responds to each cue with a clear attempt."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy",
+                    "weight": 1,
+                    "description": "Learner recalls the exact fact from the description."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Learner keeps answers brief and direct."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "privacy",
+                    "weight": 1,
+                    "description": "Learner uses the defined terms as written."
+                  }
+                ],
+                "persona": {
+                  "name": "Jordan Wu",
+                  "role": "Team Lead, HIM intake technician in the **EHR** queue",
+                  "style": "Warm, simple, and patient. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey. I saw the new ER chart in the **work queue**. A duplicate **MRN** alert popped up. Let’s walk it together.",
+                  "setting": "You are at Riverbend Family Clinic. You process a new ER encounter in the **EHR** queue.",
+                  "summary": "Why: This keeps charts clean and safe. What: You recall four key intake rules. How: I prompt. You answer in short lines. I guide if needed."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State that you resolve duplicate MRN before coding.",
+                    "description": "You say you resolve duplicate **MRN** records before coding.",
+                    "completionSignal": "Learner says: resolve duplicate **MRN** before coding."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State which tab holds a consent.",
+                    "description": "You say a consent goes to the Consents tab.",
+                    "completionSignal": "Learner says: consent to Consents tab."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State that you use structured fields for demographics.",
+                    "description": "You say you use structured fields for address and phone.",
+                    "completionSignal": "Learner says: use structured fields for address and phone."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State you keep only the minimum necessary PHI.",
+                    "description": "You say you keep only the minimum necessary **PHI** visible.",
+                    "completionSignal": "Learner says: keep only the minimum necessary **PHI** visible."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Friendly coaching chat to recall key intake and indexing rules."
+            }
+          ],
+          "description": "You intake new charts and index documents to the right tabs."
+        },
+        {
+          "goal": "Find chart gaps and send a non-leading query to fix them.",
+          "name": "Deficiency Management and Provider Queries",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Medical Records: Clean to Bill — Deficiency Management and Provider Queries",
+              "markdown": "## Medical Records: Clean to Bill — Deficiency Management and Provider Queries\n\n{% stat label=\"Session length (minutes)\" value=\"15\" trend=\"up\" /%}\n\n{% role_snapshot title=\"Your Role\" role=\"Medical Records and Health Information Technician\" purpose=\"Remove chart gaps so coding and billing are correct and on time\" %}\nYou work at Riverbend Community Hospital. You support safe, accurate billing.\n\nYou report to Supervisor Priya Nandan. You partner with Coding Lead Marcus Lee.\n\nYour goal today is simple. You find gaps and close them.\n{% /role_snapshot %}\n\n---\n\n## Why this task matters\n\nYou prevent claim delays and denials. Clean charts help patients and the hospital.\n\nYou fix each **deficiency** which means a missing required item.\n\nYou send a clear **provider query** which means a written question to clarify documentation.\n\n{% spotlight title=\"Main goal\" eyebrow=\"Focus first\" %}\nYou prepare the chart to bill. You remove gaps before coding. You keep notes polite and factual.\n{% /spotlight %}\n\n## Key tools and terms\n\nYou use the deficiency dashboard and the messaging tool in the EHR.\n\nYou place a **pre-bill hold** which means a stop before billing until fixed.\n\nYou assign the **responsible provider** which means the provider who must answer.\n\nYou set **priority** which means how urgent the task is.\n\nYou write a **handoff** which means a short status note for the next person.\n\nYou choose the **next step** which means the single action you take now.\n\n{% term_cards title=\"Vocabulary for today\" %}\n- **Deficiency** — A missing required item in the chart.\n- **Provider query** — A written question to clarify documentation.\n- **Pre-bill hold** — A stop before billing until fixed.\n- **Responsible provider** — The provider who must answer the query.\n- **Priority** — The urgency level you assign to work.\n- **Handoff** — A short status note to the next person.\n- **Next step** — The single action you choose to move work forward.\n{% /term_cards %}\n\n## A typical work flow\n\n{% day_flow title=\"Your morning flow (example times)\" %}\n1. 08:00 — Open the deficiency dashboard and your assigned queue.\n2. 08:10 — Check for missing signatures, orders, and dates.\n3. 08:20 — Decide if unclear items need a provider query.\n4. 08:30 — Place a pre-bill hold if a key item is missing.\n5. 09:00 — Send queries with due dates, like 48 hours.\n6. 10:00 — Track responses and update the chart.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Numbers to remember\" %}\nYou aim to review 12 charts before 12:00.\n\nUse a 48-hour due date on routine queries.\n\nLog every action within 5 minutes of doing it.\n{% /callout %}\n\n---\n\n## Scenario: signature missing and diagnosis unclear\n\nThe procedure note date is 03/12/2026 at 14:30. The note lacks a provider signature.\n\nThe diagnosis reads pneumonia, but aspiration pneumonia is also possible.\n\nDr. Elena Park is the responsible provider. Coding Lead Marcus Lee waits for clarity.\n\n{% scenario_walkthrough title=\"Send a non-leading provider query\" scenario=\"Procedure note without signature; diagnosis unclear: pneumonia vs. aspiration pneumonia\" %}\n1. Identify facts — \"Procedure note, 03/12/2026 14:30, Endoscopy, unsigned.\"\n2. State need — \"A signature and diagnosis clarification are required for coding.\"\n3. Ask neutrally — \"Based on the record, what is the final diagnosis?\"\n4. Assign — Send to Dr. Elena Park as the responsible provider.\n5. Set due date — Request response within 48 hours by 03/14/2026 14:30.\n6. Hold — Place a pre-bill hold for the missing signature.\n7. Log — Record the query, hold, and time stamp at 14:35.\n{% /scenario_walkthrough %}\n\n## Decision rules\n\nUse a provider query for unclear diagnoses, procedures, or locations.\n\nPlace a pre-bill hold for missing signatures, missing orders, or missing dates.\n\nUpdate codes only after the provider responds and signs.\n\n{% do_dont title=\"Queries and holds\" %}\n**Do:**\n- Use neutral, factual wording.\n- Include chart date and note title.\n- Send to the responsible provider.\n- Set a due date, like 48 hours.\n\n**Don't:**\n- Suggest an answer in the question.\n- Skip the pre-bill hold when a key item is missing.\n- Forget to log your actions in the chart.\n- Change codes before the response arrives.\n{% /do_dont %}\n\n## Close the loop\n\nWhen the provider responds, check the signature and the diagnosis.\n\nRemove the pre-bill hold. Update the codes. Add a handoff note.\n\nThen release the chart to billing. Record the completion time.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Who receives the query in this scenario?\" %}\nThink about the responsible provider you saw named.\n{% /checkpoint %}",
+              "description": "Day 1 Orientation Handbook page for Medical Records and Health Information Technicians on finding chart gaps and sending compliant, non-leading provider queries. Includes who/where, workflow, scenario, rules, terms, and"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Quick Check: Deficiency Management and Provider Queries",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://healthit.gov/data/wp-content/uploads/sites/2/2024/05/data-brief-71-figure-4.png?w=1024",
+                        "label": "You set a 48-hour due date."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://jtshealthpartners.com/wp-content/uploads/2023/02/DNFB-in-Healthcare-Billing.png",
+                        "label": "You skip holds for missing signatures."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://images.ctfassets.net/pm6vvj7qn8qn/5cJwXoPvqh3R6A4PfqoErZ/7d29c0b00ab9b0b18ff64e25a8849324/template-hipaa.webp",
+                        "label": "Nurses receive all queries."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://healthit.gov/data/wp-content/uploads/sites/2/2024/05/data-brief-71-figure-4.png?w=1024",
+                        "label": "You change codes before replies."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://images.ctfassets.net/pm6vvj7qn8qn/5cJwXoPvqh3R6A4PfqoErZ/7d29c0b00ab9b0b18ff64e25a8849324/template-hipaa.webp",
+                        "label": "You send queries without dates."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Look for the exact words used."
+              },
+              "description": "You show what you remember. Answer one clear recall question. You can peek at the side panel. You got this."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Issues: Hold Required or Query Only",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_hold",
+                    "name": "Hold Required",
+                    "color": "#9B1C31",
+                    "bgColor": "#FCE9EC",
+                    "borderColor": "#E7B2BB",
+                    "description": "You place a **pre-bill hold** for a missing required item."
+                  },
+                  {
+                    "id": "bin_query",
+                    "name": "Query Only",
+                    "color": "#0A5C91",
+                    "bgColor": "#E7F3FA",
+                    "borderColor": "#B6D6EC",
+                    "description": "You send a **provider query** to clarify documentation without a missing item."
+                  },
+                  {
+                    "id": "bin_bestfit",
+                    "name": "Best fit",
+                    "color": "#22543D",
+                    "bgColor": "#E6F4EA",
+                    "borderColor": "#B7E1C7",
+                    "description": "You choose the most accurate bin when unsure. Aim for the clearest match."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_missing_signature",
+                    "name": "missing signature",
+                    "binId": "bin_hold",
+                    "image": "https://belitsoft.com/uploads/images/blog/posts/previews/preview_image_173893081151-image(600x250-crop).jpg"
+                  },
+                  {
+                    "id": "item_missing_order",
+                    "name": "missing order",
+                    "binId": "bin_hold",
+                    "image": "https://practiceforces.com/wp-content/uploads/2023/08/what-is-dnfb-in-healthcare.jpg"
+                  },
+                  {
+                    "id": "item_unclear_diagnosis",
+                    "name": "unclear diagnosis",
+                    "binId": "bin_query",
+                    "image": "https://cdn.sanity.io/images/fq1n4a7f/production/03fcbae8838e7386048f5aef8f392284912550ec-1600x900.jpg"
+                  },
+                  {
+                    "id": "item_provider_query",
+                    "name": "provider query",
+                    "binId": "bin_query",
+                    "image": "https://www.providertech.com/wp-content/uploads/2024/12/Create-your-message-or-use-a-template.png"
+                  },
+                  {
+                    "id": "item_prebill_hold",
+                    "name": "pre-bill hold",
+                    "binId": "bin_hold",
+                    "image": "https://www.ensemblehp.com/wp-content/uploads/2022/08/10-tips-for-managing-your-hospital-billing-watch-list3.jpg"
+                  },
+                  {
+                    "id": "item_48hr_due",
+                    "name": "48-hour due date",
+                    "binId": "bin_query",
+                    "image": "https://talos360.co.uk/wp-content/uploads/2023/10/Talos360-HR-Calendar-for-2026-1024x576.png"
+                  },
+                  {
+                    "id": "task-2-item-7",
+                    "name": "Use non-leading, factual queries.",
+                    "binId": "bin_hold",
+                    "image": "deficiency dashboard"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Reference the chart date and location.",
+                    "binId": "bin_query",
+                    "image": "provider query template"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items yet. Your items appear here."
+                },
+                "helpTip": "You sort by what you do first. Read each item. Then drag it to the right bin."
+              },
+              "description": "You practice clear choices. You sort chart issues by action. You build speed and trust."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice Chat: Deficiency Management and Provider Queries",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner responds to each prompt with a clear attempt."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "recall_signature",
+                    "weight": 1,
+                    "description": "States that a missing signature is a **deficiency**."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "recall_hold",
+                    "weight": 1,
+                    "description": "States that you place a **pre-bill hold** for missing key items."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "recall_query_fields",
+                    "weight": 1,
+                    "description": "States both the chart date and note title go in the **provider query**."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "best_next_step",
+                    "weight": 1,
+                    "description": "Says to send a non-leading query to Dr. Elena Park with a 48-hour due date, document it, and hold until fixed."
+                  }
+                ],
+                "persona": {
+                  "name": "Priya Nandan",
+                  "role": "Supervisor, Medical Records and Health Information Technicians at Riverbend Community Hospital",
+                  "style": "Warm, clear coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, quick check-in. We have a pneumonia note with a missing signature. We also need diagnosis clarity. You remember our steps.",
+                  "setting": "You are a HIM technician. You message a provider and update your supervisor. The chart has an unsigned procedure note dated 03/12/2026 14:30. The diagnosis says pneumonia. Aspiration pneumonia is also possible. Dr. Elena Park is the responsible provider. Marcus Lee waits for clarity.",
+                  "summary": "You work at Riverbend Community Hospital. You report to Supervisor Priya Nandan. You partner with Coding Lead Marcus Lee. You fix each **deficiency**. **Deficiency** means a missing required item. You send a **provider query**. **Provider query** means a written question to clarify documentation. You place a **pre-bill hold**. **Pre-bill hold** means a stop before billing until fixed. You include the chart date and note title in the query. You assign the responsible provider. You use a 48-hour due date. You document the query and the hold. You update codes after the response. You remove the hold after the fix."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj1",
+                    "label": "State that a missing signature is a deficiency.",
+                    "description": "You say: A missing signature is a **deficiency**.",
+                    "completionSignal": "Learner states that a missing signature is a deficiency."
+                  },
+                  {
+                    "id": "obj2",
+                    "label": "State that you place a pre-bill hold for missing key items.",
+                    "description": "You say: You place a **pre-bill hold** for the missing signature.",
+                    "completionSignal": "Learner states you place a pre-bill hold due to missing signature."
+                  },
+                  {
+                    "id": "obj3",
+                    "label": "State that you include date and note title in the query.",
+                    "description": "You say: You include the chart date and note title in the **provider query**.",
+                    "completionSignal": "Learner states both date and note title are included."
+                  },
+                  {
+                    "id": "obj4",
+                    "label": "Best next step for deficiency management and provider queries.",
+                    "description": "You say: Send a non-leading **provider query** to Dr. Elena Park with a 48-hour due date, and document it. Hold billing until fixed.",
+                    "completionSignal": "Learner states the next step that matches the rule set."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "You practice a short, friendly conversation about missing signature and a pneumonia diagnosis query at Riverbend Community Hospital. You recall simple rules and say the exact next steps."
+            }
+          ],
+          "description": "You spot missing items and send a clear, compliant provider query."
+        }
+      ],
+      "session": {
+        "goal": "Build accuracy and confidence in chart prep, coding, and privacy-safe release.",
+        "name": "Medical Records: Clean to Bill",
+        "role": "Medical Records and Health Information Technicians",
+        "cluster": "Healthcare Practitioners & Support",
+        "description": "You practice chart intake, deficiency fixes, coding basics, and secure release steps. You read, recall, sort, and apply in short scenes."
+      }
+    }
+  }
+}

@@ -1,0 +1,57 @@
+name: Prune GHCR images
+
+# ─────────────────────────────────────────────────────────────────────────
+# Weekly cleanup of GHCR container images to keep storage bounded.
+#
+# Strategy:
+#   1. Untagged blobs   → always safe to delete (orphaned cache layers
+#                         left over after :buildcache-* tag overwrites).
+#   2. sha-* tags       → keep last 15 per app (rollback window).
+#   3. Reserved tags    → never delete: latest, staging, buildcache-*.
+#
+# Runs on schedule (Sunday 03:00 UTC) and manual dispatch.
+# ─────────────────────────────────────────────────────────────────────────
+
+on:
+  schedule:
+    - cron: "0 3 * * 0"
+  workflow_dispatch:
+
+permissions:
+  packages: write
+
+jobs:
+  prune-untagged:
+    name: Prune untagged ${{ matrix.package }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        package: [thorneai-web, thorneai-auth, thorneai-print, thorneai-ai, thorneai-service, thorneai-voice, thorneai-workers]
+    steps:
+      - name: Delete untagged versions
+        uses: actions/delete-package-versions@v5
+        with:
+          package-name: ${{ matrix.package }}
+          package-type: container
+          min-versions-to-keep: 0
+          delete-only-untagged-versions: true
+
+  prune-old-shas:
+    name: Prune old sha-* ${{ matrix.package }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        package: [thorneai-web, thorneai-auth, thorneai-print, thorneai-ai, thorneai-service, thorneai-voice, thorneai-workers]
+    steps:
+      - name: Delete old sha-* tags (keep last 15)
+        uses: actions/delete-package-versions@v5
+        with:
+          package-name: ${{ matrix.package }}
+          package-type: container
+          # Keep 15 most-recent versions matching the sha- pattern.
+          # Reserved tags (latest, staging, buildcache-*) never match this
+          # pattern so are untouched.
+          min-versions-to-keep: 15
+          ignore-versions: '^(latest|staging|buildcache-.*)$'

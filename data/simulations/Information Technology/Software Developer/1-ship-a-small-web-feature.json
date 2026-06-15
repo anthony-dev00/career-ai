@@ -1,0 +1,1772 @@
+{
+  "cluster": "Information Technology",
+  "role": "Software Developer",
+  "variantIndex": 1,
+  "name": "Ship a Small Web Feature",
+  "description": "You plan, code, test, and ship a small web feature with Git, tests, and a PR.",
+  "goal": "Help you practice the full developer flow: ticket to deploy.",
+  "hasImage": true,
+  "imageUrl": "https://learn.g2.com/hs-fs/hubfs/G2Crowd_Infographic_Teams.png?width=660&name=G2Crowd_Infographic_Teams.png",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T17:58:41.894Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "You prepare a small, safe plan before coding.",
+        "name": "Plan the Ticket and Branch",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Ship a Small Web Feature: Plan the Ticket and Branch",
+            "markdown": "# Ship a Small Web Feature: Plan the Ticket and Branch\n\n{% stat label=\"Session Time\" value=\"30 minutes\" trend=\"up\" /%}\n\nAt **Riverstone Apps** you work as **Software Developers**. You plan, code, test, and ship.\n\nYou start by planning. Planning keeps work small and safe.\n\n---\n\n{% role_snapshot title=\"Your Role\" role=\"Junior Software Developer\" purpose=\"Turn a clear ticket into a small plan and a ready branch\" %}\nYou prepare a plan before coding. You keep **scope** small. **Scope** means what work is included.\n\nYou report to Team Lead Maria Chen. You partner with Product Manager David Patel.\n\nYou write clear notes in the ticket. You make a clean **feature branch**. **Feature branch** means a new Git branch for one change.\n{% /role_snapshot %}\n\n## Why this matters\n\nA good plan prevents waste. It helps your team finish the sprint.\n\nYou confirm **acceptance criteria** in writing. **Acceptance criteria** means the rules that define done.\n\nYou keep links between code and the ticket. This supports **handoff** and review. **Handoff** means how you pass clear work to the next person.\n\n{% term_cards title=\"Key Planning Terms\" %}\n- **Backlog** — Backlog means the list of tickets to do.\n- **Feature branch** — Feature branch means a new Git branch for one change.\n- **Acceptance criteria** — Acceptance criteria means the rules that define done.\n- **Risk** — Risk means what might block success.\n- **Scope** — Scope means what work is included.\n- **Priority** — Priority means how soon the team wants the ticket done.\n- **Handoff** — Handoff means how you pass clear work to the next person.\n{% /term_cards %}\n\n## A typical shift moment\n\nYou open the **backlog** at 9:00 AM. You read today’s top **priority** ticket.\n\nYou spend 15 minutes to plan this ticket. You write short, clear steps.\n\nYou create the **feature branch** before any code. You do this in under 5 minutes.\n\n{% day_flow title=\"Plan the Ticket and Branch: Timeline\" %}\n1. 9:00 - Open the board and read the ticket.\n2. 9:05 - Confirm acceptance criteria in writing.\n3. 9:10 - List tasks with hour estimates.\n4. 9:15 - Create the feature branch from main and link it.\n5. 9:20 - Note risks and a short design note if needed.\n{% /day_flow %}\n\n{% spotlight title=\"Small and Testable\" eyebrow=\"Key Insight\" %}\nKeep the plan small. Aim for 2 to 4 tasks that fit in 1 to 3 hours each.\n{% /spotlight %}\n\n## Example ticket\n\nTicket DEV-142: Add a \"Subscribe\" button. It posts to /api/subscribe. It shows a success message.\n\nMaria Chen, Team Lead, asks for one page change only. David Patel, Product Manager, confirms copy text.\n\nThe page loads in under 2 seconds now. You must not slow it below 2.5 seconds.\n\n{% scenario_walkthrough title=\"Plan the Ticket and Branch\" scenario=\"Ticket DEV-142: Add a 'Subscribe' button\" %}\n1. Read the title and acceptance criteria. Restate the goal in the ticket comments.\n2. List tasks as checkboxes. Estimate each task in hours.\n3. Create a Git feature branch from main. Include the ticket ID in the branch name.\n4. Add a short design note if impact is not trivial. Post risks or blockers.\n{% /scenario_walkthrough %}\n\n### Example tasks and estimates\n\n- Add button component and POST to /api/subscribe — 1 hour.\n\n- Show success message text \"Subscribed!\" for 3 seconds — 0.5 hours.\n\n- Add one unit test and one API test — 1.5 hours.\n\n- Update page note: do not exceed 2.5 second load — 0.25 hours.\n\nBranch name: feature/DEV-142-subscribe-button. You create it from main.\n\nYou link commits to DEV-142. You push after each small change, about every 20 to 40 minutes.\n\n{% do_dont title=\"Plan and Branch: Do / Don't\" %}\n**Do:**\n- Confirm acceptance criteria in writing before work starts.\n- Keep scope small and tasks 1 to 3 hours each.\n- Create a feature branch from main and include the ticket ID.\n\n**Don't:**\n- Mix other features in the same branch.\n- Skip estimates or leave tasks vague.\n- Start coding before the plan is written.\n{% /do_dont %}\n\n{% callout type=\"info\" title=\"Traceability Rule\" %}\nAlways link your branch and commits to the ticket. Reviewers find changes faster.\n{% /callout %}\n\n## Decisions you make\n\nYou choose task order. You check **risk** and call it out.\n\nYou write a short **handoff** note. You include links and the plan.\n\nYou focus on the main goal before extra details. This keeps progress steady.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What must the branch name include for DEV-142?\" %}\nAnswer in 5 words or less.\n{% /checkpoint %}\n\n{% video src=\"https://nulab.com/static/3a74e458deec1ddd454b858cf71a680d/5a190/01.png\" title=\"Simple Git Branching Diagram\" caption=\"Main to feature branch\" /%}",
+            "description": "Day 1 Orientation Handbook page for Junior Software Developer planning a ticket and creating a feature branch using Git, with acceptance criteria, tasks, estimates, risks, and traceability at Riverstone Apps."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Plan the Ticket and Branch",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://www.nuclino.com/img/solutions/issue-tracking-software-nuclino-board.png",
+                      "label": "Workplace: Riverstone Apps"
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://web-static.wrike.com/cdn-cgi/image/format=auto/tp/storage/uploads/rebrand-cover-templates-complex-project-with-phases-2x.jpg",
+                      "label": "Workplace: Silverstone Labs"
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://i.sstatic.net/TJh5W.png",
+                      "label": "Workplace: Maria Chen Inc."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://storage.googleapis.com/cdn-website-bolddesk/2025/05/91b9077f-agent-ticket-queue-management.webp",
+                      "label": "Workplace: DevOps Central"
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://planisware.com/sites/default/files/styles/teaser_grid/public/2025-07/Data-Driven%20Decision-Making%20in%20Project%20Management%20What%20It%20Is%20and%20Why%20It%20Works.png?h=57024e64&itok=KVSSOQx4",
+                      "label": "Team Lead: Maria Chen"
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://clickup.com/blog/wp-content/uploads/2025/04/image-795.png",
+                      "label": "Team Lead: David Patel"
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://www.nuclino.com/img/solutions/issue-tracking-software-nuclino-board.png",
+                      "label": "Team Lead: Backlog Board"
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://assets.toptal.io/images?url=https://uploads.toptal.io/blog/image/678/toptal-blog-image-1416834518259.png",
+                      "label": "Team Lead: Git Main"
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://nulab.com/static/3a74e458deec1ddd454b858cf71a680d/5a190/01.png",
+                      "label": "Create branch from main"
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://dam-cdn.atl.orangelogic.com/AssetLink/7yu4h3oai315s158nq6t313p25e82o32.svg",
+                      "label": "Create branch from develop"
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://gitscripts.com/images/posts/g/git-workflow.webp",
+                      "label": "Commit on main directly"
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://assets.toptal.io/images?url=https://uploads.toptal.io/blog/image/129483/toptal-blog-image-1554188028146-7a53b5f128c16d6ed4cc1c7c10bcf544.png",
+                      "label": "Fork to personal repo"
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Tip: Look for exact words from the page."
+            },
+            "description": "You check key facts from the page. Read each item. Pick the one correct answer. You can look at the side panel anytime."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Notes: Plan Steps vs Git Steps",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-planning",
+                  "name": "Planning items",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EF",
+                  "borderColor": "#0B6E4F",
+                  "description": "These are planning steps you write in the ticket before coding."
+                },
+                {
+                  "id": "bin-branching",
+                  "name": "Branching items",
+                  "color": "#1D4ED8",
+                  "bgColor": "#E7F0FF",
+                  "borderColor": "#1D4ED8",
+                  "description": "These are Git steps you do to create and link the feature branch."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#6B7280",
+                  "bgColor": "#F3F4F6",
+                  "borderColor": "#6B7280",
+                  "description": "Use this if an item clearly fits only one bin above after you read both."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-acceptance-criteria",
+                  "name": "Confirm acceptance criteria in writing",
+                  "binId": "bin-planning",
+                  "image": "https://cdn.prod.website-files.com/660b7241cfe490c443ab3624/67ff0a27ff58088a11eff18e_AcceptanceCriteria2.png"
+                },
+                {
+                  "id": "item-checkboxes-estimates",
+                  "name": "List tasks as checkboxes with hour estimates",
+                  "binId": "bin-planning",
+                  "image": "https://www.nuclino.com/img/solutions/jira-screenshot.png"
+                },
+                {
+                  "id": "item-record-risks",
+                  "name": "Record risks and blockers in the ticket",
+                  "binId": "bin-planning",
+                  "image": "https://getnave.com/blog/wp-content/uploads/2019/09/blocked-work-in-kanban-cycle-time-scatterplot.png"
+                },
+                {
+                  "id": "item-create-branch-main",
+                  "name": "Create a feature branch from main",
+                  "binId": "bin-branching",
+                  "image": "https://nulab.com/static/3a74e458deec1ddd454b858cf71a680d/5a190/01.png"
+                },
+                {
+                  "id": "item-branch-name-ticketid",
+                  "name": "Include the ticket ID in the branch name",
+                  "binId": "bin-branching",
+                  "image": "https://blog.suprabha.me/static/4400f15957ad56ca1edd398bcd02763c/62b1f/52-github-branch-naming-convention.png"
+                },
+                {
+                  "id": "item-link-commits",
+                  "name": "Link commits to the ticket for traceability",
+                  "binId": "bin-branching",
+                  "image": "https://dam-cdn.atl.orangelogic.com/AssetLink/7yu4h3oai315s158nq6t313p25e82o32.svg"
+                },
+                {
+                  "id": "item-design-note",
+                  "name": "Add a short design note if impact is not trivial",
+                  "binId": "bin-planning",
+                  "image": "https://www.productplan.com/uploads/Acceptance-Criteria-300x166.png"
+                },
+                {
+                  "id": "task-1-item-8",
+                  "name": "You keep work small and testable.",
+                  "binId": "bin-branching",
+                  "image": "Kanban board with tickets"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check My Sorting",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items yet. Drag items into bins."
+              },
+              "helpTip": "You use the description panel to guide your choices. Read each item slowly. Place it in the bin that fits the definition."
+            },
+            "description": "You sort clear notes from the ticket prep. This helps you plan and branch with confidence. You place each item into the right bin."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Standup Practice: Plan the Ticket and Branch for DEV-142",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "You respond to each prompt with a short attempt."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_core",
+                  "weight": 1,
+                  "description": "You state acceptance criteria, branch name, task count and sizes, and next step."
+                },
+                {
+                  "id": "r3",
+                  "key": "specificity",
+                  "weight": 1,
+                  "description": "You include /api/subscribe and 2.5 seconds, and include DEV-142 in branch name."
+                },
+                {
+                  "id": "r4",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "You keep sentences short and direct."
+                }
+              ],
+              "persona": {
+                "name": "Maria Chen",
+                "role": "Team Lead, Riverstone Apps",
+                "style": "Friendly and calm. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line.",
+                "voice": {
+                  "energy": "warm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Morning. Quick standup on DEV-142. You planned the **feature branch** and steps, right?",
+                "setting": "Riverstone Apps daily standup. You report to Team Lead Maria Chen. David Patel is Product Manager.",
+                "summary": "You share your plan for DEV-142. You confirm **acceptance criteria** in writing. You keep **scope** small. You list tasks with hour estimates. You make a **feature branch** from main. You include the ticket ID in the branch name."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj1",
+                  "label": "State the acceptance criteria you confirmed.",
+                  "description": "Say what must be true for DEV-142 to be done: a Subscribe button that POSTs to /api/subscribe, shows a success message, and keeps page load under 2.5 seconds.",
+                  "completionSignal": "You state all listed acceptance criteria."
+                },
+                {
+                  "id": "obj2",
+                  "label": "State the branch name with the ticket ID.",
+                  "description": "Say the exact branch name: feature/DEV-142-subscribe-button.",
+                  "completionSignal": "You say the full branch name once."
+                },
+                {
+                  "id": "obj3",
+                  "label": "List your task checklist in order.",
+                  "description": "List 2 to 4 tasks with hour estimates that match the example tasks and sizes.",
+                  "completionSignal": "You list tasks and hours that fit the example."
+                },
+                {
+                  "id": "obj4",
+                  "label": "Best next step for plan the ticket and branch.",
+                  "description": "Say the best next step now: confirm acceptance criteria in writing, then list tasks, then create the **feature branch** from main and link it.",
+                  "completionSignal": "You state the next step that matches the plan timeline."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short, friendly standup chat to recall key planning facts for DEV-142."
+          }
+        ],
+        "description": "You read a ticket, plan work, and set up your branch with clear steps."
+      },
+      {
+        "goal": "You prepare a small, safe plan before coding.",
+        "name": "Plan the Ticket and Branch",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Ship a Small Web Feature: Plan the Ticket and Branch",
+            "markdown": "## Ship a Small Web Feature: Plan the Ticket and Branch\n\n{% stat label=\"Session Length (minutes)\" value=\"15\" trend=\"up\" /%}\n\nYou work as a **Software Developers** team member at Riverstone Apps.\nYou meet **Team Lead Jordan Wu** and **Product Manager Mia Patel** on day one.\nYou plan a small feature before you write any code.\n\n{% role_snapshot title=\"Your Role\" role=\"Junior Software Developer\" purpose=\"Turn a clear ticket into a small plan and a ready branch\" %}\nYou keep the work safe, small, and testable.\nYou confirm rules in writing before coding.\nYou link your branch and commits to the ticket.\n{% /role_snapshot %}\n\n---\n\n## Why this step matters\n\nPlanning reduces mistakes and rework.\nIt helps teammates review your plan in under 5 minutes.\nIt keeps the **scope** small so you finish work in the sprint.\n\n{% spotlight title=\"Goal for Today\" eyebrow=\"Stay focused\" %}\nPrepare a short written plan and create a clean **feature branch** before coding.\nYou confirm **acceptance criteria** in the ticket first.\nYou post any **risk** early so help arrives fast.\n{% /spotlight %}\n\n## Words you will use today\n\n{% term_cards title=\"Key Web Dev Terms\" %}\n- **Acceptance criteria** — Rules that define done. They guide testing and review.\n- **Backlog** — The list of tickets to do. It shows **priority** order.\n- **Feature branch** — A new Git branch for one change. You merge it later.\n- **Scope** — What work is included. Nothing extra.\n- **Risk** — What might block success. Name it early.\n- **Priority** — The order of importance. High means do it first.\n- **Handoff** — Clear note so the next person knows status and next step.\n{% /term_cards %}\n\n---\n\n## A typical flow at Riverstone Apps\n\n{% day_flow title=\"Morning flow (example times)\" %}\n1. 9:00 — Open the **backlog**. Read the top ticket for 3 minutes.\n2. 9:05 — Confirm **acceptance criteria** in writing. Add 2-4 checkboxes.\n3. 9:10 — List tasks with hour estimates. Keep total under 4 hours.\n4. 9:15 — Create a **feature branch** from main. Include the ticket ID.\n5. 9:20 — Note any **risk** or blocker. Ask for help if needed.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Numbers to remember\" %}\n- Keep total plan time under 4 hours.\n- Write 2 to 5 tasks, each 0.5 to 2 hours.\n- Add at least 1 **risk** if you see one.\n- Include the ticket ID in the branch name, like DEV-142-subscribe-button.\n{% /callout %}\n\n## Example ticket and plan\n\nTicket DEV-142: Add a \"Subscribe\" button.\nIt posts to /api/subscribe and shows a success message.\nMia sets **priority** High.\n\nYou restate the goal in the ticket comments.\nExample: \"Goal: A user clicks Subscribe, we POST to /api/subscribe, then show 'Subscribed'.\"\nThis confirms the **acceptance criteria** in your own words.\n\n{% scenario_walkthrough title=\"Plan the Ticket and Branch\" scenario=\"Ticket DEV-142: 'Subscribe' button posts to /api/subscribe and shows success.\" %}\n1. Read the title and **acceptance criteria** for 2 minutes.\n2. Restate the goal in your words in a comment.\n3. List tasks as checkboxes with estimates in hours.\n4. Create a **feature branch** from main named dev-142-subscribe-button.\n5. Add a short design note if needed.\n{% /scenario_walkthrough %}\n\nHere is a task list example.\n\n- Add button to SubscribeForm.jsx (0.5 hours)\n- Call POST /api/subscribe on click (1 hour)\n- Show success message on 200 OK (0.5 hours)\n- Add a test for success state (1 hour)\n\nPost **risk** and **handoff** notes.\nExample: \"Risk: API rate limit is 100 requests per minute. Handoff: Waiting for QA.\"\nThis helps Jordan and Mia plan support.\n\n{% do_dont title=\"Keep the scope clean\" %}\n**Do:**\n- Create the branch from main before coding.\n- Include DEV-142 in the branch and commit messages.\n- Keep total estimate under 4 hours.\n\n**Don't:**\n- Mix other features in the same branch.\n- Change unrelated files.\n- Skip writing **acceptance criteria**.\n{% /do_dont %}\n\n## Decisions you make\n\nYou check if the **scope** is small and clear.\nYou confirm the **priority** with Mia if you see a conflict.\nYou link each commit to DEV-142 for traceability.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What must be in the feature branch name for DEV-142?\" %}\nType the exact required part.\n{% /checkpoint %}\n\n{% cta href=\"#practice\" label=\"Start planning your ticket now\" /%}",
+            "description": "Day 1 handbook page for Junior Software Developer at Riverstone Apps to plan a ticket and create a feature branch with clear acceptance criteria, tasks, estimates, risks, and traceability."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Plan the Ticket and Branch",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://launchdarkly.com/static/9d673c597e2ef1d895b9553747652a20/eb3e4/5d7d5153-5a66-46d7-8ea3-7e9fda5f97f8_Git+Branching+Strategies+vs.+Trunk-Based+Development.png",
+                      "label": "Create a feature branch from main."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://blog.codemagic.io/Screenshot_2022-02-13_at_23.05.00_14072247086676875116_hu1230566134073286622.png",
+                      "label": "Start coding directly on main."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img/https://www.officeevolution.com/wp-content/uploads/2024/12/Who-Can-Benefit-Meeting-Rooms.jpg",
+                      "label": "Ask HR to create your branch."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://dam-cdn.atl.orangelogic.com/AssetLink/7yu4h3oai315s158nq6t313p25e82o32.svg",
+                      "label": "Create a release branch from develop."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://blog.codemagic.io/Screenshot_2022-02-13_at_22.32.02_8116883125956858063_hu6233328289743868734.png",
+                      "label": "Merge unrelated features into one branch."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://blog.suprabha.me/static/4400f15957ad56ca1edd398bcd02763c/62b1f/52-github-branch-naming-convention.png",
+                      "label": "Include DEV-142 in the branch name."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://www.gitkraken.com/wp-content/uploads/2021/03/og-learn-git-1-300x158.png",
+                      "label": "Use any short name without the ticket ID."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://paper-leaf.com/app/uploads/2018/09/006-user-story-cards.png",
+                      "label": "Add acceptance criteria after coding starts."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://www.yarooms.com/hubfs/software%20evaluation%20checklist.png",
+                      "label": "Put risks only in a private note."
+                    },
+                    {
+                      "id": "opt-e",
+                      "image": "https://devdynamics.ai/blog/content/images/2023/05/Code-Reviews.jpg",
+                      "label": "Ask QA to pick the branch name."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Look for exact words and numbers."
+            },
+            "description": "You check one key fact from the page. Read each option. Pick the one true statement."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Notes: Plan Steps vs Git Steps",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-planning",
+                  "name": "Planning items",
+                  "color": "#1f7a8c",
+                  "bgColor": "#e6f4f7",
+                  "borderColor": "#1f7a8c",
+                  "description": "Notes you write in the ticket before coding. These shape the plan."
+                },
+                {
+                  "id": "bin-branching",
+                  "name": "Branching items",
+                  "color": "#6a4c93",
+                  "bgColor": "#f2eafa",
+                  "borderColor": "#6a4c93",
+                  "description": "Git branch and commit steps you do before coding."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#8c8c8c",
+                  "bgColor": "#f5f5f5",
+                  "borderColor": "#8c8c8c",
+                  "description": "If you feel unsure, place the item here. Then try again."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-acceptance",
+                  "name": "Confirm acceptance criteria in writing",
+                  "binId": "bin-planning",
+                  "image": "https://cdn.prod.website-files.com/660b7241cfe490c443ab3624/67ff0a27ff58088a11eff18e_AcceptanceCriteria2.png"
+                },
+                {
+                  "id": "item-tasks-estimates",
+                  "name": "List tasks as checkboxes with estimates in hours",
+                  "binId": "bin-planning",
+                  "image": "https://www.openproject.org/blog/2025/2025-06-10-openproject-for-ticketing-management/ticket-management-activity-fe9eaa06.png"
+                },
+                {
+                  "id": "item-risks",
+                  "name": "Post risk and blocker notes in the ticket",
+                  "binId": "bin-planning",
+                  "image": "https://getnave.com/blog/wp-content/uploads/2019/09/blocked-work-in-kanban-cycle-time-scatterplot-with-details.png"
+                },
+                {
+                  "id": "item-feature-branch",
+                  "name": "Create a feature branch from main",
+                  "binId": "bin-branching",
+                  "image": "https://dam-cdn.atl.orangelogic.com/AssetLink/7yu4h3oai315s158nq6t313p25e82o32.svg"
+                },
+                {
+                  "id": "item-branch-name",
+                  "name": "Include the ticket ID in the branch name, like DEV-142-subscribe-button",
+                  "binId": "bin-branching",
+                  "image": "https://blog.suprabha.me/static/4400f15957ad56ca1edd398bcd02763c/62b1f/52-github-branch-naming-convention.png"
+                },
+                {
+                  "id": "item-link-commits",
+                  "name": "Link commits to the ticket for traceability",
+                  "binId": "bin-branching",
+                  "image": "https://www.nuclino.com/img/solutions/jira-screenshot.png"
+                },
+                {
+                  "id": "task-1-item-7",
+                  "name": "You keep work small and testable.",
+                  "binId": "bin-planning",
+                  "image": "developer reading ticket on laptop"
+                },
+                {
+                  "id": "task-1-item-8",
+                  "name": "You confirm acceptance criteria in writing.",
+                  "binId": "bin-branching",
+                  "image": "Kanban board with tickets"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each note into the best bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "You sort each item once. Use the short bin notes. You got this."
+            },
+            "description": "You practice clear sorting. You match notes to plan steps or Git steps. You build confidence for the next task."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Standup Practice: Plan Ticket DEV-142 and Branch",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "accuracy_core_facts",
+                  "weight": 1,
+                  "description": "Says the exact acceptance criteria, branch name with DEV-142, ordered tasks with hours, and next step from main."
+                },
+                {
+                  "id": "r2",
+                  "key": "effort_clarity",
+                  "weight": 1,
+                  "description": "Uses short, clear phrases. Tries each prompt. Minor wording differences are okay if facts match."
+                },
+                {
+                  "id": "r3",
+                  "key": "traceability_rule",
+                  "weight": 1,
+                  "description": "Includes DEV-142 in the branch name. Mentions linking work to the ticket if prompted."
+                },
+                {
+                  "id": "r4",
+                  "key": "planning_bounds",
+                  "weight": 1,
+                  "description": "Keeps total under 4 hours. Each task estimate stays between 0.5 and 2 hours if mentioned."
+                }
+              ],
+              "persona": {
+                "name": "Team Lead Jordan Wu",
+                "role": "Team Lead, Riverstone Apps — Standup coach",
+                "style": "Warm, clear, patient. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Keep one idea per step. Repeat key terms exactly.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Morning standup. You update the team on DEV-142. I will ask for the exact plan parts we use here at Riverstone Apps.",
+                "setting": "You and Team Lead Jordan Wu speak in a short standup chat.",
+                "summary": "You share the accepted rules, the branch name, your task checklist, and the next step. Keep **acceptance criteria** clear and the **feature branch** clean. Keep scope small. Link work to DEV-142."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the acceptance criteria you confirmed.",
+                  "description": "Say the acceptance criteria for DEV-142 as shown in the description: POST to /api/subscribe and show success message.",
+                  "completionSignal": "Learner states POST to /api/subscribe and show success message."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State the branch name with the ticket ID.",
+                  "description": "Say the feature branch name that includes DEV-142, like dev-142-subscribe-button, created from main.",
+                  "completionSignal": "Learner states dev-142-subscribe-button with DEV-142 included."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "List your task checklist in order.",
+                  "description": "List the four example tasks with hour estimates shown in the description.",
+                  "completionSignal": "Learner lists the four tasks with hours: add button (0.5), POST call (1), success message (0.5), test (1)."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for plan the ticket and branch.",
+                  "description": "Say the best next step after confirming acceptance criteria and listing tasks: create a feature branch from main and include DEV-142.",
+                  "completionSignal": "Learner says to create a feature branch from main with DEV-142 in the name."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short, friendly practice chat to recall key planning steps for DEV-142 at Riverstone Apps."
+          }
+        ],
+        "description": "You read a ticket, plan work, and set up your branch with clear steps."
+      },
+      {
+        "goal": "You prepare a small, safe plan before coding.",
+        "name": "Plan the Ticket and Branch",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Ship a Small Web Feature — Plan the Ticket and Branch",
+            "markdown": "## Ship a Small Web Feature: Plan the Ticket and Branch at NorthBridge Apps\n\n{% stat label=\"Session Time\" value=\"30 minutes\" trend=\"up\" /%}\n\n{% stat label=\"Steps\" value=\"8\" trend=\"up\" /%}\n\nYou work as a **Software Developers** team member at NorthBridge Apps.\n\nYou plan, code, test, and ship.\n\nThis page helps you start safe. You make a small plan before coding.\n\n{% role_snapshot title=\"Your Role\" role=\"Junior Software Developer\" purpose=\"Turn a clear ticket into a small plan and a ready branch\" %}\nYou report to Product Manager Maya Shah and Tech Lead Luis Ortega.\n\nYou keep work small, testable, and linked to the ticket.\n\nYou confirm rules in writing before you start.\n{% /role_snapshot %}\n\n---\n\n## Why This Matters\n\nYou want clear steps and low **risk**. **Risk** means what might block success.\n\nYou also want small **scope**. **Scope** means what work is included.\n\nYou write down **acceptance criteria**. **Acceptance criteria** means the rules that define done.\n\n{% term_cards title=\"Key Terms for Planning\" %}\n- **Backlog** — Backlog means the list of tickets to do.\n- **Feature branch** — Feature branch means a new Git branch for one change.\n- **Acceptance criteria** — Acceptance criteria means the rules that define done.\n- **Scope** — Scope means what work is included.\n- **Risk** — Risk means what might block success.\n- **Priority** — Priority means how important the ticket is right now.\n- **Handoff** — Handoff means how you pass work to the next person.\n{% /term_cards %}\n\n{% spotlight title=\"Keep It Small\" eyebrow=\"Finish within the sprint\" %}\nAim for 2–6 hours of work. Smaller plans ship faster and are safer.\n{% /spotlight %}\n\n## A Typical Start of Shift\n\nAt 9:00 AM you open the **backlog** board. You check tickets for today.\n\nYou and Maya Shah review **priority** for 10 minutes. You confirm the top ticket.\n\nYou post your plan by 9:30 AM. You keep it simple.\n\n{% day_flow title=\"Plan the Ticket and Branch: Flow\" %}\n1. 9:00 — Read the ticket title and acceptance criteria.\n2. 9:10 — Restate the goal in the ticket comments.\n3. 9:15 — List tasks as checkboxes with hour estimates.\n4. 9:20 — Create a Git feature branch from main.\n5. 9:25 — Link the branch name to the ticket ID.\n6. 9:30 — Add a short design note if needed.\n7. 9:35 — Post any risks or blockers.\n{% /day_flow %}\n\n![Simple Git branching workflow](https://nulab.com/static/3a74e458deec1ddd454b858cf71a680d/5a190/01.png)\n\n---\n\n## Example Ticket: DEV-142 Subscribe Button\n\nTicket: Add a \"Subscribe\" button that posts to /api/subscribe and shows success.\n\nYou work in the web app header. You do not touch the profile page.\n\n{% scenario_walkthrough title=\"Plan the Ticket and Branch\" scenario=\"Ticket DEV-142: Add a 'Subscribe' button\" %}\n1. Read the title and acceptance criteria. Confirm the success message text.\n2. Restate the goal in your words in the ticket comments.\n3. List tasks as checkboxes. Estimate each task in hours.\n4. Create a feature branch from main. Name it \"dev-142-subscribe-button\".\n5. Link the branch to the ticket by adding DEV-142 in the branch name and commits.\n{% /scenario_walkthrough %}\n\n![Issue tracking board](https://www.nuclino.com/img/solutions/issue-tracking-software-nuclino-board.png)\n\n### Tasks and Estimates Example\n\n- [ ] Add button in Header.tsx — 1 hour.\n\n- [ ] Call POST /api/subscribe — 1 hour.\n\n- [ ] Show success message \"Subscribed\" — 0.5 hours.\n\n- [ ] Add one unit test — 0.5 hours.\n\nTotal estimate: 3 hours.\n\n{% do_dont title=\"Scope and Branch Rules\" %}\n**Do:**\n- Create the feature branch from main before coding.\n- Include the ticket ID in the branch name.\n- Keep scope small and testable.\n\n**Don't:**\n- Mix other features in the same branch.\n- Start coding before writing acceptance criteria.\n- Change unrelated files.\n{% /do_dont %}\n\n{% callout type=\"info\" title=\"Design Note Rule\" %}\nAdd a short design note when impact is not trivial. Keep it under 5 lines.\n{% /callout %}\n\n## How Decisions Are Made\n\nYou confirm **acceptance criteria** in writing before work starts. Maya approves.\n\nYou record **risks** early. Luis helps remove blockers.\n\nYou link code to the ticket for clear **handoff** and traceability.\n\n### Branch Naming Rule\n\nUse lowercase words with dashes. Include the ticket ID.\n\nExample: dev-142-subscribe-button.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What must be included in the feature branch name?\" %}\nThink of the naming rule.\n{% /checkpoint %}",
+            "description": "Day 1 Orientation Handbook page for Junior Software Developer at NorthBridge Apps: planning a ticket and creating a Git feature branch with clear acceptance criteria, scoped tasks, time estimates, risks, and branch namin"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz — Plan the Ticket and Branch",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://nulab.com/static/3a74e458deec1ddd454b858cf71a680d/5a190/01.png",
+                      "label": "You create a feature branch from main before coding."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://gitscripts.com/images/posts/g/git-workflow.webp",
+                      "label": "You start coding on main, then branch later."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://cdn.builtin.com/cdn-cgi/image/f=auto,fit=cover,w=320,h=200,q=80/sites/www.builtin.com/files/stand-up-meetings.jpg",
+                      "label": "HR creates branches for developers."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://dam-cdn.atl.orangelogic.com/AssetLink/7yu4h3oai315s158nq6t313p25e82o32.svg",
+                      "label": "You branch from develop for every ticket."
+                    },
+                    {
+                      "id": "opt-e",
+                      "image": "https://assets.toptal.io/images?url=https://uploads.toptal.io/blog/image/678/toptal-blog-image-1416834518259.png",
+                      "label": "You merge unrelated features into one branch."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://blog.suprabha.me/static/4400f15957ad56ca1edd398bcd02763c/62b1f/52-github-branch-naming-convention.png",
+                      "label": "Include the ticket ID in the branch name."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://www.gitkraken.com/wp-content/uploads/2021/03/og-learn-git-1-300x158.png",
+                      "label": "Use uppercase with spaces in branch names."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://launchdarkly.com/static/9d673c597e2ef1d895b9553747652a20/eb3e4/5d7d5153-5a66-46d7-8ea3-7e9fda5f97f8_Git+Branching+Strategies+vs.+Trunk-Based+Development.png",
+                      "label": "Only include your initials in the branch name."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://gitscripts.com/images/posts/g/git-workflow.webp",
+                      "label": "Name branches after the sprint number only."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://bigpicture.one/wp-content/uploads/2024/07/4-task-estimate-time-tracking-wbs-column.png",
+                      "label": "The total estimate in the example is 3 hours."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://cdn.prod.website-files.com/673473202f01ae5c847dfbf0/673473202f01ae5c847e051b_2023%2011%206_Estimating%20Time-06.png",
+                      "label": "The total estimate in the example is 6 hours."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://bambooagile.eu/wp-content/uploads/2021/02/agile-estimation-1.png",
+                      "label": "You do not write any time estimates."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://cdn.prod.website-files.com/67db1ca556342937e18be8f2/695fce65d498bd36d5e221b2_67dd7c82983cc956e1537969_65f67dea3b93b0008be4d1f1_time-estimation.jpeg",
+                      "label": "You estimate only testing, not coding."
+                    },
+                    {
+                      "id": "opt-e",
+                      "image": "https://outvio.com/static/3047a09ffaec7e1a6780ddf182251283/27d18/clhylcab2000a726eg0yc7su5.jpg",
+                      "label": "Managers add estimates after you code."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can look at the description panel anytime."
+            },
+            "description": "Warm-up check. You recall one clear fact per question."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Plan Notes vs Git Steps",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-planning",
+                  "name": "Planning items",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EE",
+                  "borderColor": "#0B6E4F",
+                  "description": "Notes you write in the ticket before coding."
+                },
+                {
+                  "id": "bin-branching",
+                  "name": "Branching items",
+                  "color": "#1D4ED8",
+                  "bgColor": "#EAF2FF",
+                  "borderColor": "#1D4ED8",
+                  "description": "Git steps you do to create and link the feature branch."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#6B7280",
+                  "bgColor": "#F3F4F6",
+                  "borderColor": "#6B7280",
+                  "description": "Use only if the item does not fit the other bins."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-acceptance-criteria-confirm",
+                  "name": "You confirm acceptance criteria in writing before work starts.",
+                  "binId": "bin-planning",
+                  "image": "https://www.productplan.com/uploads/Acceptance-Criteria-300x166.png"
+                },
+                {
+                  "id": "item-restate-goal",
+                  "name": "You restate the ticket goal in the ticket comments.",
+                  "binId": "bin-planning",
+                  "image": "https://www.proprofsdesk.com/blog/wp-content/uploads/2024/11/Dashboard.png"
+                },
+                {
+                  "id": "item-checkboxes-estimates",
+                  "name": "You list tasks as checkboxes with hour estimates.",
+                  "binId": "bin-planning",
+                  "image": "https://www.nuclino.com/img/solutions/issue-tracking-software-nuclino-board.png"
+                },
+                {
+                  "id": "item-risks-blockers",
+                  "name": "You record risks and blockers in the ticket.",
+                  "binId": "bin-planning",
+                  "image": "https://getnave.com/blog/wp-content/uploads/2019/09/blocked-work-in-kanban-cycle-time-scatterplot.png"
+                },
+                {
+                  "id": "item-create-branch",
+                  "name": "You create a feature branch from main before coding.",
+                  "binId": "bin-branching",
+                  "image": "https://nulab.com/static/3a74e458deec1ddd454b858cf71a680d/5a190/01.png"
+                },
+                {
+                  "id": "item-include-ticket-id",
+                  "name": "You include the ticket ID in the branch name.",
+                  "binId": "bin-branching",
+                  "image": "https://blog.suprabha.me/static/4400f15957ad56ca1edd398bcd02763c/62b1f/52-github-branch-naming-convention.png"
+                },
+                {
+                  "id": "item-link-commits",
+                  "name": "You link commits to the ticket for traceability.",
+                  "binId": "bin-branching",
+                  "image": "https://www.gitkraken.com/wp-content/uploads/2021/03/og-learn-git-1-300x158.png"
+                },
+                {
+                  "id": "task-1-item-8",
+                  "name": "You keep work small and testable.",
+                  "binId": "bin-branching",
+                  "image": "Kanban board with tickets"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items to sort."
+              },
+              "helpTip": "Why: This keeps work clear. What: Sort each item. How: Drag planning notes to Planning items. Drag Git steps to Branching items. Use Best fit if it does not match either."
+            },
+            "description": "You build confidence. You sort each note fast and right."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Ship a Small Web Feature — Practice Chat: Plan the Ticket and Branch",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "You respond to each step, even if unsure."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_core",
+                  "weight": 1,
+                  "description": "You state acceptance criteria, branch rule, tasks with hours, and next step."
+                },
+                {
+                  "id": "r3",
+                  "key": "sequence",
+                  "weight": 1,
+                  "description": "You match the plan order from the page."
+                },
+                {
+                  "id": "r4",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "You speak simply. You use the same terms from the page."
+                }
+              ],
+              "persona": {
+                "name": "Junior Software Developer at NorthBridge Apps",
+                "role": "You are a developer in standup.",
+                "style": "Friendly, patient coworker tone. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per paragraph.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Morning standup. You share your plan for ticket DEV-142.",
+                "setting": "NorthBridge Apps standup circle. Maya Shah is Product Manager. Luis Ortega is Tech Lead.",
+                "summary": "You give a quick update on DEV-142. You confirm acceptance criteria. You share the branch name. You list your task checklist in order. You say the best next step."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the acceptance criteria you confirmed.",
+                  "description": "You say what the acceptance criteria are for DEV-142.",
+                  "completionSignal": "Learner says the rules that define done for the ticket."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State the branch name with the ticket ID.",
+                  "description": "You say the exact feature branch name that includes DEV-142.",
+                  "completionSignal": "Learner says dev-142-subscribe-button or the rule to include DEV-142."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "List your task checklist in order.",
+                  "description": "You list the four example tasks with hour estimates in order.",
+                  "completionSignal": "Learner lists the four tasks and their hours. Total is 3 hours."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for plan the ticket and branch.",
+                  "description": "You say the next step in the flow after listing tasks.",
+                  "completionSignal": "Learner says create a feature branch from main before coding."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "A short, friendly standup update for DEV-142 that checks recall of key planning facts."
+          }
+        ],
+        "description": "You read a ticket, plan work, and set up your branch with clear steps."
+      }
+    ],
+    "session": {
+      "goal": "Help you practice the full developer flow: ticket to deploy.",
+      "name": "Ship a Small Web Feature",
+      "role": "Software Developers",
+      "cluster": "Information Technology",
+      "description": "You plan, code, test, and ship a small web feature with Git, tests, and a PR."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T17:58:41.894Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "You prepare a small, safe plan before coding.",
+          "name": "Plan the Ticket and Branch",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Ship a Small Web Feature: Plan the Ticket and Branch",
+              "markdown": "# Ship a Small Web Feature: Plan the Ticket and Branch\n\n{% stat label=\"Session Time\" value=\"30 minutes\" trend=\"up\" /%}\n\nAt **Riverstone Apps** you work as **Software Developers**. You plan, code, test, and ship.\n\nYou start by planning. Planning keeps work small and safe.\n\n---\n\n{% role_snapshot title=\"Your Role\" role=\"Junior Software Developer\" purpose=\"Turn a clear ticket into a small plan and a ready branch\" %}\nYou prepare a plan before coding. You keep **scope** small. **Scope** means what work is included.\n\nYou report to Team Lead Maria Chen. You partner with Product Manager David Patel.\n\nYou write clear notes in the ticket. You make a clean **feature branch**. **Feature branch** means a new Git branch for one change.\n{% /role_snapshot %}\n\n## Why this matters\n\nA good plan prevents waste. It helps your team finish the sprint.\n\nYou confirm **acceptance criteria** in writing. **Acceptance criteria** means the rules that define done.\n\nYou keep links between code and the ticket. This supports **handoff** and review. **Handoff** means how you pass clear work to the next person.\n\n{% term_cards title=\"Key Planning Terms\" %}\n- **Backlog** — Backlog means the list of tickets to do.\n- **Feature branch** — Feature branch means a new Git branch for one change.\n- **Acceptance criteria** — Acceptance criteria means the rules that define done.\n- **Risk** — Risk means what might block success.\n- **Scope** — Scope means what work is included.\n- **Priority** — Priority means how soon the team wants the ticket done.\n- **Handoff** — Handoff means how you pass clear work to the next person.\n{% /term_cards %}\n\n## A typical shift moment\n\nYou open the **backlog** at 9:00 AM. You read today’s top **priority** ticket.\n\nYou spend 15 minutes to plan this ticket. You write short, clear steps.\n\nYou create the **feature branch** before any code. You do this in under 5 minutes.\n\n{% day_flow title=\"Plan the Ticket and Branch: Timeline\" %}\n1. 9:00 - Open the board and read the ticket.\n2. 9:05 - Confirm acceptance criteria in writing.\n3. 9:10 - List tasks with hour estimates.\n4. 9:15 - Create the feature branch from main and link it.\n5. 9:20 - Note risks and a short design note if needed.\n{% /day_flow %}\n\n{% spotlight title=\"Small and Testable\" eyebrow=\"Key Insight\" %}\nKeep the plan small. Aim for 2 to 4 tasks that fit in 1 to 3 hours each.\n{% /spotlight %}\n\n## Example ticket\n\nTicket DEV-142: Add a \"Subscribe\" button. It posts to /api/subscribe. It shows a success message.\n\nMaria Chen, Team Lead, asks for one page change only. David Patel, Product Manager, confirms copy text.\n\nThe page loads in under 2 seconds now. You must not slow it below 2.5 seconds.\n\n{% scenario_walkthrough title=\"Plan the Ticket and Branch\" scenario=\"Ticket DEV-142: Add a 'Subscribe' button\" %}\n1. Read the title and acceptance criteria. Restate the goal in the ticket comments.\n2. List tasks as checkboxes. Estimate each task in hours.\n3. Create a Git feature branch from main. Include the ticket ID in the branch name.\n4. Add a short design note if impact is not trivial. Post risks or blockers.\n{% /scenario_walkthrough %}\n\n### Example tasks and estimates\n\n- Add button component and POST to /api/subscribe — 1 hour.\n\n- Show success message text \"Subscribed!\" for 3 seconds — 0.5 hours.\n\n- Add one unit test and one API test — 1.5 hours.\n\n- Update page note: do not exceed 2.5 second load — 0.25 hours.\n\nBranch name: feature/DEV-142-subscribe-button. You create it from main.\n\nYou link commits to DEV-142. You push after each small change, about every 20 to 40 minutes.\n\n{% do_dont title=\"Plan and Branch: Do / Don't\" %}\n**Do:**\n- Confirm acceptance criteria in writing before work starts.\n- Keep scope small and tasks 1 to 3 hours each.\n- Create a feature branch from main and include the ticket ID.\n\n**Don't:**\n- Mix other features in the same branch.\n- Skip estimates or leave tasks vague.\n- Start coding before the plan is written.\n{% /do_dont %}\n\n{% callout type=\"info\" title=\"Traceability Rule\" %}\nAlways link your branch and commits to the ticket. Reviewers find changes faster.\n{% /callout %}\n\n## Decisions you make\n\nYou choose task order. You check **risk** and call it out.\n\nYou write a short **handoff** note. You include links and the plan.\n\nYou focus on the main goal before extra details. This keeps progress steady.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What must the branch name include for DEV-142?\" %}\nAnswer in 5 words or less.\n{% /checkpoint %}\n\n{% video src=\"https://nulab.com/static/3a74e458deec1ddd454b858cf71a680d/5a190/01.png\" title=\"Simple Git Branching Diagram\" caption=\"Main to feature branch\" /%}",
+              "description": "Day 1 Orientation Handbook page for Junior Software Developer planning a ticket and creating a feature branch using Git, with acceptance criteria, tasks, estimates, risks, and traceability at Riverstone Apps."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Plan the Ticket and Branch",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://www.nuclino.com/img/solutions/issue-tracking-software-nuclino-board.png",
+                        "label": "Workplace: Riverstone Apps"
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://web-static.wrike.com/cdn-cgi/image/format=auto/tp/storage/uploads/rebrand-cover-templates-complex-project-with-phases-2x.jpg",
+                        "label": "Workplace: Silverstone Labs"
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://i.sstatic.net/TJh5W.png",
+                        "label": "Workplace: Maria Chen Inc."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://storage.googleapis.com/cdn-website-bolddesk/2025/05/91b9077f-agent-ticket-queue-management.webp",
+                        "label": "Workplace: DevOps Central"
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://planisware.com/sites/default/files/styles/teaser_grid/public/2025-07/Data-Driven%20Decision-Making%20in%20Project%20Management%20What%20It%20Is%20and%20Why%20It%20Works.png?h=57024e64&itok=KVSSOQx4",
+                        "label": "Team Lead: Maria Chen"
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://clickup.com/blog/wp-content/uploads/2025/04/image-795.png",
+                        "label": "Team Lead: David Patel"
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://www.nuclino.com/img/solutions/issue-tracking-software-nuclino-board.png",
+                        "label": "Team Lead: Backlog Board"
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://assets.toptal.io/images?url=https://uploads.toptal.io/blog/image/678/toptal-blog-image-1416834518259.png",
+                        "label": "Team Lead: Git Main"
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://nulab.com/static/3a74e458deec1ddd454b858cf71a680d/5a190/01.png",
+                        "label": "Create branch from main"
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://dam-cdn.atl.orangelogic.com/AssetLink/7yu4h3oai315s158nq6t313p25e82o32.svg",
+                        "label": "Create branch from develop"
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://gitscripts.com/images/posts/g/git-workflow.webp",
+                        "label": "Commit on main directly"
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://assets.toptal.io/images?url=https://uploads.toptal.io/blog/image/129483/toptal-blog-image-1554188028146-7a53b5f128c16d6ed4cc1c7c10bcf544.png",
+                        "label": "Fork to personal repo"
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Tip: Look for exact words from the page."
+              },
+              "description": "You check key facts from the page. Read each item. Pick the one correct answer. You can look at the side panel anytime."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Notes: Plan Steps vs Git Steps",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-planning",
+                    "name": "Planning items",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EF",
+                    "borderColor": "#0B6E4F",
+                    "description": "These are planning steps you write in the ticket before coding."
+                  },
+                  {
+                    "id": "bin-branching",
+                    "name": "Branching items",
+                    "color": "#1D4ED8",
+                    "bgColor": "#E7F0FF",
+                    "borderColor": "#1D4ED8",
+                    "description": "These are Git steps you do to create and link the feature branch."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#6B7280",
+                    "bgColor": "#F3F4F6",
+                    "borderColor": "#6B7280",
+                    "description": "Use this if an item clearly fits only one bin above after you read both."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-acceptance-criteria",
+                    "name": "Confirm acceptance criteria in writing",
+                    "binId": "bin-planning",
+                    "image": "https://cdn.prod.website-files.com/660b7241cfe490c443ab3624/67ff0a27ff58088a11eff18e_AcceptanceCriteria2.png"
+                  },
+                  {
+                    "id": "item-checkboxes-estimates",
+                    "name": "List tasks as checkboxes with hour estimates",
+                    "binId": "bin-planning",
+                    "image": "https://www.nuclino.com/img/solutions/jira-screenshot.png"
+                  },
+                  {
+                    "id": "item-record-risks",
+                    "name": "Record risks and blockers in the ticket",
+                    "binId": "bin-planning",
+                    "image": "https://getnave.com/blog/wp-content/uploads/2019/09/blocked-work-in-kanban-cycle-time-scatterplot.png"
+                  },
+                  {
+                    "id": "item-create-branch-main",
+                    "name": "Create a feature branch from main",
+                    "binId": "bin-branching",
+                    "image": "https://nulab.com/static/3a74e458deec1ddd454b858cf71a680d/5a190/01.png"
+                  },
+                  {
+                    "id": "item-branch-name-ticketid",
+                    "name": "Include the ticket ID in the branch name",
+                    "binId": "bin-branching",
+                    "image": "https://blog.suprabha.me/static/4400f15957ad56ca1edd398bcd02763c/62b1f/52-github-branch-naming-convention.png"
+                  },
+                  {
+                    "id": "item-link-commits",
+                    "name": "Link commits to the ticket for traceability",
+                    "binId": "bin-branching",
+                    "image": "https://dam-cdn.atl.orangelogic.com/AssetLink/7yu4h3oai315s158nq6t313p25e82o32.svg"
+                  },
+                  {
+                    "id": "item-design-note",
+                    "name": "Add a short design note if impact is not trivial",
+                    "binId": "bin-planning",
+                    "image": "https://www.productplan.com/uploads/Acceptance-Criteria-300x166.png"
+                  },
+                  {
+                    "id": "task-1-item-8",
+                    "name": "You keep work small and testable.",
+                    "binId": "bin-branching",
+                    "image": "Kanban board with tickets"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check My Sorting",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items yet. Drag items into bins."
+                },
+                "helpTip": "You use the description panel to guide your choices. Read each item slowly. Place it in the bin that fits the definition."
+              },
+              "description": "You sort clear notes from the ticket prep. This helps you plan and branch with confidence. You place each item into the right bin."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Standup Practice: Plan the Ticket and Branch for DEV-142",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "You respond to each prompt with a short attempt."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_core",
+                    "weight": 1,
+                    "description": "You state acceptance criteria, branch name, task count and sizes, and next step."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "specificity",
+                    "weight": 1,
+                    "description": "You include /api/subscribe and 2.5 seconds, and include DEV-142 in branch name."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "You keep sentences short and direct."
+                  }
+                ],
+                "persona": {
+                  "name": "Maria Chen",
+                  "role": "Team Lead, Riverstone Apps",
+                  "style": "Friendly and calm. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line.",
+                  "voice": {
+                    "energy": "warm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Morning. Quick standup on DEV-142. You planned the **feature branch** and steps, right?",
+                  "setting": "Riverstone Apps daily standup. You report to Team Lead Maria Chen. David Patel is Product Manager.",
+                  "summary": "You share your plan for DEV-142. You confirm **acceptance criteria** in writing. You keep **scope** small. You list tasks with hour estimates. You make a **feature branch** from main. You include the ticket ID in the branch name."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj1",
+                    "label": "State the acceptance criteria you confirmed.",
+                    "description": "Say what must be true for DEV-142 to be done: a Subscribe button that POSTs to /api/subscribe, shows a success message, and keeps page load under 2.5 seconds.",
+                    "completionSignal": "You state all listed acceptance criteria."
+                  },
+                  {
+                    "id": "obj2",
+                    "label": "State the branch name with the ticket ID.",
+                    "description": "Say the exact branch name: feature/DEV-142-subscribe-button.",
+                    "completionSignal": "You say the full branch name once."
+                  },
+                  {
+                    "id": "obj3",
+                    "label": "List your task checklist in order.",
+                    "description": "List 2 to 4 tasks with hour estimates that match the example tasks and sizes.",
+                    "completionSignal": "You list tasks and hours that fit the example."
+                  },
+                  {
+                    "id": "obj4",
+                    "label": "Best next step for plan the ticket and branch.",
+                    "description": "Say the best next step now: confirm acceptance criteria in writing, then list tasks, then create the **feature branch** from main and link it.",
+                    "completionSignal": "You state the next step that matches the plan timeline."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short, friendly standup chat to recall key planning facts for DEV-142."
+            }
+          ],
+          "description": "You read a ticket, plan work, and set up your branch with clear steps."
+        },
+        {
+          "goal": "You prepare a small, safe plan before coding.",
+          "name": "Plan the Ticket and Branch",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Ship a Small Web Feature: Plan the Ticket and Branch",
+              "markdown": "## Ship a Small Web Feature: Plan the Ticket and Branch\n\n{% stat label=\"Session Length (minutes)\" value=\"15\" trend=\"up\" /%}\n\nYou work as a **Software Developers** team member at Riverstone Apps.\nYou meet **Team Lead Jordan Wu** and **Product Manager Mia Patel** on day one.\nYou plan a small feature before you write any code.\n\n{% role_snapshot title=\"Your Role\" role=\"Junior Software Developer\" purpose=\"Turn a clear ticket into a small plan and a ready branch\" %}\nYou keep the work safe, small, and testable.\nYou confirm rules in writing before coding.\nYou link your branch and commits to the ticket.\n{% /role_snapshot %}\n\n---\n\n## Why this step matters\n\nPlanning reduces mistakes and rework.\nIt helps teammates review your plan in under 5 minutes.\nIt keeps the **scope** small so you finish work in the sprint.\n\n{% spotlight title=\"Goal for Today\" eyebrow=\"Stay focused\" %}\nPrepare a short written plan and create a clean **feature branch** before coding.\nYou confirm **acceptance criteria** in the ticket first.\nYou post any **risk** early so help arrives fast.\n{% /spotlight %}\n\n## Words you will use today\n\n{% term_cards title=\"Key Web Dev Terms\" %}\n- **Acceptance criteria** — Rules that define done. They guide testing and review.\n- **Backlog** — The list of tickets to do. It shows **priority** order.\n- **Feature branch** — A new Git branch for one change. You merge it later.\n- **Scope** — What work is included. Nothing extra.\n- **Risk** — What might block success. Name it early.\n- **Priority** — The order of importance. High means do it first.\n- **Handoff** — Clear note so the next person knows status and next step.\n{% /term_cards %}\n\n---\n\n## A typical flow at Riverstone Apps\n\n{% day_flow title=\"Morning flow (example times)\" %}\n1. 9:00 — Open the **backlog**. Read the top ticket for 3 minutes.\n2. 9:05 — Confirm **acceptance criteria** in writing. Add 2-4 checkboxes.\n3. 9:10 — List tasks with hour estimates. Keep total under 4 hours.\n4. 9:15 — Create a **feature branch** from main. Include the ticket ID.\n5. 9:20 — Note any **risk** or blocker. Ask for help if needed.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Numbers to remember\" %}\n- Keep total plan time under 4 hours.\n- Write 2 to 5 tasks, each 0.5 to 2 hours.\n- Add at least 1 **risk** if you see one.\n- Include the ticket ID in the branch name, like DEV-142-subscribe-button.\n{% /callout %}\n\n## Example ticket and plan\n\nTicket DEV-142: Add a \"Subscribe\" button.\nIt posts to /api/subscribe and shows a success message.\nMia sets **priority** High.\n\nYou restate the goal in the ticket comments.\nExample: \"Goal: A user clicks Subscribe, we POST to /api/subscribe, then show 'Subscribed'.\"\nThis confirms the **acceptance criteria** in your own words.\n\n{% scenario_walkthrough title=\"Plan the Ticket and Branch\" scenario=\"Ticket DEV-142: 'Subscribe' button posts to /api/subscribe and shows success.\" %}\n1. Read the title and **acceptance criteria** for 2 minutes.\n2. Restate the goal in your words in a comment.\n3. List tasks as checkboxes with estimates in hours.\n4. Create a **feature branch** from main named dev-142-subscribe-button.\n5. Add a short design note if needed.\n{% /scenario_walkthrough %}\n\nHere is a task list example.\n\n- Add button to SubscribeForm.jsx (0.5 hours)\n- Call POST /api/subscribe on click (1 hour)\n- Show success message on 200 OK (0.5 hours)\n- Add a test for success state (1 hour)\n\nPost **risk** and **handoff** notes.\nExample: \"Risk: API rate limit is 100 requests per minute. Handoff: Waiting for QA.\"\nThis helps Jordan and Mia plan support.\n\n{% do_dont title=\"Keep the scope clean\" %}\n**Do:**\n- Create the branch from main before coding.\n- Include DEV-142 in the branch and commit messages.\n- Keep total estimate under 4 hours.\n\n**Don't:**\n- Mix other features in the same branch.\n- Change unrelated files.\n- Skip writing **acceptance criteria**.\n{% /do_dont %}\n\n## Decisions you make\n\nYou check if the **scope** is small and clear.\nYou confirm the **priority** with Mia if you see a conflict.\nYou link each commit to DEV-142 for traceability.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What must be in the feature branch name for DEV-142?\" %}\nType the exact required part.\n{% /checkpoint %}\n\n{% cta href=\"#practice\" label=\"Start planning your ticket now\" /%}",
+              "description": "Day 1 handbook page for Junior Software Developer at Riverstone Apps to plan a ticket and create a feature branch with clear acceptance criteria, tasks, estimates, risks, and traceability."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Plan the Ticket and Branch",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://launchdarkly.com/static/9d673c597e2ef1d895b9553747652a20/eb3e4/5d7d5153-5a66-46d7-8ea3-7e9fda5f97f8_Git+Branching+Strategies+vs.+Trunk-Based+Development.png",
+                        "label": "Create a feature branch from main."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://blog.codemagic.io/Screenshot_2022-02-13_at_23.05.00_14072247086676875116_hu1230566134073286622.png",
+                        "label": "Start coding directly on main."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img/https://www.officeevolution.com/wp-content/uploads/2024/12/Who-Can-Benefit-Meeting-Rooms.jpg",
+                        "label": "Ask HR to create your branch."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://dam-cdn.atl.orangelogic.com/AssetLink/7yu4h3oai315s158nq6t313p25e82o32.svg",
+                        "label": "Create a release branch from develop."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://blog.codemagic.io/Screenshot_2022-02-13_at_22.32.02_8116883125956858063_hu6233328289743868734.png",
+                        "label": "Merge unrelated features into one branch."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://blog.suprabha.me/static/4400f15957ad56ca1edd398bcd02763c/62b1f/52-github-branch-naming-convention.png",
+                        "label": "Include DEV-142 in the branch name."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://www.gitkraken.com/wp-content/uploads/2021/03/og-learn-git-1-300x158.png",
+                        "label": "Use any short name without the ticket ID."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://paper-leaf.com/app/uploads/2018/09/006-user-story-cards.png",
+                        "label": "Add acceptance criteria after coding starts."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://www.yarooms.com/hubfs/software%20evaluation%20checklist.png",
+                        "label": "Put risks only in a private note."
+                      },
+                      {
+                        "id": "opt-e",
+                        "image": "https://devdynamics.ai/blog/content/images/2023/05/Code-Reviews.jpg",
+                        "label": "Ask QA to pick the branch name."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Look for exact words and numbers."
+              },
+              "description": "You check one key fact from the page. Read each option. Pick the one true statement."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Notes: Plan Steps vs Git Steps",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-planning",
+                    "name": "Planning items",
+                    "color": "#1f7a8c",
+                    "bgColor": "#e6f4f7",
+                    "borderColor": "#1f7a8c",
+                    "description": "Notes you write in the ticket before coding. These shape the plan."
+                  },
+                  {
+                    "id": "bin-branching",
+                    "name": "Branching items",
+                    "color": "#6a4c93",
+                    "bgColor": "#f2eafa",
+                    "borderColor": "#6a4c93",
+                    "description": "Git branch and commit steps you do before coding."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#8c8c8c",
+                    "bgColor": "#f5f5f5",
+                    "borderColor": "#8c8c8c",
+                    "description": "If you feel unsure, place the item here. Then try again."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-acceptance",
+                    "name": "Confirm acceptance criteria in writing",
+                    "binId": "bin-planning",
+                    "image": "https://cdn.prod.website-files.com/660b7241cfe490c443ab3624/67ff0a27ff58088a11eff18e_AcceptanceCriteria2.png"
+                  },
+                  {
+                    "id": "item-tasks-estimates",
+                    "name": "List tasks as checkboxes with estimates in hours",
+                    "binId": "bin-planning",
+                    "image": "https://www.openproject.org/blog/2025/2025-06-10-openproject-for-ticketing-management/ticket-management-activity-fe9eaa06.png"
+                  },
+                  {
+                    "id": "item-risks",
+                    "name": "Post risk and blocker notes in the ticket",
+                    "binId": "bin-planning",
+                    "image": "https://getnave.com/blog/wp-content/uploads/2019/09/blocked-work-in-kanban-cycle-time-scatterplot-with-details.png"
+                  },
+                  {
+                    "id": "item-feature-branch",
+                    "name": "Create a feature branch from main",
+                    "binId": "bin-branching",
+                    "image": "https://dam-cdn.atl.orangelogic.com/AssetLink/7yu4h3oai315s158nq6t313p25e82o32.svg"
+                  },
+                  {
+                    "id": "item-branch-name",
+                    "name": "Include the ticket ID in the branch name, like DEV-142-subscribe-button",
+                    "binId": "bin-branching",
+                    "image": "https://blog.suprabha.me/static/4400f15957ad56ca1edd398bcd02763c/62b1f/52-github-branch-naming-convention.png"
+                  },
+                  {
+                    "id": "item-link-commits",
+                    "name": "Link commits to the ticket for traceability",
+                    "binId": "bin-branching",
+                    "image": "https://www.nuclino.com/img/solutions/jira-screenshot.png"
+                  },
+                  {
+                    "id": "task-1-item-7",
+                    "name": "You keep work small and testable.",
+                    "binId": "bin-planning",
+                    "image": "developer reading ticket on laptop"
+                  },
+                  {
+                    "id": "task-1-item-8",
+                    "name": "You confirm acceptance criteria in writing.",
+                    "binId": "bin-branching",
+                    "image": "Kanban board with tickets"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each note into the best bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "You sort each item once. Use the short bin notes. You got this."
+              },
+              "description": "You practice clear sorting. You match notes to plan steps or Git steps. You build confidence for the next task."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Standup Practice: Plan Ticket DEV-142 and Branch",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "accuracy_core_facts",
+                    "weight": 1,
+                    "description": "Says the exact acceptance criteria, branch name with DEV-142, ordered tasks with hours, and next step from main."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "effort_clarity",
+                    "weight": 1,
+                    "description": "Uses short, clear phrases. Tries each prompt. Minor wording differences are okay if facts match."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "traceability_rule",
+                    "weight": 1,
+                    "description": "Includes DEV-142 in the branch name. Mentions linking work to the ticket if prompted."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "planning_bounds",
+                    "weight": 1,
+                    "description": "Keeps total under 4 hours. Each task estimate stays between 0.5 and 2 hours if mentioned."
+                  }
+                ],
+                "persona": {
+                  "name": "Team Lead Jordan Wu",
+                  "role": "Team Lead, Riverstone Apps — Standup coach",
+                  "style": "Warm, clear, patient. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Keep one idea per step. Repeat key terms exactly.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Morning standup. You update the team on DEV-142. I will ask for the exact plan parts we use here at Riverstone Apps.",
+                  "setting": "You and Team Lead Jordan Wu speak in a short standup chat.",
+                  "summary": "You share the accepted rules, the branch name, your task checklist, and the next step. Keep **acceptance criteria** clear and the **feature branch** clean. Keep scope small. Link work to DEV-142."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the acceptance criteria you confirmed.",
+                    "description": "Say the acceptance criteria for DEV-142 as shown in the description: POST to /api/subscribe and show success message.",
+                    "completionSignal": "Learner states POST to /api/subscribe and show success message."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State the branch name with the ticket ID.",
+                    "description": "Say the feature branch name that includes DEV-142, like dev-142-subscribe-button, created from main.",
+                    "completionSignal": "Learner states dev-142-subscribe-button with DEV-142 included."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "List your task checklist in order.",
+                    "description": "List the four example tasks with hour estimates shown in the description.",
+                    "completionSignal": "Learner lists the four tasks with hours: add button (0.5), POST call (1), success message (0.5), test (1)."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for plan the ticket and branch.",
+                    "description": "Say the best next step after confirming acceptance criteria and listing tasks: create a feature branch from main and include DEV-142.",
+                    "completionSignal": "Learner says to create a feature branch from main with DEV-142 in the name."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short, friendly practice chat to recall key planning steps for DEV-142 at Riverstone Apps."
+            }
+          ],
+          "description": "You read a ticket, plan work, and set up your branch with clear steps."
+        },
+        {
+          "goal": "You prepare a small, safe plan before coding.",
+          "name": "Plan the Ticket and Branch",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Ship a Small Web Feature — Plan the Ticket and Branch",
+              "markdown": "## Ship a Small Web Feature: Plan the Ticket and Branch at NorthBridge Apps\n\n{% stat label=\"Session Time\" value=\"30 minutes\" trend=\"up\" /%}\n\n{% stat label=\"Steps\" value=\"8\" trend=\"up\" /%}\n\nYou work as a **Software Developers** team member at NorthBridge Apps.\n\nYou plan, code, test, and ship.\n\nThis page helps you start safe. You make a small plan before coding.\n\n{% role_snapshot title=\"Your Role\" role=\"Junior Software Developer\" purpose=\"Turn a clear ticket into a small plan and a ready branch\" %}\nYou report to Product Manager Maya Shah and Tech Lead Luis Ortega.\n\nYou keep work small, testable, and linked to the ticket.\n\nYou confirm rules in writing before you start.\n{% /role_snapshot %}\n\n---\n\n## Why This Matters\n\nYou want clear steps and low **risk**. **Risk** means what might block success.\n\nYou also want small **scope**. **Scope** means what work is included.\n\nYou write down **acceptance criteria**. **Acceptance criteria** means the rules that define done.\n\n{% term_cards title=\"Key Terms for Planning\" %}\n- **Backlog** — Backlog means the list of tickets to do.\n- **Feature branch** — Feature branch means a new Git branch for one change.\n- **Acceptance criteria** — Acceptance criteria means the rules that define done.\n- **Scope** — Scope means what work is included.\n- **Risk** — Risk means what might block success.\n- **Priority** — Priority means how important the ticket is right now.\n- **Handoff** — Handoff means how you pass work to the next person.\n{% /term_cards %}\n\n{% spotlight title=\"Keep It Small\" eyebrow=\"Finish within the sprint\" %}\nAim for 2–6 hours of work. Smaller plans ship faster and are safer.\n{% /spotlight %}\n\n## A Typical Start of Shift\n\nAt 9:00 AM you open the **backlog** board. You check tickets for today.\n\nYou and Maya Shah review **priority** for 10 minutes. You confirm the top ticket.\n\nYou post your plan by 9:30 AM. You keep it simple.\n\n{% day_flow title=\"Plan the Ticket and Branch: Flow\" %}\n1. 9:00 — Read the ticket title and acceptance criteria.\n2. 9:10 — Restate the goal in the ticket comments.\n3. 9:15 — List tasks as checkboxes with hour estimates.\n4. 9:20 — Create a Git feature branch from main.\n5. 9:25 — Link the branch name to the ticket ID.\n6. 9:30 — Add a short design note if needed.\n7. 9:35 — Post any risks or blockers.\n{% /day_flow %}\n\n![Simple Git branching workflow](https://nulab.com/static/3a74e458deec1ddd454b858cf71a680d/5a190/01.png)\n\n---\n\n## Example Ticket: DEV-142 Subscribe Button\n\nTicket: Add a \"Subscribe\" button that posts to /api/subscribe and shows success.\n\nYou work in the web app header. You do not touch the profile page.\n\n{% scenario_walkthrough title=\"Plan the Ticket and Branch\" scenario=\"Ticket DEV-142: Add a 'Subscribe' button\" %}\n1. Read the title and acceptance criteria. Confirm the success message text.\n2. Restate the goal in your words in the ticket comments.\n3. List tasks as checkboxes. Estimate each task in hours.\n4. Create a feature branch from main. Name it \"dev-142-subscribe-button\".\n5. Link the branch to the ticket by adding DEV-142 in the branch name and commits.\n{% /scenario_walkthrough %}\n\n![Issue tracking board](https://www.nuclino.com/img/solutions/issue-tracking-software-nuclino-board.png)\n\n### Tasks and Estimates Example\n\n- [ ] Add button in Header.tsx — 1 hour.\n\n- [ ] Call POST /api/subscribe — 1 hour.\n\n- [ ] Show success message \"Subscribed\" — 0.5 hours.\n\n- [ ] Add one unit test — 0.5 hours.\n\nTotal estimate: 3 hours.\n\n{% do_dont title=\"Scope and Branch Rules\" %}\n**Do:**\n- Create the feature branch from main before coding.\n- Include the ticket ID in the branch name.\n- Keep scope small and testable.\n\n**Don't:**\n- Mix other features in the same branch.\n- Start coding before writing acceptance criteria.\n- Change unrelated files.\n{% /do_dont %}\n\n{% callout type=\"info\" title=\"Design Note Rule\" %}\nAdd a short design note when impact is not trivial. Keep it under 5 lines.\n{% /callout %}\n\n## How Decisions Are Made\n\nYou confirm **acceptance criteria** in writing before work starts. Maya approves.\n\nYou record **risks** early. Luis helps remove blockers.\n\nYou link code to the ticket for clear **handoff** and traceability.\n\n### Branch Naming Rule\n\nUse lowercase words with dashes. Include the ticket ID.\n\nExample: dev-142-subscribe-button.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What must be included in the feature branch name?\" %}\nThink of the naming rule.\n{% /checkpoint %}",
+              "description": "Day 1 Orientation Handbook page for Junior Software Developer at NorthBridge Apps: planning a ticket and creating a Git feature branch with clear acceptance criteria, scoped tasks, time estimates, risks, and branch namin"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz — Plan the Ticket and Branch",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://nulab.com/static/3a74e458deec1ddd454b858cf71a680d/5a190/01.png",
+                        "label": "You create a feature branch from main before coding."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://gitscripts.com/images/posts/g/git-workflow.webp",
+                        "label": "You start coding on main, then branch later."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://cdn.builtin.com/cdn-cgi/image/f=auto,fit=cover,w=320,h=200,q=80/sites/www.builtin.com/files/stand-up-meetings.jpg",
+                        "label": "HR creates branches for developers."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://dam-cdn.atl.orangelogic.com/AssetLink/7yu4h3oai315s158nq6t313p25e82o32.svg",
+                        "label": "You branch from develop for every ticket."
+                      },
+                      {
+                        "id": "opt-e",
+                        "image": "https://assets.toptal.io/images?url=https://uploads.toptal.io/blog/image/678/toptal-blog-image-1416834518259.png",
+                        "label": "You merge unrelated features into one branch."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://blog.suprabha.me/static/4400f15957ad56ca1edd398bcd02763c/62b1f/52-github-branch-naming-convention.png",
+                        "label": "Include the ticket ID in the branch name."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://www.gitkraken.com/wp-content/uploads/2021/03/og-learn-git-1-300x158.png",
+                        "label": "Use uppercase with spaces in branch names."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://launchdarkly.com/static/9d673c597e2ef1d895b9553747652a20/eb3e4/5d7d5153-5a66-46d7-8ea3-7e9fda5f97f8_Git+Branching+Strategies+vs.+Trunk-Based+Development.png",
+                        "label": "Only include your initials in the branch name."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://gitscripts.com/images/posts/g/git-workflow.webp",
+                        "label": "Name branches after the sprint number only."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://bigpicture.one/wp-content/uploads/2024/07/4-task-estimate-time-tracking-wbs-column.png",
+                        "label": "The total estimate in the example is 3 hours."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://cdn.prod.website-files.com/673473202f01ae5c847dfbf0/673473202f01ae5c847e051b_2023%2011%206_Estimating%20Time-06.png",
+                        "label": "The total estimate in the example is 6 hours."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://bambooagile.eu/wp-content/uploads/2021/02/agile-estimation-1.png",
+                        "label": "You do not write any time estimates."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://cdn.prod.website-files.com/67db1ca556342937e18be8f2/695fce65d498bd36d5e221b2_67dd7c82983cc956e1537969_65f67dea3b93b0008be4d1f1_time-estimation.jpeg",
+                        "label": "You estimate only testing, not coding."
+                      },
+                      {
+                        "id": "opt-e",
+                        "image": "https://outvio.com/static/3047a09ffaec7e1a6780ddf182251283/27d18/clhylcab2000a726eg0yc7su5.jpg",
+                        "label": "Managers add estimates after you code."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can look at the description panel anytime."
+              },
+              "description": "Warm-up check. You recall one clear fact per question."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Plan Notes vs Git Steps",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-planning",
+                    "name": "Planning items",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EE",
+                    "borderColor": "#0B6E4F",
+                    "description": "Notes you write in the ticket before coding."
+                  },
+                  {
+                    "id": "bin-branching",
+                    "name": "Branching items",
+                    "color": "#1D4ED8",
+                    "bgColor": "#EAF2FF",
+                    "borderColor": "#1D4ED8",
+                    "description": "Git steps you do to create and link the feature branch."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#6B7280",
+                    "bgColor": "#F3F4F6",
+                    "borderColor": "#6B7280",
+                    "description": "Use only if the item does not fit the other bins."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-acceptance-criteria-confirm",
+                    "name": "You confirm acceptance criteria in writing before work starts.",
+                    "binId": "bin-planning",
+                    "image": "https://www.productplan.com/uploads/Acceptance-Criteria-300x166.png"
+                  },
+                  {
+                    "id": "item-restate-goal",
+                    "name": "You restate the ticket goal in the ticket comments.",
+                    "binId": "bin-planning",
+                    "image": "https://www.proprofsdesk.com/blog/wp-content/uploads/2024/11/Dashboard.png"
+                  },
+                  {
+                    "id": "item-checkboxes-estimates",
+                    "name": "You list tasks as checkboxes with hour estimates.",
+                    "binId": "bin-planning",
+                    "image": "https://www.nuclino.com/img/solutions/issue-tracking-software-nuclino-board.png"
+                  },
+                  {
+                    "id": "item-risks-blockers",
+                    "name": "You record risks and blockers in the ticket.",
+                    "binId": "bin-planning",
+                    "image": "https://getnave.com/blog/wp-content/uploads/2019/09/blocked-work-in-kanban-cycle-time-scatterplot.png"
+                  },
+                  {
+                    "id": "item-create-branch",
+                    "name": "You create a feature branch from main before coding.",
+                    "binId": "bin-branching",
+                    "image": "https://nulab.com/static/3a74e458deec1ddd454b858cf71a680d/5a190/01.png"
+                  },
+                  {
+                    "id": "item-include-ticket-id",
+                    "name": "You include the ticket ID in the branch name.",
+                    "binId": "bin-branching",
+                    "image": "https://blog.suprabha.me/static/4400f15957ad56ca1edd398bcd02763c/62b1f/52-github-branch-naming-convention.png"
+                  },
+                  {
+                    "id": "item-link-commits",
+                    "name": "You link commits to the ticket for traceability.",
+                    "binId": "bin-branching",
+                    "image": "https://www.gitkraken.com/wp-content/uploads/2021/03/og-learn-git-1-300x158.png"
+                  },
+                  {
+                    "id": "task-1-item-8",
+                    "name": "You keep work small and testable.",
+                    "binId": "bin-branching",
+                    "image": "Kanban board with tickets"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items to sort."
+                },
+                "helpTip": "Why: This keeps work clear. What: Sort each item. How: Drag planning notes to Planning items. Drag Git steps to Branching items. Use Best fit if it does not match either."
+              },
+              "description": "You build confidence. You sort each note fast and right."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Ship a Small Web Feature — Practice Chat: Plan the Ticket and Branch",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "You respond to each step, even if unsure."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_core",
+                    "weight": 1,
+                    "description": "You state acceptance criteria, branch rule, tasks with hours, and next step."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "sequence",
+                    "weight": 1,
+                    "description": "You match the plan order from the page."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "You speak simply. You use the same terms from the page."
+                  }
+                ],
+                "persona": {
+                  "name": "Junior Software Developer at NorthBridge Apps",
+                  "role": "You are a developer in standup.",
+                  "style": "Friendly, patient coworker tone. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per paragraph.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Morning standup. You share your plan for ticket DEV-142.",
+                  "setting": "NorthBridge Apps standup circle. Maya Shah is Product Manager. Luis Ortega is Tech Lead.",
+                  "summary": "You give a quick update on DEV-142. You confirm acceptance criteria. You share the branch name. You list your task checklist in order. You say the best next step."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the acceptance criteria you confirmed.",
+                    "description": "You say what the acceptance criteria are for DEV-142.",
+                    "completionSignal": "Learner says the rules that define done for the ticket."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State the branch name with the ticket ID.",
+                    "description": "You say the exact feature branch name that includes DEV-142.",
+                    "completionSignal": "Learner says dev-142-subscribe-button or the rule to include DEV-142."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "List your task checklist in order.",
+                    "description": "You list the four example tasks with hour estimates in order.",
+                    "completionSignal": "Learner lists the four tasks and their hours. Total is 3 hours."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for plan the ticket and branch.",
+                    "description": "You say the next step in the flow after listing tasks.",
+                    "completionSignal": "Learner says create a feature branch from main before coding."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "A short, friendly standup update for DEV-142 that checks recall of key planning facts."
+            }
+          ],
+          "description": "You read a ticket, plan work, and set up your branch with clear steps."
+        }
+      ],
+      "session": {
+        "goal": "Help you practice the full developer flow: ticket to deploy.",
+        "name": "Ship a Small Web Feature",
+        "role": "Software Developers",
+        "cluster": "Information Technology",
+        "description": "You plan, code, test, and ship a small web feature with Git, tests, and a PR."
+      }
+    }
+  }
+}

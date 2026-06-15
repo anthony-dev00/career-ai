@@ -1,0 +1,141 @@
+# ThorneAI — Development Infrastructure
+#
+# Start dev services:          docker compose up -d
+# Start with test databases:   docker compose --profile test up -d
+# E2E / tests only (no host :5432):  docker compose --profile test up -d postgres-test redis-test
+# View logs:                   docker compose logs -f
+# Stop:                        docker compose down
+# Full cleanup (nuke volumes): docker compose down -v
+#
+# After services are running, start app processes on the host:
+#   pnpm dev                          # all apps via turbo (web, auth, ai, service)
+#   pnpm --filter web run dev         # web only
+#   npx inngest-cli@latest dev -u http://localhost:4111/api/inngest  # inngest dev UI
+#
+# Production Dockerfiles live in each app directory (apps/*/Dockerfile).
+# This compose file is for LOCAL DEVELOPMENT ONLY.
+
+services:
+  # ── Data Layer ─────────────────────────────────────────────────
+
+  postgres:
+    image: postgres:16-alpine
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_DB: thorneai
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./scripts/docker/init-databases.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  # ── Event Orchestration ────────────────────────────────────────
+
+  inngest:
+    image: inngest/inngest:v1.17.9
+    command: inngest start
+    ports:
+      - "8288:8288"
+      - "8289:8289"
+    environment:
+      # Self-hosted Inngest uses its own Postgres database (created by init script).
+      INNGEST_POSTGRES_URI: "postgres://postgres:postgres@postgres:5432/inngest"
+      INNGEST_REDIS_URI: "redis://redis:6379"
+      # Dev keys — v1.x requires hex strings with even number of characters.
+      # Apps must use the same values in their .env files.
+      # Generate production keys with: openssl rand -hex 32
+      # INNGEST_EVENT_KEY: ""
+      # INNGEST_SIGNING_KEY: ""
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:8288/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+
+  otel-collector:
+    build: ./infra/otel-collector
+    ports:
+      - "4317:4317"
+      - "4318:4318"
+      - "13133:13133"
+    environment:
+      ENVIRONMENT: dev
+      BETTERSTACK_INGESTING_HOST: ${BETTERSTACK_INGESTING_HOST:-}
+      BETTERSTACK_TOKEN: ${BETTERSTACK_TOKEN:-}
+    # Dev override: bind-mount config.dev.yaml on top of the baked-in
+    # config.yaml so every signal pretty-prints to stdout via the `debug`
+    # exporter — no Better Stack tokens needed for local development.
+    # Tail with: docker compose logs -f otel-collector
+    volumes:
+      - ./infra/otel-collector/config.dev.yaml:/etc/otelcol-contrib/config.yaml:ro
+    # Skip the Dockerfile's Infisical wrapper in local dev. The wrapper boots
+    # the collector via `infisical run --path=/infra/otel-collector` (used in
+    # Dokploy), which would fail here with no Infisical credentials. Override
+    # the CMD to run the collector binary directly with plain env vars from
+    # the `environment:` block above.
+    command:
+      [
+        "/usr/local/bin/otelcol-contrib",
+        "--config=/etc/otelcol-contrib/config.yaml",
+      ]
+
+  # ── Test Infrastructure ────────────────────────────────────────
+  # Start: docker compose --profile test up -d postgres-test redis-test
+  # Full stack + test: docker compose --profile test up -d
+  # Or automatically via vitest-global-setup.ts when running tests.
+
+  postgres-test:
+    image: postgres:16-alpine
+    profiles: [test]
+    ports:
+      - "5433:5432"
+    environment:
+      POSTGRES_DB: thorneai_test
+      POSTGRES_USER: test
+      POSTGRES_PASSWORD: test
+    tmpfs:
+      - /var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U test -d thorneai_test"]
+      interval: 2s
+      timeout: 5s
+      retries: 10
+
+  redis-test:
+    image: redis:7-alpine
+    profiles: [test]
+    ports:
+      - "6380:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 2s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  pgdata:
+  redisdata:

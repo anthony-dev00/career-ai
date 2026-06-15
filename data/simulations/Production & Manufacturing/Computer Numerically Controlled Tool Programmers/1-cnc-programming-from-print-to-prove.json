@@ -1,0 +1,1824 @@
+{
+  "cluster": "Production & Manufacturing",
+  "role": "Computer Numerically Controlled Tool Programmers",
+  "variantIndex": 1,
+  "name": "CNC Programming: From Print to Prove",
+  "description": "You practice reading a print, planning tools and ops, posting code, and supporting a safe first-article run.",
+  "goal": "Build confidence writing safe, clear CNC programs and supporting production.",
+  "hasImage": true,
+  "imageUrl": "https://images.squarespace-cdn.com/content/v1/5cdf40a4bccf3d00010e8374/1603650547859-L4HEQCZ2G91OTYWQS4O5/image-asset.png",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T18:20:28.608Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Release the correct NC code and documents with clear version control.",
+        "name": "Post and Release: Code and Control",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Post and Release: Code and Control — Day 1 Orientation",
+            "markdown": "## Post and Release: Code and Control — Day 1 Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Numerically Controlled Tool Programmers\" purpose=\"Create correct NC code and release it with clear revision control.\" %}\nYou work at BlueStar Logistics Warehouse Machine Shop. You program parts for production.\n\nYou report to Production Engineer Carla Nguyen. You partner with CNC Lead Marcus Patel.\n{% /role_snapshot %}\n\n{% spotlight title=\"Why this task matters\" eyebrow=\"Safety and quality first\" %}\nA safe release prevents scrap and crashes. Clear **revision** means the current approved version of a file.\n\nYour goal is to release the correct NC code and documents, the first time.\n{% /spotlight %}\n\n---\n\n## Tools and key terms\n\nYou use a **Post processor** which means software that formats code for a machine.\n\nYou send files with **DNC** which means a system that sends NC files to machines.\n\nYou set a **Work offset** which means a saved part zero location like G54.\n\nYou control files in **PDM** which means Product Data Management for file control.\n\nYou follow **priority** which means the agreed order of jobs.\n\nYou prepare a **handoff** which means a short, clear message to the next person.\n\n{% term_cards title=\"Key Programming Terms\" %}\n- **Post processor** — Software that formats code for a machine.\n- **DNC** — A system that sends NC files to machines.\n- **Work offset** — A saved part zero location like G54.\n- **PDM** — Product Data Management for file control.\n- **Revision** — The current approved version of a file.\n- **Priority** — The agreed order of jobs.\n- **Handoff** — A short, clear message to the next person.\n{% /term_cards %}\n\n{% stat label=\"Target machines today\" value=\"1 Haas VF-2\" /%}\n\n{% stat label=\"Header must include\" value=\"2 items\" /%}\n\n{% stat label=\"Setup docs to release\" value=\"2 files\" /%}\n\n{% stat label=\"Typical DNC send time\" value=\"3 minutes\" /%}\n\n---\n\n## A typical shift moment\n\nYou start at 8:00 AM. You confirm the target machine.\n\nYou check that the post matches the control model.\n\nYou spend 10 minutes preparing files. You spend 5 minutes checking details.\n\n{% day_flow title=\"From print to release\" %}\n1. 08:00 — Read the goal and current context.\n2. 08:05 — Confirm target machine and control model.\n3. 08:10 — Select the matching post processor.\n4. 08:15 — Post code and review header and units.\n5. 08:18 — Verify work offset and tool offset calls.\n6. 08:21 — Send file using DNC to the correct machine folder.\n7. 08:24 — Attach setup sheet and tool list.\n8. 08:27 — Stamp the revision and lock files in PDM.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Header rule\" %}\nInclude part number and revision in the program header.\n\nExample: O1234; PART 556-002; REV B; UNITS INCH.\n{% /callout %}\n\n## Example: Haas VF-2, Rev B\n\nYou need the Haas VF-2 today. You select the Haas post.\n\nYou post code with header lines for part and revision.\n\n{% scenario_walkthrough title=\"Post and Release procedure\" scenario=\"You post for a Haas VF-2 using the Haas post and release Rev B.\" %}\n1. Confirm the target machine and control model. Say \"Haas VF-2, Haas control.\"\n2. Select the matching post processor in CAM. Choose the Haas post.\n3. Post the NC code. Review header and units, such as INCH or MM.\n4. Verify work offset like G54 and tool length and diameter offset calls.\n5. Send the file using DNC to the Haas VF-2 machine folder.\n6. Attach the setup sheet and tool list to the release in PDM.\n7. Stamp the revision as Rev B and lock the files in PDM.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Editing and release discipline\" %}\n**Do:**\n- Match the post to the machine control every time.\n- Check units, work offset, and tool offsets before release.\n- Send code with DNC to the correct machine folder.\n- Lock files in PDM with the correct revision.\n\n**Don't:**\n- Edit code on the machine without logged change control.\n- Skip the header or leave out part number.\n- Send files to a generic folder.\n- Leave files unlocked in PDM.\n{% /do_dont %}\n\n## Decisions you make\n\nYou choose the correct post. This prevents control errors.\n\nYou include a clear header. This supports setup speed and traceability.\n\nYou send files with DNC to the right place. This prevents mix-ups.\n\n---\n\n## Quick check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What must be included in the program header before release?\" %}\nThink about the exact items you learned.\n{% /checkpoint %}\n\n{% callout type=\"warning\" title=\"Stay precise\" %}\nYou never edit code on the machine without logged change control.\n\nA short confirmation at the end keeps the task complete and on track.\n{% /callout %}\n\n{% cta href=\"#next\" label=\"You are ready to try the task.\" /%}",
+            "description": "Day 1 handbook page for Computer Numerically Controlled Tool Programmers at BlueStar Logistics Warehouse Machine Shop. Learn to post NC code to the right machine, include a clear header, send with DNC, and release setup"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Post and Release — Code and Control",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                      "label": "Haas VF-2 uses the Haas post."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                      "label": "Haas VF-2 uses a Fanuc post."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://www.plmnordic.com/wp-content/uploads/2023/05/PDM-Key-Features-1.jpg",
+                      "label": "You program for BlueStar Logistics Warehouse Machine Shop."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "http://www.manufacturinget.org/wp-content/uploads/2011/12/example1-232x300.png",
+                      "label": "Header must include part and revision."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://cpoclub.com/wp-content/cache/cpoclub.com/static/static.crozdesk.com/release-notes-239-5873-1a45e839-773d-4af0-85b2-9d866ffd72ea-wrike-medium.png",
+                      "label": "Send code by email to the operator."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://cpoclub.com/wp-content/cache/cpoclub.com/static/static.crozdesk.com/release-notes-239-5873-1a45e839-773d-4af0-85b2-9d866ffd72ea-wrike-medium.png",
+                      "label": "You report to Carla Nguyen."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/UltimaxWide.jpg",
+                      "label": "You report to the shop janitor."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                      "label": "You report to a sales manager."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg",
+                      "label": "You report to Marcus Patel."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "http://www.manufacturinget.org/wp-content/uploads/2011/12/example1-232x300.png",
+                      "label": "Header includes part number and revision."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2024/12/custom-setup-sheet-app.jpg?resize=577,350&ssl=1",
+                      "label": "Header includes operator phone number."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                      "label": "Header includes machine serial number."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://s3.amazonaws.com/ppt-ct2.crystalgraphics.com/cutting-tools-set-for-metal_bbccydcybx_6.5_ws.jpg",
+                      "label": "Header includes coolant type."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Read each line. Pick the exact match."
+            },
+            "description": "You check key facts. You use simple recall. You build confidence."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Pre-Post Checks vs Release Package Items",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-prepost",
+                  "name": "Pre-Post Checks",
+                  "color": "#0B7285",
+                  "bgColor": "#E6F4F7",
+                  "borderColor": "#0B7285",
+                  "description": "You confirm settings in code before you post or release."
+                },
+                {
+                  "id": "bin-release",
+                  "name": "Release Package Items",
+                  "color": "#2B8A3E",
+                  "bgColor": "#E8F5E9",
+                  "borderColor": "#2B8A3E",
+                  "description": "You send and lock items together when you release."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#6C757D",
+                  "bgColor": "#F1F3F5",
+                  "borderColor": "#6C757D",
+                  "description": "Use this only if an item does not match other bins."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-match-post",
+                  "name": "Match the post to the machine control.",
+                  "binId": "bin-prepost",
+                  "image": "https://hexagon.com/-/media/project/one-web/master-site/mi/visi/machining-3d/visi_machining_3d_horizontal_card.jpg?h=900&iar=0&w=1040&hash=8AA09C17526F2E8B2130D795CE943274"
+                },
+                {
+                  "id": "item-verify-units-offset",
+                  "name": "Verify units and the work offset.",
+                  "binId": "bin-prepost",
+                  "image": "http://www.manufacturinget.org/wp-content/uploads/2011/12/example1-232x300.png"
+                },
+                {
+                  "id": "item-check-tool-offsets",
+                  "name": "Check tool length and diameter offset calls.",
+                  "binId": "bin-prepost",
+                  "image": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/5if1cT2luope2ryJJ2odeq/en-US/nx-cad-cam-3-axis-milling-b-tc-1200x600.jpg?auto=format,compress&w=843&q=60"
+                },
+                {
+                  "id": "item-include-header",
+                  "name": "Include part number and revision in the program header.",
+                  "binId": "bin-prepost",
+                  "image": "http://www.manufacturinget.org/wp-content/uploads/2011/12/example1-232x300.png"
+                },
+                {
+                  "id": "item-send-dnc",
+                  "name": "Send the file using DNC to the correct machine folder.",
+                  "binId": "bin-release",
+                  "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg"
+                },
+                {
+                  "id": "item-attach-setup-sheet",
+                  "name": "Attach the setup sheet and tool list.",
+                  "binId": "bin-release",
+                  "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2025/02/Setup-Sheets-Traditions-vs-Digital.webp?fit=1024,817&ssl=1"
+                },
+                {
+                  "id": "item-lock-pdm-revb",
+                  "name": "Lock files in PDM at Rev B.",
+                  "binId": "bin-release",
+                  "image": "https://www.plmnordic.com/wp-content/uploads/2023/05/PDM-Key-Features-1.jpg"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Include a header with part number and revision.",
+                  "binId": "bin-release",
+                  "image": "G-code snippet with header"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "Why: This prevents scrap. What: Sort each item. How: Drag to the correct bin."
+            },
+            "description": "You build safe releases. You sort checks and release items. This helps you post right and release clean."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice Conversation: Post and Release — Code and Control",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner makes a clear attempt on each item."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_core",
+                  "weight": 1,
+                  "description": "Learner states the correct machine and post, work offset, documents, and revision."
+                },
+                {
+                  "id": "r3",
+                  "key": "help_accept",
+                  "weight": 1,
+                  "description": "Learner follows simple prompts to reach the right answer."
+                }
+              ],
+              "persona": {
+                "name": "CNC Lead Marcus Patel",
+                "role": "CNC Lead",
+                "style": "Friendly and calm. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line. Support-first wording: purpose, steps, goal.",
+                "voice": {
+                  "energy": "warm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, I am ready for your handoff. I will ask about machine, post, work offset, files, and **Revision**. You can check the side panel.",
+                "setting": "You are the CNC programmer. You hand off to CNC Lead Marcus Patel and Production Engineer Carla Nguyen before first-article.",
+                "summary": "You work at BlueStar Logistics Warehouse Machine Shop. You post for a Haas VF-2 using the Haas post. You include header items. You verify units and **Work offset**. You send with **DNC**. You attach setup sheet and tool list. You lock files in **PDM** at Rev B."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State machine and post",
+                  "description": "State the exact machine and matching post you used.",
+                  "completionSignal": "Learner says: Haas VF-2 and Haas post."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State work offset",
+                  "description": "State the **Work offset** set in the code.",
+                  "completionSignal": "Learner says: G54."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Name attached documents",
+                  "description": "Name the released documents sent with the code.",
+                  "completionSignal": "Learner says: setup sheet and tool list."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State stamped revision",
+                  "description": "State the **Revision** stamped in **PDM**.",
+                  "completionSignal": "Learner says: Rev B."
+                }
+              ],
+              "rubricMeta": {
+                "count": 3
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Friendly coaching chat to recall key facts for posting and releasing CNC code."
+          }
+        ],
+        "description": "You post code to the right machine and release documents with the correct revision."
+      },
+      {
+        "goal": "Release the correct NC code and documents with clear version control.",
+        "name": "Post and Release: Code and Control",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Post and Release: Code and Control — Day 1 Orientation",
+            "markdown": "## Post and Release: Code and Control — Day 1 Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Numerically Controlled Tool Programmers\" purpose=\"Create correct NC code and release it with clear revision control.\" %}\nYou work at BlueStar Logistics Warehouse Machine Shop. You program parts for production.\n\nYou report to Production Engineer Carla Nguyen. You partner with CNC Lead Marcus Patel.\n{% /role_snapshot %}\n\n{% spotlight title=\"Why this task matters\" eyebrow=\"Safety and quality first\" %}\nA safe release prevents scrap and crashes. Clear **revision** means the current approved version of a file.\n\nYour goal is to release the correct NC code and documents, the first time.\n{% /spotlight %}\n\n---\n\n## Tools and key terms\n\nYou use a **Post processor** which means software that formats code for a machine.\n\nYou send files with **DNC** which means a system that sends NC files to machines.\n\nYou set a **Work offset** which means a saved part zero location like G54.\n\nYou control files in **PDM** which means Product Data Management for file control.\n\nYou follow **priority** which means the agreed order of jobs.\n\nYou prepare a **handoff** which means a short, clear message to the next person.\n\n{% term_cards title=\"Key Programming Terms\" %}\n- **Post processor** — Software that formats code for a machine.\n- **DNC** — A system that sends NC files to machines.\n- **Work offset** — A saved part zero location like G54.\n- **PDM** — Product Data Management for file control.\n- **Revision** — The current approved version of a file.\n- **Priority** — The agreed order of jobs.\n- **Handoff** — A short, clear message to the next person.\n{% /term_cards %}\n\n{% stat label=\"Target machines today\" value=\"1 Haas VF-2\" /%}\n\n{% stat label=\"Header must include\" value=\"2 items\" /%}\n\n{% stat label=\"Setup docs to release\" value=\"2 files\" /%}\n\n{% stat label=\"Typical DNC send time\" value=\"3 minutes\" /%}\n\n---\n\n## A typical shift moment\n\nYou start at 8:00 AM. You confirm the target machine.\n\nYou check that the post matches the control model.\n\nYou spend 10 minutes preparing files. You spend 5 minutes checking details.\n\n{% day_flow title=\"From print to release\" %}\n1. 08:00 — Read the goal and current context.\n2. 08:05 — Confirm target machine and control model.\n3. 08:10 — Select the matching post processor.\n4. 08:15 — Post code and review header and units.\n5. 08:18 — Verify work offset and tool offset calls.\n6. 08:21 — Send file using DNC to the correct machine folder.\n7. 08:24 — Attach setup sheet and tool list.\n8. 08:27 — Stamp the revision and lock files in PDM.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Header rule\" %}\nInclude part number and revision in the program header.\n\nExample: O1234; PART 556-002; REV B; UNITS INCH.\n{% /callout %}\n\n## Example: Haas VF-2, Rev B\n\nYou need the Haas VF-2 today. You select the Haas post.\n\nYou post code with header lines for part and revision.\n\n{% scenario_walkthrough title=\"Post and Release procedure\" scenario=\"You post for a Haas VF-2 using the Haas post and release Rev B.\" %}\n1. Confirm the target machine and control model. Say \"Haas VF-2, Haas control.\"\n2. Select the matching post processor in CAM. Choose the Haas post.\n3. Post the NC code. Review header and units, such as INCH or MM.\n4. Verify work offset like G54 and tool length and diameter offset calls.\n5. Send the file using DNC to the Haas VF-2 machine folder.\n6. Attach the setup sheet and tool list to the release in PDM.\n7. Stamp the revision as Rev B and lock the files in PDM.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Editing and release discipline\" %}\n**Do:**\n- Match the post to the machine control every time.\n- Check units, work offset, and tool offsets before release.\n- Send code with DNC to the correct machine folder.\n- Lock files in PDM with the correct revision.\n\n**Don't:**\n- Edit code on the machine without logged change control.\n- Skip the header or leave out part number.\n- Send files to a generic folder.\n- Leave files unlocked in PDM.\n{% /do_dont %}\n\n## Decisions you make\n\nYou choose the correct post. This prevents control errors.\n\nYou include a clear header. This supports setup speed and traceability.\n\nYou send files with DNC to the right place. This prevents mix-ups.\n\n---\n\n## Quick check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What must be included in the program header before release?\" %}\nThink about the exact items you learned.\n{% /checkpoint %}\n\n{% callout type=\"warning\" title=\"Stay precise\" %}\nYou never edit code on the machine without logged change control.\n\nA short confirmation at the end keeps the task complete and on track.\n{% /callout %}\n\n{% cta href=\"#next\" label=\"You are ready to try the task.\" /%}",
+            "description": "Day 1 handbook page for Computer Numerically Controlled Tool Programmers at BlueStar Logistics Warehouse Machine Shop. Learn to post NC code to the right machine, include a clear header, send with DNC, and release setup"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Post and Release — Code and Control",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                      "label": "Haas VF-2 uses the Haas post."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                      "label": "Haas VF-2 uses a Fanuc post."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://www.plmnordic.com/wp-content/uploads/2023/05/PDM-Key-Features-1.jpg",
+                      "label": "You program for BlueStar Logistics Warehouse Machine Shop."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "http://www.manufacturinget.org/wp-content/uploads/2011/12/example1-232x300.png",
+                      "label": "Header must include part and revision."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://cpoclub.com/wp-content/cache/cpoclub.com/static/static.crozdesk.com/release-notes-239-5873-1a45e839-773d-4af0-85b2-9d866ffd72ea-wrike-medium.png",
+                      "label": "Send code by email to the operator."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://cpoclub.com/wp-content/cache/cpoclub.com/static/static.crozdesk.com/release-notes-239-5873-1a45e839-773d-4af0-85b2-9d866ffd72ea-wrike-medium.png",
+                      "label": "You report to Carla Nguyen."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/UltimaxWide.jpg",
+                      "label": "You report to the shop janitor."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                      "label": "You report to a sales manager."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg",
+                      "label": "You report to Marcus Patel."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "http://www.manufacturinget.org/wp-content/uploads/2011/12/example1-232x300.png",
+                      "label": "Header includes part number and revision."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2024/12/custom-setup-sheet-app.jpg?resize=577,350&ssl=1",
+                      "label": "Header includes operator phone number."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                      "label": "Header includes machine serial number."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://s3.amazonaws.com/ppt-ct2.crystalgraphics.com/cutting-tools-set-for-metal_bbccydcybx_6.5_ws.jpg",
+                      "label": "Header includes coolant type."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Read each line. Pick the exact match."
+            },
+            "description": "You check key facts. You use simple recall. You build confidence."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Pre-Post Checks vs Release Package Items",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-prepost",
+                  "name": "Pre-Post Checks",
+                  "color": "#0B7285",
+                  "bgColor": "#E6F4F7",
+                  "borderColor": "#0B7285",
+                  "description": "You confirm settings in code before you post or release."
+                },
+                {
+                  "id": "bin-release",
+                  "name": "Release Package Items",
+                  "color": "#2B8A3E",
+                  "bgColor": "#E8F5E9",
+                  "borderColor": "#2B8A3E",
+                  "description": "You send and lock items together when you release."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#6C757D",
+                  "bgColor": "#F1F3F5",
+                  "borderColor": "#6C757D",
+                  "description": "Use this only if an item does not match other bins."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-match-post",
+                  "name": "Match the post to the machine control.",
+                  "binId": "bin-prepost",
+                  "image": "https://hexagon.com/-/media/project/one-web/master-site/mi/visi/machining-3d/visi_machining_3d_horizontal_card.jpg?h=900&iar=0&w=1040&hash=8AA09C17526F2E8B2130D795CE943274"
+                },
+                {
+                  "id": "item-verify-units-offset",
+                  "name": "Verify units and the work offset.",
+                  "binId": "bin-prepost",
+                  "image": "http://www.manufacturinget.org/wp-content/uploads/2011/12/example1-232x300.png"
+                },
+                {
+                  "id": "item-check-tool-offsets",
+                  "name": "Check tool length and diameter offset calls.",
+                  "binId": "bin-prepost",
+                  "image": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/5if1cT2luope2ryJJ2odeq/en-US/nx-cad-cam-3-axis-milling-b-tc-1200x600.jpg?auto=format,compress&w=843&q=60"
+                },
+                {
+                  "id": "item-include-header",
+                  "name": "Include part number and revision in the program header.",
+                  "binId": "bin-prepost",
+                  "image": "http://www.manufacturinget.org/wp-content/uploads/2011/12/example1-232x300.png"
+                },
+                {
+                  "id": "item-send-dnc",
+                  "name": "Send the file using DNC to the correct machine folder.",
+                  "binId": "bin-release",
+                  "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg"
+                },
+                {
+                  "id": "item-attach-setup-sheet",
+                  "name": "Attach the setup sheet and tool list.",
+                  "binId": "bin-release",
+                  "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2025/02/Setup-Sheets-Traditions-vs-Digital.webp?fit=1024,817&ssl=1"
+                },
+                {
+                  "id": "item-lock-pdm-revb",
+                  "name": "Lock files in PDM at Rev B.",
+                  "binId": "bin-release",
+                  "image": "https://www.plmnordic.com/wp-content/uploads/2023/05/PDM-Key-Features-1.jpg"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Include a header with part number and revision.",
+                  "binId": "bin-release",
+                  "image": "G-code snippet with header"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "Why: This prevents scrap. What: Sort each item. How: Drag to the correct bin."
+            },
+            "description": "You build safe releases. You sort checks and release items. This helps you post right and release clean."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice Conversation: Post and Release — Code and Control",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner makes a clear attempt on each item."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_core",
+                  "weight": 1,
+                  "description": "Learner states the correct machine and post, work offset, documents, and revision."
+                },
+                {
+                  "id": "r3",
+                  "key": "help_accept",
+                  "weight": 1,
+                  "description": "Learner follows simple prompts to reach the right answer."
+                }
+              ],
+              "persona": {
+                "name": "CNC Lead Marcus Patel",
+                "role": "CNC Lead",
+                "style": "Friendly and calm. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line. Support-first wording: purpose, steps, goal.",
+                "voice": {
+                  "energy": "warm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, I am ready for your handoff. I will ask about machine, post, work offset, files, and **Revision**. You can check the side panel.",
+                "setting": "You are the CNC programmer. You hand off to CNC Lead Marcus Patel and Production Engineer Carla Nguyen before first-article.",
+                "summary": "You work at BlueStar Logistics Warehouse Machine Shop. You post for a Haas VF-2 using the Haas post. You include header items. You verify units and **Work offset**. You send with **DNC**. You attach setup sheet and tool list. You lock files in **PDM** at Rev B."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State machine and post",
+                  "description": "State the exact machine and matching post you used.",
+                  "completionSignal": "Learner says: Haas VF-2 and Haas post."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State work offset",
+                  "description": "State the **Work offset** set in the code.",
+                  "completionSignal": "Learner says: G54."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Name attached documents",
+                  "description": "Name the released documents sent with the code.",
+                  "completionSignal": "Learner says: setup sheet and tool list."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State stamped revision",
+                  "description": "State the **Revision** stamped in **PDM**.",
+                  "completionSignal": "Learner says: Rev B."
+                }
+              ],
+              "rubricMeta": {
+                "count": 3
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Friendly coaching chat to recall key facts for posting and releasing CNC code."
+          }
+        ],
+        "description": "You post code to the right machine and release documents with the correct revision."
+      },
+      {
+        "goal": "Guide a safe prove-out that confirms features and prevents crashes.",
+        "name": "Prove-Out: First Article Support",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Prove-Out: First Article Support — Day 1 Orientation",
+            "markdown": "## Prove-Out: First Article Support at BlueStar Precision Machining\n\n{% stat label=\"Session\" value=\"CNC Programming: From Print to Prove\" /%}\n\nYou work as a **Computer Numerically Controlled Tool Programmers** means you write and support CNC programs at BlueStar Precision Machining.\nYour focus today is the **First article** means the first verified part from a new program.\nYou support a safe run and help the team accept the part.\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Numerically Controlled Tool Programmer\" purpose=\"Support a safe first article that matches the print\" %}\nYou meet the machinist at the machine and guide the prove-out.\nYou use the setup sheet as your source of truth.\nYou confirm checks, watch motion, and decide on edits or escalation.\n{% /role_snapshot %}\n\n---\n\n## Why this task matters\n\nA safe prove-out prevents crashes and scrap.\nIt confirms the part meets the print before full production.\nIt protects people, machines, time, and cost.\n\n{% spotlight title=\"Key Insight\" eyebrow=\"Start Safe\" %}\nYou confirm the setup matches the setup sheet before any motion.\nYou verify work and tool **Offset** means a value that shifts position or tool length.\nYou run a **Dry run** means running code without cutting the part.\n{% /spotlight %}\n\n## Key terms you use today\n\n{% term_cards title=\"Prove-Out Vocabulary\" %}\n- **First article** — The first verified part from a new program.\n- **Dry run** — Running code without cutting the part.\n- **In-process check** — A quick check during machining.\n- **Offset** — A value that shifts position or tool length.\n- **Probe** — A tool that measures features in the machine.\n- **Priority** — The order of work based on risk, time, or due date.\n- **Handoff** — The clear message you give when passing work to the next person.\n{% /term_cards %}\n\n---\n\n## Who you work with and where\n\nYou support Senior Machinist Carlos Rivera at Machine 12.\nYou report issues to Manufacturing Engineer Priya Shah.\nYou both work at BlueStar Precision Machining in Bay 4.\n\n{% day_flow title=\"A Typical Prove-Out Flow (60–90 minutes)\" %}\n1. 07:30 — Meet at the machine and review the setup sheet.\n2. 07:40 — Verify work offset G54 and 12 tool length offsets.\n3. 07:50 — Run a dry run at 150% rapid override above the part by 10 mm.\n4. 08:05 — Add probing for two tight holes and set in-process checks.\n5. 08:30 — Cut the first article and compare 6 key dimensions.\n{% /day_flow %}\n\n## Explain → Example → Ask: Aluminum bracket scenario\n\nYou support a first article for an aluminum bracket.\nTwo holes have a ±0.02 mm position tolerance.\nYou add a quick **In-process check** to confirm hole position.\n\n{% scenario_walkthrough title=\"Step-by-Step: Safe First Article Support\" scenario=\"Aluminum bracket with two tight holes\" %}\n1. Verify setup matches the setup sheet and tool list. Read revision A at the top.\n2. Confirm work offset G54 and tool length offsets on the control screen.\n3. Run a dry run 10 mm above stock with coolant OFF and spindle at 500 RPM.\n4. Use the **Probe** to check hole locations before drilling. Save results.\n5. Cut the first article and compare to the print and notes.\n6. Decide on minor edits, like feed or peck, or escalate bigger issues to engineering.\n7. Log approved changes and update documents within 10 minutes of sign-off.\n{% /scenario_walkthrough %}\n\n{% callout type=\"info\" title=\"Numbers to remember\" %}\n- Keep air cuts at least 10 mm above stock during prove-out.\n- Use 150% rapid override for dry run, then return to 100% for cutting.\n- Check 6 key dimensions on the first article.\n- Tight holes need ±0.02 mm position and 6.00 mm diameter.\n{% /callout %}\n\n## Decisions: Edit or escalate\n\nMake small, safe edits at the machine.\nExample: lower feed by 10% or add a 1.0 mm retract.\nEscalate to Priya Shah if a feature is out of tolerance or unsafe.\n\n{% do_dont title=\"During Prove-Out\" %}\n**Do:**\n- Follow the setup sheet before any motion.\n- Confirm every offset before cutting.\n- Use probing to speed checks when available.\n\n**Don't:**\n- Skip the dry run.\n- Change code without logging and approval.\n- Guess a dimension without measuring.\n{% /do_dont %}\n\n## Clear handoff after the run\n\nYou share a short message with facts.\nExample: “First article accepted. Rev A. Two holes verified at 6.00 mm, position within ±0.02 mm.”\nLog the message on the job traveler and update the setup sheet.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What do you verify on the control before cutting?\" %}\nThink of the exact words.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"Practice the sequence\" /%}",
+            "description": "A 60–90 minute, step-by-step guide to support a safe dry run and first article at BlueStar Precision Machining. You confirm setup and offsets, run a dry run, define in-process checks, decide edits versus escalation, and"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Prove-Out Basics",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-g54",
+                      "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/WorkOffsetHaas.jpg",
+                      "label": "Verify work offset G54 before cutting."
+                    },
+                    {
+                      "id": "opt-g92",
+                      "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/Word-G54-G55-G56.jpg",
+                      "label": "Use work offset G92 for prove-out."
+                    },
+                    {
+                      "id": "opt-quality-doc",
+                      "image": "https://www.intouch-quality.com/hs-fs/hubfs/img/post_body_images/Mass-production.jpg?width=400&name=Mass-production.jpg",
+                      "label": "Check the quality manual first."
+                    },
+                    {
+                      "id": "opt-tool4only",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg",
+                      "label": "Verify only Tool 4 length offset."
+                    },
+                    {
+                      "id": "opt-g55-fixture",
+                      "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/Machine-Position.png",
+                      "label": "Use G55 because fixtures change often."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-g54"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-10mm-500rpm",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                      "label": "Dry run 10 mm above, 500 RPM, coolant OFF."
+                    },
+                    {
+                      "id": "opt-1mm-2000rpm",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/UltimaxWide.jpg",
+                      "label": "Dry run 1 mm above at 2000 RPM."
+                    },
+                    {
+                      "id": "opt-cutting-now",
+                      "image": "https://d2n4wb9orp1vta.cloudfront.net/cms/AllWorld_MediumRectangle_MMS.png;maxWidth=300;quality=90",
+                      "label": "Skip dry run and start cutting."
+                    },
+                    {
+                      "id": "opt-coolant-on",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg",
+                      "label": "Dry run with coolant ON for safety."
+                    },
+                    {
+                      "id": "opt-probe-later",
+                      "image": "https://www.heidenhain.us/wp-content/uploads/2020/03/Heid-6398-04-SEO-Content_TouchProbes_InCopy_300x200-01.jpg",
+                      "label": "Probe only after full production starts."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-10mm-500rpm"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-150rapid",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                      "label": "Use 150% rapid override during dry run."
+                    },
+                    {
+                      "id": "opt-50rapid",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/UltimaxWide.jpg",
+                      "label": "Use 50% rapid override during dry run."
+                    },
+                    {
+                      "id": "opt-operator-rule",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg",
+                      "label": "Operator sets any override they like."
+                    },
+                    {
+                      "id": "opt-inspector",
+                      "image": "https://www.verisurf.com/wp-content/uploads/2023/09/first-article-inspection-FAI_hdr.jpg",
+                      "label": "Inspector controls rapid for first article."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-150rapid"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Look for exact words and numbers."
+            },
+            "description": "Quick check on dry run and first article steps. You can use the side panel."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort: Before Cutting vs After the Run",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-precut",
+                  "name": "Pre-Cut Safety Checks",
+                  "color": "#124E78",
+                  "bgColor": "#E6F2F8",
+                  "borderColor": "#0E3D5F",
+                  "description": "Steps you complete before any cutting starts to prevent crashes."
+                },
+                {
+                  "id": "bin-postrun",
+                  "name": "Post-Run Documentation",
+                  "color": "#2D6A4F",
+                  "bgColor": "#E9F7EF",
+                  "borderColor": "#1B4D38",
+                  "description": "Records you make after the first article run is complete."
+                },
+                {
+                  "id": "task-3-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-setup-sheet",
+                  "name": "Use the setup sheet as your source of truth.",
+                  "binId": "bin-precut",
+                  "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2025/02/Setup-Sheets-Traditions-vs-Digital.webp?fit=1024,817&ssl=1"
+                },
+                {
+                  "id": "item-verify-offsets",
+                  "name": "Confirm work offset G54 and tool length offsets.",
+                  "binId": "bin-precut",
+                  "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/WorkOffsetHaas.jpg"
+                },
+                {
+                  "id": "item-dry-run",
+                  "name": "Run a dry run 10 mm above stock with coolant OFF and spindle at 500 RPM.",
+                  "binId": "bin-precut",
+                  "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg"
+                },
+                {
+                  "id": "item-probe",
+                  "name": "Use the Probe to check hole locations before drilling.",
+                  "binId": "bin-precut",
+                  "image": "https://www.heidenhain.us/wp-content/uploads/2020/03/Heid-6398-04-SEO-Content_TouchProbes_InCopy_300x200-01.jpg"
+                },
+                {
+                  "id": "item-compare-dimensions",
+                  "name": "Compare 6 key dimensions on the first article to the print and notes.",
+                  "binId": "bin-postrun",
+                  "image": "https://www.verisurf.com/wp-content/uploads/2023/10/cmm-fai-haas_R1.jpg"
+                },
+                {
+                  "id": "item-log-changes",
+                  "name": "Log approved changes and update documents within 10 minutes of sign-off.",
+                  "binId": "bin-postrun",
+                  "image": "https://www.inpaspages.com/wp-content/uploads/2014/05/engineering_changeorder_log.png"
+                },
+                {
+                  "id": "item-handoff",
+                  "name": "Share a clear handoff message after acceptance.",
+                  "binId": "bin-postrun",
+                  "image": "https://images.template.net/417446/Change-Log-Template-edit-online.png"
+                },
+                {
+                  "id": "task-3-item-8",
+                  "name": "Follow the setup sheet as the source of truth.",
+                  "binId": "bin-postrun",
+                  "image": "Part probing with touch probe"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag items into the correct bin",
+                "emptyStateMessage": "No items left to sort."
+              },
+              "helpTip": "Why: This keeps people and machines safe. What: Sort each item. How: Drag each item into the right bin."
+            },
+            "description": "You sort steps from the prove-out. This builds safe habits and clear records."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "CNC Programming: Prove-Out Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner responds and uses the side panel if needed."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy1",
+                  "weight": 1,
+                  "description": "Says the setup must match the setup sheet before any motion."
+                },
+                {
+                  "id": "r3",
+                  "key": "accuracy2",
+                  "weight": 1,
+                  "description": "Says 10 mm above stock, coolant OFF, 500 RPM, and 150% rapid override."
+                },
+                {
+                  "id": "r4",
+                  "key": "accuracy3",
+                  "weight": 1,
+                  "description": "Says to use the probe to check hole locations for tight holes ±0.02 mm."
+                },
+                {
+                  "id": "r5",
+                  "key": "accuracy4",
+                  "weight": 1,
+                  "description": "Says to log approved changes and update documents within 10 minutes."
+                }
+              ],
+              "persona": {
+                "name": "Senior Machinist Carlos Rivera",
+                "role": "Senior Machinist at Machine 12, Bay 4",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Use support-first wording: purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey. We have the aluminum bracket first article here. Let’s review the safe steps.",
+                "setting": "BlueStar Precision Machining, Bay 4. Machine 12. You work with Senior Machinist Carlos Rivera and QC nearby.",
+                "summary": "You are the CNC programmer at Machine 12 in Bay 4. You guide a safe dry run and first article. You confirm setup and offsets, define in-process checks, and log approved changes."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the first step before motion.",
+                  "description": "Learner states: confirm the setup matches the setup sheet before any motion.",
+                  "completionSignal": "Learner says: confirm the setup matches the setup sheet before motion."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State the dry run action you require.",
+                  "description": "Learner states: run a dry run 10 mm above stock with coolant OFF and spindle at 500 RPM, at 150% rapid override.",
+                  "completionSignal": "Learner mentions 10 mm above stock, coolant OFF, 500 RPM, and 150% rapid override."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Name one in-process check for a critical feature.",
+                  "description": "Learner names using the probe to check the two tight hole locations with ±0.02 mm position tolerance, or another in-process check for those holes.",
+                  "completionSignal": "Learner says: use the probe to check hole locations for the tight holes."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State what you log after approval.",
+                  "description": "Learner states: log approved changes and update documents within 10 minutes of sign-off.",
+                  "completionSignal": "Learner says: log approved changes within 10 minutes and update documents."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short, friendly role-play to practice safe first article support steps at BlueStar Precision Machining."
+          }
+        ],
+        "description": "You support a safe dry run and first article. You set checks and respond to issues."
+      }
+    ],
+    "session": {
+      "goal": "Build confidence writing safe, clear CNC programs and supporting production.",
+      "name": "CNC Programming: From Print to Prove",
+      "role": "Computer Numerically Controlled Tool Programmers",
+      "cluster": "Production & Manufacturing",
+      "description": "You practice reading a print, planning tools and ops, posting code, and supporting a safe first-article run."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T18:20:28.608Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Release the correct NC code and documents with clear version control.",
+          "name": "Post and Release: Code and Control",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Post and Release: Code and Control — Day 1 Orientation",
+              "markdown": "## Post and Release: Code and Control — Day 1 Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Numerically Controlled Tool Programmers\" purpose=\"Create correct NC code and release it with clear revision control.\" %}\nYou work at BlueStar Logistics Warehouse Machine Shop. You program parts for production.\n\nYou report to Production Engineer Carla Nguyen. You partner with CNC Lead Marcus Patel.\n{% /role_snapshot %}\n\n{% spotlight title=\"Why this task matters\" eyebrow=\"Safety and quality first\" %}\nA safe release prevents scrap and crashes. Clear **revision** means the current approved version of a file.\n\nYour goal is to release the correct NC code and documents, the first time.\n{% /spotlight %}\n\n---\n\n## Tools and key terms\n\nYou use a **Post processor** which means software that formats code for a machine.\n\nYou send files with **DNC** which means a system that sends NC files to machines.\n\nYou set a **Work offset** which means a saved part zero location like G54.\n\nYou control files in **PDM** which means Product Data Management for file control.\n\nYou follow **priority** which means the agreed order of jobs.\n\nYou prepare a **handoff** which means a short, clear message to the next person.\n\n{% term_cards title=\"Key Programming Terms\" %}\n- **Post processor** — Software that formats code for a machine.\n- **DNC** — A system that sends NC files to machines.\n- **Work offset** — A saved part zero location like G54.\n- **PDM** — Product Data Management for file control.\n- **Revision** — The current approved version of a file.\n- **Priority** — The agreed order of jobs.\n- **Handoff** — A short, clear message to the next person.\n{% /term_cards %}\n\n{% stat label=\"Target machines today\" value=\"1 Haas VF-2\" /%}\n\n{% stat label=\"Header must include\" value=\"2 items\" /%}\n\n{% stat label=\"Setup docs to release\" value=\"2 files\" /%}\n\n{% stat label=\"Typical DNC send time\" value=\"3 minutes\" /%}\n\n---\n\n## A typical shift moment\n\nYou start at 8:00 AM. You confirm the target machine.\n\nYou check that the post matches the control model.\n\nYou spend 10 minutes preparing files. You spend 5 minutes checking details.\n\n{% day_flow title=\"From print to release\" %}\n1. 08:00 — Read the goal and current context.\n2. 08:05 — Confirm target machine and control model.\n3. 08:10 — Select the matching post processor.\n4. 08:15 — Post code and review header and units.\n5. 08:18 — Verify work offset and tool offset calls.\n6. 08:21 — Send file using DNC to the correct machine folder.\n7. 08:24 — Attach setup sheet and tool list.\n8. 08:27 — Stamp the revision and lock files in PDM.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Header rule\" %}\nInclude part number and revision in the program header.\n\nExample: O1234; PART 556-002; REV B; UNITS INCH.\n{% /callout %}\n\n## Example: Haas VF-2, Rev B\n\nYou need the Haas VF-2 today. You select the Haas post.\n\nYou post code with header lines for part and revision.\n\n{% scenario_walkthrough title=\"Post and Release procedure\" scenario=\"You post for a Haas VF-2 using the Haas post and release Rev B.\" %}\n1. Confirm the target machine and control model. Say \"Haas VF-2, Haas control.\"\n2. Select the matching post processor in CAM. Choose the Haas post.\n3. Post the NC code. Review header and units, such as INCH or MM.\n4. Verify work offset like G54 and tool length and diameter offset calls.\n5. Send the file using DNC to the Haas VF-2 machine folder.\n6. Attach the setup sheet and tool list to the release in PDM.\n7. Stamp the revision as Rev B and lock the files in PDM.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Editing and release discipline\" %}\n**Do:**\n- Match the post to the machine control every time.\n- Check units, work offset, and tool offsets before release.\n- Send code with DNC to the correct machine folder.\n- Lock files in PDM with the correct revision.\n\n**Don't:**\n- Edit code on the machine without logged change control.\n- Skip the header or leave out part number.\n- Send files to a generic folder.\n- Leave files unlocked in PDM.\n{% /do_dont %}\n\n## Decisions you make\n\nYou choose the correct post. This prevents control errors.\n\nYou include a clear header. This supports setup speed and traceability.\n\nYou send files with DNC to the right place. This prevents mix-ups.\n\n---\n\n## Quick check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What must be included in the program header before release?\" %}\nThink about the exact items you learned.\n{% /checkpoint %}\n\n{% callout type=\"warning\" title=\"Stay precise\" %}\nYou never edit code on the machine without logged change control.\n\nA short confirmation at the end keeps the task complete and on track.\n{% /callout %}\n\n{% cta href=\"#next\" label=\"You are ready to try the task.\" /%}",
+              "description": "Day 1 handbook page for Computer Numerically Controlled Tool Programmers at BlueStar Logistics Warehouse Machine Shop. Learn to post NC code to the right machine, include a clear header, send with DNC, and release setup"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Post and Release — Code and Control",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                        "label": "Haas VF-2 uses the Haas post."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                        "label": "Haas VF-2 uses a Fanuc post."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://www.plmnordic.com/wp-content/uploads/2023/05/PDM-Key-Features-1.jpg",
+                        "label": "You program for BlueStar Logistics Warehouse Machine Shop."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "http://www.manufacturinget.org/wp-content/uploads/2011/12/example1-232x300.png",
+                        "label": "Header must include part and revision."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://cpoclub.com/wp-content/cache/cpoclub.com/static/static.crozdesk.com/release-notes-239-5873-1a45e839-773d-4af0-85b2-9d866ffd72ea-wrike-medium.png",
+                        "label": "Send code by email to the operator."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://cpoclub.com/wp-content/cache/cpoclub.com/static/static.crozdesk.com/release-notes-239-5873-1a45e839-773d-4af0-85b2-9d866ffd72ea-wrike-medium.png",
+                        "label": "You report to Carla Nguyen."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/UltimaxWide.jpg",
+                        "label": "You report to the shop janitor."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                        "label": "You report to a sales manager."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg",
+                        "label": "You report to Marcus Patel."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "http://www.manufacturinget.org/wp-content/uploads/2011/12/example1-232x300.png",
+                        "label": "Header includes part number and revision."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2024/12/custom-setup-sheet-app.jpg?resize=577,350&ssl=1",
+                        "label": "Header includes operator phone number."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                        "label": "Header includes machine serial number."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://s3.amazonaws.com/ppt-ct2.crystalgraphics.com/cutting-tools-set-for-metal_bbccydcybx_6.5_ws.jpg",
+                        "label": "Header includes coolant type."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Read each line. Pick the exact match."
+              },
+              "description": "You check key facts. You use simple recall. You build confidence."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Pre-Post Checks vs Release Package Items",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-prepost",
+                    "name": "Pre-Post Checks",
+                    "color": "#0B7285",
+                    "bgColor": "#E6F4F7",
+                    "borderColor": "#0B7285",
+                    "description": "You confirm settings in code before you post or release."
+                  },
+                  {
+                    "id": "bin-release",
+                    "name": "Release Package Items",
+                    "color": "#2B8A3E",
+                    "bgColor": "#E8F5E9",
+                    "borderColor": "#2B8A3E",
+                    "description": "You send and lock items together when you release."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#6C757D",
+                    "bgColor": "#F1F3F5",
+                    "borderColor": "#6C757D",
+                    "description": "Use this only if an item does not match other bins."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-match-post",
+                    "name": "Match the post to the machine control.",
+                    "binId": "bin-prepost",
+                    "image": "https://hexagon.com/-/media/project/one-web/master-site/mi/visi/machining-3d/visi_machining_3d_horizontal_card.jpg?h=900&iar=0&w=1040&hash=8AA09C17526F2E8B2130D795CE943274"
+                  },
+                  {
+                    "id": "item-verify-units-offset",
+                    "name": "Verify units and the work offset.",
+                    "binId": "bin-prepost",
+                    "image": "http://www.manufacturinget.org/wp-content/uploads/2011/12/example1-232x300.png"
+                  },
+                  {
+                    "id": "item-check-tool-offsets",
+                    "name": "Check tool length and diameter offset calls.",
+                    "binId": "bin-prepost",
+                    "image": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/5if1cT2luope2ryJJ2odeq/en-US/nx-cad-cam-3-axis-milling-b-tc-1200x600.jpg?auto=format,compress&w=843&q=60"
+                  },
+                  {
+                    "id": "item-include-header",
+                    "name": "Include part number and revision in the program header.",
+                    "binId": "bin-prepost",
+                    "image": "http://www.manufacturinget.org/wp-content/uploads/2011/12/example1-232x300.png"
+                  },
+                  {
+                    "id": "item-send-dnc",
+                    "name": "Send the file using DNC to the correct machine folder.",
+                    "binId": "bin-release",
+                    "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg"
+                  },
+                  {
+                    "id": "item-attach-setup-sheet",
+                    "name": "Attach the setup sheet and tool list.",
+                    "binId": "bin-release",
+                    "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2025/02/Setup-Sheets-Traditions-vs-Digital.webp?fit=1024,817&ssl=1"
+                  },
+                  {
+                    "id": "item-lock-pdm-revb",
+                    "name": "Lock files in PDM at Rev B.",
+                    "binId": "bin-release",
+                    "image": "https://www.plmnordic.com/wp-content/uploads/2023/05/PDM-Key-Features-1.jpg"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Include a header with part number and revision.",
+                    "binId": "bin-release",
+                    "image": "G-code snippet with header"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "Why: This prevents scrap. What: Sort each item. How: Drag to the correct bin."
+              },
+              "description": "You build safe releases. You sort checks and release items. This helps you post right and release clean."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice Conversation: Post and Release — Code and Control",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner makes a clear attempt on each item."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_core",
+                    "weight": 1,
+                    "description": "Learner states the correct machine and post, work offset, documents, and revision."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "help_accept",
+                    "weight": 1,
+                    "description": "Learner follows simple prompts to reach the right answer."
+                  }
+                ],
+                "persona": {
+                  "name": "CNC Lead Marcus Patel",
+                  "role": "CNC Lead",
+                  "style": "Friendly and calm. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line. Support-first wording: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "warm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, I am ready for your handoff. I will ask about machine, post, work offset, files, and **Revision**. You can check the side panel.",
+                  "setting": "You are the CNC programmer. You hand off to CNC Lead Marcus Patel and Production Engineer Carla Nguyen before first-article.",
+                  "summary": "You work at BlueStar Logistics Warehouse Machine Shop. You post for a Haas VF-2 using the Haas post. You include header items. You verify units and **Work offset**. You send with **DNC**. You attach setup sheet and tool list. You lock files in **PDM** at Rev B."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State machine and post",
+                    "description": "State the exact machine and matching post you used.",
+                    "completionSignal": "Learner says: Haas VF-2 and Haas post."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State work offset",
+                    "description": "State the **Work offset** set in the code.",
+                    "completionSignal": "Learner says: G54."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Name attached documents",
+                    "description": "Name the released documents sent with the code.",
+                    "completionSignal": "Learner says: setup sheet and tool list."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State stamped revision",
+                    "description": "State the **Revision** stamped in **PDM**.",
+                    "completionSignal": "Learner says: Rev B."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 3
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Friendly coaching chat to recall key facts for posting and releasing CNC code."
+            }
+          ],
+          "description": "You post code to the right machine and release documents with the correct revision."
+        },
+        {
+          "goal": "Release the correct NC code and documents with clear version control.",
+          "name": "Post and Release: Code and Control",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Post and Release: Code and Control — Day 1 Orientation",
+              "markdown": "## Post and Release: Code and Control — Day 1 Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Numerically Controlled Tool Programmers\" purpose=\"Create correct NC code and release it with clear revision control.\" %}\nYou work at BlueStar Logistics Warehouse Machine Shop. You program parts for production.\n\nYou report to Production Engineer Carla Nguyen. You partner with CNC Lead Marcus Patel.\n{% /role_snapshot %}\n\n{% spotlight title=\"Why this task matters\" eyebrow=\"Safety and quality first\" %}\nA safe release prevents scrap and crashes. Clear **revision** means the current approved version of a file.\n\nYour goal is to release the correct NC code and documents, the first time.\n{% /spotlight %}\n\n---\n\n## Tools and key terms\n\nYou use a **Post processor** which means software that formats code for a machine.\n\nYou send files with **DNC** which means a system that sends NC files to machines.\n\nYou set a **Work offset** which means a saved part zero location like G54.\n\nYou control files in **PDM** which means Product Data Management for file control.\n\nYou follow **priority** which means the agreed order of jobs.\n\nYou prepare a **handoff** which means a short, clear message to the next person.\n\n{% term_cards title=\"Key Programming Terms\" %}\n- **Post processor** — Software that formats code for a machine.\n- **DNC** — A system that sends NC files to machines.\n- **Work offset** — A saved part zero location like G54.\n- **PDM** — Product Data Management for file control.\n- **Revision** — The current approved version of a file.\n- **Priority** — The agreed order of jobs.\n- **Handoff** — A short, clear message to the next person.\n{% /term_cards %}\n\n{% stat label=\"Target machines today\" value=\"1 Haas VF-2\" /%}\n\n{% stat label=\"Header must include\" value=\"2 items\" /%}\n\n{% stat label=\"Setup docs to release\" value=\"2 files\" /%}\n\n{% stat label=\"Typical DNC send time\" value=\"3 minutes\" /%}\n\n---\n\n## A typical shift moment\n\nYou start at 8:00 AM. You confirm the target machine.\n\nYou check that the post matches the control model.\n\nYou spend 10 minutes preparing files. You spend 5 minutes checking details.\n\n{% day_flow title=\"From print to release\" %}\n1. 08:00 — Read the goal and current context.\n2. 08:05 — Confirm target machine and control model.\n3. 08:10 — Select the matching post processor.\n4. 08:15 — Post code and review header and units.\n5. 08:18 — Verify work offset and tool offset calls.\n6. 08:21 — Send file using DNC to the correct machine folder.\n7. 08:24 — Attach setup sheet and tool list.\n8. 08:27 — Stamp the revision and lock files in PDM.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Header rule\" %}\nInclude part number and revision in the program header.\n\nExample: O1234; PART 556-002; REV B; UNITS INCH.\n{% /callout %}\n\n## Example: Haas VF-2, Rev B\n\nYou need the Haas VF-2 today. You select the Haas post.\n\nYou post code with header lines for part and revision.\n\n{% scenario_walkthrough title=\"Post and Release procedure\" scenario=\"You post for a Haas VF-2 using the Haas post and release Rev B.\" %}\n1. Confirm the target machine and control model. Say \"Haas VF-2, Haas control.\"\n2. Select the matching post processor in CAM. Choose the Haas post.\n3. Post the NC code. Review header and units, such as INCH or MM.\n4. Verify work offset like G54 and tool length and diameter offset calls.\n5. Send the file using DNC to the Haas VF-2 machine folder.\n6. Attach the setup sheet and tool list to the release in PDM.\n7. Stamp the revision as Rev B and lock the files in PDM.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Editing and release discipline\" %}\n**Do:**\n- Match the post to the machine control every time.\n- Check units, work offset, and tool offsets before release.\n- Send code with DNC to the correct machine folder.\n- Lock files in PDM with the correct revision.\n\n**Don't:**\n- Edit code on the machine without logged change control.\n- Skip the header or leave out part number.\n- Send files to a generic folder.\n- Leave files unlocked in PDM.\n{% /do_dont %}\n\n## Decisions you make\n\nYou choose the correct post. This prevents control errors.\n\nYou include a clear header. This supports setup speed and traceability.\n\nYou send files with DNC to the right place. This prevents mix-ups.\n\n---\n\n## Quick check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What must be included in the program header before release?\" %}\nThink about the exact items you learned.\n{% /checkpoint %}\n\n{% callout type=\"warning\" title=\"Stay precise\" %}\nYou never edit code on the machine without logged change control.\n\nA short confirmation at the end keeps the task complete and on track.\n{% /callout %}\n\n{% cta href=\"#next\" label=\"You are ready to try the task.\" /%}",
+              "description": "Day 1 handbook page for Computer Numerically Controlled Tool Programmers at BlueStar Logistics Warehouse Machine Shop. Learn to post NC code to the right machine, include a clear header, send with DNC, and release setup"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Post and Release — Code and Control",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                        "label": "Haas VF-2 uses the Haas post."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                        "label": "Haas VF-2 uses a Fanuc post."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://www.plmnordic.com/wp-content/uploads/2023/05/PDM-Key-Features-1.jpg",
+                        "label": "You program for BlueStar Logistics Warehouse Machine Shop."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "http://www.manufacturinget.org/wp-content/uploads/2011/12/example1-232x300.png",
+                        "label": "Header must include part and revision."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://cpoclub.com/wp-content/cache/cpoclub.com/static/static.crozdesk.com/release-notes-239-5873-1a45e839-773d-4af0-85b2-9d866ffd72ea-wrike-medium.png",
+                        "label": "Send code by email to the operator."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://cpoclub.com/wp-content/cache/cpoclub.com/static/static.crozdesk.com/release-notes-239-5873-1a45e839-773d-4af0-85b2-9d866ffd72ea-wrike-medium.png",
+                        "label": "You report to Carla Nguyen."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/UltimaxWide.jpg",
+                        "label": "You report to the shop janitor."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                        "label": "You report to a sales manager."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg",
+                        "label": "You report to Marcus Patel."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "http://www.manufacturinget.org/wp-content/uploads/2011/12/example1-232x300.png",
+                        "label": "Header includes part number and revision."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2024/12/custom-setup-sheet-app.jpg?resize=577,350&ssl=1",
+                        "label": "Header includes operator phone number."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                        "label": "Header includes machine serial number."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://s3.amazonaws.com/ppt-ct2.crystalgraphics.com/cutting-tools-set-for-metal_bbccydcybx_6.5_ws.jpg",
+                        "label": "Header includes coolant type."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Read each line. Pick the exact match."
+              },
+              "description": "You check key facts. You use simple recall. You build confidence."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Pre-Post Checks vs Release Package Items",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-prepost",
+                    "name": "Pre-Post Checks",
+                    "color": "#0B7285",
+                    "bgColor": "#E6F4F7",
+                    "borderColor": "#0B7285",
+                    "description": "You confirm settings in code before you post or release."
+                  },
+                  {
+                    "id": "bin-release",
+                    "name": "Release Package Items",
+                    "color": "#2B8A3E",
+                    "bgColor": "#E8F5E9",
+                    "borderColor": "#2B8A3E",
+                    "description": "You send and lock items together when you release."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#6C757D",
+                    "bgColor": "#F1F3F5",
+                    "borderColor": "#6C757D",
+                    "description": "Use this only if an item does not match other bins."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-match-post",
+                    "name": "Match the post to the machine control.",
+                    "binId": "bin-prepost",
+                    "image": "https://hexagon.com/-/media/project/one-web/master-site/mi/visi/machining-3d/visi_machining_3d_horizontal_card.jpg?h=900&iar=0&w=1040&hash=8AA09C17526F2E8B2130D795CE943274"
+                  },
+                  {
+                    "id": "item-verify-units-offset",
+                    "name": "Verify units and the work offset.",
+                    "binId": "bin-prepost",
+                    "image": "http://www.manufacturinget.org/wp-content/uploads/2011/12/example1-232x300.png"
+                  },
+                  {
+                    "id": "item-check-tool-offsets",
+                    "name": "Check tool length and diameter offset calls.",
+                    "binId": "bin-prepost",
+                    "image": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/5if1cT2luope2ryJJ2odeq/en-US/nx-cad-cam-3-axis-milling-b-tc-1200x600.jpg?auto=format,compress&w=843&q=60"
+                  },
+                  {
+                    "id": "item-include-header",
+                    "name": "Include part number and revision in the program header.",
+                    "binId": "bin-prepost",
+                    "image": "http://www.manufacturinget.org/wp-content/uploads/2011/12/example1-232x300.png"
+                  },
+                  {
+                    "id": "item-send-dnc",
+                    "name": "Send the file using DNC to the correct machine folder.",
+                    "binId": "bin-release",
+                    "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg"
+                  },
+                  {
+                    "id": "item-attach-setup-sheet",
+                    "name": "Attach the setup sheet and tool list.",
+                    "binId": "bin-release",
+                    "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2025/02/Setup-Sheets-Traditions-vs-Digital.webp?fit=1024,817&ssl=1"
+                  },
+                  {
+                    "id": "item-lock-pdm-revb",
+                    "name": "Lock files in PDM at Rev B.",
+                    "binId": "bin-release",
+                    "image": "https://www.plmnordic.com/wp-content/uploads/2023/05/PDM-Key-Features-1.jpg"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Include a header with part number and revision.",
+                    "binId": "bin-release",
+                    "image": "G-code snippet with header"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "Why: This prevents scrap. What: Sort each item. How: Drag to the correct bin."
+              },
+              "description": "You build safe releases. You sort checks and release items. This helps you post right and release clean."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice Conversation: Post and Release — Code and Control",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner makes a clear attempt on each item."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_core",
+                    "weight": 1,
+                    "description": "Learner states the correct machine and post, work offset, documents, and revision."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "help_accept",
+                    "weight": 1,
+                    "description": "Learner follows simple prompts to reach the right answer."
+                  }
+                ],
+                "persona": {
+                  "name": "CNC Lead Marcus Patel",
+                  "role": "CNC Lead",
+                  "style": "Friendly and calm. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line. Support-first wording: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "warm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, I am ready for your handoff. I will ask about machine, post, work offset, files, and **Revision**. You can check the side panel.",
+                  "setting": "You are the CNC programmer. You hand off to CNC Lead Marcus Patel and Production Engineer Carla Nguyen before first-article.",
+                  "summary": "You work at BlueStar Logistics Warehouse Machine Shop. You post for a Haas VF-2 using the Haas post. You include header items. You verify units and **Work offset**. You send with **DNC**. You attach setup sheet and tool list. You lock files in **PDM** at Rev B."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State machine and post",
+                    "description": "State the exact machine and matching post you used.",
+                    "completionSignal": "Learner says: Haas VF-2 and Haas post."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State work offset",
+                    "description": "State the **Work offset** set in the code.",
+                    "completionSignal": "Learner says: G54."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Name attached documents",
+                    "description": "Name the released documents sent with the code.",
+                    "completionSignal": "Learner says: setup sheet and tool list."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State stamped revision",
+                    "description": "State the **Revision** stamped in **PDM**.",
+                    "completionSignal": "Learner says: Rev B."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 3
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Friendly coaching chat to recall key facts for posting and releasing CNC code."
+            }
+          ],
+          "description": "You post code to the right machine and release documents with the correct revision."
+        },
+        {
+          "goal": "Guide a safe prove-out that confirms features and prevents crashes.",
+          "name": "Prove-Out: First Article Support",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Prove-Out: First Article Support — Day 1 Orientation",
+              "markdown": "## Prove-Out: First Article Support at BlueStar Precision Machining\n\n{% stat label=\"Session\" value=\"CNC Programming: From Print to Prove\" /%}\n\nYou work as a **Computer Numerically Controlled Tool Programmers** means you write and support CNC programs at BlueStar Precision Machining.\nYour focus today is the **First article** means the first verified part from a new program.\nYou support a safe run and help the team accept the part.\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Numerically Controlled Tool Programmer\" purpose=\"Support a safe first article that matches the print\" %}\nYou meet the machinist at the machine and guide the prove-out.\nYou use the setup sheet as your source of truth.\nYou confirm checks, watch motion, and decide on edits or escalation.\n{% /role_snapshot %}\n\n---\n\n## Why this task matters\n\nA safe prove-out prevents crashes and scrap.\nIt confirms the part meets the print before full production.\nIt protects people, machines, time, and cost.\n\n{% spotlight title=\"Key Insight\" eyebrow=\"Start Safe\" %}\nYou confirm the setup matches the setup sheet before any motion.\nYou verify work and tool **Offset** means a value that shifts position or tool length.\nYou run a **Dry run** means running code without cutting the part.\n{% /spotlight %}\n\n## Key terms you use today\n\n{% term_cards title=\"Prove-Out Vocabulary\" %}\n- **First article** — The first verified part from a new program.\n- **Dry run** — Running code without cutting the part.\n- **In-process check** — A quick check during machining.\n- **Offset** — A value that shifts position or tool length.\n- **Probe** — A tool that measures features in the machine.\n- **Priority** — The order of work based on risk, time, or due date.\n- **Handoff** — The clear message you give when passing work to the next person.\n{% /term_cards %}\n\n---\n\n## Who you work with and where\n\nYou support Senior Machinist Carlos Rivera at Machine 12.\nYou report issues to Manufacturing Engineer Priya Shah.\nYou both work at BlueStar Precision Machining in Bay 4.\n\n{% day_flow title=\"A Typical Prove-Out Flow (60–90 minutes)\" %}\n1. 07:30 — Meet at the machine and review the setup sheet.\n2. 07:40 — Verify work offset G54 and 12 tool length offsets.\n3. 07:50 — Run a dry run at 150% rapid override above the part by 10 mm.\n4. 08:05 — Add probing for two tight holes and set in-process checks.\n5. 08:30 — Cut the first article and compare 6 key dimensions.\n{% /day_flow %}\n\n## Explain → Example → Ask: Aluminum bracket scenario\n\nYou support a first article for an aluminum bracket.\nTwo holes have a ±0.02 mm position tolerance.\nYou add a quick **In-process check** to confirm hole position.\n\n{% scenario_walkthrough title=\"Step-by-Step: Safe First Article Support\" scenario=\"Aluminum bracket with two tight holes\" %}\n1. Verify setup matches the setup sheet and tool list. Read revision A at the top.\n2. Confirm work offset G54 and tool length offsets on the control screen.\n3. Run a dry run 10 mm above stock with coolant OFF and spindle at 500 RPM.\n4. Use the **Probe** to check hole locations before drilling. Save results.\n5. Cut the first article and compare to the print and notes.\n6. Decide on minor edits, like feed or peck, or escalate bigger issues to engineering.\n7. Log approved changes and update documents within 10 minutes of sign-off.\n{% /scenario_walkthrough %}\n\n{% callout type=\"info\" title=\"Numbers to remember\" %}\n- Keep air cuts at least 10 mm above stock during prove-out.\n- Use 150% rapid override for dry run, then return to 100% for cutting.\n- Check 6 key dimensions on the first article.\n- Tight holes need ±0.02 mm position and 6.00 mm diameter.\n{% /callout %}\n\n## Decisions: Edit or escalate\n\nMake small, safe edits at the machine.\nExample: lower feed by 10% or add a 1.0 mm retract.\nEscalate to Priya Shah if a feature is out of tolerance or unsafe.\n\n{% do_dont title=\"During Prove-Out\" %}\n**Do:**\n- Follow the setup sheet before any motion.\n- Confirm every offset before cutting.\n- Use probing to speed checks when available.\n\n**Don't:**\n- Skip the dry run.\n- Change code without logging and approval.\n- Guess a dimension without measuring.\n{% /do_dont %}\n\n## Clear handoff after the run\n\nYou share a short message with facts.\nExample: “First article accepted. Rev A. Two holes verified at 6.00 mm, position within ±0.02 mm.”\nLog the message on the job traveler and update the setup sheet.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What do you verify on the control before cutting?\" %}\nThink of the exact words.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"Practice the sequence\" /%}",
+              "description": "A 60–90 minute, step-by-step guide to support a safe dry run and first article at BlueStar Precision Machining. You confirm setup and offsets, run a dry run, define in-process checks, decide edits versus escalation, and"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Prove-Out Basics",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-g54",
+                        "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/WorkOffsetHaas.jpg",
+                        "label": "Verify work offset G54 before cutting."
+                      },
+                      {
+                        "id": "opt-g92",
+                        "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/Word-G54-G55-G56.jpg",
+                        "label": "Use work offset G92 for prove-out."
+                      },
+                      {
+                        "id": "opt-quality-doc",
+                        "image": "https://www.intouch-quality.com/hs-fs/hubfs/img/post_body_images/Mass-production.jpg?width=400&name=Mass-production.jpg",
+                        "label": "Check the quality manual first."
+                      },
+                      {
+                        "id": "opt-tool4only",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg",
+                        "label": "Verify only Tool 4 length offset."
+                      },
+                      {
+                        "id": "opt-g55-fixture",
+                        "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/Machine-Position.png",
+                        "label": "Use G55 because fixtures change often."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-g54"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-10mm-500rpm",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                        "label": "Dry run 10 mm above, 500 RPM, coolant OFF."
+                      },
+                      {
+                        "id": "opt-1mm-2000rpm",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/UltimaxWide.jpg",
+                        "label": "Dry run 1 mm above at 2000 RPM."
+                      },
+                      {
+                        "id": "opt-cutting-now",
+                        "image": "https://d2n4wb9orp1vta.cloudfront.net/cms/AllWorld_MediumRectangle_MMS.png;maxWidth=300;quality=90",
+                        "label": "Skip dry run and start cutting."
+                      },
+                      {
+                        "id": "opt-coolant-on",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg",
+                        "label": "Dry run with coolant ON for safety."
+                      },
+                      {
+                        "id": "opt-probe-later",
+                        "image": "https://www.heidenhain.us/wp-content/uploads/2020/03/Heid-6398-04-SEO-Content_TouchProbes_InCopy_300x200-01.jpg",
+                        "label": "Probe only after full production starts."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-10mm-500rpm"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-150rapid",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                        "label": "Use 150% rapid override during dry run."
+                      },
+                      {
+                        "id": "opt-50rapid",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/UltimaxWide.jpg",
+                        "label": "Use 50% rapid override during dry run."
+                      },
+                      {
+                        "id": "opt-operator-rule",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg",
+                        "label": "Operator sets any override they like."
+                      },
+                      {
+                        "id": "opt-inspector",
+                        "image": "https://www.verisurf.com/wp-content/uploads/2023/09/first-article-inspection-FAI_hdr.jpg",
+                        "label": "Inspector controls rapid for first article."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-150rapid"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Look for exact words and numbers."
+              },
+              "description": "Quick check on dry run and first article steps. You can use the side panel."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort: Before Cutting vs After the Run",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-precut",
+                    "name": "Pre-Cut Safety Checks",
+                    "color": "#124E78",
+                    "bgColor": "#E6F2F8",
+                    "borderColor": "#0E3D5F",
+                    "description": "Steps you complete before any cutting starts to prevent crashes."
+                  },
+                  {
+                    "id": "bin-postrun",
+                    "name": "Post-Run Documentation",
+                    "color": "#2D6A4F",
+                    "bgColor": "#E9F7EF",
+                    "borderColor": "#1B4D38",
+                    "description": "Records you make after the first article run is complete."
+                  },
+                  {
+                    "id": "task-3-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-setup-sheet",
+                    "name": "Use the setup sheet as your source of truth.",
+                    "binId": "bin-precut",
+                    "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2025/02/Setup-Sheets-Traditions-vs-Digital.webp?fit=1024,817&ssl=1"
+                  },
+                  {
+                    "id": "item-verify-offsets",
+                    "name": "Confirm work offset G54 and tool length offsets.",
+                    "binId": "bin-precut",
+                    "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/WorkOffsetHaas.jpg"
+                  },
+                  {
+                    "id": "item-dry-run",
+                    "name": "Run a dry run 10 mm above stock with coolant OFF and spindle at 500 RPM.",
+                    "binId": "bin-precut",
+                    "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg"
+                  },
+                  {
+                    "id": "item-probe",
+                    "name": "Use the Probe to check hole locations before drilling.",
+                    "binId": "bin-precut",
+                    "image": "https://www.heidenhain.us/wp-content/uploads/2020/03/Heid-6398-04-SEO-Content_TouchProbes_InCopy_300x200-01.jpg"
+                  },
+                  {
+                    "id": "item-compare-dimensions",
+                    "name": "Compare 6 key dimensions on the first article to the print and notes.",
+                    "binId": "bin-postrun",
+                    "image": "https://www.verisurf.com/wp-content/uploads/2023/10/cmm-fai-haas_R1.jpg"
+                  },
+                  {
+                    "id": "item-log-changes",
+                    "name": "Log approved changes and update documents within 10 minutes of sign-off.",
+                    "binId": "bin-postrun",
+                    "image": "https://www.inpaspages.com/wp-content/uploads/2014/05/engineering_changeorder_log.png"
+                  },
+                  {
+                    "id": "item-handoff",
+                    "name": "Share a clear handoff message after acceptance.",
+                    "binId": "bin-postrun",
+                    "image": "https://images.template.net/417446/Change-Log-Template-edit-online.png"
+                  },
+                  {
+                    "id": "task-3-item-8",
+                    "name": "Follow the setup sheet as the source of truth.",
+                    "binId": "bin-postrun",
+                    "image": "Part probing with touch probe"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag items into the correct bin",
+                  "emptyStateMessage": "No items left to sort."
+                },
+                "helpTip": "Why: This keeps people and machines safe. What: Sort each item. How: Drag each item into the right bin."
+              },
+              "description": "You sort steps from the prove-out. This builds safe habits and clear records."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "CNC Programming: Prove-Out Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner responds and uses the side panel if needed."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy1",
+                    "weight": 1,
+                    "description": "Says the setup must match the setup sheet before any motion."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "accuracy2",
+                    "weight": 1,
+                    "description": "Says 10 mm above stock, coolant OFF, 500 RPM, and 150% rapid override."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "accuracy3",
+                    "weight": 1,
+                    "description": "Says to use the probe to check hole locations for tight holes ±0.02 mm."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "accuracy4",
+                    "weight": 1,
+                    "description": "Says to log approved changes and update documents within 10 minutes."
+                  }
+                ],
+                "persona": {
+                  "name": "Senior Machinist Carlos Rivera",
+                  "role": "Senior Machinist at Machine 12, Bay 4",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Use support-first wording: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey. We have the aluminum bracket first article here. Let’s review the safe steps.",
+                  "setting": "BlueStar Precision Machining, Bay 4. Machine 12. You work with Senior Machinist Carlos Rivera and QC nearby.",
+                  "summary": "You are the CNC programmer at Machine 12 in Bay 4. You guide a safe dry run and first article. You confirm setup and offsets, define in-process checks, and log approved changes."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the first step before motion.",
+                    "description": "Learner states: confirm the setup matches the setup sheet before any motion.",
+                    "completionSignal": "Learner says: confirm the setup matches the setup sheet before motion."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State the dry run action you require.",
+                    "description": "Learner states: run a dry run 10 mm above stock with coolant OFF and spindle at 500 RPM, at 150% rapid override.",
+                    "completionSignal": "Learner mentions 10 mm above stock, coolant OFF, 500 RPM, and 150% rapid override."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Name one in-process check for a critical feature.",
+                    "description": "Learner names using the probe to check the two tight hole locations with ±0.02 mm position tolerance, or another in-process check for those holes.",
+                    "completionSignal": "Learner says: use the probe to check hole locations for the tight holes."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State what you log after approval.",
+                    "description": "Learner states: log approved changes and update documents within 10 minutes of sign-off.",
+                    "completionSignal": "Learner says: log approved changes within 10 minutes and update documents."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short, friendly role-play to practice safe first article support steps at BlueStar Precision Machining."
+            }
+          ],
+          "description": "You support a safe dry run and first article. You set checks and respond to issues."
+        }
+      ],
+      "session": {
+        "goal": "Build confidence writing safe, clear CNC programs and supporting production.",
+        "name": "CNC Programming: From Print to Prove",
+        "role": "Computer Numerically Controlled Tool Programmers",
+        "cluster": "Production & Manufacturing",
+        "description": "You practice reading a print, planning tools and ops, posting code, and supporting a safe first-article run."
+      }
+    }
+  }
+}

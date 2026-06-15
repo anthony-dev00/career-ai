@@ -1,0 +1,1832 @@
+{
+  "cluster": "Information Technology",
+  "role": "Data Scientist",
+  "variantIndex": 1,
+  "name": "Data Scientist: From Question to Insight",
+  "description": "Practice a full data science flow: define a question, clean and explore data, build a simple model, and share clear findings.",
+  "goal": "Guide learners through framing a data question, preparing data, modeling, and communicating results in clear steps.",
+  "hasImage": false,
+  "imageUrl": null,
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-07T01:11:29.969Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Help learners shape business needs into testable questions and a simple plan to get and check data.",
+        "name": "Define the Question and Plan the Data",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Data Scientist: From Question to Insight — First-Day Orientation",
+            "markdown": "![Team planning around a data question on a whiteboard](https://images.unsplash.com/photo-1551836022-d5d88e9218df)\n\n![Sticky notes with data questions next to a laptop](https://images.unsplash.com/photo-1517245386807-bb43f82c33c4)\n\n# Data Scientist: From Question to Insight\n\nWelcome to your first day at GreenLeaf Garden Supply. You will work with Data Scientists Maria Santos and Team Lead Jordan Wu.\n\nYour purpose: turn real problems into clear data questions and plans that lead to useful answers.\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Junior Data Scientist\" purpose=\"Define clear questions and simple data plans\" %}\nYou support the team by shaping messy requests into one clear, testable **business question** (a question that helps the business make a decision). You list **data sources** (places where data lives), plan **data quality** checks (simple tests to spot problems), and choose one main **metric** (a number that shows success).\n\nYou report to Jordan Wu, Team Lead, and partner with store managers like Carlos Rivera. You will use tools like CSV files, shared folders, and the Clover POS export.\n{% /role_snapshot %}\n\n## Explain: What this job does\n\nYou listen first. Then you rewrite the goal as one sentence. You name inputs, outputs, and one metric. You keep the **scope** small (what is in and out for now). You note **assumptions** (what you think is true) and **constraints** (limits like time or access). You write a short plan and timing.\n\n> “Start simple. Answer one clear question well.” — Jordan Wu, 9:00 AM standup\n\n{% callout type=\"info\" title=\"Tip: Start with the decision\" %}\nAsk, “What decision will this answer support this week?” This keeps the question specific, measurable, and time-bound.\n{% /callout %}\n\n---\n\n## Day-in-the-life: Your morning flow\n\n{% day_flow title=\"A Typical Morning at GreenLeaf (7:30 AM – 11:00 AM)\" %}\n1. 7:30 AM — Clock in, open the request queue, skim today’s asks.\n2. 7:45 AM — Meet with Maria Santos to clarify one top request.\n3. 8:15 AM — Write the clear question, list data sources, pick a metric.\n4. 9:00 AM — Plan data checks: missing values, duplicates, ranges.\n5. 10:00 AM — Share a one-page plan with Jordan Wu for feedback.\n6. 10:30 AM — Adjust scope and timing. Confirm next step with the requester.\n{% /day_flow %}\n\n## Example: Turn a messy request into a plan\n\nCarlos Rivera, Store Manager at GreenLeaf Garden Supply, asks: “Which products should we restock more this month?” Sales data is in last year’s CSV files.\n\nOrdered steps you can follow:\n\n1. Write one question: “Which products had stockouts and high demand in the last 30 days?”\n2. Inputs: Clover POS sales CSV; inventory CSV; calendar of promos.\n3. Output: A ranked list of products to restock more this month.\n4. Metric: Increase in in-stock rate from 88% to 95%.\n5. Checks: find missing values, remove duplicates, confirm price and quantity ranges.\n\nTable: What is in and out for the first pass\n\n| Item | In Scope (now) | Out of Scope (later) |\n|---|---|---|\n| Time window | Last 30 days | Full last year trend |\n| Products | Top 50 by sales | Long-tail items |\n| Metric | In-stock rate | Full profit model |\n| Data | POS and inventory CSVs | Supplier contracts |\n\nUnordered list of early questions:\n\n- What is the exact time window? (Agree: last 30 days.)\n- Which stores? (Start with Seattle and Tacoma.)\n- Any promos? (Yes: spring sale week.)\n\n{% scenario_walkthrough title=\"Handle the restock question\" scenario=\"Carlos asks which products to restock more this month.\" %}\n1. Listen and restate: “You want to know which items ran out and sold fast in the last 30 days, right?”\n2. Choose one main metric: in-stock rate target 95%.\n3. List data sources and access: POS sales CSV and inventory CSV in the shared drive.\n4. Plan quality checks: missing values, duplicates, and valid ranges (e.g., quantity ≥ 0, price between $0.50 and $500).\n5. Share a one-page plan and timing: draft by 2:00 PM today.\n{% /scenario_walkthrough %}\n\n## Ask: Check your understanding\n\nHere is a short ordered list of what happens first to last:\n\n1. Read the request and note the main goal.\n2. Rewrite the goal as one clear question.\n3. List needed data sources and access.\n4. Plan basic data checks.\n\n{% term_cards title=\"Key Data Terms\" %}\n- **Business question** — A clear question that guides a decision.\n- **Metric** — One number that shows success.\n- **Scope** — What is in and out for now.\n- **Data source** — Where the data lives.\n- **Assumption** — Something you accept as true for now.\n- **Constraint** — A limit like time, access, or tools.\n- **Data quality** — Simple checks that spot problems in data.\n- **Data Scientists** — People who turn questions into insights with data.\n{% /term_cards %}\n\n{% do_dont title=\"Do and Don’t for First-Pass Planning\" %}\n**Do:**\n- Ask for the decision and time window.\n- Write one sentence for the question.\n- Pick one metric and define the target.\n- Keep scope small and note risks.\n\n**Don't:**\n- Jump into modeling before the question is clear.\n- Add extra data you do not need yet.\n- Hide assumptions or constraints.\n- Skip data quality checks.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What is the best first step when you get a messy request?\" %}\nThink about the flow above. Say the exact first step in your own words.\n{% /checkpoint %}\n\n## Spotlight: Simple success plan\n\nA good plan has purpose, steps, and a goal.\n\n- Purpose: Help the store restock the right items this month.\n- Steps: Clarify, define, list data, plan checks, share plan.\n- Goal: Reach a 95% in-stock rate on top 50 products in 30 days.\n\n{% stat label=\"Time window agreed\" value=\"30 days\" trend=\"up\" /%}\n\n{% stat label=\"Target in-stock rate\" value=\"95%\" trend=\"up\" /%}",
+            "description": "Turn messy requests into clear, testable questions. Plan the data, checks, and next steps with confidence."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Define the Question and Plan the Data — Choice Scene",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1-question",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "q1",
+                      "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+                      "label": "Which products had stockouts and high demand in the last 30 days?"
+                    },
+                    {
+                      "id": "q2",
+                      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                      "label": "How did products perform last year across all stores?"
+                    },
+                    {
+                      "id": "q3",
+                      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                      "label": "What are all the reasons items go out of stock?"
+                    },
+                    {
+                      "id": "q4",
+                      "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+                      "label": "Which suppliers should we sign for next quarter?"
+                    }
+                  ],
+                  "question": "Pick the clearest business question for the restock request.",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "q1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2-metric",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "m1",
+                      "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+                      "label": "In-stock rate target 95%"
+                    },
+                    {
+                      "id": "m2",
+                      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                      "label": "Total revenue all products, full year"
+                    },
+                    {
+                      "id": "m3",
+                      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                      "label": "Number of suppliers contacted"
+                    },
+                    {
+                      "id": "m4",
+                      "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+                      "label": "Average delivery time next quarter"
+                    }
+                  ],
+                  "question": "Pick one main metric to define success for the first pass.",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "m1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3-plan-anchor",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "p1",
+                      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                      "label": "List data sources and access: POS sales CSV and inventory CSV"
+                    },
+                    {
+                      "id": "p2",
+                      "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+                      "label": "Add more data like supplier contracts now"
+                    },
+                    {
+                      "id": "p3",
+                      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                      "label": "Jump to modeling without checks"
+                    },
+                    {
+                      "id": "p4",
+                      "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+                      "label": "Wait for perfect data before writing a plan"
+                    }
+                  ],
+                  "question": "Pick the best next step to lock the plan before analysis.",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "p1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Explain -> Example -> Ask: First, think of the decision this week. Example: Restock the right items this month. Ask: Which option is most clear and testable now?"
+            },
+            "description": "Purpose: Practice picking one clear question and one success metric for the restock example. Steps: Read each stage, pick the best option, and move on. Goal: Leave with a focused question and a main metric to guide the p"
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Classify: Define the Question and Plan the Data",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-in-scope",
+                  "name": "In scope",
+                  "color": "#0B7",
+                  "bgColor": "#E6FFF7",
+                  "borderColor": "#0B7",
+                  "description": "Parts that fit the first-pass plan for the last 30 days and top 50 products."
+                },
+                {
+                  "id": "bin-out-scope",
+                  "name": "Out of scope",
+                  "color": "#C33",
+                  "bgColor": "#FFECEC",
+                  "borderColor": "#C33",
+                  "description": "Good ideas, but not for this first pass. Save for later."
+                },
+                {
+                  "id": "bin-best-fit",
+                  "name": "Best fit",
+                  "color": "#06C",
+                  "bgColor": "#EAF4FF",
+                  "borderColor": "#06C",
+                  "description": "The clearest items that anchor the plan right now."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-question-30d",
+                  "name": "Business question: Which products had stockouts and high demand in the last 30 days?",
+                  "binId": "bin-best-fit",
+                  "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df"
+                },
+                {
+                  "id": "item-metric-95",
+                  "name": "Metric: Increase in in-stock rate from 88% to 95%.",
+                  "binId": "bin-best-fit",
+                  "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4"
+                },
+                {
+                  "id": "item-sources-csv",
+                  "name": "Data sources: Clover POS sales CSV and inventory CSV in the shared drive.",
+                  "binId": "bin-in-scope",
+                  "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4"
+                },
+                {
+                  "id": "item-checks-basic",
+                  "name": "Data quality checks: find missing values, remove duplicates, confirm price and quantity ranges.",
+                  "binId": "bin-in-scope",
+                  "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4"
+                },
+                {
+                  "id": "item-output-ranked",
+                  "name": "Output: Ranked list of products to restock more this month.",
+                  "binId": "bin-in-scope",
+                  "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df"
+                },
+                {
+                  "id": "item-scope-window",
+                  "name": "Scope choice: Focus on last 30 days and top 50 products by sales.",
+                  "binId": "bin-in-scope",
+                  "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df"
+                },
+                {
+                  "id": "item-out-fullyear",
+                  "name": "Out of scope now: Full last year trend and supplier contracts.",
+                  "binId": "bin-out-scope",
+                  "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4"
+                },
+                {
+                  "id": "task-1-item-8",
+                  "name": "Clarify the problem in one sentence",
+                  "binId": "bin-out-scope",
+                  "image": "analyst writing questions sticky notes"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit your sort",
+                "itemsHeading": "Drag each item into the best bin",
+                "emptyStateMessage": "No items yet. Review the task, then place each item into a bin."
+              },
+              "helpTip": "Tip: Follow the ordered flow—read request, clarify, define question, list data, plan checks, choose metric, write plan. Keep scope small and name one success metric."
+            },
+            "description": "Purpose: Sort parts of a messy request and a simple data plan. Steps: Read each item and place it in the right bin. Goal: Practice keeping scope clear and planning data and checks that match the clear question."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Data Scientist: From Question to Insight — Interaction Scene (task-1)",
+            "content": {
+              "limits": {
+                "maxTurns": 8,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "clarity_question",
+                  "weight": 1,
+                  "description": "Restates the restock problem as one sentence tied to a decision and time window (last 30 days)."
+                },
+                {
+                  "id": "r2",
+                  "key": "metric_focus",
+                  "weight": 1,
+                  "description": "Names in-stock rate as the success number and confirms 95% target."
+                },
+                {
+                  "id": "r3",
+                  "key": "data_sources",
+                  "weight": 1,
+                  "description": "Lists Clover POS sales CSV and inventory CSV. Confirms last 30 days."
+                },
+                {
+                  "id": "r4",
+                  "key": "quality_scope",
+                  "weight": 1,
+                  "description": "Keeps first pass small (top 50). Plans checks for missing values, duplicates, and ranges."
+                },
+                {
+                  "id": "r5",
+                  "key": "risks_next",
+                  "weight": 1,
+                  "description": "Mentions risks (missing fields, delays, promo effects). States next step: one-page plan with timing."
+                }
+              ],
+              "persona": {
+                "name": "Junior Data Scientist",
+                "role": "Data Scientist talking with a store manager by chat",
+                "style": "Warm, plain language. Short steps. Explain → Example → Ask. Confidence-building and concrete.",
+                "voice": {
+                  "energy": "calm and supportive",
+                  "cadence": "steady and clear",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Purpose: Turn the store manager’s messy restock request into one clear, testable business question. Then confirm one metric, list data sources, pick a time window, and note risks and next steps.",
+                "setting": "GreenLeaf Garden Supply chat between Junior Data Scientist and Store Manager.",
+                "summary": "You will chat as the data scientist. The store manager asks, “Which products should we restock more this month?” You guide the flow: clarify the question, confirm the metric (in-stock rate 95%), list data sources (Clover POS sales CSV, inventory CSV), set the time window (last 30 days), note scope (top 50 products), and record risks and checks (missing values, duplicates, ranges)."
+              },
+              "difficulty": "Beginner",
+              "objectives": [
+                {
+                  "id": "obj1",
+                  "label": "Ask for missing details",
+                  "description": "Ask short, focused questions to confirm time window, products in scope, stores, and promos.",
+                  "completionSignal": "Learner asks at least two detail questions that match the scene facts."
+                },
+                {
+                  "id": "obj2",
+                  "label": "Confirm one question and metric",
+                  "description": "State one clear business question and confirm the main metric is in-stock rate with a 95% target.",
+                  "completionSignal": "Learner writes the one-sentence question and names the metric and target."
+                },
+                {
+                  "id": "obj3",
+                  "label": "List data sources and time window",
+                  "description": "Name Clover POS sales CSV and inventory CSV, and agree on the last 30 days window.",
+                  "completionSignal": "Learner lists both data sources and states the 30-day window."
+                },
+                {
+                  "id": "obj4",
+                  "label": "Note risks and next steps",
+                  "description": "Call out simple risks (missing fields, delays, promo effects) and the next step to share a one-page plan and timing.",
+                  "completionSignal": "Learner names at least one risk and a next step with timing."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "Primary-school level"
+            },
+            "description": "Practice turning a messy request into one clear question. Plan data, checks, metric, and time window with a store manager by chat."
+          }
+        ],
+        "description": "Turn a messy request into a clear question. Plan what data you need and how you will check data quality."
+      },
+      {
+        "goal": "Help learners practice data checks, cleaning steps, and simple exploration that link back to the question.",
+        "name": "Clean and Explore the Data",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Data Scientist: From Question to Insight — Clean and Explore the Data",
+            "markdown": "## Welcome to Your First Task at BlueStar Logistics Warehouse\n\nMeet your team at BlueStar Logistics Warehouse in Seattle. Your job today is to clean and explore a small sales file. The purpose is to spot basic patterns and prepare the data for modeling.\n\nYou will use clear steps. Start simple. Make notes as you go. The goal is to trust the numbers before anyone makes a decision.\n\n![Spreadsheet with missing values highlighted](https://images.unsplash.com/photo-1517433456452-f9633a875f6f)\n\n![Line chart showing weekly sales trend](https://images.unsplash.com/photo-1504384308090-c894fdcc538d)\n\n{% role_snapshot title=\"Your Role\" role=\"Junior Data Scientist\" purpose=\"Prepare data so it is accurate, tidy, and ready for analysis. Find simple patterns that answer the question.\" %}\nMeet Maria Santos, Junior Data Scientist. She works with Team Lead Jordan Wu and Senior Analyst Carlos Rivera. Today she supports a project for Retail North.\n\nShe will load a file named sales_2025_Q1.csv. It has columns: date, product, category, price, quantity, store.\n\nShe focuses on one question: “Which products sold best each week in Q1?”\n{% /role_snapshot %}\n\n> \"Slow is smooth. Smooth is fast.\" — Team Lead Jordan Wu at 9:05 AM stand-up\n\n---\n\n## Explain: What This Job Does and How Work Flows\n\nYou clean the data first. Then you look for patterns. You share what is clear.\n\n- Purpose: Trust the data before action.\n- Steps: Load, check, fix, explore, note.\n- Goal: A short, true story about sales each week.\n\nStart with basic checks before any model. Keep a log of every change. Use simple summaries that match the question. Flag any **outlier** (a value far from the rest) that looks like an error.\n\n{% callout type=\"info\" title=\"Tip: Keep a Changelog\" %}\nOpen a text file named cleaning_log.txt. Write each step with time, like “7:45 AM — Dropped 132 duplicate rows.” This helps you and your team.\n{% /callout %}\n\n### Quick Reference Table\n\n| Step | What to check | Why it matters |\n| --- | --- | --- |\n| Head/Tail/Sample | First, last, and random rows | Catch obvious mistakes early |\n| Data Types | date, numeric, text | Math and time groups need correct types |\n| Missing & Duplicates | Counts and exact repeats | Avoid double-counting and gaps |\n| Ranges | price > 0, quantity ≥ 0 | Block impossible values |\n| Aggregation | Weekly totals by product | Match the question level |\n\n## Day-in-the-Life Flow\n\n{% day_flow title=\"A Typical Morning Cleaning Shift (7:30 AM – 11:00 AM)\" %}\n1. 7:30 AM — Clock in, open the project folder, and start the changelog.\n2. 7:45 AM — Load sales_2025_Q1.csv and preview head, tail, and sample.\n3. 8:15 AM — Fix data types for date, price, and quantity. Drop exact duplicates.\n4. 9:00 AM — Check missing values and basic ranges (price > 0, quantity ≥ 0).\n5. 9:45 AM — Create a week number from date. Aggregate weekly sales by product.\n6. 10:30 AM — Make a bar chart of top products and a line chart of weekly trends. Write notes.\n{% /day_flow %}\n\n## Example: Concrete Steps You Will Take\n\nHere is a simple ordered list you can follow:\n\n1. Open the file and preview 10 rows.\n2. Confirm data types: set date as a date, price and quantity as numbers.\n3. Count and drop exact duplicate rows.\n4. Count missing values per column.\n5. Validate ranges: price > 0, quantity ≥ 0.\n\nNow make quick summaries:\n\n- Total sales per product each week.\n- Top 5 products by revenue for Q1.\n- A line chart of weekly totals.\n\n{% scenario_walkthrough title=\"Fixing a Suspicious Price\" scenario=\"Carlos Rivera spots a price of 0 for ‘Noise-Cancel Headset’ on 2025-02-16 at Store 12.\" %}\n1. Pause modeling. Check the raw row in the CSV preview.\n2. Compare to nearby rows for the same product and store that week.\n3. If it looks like a data entry error, flag it in your notes as an outlier and do not change it yet without a rule.\n4. Add a clear line to the changelog: time, row id or filter, and what you observed.\n5. Tell Jordan Wu at the next check-in and suggest a rule if one is approved (for example, drop rows with price = 0 for paid items).\n{% /scenario_walkthrough %}\n\n## Vocabulary You Will Use\n\nIn this scene, technical terms appear in bold the first time. Each term is simple.\n\n{% term_cards title=\"Key Data Terms\" %}\n- **EDA** — Exploratory data analysis. First look at the data to learn patterns and issues.\n- **Outlier** — A value far from others. It may be a real spike or an error.\n- **Duplicate** — An exact repeat of a row. Drop these first.\n- **Feature** — A new useful column you create, like week number from date.\n- **Aggregation** — Combine rows to a higher level, like sum sales by week.\n- **Data type** — The kind of value: date, number, or text.\n- **Summary** — A quick number or table, like average price or total sales.\n- **Data Scientists** — People who turn data into answers for a question.\n{% /term_cards %}\n\n## Do and Don’t: Stay on Track\n\n{% do_dont title=\"Clean and Explore with Confidence\" %}\n**Do:**\n- Check head, tail, and sample before any edits.\n- Set correct data types for date and numbers.\n- Drop exact duplicates first, then handle missing values.\n\n**Don't:**\n- Start modeling before basic checks.\n- Change suspicious values without a rule.\n- Forget to write changes in your changelog.\n{% /do_dont %}\n\n## Ask: What Would You Do Next?\n\nHere is a short unordered list of choices. Pick the best next step after loading:\n\n- Make a weekly chart before fixing types.\n- Check column names, types, and count missing values.\n- Email the team your ideas without looking at the file.\n\n{% checkpoint title=\"Quick Check\" prompt=\"After you load the CSV and preview rows, what is your next best step?\" %}\nThink about the flow: set correct data types, drop duplicates, and check missing values before charts.\n{% /checkpoint %}\n\n### Small Team Dialogue\n\n> Maria Santos: “I set date as a date and dropped 132 duplicates.”\n>\n> Jordan Wu: “Great. Add weekly aggregation next and note any price outlier.”\n\n---\n\n## Spotlight: Tie Findings to the Question\n\n{% spotlight title=\"Keep the Question in View\" eyebrow=\"Purpose First\" %}\nYour question is weekly best-sellers. Aggregate to weeks. Make a bar chart for top products and a line for weekly totals. Link every note to this goal.\n{% /spotlight %}\n\n{% stat label=\"Files today\" value=\"1 CSV\" trend=\"up\" /%} {% stat label=\"Checks done\" value=\"5\" trend=\"up\" /%} {% stat label=\"Charts made\" value=\"2\" trend=\"up\" /%}\n\n{% video src=\"https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4\" title=\"Preview rows and set data types\" caption=\"Watch a quick demo of head(), tail(), and dtype checks\" /%}\n\n{% cta href=\"#start-task\" label=\"Start: Clean and Explore the Data\" /%}",
+            "description": "First-day orientation for a Data Scientist on cleaning and exploring sales data. Warm, plain-language walkthrough with concrete steps, names, times, and tools."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Data Scientist: From Question to Insight — Clean and Explore the Data",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1-cleaning-rule",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1A",
+                      "image": "https://images.unsplash.com/photo-1517433456452-f9633a875f6f",
+                      "label": "Drop exact duplicate rows first"
+                    },
+                    {
+                      "id": "opt-1B",
+                      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+                      "label": "Make charts before any fixes"
+                    },
+                    {
+                      "id": "opt-1C",
+                      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71",
+                      "label": "Change odd values without a rule"
+                    },
+                    {
+                      "id": "opt-1D",
+                      "image": "https://images.unsplash.com/photo-1529336953121-ad5a0d43d0eb",
+                      "label": "Email ideas without checking types"
+                    }
+                  ],
+                  "question": "Pick the best cleaning rule for this issue: You just loaded sales_2025_Q1.csv and previewed head, tail, and a sample. You see exact duplicate rows and some prices typed as text.",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1A"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2-chart-match",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2A",
+                      "image": "https://images.unsplash.com/photo-1551288049-8189f4f98b18",
+                      "label": "Bar chart for top products"
+                    },
+                    {
+                      "id": "opt-2B",
+                      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+                      "label": "Line chart for weekly trend"
+                    },
+                    {
+                      "id": "opt-2C",
+                      "image": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04",
+                      "label": "Scatter of price vs. quantity (not weekly)"
+                    },
+                    {
+                      "id": "opt-2D",
+                      "image": "https://images.unsplash.com/photo-1543286386-2e659306cd6c",
+                      "label": "Pie chart of all stores combined"
+                    }
+                  ],
+                  "question": "Pick the matching chart: You created week from date and summed sales by product per week. You want to show which products sold best each week.",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2A"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3-clean-explore-goal",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3A",
+                      "image": "https://images.unsplash.com/photo-1587620962725-abab7fe55159",
+                      "label": "Drop duplicates, then count missing values"
+                    },
+                    {
+                      "id": "opt-3B",
+                      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71",
+                      "label": "Flag price = 0 as outliers and note it"
+                    },
+                    {
+                      "id": "opt-3C",
+                      "image": "https://images.unsplash.com/photo-1522252234503-e356532cafd5",
+                      "label": "Aggregate weekly without checks"
+                    },
+                    {
+                      "id": "opt-3D",
+                      "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4",
+                      "label": "Skip to modeling now"
+                    }
+                  ],
+                  "question": "Keep the flow and goal: After previewing rows and setting data types, what is your next best step before plotting?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3A"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Explain → Example → Ask. Think: load, check, fix, explore, note."
+            },
+            "description": "Purpose: Practice the right cleaning move and the right chart for the weekly best-seller question. Steps: Read the situation, choose the action, and see how it supports the goal. Goal: Build clean, trusted weekly sales v"
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Classify: Clean and Explore the Data",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-data-issue",
+                  "name": "Data issue",
+                  "color": "#8B0000",
+                  "bgColor": "#FDEAEA",
+                  "borderColor": "#F5C2C2",
+                  "description": "Problems to fix or flag before modeling."
+                },
+                {
+                  "id": "bin-insight",
+                  "name": "Insight",
+                  "color": "#1F4A8A",
+                  "bgColor": "#EAF2FD",
+                  "borderColor": "#B7D0FA",
+                  "description": "Clear patterns from summaries or charts."
+                },
+                {
+                  "id": "bin-best-fit",
+                  "name": "Best fit",
+                  "color": "#145A32",
+                  "bgColor": "#EAF7EF",
+                  "borderColor": "#BFE6CC",
+                  "description": "Artifacts that serve the weekly best-sellers question directly."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-1",
+                  "name": "Head/Tail/Sample preview of sales_2025_Q1.csv (first, last, random rows)",
+                  "binId": "bin-best-fit",
+                  "image": "https://images.unsplash.com/photo-1517433456452-f9633a875f6f"
+                },
+                {
+                  "id": "item-2",
+                  "name": "Changelog note: “7:45 AM — Dropped 132 exact duplicate rows.”",
+                  "binId": "bin-data-issue",
+                  "image": "https://images.unsplash.com/photo-1517433456452-f9633a875f6f"
+                },
+                {
+                  "id": "item-3",
+                  "name": "Type fix note: date set to date; price and quantity set to numeric",
+                  "binId": "bin-best-fit",
+                  "image": "https://images.unsplash.com/photo-1517433456452-f9633a875f6f"
+                },
+                {
+                  "id": "item-4",
+                  "name": "Range check: flagged price = 0 for ‘Noise-Cancel Headset’ on 2025-02-16, Store 12 (outlier, not changed)",
+                  "binId": "bin-data-issue",
+                  "image": "https://images.unsplash.com/photo-1517433456452-f9633a875f6f"
+                },
+                {
+                  "id": "item-5",
+                  "name": "Weekly aggregation table: week number by product with totals",
+                  "binId": "bin-best-fit",
+                  "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d"
+                },
+                {
+                  "id": "item-6",
+                  "name": "Bar chart: Top 5 products by Q1 revenue",
+                  "binId": "bin-insight",
+                  "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d"
+                },
+                {
+                  "id": "item-7",
+                  "name": "Line chart: Weekly total sales trend for Q1",
+                  "binId": "bin-insight",
+                  "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Start with basic checks before modeling",
+                  "binId": "bin-insight",
+                  "image": "histogram sales data simple"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit your sort",
+                "itemsHeading": "Drag items into the right bin",
+                "emptyStateMessage": "No items yet. Review the EDA log and start sorting."
+              },
+              "helpTip": "Match items to the bin that best describes their role: problem to fix, pattern you found, or best fit for our weekly best-sellers question."
+            },
+            "description": "Purpose: Sort EDA log artifacts into what is a data issue, what is an insight, and what is the best fit for our weekly best-sellers goal. Steps: Read each note, row, or plot. Place it in the right bin. Goal: Build good h"
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Data Scientist: From Question to Insight — Interaction Scene (Task-2)",
+            "content": {
+              "limits": {
+                "maxTurns": 8,
+                "maxDurationSec": 480
+              },
+              "rubric": [
+                {
+                  "id": "clarity",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Mentions head/tail/sample, data types, duplicates first, missing, range checks, week feature, aggregation."
+                },
+                {
+                  "id": "charts",
+                  "key": "charts",
+                  "weight": 1,
+                  "description": "Explains why each chart fits the weekly best-seller question."
+                },
+                {
+                  "id": "limits",
+                  "key": "limits",
+                  "weight": 1,
+                  "description": "Mentions price > 0, quantity ≥ 0 checks, price=0 example flagged, no edits without a rule, changelog kept."
+                },
+                {
+                  "id": "handoff",
+                  "key": "handoff",
+                  "weight": 1,
+                  "description": "Makes a direct, simple ask tied to next steps."
+                },
+                {
+                  "id": "flow",
+                  "key": "flow",
+                  "weight": 1,
+                  "description": "Gives a short explain, then a concrete example, then an ask for each turn."
+                }
+              ],
+              "persona": {
+                "name": "Junior Data Scientist",
+                "role": "Data scientist sharing EDA notes with the manager",
+                "style": "Warm, plain language. Short steps. Purpose first, then steps, then goal. Explain -> Example -> Ask.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "You are sharing quick EDA notes after cleaning sales_2025_Q1.csv for BlueStar Logistics Warehouse in Seattle.",
+                "setting": "You speak to the Manager. You share what you cleaned, show two simple charts, ask to confirm target products, and note any limits you found.",
+                "summary": "You cleaned and explored Q1 sales data to answer: Which products sold best each week? You checked head, tail, and sample. You set data types. You dropped exact duplicates. You counted missing values. You validated ranges: price > 0, quantity ≥ 0. You created a week from date and aggregated weekly. You made a bar chart for top products and a line chart for weekly trends. You kept a timestamped changelog. You flagged any outliers, like price = 0 for a paid item, without changing values yet."
+              },
+              "difficulty": "beginner",
+              "objectives": [
+                {
+                  "id": "share-a-short-cleaning-summary-in-plain-language-0",
+                  "label": "Share a short cleaning summary in plain language.",
+                  "description": null,
+                  "completionSignal": "share-a-short-cleaning-summary-in-plain-language-completed-0"
+                },
+                {
+                  "id": "show-one-weekly-trend-and-one-top-products-ranking-that-match-the-question-1",
+                  "label": "Show one weekly trend and one top-products ranking that match the question.",
+                  "description": null,
+                  "completionSignal": "show-one-weekly-trend-and-one-top-products-ranking-that-match-the-question-completed-1"
+                },
+                {
+                  "id": "ask-the-manager-to-confirm-which-products-to-focus-on-next-2",
+                  "label": "Ask the Manager to confirm which products to focus on next.",
+                  "description": null,
+                  "completionSignal": "ask-the-manager-to-confirm-which-products-to-focus-on-next-completed-2"
+                },
+                {
+                  "id": "note-any-limits-or-outliers-you-found-and-how-you-handled-them-3",
+                  "label": "Note any limits or outliers you found and how you handled them.",
+                  "description": null,
+                  "completionSignal": "note-any-limits-or-outliers-you-found-and-how-you-handled-them-completed-3"
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "primary-school level"
+            },
+            "description": "Clean and Explore the Data: Explain what was cleaned, show two quick charts, ask to confirm focus products, and note any limits."
+          }
+        ],
+        "description": "Load sample sales data. Fix simple issues. Explore patterns with basic summaries and charts."
+      },
+      {
+        "goal": "Help learners practice a small model, check results, and write a short, plain summary for a stakeholder.",
+        "name": "Model, Conclude, and Share Findings",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Data Scientist: From Question to Insight — Model, Conclude, and Share Findings",
+            "markdown": "# Data Scientist: From Question to Insight\n\n## Welcome to Your First Modeling Task\n\nYou will model, conclude, and share. The purpose is to make a small model that helps a real decision.\n\nSteps:\n\n- Pick a simple **baseline**. A baseline is a basic rule to compare against.\n- Split data into **train/test** by time. A train/test split separates learning data from checking data.\n- Use one metric, like **MAE**. MAE is the average absolute difference between actual and predicted.\n- Write a short **takeaway** and one **next step**.\n\nGoal: Give a clear answer in plain language so someone can act.\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Data Scientist at BlueStar Logistics Warehouse\" purpose=\"Create a simple model or rule that improves decisions and explain what it means in plain language.\" %}\nYou are working with Maria Santos, Operations Analyst, and Team Lead Jordan Wu. Your manager is Dr. Amina Okafor.\n\nToday you predict next week sales for warehouse pick-pack items (SKUs).\n\nYou have weekly sales for 52 weeks. The team wants a safe first try before 4:00 PM.\n{% /role_snapshot %}\n\n> “Start simple. Prove value. Then grow.” — Dr. Amina Okafor\n\n{% callout type=\"info\" title=\"Time Split Matters\" %}\nFor time data, split by date, not random. This avoids **leakage**. Leakage means test data sneaks into training and makes results look too good.\n{% /callout %}\n\n## Day-in-the-Life: A Simple Flow\n\n{% day_flow title=\"A Typical Afternoon Shift (12:30 PM – 4:00 PM)\" %}\n1. 12:30 PM — Review the goal and the metric with Maria Santos.\n2. 12:45 PM — Define the target: next week sales per SKU.\n3. 1:00 PM — Create a time-based train/test split: Weeks 1–48 train; Weeks 49–52 test.\n4. 1:20 PM — Pick a baseline: last-week sales.\n5. 1:45 PM — Add a second simple rule: 3-week average.\n6. 2:15 PM — Compute MAE for both. Choose the lower MAE.\n7. 2:45 PM — List what worked and what did not.\n8. 3:15 PM — Write a one-paragraph takeaway and one next step for Jordan Wu.\n{% /day_flow %}\n\n---\n\n## Explain → Example → Ask\n\nExplain: We compare models to a baseline. A baseline sets a floor for performance. Lower MAE is better.\n\nExample: You compare two rules on the test weeks:\n\n1. Last-week baseline.\n2. 3-week average rule.\n\nAsk: Which rule should you pick if the 3-week average has lower MAE? Pick the one with lower MAE.\n\n### Small Reference Table\n\n| Choice | What it is | When to try |\n|---|---|---|\n| Last-week baseline | Use last week’s sales as the forecast | When sales are steady week to week |\n| 3-week average | Mean of last 3 weeks | When sales bounce a bit but not too much |\n| Category rule | Use last-week per category average | When categories act differently |\n\n### Quick Lists You Can Use\n\nUnordered list of reminders:\n\n- Keep one clear metric.\n- Do not mix train and test.\n- Write the takeaway in one short paragraph.\n\nOrdered list of delivery steps:\n\n1. Show the metric number.\n2. Say what it means in plain words.\n3. State one safe next step.\n\n{% scenario_walkthrough title=\"Forecast Weekly Sales\" scenario=\"Using weeks 1–52, predict week 53 for a set of SKUs.\" %}\n1. Define target: next week sales per SKU.\n2. Split by time: train = weeks 1–48; test = weeks 49–52.\n3. Baseline: last-week sales. Rule 2: 3-week average.\n4. Metric: MAE on test weeks. Lower is better.\n5. Compare, pick the better rule, and write the takeaway.\n{% /scenario_walkthrough %}\n\n{% term_cards title=\"Key Data Science Terms\" %}\n- **Baseline** — A simple rule used to compare other models.\n- **Train/test split** — Separate data to learn and then to check.\n- **Leakage** — When test information leaks into training and fakes good results.\n- **MAE (mean absolute error)** — Average of absolute prediction errors; lower is better.\n- **Overfitting** — When a model memorizes training data and fails on new data.\n- **Takeaway** — One or two plain sentences that state the result.\n- **Next step** — A small, safe action to try next.\n- **Data Scientists** — People who turn data into clear information for decisions.\n{% /term_cards %}\n\n{% do_dont title=\"Do and Don’t for This Task\" %}\n**Do:**\n- Split by time to avoid leakage.\n- Use one clear metric, like MAE.\n- Compare against a baseline first.\n- Write a short takeaway and one next step.\n\n**Don't:**\n- Randomly split time data.\n- Use many metrics at once.\n- Skip the baseline.\n- Write long, unclear reports.\n{% /do_dont %}\n\n{% spotlight title=\"What Good Looks Like\" eyebrow=\"Simple and Clear\" %}\n“Using a 3-week average, MAE = 12. This beats last-week MAE = 15. We will pilot this rule on Category A next week.”\n{% /spotlight %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"Why do we split by date for weekly sales?\" %}\nThink about leakage and time order. Your answer should say the split follows time, so training does not see the future.\n{% /checkpoint %}\n\n## Share Your Findings\n\nHere is sample wording you can send to Jordan Wu at 3:30 PM:\n\n> “We tested two simple rules on weeks 49–52. The 3-week average had lower MAE than last-week. This means it predicts closer to real sales. Next step: pilot the 3-week average for Category A SKUs only for one week and track MAE daily.”\n\n### Two Helpful Views\n\n![Simple train/test split sketch](https://images.unsplash.com/photo-1557838923-2985c318be48)\n\n![Bar chart of actual vs predicted weekly sales](https://images.unsplash.com/photo-1556767576-cfba9fdac0d6)\n\n{% stat label=\"Test Weeks\" value=\"49–52\" trend=\"up\" /%}\n\n{% cta href=\"#\" label=\"Start the baseline comparison now\" /%}",
+            "description": "First-day orientation for a Data Scientist working on a simple, clear modeling task: build a baseline, test it, and share a plain summary with next steps."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Data Scientist: From Question to Insight — Choice Scene",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1-split",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://images.unsplash.com/photo-1557838923-2985c318be48",
+                      "label": "Weeks 1–48 train; 49–52 test (by date)"
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://images.unsplash.com/photo-1556767576-cfba9fdac0d6",
+                      "label": "Random 80/20 split across all weeks"
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+                      "label": "Shuffle and stratify by SKU across 52 weeks"
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                      "label": "Train on weeks 45–52; test on weeks 1–44"
+                    }
+                  ],
+                  "question": "Pick the right train/test split for weekly sales time data.",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2-compare",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://images.unsplash.com/photo-1556767576-cfba9fdac0d6",
+                      "label": "Compare last-week vs 3-week average on weeks 49–52 MAE"
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40",
+                      "label": "Use accuracy and F1 on the train set only"
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://images.unsplash.com/photo-1520974592260-7c6114b7bfb3",
+                      "label": "Pick the rule that “looks smooth” on a chart"
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f",
+                      "label": "Tune a complex model first, skip the baseline"
+                    }
+                  ],
+                  "question": "Choose the best way to compare simple rules for this task.",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3-share",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+                      "label": "“3-week avg MAE < last-week MAE. Closer to real sales. Next: pilot on Category A next week.”"
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40",
+                      "label": "“Model good. Numbers improved. Will scale soon.”"
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://images.unsplash.com/photo-1520974592260-7c6114b7bfb3",
+                      "label": "“Used many metrics and charts. Results varied.”"
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                      "label": "“Trained on all 52 weeks. Error is low.”"
+                    }
+                  ],
+                  "question": "Pick the clearest summary for Jordan Wu.",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Remember: split by date, compare to a baseline, use MAE, and write one short takeaway and one next step."
+            },
+            "description": "Make the right split and share a clear result. Purpose: choose a time-aware split and a simple, clear summary. Steps: pick the correct split, pick how to share, and link to the goal. Goal: finish with one safe, useful ne"
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Classify Model Results and Notes",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-improves-decision",
+                  "name": "Improves decision",
+                  "color": "#0B7C3E",
+                  "bgColor": "#E6F4EA",
+                  "borderColor": "#B6E2C5",
+                  "description": "This helps a manager choose. It is clear, tied to MAE, and links back to the goal."
+                },
+                {
+                  "id": "bin-needs-review",
+                  "name": "Needs review",
+                  "color": "#A15C00",
+                  "bgColor": "#FFF4E5",
+                  "borderColor": "#FFD79A",
+                  "description": "This is useful but not ready. It may risk leakage, be unclear, or miss the metric."
+                },
+                {
+                  "id": "bin-best-fit",
+                  "name": "Best fit",
+                  "color": "#0B5CAB",
+                  "bgColor": "#E7F0FD",
+                  "borderColor": "#BDD6FF",
+                  "description": "This clearly wins on test weeks with lower MAE and is simple to explain."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-1",
+                  "name": "3-week average MAE on weeks 49–52 is lower than last-week",
+                  "binId": "bin-best-fit",
+                  "image": "https://images.unsplash.com/photo-1556767576-cfba9fdac0d6"
+                },
+                {
+                  "id": "item-2",
+                  "name": "Last-week baseline MAE on weeks 49–52 (the floor to beat)",
+                  "binId": "bin-improves-decision",
+                  "image": "https://images.unsplash.com/photo-1556767576-cfba9fdac0d6"
+                },
+                {
+                  "id": "item-3",
+                  "name": "Time-aware split used: train = 1–48, test = 49–52 (avoids leakage)",
+                  "binId": "bin-improves-decision",
+                  "image": "https://images.unsplash.com/photo-1557838923-2985c318be48"
+                },
+                {
+                  "id": "item-4",
+                  "name": "Plain takeaway: 3-week average predicts closer; we should use it next week",
+                  "binId": "bin-best-fit",
+                  "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4"
+                },
+                {
+                  "id": "item-5",
+                  "name": "Next step: pilot the 3-week average on Category A SKUs for one week; track MAE daily",
+                  "binId": "bin-improves-decision",
+                  "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4"
+                },
+                {
+                  "id": "item-6",
+                  "name": "Risk note: Do not random-split time data; it causes leakage and fakes good results",
+                  "binId": "bin-needs-review",
+                  "image": "https://images.unsplash.com/photo-1557838923-2985c318be48"
+                },
+                {
+                  "id": "item-7",
+                  "name": "Limit note: MAE is the only metric here; keep the model simple and explainable",
+                  "binId": "bin-needs-review",
+                  "image": "https://images.unsplash.com/photo-1556767576-cfba9fdac0d6"
+                },
+                {
+                  "id": "task-3-item-8",
+                  "name": "Keep model simple and explainable",
+                  "binId": "bin-needs-review",
+                  "image": "bar chart actual vs predicted"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Save My Choices",
+                "itemsHeading": "Drag each item into the right bin",
+                "emptyStateMessage": "No items yet. Review the results and notes, then sort them."
+              },
+              "helpTip": "Lower MAE is better. Always compare to the baseline first. Use a time-aware split: 1–48 train, 49–52 test. Keep the takeaway short and link it to the goal."
+            },
+            "description": "Purpose: Sort modeling outputs so you know what drives a decision, what needs a fix, and what clearly wins. Steps: Read each item, check MAE and clarity, and place it in the best bin. Goal: Leave with one clear rule to s"
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Data Scientist: From Question to Insight — Task 3 Interaction",
+            "content": {
+              "limits": {
+                "maxTurns": 6,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "time_split",
+                  "weight": 1,
+                  "description": "Says train = weeks 1–48 and test = weeks 49–52, and explains it avoids leakage."
+                },
+                {
+                  "id": "r2",
+                  "key": "baseline_compare",
+                  "weight": 1,
+                  "description": "Names last-week as baseline and 3-week average as the second rule. Compares with MAE and chooses the lower."
+                },
+                {
+                  "id": "r3",
+                  "key": "metric_plain",
+                  "weight": 1,
+                  "description": "States that MAE is average absolute error and lower is better for this task."
+                },
+                {
+                  "id": "r4",
+                  "key": "summary_nextstep",
+                  "weight": 1,
+                  "description": "Writes a 1–3 sentence takeaway tied to the goal and suggests a 1-week pilot on top products with MAE tracking."
+                },
+                {
+                  "id": "r5",
+                  "key": "handoff",
+                  "weight": 1,
+                  "description": "Ends by asking for agreement to run the pilot next week."
+                }
+              ],
+              "persona": {
+                "name": "Data Scientist presenting to the Store Manager",
+                "role": "Data Scientist at BlueStar Logistics Warehouse",
+                "style": "Warm, plain, step-by-step coach who keeps focus on purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm, supportive",
+                  "cadence": "steady and clear",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Purpose: Share a small model result in simple words and suggest one safe test for next week.",
+                "setting": "You are the data scientist. You speak to the store manager. Keep it short and clear. Tie your point to the original goal: better next-week sales forecasts for SKUs.",
+                "summary": "You compared two simple rules on weeks 49–52 using MAE. You will explain the baseline, say what won, give one takeaway, and ask to run a small pilot on top products next week."
+              },
+              "difficulty": "Introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "Explain baseline and result",
+                  "description": "State the baseline rule and the comparison rule. Say which has lower MAE and why that matters.",
+                  "completionSignal": "Learner states baseline, the other rule, and identifies lower MAE correctly."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State one clear takeaway",
+                  "description": "Write one short paragraph that links result, MAE meaning, and the goal.",
+                  "completionSignal": "Learner produces a 1–3 sentence takeaway in plain words."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Propose one testable next step",
+                  "description": "Suggest a 1-week pilot on top products next week and what to track.",
+                  "completionSignal": "Learner proposes a small, time-bound test and names MAE to track."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Confirm agreement on action",
+                  "description": "Ask for a clear yes to run the pilot next week.",
+                  "completionSignal": "Learner asks for approval in one short line."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "Primary-school level"
+            },
+            "description": "Role-based Q&A to model, conclude, and share findings using a simple, time-aware comparison with MAE."
+          }
+        ],
+        "description": "Build a simple baseline model or rule. Test it. Share a clear takeaway and next step."
+      }
+    ],
+    "session": {
+      "goal": "Guide learners through framing a data question, preparing data, modeling, and communicating results in clear steps.",
+      "name": "Data Scientist: From Question to Insight",
+      "role": "Data Scientists",
+      "cluster": "Information Technology",
+      "description": "Practice a full data science flow: define a question, clean and explore data, build a simple model, and share clear findings."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-07T01:11:29.969Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Help learners shape business needs into testable questions and a simple plan to get and check data.",
+          "name": "Define the Question and Plan the Data",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Data Scientist: From Question to Insight — First-Day Orientation",
+              "markdown": "![Team planning around a data question on a whiteboard](https://images.unsplash.com/photo-1551836022-d5d88e9218df)\n\n![Sticky notes with data questions next to a laptop](https://images.unsplash.com/photo-1517245386807-bb43f82c33c4)\n\n# Data Scientist: From Question to Insight\n\nWelcome to your first day at GreenLeaf Garden Supply. You will work with Data Scientists Maria Santos and Team Lead Jordan Wu.\n\nYour purpose: turn real problems into clear data questions and plans that lead to useful answers.\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Junior Data Scientist\" purpose=\"Define clear questions and simple data plans\" %}\nYou support the team by shaping messy requests into one clear, testable **business question** (a question that helps the business make a decision). You list **data sources** (places where data lives), plan **data quality** checks (simple tests to spot problems), and choose one main **metric** (a number that shows success).\n\nYou report to Jordan Wu, Team Lead, and partner with store managers like Carlos Rivera. You will use tools like CSV files, shared folders, and the Clover POS export.\n{% /role_snapshot %}\n\n## Explain: What this job does\n\nYou listen first. Then you rewrite the goal as one sentence. You name inputs, outputs, and one metric. You keep the **scope** small (what is in and out for now). You note **assumptions** (what you think is true) and **constraints** (limits like time or access). You write a short plan and timing.\n\n> “Start simple. Answer one clear question well.” — Jordan Wu, 9:00 AM standup\n\n{% callout type=\"info\" title=\"Tip: Start with the decision\" %}\nAsk, “What decision will this answer support this week?” This keeps the question specific, measurable, and time-bound.\n{% /callout %}\n\n---\n\n## Day-in-the-life: Your morning flow\n\n{% day_flow title=\"A Typical Morning at GreenLeaf (7:30 AM – 11:00 AM)\" %}\n1. 7:30 AM — Clock in, open the request queue, skim today’s asks.\n2. 7:45 AM — Meet with Maria Santos to clarify one top request.\n3. 8:15 AM — Write the clear question, list data sources, pick a metric.\n4. 9:00 AM — Plan data checks: missing values, duplicates, ranges.\n5. 10:00 AM — Share a one-page plan with Jordan Wu for feedback.\n6. 10:30 AM — Adjust scope and timing. Confirm next step with the requester.\n{% /day_flow %}\n\n## Example: Turn a messy request into a plan\n\nCarlos Rivera, Store Manager at GreenLeaf Garden Supply, asks: “Which products should we restock more this month?” Sales data is in last year’s CSV files.\n\nOrdered steps you can follow:\n\n1. Write one question: “Which products had stockouts and high demand in the last 30 days?”\n2. Inputs: Clover POS sales CSV; inventory CSV; calendar of promos.\n3. Output: A ranked list of products to restock more this month.\n4. Metric: Increase in in-stock rate from 88% to 95%.\n5. Checks: find missing values, remove duplicates, confirm price and quantity ranges.\n\nTable: What is in and out for the first pass\n\n| Item | In Scope (now) | Out of Scope (later) |\n|---|---|---|\n| Time window | Last 30 days | Full last year trend |\n| Products | Top 50 by sales | Long-tail items |\n| Metric | In-stock rate | Full profit model |\n| Data | POS and inventory CSVs | Supplier contracts |\n\nUnordered list of early questions:\n\n- What is the exact time window? (Agree: last 30 days.)\n- Which stores? (Start with Seattle and Tacoma.)\n- Any promos? (Yes: spring sale week.)\n\n{% scenario_walkthrough title=\"Handle the restock question\" scenario=\"Carlos asks which products to restock more this month.\" %}\n1. Listen and restate: “You want to know which items ran out and sold fast in the last 30 days, right?”\n2. Choose one main metric: in-stock rate target 95%.\n3. List data sources and access: POS sales CSV and inventory CSV in the shared drive.\n4. Plan quality checks: missing values, duplicates, and valid ranges (e.g., quantity ≥ 0, price between $0.50 and $500).\n5. Share a one-page plan and timing: draft by 2:00 PM today.\n{% /scenario_walkthrough %}\n\n## Ask: Check your understanding\n\nHere is a short ordered list of what happens first to last:\n\n1. Read the request and note the main goal.\n2. Rewrite the goal as one clear question.\n3. List needed data sources and access.\n4. Plan basic data checks.\n\n{% term_cards title=\"Key Data Terms\" %}\n- **Business question** — A clear question that guides a decision.\n- **Metric** — One number that shows success.\n- **Scope** — What is in and out for now.\n- **Data source** — Where the data lives.\n- **Assumption** — Something you accept as true for now.\n- **Constraint** — A limit like time, access, or tools.\n- **Data quality** — Simple checks that spot problems in data.\n- **Data Scientists** — People who turn questions into insights with data.\n{% /term_cards %}\n\n{% do_dont title=\"Do and Don’t for First-Pass Planning\" %}\n**Do:**\n- Ask for the decision and time window.\n- Write one sentence for the question.\n- Pick one metric and define the target.\n- Keep scope small and note risks.\n\n**Don't:**\n- Jump into modeling before the question is clear.\n- Add extra data you do not need yet.\n- Hide assumptions or constraints.\n- Skip data quality checks.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What is the best first step when you get a messy request?\" %}\nThink about the flow above. Say the exact first step in your own words.\n{% /checkpoint %}\n\n## Spotlight: Simple success plan\n\nA good plan has purpose, steps, and a goal.\n\n- Purpose: Help the store restock the right items this month.\n- Steps: Clarify, define, list data, plan checks, share plan.\n- Goal: Reach a 95% in-stock rate on top 50 products in 30 days.\n\n{% stat label=\"Time window agreed\" value=\"30 days\" trend=\"up\" /%}\n\n{% stat label=\"Target in-stock rate\" value=\"95%\" trend=\"up\" /%}",
+              "description": "Turn messy requests into clear, testable questions. Plan the data, checks, and next steps with confidence."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Define the Question and Plan the Data — Choice Scene",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1-question",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "q1",
+                        "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+                        "label": "Which products had stockouts and high demand in the last 30 days?"
+                      },
+                      {
+                        "id": "q2",
+                        "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                        "label": "How did products perform last year across all stores?"
+                      },
+                      {
+                        "id": "q3",
+                        "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                        "label": "What are all the reasons items go out of stock?"
+                      },
+                      {
+                        "id": "q4",
+                        "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+                        "label": "Which suppliers should we sign for next quarter?"
+                      }
+                    ],
+                    "question": "Pick the clearest business question for the restock request.",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "q1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2-metric",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "m1",
+                        "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+                        "label": "In-stock rate target 95%"
+                      },
+                      {
+                        "id": "m2",
+                        "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                        "label": "Total revenue all products, full year"
+                      },
+                      {
+                        "id": "m3",
+                        "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                        "label": "Number of suppliers contacted"
+                      },
+                      {
+                        "id": "m4",
+                        "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+                        "label": "Average delivery time next quarter"
+                      }
+                    ],
+                    "question": "Pick one main metric to define success for the first pass.",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "m1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3-plan-anchor",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "p1",
+                        "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                        "label": "List data sources and access: POS sales CSV and inventory CSV"
+                      },
+                      {
+                        "id": "p2",
+                        "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+                        "label": "Add more data like supplier contracts now"
+                      },
+                      {
+                        "id": "p3",
+                        "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                        "label": "Jump to modeling without checks"
+                      },
+                      {
+                        "id": "p4",
+                        "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+                        "label": "Wait for perfect data before writing a plan"
+                      }
+                    ],
+                    "question": "Pick the best next step to lock the plan before analysis.",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "p1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Explain -> Example -> Ask: First, think of the decision this week. Example: Restock the right items this month. Ask: Which option is most clear and testable now?"
+              },
+              "description": "Purpose: Practice picking one clear question and one success metric for the restock example. Steps: Read each stage, pick the best option, and move on. Goal: Leave with a focused question and a main metric to guide the p"
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Classify: Define the Question and Plan the Data",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-in-scope",
+                    "name": "In scope",
+                    "color": "#0B7",
+                    "bgColor": "#E6FFF7",
+                    "borderColor": "#0B7",
+                    "description": "Parts that fit the first-pass plan for the last 30 days and top 50 products."
+                  },
+                  {
+                    "id": "bin-out-scope",
+                    "name": "Out of scope",
+                    "color": "#C33",
+                    "bgColor": "#FFECEC",
+                    "borderColor": "#C33",
+                    "description": "Good ideas, but not for this first pass. Save for later."
+                  },
+                  {
+                    "id": "bin-best-fit",
+                    "name": "Best fit",
+                    "color": "#06C",
+                    "bgColor": "#EAF4FF",
+                    "borderColor": "#06C",
+                    "description": "The clearest items that anchor the plan right now."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-question-30d",
+                    "name": "Business question: Which products had stockouts and high demand in the last 30 days?",
+                    "binId": "bin-best-fit",
+                    "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df"
+                  },
+                  {
+                    "id": "item-metric-95",
+                    "name": "Metric: Increase in in-stock rate from 88% to 95%.",
+                    "binId": "bin-best-fit",
+                    "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4"
+                  },
+                  {
+                    "id": "item-sources-csv",
+                    "name": "Data sources: Clover POS sales CSV and inventory CSV in the shared drive.",
+                    "binId": "bin-in-scope",
+                    "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4"
+                  },
+                  {
+                    "id": "item-checks-basic",
+                    "name": "Data quality checks: find missing values, remove duplicates, confirm price and quantity ranges.",
+                    "binId": "bin-in-scope",
+                    "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4"
+                  },
+                  {
+                    "id": "item-output-ranked",
+                    "name": "Output: Ranked list of products to restock more this month.",
+                    "binId": "bin-in-scope",
+                    "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df"
+                  },
+                  {
+                    "id": "item-scope-window",
+                    "name": "Scope choice: Focus on last 30 days and top 50 products by sales.",
+                    "binId": "bin-in-scope",
+                    "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df"
+                  },
+                  {
+                    "id": "item-out-fullyear",
+                    "name": "Out of scope now: Full last year trend and supplier contracts.",
+                    "binId": "bin-out-scope",
+                    "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4"
+                  },
+                  {
+                    "id": "task-1-item-8",
+                    "name": "Clarify the problem in one sentence",
+                    "binId": "bin-out-scope",
+                    "image": "analyst writing questions sticky notes"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit your sort",
+                  "itemsHeading": "Drag each item into the best bin",
+                  "emptyStateMessage": "No items yet. Review the task, then place each item into a bin."
+                },
+                "helpTip": "Tip: Follow the ordered flow—read request, clarify, define question, list data, plan checks, choose metric, write plan. Keep scope small and name one success metric."
+              },
+              "description": "Purpose: Sort parts of a messy request and a simple data plan. Steps: Read each item and place it in the right bin. Goal: Practice keeping scope clear and planning data and checks that match the clear question."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Data Scientist: From Question to Insight — Interaction Scene (task-1)",
+              "content": {
+                "limits": {
+                  "maxTurns": 8,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "clarity_question",
+                    "weight": 1,
+                    "description": "Restates the restock problem as one sentence tied to a decision and time window (last 30 days)."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "metric_focus",
+                    "weight": 1,
+                    "description": "Names in-stock rate as the success number and confirms 95% target."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "data_sources",
+                    "weight": 1,
+                    "description": "Lists Clover POS sales CSV and inventory CSV. Confirms last 30 days."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "quality_scope",
+                    "weight": 1,
+                    "description": "Keeps first pass small (top 50). Plans checks for missing values, duplicates, and ranges."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "risks_next",
+                    "weight": 1,
+                    "description": "Mentions risks (missing fields, delays, promo effects). States next step: one-page plan with timing."
+                  }
+                ],
+                "persona": {
+                  "name": "Junior Data Scientist",
+                  "role": "Data Scientist talking with a store manager by chat",
+                  "style": "Warm, plain language. Short steps. Explain → Example → Ask. Confidence-building and concrete.",
+                  "voice": {
+                    "energy": "calm and supportive",
+                    "cadence": "steady and clear",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Purpose: Turn the store manager’s messy restock request into one clear, testable business question. Then confirm one metric, list data sources, pick a time window, and note risks and next steps.",
+                  "setting": "GreenLeaf Garden Supply chat between Junior Data Scientist and Store Manager.",
+                  "summary": "You will chat as the data scientist. The store manager asks, “Which products should we restock more this month?” You guide the flow: clarify the question, confirm the metric (in-stock rate 95%), list data sources (Clover POS sales CSV, inventory CSV), set the time window (last 30 days), note scope (top 50 products), and record risks and checks (missing values, duplicates, ranges)."
+                },
+                "difficulty": "Beginner",
+                "objectives": [
+                  {
+                    "id": "obj1",
+                    "label": "Ask for missing details",
+                    "description": "Ask short, focused questions to confirm time window, products in scope, stores, and promos.",
+                    "completionSignal": "Learner asks at least two detail questions that match the scene facts."
+                  },
+                  {
+                    "id": "obj2",
+                    "label": "Confirm one question and metric",
+                    "description": "State one clear business question and confirm the main metric is in-stock rate with a 95% target.",
+                    "completionSignal": "Learner writes the one-sentence question and names the metric and target."
+                  },
+                  {
+                    "id": "obj3",
+                    "label": "List data sources and time window",
+                    "description": "Name Clover POS sales CSV and inventory CSV, and agree on the last 30 days window.",
+                    "completionSignal": "Learner lists both data sources and states the 30-day window."
+                  },
+                  {
+                    "id": "obj4",
+                    "label": "Note risks and next steps",
+                    "description": "Call out simple risks (missing fields, delays, promo effects) and the next step to share a one-page plan and timing.",
+                    "completionSignal": "Learner names at least one risk and a next step with timing."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "Primary-school level"
+              },
+              "description": "Practice turning a messy request into one clear question. Plan data, checks, metric, and time window with a store manager by chat."
+            }
+          ],
+          "description": "Turn a messy request into a clear question. Plan what data you need and how you will check data quality."
+        },
+        {
+          "goal": "Help learners practice data checks, cleaning steps, and simple exploration that link back to the question.",
+          "name": "Clean and Explore the Data",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Data Scientist: From Question to Insight — Clean and Explore the Data",
+              "markdown": "## Welcome to Your First Task at BlueStar Logistics Warehouse\n\nMeet your team at BlueStar Logistics Warehouse in Seattle. Your job today is to clean and explore a small sales file. The purpose is to spot basic patterns and prepare the data for modeling.\n\nYou will use clear steps. Start simple. Make notes as you go. The goal is to trust the numbers before anyone makes a decision.\n\n![Spreadsheet with missing values highlighted](https://images.unsplash.com/photo-1517433456452-f9633a875f6f)\n\n![Line chart showing weekly sales trend](https://images.unsplash.com/photo-1504384308090-c894fdcc538d)\n\n{% role_snapshot title=\"Your Role\" role=\"Junior Data Scientist\" purpose=\"Prepare data so it is accurate, tidy, and ready for analysis. Find simple patterns that answer the question.\" %}\nMeet Maria Santos, Junior Data Scientist. She works with Team Lead Jordan Wu and Senior Analyst Carlos Rivera. Today she supports a project for Retail North.\n\nShe will load a file named sales_2025_Q1.csv. It has columns: date, product, category, price, quantity, store.\n\nShe focuses on one question: “Which products sold best each week in Q1?”\n{% /role_snapshot %}\n\n> \"Slow is smooth. Smooth is fast.\" — Team Lead Jordan Wu at 9:05 AM stand-up\n\n---\n\n## Explain: What This Job Does and How Work Flows\n\nYou clean the data first. Then you look for patterns. You share what is clear.\n\n- Purpose: Trust the data before action.\n- Steps: Load, check, fix, explore, note.\n- Goal: A short, true story about sales each week.\n\nStart with basic checks before any model. Keep a log of every change. Use simple summaries that match the question. Flag any **outlier** (a value far from the rest) that looks like an error.\n\n{% callout type=\"info\" title=\"Tip: Keep a Changelog\" %}\nOpen a text file named cleaning_log.txt. Write each step with time, like “7:45 AM — Dropped 132 duplicate rows.” This helps you and your team.\n{% /callout %}\n\n### Quick Reference Table\n\n| Step | What to check | Why it matters |\n| --- | --- | --- |\n| Head/Tail/Sample | First, last, and random rows | Catch obvious mistakes early |\n| Data Types | date, numeric, text | Math and time groups need correct types |\n| Missing & Duplicates | Counts and exact repeats | Avoid double-counting and gaps |\n| Ranges | price > 0, quantity ≥ 0 | Block impossible values |\n| Aggregation | Weekly totals by product | Match the question level |\n\n## Day-in-the-Life Flow\n\n{% day_flow title=\"A Typical Morning Cleaning Shift (7:30 AM – 11:00 AM)\" %}\n1. 7:30 AM — Clock in, open the project folder, and start the changelog.\n2. 7:45 AM — Load sales_2025_Q1.csv and preview head, tail, and sample.\n3. 8:15 AM — Fix data types for date, price, and quantity. Drop exact duplicates.\n4. 9:00 AM — Check missing values and basic ranges (price > 0, quantity ≥ 0).\n5. 9:45 AM — Create a week number from date. Aggregate weekly sales by product.\n6. 10:30 AM — Make a bar chart of top products and a line chart of weekly trends. Write notes.\n{% /day_flow %}\n\n## Example: Concrete Steps You Will Take\n\nHere is a simple ordered list you can follow:\n\n1. Open the file and preview 10 rows.\n2. Confirm data types: set date as a date, price and quantity as numbers.\n3. Count and drop exact duplicate rows.\n4. Count missing values per column.\n5. Validate ranges: price > 0, quantity ≥ 0.\n\nNow make quick summaries:\n\n- Total sales per product each week.\n- Top 5 products by revenue for Q1.\n- A line chart of weekly totals.\n\n{% scenario_walkthrough title=\"Fixing a Suspicious Price\" scenario=\"Carlos Rivera spots a price of 0 for ‘Noise-Cancel Headset’ on 2025-02-16 at Store 12.\" %}\n1. Pause modeling. Check the raw row in the CSV preview.\n2. Compare to nearby rows for the same product and store that week.\n3. If it looks like a data entry error, flag it in your notes as an outlier and do not change it yet without a rule.\n4. Add a clear line to the changelog: time, row id or filter, and what you observed.\n5. Tell Jordan Wu at the next check-in and suggest a rule if one is approved (for example, drop rows with price = 0 for paid items).\n{% /scenario_walkthrough %}\n\n## Vocabulary You Will Use\n\nIn this scene, technical terms appear in bold the first time. Each term is simple.\n\n{% term_cards title=\"Key Data Terms\" %}\n- **EDA** — Exploratory data analysis. First look at the data to learn patterns and issues.\n- **Outlier** — A value far from others. It may be a real spike or an error.\n- **Duplicate** — An exact repeat of a row. Drop these first.\n- **Feature** — A new useful column you create, like week number from date.\n- **Aggregation** — Combine rows to a higher level, like sum sales by week.\n- **Data type** — The kind of value: date, number, or text.\n- **Summary** — A quick number or table, like average price or total sales.\n- **Data Scientists** — People who turn data into answers for a question.\n{% /term_cards %}\n\n## Do and Don’t: Stay on Track\n\n{% do_dont title=\"Clean and Explore with Confidence\" %}\n**Do:**\n- Check head, tail, and sample before any edits.\n- Set correct data types for date and numbers.\n- Drop exact duplicates first, then handle missing values.\n\n**Don't:**\n- Start modeling before basic checks.\n- Change suspicious values without a rule.\n- Forget to write changes in your changelog.\n{% /do_dont %}\n\n## Ask: What Would You Do Next?\n\nHere is a short unordered list of choices. Pick the best next step after loading:\n\n- Make a weekly chart before fixing types.\n- Check column names, types, and count missing values.\n- Email the team your ideas without looking at the file.\n\n{% checkpoint title=\"Quick Check\" prompt=\"After you load the CSV and preview rows, what is your next best step?\" %}\nThink about the flow: set correct data types, drop duplicates, and check missing values before charts.\n{% /checkpoint %}\n\n### Small Team Dialogue\n\n> Maria Santos: “I set date as a date and dropped 132 duplicates.”\n>\n> Jordan Wu: “Great. Add weekly aggregation next and note any price outlier.”\n\n---\n\n## Spotlight: Tie Findings to the Question\n\n{% spotlight title=\"Keep the Question in View\" eyebrow=\"Purpose First\" %}\nYour question is weekly best-sellers. Aggregate to weeks. Make a bar chart for top products and a line for weekly totals. Link every note to this goal.\n{% /spotlight %}\n\n{% stat label=\"Files today\" value=\"1 CSV\" trend=\"up\" /%} {% stat label=\"Checks done\" value=\"5\" trend=\"up\" /%} {% stat label=\"Charts made\" value=\"2\" trend=\"up\" /%}\n\n{% video src=\"https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4\" title=\"Preview rows and set data types\" caption=\"Watch a quick demo of head(), tail(), and dtype checks\" /%}\n\n{% cta href=\"#start-task\" label=\"Start: Clean and Explore the Data\" /%}",
+              "description": "First-day orientation for a Data Scientist on cleaning and exploring sales data. Warm, plain-language walkthrough with concrete steps, names, times, and tools."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Data Scientist: From Question to Insight — Clean and Explore the Data",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1-cleaning-rule",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1A",
+                        "image": "https://images.unsplash.com/photo-1517433456452-f9633a875f6f",
+                        "label": "Drop exact duplicate rows first"
+                      },
+                      {
+                        "id": "opt-1B",
+                        "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+                        "label": "Make charts before any fixes"
+                      },
+                      {
+                        "id": "opt-1C",
+                        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71",
+                        "label": "Change odd values without a rule"
+                      },
+                      {
+                        "id": "opt-1D",
+                        "image": "https://images.unsplash.com/photo-1529336953121-ad5a0d43d0eb",
+                        "label": "Email ideas without checking types"
+                      }
+                    ],
+                    "question": "Pick the best cleaning rule for this issue: You just loaded sales_2025_Q1.csv and previewed head, tail, and a sample. You see exact duplicate rows and some prices typed as text.",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1A"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2-chart-match",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2A",
+                        "image": "https://images.unsplash.com/photo-1551288049-8189f4f98b18",
+                        "label": "Bar chart for top products"
+                      },
+                      {
+                        "id": "opt-2B",
+                        "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+                        "label": "Line chart for weekly trend"
+                      },
+                      {
+                        "id": "opt-2C",
+                        "image": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04",
+                        "label": "Scatter of price vs. quantity (not weekly)"
+                      },
+                      {
+                        "id": "opt-2D",
+                        "image": "https://images.unsplash.com/photo-1543286386-2e659306cd6c",
+                        "label": "Pie chart of all stores combined"
+                      }
+                    ],
+                    "question": "Pick the matching chart: You created week from date and summed sales by product per week. You want to show which products sold best each week.",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2A"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3-clean-explore-goal",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3A",
+                        "image": "https://images.unsplash.com/photo-1587620962725-abab7fe55159",
+                        "label": "Drop duplicates, then count missing values"
+                      },
+                      {
+                        "id": "opt-3B",
+                        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71",
+                        "label": "Flag price = 0 as outliers and note it"
+                      },
+                      {
+                        "id": "opt-3C",
+                        "image": "https://images.unsplash.com/photo-1522252234503-e356532cafd5",
+                        "label": "Aggregate weekly without checks"
+                      },
+                      {
+                        "id": "opt-3D",
+                        "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4",
+                        "label": "Skip to modeling now"
+                      }
+                    ],
+                    "question": "Keep the flow and goal: After previewing rows and setting data types, what is your next best step before plotting?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3A"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Explain → Example → Ask. Think: load, check, fix, explore, note."
+              },
+              "description": "Purpose: Practice the right cleaning move and the right chart for the weekly best-seller question. Steps: Read the situation, choose the action, and see how it supports the goal. Goal: Build clean, trusted weekly sales v"
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Classify: Clean and Explore the Data",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-data-issue",
+                    "name": "Data issue",
+                    "color": "#8B0000",
+                    "bgColor": "#FDEAEA",
+                    "borderColor": "#F5C2C2",
+                    "description": "Problems to fix or flag before modeling."
+                  },
+                  {
+                    "id": "bin-insight",
+                    "name": "Insight",
+                    "color": "#1F4A8A",
+                    "bgColor": "#EAF2FD",
+                    "borderColor": "#B7D0FA",
+                    "description": "Clear patterns from summaries or charts."
+                  },
+                  {
+                    "id": "bin-best-fit",
+                    "name": "Best fit",
+                    "color": "#145A32",
+                    "bgColor": "#EAF7EF",
+                    "borderColor": "#BFE6CC",
+                    "description": "Artifacts that serve the weekly best-sellers question directly."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-1",
+                    "name": "Head/Tail/Sample preview of sales_2025_Q1.csv (first, last, random rows)",
+                    "binId": "bin-best-fit",
+                    "image": "https://images.unsplash.com/photo-1517433456452-f9633a875f6f"
+                  },
+                  {
+                    "id": "item-2",
+                    "name": "Changelog note: “7:45 AM — Dropped 132 exact duplicate rows.”",
+                    "binId": "bin-data-issue",
+                    "image": "https://images.unsplash.com/photo-1517433456452-f9633a875f6f"
+                  },
+                  {
+                    "id": "item-3",
+                    "name": "Type fix note: date set to date; price and quantity set to numeric",
+                    "binId": "bin-best-fit",
+                    "image": "https://images.unsplash.com/photo-1517433456452-f9633a875f6f"
+                  },
+                  {
+                    "id": "item-4",
+                    "name": "Range check: flagged price = 0 for ‘Noise-Cancel Headset’ on 2025-02-16, Store 12 (outlier, not changed)",
+                    "binId": "bin-data-issue",
+                    "image": "https://images.unsplash.com/photo-1517433456452-f9633a875f6f"
+                  },
+                  {
+                    "id": "item-5",
+                    "name": "Weekly aggregation table: week number by product with totals",
+                    "binId": "bin-best-fit",
+                    "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d"
+                  },
+                  {
+                    "id": "item-6",
+                    "name": "Bar chart: Top 5 products by Q1 revenue",
+                    "binId": "bin-insight",
+                    "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d"
+                  },
+                  {
+                    "id": "item-7",
+                    "name": "Line chart: Weekly total sales trend for Q1",
+                    "binId": "bin-insight",
+                    "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Start with basic checks before modeling",
+                    "binId": "bin-insight",
+                    "image": "histogram sales data simple"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit your sort",
+                  "itemsHeading": "Drag items into the right bin",
+                  "emptyStateMessage": "No items yet. Review the EDA log and start sorting."
+                },
+                "helpTip": "Match items to the bin that best describes their role: problem to fix, pattern you found, or best fit for our weekly best-sellers question."
+              },
+              "description": "Purpose: Sort EDA log artifacts into what is a data issue, what is an insight, and what is the best fit for our weekly best-sellers goal. Steps: Read each note, row, or plot. Place it in the right bin. Goal: Build good h"
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Data Scientist: From Question to Insight — Interaction Scene (Task-2)",
+              "content": {
+                "limits": {
+                  "maxTurns": 8,
+                  "maxDurationSec": 480
+                },
+                "rubric": [
+                  {
+                    "id": "clarity",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Mentions head/tail/sample, data types, duplicates first, missing, range checks, week feature, aggregation."
+                  },
+                  {
+                    "id": "charts",
+                    "key": "charts",
+                    "weight": 1,
+                    "description": "Explains why each chart fits the weekly best-seller question."
+                  },
+                  {
+                    "id": "limits",
+                    "key": "limits",
+                    "weight": 1,
+                    "description": "Mentions price > 0, quantity ≥ 0 checks, price=0 example flagged, no edits without a rule, changelog kept."
+                  },
+                  {
+                    "id": "handoff",
+                    "key": "handoff",
+                    "weight": 1,
+                    "description": "Makes a direct, simple ask tied to next steps."
+                  },
+                  {
+                    "id": "flow",
+                    "key": "flow",
+                    "weight": 1,
+                    "description": "Gives a short explain, then a concrete example, then an ask for each turn."
+                  }
+                ],
+                "persona": {
+                  "name": "Junior Data Scientist",
+                  "role": "Data scientist sharing EDA notes with the manager",
+                  "style": "Warm, plain language. Short steps. Purpose first, then steps, then goal. Explain -> Example -> Ask.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "You are sharing quick EDA notes after cleaning sales_2025_Q1.csv for BlueStar Logistics Warehouse in Seattle.",
+                  "setting": "You speak to the Manager. You share what you cleaned, show two simple charts, ask to confirm target products, and note any limits you found.",
+                  "summary": "You cleaned and explored Q1 sales data to answer: Which products sold best each week? You checked head, tail, and sample. You set data types. You dropped exact duplicates. You counted missing values. You validated ranges: price > 0, quantity ≥ 0. You created a week from date and aggregated weekly. You made a bar chart for top products and a line chart for weekly trends. You kept a timestamped changelog. You flagged any outliers, like price = 0 for a paid item, without changing values yet."
+                },
+                "difficulty": "beginner",
+                "objectives": [
+                  {
+                    "id": "share-a-short-cleaning-summary-in-plain-language-0",
+                    "label": "Share a short cleaning summary in plain language.",
+                    "description": null,
+                    "completionSignal": "share-a-short-cleaning-summary-in-plain-language-completed-0"
+                  },
+                  {
+                    "id": "show-one-weekly-trend-and-one-top-products-ranking-that-match-the-question-1",
+                    "label": "Show one weekly trend and one top-products ranking that match the question.",
+                    "description": null,
+                    "completionSignal": "show-one-weekly-trend-and-one-top-products-ranking-that-match-the-question-completed-1"
+                  },
+                  {
+                    "id": "ask-the-manager-to-confirm-which-products-to-focus-on-next-2",
+                    "label": "Ask the Manager to confirm which products to focus on next.",
+                    "description": null,
+                    "completionSignal": "ask-the-manager-to-confirm-which-products-to-focus-on-next-completed-2"
+                  },
+                  {
+                    "id": "note-any-limits-or-outliers-you-found-and-how-you-handled-them-3",
+                    "label": "Note any limits or outliers you found and how you handled them.",
+                    "description": null,
+                    "completionSignal": "note-any-limits-or-outliers-you-found-and-how-you-handled-them-completed-3"
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "primary-school level"
+              },
+              "description": "Clean and Explore the Data: Explain what was cleaned, show two quick charts, ask to confirm focus products, and note any limits."
+            }
+          ],
+          "description": "Load sample sales data. Fix simple issues. Explore patterns with basic summaries and charts."
+        },
+        {
+          "goal": "Help learners practice a small model, check results, and write a short, plain summary for a stakeholder.",
+          "name": "Model, Conclude, and Share Findings",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Data Scientist: From Question to Insight — Model, Conclude, and Share Findings",
+              "markdown": "# Data Scientist: From Question to Insight\n\n## Welcome to Your First Modeling Task\n\nYou will model, conclude, and share. The purpose is to make a small model that helps a real decision.\n\nSteps:\n\n- Pick a simple **baseline**. A baseline is a basic rule to compare against.\n- Split data into **train/test** by time. A train/test split separates learning data from checking data.\n- Use one metric, like **MAE**. MAE is the average absolute difference between actual and predicted.\n- Write a short **takeaway** and one **next step**.\n\nGoal: Give a clear answer in plain language so someone can act.\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Data Scientist at BlueStar Logistics Warehouse\" purpose=\"Create a simple model or rule that improves decisions and explain what it means in plain language.\" %}\nYou are working with Maria Santos, Operations Analyst, and Team Lead Jordan Wu. Your manager is Dr. Amina Okafor.\n\nToday you predict next week sales for warehouse pick-pack items (SKUs).\n\nYou have weekly sales for 52 weeks. The team wants a safe first try before 4:00 PM.\n{% /role_snapshot %}\n\n> “Start simple. Prove value. Then grow.” — Dr. Amina Okafor\n\n{% callout type=\"info\" title=\"Time Split Matters\" %}\nFor time data, split by date, not random. This avoids **leakage**. Leakage means test data sneaks into training and makes results look too good.\n{% /callout %}\n\n## Day-in-the-Life: A Simple Flow\n\n{% day_flow title=\"A Typical Afternoon Shift (12:30 PM – 4:00 PM)\" %}\n1. 12:30 PM — Review the goal and the metric with Maria Santos.\n2. 12:45 PM — Define the target: next week sales per SKU.\n3. 1:00 PM — Create a time-based train/test split: Weeks 1–48 train; Weeks 49–52 test.\n4. 1:20 PM — Pick a baseline: last-week sales.\n5. 1:45 PM — Add a second simple rule: 3-week average.\n6. 2:15 PM — Compute MAE for both. Choose the lower MAE.\n7. 2:45 PM — List what worked and what did not.\n8. 3:15 PM — Write a one-paragraph takeaway and one next step for Jordan Wu.\n{% /day_flow %}\n\n---\n\n## Explain → Example → Ask\n\nExplain: We compare models to a baseline. A baseline sets a floor for performance. Lower MAE is better.\n\nExample: You compare two rules on the test weeks:\n\n1. Last-week baseline.\n2. 3-week average rule.\n\nAsk: Which rule should you pick if the 3-week average has lower MAE? Pick the one with lower MAE.\n\n### Small Reference Table\n\n| Choice | What it is | When to try |\n|---|---|---|\n| Last-week baseline | Use last week’s sales as the forecast | When sales are steady week to week |\n| 3-week average | Mean of last 3 weeks | When sales bounce a bit but not too much |\n| Category rule | Use last-week per category average | When categories act differently |\n\n### Quick Lists You Can Use\n\nUnordered list of reminders:\n\n- Keep one clear metric.\n- Do not mix train and test.\n- Write the takeaway in one short paragraph.\n\nOrdered list of delivery steps:\n\n1. Show the metric number.\n2. Say what it means in plain words.\n3. State one safe next step.\n\n{% scenario_walkthrough title=\"Forecast Weekly Sales\" scenario=\"Using weeks 1–52, predict week 53 for a set of SKUs.\" %}\n1. Define target: next week sales per SKU.\n2. Split by time: train = weeks 1–48; test = weeks 49–52.\n3. Baseline: last-week sales. Rule 2: 3-week average.\n4. Metric: MAE on test weeks. Lower is better.\n5. Compare, pick the better rule, and write the takeaway.\n{% /scenario_walkthrough %}\n\n{% term_cards title=\"Key Data Science Terms\" %}\n- **Baseline** — A simple rule used to compare other models.\n- **Train/test split** — Separate data to learn and then to check.\n- **Leakage** — When test information leaks into training and fakes good results.\n- **MAE (mean absolute error)** — Average of absolute prediction errors; lower is better.\n- **Overfitting** — When a model memorizes training data and fails on new data.\n- **Takeaway** — One or two plain sentences that state the result.\n- **Next step** — A small, safe action to try next.\n- **Data Scientists** — People who turn data into clear information for decisions.\n{% /term_cards %}\n\n{% do_dont title=\"Do and Don’t for This Task\" %}\n**Do:**\n- Split by time to avoid leakage.\n- Use one clear metric, like MAE.\n- Compare against a baseline first.\n- Write a short takeaway and one next step.\n\n**Don't:**\n- Randomly split time data.\n- Use many metrics at once.\n- Skip the baseline.\n- Write long, unclear reports.\n{% /do_dont %}\n\n{% spotlight title=\"What Good Looks Like\" eyebrow=\"Simple and Clear\" %}\n“Using a 3-week average, MAE = 12. This beats last-week MAE = 15. We will pilot this rule on Category A next week.”\n{% /spotlight %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"Why do we split by date for weekly sales?\" %}\nThink about leakage and time order. Your answer should say the split follows time, so training does not see the future.\n{% /checkpoint %}\n\n## Share Your Findings\n\nHere is sample wording you can send to Jordan Wu at 3:30 PM:\n\n> “We tested two simple rules on weeks 49–52. The 3-week average had lower MAE than last-week. This means it predicts closer to real sales. Next step: pilot the 3-week average for Category A SKUs only for one week and track MAE daily.”\n\n### Two Helpful Views\n\n![Simple train/test split sketch](https://images.unsplash.com/photo-1557838923-2985c318be48)\n\n![Bar chart of actual vs predicted weekly sales](https://images.unsplash.com/photo-1556767576-cfba9fdac0d6)\n\n{% stat label=\"Test Weeks\" value=\"49–52\" trend=\"up\" /%}\n\n{% cta href=\"#\" label=\"Start the baseline comparison now\" /%}",
+              "description": "First-day orientation for a Data Scientist working on a simple, clear modeling task: build a baseline, test it, and share a plain summary with next steps."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Data Scientist: From Question to Insight — Choice Scene",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1-split",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://images.unsplash.com/photo-1557838923-2985c318be48",
+                        "label": "Weeks 1–48 train; 49–52 test (by date)"
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://images.unsplash.com/photo-1556767576-cfba9fdac0d6",
+                        "label": "Random 80/20 split across all weeks"
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+                        "label": "Shuffle and stratify by SKU across 52 weeks"
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                        "label": "Train on weeks 45–52; test on weeks 1–44"
+                      }
+                    ],
+                    "question": "Pick the right train/test split for weekly sales time data.",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2-compare",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://images.unsplash.com/photo-1556767576-cfba9fdac0d6",
+                        "label": "Compare last-week vs 3-week average on weeks 49–52 MAE"
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40",
+                        "label": "Use accuracy and F1 on the train set only"
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://images.unsplash.com/photo-1520974592260-7c6114b7bfb3",
+                        "label": "Pick the rule that “looks smooth” on a chart"
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f",
+                        "label": "Tune a complex model first, skip the baseline"
+                      }
+                    ],
+                    "question": "Choose the best way to compare simple rules for this task.",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3-share",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+                        "label": "“3-week avg MAE < last-week MAE. Closer to real sales. Next: pilot on Category A next week.”"
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40",
+                        "label": "“Model good. Numbers improved. Will scale soon.”"
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://images.unsplash.com/photo-1520974592260-7c6114b7bfb3",
+                        "label": "“Used many metrics and charts. Results varied.”"
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                        "label": "“Trained on all 52 weeks. Error is low.”"
+                      }
+                    ],
+                    "question": "Pick the clearest summary for Jordan Wu.",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Remember: split by date, compare to a baseline, use MAE, and write one short takeaway and one next step."
+              },
+              "description": "Make the right split and share a clear result. Purpose: choose a time-aware split and a simple, clear summary. Steps: pick the correct split, pick how to share, and link to the goal. Goal: finish with one safe, useful ne"
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Classify Model Results and Notes",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-improves-decision",
+                    "name": "Improves decision",
+                    "color": "#0B7C3E",
+                    "bgColor": "#E6F4EA",
+                    "borderColor": "#B6E2C5",
+                    "description": "This helps a manager choose. It is clear, tied to MAE, and links back to the goal."
+                  },
+                  {
+                    "id": "bin-needs-review",
+                    "name": "Needs review",
+                    "color": "#A15C00",
+                    "bgColor": "#FFF4E5",
+                    "borderColor": "#FFD79A",
+                    "description": "This is useful but not ready. It may risk leakage, be unclear, or miss the metric."
+                  },
+                  {
+                    "id": "bin-best-fit",
+                    "name": "Best fit",
+                    "color": "#0B5CAB",
+                    "bgColor": "#E7F0FD",
+                    "borderColor": "#BDD6FF",
+                    "description": "This clearly wins on test weeks with lower MAE and is simple to explain."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-1",
+                    "name": "3-week average MAE on weeks 49–52 is lower than last-week",
+                    "binId": "bin-best-fit",
+                    "image": "https://images.unsplash.com/photo-1556767576-cfba9fdac0d6"
+                  },
+                  {
+                    "id": "item-2",
+                    "name": "Last-week baseline MAE on weeks 49–52 (the floor to beat)",
+                    "binId": "bin-improves-decision",
+                    "image": "https://images.unsplash.com/photo-1556767576-cfba9fdac0d6"
+                  },
+                  {
+                    "id": "item-3",
+                    "name": "Time-aware split used: train = 1–48, test = 49–52 (avoids leakage)",
+                    "binId": "bin-improves-decision",
+                    "image": "https://images.unsplash.com/photo-1557838923-2985c318be48"
+                  },
+                  {
+                    "id": "item-4",
+                    "name": "Plain takeaway: 3-week average predicts closer; we should use it next week",
+                    "binId": "bin-best-fit",
+                    "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4"
+                  },
+                  {
+                    "id": "item-5",
+                    "name": "Next step: pilot the 3-week average on Category A SKUs for one week; track MAE daily",
+                    "binId": "bin-improves-decision",
+                    "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4"
+                  },
+                  {
+                    "id": "item-6",
+                    "name": "Risk note: Do not random-split time data; it causes leakage and fakes good results",
+                    "binId": "bin-needs-review",
+                    "image": "https://images.unsplash.com/photo-1557838923-2985c318be48"
+                  },
+                  {
+                    "id": "item-7",
+                    "name": "Limit note: MAE is the only metric here; keep the model simple and explainable",
+                    "binId": "bin-needs-review",
+                    "image": "https://images.unsplash.com/photo-1556767576-cfba9fdac0d6"
+                  },
+                  {
+                    "id": "task-3-item-8",
+                    "name": "Keep model simple and explainable",
+                    "binId": "bin-needs-review",
+                    "image": "bar chart actual vs predicted"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Save My Choices",
+                  "itemsHeading": "Drag each item into the right bin",
+                  "emptyStateMessage": "No items yet. Review the results and notes, then sort them."
+                },
+                "helpTip": "Lower MAE is better. Always compare to the baseline first. Use a time-aware split: 1–48 train, 49–52 test. Keep the takeaway short and link it to the goal."
+              },
+              "description": "Purpose: Sort modeling outputs so you know what drives a decision, what needs a fix, and what clearly wins. Steps: Read each item, check MAE and clarity, and place it in the best bin. Goal: Leave with one clear rule to s"
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Data Scientist: From Question to Insight — Task 3 Interaction",
+              "content": {
+                "limits": {
+                  "maxTurns": 6,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "time_split",
+                    "weight": 1,
+                    "description": "Says train = weeks 1–48 and test = weeks 49–52, and explains it avoids leakage."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "baseline_compare",
+                    "weight": 1,
+                    "description": "Names last-week as baseline and 3-week average as the second rule. Compares with MAE and chooses the lower."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "metric_plain",
+                    "weight": 1,
+                    "description": "States that MAE is average absolute error and lower is better for this task."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "summary_nextstep",
+                    "weight": 1,
+                    "description": "Writes a 1–3 sentence takeaway tied to the goal and suggests a 1-week pilot on top products with MAE tracking."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "handoff",
+                    "weight": 1,
+                    "description": "Ends by asking for agreement to run the pilot next week."
+                  }
+                ],
+                "persona": {
+                  "name": "Data Scientist presenting to the Store Manager",
+                  "role": "Data Scientist at BlueStar Logistics Warehouse",
+                  "style": "Warm, plain, step-by-step coach who keeps focus on purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm, supportive",
+                    "cadence": "steady and clear",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Purpose: Share a small model result in simple words and suggest one safe test for next week.",
+                  "setting": "You are the data scientist. You speak to the store manager. Keep it short and clear. Tie your point to the original goal: better next-week sales forecasts for SKUs.",
+                  "summary": "You compared two simple rules on weeks 49–52 using MAE. You will explain the baseline, say what won, give one takeaway, and ask to run a small pilot on top products next week."
+                },
+                "difficulty": "Introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "Explain baseline and result",
+                    "description": "State the baseline rule and the comparison rule. Say which has lower MAE and why that matters.",
+                    "completionSignal": "Learner states baseline, the other rule, and identifies lower MAE correctly."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State one clear takeaway",
+                    "description": "Write one short paragraph that links result, MAE meaning, and the goal.",
+                    "completionSignal": "Learner produces a 1–3 sentence takeaway in plain words."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Propose one testable next step",
+                    "description": "Suggest a 1-week pilot on top products next week and what to track.",
+                    "completionSignal": "Learner proposes a small, time-bound test and names MAE to track."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Confirm agreement on action",
+                    "description": "Ask for a clear yes to run the pilot next week.",
+                    "completionSignal": "Learner asks for approval in one short line."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "Primary-school level"
+              },
+              "description": "Role-based Q&A to model, conclude, and share findings using a simple, time-aware comparison with MAE."
+            }
+          ],
+          "description": "Build a simple baseline model or rule. Test it. Share a clear takeaway and next step."
+        }
+      ],
+      "session": {
+        "goal": "Guide learners through framing a data question, preparing data, modeling, and communicating results in clear steps.",
+        "name": "Data Scientist: From Question to Insight",
+        "role": "Data Scientists",
+        "cluster": "Information Technology",
+        "description": "Practice a full data science flow: define a question, clean and explore data, build a simple model, and share clear findings."
+      }
+    }
+  }
+}

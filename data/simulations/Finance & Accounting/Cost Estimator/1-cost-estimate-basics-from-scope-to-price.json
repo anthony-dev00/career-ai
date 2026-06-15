@@ -1,0 +1,1886 @@
+{
+  "cluster": "Finance & Accounting",
+  "role": "Cost Estimator",
+  "variantIndex": 1,
+  "name": "Cost Estimate Basics: From Scope to Price",
+  "description": "You will build, check, and explain a simple cost estimate. You will practice facts, sorting, and a short stakeholder chat.",
+  "goal": "Learn core steps to create and explain a basic cost estimate.",
+  "hasImage": true,
+  "imageUrl": "https://www.wbdg.org/images/estimating_02.png",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T17:43:14.261Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Convert inputs into item costs with clear math and traceability.",
+        "name": "Build the Model: Quantities, Rates, Overheads",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Cost Estimate Basics: From Scope to Price",
+            "markdown": "## Cost Estimate Basics: From Scope to Price\n\n{% role_snapshot title=\"Your Role\" role=\"Cost Estimator\" purpose=\"Build a clear, traceable bottom-up model\" %}\nYou work at NorthRiver Fabrication.\n\nYou report to Senior Estimator Maria Chen.\n\nYou partner with Project Engineer David Patel.\n{% /role_snapshot %}\n\nYou help the team make good money choices.\n\nA clear model prevents surprises.\n\nYou show where each number comes from.\n\n---\n\n## Why this task matters\n\nYou set a trusted base cost.\n\nLeaders use it to approve work.\n\nVendors and teams plan from it.\n\n{% spotlight title=\"Main Goal\" eyebrow=\"Stay focused\" %}\nBuild the Model: Quantities, Rates, Overheads. Keep inputs, calcs, and outputs separate.\n{% /spotlight %}\n\n---\n\n## Key tools and terms\n\nYou use a spreadsheet with three tabs.\n\nTab names are Inputs, Calcs, and Outputs.\n\nYou label each tab clearly.\n\n{% term_cards title=\"Words you use today\" %}\n- **Cost Estimators** — People who build cost models for projects.\n- **Unit cost** — Cost for one item. Example: $4.00 for one steel piece.\n- **BOM** — Bill of Materials. A list of parts and quantities.\n- **Labor standards** — Hours needed for a task per unit.\n- **Overhead rate** — Percent added for indirect costs, like admin or rent.\n- **Contingency** — Percent for unknown risk after base cost is set.\n- **Priority** — What you do first when time is tight.\n- **Handoff** — What you give the next person when you finish.\n- **Next step** — The very next action in the workflow.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Keep things traceable\" %}\nWrite the source beside each input value.\n\nUse the given rate exactly as stated.\n\nLock formulas to prevent edits.\n{% /callout %}\n\n{% stat label=\"Tabs\" value=\"3\" /%} {% stat label=\"Overhead rate\" value=\"20%\" /%} {% stat label=\"Contingency\" value=\"5%\" /%} {% stat label=\"Break time\" value=\"10:30 AM\" /%}\n\n---\n\n## A typical morning flow\n\n{% day_flow title=\"8:00 AM to 12:00 PM\" %}\n1. 8:00 AM — Open the file. Review the goal for 2 minutes.\n2. 8:10 AM — Set Input tabs for quantities, rates, and assumptions.\n3. 8:30 AM — Enter material quantities from the BOM.\n4. 9:00 AM — Enter labor hours from labor standards.\n5. 9:30 AM — Multiply quantities by unit costs to get line totals.\n6. 10:00 AM — Apply overhead using the overhead rate.\n7. 10:15 AM — Add contingency using the stated percent.\n8. 10:30 AM — Quick math and units check. Take a 10 minute break.\n9. 11:00 AM — Record sources and assumptions beside each line.\n10. 11:30 AM — Prepare Outputs for review with Maria Chen.\n{% /day_flow %}\n\n---\n\n## Example: build the bracket estimate\n\nYou estimate one bracket.\n\nUse these inputs exactly.\n\nKeep inputs, calcs, and outputs separate.\n\n- The bracket uses 2 steel pieces per unit at $4.00 each.\n- Labor is 0.25 hours per unit at $24 per hour.\n- Overhead rate is 20%.\n- Contingency is 5%.\n\n{% scenario_walkthrough title=\"Step-by-step math\" scenario=\"Bracket estimate with given rates\" %}\n1. Inputs — List 2 pieces steel/unit from BOM. Source: Vendor quote 3/04.\n2. Materials — Multiply 2 × $4.00 = $8.00 per unit.\n3. Labor — Multiply 0.25 hr × $24/hr = $6.00 per unit.\n4. Base cost — Add materials $8.00 + labor $6.00 = $14.00.\n5. Overhead — Apply 20% to the base cost: $14.00 × 0.20 = $2.80.\n6. Subtotal — Add base and overhead: $14.00 + $2.80 = $16.80.\n7. Contingency — Apply 5% to the base cost only: $14.00 × 0.05 = $0.70.\n8. Total — Add subtotal $16.80 + contingency $0.70 = $17.50 per unit.\n9. Trace — Write each source and assumption beside each line.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Good practice vs. risky moves\" %}\n**Do:**\n- Use given rates exactly as stated.\n- Apply contingency after the base cost is set.\n- Record the source beside each number.\n- Check units and formulas before sharing.\n\n**Don't:**\n- Change a rate without a note from Maria Chen.\n- Apply overhead to the wrong base.\n- Mix inputs, calcs, and outputs in one tab.\n- Share a file before a quick check.\n{% /do_dont %}\n\n---\n\n## Quick checks before handoff\n\nYou prepare a clean handoff to David Patel.\n\nYou include the Outputs tab link and notes.\n\nYou state the next step clearly.\n\n- Outputs show $17.50 per unit.\n- Assumptions note: 2 pieces/unit, 0.25 hours/unit.\n- Sources: Vendor quote 3/04, Labor standards 2026 sheet.\n- Priority: Fix any unit errors before style changes.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What percent is the overhead rate in this example?\" %}\nAnswer using the numbers above.\n{% /checkpoint %}\n\n{% callout type=\"warning\" title=\"Units matter\" %}\nHours must be in hours, not minutes.\n\nCosts must be per unit unless noted.\n\nMismatch breaks the math.\n{% /callout %}",
+            "description": "Day 1 orientation handbook for Cost Estimators: Build the Model—Quantities, Rates, Overheads. Learn the workflow, terms, math, and decisions using a clear example and step-by-step guidance."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Quick Check: Overhead Base and Steps",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://www.rsmeans.com/media/amasty/blog/cache/_/R/1100/614/_RSM-BL-CNT-Bottom-Up-Estimating.jpg",
+                      "label": "Overhead uses the base cost."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://www.wbdg.org/images/estimating_01.png",
+                      "label": "Overhead uses the subtotal with contingency."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://images.squarespace-cdn.com/content/v1/62fad66eaa66267db56b5c72/3b0db8d6-c07f-473c-9f4f-d87730b62bbe/warehouse+3pl+medium.jpeg",
+                      "label": "Only the Project Engineer sets overhead."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://ajelix.com/wp-content/uploads/2024/06/data-table-for-roi-calculation.webp",
+                      "label": "Overhead rate changes each hour."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2020/01/ExcelAddTab.jpg",
+                      "label": "Overhead applies before materials are entered."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://www.rsmeans.com/media/amasty/blog/cache/_/R/1100/614/_RSM-BL-CNT-Bottom-Up-Estimating.jpg",
+                      "label": "Overhead rate is 20%."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://www.wbdg.org/images/estimating_01.png",
+                      "label": "Overhead rate is 12%."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://i0.wp.com/4bt.us/wp-content/uploads/2022/07/Construction-Cost-Data-Research-2.png?resize=1170,750&ssl=1",
+                      "label": "Contingency rate is 20%."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://psu.pb.unizin.org/app/uploads/sites/310/2018/12/Fig-9-2-1024x711.png",
+                      "label": "Maria Chen changes rates each morning."
+                    },
+                    {
+                      "id": "opt-2e",
+                      "image": "https://www.nasa.gov/wp-content/uploads/2023/06/79661-2015-nasa-cost-estimating-handbook-cover.jpg?w=320",
+                      "label": "Rates come from the NASA guide today."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://cdn.corporatefinanceinstitute.com/assets/monthly-cash-flow-model-output-1024x438.png",
+                      "label": "Base cost is $14.00 per unit."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://media.wallstreetprep.com/uploads/2022/01/19183626/ROI-Calculation-Example-1.jpg",
+                      "label": "Base cost is $16.80 per unit."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://amoeboids.com/wp-content/uploads/2025/07/Best-practices-for-project-contingency-management-infographic1-977x1024.webp",
+                      "label": "Base cost includes contingency."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://www.wbdg.org/images/estimating_01.png",
+                      "label": "Base cost adds rent and admin."
+                    },
+                    {
+                      "id": "opt-3e",
+                      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2020/01/ExcelScrollTabArrows.jpg",
+                      "label": "Base cost is set after outputs."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Look for exact words and numbers."
+            },
+            "description": "You just read how to build the model. Pick the statement that matches the description. You can look at the side panel anytime."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort: Inputs vs. Calculations",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-inputs",
+                  "name": "Inputs",
+                  "color": "#0B6E99",
+                  "bgColor": "#E6F4FA",
+                  "borderColor": "#0B6E99",
+                  "description": "Numbers you receive and record with a source. No math yet."
+                },
+                {
+                  "id": "bin-calcs",
+                  "name": "Calculations",
+                  "color": "#2E7D32",
+                  "bgColor": "#E8F5E9",
+                  "borderColor": "#2E7D32",
+                  "description": "Math steps you perform using the inputs."
+                },
+                {
+                  "id": "task-2-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-bom-2-pieces-4",
+                  "name": "The bracket uses 2 steel pieces at $4.00 each.",
+                  "binId": "bin-inputs",
+                  "image": "https://www.xappex.com/wp-content/uploads/2025/11/Bill-of-Materials-Template.webp"
+                },
+                {
+                  "id": "item-labor-025hr-24hr",
+                  "name": "Labor is 0.25 hours at $24 per hour.",
+                  "binId": "bin-inputs",
+                  "image": "https://www.tacticalprojectmanager.com/wp-content/uploads/2021/02/project-budget-weekly-hours.png"
+                },
+                {
+                  "id": "item-oh-rate-20",
+                  "name": "Overhead rate is 20%.",
+                  "binId": "bin-inputs",
+                  "image": "https://zebrabi.com/wp-content/uploads/2023/01/budget-vs-actual-variance-analysis-excel-with-forecast.png"
+                },
+                {
+                  "id": "item-cont-5",
+                  "name": "Contingency is 5%.",
+                  "binId": "bin-inputs",
+                  "image": "https://www.cubesoftware.com/hubfs/budget-variance-analysis%20(1).webp"
+                },
+                {
+                  "id": "item-mat-multiply",
+                  "name": "Multiply 2 × $4.00 = $8.00 materials.",
+                  "binId": "bin-calcs",
+                  "image": "https://cdn.open-pr.com/L/8/L807983105_g.jpg"
+                },
+                {
+                  "id": "item-labor-multiply",
+                  "name": "Multiply 0.25 hr × $24/hr = $6.00 labor.",
+                  "binId": "bin-calcs",
+                  "image": "https://www.tacticalprojectmanager.com/wp-content/uploads/2021/02/project-budget-weekly-hours.png"
+                },
+                {
+                  "id": "item-oh-apply",
+                  "name": "Apply 20% overhead to the base cost.",
+                  "binId": "bin-calcs",
+                  "image": "https://ascsoftware.com/wp-content/uploads/2026/01/accurate-manufacturing-overhead-calculation-2025-07-07T191230.067Z.png"
+                },
+                {
+                  "id": "item-cont-apply",
+                  "name": "Apply 5% contingency after the base cost is set.",
+                  "binId": "bin-calcs",
+                  "image": "https://cdn.corporatefinanceinstitute.com/assets/monthly-cash-flow-model-output-1024x438.png"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "Drag items into bins to start."
+              },
+              "helpTip": "You keep inputs and calculations separate. You use the given rates exactly as stated. You record sources beside inputs."
+            },
+            "description": "You keep the model clean and clear. You sort each card into the right bin. This builds your confidence and speed."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice Chat: Explain Your Bracket Cost Model",
+            "content": {
+              "limits": {
+                "maxTurns": 10,
+                "maxDurationSec": 300
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "accuracy_materials",
+                  "weight": 1,
+                  "description": "Gives the exact numbers and result."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_labor",
+                  "weight": 1,
+                  "description": "Gives the exact numbers and result."
+                },
+                {
+                  "id": "r3",
+                  "key": "placement_oh_cont",
+                  "weight": 1,
+                  "description": "States order and where each applies."
+                },
+                {
+                  "id": "r4",
+                  "key": "workflow_next",
+                  "weight": 1,
+                  "description": "Mentions tabs separation and recording sources."
+                }
+              ],
+              "persona": {
+                "name": "Peer Reviewer",
+                "role": "Cost Estimator — Peer Reviewer at NorthRiver Fabrication",
+                "style": "Friendly, patient coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, let’s walk through your bracket model. I want the key math and steps.",
+                "setting": "You are a Cost Estimator at NorthRiver Fabrication. You speak with a peer reviewer before sharing with Senior Estimator Maria Chen.",
+                "summary": "You will explain the unit cost math for materials. You will explain the labor cost math. You will tell where **Overhead rate** and **Contingency** apply. You will name the best next step in Build the Model: quantities, rates, overheads."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the unit cost math for materials",
+                  "description": "Say: 2 pieces × $4.00 = $8.00 per unit.",
+                  "completionSignal": "Learner states the exact materials math."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State the labor cost math",
+                  "description": "Say: 0.25 hr × $24/hr = $6.00 per unit.",
+                  "completionSignal": "Learner states the exact labor math."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State where overhead and contingency apply",
+                  "description": "Say: Apply **Overhead rate** 20% to base cost. Apply **Contingency** 5% after base cost is set, to base cost only.",
+                  "completionSignal": "Learner places overhead and contingency correctly."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for build the model: quantities, rates, overheads",
+                  "description": "Say the next step: Keep Inputs, Calcs, Outputs in separate tabs and record sources beside inputs before handoff.",
+                  "completionSignal": "Learner states a concrete next step from the workflow."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "You explain how you built the bracket cost model to a peer reviewer. You recall the math and steps from the example. You keep it simple and clear."
+          }
+        ],
+        "description": "You will turn inputs into costs. You will use quantities, rates, and overheads. You will check the math and sources."
+      },
+      {
+        "goal": "Convert inputs into item costs with clear math and traceability.",
+        "name": "Build the Model: Quantities, Rates, Overheads",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Cost Estimate Basics: From Scope to Price",
+            "markdown": "## Cost Estimate Basics: From Scope to Price\n\n{% role_snapshot title=\"Your Role\" role=\"Cost Estimator\" purpose=\"Build a clear, traceable bottom-up model\" %}\nYou work at NorthRiver Fabrication.\n\nYou report to Senior Estimator Maria Chen.\n\nYou partner with Project Engineer David Patel.\n{% /role_snapshot %}\n\nYou help the team make good money choices.\n\nA clear model prevents surprises.\n\nYou show where each number comes from.\n\n---\n\n## Why this task matters\n\nYou set a trusted base cost.\n\nLeaders use it to approve work.\n\nVendors and teams plan from it.\n\n{% spotlight title=\"Main Goal\" eyebrow=\"Stay focused\" %}\nBuild the Model: Quantities, Rates, Overheads. Keep inputs, calcs, and outputs separate.\n{% /spotlight %}\n\n---\n\n## Key tools and terms\n\nYou use a spreadsheet with three tabs.\n\nTab names are Inputs, Calcs, and Outputs.\n\nYou label each tab clearly.\n\n{% term_cards title=\"Words you use today\" %}\n- **Cost Estimators** — People who build cost models for projects.\n- **Unit cost** — Cost for one item. Example: $4.00 for one steel piece.\n- **BOM** — Bill of Materials. A list of parts and quantities.\n- **Labor standards** — Hours needed for a task per unit.\n- **Overhead rate** — Percent added for indirect costs, like admin or rent.\n- **Contingency** — Percent for unknown risk after base cost is set.\n- **Priority** — What you do first when time is tight.\n- **Handoff** — What you give the next person when you finish.\n- **Next step** — The very next action in the workflow.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Keep things traceable\" %}\nWrite the source beside each input value.\n\nUse the given rate exactly as stated.\n\nLock formulas to prevent edits.\n{% /callout %}\n\n{% stat label=\"Tabs\" value=\"3\" /%} {% stat label=\"Overhead rate\" value=\"20%\" /%} {% stat label=\"Contingency\" value=\"5%\" /%} {% stat label=\"Break time\" value=\"10:30 AM\" /%}\n\n---\n\n## A typical morning flow\n\n{% day_flow title=\"8:00 AM to 12:00 PM\" %}\n1. 8:00 AM — Open the file. Review the goal for 2 minutes.\n2. 8:10 AM — Set Input tabs for quantities, rates, and assumptions.\n3. 8:30 AM — Enter material quantities from the BOM.\n4. 9:00 AM — Enter labor hours from labor standards.\n5. 9:30 AM — Multiply quantities by unit costs to get line totals.\n6. 10:00 AM — Apply overhead using the overhead rate.\n7. 10:15 AM — Add contingency using the stated percent.\n8. 10:30 AM — Quick math and units check. Take a 10 minute break.\n9. 11:00 AM — Record sources and assumptions beside each line.\n10. 11:30 AM — Prepare Outputs for review with Maria Chen.\n{% /day_flow %}\n\n---\n\n## Example: build the bracket estimate\n\nYou estimate one bracket.\n\nUse these inputs exactly.\n\nKeep inputs, calcs, and outputs separate.\n\n- The bracket uses 2 steel pieces per unit at $4.00 each.\n- Labor is 0.25 hours per unit at $24 per hour.\n- Overhead rate is 20%.\n- Contingency is 5%.\n\n{% scenario_walkthrough title=\"Step-by-step math\" scenario=\"Bracket estimate with given rates\" %}\n1. Inputs — List 2 pieces steel/unit from BOM. Source: Vendor quote 3/04.\n2. Materials — Multiply 2 × $4.00 = $8.00 per unit.\n3. Labor — Multiply 0.25 hr × $24/hr = $6.00 per unit.\n4. Base cost — Add materials $8.00 + labor $6.00 = $14.00.\n5. Overhead — Apply 20% to the base cost: $14.00 × 0.20 = $2.80.\n6. Subtotal — Add base and overhead: $14.00 + $2.80 = $16.80.\n7. Contingency — Apply 5% to the base cost only: $14.00 × 0.05 = $0.70.\n8. Total — Add subtotal $16.80 + contingency $0.70 = $17.50 per unit.\n9. Trace — Write each source and assumption beside each line.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Good practice vs. risky moves\" %}\n**Do:**\n- Use given rates exactly as stated.\n- Apply contingency after the base cost is set.\n- Record the source beside each number.\n- Check units and formulas before sharing.\n\n**Don't:**\n- Change a rate without a note from Maria Chen.\n- Apply overhead to the wrong base.\n- Mix inputs, calcs, and outputs in one tab.\n- Share a file before a quick check.\n{% /do_dont %}\n\n---\n\n## Quick checks before handoff\n\nYou prepare a clean handoff to David Patel.\n\nYou include the Outputs tab link and notes.\n\nYou state the next step clearly.\n\n- Outputs show $17.50 per unit.\n- Assumptions note: 2 pieces/unit, 0.25 hours/unit.\n- Sources: Vendor quote 3/04, Labor standards 2026 sheet.\n- Priority: Fix any unit errors before style changes.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What percent is the overhead rate in this example?\" %}\nAnswer using the numbers above.\n{% /checkpoint %}\n\n{% callout type=\"warning\" title=\"Units matter\" %}\nHours must be in hours, not minutes.\n\nCosts must be per unit unless noted.\n\nMismatch breaks the math.\n{% /callout %}",
+            "description": "Day 1 orientation handbook for Cost Estimators: Build the Model—Quantities, Rates, Overheads. Learn the workflow, terms, math, and decisions using a clear example and step-by-step guidance."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Quick Check: Overhead Base and Steps",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://www.rsmeans.com/media/amasty/blog/cache/_/R/1100/614/_RSM-BL-CNT-Bottom-Up-Estimating.jpg",
+                      "label": "Overhead uses the base cost."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://www.wbdg.org/images/estimating_01.png",
+                      "label": "Overhead uses the subtotal with contingency."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://images.squarespace-cdn.com/content/v1/62fad66eaa66267db56b5c72/3b0db8d6-c07f-473c-9f4f-d87730b62bbe/warehouse+3pl+medium.jpeg",
+                      "label": "Only the Project Engineer sets overhead."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://ajelix.com/wp-content/uploads/2024/06/data-table-for-roi-calculation.webp",
+                      "label": "Overhead rate changes each hour."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2020/01/ExcelAddTab.jpg",
+                      "label": "Overhead applies before materials are entered."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://www.rsmeans.com/media/amasty/blog/cache/_/R/1100/614/_RSM-BL-CNT-Bottom-Up-Estimating.jpg",
+                      "label": "Overhead rate is 20%."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://www.wbdg.org/images/estimating_01.png",
+                      "label": "Overhead rate is 12%."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://i0.wp.com/4bt.us/wp-content/uploads/2022/07/Construction-Cost-Data-Research-2.png?resize=1170,750&ssl=1",
+                      "label": "Contingency rate is 20%."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://psu.pb.unizin.org/app/uploads/sites/310/2018/12/Fig-9-2-1024x711.png",
+                      "label": "Maria Chen changes rates each morning."
+                    },
+                    {
+                      "id": "opt-2e",
+                      "image": "https://www.nasa.gov/wp-content/uploads/2023/06/79661-2015-nasa-cost-estimating-handbook-cover.jpg?w=320",
+                      "label": "Rates come from the NASA guide today."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://cdn.corporatefinanceinstitute.com/assets/monthly-cash-flow-model-output-1024x438.png",
+                      "label": "Base cost is $14.00 per unit."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://media.wallstreetprep.com/uploads/2022/01/19183626/ROI-Calculation-Example-1.jpg",
+                      "label": "Base cost is $16.80 per unit."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://amoeboids.com/wp-content/uploads/2025/07/Best-practices-for-project-contingency-management-infographic1-977x1024.webp",
+                      "label": "Base cost includes contingency."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://www.wbdg.org/images/estimating_01.png",
+                      "label": "Base cost adds rent and admin."
+                    },
+                    {
+                      "id": "opt-3e",
+                      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2020/01/ExcelScrollTabArrows.jpg",
+                      "label": "Base cost is set after outputs."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Look for exact words and numbers."
+            },
+            "description": "You just read how to build the model. Pick the statement that matches the description. You can look at the side panel anytime."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort: Inputs vs. Calculations",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-inputs",
+                  "name": "Inputs",
+                  "color": "#0B6E99",
+                  "bgColor": "#E6F4FA",
+                  "borderColor": "#0B6E99",
+                  "description": "Numbers you receive and record with a source. No math yet."
+                },
+                {
+                  "id": "bin-calcs",
+                  "name": "Calculations",
+                  "color": "#2E7D32",
+                  "bgColor": "#E8F5E9",
+                  "borderColor": "#2E7D32",
+                  "description": "Math steps you perform using the inputs."
+                },
+                {
+                  "id": "task-2-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-bom-2-pieces-4",
+                  "name": "The bracket uses 2 steel pieces at $4.00 each.",
+                  "binId": "bin-inputs",
+                  "image": "https://www.xappex.com/wp-content/uploads/2025/11/Bill-of-Materials-Template.webp"
+                },
+                {
+                  "id": "item-labor-025hr-24hr",
+                  "name": "Labor is 0.25 hours at $24 per hour.",
+                  "binId": "bin-inputs",
+                  "image": "https://www.tacticalprojectmanager.com/wp-content/uploads/2021/02/project-budget-weekly-hours.png"
+                },
+                {
+                  "id": "item-oh-rate-20",
+                  "name": "Overhead rate is 20%.",
+                  "binId": "bin-inputs",
+                  "image": "https://zebrabi.com/wp-content/uploads/2023/01/budget-vs-actual-variance-analysis-excel-with-forecast.png"
+                },
+                {
+                  "id": "item-cont-5",
+                  "name": "Contingency is 5%.",
+                  "binId": "bin-inputs",
+                  "image": "https://www.cubesoftware.com/hubfs/budget-variance-analysis%20(1).webp"
+                },
+                {
+                  "id": "item-mat-multiply",
+                  "name": "Multiply 2 × $4.00 = $8.00 materials.",
+                  "binId": "bin-calcs",
+                  "image": "https://cdn.open-pr.com/L/8/L807983105_g.jpg"
+                },
+                {
+                  "id": "item-labor-multiply",
+                  "name": "Multiply 0.25 hr × $24/hr = $6.00 labor.",
+                  "binId": "bin-calcs",
+                  "image": "https://www.tacticalprojectmanager.com/wp-content/uploads/2021/02/project-budget-weekly-hours.png"
+                },
+                {
+                  "id": "item-oh-apply",
+                  "name": "Apply 20% overhead to the base cost.",
+                  "binId": "bin-calcs",
+                  "image": "https://ascsoftware.com/wp-content/uploads/2026/01/accurate-manufacturing-overhead-calculation-2025-07-07T191230.067Z.png"
+                },
+                {
+                  "id": "item-cont-apply",
+                  "name": "Apply 5% contingency after the base cost is set.",
+                  "binId": "bin-calcs",
+                  "image": "https://cdn.corporatefinanceinstitute.com/assets/monthly-cash-flow-model-output-1024x438.png"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "Drag items into bins to start."
+              },
+              "helpTip": "You keep inputs and calculations separate. You use the given rates exactly as stated. You record sources beside inputs."
+            },
+            "description": "You keep the model clean and clear. You sort each card into the right bin. This builds your confidence and speed."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice Chat: Explain Your Bracket Cost Model",
+            "content": {
+              "limits": {
+                "maxTurns": 10,
+                "maxDurationSec": 300
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "accuracy_materials",
+                  "weight": 1,
+                  "description": "Gives the exact numbers and result."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_labor",
+                  "weight": 1,
+                  "description": "Gives the exact numbers and result."
+                },
+                {
+                  "id": "r3",
+                  "key": "placement_oh_cont",
+                  "weight": 1,
+                  "description": "States order and where each applies."
+                },
+                {
+                  "id": "r4",
+                  "key": "workflow_next",
+                  "weight": 1,
+                  "description": "Mentions tabs separation and recording sources."
+                }
+              ],
+              "persona": {
+                "name": "Peer Reviewer",
+                "role": "Cost Estimator — Peer Reviewer at NorthRiver Fabrication",
+                "style": "Friendly, patient coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, let’s walk through your bracket model. I want the key math and steps.",
+                "setting": "You are a Cost Estimator at NorthRiver Fabrication. You speak with a peer reviewer before sharing with Senior Estimator Maria Chen.",
+                "summary": "You will explain the unit cost math for materials. You will explain the labor cost math. You will tell where **Overhead rate** and **Contingency** apply. You will name the best next step in Build the Model: quantities, rates, overheads."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the unit cost math for materials",
+                  "description": "Say: 2 pieces × $4.00 = $8.00 per unit.",
+                  "completionSignal": "Learner states the exact materials math."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State the labor cost math",
+                  "description": "Say: 0.25 hr × $24/hr = $6.00 per unit.",
+                  "completionSignal": "Learner states the exact labor math."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State where overhead and contingency apply",
+                  "description": "Say: Apply **Overhead rate** 20% to base cost. Apply **Contingency** 5% after base cost is set, to base cost only.",
+                  "completionSignal": "Learner places overhead and contingency correctly."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for build the model: quantities, rates, overheads",
+                  "description": "Say the next step: Keep Inputs, Calcs, Outputs in separate tabs and record sources beside inputs before handoff.",
+                  "completionSignal": "Learner states a concrete next step from the workflow."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "You explain how you built the bracket cost model to a peer reviewer. You recall the math and steps from the example. You keep it simple and clear."
+          }
+        ],
+        "description": "You will turn inputs into costs. You will use quantities, rates, and overheads. You will check the math and sources."
+      },
+      {
+        "goal": "Convert inputs into item costs with clear math and traceability.",
+        "name": "Build the Model: Quantities, Rates, Overheads",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Cost Estimate Basics: From Scope to Price",
+            "markdown": "## Cost Estimate Basics: From Scope to Price\n\n{% role_snapshot title=\"Your Role\" role=\"Cost Estimator\" purpose=\"Build a clear, traceable bottom-up model\" %}\nYou work at NorthRiver Fabrication.\n\nYou report to Senior Estimator Maria Chen.\n\nYou partner with Project Engineer David Patel.\n{% /role_snapshot %}\n\nYou help the team make good money choices.\n\nA clear model prevents surprises.\n\nYou show where each number comes from.\n\n---\n\n## Why this task matters\n\nYou set a trusted base cost.\n\nLeaders use it to approve work.\n\nVendors and teams plan from it.\n\n{% spotlight title=\"Main Goal\" eyebrow=\"Stay focused\" %}\nBuild the Model: Quantities, Rates, Overheads. Keep inputs, calcs, and outputs separate.\n{% /spotlight %}\n\n---\n\n## Key tools and terms\n\nYou use a spreadsheet with three tabs.\n\nTab names are Inputs, Calcs, and Outputs.\n\nYou label each tab clearly.\n\n{% term_cards title=\"Words you use today\" %}\n- **Cost Estimators** — People who build cost models for projects.\n- **Unit cost** — Cost for one item. Example: $4.00 for one steel piece.\n- **BOM** — Bill of Materials. A list of parts and quantities.\n- **Labor standards** — Hours needed for a task per unit.\n- **Overhead rate** — Percent added for indirect costs, like admin or rent.\n- **Contingency** — Percent for unknown risk after base cost is set.\n- **Priority** — What you do first when time is tight.\n- **Handoff** — What you give the next person when you finish.\n- **Next step** — The very next action in the workflow.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Keep things traceable\" %}\nWrite the source beside each input value.\n\nUse the given rate exactly as stated.\n\nLock formulas to prevent edits.\n{% /callout %}\n\n{% stat label=\"Tabs\" value=\"3\" /%} {% stat label=\"Overhead rate\" value=\"20%\" /%} {% stat label=\"Contingency\" value=\"5%\" /%} {% stat label=\"Break time\" value=\"10:30 AM\" /%}\n\n---\n\n## A typical morning flow\n\n{% day_flow title=\"8:00 AM to 12:00 PM\" %}\n1. 8:00 AM — Open the file. Review the goal for 2 minutes.\n2. 8:10 AM — Set Input tabs for quantities, rates, and assumptions.\n3. 8:30 AM — Enter material quantities from the BOM.\n4. 9:00 AM — Enter labor hours from labor standards.\n5. 9:30 AM — Multiply quantities by unit costs to get line totals.\n6. 10:00 AM — Apply overhead using the overhead rate.\n7. 10:15 AM — Add contingency using the stated percent.\n8. 10:30 AM — Quick math and units check. Take a 10 minute break.\n9. 11:00 AM — Record sources and assumptions beside each line.\n10. 11:30 AM — Prepare Outputs for review with Maria Chen.\n{% /day_flow %}\n\n---\n\n## Example: build the bracket estimate\n\nYou estimate one bracket.\n\nUse these inputs exactly.\n\nKeep inputs, calcs, and outputs separate.\n\n- The bracket uses 2 steel pieces per unit at $4.00 each.\n- Labor is 0.25 hours per unit at $24 per hour.\n- Overhead rate is 20%.\n- Contingency is 5%.\n\n{% scenario_walkthrough title=\"Step-by-step math\" scenario=\"Bracket estimate with given rates\" %}\n1. Inputs — List 2 pieces steel/unit from BOM. Source: Vendor quote 3/04.\n2. Materials — Multiply 2 × $4.00 = $8.00 per unit.\n3. Labor — Multiply 0.25 hr × $24/hr = $6.00 per unit.\n4. Base cost — Add materials $8.00 + labor $6.00 = $14.00.\n5. Overhead — Apply 20% to the base cost: $14.00 × 0.20 = $2.80.\n6. Subtotal — Add base and overhead: $14.00 + $2.80 = $16.80.\n7. Contingency — Apply 5% to the base cost only: $14.00 × 0.05 = $0.70.\n8. Total — Add subtotal $16.80 + contingency $0.70 = $17.50 per unit.\n9. Trace — Write each source and assumption beside each line.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Good practice vs. risky moves\" %}\n**Do:**\n- Use given rates exactly as stated.\n- Apply contingency after the base cost is set.\n- Record the source beside each number.\n- Check units and formulas before sharing.\n\n**Don't:**\n- Change a rate without a note from Maria Chen.\n- Apply overhead to the wrong base.\n- Mix inputs, calcs, and outputs in one tab.\n- Share a file before a quick check.\n{% /do_dont %}\n\n---\n\n## Quick checks before handoff\n\nYou prepare a clean handoff to David Patel.\n\nYou include the Outputs tab link and notes.\n\nYou state the next step clearly.\n\n- Outputs show $17.50 per unit.\n- Assumptions note: 2 pieces/unit, 0.25 hours/unit.\n- Sources: Vendor quote 3/04, Labor standards 2026 sheet.\n- Priority: Fix any unit errors before style changes.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What percent is the overhead rate in this example?\" %}\nAnswer using the numbers above.\n{% /checkpoint %}\n\n{% callout type=\"warning\" title=\"Units matter\" %}\nHours must be in hours, not minutes.\n\nCosts must be per unit unless noted.\n\nMismatch breaks the math.\n{% /callout %}",
+            "description": "Day 1 orientation handbook for Cost Estimators: Build the Model—Quantities, Rates, Overheads. Learn the workflow, terms, math, and decisions using a clear example and step-by-step guidance."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Quick Check: Overhead Base and Steps",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://www.rsmeans.com/media/amasty/blog/cache/_/R/1100/614/_RSM-BL-CNT-Bottom-Up-Estimating.jpg",
+                      "label": "Overhead uses the base cost."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://www.wbdg.org/images/estimating_01.png",
+                      "label": "Overhead uses the subtotal with contingency."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://images.squarespace-cdn.com/content/v1/62fad66eaa66267db56b5c72/3b0db8d6-c07f-473c-9f4f-d87730b62bbe/warehouse+3pl+medium.jpeg",
+                      "label": "Only the Project Engineer sets overhead."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://ajelix.com/wp-content/uploads/2024/06/data-table-for-roi-calculation.webp",
+                      "label": "Overhead rate changes each hour."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2020/01/ExcelAddTab.jpg",
+                      "label": "Overhead applies before materials are entered."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://www.rsmeans.com/media/amasty/blog/cache/_/R/1100/614/_RSM-BL-CNT-Bottom-Up-Estimating.jpg",
+                      "label": "Overhead rate is 20%."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://www.wbdg.org/images/estimating_01.png",
+                      "label": "Overhead rate is 12%."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://i0.wp.com/4bt.us/wp-content/uploads/2022/07/Construction-Cost-Data-Research-2.png?resize=1170,750&ssl=1",
+                      "label": "Contingency rate is 20%."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://psu.pb.unizin.org/app/uploads/sites/310/2018/12/Fig-9-2-1024x711.png",
+                      "label": "Maria Chen changes rates each morning."
+                    },
+                    {
+                      "id": "opt-2e",
+                      "image": "https://www.nasa.gov/wp-content/uploads/2023/06/79661-2015-nasa-cost-estimating-handbook-cover.jpg?w=320",
+                      "label": "Rates come from the NASA guide today."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://cdn.corporatefinanceinstitute.com/assets/monthly-cash-flow-model-output-1024x438.png",
+                      "label": "Base cost is $14.00 per unit."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://media.wallstreetprep.com/uploads/2022/01/19183626/ROI-Calculation-Example-1.jpg",
+                      "label": "Base cost is $16.80 per unit."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://amoeboids.com/wp-content/uploads/2025/07/Best-practices-for-project-contingency-management-infographic1-977x1024.webp",
+                      "label": "Base cost includes contingency."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://www.wbdg.org/images/estimating_01.png",
+                      "label": "Base cost adds rent and admin."
+                    },
+                    {
+                      "id": "opt-3e",
+                      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2020/01/ExcelScrollTabArrows.jpg",
+                      "label": "Base cost is set after outputs."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Look for exact words and numbers."
+            },
+            "description": "You just read how to build the model. Pick the statement that matches the description. You can look at the side panel anytime."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort: Inputs vs. Calculations",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-inputs",
+                  "name": "Inputs",
+                  "color": "#0B6E99",
+                  "bgColor": "#E6F4FA",
+                  "borderColor": "#0B6E99",
+                  "description": "Numbers you receive and record with a source. No math yet."
+                },
+                {
+                  "id": "bin-calcs",
+                  "name": "Calculations",
+                  "color": "#2E7D32",
+                  "bgColor": "#E8F5E9",
+                  "borderColor": "#2E7D32",
+                  "description": "Math steps you perform using the inputs."
+                },
+                {
+                  "id": "task-2-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-bom-2-pieces-4",
+                  "name": "The bracket uses 2 steel pieces at $4.00 each.",
+                  "binId": "bin-inputs",
+                  "image": "https://www.xappex.com/wp-content/uploads/2025/11/Bill-of-Materials-Template.webp"
+                },
+                {
+                  "id": "item-labor-025hr-24hr",
+                  "name": "Labor is 0.25 hours at $24 per hour.",
+                  "binId": "bin-inputs",
+                  "image": "https://www.tacticalprojectmanager.com/wp-content/uploads/2021/02/project-budget-weekly-hours.png"
+                },
+                {
+                  "id": "item-oh-rate-20",
+                  "name": "Overhead rate is 20%.",
+                  "binId": "bin-inputs",
+                  "image": "https://zebrabi.com/wp-content/uploads/2023/01/budget-vs-actual-variance-analysis-excel-with-forecast.png"
+                },
+                {
+                  "id": "item-cont-5",
+                  "name": "Contingency is 5%.",
+                  "binId": "bin-inputs",
+                  "image": "https://www.cubesoftware.com/hubfs/budget-variance-analysis%20(1).webp"
+                },
+                {
+                  "id": "item-mat-multiply",
+                  "name": "Multiply 2 × $4.00 = $8.00 materials.",
+                  "binId": "bin-calcs",
+                  "image": "https://cdn.open-pr.com/L/8/L807983105_g.jpg"
+                },
+                {
+                  "id": "item-labor-multiply",
+                  "name": "Multiply 0.25 hr × $24/hr = $6.00 labor.",
+                  "binId": "bin-calcs",
+                  "image": "https://www.tacticalprojectmanager.com/wp-content/uploads/2021/02/project-budget-weekly-hours.png"
+                },
+                {
+                  "id": "item-oh-apply",
+                  "name": "Apply 20% overhead to the base cost.",
+                  "binId": "bin-calcs",
+                  "image": "https://ascsoftware.com/wp-content/uploads/2026/01/accurate-manufacturing-overhead-calculation-2025-07-07T191230.067Z.png"
+                },
+                {
+                  "id": "item-cont-apply",
+                  "name": "Apply 5% contingency after the base cost is set.",
+                  "binId": "bin-calcs",
+                  "image": "https://cdn.corporatefinanceinstitute.com/assets/monthly-cash-flow-model-output-1024x438.png"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "Drag items into bins to start."
+              },
+              "helpTip": "You keep inputs and calculations separate. You use the given rates exactly as stated. You record sources beside inputs."
+            },
+            "description": "You keep the model clean and clear. You sort each card into the right bin. This builds your confidence and speed."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice Chat: Explain Your Bracket Cost Model",
+            "content": {
+              "limits": {
+                "maxTurns": 10,
+                "maxDurationSec": 300
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "accuracy_materials",
+                  "weight": 1,
+                  "description": "Gives the exact numbers and result."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_labor",
+                  "weight": 1,
+                  "description": "Gives the exact numbers and result."
+                },
+                {
+                  "id": "r3",
+                  "key": "placement_oh_cont",
+                  "weight": 1,
+                  "description": "States order and where each applies."
+                },
+                {
+                  "id": "r4",
+                  "key": "workflow_next",
+                  "weight": 1,
+                  "description": "Mentions tabs separation and recording sources."
+                }
+              ],
+              "persona": {
+                "name": "Peer Reviewer",
+                "role": "Cost Estimator — Peer Reviewer at NorthRiver Fabrication",
+                "style": "Friendly, patient coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, let’s walk through your bracket model. I want the key math and steps.",
+                "setting": "You are a Cost Estimator at NorthRiver Fabrication. You speak with a peer reviewer before sharing with Senior Estimator Maria Chen.",
+                "summary": "You will explain the unit cost math for materials. You will explain the labor cost math. You will tell where **Overhead rate** and **Contingency** apply. You will name the best next step in Build the Model: quantities, rates, overheads."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the unit cost math for materials",
+                  "description": "Say: 2 pieces × $4.00 = $8.00 per unit.",
+                  "completionSignal": "Learner states the exact materials math."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State the labor cost math",
+                  "description": "Say: 0.25 hr × $24/hr = $6.00 per unit.",
+                  "completionSignal": "Learner states the exact labor math."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State where overhead and contingency apply",
+                  "description": "Say: Apply **Overhead rate** 20% to base cost. Apply **Contingency** 5% after base cost is set, to base cost only.",
+                  "completionSignal": "Learner places overhead and contingency correctly."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for build the model: quantities, rates, overheads",
+                  "description": "Say the next step: Keep Inputs, Calcs, Outputs in separate tabs and record sources beside inputs before handoff.",
+                  "completionSignal": "Learner states a concrete next step from the workflow."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "You explain how you built the bracket cost model to a peer reviewer. You recall the math and steps from the example. You keep it simple and clear."
+          }
+        ],
+        "description": "You will turn inputs into costs. You will use quantities, rates, and overheads. You will check the math and sources."
+      }
+    ],
+    "session": {
+      "goal": "Learn core steps to create and explain a basic cost estimate.",
+      "name": "Cost Estimate Basics: From Scope to Price",
+      "role": "Cost Estimators",
+      "cluster": "Finance & Accounting",
+      "description": "You will build, check, and explain a simple cost estimate. You will practice facts, sorting, and a short stakeholder chat."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T17:43:14.261Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Convert inputs into item costs with clear math and traceability.",
+          "name": "Build the Model: Quantities, Rates, Overheads",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Cost Estimate Basics: From Scope to Price",
+              "markdown": "## Cost Estimate Basics: From Scope to Price\n\n{% role_snapshot title=\"Your Role\" role=\"Cost Estimator\" purpose=\"Build a clear, traceable bottom-up model\" %}\nYou work at NorthRiver Fabrication.\n\nYou report to Senior Estimator Maria Chen.\n\nYou partner with Project Engineer David Patel.\n{% /role_snapshot %}\n\nYou help the team make good money choices.\n\nA clear model prevents surprises.\n\nYou show where each number comes from.\n\n---\n\n## Why this task matters\n\nYou set a trusted base cost.\n\nLeaders use it to approve work.\n\nVendors and teams plan from it.\n\n{% spotlight title=\"Main Goal\" eyebrow=\"Stay focused\" %}\nBuild the Model: Quantities, Rates, Overheads. Keep inputs, calcs, and outputs separate.\n{% /spotlight %}\n\n---\n\n## Key tools and terms\n\nYou use a spreadsheet with three tabs.\n\nTab names are Inputs, Calcs, and Outputs.\n\nYou label each tab clearly.\n\n{% term_cards title=\"Words you use today\" %}\n- **Cost Estimators** — People who build cost models for projects.\n- **Unit cost** — Cost for one item. Example: $4.00 for one steel piece.\n- **BOM** — Bill of Materials. A list of parts and quantities.\n- **Labor standards** — Hours needed for a task per unit.\n- **Overhead rate** — Percent added for indirect costs, like admin or rent.\n- **Contingency** — Percent for unknown risk after base cost is set.\n- **Priority** — What you do first when time is tight.\n- **Handoff** — What you give the next person when you finish.\n- **Next step** — The very next action in the workflow.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Keep things traceable\" %}\nWrite the source beside each input value.\n\nUse the given rate exactly as stated.\n\nLock formulas to prevent edits.\n{% /callout %}\n\n{% stat label=\"Tabs\" value=\"3\" /%} {% stat label=\"Overhead rate\" value=\"20%\" /%} {% stat label=\"Contingency\" value=\"5%\" /%} {% stat label=\"Break time\" value=\"10:30 AM\" /%}\n\n---\n\n## A typical morning flow\n\n{% day_flow title=\"8:00 AM to 12:00 PM\" %}\n1. 8:00 AM — Open the file. Review the goal for 2 minutes.\n2. 8:10 AM — Set Input tabs for quantities, rates, and assumptions.\n3. 8:30 AM — Enter material quantities from the BOM.\n4. 9:00 AM — Enter labor hours from labor standards.\n5. 9:30 AM — Multiply quantities by unit costs to get line totals.\n6. 10:00 AM — Apply overhead using the overhead rate.\n7. 10:15 AM — Add contingency using the stated percent.\n8. 10:30 AM — Quick math and units check. Take a 10 minute break.\n9. 11:00 AM — Record sources and assumptions beside each line.\n10. 11:30 AM — Prepare Outputs for review with Maria Chen.\n{% /day_flow %}\n\n---\n\n## Example: build the bracket estimate\n\nYou estimate one bracket.\n\nUse these inputs exactly.\n\nKeep inputs, calcs, and outputs separate.\n\n- The bracket uses 2 steel pieces per unit at $4.00 each.\n- Labor is 0.25 hours per unit at $24 per hour.\n- Overhead rate is 20%.\n- Contingency is 5%.\n\n{% scenario_walkthrough title=\"Step-by-step math\" scenario=\"Bracket estimate with given rates\" %}\n1. Inputs — List 2 pieces steel/unit from BOM. Source: Vendor quote 3/04.\n2. Materials — Multiply 2 × $4.00 = $8.00 per unit.\n3. Labor — Multiply 0.25 hr × $24/hr = $6.00 per unit.\n4. Base cost — Add materials $8.00 + labor $6.00 = $14.00.\n5. Overhead — Apply 20% to the base cost: $14.00 × 0.20 = $2.80.\n6. Subtotal — Add base and overhead: $14.00 + $2.80 = $16.80.\n7. Contingency — Apply 5% to the base cost only: $14.00 × 0.05 = $0.70.\n8. Total — Add subtotal $16.80 + contingency $0.70 = $17.50 per unit.\n9. Trace — Write each source and assumption beside each line.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Good practice vs. risky moves\" %}\n**Do:**\n- Use given rates exactly as stated.\n- Apply contingency after the base cost is set.\n- Record the source beside each number.\n- Check units and formulas before sharing.\n\n**Don't:**\n- Change a rate without a note from Maria Chen.\n- Apply overhead to the wrong base.\n- Mix inputs, calcs, and outputs in one tab.\n- Share a file before a quick check.\n{% /do_dont %}\n\n---\n\n## Quick checks before handoff\n\nYou prepare a clean handoff to David Patel.\n\nYou include the Outputs tab link and notes.\n\nYou state the next step clearly.\n\n- Outputs show $17.50 per unit.\n- Assumptions note: 2 pieces/unit, 0.25 hours/unit.\n- Sources: Vendor quote 3/04, Labor standards 2026 sheet.\n- Priority: Fix any unit errors before style changes.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What percent is the overhead rate in this example?\" %}\nAnswer using the numbers above.\n{% /checkpoint %}\n\n{% callout type=\"warning\" title=\"Units matter\" %}\nHours must be in hours, not minutes.\n\nCosts must be per unit unless noted.\n\nMismatch breaks the math.\n{% /callout %}",
+              "description": "Day 1 orientation handbook for Cost Estimators: Build the Model—Quantities, Rates, Overheads. Learn the workflow, terms, math, and decisions using a clear example and step-by-step guidance."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Quick Check: Overhead Base and Steps",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://www.rsmeans.com/media/amasty/blog/cache/_/R/1100/614/_RSM-BL-CNT-Bottom-Up-Estimating.jpg",
+                        "label": "Overhead uses the base cost."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://www.wbdg.org/images/estimating_01.png",
+                        "label": "Overhead uses the subtotal with contingency."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://images.squarespace-cdn.com/content/v1/62fad66eaa66267db56b5c72/3b0db8d6-c07f-473c-9f4f-d87730b62bbe/warehouse+3pl+medium.jpeg",
+                        "label": "Only the Project Engineer sets overhead."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://ajelix.com/wp-content/uploads/2024/06/data-table-for-roi-calculation.webp",
+                        "label": "Overhead rate changes each hour."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2020/01/ExcelAddTab.jpg",
+                        "label": "Overhead applies before materials are entered."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://www.rsmeans.com/media/amasty/blog/cache/_/R/1100/614/_RSM-BL-CNT-Bottom-Up-Estimating.jpg",
+                        "label": "Overhead rate is 20%."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://www.wbdg.org/images/estimating_01.png",
+                        "label": "Overhead rate is 12%."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://i0.wp.com/4bt.us/wp-content/uploads/2022/07/Construction-Cost-Data-Research-2.png?resize=1170,750&ssl=1",
+                        "label": "Contingency rate is 20%."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://psu.pb.unizin.org/app/uploads/sites/310/2018/12/Fig-9-2-1024x711.png",
+                        "label": "Maria Chen changes rates each morning."
+                      },
+                      {
+                        "id": "opt-2e",
+                        "image": "https://www.nasa.gov/wp-content/uploads/2023/06/79661-2015-nasa-cost-estimating-handbook-cover.jpg?w=320",
+                        "label": "Rates come from the NASA guide today."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://cdn.corporatefinanceinstitute.com/assets/monthly-cash-flow-model-output-1024x438.png",
+                        "label": "Base cost is $14.00 per unit."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://media.wallstreetprep.com/uploads/2022/01/19183626/ROI-Calculation-Example-1.jpg",
+                        "label": "Base cost is $16.80 per unit."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://amoeboids.com/wp-content/uploads/2025/07/Best-practices-for-project-contingency-management-infographic1-977x1024.webp",
+                        "label": "Base cost includes contingency."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://www.wbdg.org/images/estimating_01.png",
+                        "label": "Base cost adds rent and admin."
+                      },
+                      {
+                        "id": "opt-3e",
+                        "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2020/01/ExcelScrollTabArrows.jpg",
+                        "label": "Base cost is set after outputs."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Look for exact words and numbers."
+              },
+              "description": "You just read how to build the model. Pick the statement that matches the description. You can look at the side panel anytime."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort: Inputs vs. Calculations",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-inputs",
+                    "name": "Inputs",
+                    "color": "#0B6E99",
+                    "bgColor": "#E6F4FA",
+                    "borderColor": "#0B6E99",
+                    "description": "Numbers you receive and record with a source. No math yet."
+                  },
+                  {
+                    "id": "bin-calcs",
+                    "name": "Calculations",
+                    "color": "#2E7D32",
+                    "bgColor": "#E8F5E9",
+                    "borderColor": "#2E7D32",
+                    "description": "Math steps you perform using the inputs."
+                  },
+                  {
+                    "id": "task-2-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-bom-2-pieces-4",
+                    "name": "The bracket uses 2 steel pieces at $4.00 each.",
+                    "binId": "bin-inputs",
+                    "image": "https://www.xappex.com/wp-content/uploads/2025/11/Bill-of-Materials-Template.webp"
+                  },
+                  {
+                    "id": "item-labor-025hr-24hr",
+                    "name": "Labor is 0.25 hours at $24 per hour.",
+                    "binId": "bin-inputs",
+                    "image": "https://www.tacticalprojectmanager.com/wp-content/uploads/2021/02/project-budget-weekly-hours.png"
+                  },
+                  {
+                    "id": "item-oh-rate-20",
+                    "name": "Overhead rate is 20%.",
+                    "binId": "bin-inputs",
+                    "image": "https://zebrabi.com/wp-content/uploads/2023/01/budget-vs-actual-variance-analysis-excel-with-forecast.png"
+                  },
+                  {
+                    "id": "item-cont-5",
+                    "name": "Contingency is 5%.",
+                    "binId": "bin-inputs",
+                    "image": "https://www.cubesoftware.com/hubfs/budget-variance-analysis%20(1).webp"
+                  },
+                  {
+                    "id": "item-mat-multiply",
+                    "name": "Multiply 2 × $4.00 = $8.00 materials.",
+                    "binId": "bin-calcs",
+                    "image": "https://cdn.open-pr.com/L/8/L807983105_g.jpg"
+                  },
+                  {
+                    "id": "item-labor-multiply",
+                    "name": "Multiply 0.25 hr × $24/hr = $6.00 labor.",
+                    "binId": "bin-calcs",
+                    "image": "https://www.tacticalprojectmanager.com/wp-content/uploads/2021/02/project-budget-weekly-hours.png"
+                  },
+                  {
+                    "id": "item-oh-apply",
+                    "name": "Apply 20% overhead to the base cost.",
+                    "binId": "bin-calcs",
+                    "image": "https://ascsoftware.com/wp-content/uploads/2026/01/accurate-manufacturing-overhead-calculation-2025-07-07T191230.067Z.png"
+                  },
+                  {
+                    "id": "item-cont-apply",
+                    "name": "Apply 5% contingency after the base cost is set.",
+                    "binId": "bin-calcs",
+                    "image": "https://cdn.corporatefinanceinstitute.com/assets/monthly-cash-flow-model-output-1024x438.png"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "Drag items into bins to start."
+                },
+                "helpTip": "You keep inputs and calculations separate. You use the given rates exactly as stated. You record sources beside inputs."
+              },
+              "description": "You keep the model clean and clear. You sort each card into the right bin. This builds your confidence and speed."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice Chat: Explain Your Bracket Cost Model",
+              "content": {
+                "limits": {
+                  "maxTurns": 10,
+                  "maxDurationSec": 300
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "accuracy_materials",
+                    "weight": 1,
+                    "description": "Gives the exact numbers and result."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_labor",
+                    "weight": 1,
+                    "description": "Gives the exact numbers and result."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "placement_oh_cont",
+                    "weight": 1,
+                    "description": "States order and where each applies."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "workflow_next",
+                    "weight": 1,
+                    "description": "Mentions tabs separation and recording sources."
+                  }
+                ],
+                "persona": {
+                  "name": "Peer Reviewer",
+                  "role": "Cost Estimator — Peer Reviewer at NorthRiver Fabrication",
+                  "style": "Friendly, patient coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, let’s walk through your bracket model. I want the key math and steps.",
+                  "setting": "You are a Cost Estimator at NorthRiver Fabrication. You speak with a peer reviewer before sharing with Senior Estimator Maria Chen.",
+                  "summary": "You will explain the unit cost math for materials. You will explain the labor cost math. You will tell where **Overhead rate** and **Contingency** apply. You will name the best next step in Build the Model: quantities, rates, overheads."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the unit cost math for materials",
+                    "description": "Say: 2 pieces × $4.00 = $8.00 per unit.",
+                    "completionSignal": "Learner states the exact materials math."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State the labor cost math",
+                    "description": "Say: 0.25 hr × $24/hr = $6.00 per unit.",
+                    "completionSignal": "Learner states the exact labor math."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State where overhead and contingency apply",
+                    "description": "Say: Apply **Overhead rate** 20% to base cost. Apply **Contingency** 5% after base cost is set, to base cost only.",
+                    "completionSignal": "Learner places overhead and contingency correctly."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for build the model: quantities, rates, overheads",
+                    "description": "Say the next step: Keep Inputs, Calcs, Outputs in separate tabs and record sources beside inputs before handoff.",
+                    "completionSignal": "Learner states a concrete next step from the workflow."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "You explain how you built the bracket cost model to a peer reviewer. You recall the math and steps from the example. You keep it simple and clear."
+            }
+          ],
+          "description": "You will turn inputs into costs. You will use quantities, rates, and overheads. You will check the math and sources."
+        },
+        {
+          "goal": "Convert inputs into item costs with clear math and traceability.",
+          "name": "Build the Model: Quantities, Rates, Overheads",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Cost Estimate Basics: From Scope to Price",
+              "markdown": "## Cost Estimate Basics: From Scope to Price\n\n{% role_snapshot title=\"Your Role\" role=\"Cost Estimator\" purpose=\"Build a clear, traceable bottom-up model\" %}\nYou work at NorthRiver Fabrication.\n\nYou report to Senior Estimator Maria Chen.\n\nYou partner with Project Engineer David Patel.\n{% /role_snapshot %}\n\nYou help the team make good money choices.\n\nA clear model prevents surprises.\n\nYou show where each number comes from.\n\n---\n\n## Why this task matters\n\nYou set a trusted base cost.\n\nLeaders use it to approve work.\n\nVendors and teams plan from it.\n\n{% spotlight title=\"Main Goal\" eyebrow=\"Stay focused\" %}\nBuild the Model: Quantities, Rates, Overheads. Keep inputs, calcs, and outputs separate.\n{% /spotlight %}\n\n---\n\n## Key tools and terms\n\nYou use a spreadsheet with three tabs.\n\nTab names are Inputs, Calcs, and Outputs.\n\nYou label each tab clearly.\n\n{% term_cards title=\"Words you use today\" %}\n- **Cost Estimators** — People who build cost models for projects.\n- **Unit cost** — Cost for one item. Example: $4.00 for one steel piece.\n- **BOM** — Bill of Materials. A list of parts and quantities.\n- **Labor standards** — Hours needed for a task per unit.\n- **Overhead rate** — Percent added for indirect costs, like admin or rent.\n- **Contingency** — Percent for unknown risk after base cost is set.\n- **Priority** — What you do first when time is tight.\n- **Handoff** — What you give the next person when you finish.\n- **Next step** — The very next action in the workflow.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Keep things traceable\" %}\nWrite the source beside each input value.\n\nUse the given rate exactly as stated.\n\nLock formulas to prevent edits.\n{% /callout %}\n\n{% stat label=\"Tabs\" value=\"3\" /%} {% stat label=\"Overhead rate\" value=\"20%\" /%} {% stat label=\"Contingency\" value=\"5%\" /%} {% stat label=\"Break time\" value=\"10:30 AM\" /%}\n\n---\n\n## A typical morning flow\n\n{% day_flow title=\"8:00 AM to 12:00 PM\" %}\n1. 8:00 AM — Open the file. Review the goal for 2 minutes.\n2. 8:10 AM — Set Input tabs for quantities, rates, and assumptions.\n3. 8:30 AM — Enter material quantities from the BOM.\n4. 9:00 AM — Enter labor hours from labor standards.\n5. 9:30 AM — Multiply quantities by unit costs to get line totals.\n6. 10:00 AM — Apply overhead using the overhead rate.\n7. 10:15 AM — Add contingency using the stated percent.\n8. 10:30 AM — Quick math and units check. Take a 10 minute break.\n9. 11:00 AM — Record sources and assumptions beside each line.\n10. 11:30 AM — Prepare Outputs for review with Maria Chen.\n{% /day_flow %}\n\n---\n\n## Example: build the bracket estimate\n\nYou estimate one bracket.\n\nUse these inputs exactly.\n\nKeep inputs, calcs, and outputs separate.\n\n- The bracket uses 2 steel pieces per unit at $4.00 each.\n- Labor is 0.25 hours per unit at $24 per hour.\n- Overhead rate is 20%.\n- Contingency is 5%.\n\n{% scenario_walkthrough title=\"Step-by-step math\" scenario=\"Bracket estimate with given rates\" %}\n1. Inputs — List 2 pieces steel/unit from BOM. Source: Vendor quote 3/04.\n2. Materials — Multiply 2 × $4.00 = $8.00 per unit.\n3. Labor — Multiply 0.25 hr × $24/hr = $6.00 per unit.\n4. Base cost — Add materials $8.00 + labor $6.00 = $14.00.\n5. Overhead — Apply 20% to the base cost: $14.00 × 0.20 = $2.80.\n6. Subtotal — Add base and overhead: $14.00 + $2.80 = $16.80.\n7. Contingency — Apply 5% to the base cost only: $14.00 × 0.05 = $0.70.\n8. Total — Add subtotal $16.80 + contingency $0.70 = $17.50 per unit.\n9. Trace — Write each source and assumption beside each line.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Good practice vs. risky moves\" %}\n**Do:**\n- Use given rates exactly as stated.\n- Apply contingency after the base cost is set.\n- Record the source beside each number.\n- Check units and formulas before sharing.\n\n**Don't:**\n- Change a rate without a note from Maria Chen.\n- Apply overhead to the wrong base.\n- Mix inputs, calcs, and outputs in one tab.\n- Share a file before a quick check.\n{% /do_dont %}\n\n---\n\n## Quick checks before handoff\n\nYou prepare a clean handoff to David Patel.\n\nYou include the Outputs tab link and notes.\n\nYou state the next step clearly.\n\n- Outputs show $17.50 per unit.\n- Assumptions note: 2 pieces/unit, 0.25 hours/unit.\n- Sources: Vendor quote 3/04, Labor standards 2026 sheet.\n- Priority: Fix any unit errors before style changes.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What percent is the overhead rate in this example?\" %}\nAnswer using the numbers above.\n{% /checkpoint %}\n\n{% callout type=\"warning\" title=\"Units matter\" %}\nHours must be in hours, not minutes.\n\nCosts must be per unit unless noted.\n\nMismatch breaks the math.\n{% /callout %}",
+              "description": "Day 1 orientation handbook for Cost Estimators: Build the Model—Quantities, Rates, Overheads. Learn the workflow, terms, math, and decisions using a clear example and step-by-step guidance."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Quick Check: Overhead Base and Steps",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://www.rsmeans.com/media/amasty/blog/cache/_/R/1100/614/_RSM-BL-CNT-Bottom-Up-Estimating.jpg",
+                        "label": "Overhead uses the base cost."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://www.wbdg.org/images/estimating_01.png",
+                        "label": "Overhead uses the subtotal with contingency."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://images.squarespace-cdn.com/content/v1/62fad66eaa66267db56b5c72/3b0db8d6-c07f-473c-9f4f-d87730b62bbe/warehouse+3pl+medium.jpeg",
+                        "label": "Only the Project Engineer sets overhead."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://ajelix.com/wp-content/uploads/2024/06/data-table-for-roi-calculation.webp",
+                        "label": "Overhead rate changes each hour."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2020/01/ExcelAddTab.jpg",
+                        "label": "Overhead applies before materials are entered."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://www.rsmeans.com/media/amasty/blog/cache/_/R/1100/614/_RSM-BL-CNT-Bottom-Up-Estimating.jpg",
+                        "label": "Overhead rate is 20%."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://www.wbdg.org/images/estimating_01.png",
+                        "label": "Overhead rate is 12%."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://i0.wp.com/4bt.us/wp-content/uploads/2022/07/Construction-Cost-Data-Research-2.png?resize=1170,750&ssl=1",
+                        "label": "Contingency rate is 20%."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://psu.pb.unizin.org/app/uploads/sites/310/2018/12/Fig-9-2-1024x711.png",
+                        "label": "Maria Chen changes rates each morning."
+                      },
+                      {
+                        "id": "opt-2e",
+                        "image": "https://www.nasa.gov/wp-content/uploads/2023/06/79661-2015-nasa-cost-estimating-handbook-cover.jpg?w=320",
+                        "label": "Rates come from the NASA guide today."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://cdn.corporatefinanceinstitute.com/assets/monthly-cash-flow-model-output-1024x438.png",
+                        "label": "Base cost is $14.00 per unit."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://media.wallstreetprep.com/uploads/2022/01/19183626/ROI-Calculation-Example-1.jpg",
+                        "label": "Base cost is $16.80 per unit."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://amoeboids.com/wp-content/uploads/2025/07/Best-practices-for-project-contingency-management-infographic1-977x1024.webp",
+                        "label": "Base cost includes contingency."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://www.wbdg.org/images/estimating_01.png",
+                        "label": "Base cost adds rent and admin."
+                      },
+                      {
+                        "id": "opt-3e",
+                        "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2020/01/ExcelScrollTabArrows.jpg",
+                        "label": "Base cost is set after outputs."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Look for exact words and numbers."
+              },
+              "description": "You just read how to build the model. Pick the statement that matches the description. You can look at the side panel anytime."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort: Inputs vs. Calculations",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-inputs",
+                    "name": "Inputs",
+                    "color": "#0B6E99",
+                    "bgColor": "#E6F4FA",
+                    "borderColor": "#0B6E99",
+                    "description": "Numbers you receive and record with a source. No math yet."
+                  },
+                  {
+                    "id": "bin-calcs",
+                    "name": "Calculations",
+                    "color": "#2E7D32",
+                    "bgColor": "#E8F5E9",
+                    "borderColor": "#2E7D32",
+                    "description": "Math steps you perform using the inputs."
+                  },
+                  {
+                    "id": "task-2-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-bom-2-pieces-4",
+                    "name": "The bracket uses 2 steel pieces at $4.00 each.",
+                    "binId": "bin-inputs",
+                    "image": "https://www.xappex.com/wp-content/uploads/2025/11/Bill-of-Materials-Template.webp"
+                  },
+                  {
+                    "id": "item-labor-025hr-24hr",
+                    "name": "Labor is 0.25 hours at $24 per hour.",
+                    "binId": "bin-inputs",
+                    "image": "https://www.tacticalprojectmanager.com/wp-content/uploads/2021/02/project-budget-weekly-hours.png"
+                  },
+                  {
+                    "id": "item-oh-rate-20",
+                    "name": "Overhead rate is 20%.",
+                    "binId": "bin-inputs",
+                    "image": "https://zebrabi.com/wp-content/uploads/2023/01/budget-vs-actual-variance-analysis-excel-with-forecast.png"
+                  },
+                  {
+                    "id": "item-cont-5",
+                    "name": "Contingency is 5%.",
+                    "binId": "bin-inputs",
+                    "image": "https://www.cubesoftware.com/hubfs/budget-variance-analysis%20(1).webp"
+                  },
+                  {
+                    "id": "item-mat-multiply",
+                    "name": "Multiply 2 × $4.00 = $8.00 materials.",
+                    "binId": "bin-calcs",
+                    "image": "https://cdn.open-pr.com/L/8/L807983105_g.jpg"
+                  },
+                  {
+                    "id": "item-labor-multiply",
+                    "name": "Multiply 0.25 hr × $24/hr = $6.00 labor.",
+                    "binId": "bin-calcs",
+                    "image": "https://www.tacticalprojectmanager.com/wp-content/uploads/2021/02/project-budget-weekly-hours.png"
+                  },
+                  {
+                    "id": "item-oh-apply",
+                    "name": "Apply 20% overhead to the base cost.",
+                    "binId": "bin-calcs",
+                    "image": "https://ascsoftware.com/wp-content/uploads/2026/01/accurate-manufacturing-overhead-calculation-2025-07-07T191230.067Z.png"
+                  },
+                  {
+                    "id": "item-cont-apply",
+                    "name": "Apply 5% contingency after the base cost is set.",
+                    "binId": "bin-calcs",
+                    "image": "https://cdn.corporatefinanceinstitute.com/assets/monthly-cash-flow-model-output-1024x438.png"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "Drag items into bins to start."
+                },
+                "helpTip": "You keep inputs and calculations separate. You use the given rates exactly as stated. You record sources beside inputs."
+              },
+              "description": "You keep the model clean and clear. You sort each card into the right bin. This builds your confidence and speed."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice Chat: Explain Your Bracket Cost Model",
+              "content": {
+                "limits": {
+                  "maxTurns": 10,
+                  "maxDurationSec": 300
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "accuracy_materials",
+                    "weight": 1,
+                    "description": "Gives the exact numbers and result."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_labor",
+                    "weight": 1,
+                    "description": "Gives the exact numbers and result."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "placement_oh_cont",
+                    "weight": 1,
+                    "description": "States order and where each applies."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "workflow_next",
+                    "weight": 1,
+                    "description": "Mentions tabs separation and recording sources."
+                  }
+                ],
+                "persona": {
+                  "name": "Peer Reviewer",
+                  "role": "Cost Estimator — Peer Reviewer at NorthRiver Fabrication",
+                  "style": "Friendly, patient coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, let’s walk through your bracket model. I want the key math and steps.",
+                  "setting": "You are a Cost Estimator at NorthRiver Fabrication. You speak with a peer reviewer before sharing with Senior Estimator Maria Chen.",
+                  "summary": "You will explain the unit cost math for materials. You will explain the labor cost math. You will tell where **Overhead rate** and **Contingency** apply. You will name the best next step in Build the Model: quantities, rates, overheads."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the unit cost math for materials",
+                    "description": "Say: 2 pieces × $4.00 = $8.00 per unit.",
+                    "completionSignal": "Learner states the exact materials math."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State the labor cost math",
+                    "description": "Say: 0.25 hr × $24/hr = $6.00 per unit.",
+                    "completionSignal": "Learner states the exact labor math."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State where overhead and contingency apply",
+                    "description": "Say: Apply **Overhead rate** 20% to base cost. Apply **Contingency** 5% after base cost is set, to base cost only.",
+                    "completionSignal": "Learner places overhead and contingency correctly."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for build the model: quantities, rates, overheads",
+                    "description": "Say the next step: Keep Inputs, Calcs, Outputs in separate tabs and record sources beside inputs before handoff.",
+                    "completionSignal": "Learner states a concrete next step from the workflow."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "You explain how you built the bracket cost model to a peer reviewer. You recall the math and steps from the example. You keep it simple and clear."
+            }
+          ],
+          "description": "You will turn inputs into costs. You will use quantities, rates, and overheads. You will check the math and sources."
+        },
+        {
+          "goal": "Convert inputs into item costs with clear math and traceability.",
+          "name": "Build the Model: Quantities, Rates, Overheads",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Cost Estimate Basics: From Scope to Price",
+              "markdown": "## Cost Estimate Basics: From Scope to Price\n\n{% role_snapshot title=\"Your Role\" role=\"Cost Estimator\" purpose=\"Build a clear, traceable bottom-up model\" %}\nYou work at NorthRiver Fabrication.\n\nYou report to Senior Estimator Maria Chen.\n\nYou partner with Project Engineer David Patel.\n{% /role_snapshot %}\n\nYou help the team make good money choices.\n\nA clear model prevents surprises.\n\nYou show where each number comes from.\n\n---\n\n## Why this task matters\n\nYou set a trusted base cost.\n\nLeaders use it to approve work.\n\nVendors and teams plan from it.\n\n{% spotlight title=\"Main Goal\" eyebrow=\"Stay focused\" %}\nBuild the Model: Quantities, Rates, Overheads. Keep inputs, calcs, and outputs separate.\n{% /spotlight %}\n\n---\n\n## Key tools and terms\n\nYou use a spreadsheet with three tabs.\n\nTab names are Inputs, Calcs, and Outputs.\n\nYou label each tab clearly.\n\n{% term_cards title=\"Words you use today\" %}\n- **Cost Estimators** — People who build cost models for projects.\n- **Unit cost** — Cost for one item. Example: $4.00 for one steel piece.\n- **BOM** — Bill of Materials. A list of parts and quantities.\n- **Labor standards** — Hours needed for a task per unit.\n- **Overhead rate** — Percent added for indirect costs, like admin or rent.\n- **Contingency** — Percent for unknown risk after base cost is set.\n- **Priority** — What you do first when time is tight.\n- **Handoff** — What you give the next person when you finish.\n- **Next step** — The very next action in the workflow.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Keep things traceable\" %}\nWrite the source beside each input value.\n\nUse the given rate exactly as stated.\n\nLock formulas to prevent edits.\n{% /callout %}\n\n{% stat label=\"Tabs\" value=\"3\" /%} {% stat label=\"Overhead rate\" value=\"20%\" /%} {% stat label=\"Contingency\" value=\"5%\" /%} {% stat label=\"Break time\" value=\"10:30 AM\" /%}\n\n---\n\n## A typical morning flow\n\n{% day_flow title=\"8:00 AM to 12:00 PM\" %}\n1. 8:00 AM — Open the file. Review the goal for 2 minutes.\n2. 8:10 AM — Set Input tabs for quantities, rates, and assumptions.\n3. 8:30 AM — Enter material quantities from the BOM.\n4. 9:00 AM — Enter labor hours from labor standards.\n5. 9:30 AM — Multiply quantities by unit costs to get line totals.\n6. 10:00 AM — Apply overhead using the overhead rate.\n7. 10:15 AM — Add contingency using the stated percent.\n8. 10:30 AM — Quick math and units check. Take a 10 minute break.\n9. 11:00 AM — Record sources and assumptions beside each line.\n10. 11:30 AM — Prepare Outputs for review with Maria Chen.\n{% /day_flow %}\n\n---\n\n## Example: build the bracket estimate\n\nYou estimate one bracket.\n\nUse these inputs exactly.\n\nKeep inputs, calcs, and outputs separate.\n\n- The bracket uses 2 steel pieces per unit at $4.00 each.\n- Labor is 0.25 hours per unit at $24 per hour.\n- Overhead rate is 20%.\n- Contingency is 5%.\n\n{% scenario_walkthrough title=\"Step-by-step math\" scenario=\"Bracket estimate with given rates\" %}\n1. Inputs — List 2 pieces steel/unit from BOM. Source: Vendor quote 3/04.\n2. Materials — Multiply 2 × $4.00 = $8.00 per unit.\n3. Labor — Multiply 0.25 hr × $24/hr = $6.00 per unit.\n4. Base cost — Add materials $8.00 + labor $6.00 = $14.00.\n5. Overhead — Apply 20% to the base cost: $14.00 × 0.20 = $2.80.\n6. Subtotal — Add base and overhead: $14.00 + $2.80 = $16.80.\n7. Contingency — Apply 5% to the base cost only: $14.00 × 0.05 = $0.70.\n8. Total — Add subtotal $16.80 + contingency $0.70 = $17.50 per unit.\n9. Trace — Write each source and assumption beside each line.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Good practice vs. risky moves\" %}\n**Do:**\n- Use given rates exactly as stated.\n- Apply contingency after the base cost is set.\n- Record the source beside each number.\n- Check units and formulas before sharing.\n\n**Don't:**\n- Change a rate without a note from Maria Chen.\n- Apply overhead to the wrong base.\n- Mix inputs, calcs, and outputs in one tab.\n- Share a file before a quick check.\n{% /do_dont %}\n\n---\n\n## Quick checks before handoff\n\nYou prepare a clean handoff to David Patel.\n\nYou include the Outputs tab link and notes.\n\nYou state the next step clearly.\n\n- Outputs show $17.50 per unit.\n- Assumptions note: 2 pieces/unit, 0.25 hours/unit.\n- Sources: Vendor quote 3/04, Labor standards 2026 sheet.\n- Priority: Fix any unit errors before style changes.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What percent is the overhead rate in this example?\" %}\nAnswer using the numbers above.\n{% /checkpoint %}\n\n{% callout type=\"warning\" title=\"Units matter\" %}\nHours must be in hours, not minutes.\n\nCosts must be per unit unless noted.\n\nMismatch breaks the math.\n{% /callout %}",
+              "description": "Day 1 orientation handbook for Cost Estimators: Build the Model—Quantities, Rates, Overheads. Learn the workflow, terms, math, and decisions using a clear example and step-by-step guidance."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Quick Check: Overhead Base and Steps",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://www.rsmeans.com/media/amasty/blog/cache/_/R/1100/614/_RSM-BL-CNT-Bottom-Up-Estimating.jpg",
+                        "label": "Overhead uses the base cost."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://www.wbdg.org/images/estimating_01.png",
+                        "label": "Overhead uses the subtotal with contingency."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://images.squarespace-cdn.com/content/v1/62fad66eaa66267db56b5c72/3b0db8d6-c07f-473c-9f4f-d87730b62bbe/warehouse+3pl+medium.jpeg",
+                        "label": "Only the Project Engineer sets overhead."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://ajelix.com/wp-content/uploads/2024/06/data-table-for-roi-calculation.webp",
+                        "label": "Overhead rate changes each hour."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2020/01/ExcelAddTab.jpg",
+                        "label": "Overhead applies before materials are entered."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://www.rsmeans.com/media/amasty/blog/cache/_/R/1100/614/_RSM-BL-CNT-Bottom-Up-Estimating.jpg",
+                        "label": "Overhead rate is 20%."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://www.wbdg.org/images/estimating_01.png",
+                        "label": "Overhead rate is 12%."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://i0.wp.com/4bt.us/wp-content/uploads/2022/07/Construction-Cost-Data-Research-2.png?resize=1170,750&ssl=1",
+                        "label": "Contingency rate is 20%."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://psu.pb.unizin.org/app/uploads/sites/310/2018/12/Fig-9-2-1024x711.png",
+                        "label": "Maria Chen changes rates each morning."
+                      },
+                      {
+                        "id": "opt-2e",
+                        "image": "https://www.nasa.gov/wp-content/uploads/2023/06/79661-2015-nasa-cost-estimating-handbook-cover.jpg?w=320",
+                        "label": "Rates come from the NASA guide today."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://cdn.corporatefinanceinstitute.com/assets/monthly-cash-flow-model-output-1024x438.png",
+                        "label": "Base cost is $14.00 per unit."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://media.wallstreetprep.com/uploads/2022/01/19183626/ROI-Calculation-Example-1.jpg",
+                        "label": "Base cost is $16.80 per unit."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://amoeboids.com/wp-content/uploads/2025/07/Best-practices-for-project-contingency-management-infographic1-977x1024.webp",
+                        "label": "Base cost includes contingency."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://www.wbdg.org/images/estimating_01.png",
+                        "label": "Base cost adds rent and admin."
+                      },
+                      {
+                        "id": "opt-3e",
+                        "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2020/01/ExcelScrollTabArrows.jpg",
+                        "label": "Base cost is set after outputs."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Look for exact words and numbers."
+              },
+              "description": "You just read how to build the model. Pick the statement that matches the description. You can look at the side panel anytime."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort: Inputs vs. Calculations",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-inputs",
+                    "name": "Inputs",
+                    "color": "#0B6E99",
+                    "bgColor": "#E6F4FA",
+                    "borderColor": "#0B6E99",
+                    "description": "Numbers you receive and record with a source. No math yet."
+                  },
+                  {
+                    "id": "bin-calcs",
+                    "name": "Calculations",
+                    "color": "#2E7D32",
+                    "bgColor": "#E8F5E9",
+                    "borderColor": "#2E7D32",
+                    "description": "Math steps you perform using the inputs."
+                  },
+                  {
+                    "id": "task-2-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-bom-2-pieces-4",
+                    "name": "The bracket uses 2 steel pieces at $4.00 each.",
+                    "binId": "bin-inputs",
+                    "image": "https://www.xappex.com/wp-content/uploads/2025/11/Bill-of-Materials-Template.webp"
+                  },
+                  {
+                    "id": "item-labor-025hr-24hr",
+                    "name": "Labor is 0.25 hours at $24 per hour.",
+                    "binId": "bin-inputs",
+                    "image": "https://www.tacticalprojectmanager.com/wp-content/uploads/2021/02/project-budget-weekly-hours.png"
+                  },
+                  {
+                    "id": "item-oh-rate-20",
+                    "name": "Overhead rate is 20%.",
+                    "binId": "bin-inputs",
+                    "image": "https://zebrabi.com/wp-content/uploads/2023/01/budget-vs-actual-variance-analysis-excel-with-forecast.png"
+                  },
+                  {
+                    "id": "item-cont-5",
+                    "name": "Contingency is 5%.",
+                    "binId": "bin-inputs",
+                    "image": "https://www.cubesoftware.com/hubfs/budget-variance-analysis%20(1).webp"
+                  },
+                  {
+                    "id": "item-mat-multiply",
+                    "name": "Multiply 2 × $4.00 = $8.00 materials.",
+                    "binId": "bin-calcs",
+                    "image": "https://cdn.open-pr.com/L/8/L807983105_g.jpg"
+                  },
+                  {
+                    "id": "item-labor-multiply",
+                    "name": "Multiply 0.25 hr × $24/hr = $6.00 labor.",
+                    "binId": "bin-calcs",
+                    "image": "https://www.tacticalprojectmanager.com/wp-content/uploads/2021/02/project-budget-weekly-hours.png"
+                  },
+                  {
+                    "id": "item-oh-apply",
+                    "name": "Apply 20% overhead to the base cost.",
+                    "binId": "bin-calcs",
+                    "image": "https://ascsoftware.com/wp-content/uploads/2026/01/accurate-manufacturing-overhead-calculation-2025-07-07T191230.067Z.png"
+                  },
+                  {
+                    "id": "item-cont-apply",
+                    "name": "Apply 5% contingency after the base cost is set.",
+                    "binId": "bin-calcs",
+                    "image": "https://cdn.corporatefinanceinstitute.com/assets/monthly-cash-flow-model-output-1024x438.png"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "Drag items into bins to start."
+                },
+                "helpTip": "You keep inputs and calculations separate. You use the given rates exactly as stated. You record sources beside inputs."
+              },
+              "description": "You keep the model clean and clear. You sort each card into the right bin. This builds your confidence and speed."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice Chat: Explain Your Bracket Cost Model",
+              "content": {
+                "limits": {
+                  "maxTurns": 10,
+                  "maxDurationSec": 300
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "accuracy_materials",
+                    "weight": 1,
+                    "description": "Gives the exact numbers and result."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_labor",
+                    "weight": 1,
+                    "description": "Gives the exact numbers and result."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "placement_oh_cont",
+                    "weight": 1,
+                    "description": "States order and where each applies."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "workflow_next",
+                    "weight": 1,
+                    "description": "Mentions tabs separation and recording sources."
+                  }
+                ],
+                "persona": {
+                  "name": "Peer Reviewer",
+                  "role": "Cost Estimator — Peer Reviewer at NorthRiver Fabrication",
+                  "style": "Friendly, patient coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, let’s walk through your bracket model. I want the key math and steps.",
+                  "setting": "You are a Cost Estimator at NorthRiver Fabrication. You speak with a peer reviewer before sharing with Senior Estimator Maria Chen.",
+                  "summary": "You will explain the unit cost math for materials. You will explain the labor cost math. You will tell where **Overhead rate** and **Contingency** apply. You will name the best next step in Build the Model: quantities, rates, overheads."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the unit cost math for materials",
+                    "description": "Say: 2 pieces × $4.00 = $8.00 per unit.",
+                    "completionSignal": "Learner states the exact materials math."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State the labor cost math",
+                    "description": "Say: 0.25 hr × $24/hr = $6.00 per unit.",
+                    "completionSignal": "Learner states the exact labor math."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State where overhead and contingency apply",
+                    "description": "Say: Apply **Overhead rate** 20% to base cost. Apply **Contingency** 5% after base cost is set, to base cost only.",
+                    "completionSignal": "Learner places overhead and contingency correctly."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for build the model: quantities, rates, overheads",
+                    "description": "Say the next step: Keep Inputs, Calcs, Outputs in separate tabs and record sources beside inputs before handoff.",
+                    "completionSignal": "Learner states a concrete next step from the workflow."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "You explain how you built the bracket cost model to a peer reviewer. You recall the math and steps from the example. You keep it simple and clear."
+            }
+          ],
+          "description": "You will turn inputs into costs. You will use quantities, rates, and overheads. You will check the math and sources."
+        }
+      ],
+      "session": {
+        "goal": "Learn core steps to create and explain a basic cost estimate.",
+        "name": "Cost Estimate Basics: From Scope to Price",
+        "role": "Cost Estimators",
+        "cluster": "Finance & Accounting",
+        "description": "You will build, check, and explain a simple cost estimate. You will practice facts, sorting, and a short stakeholder chat."
+      }
+    }
+  }
+}

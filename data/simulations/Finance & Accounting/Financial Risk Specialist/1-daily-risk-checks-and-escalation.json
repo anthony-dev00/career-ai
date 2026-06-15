@@ -1,0 +1,1866 @@
+{
+  "cluster": "Finance & Accounting",
+  "role": "Financial Risk Specialist",
+  "variantIndex": 1,
+  "name": "Daily Risk Checks and Escalation",
+  "description": "You will monitor risk limits, check data quality, and explain risk alerts in a short update.",
+  "goal": "Build confidence with daily risk checks, limit monitoring, and clear escalation steps.",
+  "hasImage": true,
+  "imageUrl": "https://peacefulleadersacademy.com/wp-content/uploads/2026/01/ChatGPT-Image-Jan-14-2026-01_24_31-PM-500x383.png",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T17:45:33.778Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Learn to confirm a breach, capture evidence, notify owners, and track next steps.",
+        "name": "Limit Breach Triage",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Daily Risk Checks and Escalation — Limit Breach Triage",
+            "markdown": "## Daily Risk Checks and Escalation at BlueStar Capital Markets\n\n{% role_snapshot title=\"Your Role\" role=\"Financial Risk Specialist\" purpose=\"You keep risk within limits by triaging breaches fast and cleanly.\" %}\nYou work at BlueStar Capital Markets in New York.\nYou support Equities and Fixed Income desks.\nYou report to Risk Manager Priya Desai and Desk Head Marcus Chen.\n{% /role_snapshot %}\n\n{% spotlight title=\"Why this work matters\" eyebrow=\"Purpose first\" %}\nYou protect the firm and clients.\nYou keep trading within approved limits.\nYou act fast, with clear steps and clear records.\n{% /spotlight %}\n\n---\n\n## What a limit breach is\n\nA **Limit breach** means metric is above the approved limit.\nA **Timestamp** means the time the data was valid.\nAn **Owner** means the person who must act.\n**Severity** means how serious the issue is.\n\nEvidence must show metric value, limit level, and timestamp.\nYou verify in the **golden source** dashboard first.\nYou never change limits without documented approval.\n\n{% term_cards title=\"Key Risk Terms\" %}\n- **Financial Risk Specialists** — Analysts who watch limits and act on alerts.\n- **Limit breach** — Metric is above the approved limit.\n- **Owner** — The person who must act.\n- **Severity** — How serious the issue is.\n- **Remediation** — The fix steps to return within limit.\n- **Timestamp** — The time the data was valid.\n- **Priority** — The order to work items from highest to lowest.\n- **Handoff** — A clear transfer of next steps to the next person.\n{% /term_cards %}\n\n{% stat label=\"Daily alert checks\" value=\"4 times per day\" /%}\n\n## A typical morning flow\n\n{% day_flow title=\"Morning risk routine\" %}\n1. 08:45 — Log in and open the golden source dashboard.\n2. 09:00 — Scan alerts and check data freshness minutes.\n3. 09:10 — Review any red breach alert details.\n4. 09:20 — Capture screenshots if a breach is confirmed.\n5. 09:30 — Open or update the JIRA ticket.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Evidence rule\" %}\nScreenshots must show 3 things: metric value, limit level, and timestamp.\nInclude the dashboard URL and the capture time, like 09:12.\nStore files in the Risk Evidence folder for 30 days.\n{% /callout %}\n\n---\n\n## Example: Equities delta limit breach at 09:05\n\nYou see a red alert on the Equities desk.\nThe delta usage shows 105% at 09:05.\nData freshness shows 1 minute, so the data is fresh.\n\nMarcus Chen, Equities Desk Head, proposes a small hedge.\nRisk Manager Priya Desai wants a clean escalation.\nYou need to verify, document, notify, and track.\n\n{% scenario_walkthrough title=\"Limit Breach Triage Steps\" scenario=\"Equities desk delta is 105% at 09:05 with fresh data.\" %}\n1. Confirm the breach in the golden source dashboard.\n2. Validate timestamp and parameters on the metric view.\n3. Capture screenshots that show metric, limit, and time.\n4. Open a JIRA ticket with severity, owner, and due date.\n5. Send an escalation email to the desk head and risk manager.\n6. Record planned actions and due dates in JIRA.\n7. Monitor limit usage until it returns below limit.\n8. Close the ticket with final evidence and summary.\n{% /scenario_walkthrough %}\n\nInclude the ticket ID in the escalation email.\nKeep the email short: facts, impact, actions.\nUpdate the ticket status daily until closure.\n\n{% do_dont title=\"Verify before you escalate\" %}\n**Do:**\n- Check the golden source first.\n- Show value, limit, and timestamp in evidence.\n- Assign an owner and a due date.\n\n**Don't:**\n- Escalate before you verify.\n- Leave the ticket without a next action.\n- Change any limit without approval.\n{% /do_dont %}\n\n## What to write in JIRA and email\n\nSet **Severity** based on impact.\nFor 105% usage, set Severity 2 out of 4.\nSet due date for the hedge by 10:30.\n\nThe **Owner** is Marcus Chen for trading actions.\nThe **Owner** is Priya Desai for risk sign-off.\nAdd both as watchers.\n\nEmail subject: \"Equities delta limit breach — 105% at 09:05 — JIRA RSK-214\".\nBody: value, limit, timestamp, action, due 10:30, and ticket link.\nAdd final screenshots when usage drops to 99% or lower.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What 3 items must every screenshot show?\" %}\nThink about the evidence rule.\nAnswer with the exact 3 items.\n{% /checkpoint %}",
+            "description": "Day 1 orientation handbook for Financial Risk Specialists handling limit breach triage at BlueStar Capital Markets. Covers definitions, workflow, step-by-step escalation, evidence, JIRA and email content, roles, and quic"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz — Limit Breach Triage",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://cdn.dribbble.com/userupload/11583585/file/still-f3c36cf88cacde44698488a8774c6b07.png?format=webp&resize=400x300&vertical=center",
+                      "label": "Evidence shows value, limit, timestamp."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://business-docs.co.uk/wp-content/uploads/2021/06/BDUK31powerpointprojectdashboard01850-324x244.jpg",
+                      "label": "Evidence shows price trend and P&L only."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://pollackpeacebuilding.com/wp-content/uploads/2024/08/workplace-conflict-scenario.jpg",
+                      "label": "Only Compliance reviews screenshots."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://slideuplift.com/wp-content/uploads/2020/06/RAG-Status-03-PowerPoint-Template-212156-150x150.png",
+                      "label": "Screenshots need limit and owner only."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://business-docs.co.uk/wp-content/uploads/2021/06/BDUK76RAIDARProjectCrisisDashboardandLog06-324x215.png",
+                      "label": "Screenshots are optional for breaches."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://www.someka.net/wp-content/uploads/2023/01/Finance-KPI-Dashboard-Someka-Google-Sheets-Template-S16.png",
+                      "label": "Verify in the golden source first."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://images.ctfassets.net/zqoz8juqulxl/1l8zs9NsoQWz1o7OjlJ4o0/d5cafdd4729c59ec3ad5a7bd185fc769/MeetingMinutesTemplate-web.png?fm=webp&q=75",
+                      "label": "Verify in email threads first."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq",
+                      "label": "Front Office sets new limits alone."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://slideuplift.com/wp-content/uploads/2020/06/RAG-Status-03-PowerPoint-Template-212156-870x489.png",
+                      "label": "Skip verify if alert is red."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://staticx-tuner.zacks.com/images/articles/charts/44/126037.jpg?v=782092711",
+                      "label": "Verify in a news website first."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq",
+                      "label": "Email desk head and risk manager."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://pollackpeacebuilding.com/wp-content/uploads/2024/05/de-escalation-skills-2.jpg",
+                      "label": "Email clients first about limits."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://tomriha.com/wp-content/uploads/2025/03/image-66-1024x353.png",
+                      "label": "Only message IT support."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://peacefulleadersacademy.com/wp-content/uploads/2026/01/ChatGPT-Image-Jan-14-2026-01_24_31-PM-500x383.png",
+                      "label": "Post in public chat room."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://business-docs.co.uk/wp-content/uploads/2021/06/BDUK31powerpointprojectdashboard01850-324x244.jpg",
+                      "label": "Wait for end-of-day summary."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can look at the description panel while you answer."
+            },
+            "description": "You check quick facts from the chapter. You answer simple recall questions."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Risk Actions: Verify First, Then Escalate",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-verify",
+                  "name": "Verification Steps",
+                  "color": "#0B7285",
+                  "bgColor": "#E6F7FB",
+                  "borderColor": "#0B7285",
+                  "description": "Steps you do before you alert anyone. You confirm the **Limit breach** with proof."
+                },
+                {
+                  "id": "bin-esc-track",
+                  "name": "Escalation and Tracking",
+                  "color": "#5C2D91",
+                  "bgColor": "#F1E9FB",
+                  "borderColor": "#5C2D91",
+                  "description": "Steps you do to notify and track. You record owners, actions, and updates."
+                },
+                {
+                  "id": "task-2-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-1",
+                  "name": "Golden source dashboard",
+                  "binId": "bin-verify",
+                  "image": "https://cdn.dribbble.com/userupload/11583585/file/still-f3c36cf88cacde44698488a8774c6b07.png?format=webp&resize=400x300&vertical=center"
+                },
+                {
+                  "id": "item-2",
+                  "name": "Screenshots show metric value, limit level, and timestamp",
+                  "binId": "bin-verify",
+                  "image": "https://www.finereport.com/en/wp-content/uploads/2021/04/MKT-analysis-20210426C-1024x543.png"
+                },
+                {
+                  "id": "item-3",
+                  "name": "Equities delta usage 105% at 09:05",
+                  "binId": "bin-verify",
+                  "image": "https://atas.net/wp-content/uploads/2019/08/chto-takoe-delta-chart-cl-light-sweet-crude-futures-m5-comulative-delta-cluster-statistic.png"
+                },
+                {
+                  "id": "item-4",
+                  "name": "JIRA ticket with severity, owner, and due date",
+                  "binId": "bin-esc-track",
+                  "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-874-pub-jira-2c6382a4-7cc0-4eaa-b914-732b7624f156-screenshot-1722423264.png"
+                },
+                {
+                  "id": "item-5",
+                  "name": "Escalation email to desk head and risk manager",
+                  "binId": "bin-esc-track",
+                  "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq"
+                },
+                {
+                  "id": "item-6",
+                  "name": "Include ticket ID in the escalation email",
+                  "binId": "bin-esc-track",
+                  "image": "https://tomriha.com/wp-content/uploads/2025/03/image-66-1024x353.png"
+                },
+                {
+                  "id": "item-7",
+                  "name": "Update the ticket status daily until closure",
+                  "binId": "bin-esc-track",
+                  "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-874-pub-jira-2c6382a4-7cc0-4eaa-b914-732b7624f156-screenshot-1722423264.png"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Verify before you escalate.",
+                  "binId": "bin-esc-track",
+                  "image": "email escalation template risk"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items yet. Start sorting!"
+              },
+              "helpTip": "Purpose: You follow the workflow in order. Drag each item to the correct bin."
+            },
+            "description": "You build safe habits. You sort steps into verify first or communicate and track. You use the description panel to guide you."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Daily Risk Checks and Escalation — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "fact_recall",
+                  "weight": 1,
+                  "description": "Says 105%, limit 100%, 09:05. Says Marcus Chen and Priya Desai by title."
+                },
+                {
+                  "id": "r2",
+                  "key": "ticket_details",
+                  "weight": 1,
+                  "description": "Says JIRA RSK-214, Severity High/Severity 2 context, and owners."
+                },
+                {
+                  "id": "r3",
+                  "key": "action_due",
+                  "weight": 1,
+                  "description": "Asks for hedge and confirms 10:30 due time."
+                },
+                {
+                  "id": "r4",
+                  "key": "monitor_close",
+                  "weight": 1,
+                  "description": "Says will monitor to 99% or lower. Add final screenshots before closure."
+                }
+              ],
+              "persona": {
+                "name": "BlueStar Colleague Coach",
+                "role": "Financial Risk Specialist peer coach",
+                "style": "Friendly, calm, and clear. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                "voice": {
+                  "energy": "warm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, quick check-in on the Equities alert. Let’s share the key facts together.",
+                "setting": "Phone update with Desk Head Marcus Chen and Risk Manager Priya Desai. You keep it short and factual.",
+                "summary": "You are the junior specialist. You confirmed a **Limit breach**. You opened **JIRA**. You will call the desk head and the risk manager. You share numbers, the ticket, and next steps."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State breach value, limit, and timestamp",
+                  "description": "Say the metric value, the limit, and the timestamp from the example.",
+                  "completionSignal": "Learner says: 105% usage, limit 100%, time 09:05."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State JIRA ticket ID and owner",
+                  "description": "Say the JIRA ticket ID and who owns the action.",
+                  "completionSignal": "Learner says: JIRA RSK-214, Owner Marcus Chen for trading. Priya Desai for risk sign-off."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Request action and due time",
+                  "description": "Ask for the hedge and confirm the due time.",
+                  "completionSignal": "Learner asks for hedge and confirms due 10:30."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Commit to monitor until back within limit",
+                  "description": "State you will monitor until usage is back within limit and close with evidence.",
+                  "completionSignal": "Learner says they will monitor until 99% or lower and add final screenshots."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "You practice a short escalation call for a confirmed delta limit breach. You recall key facts and state them clearly."
+          }
+        ],
+        "description": "You will read a chapter on limit breaches. Then you answer a quiz, sort items, and practice an escalation call."
+      },
+      {
+        "goal": "Learn to write a short status, drivers, and actions update with the right terms.",
+        "name": "Clear Risk Update Writing",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Daily Risk Checks and Escalation — Clear Risk Update Writing",
+            "markdown": "## Daily Risk Checks and Escalation — Clear Risk Update Writing\n\n{% role_snapshot title=\"Your Role\" role=\"Financial Risk Specialist\" purpose=\"Inform leaders fast with clear, accurate updates\" %}\nAt Riverstone Capital, you work on the Market Risk team.\nYou report to Team Lead Jordan Wu.\nYou partner with Data Manager Priya Nair.\n{% /role_snapshot %}\n\nYou write short updates so leaders act fast.\nThis protects the company and saves time.\nYou keep numbers accurate and sources approved.\n\n---\n\n## Why this task matters\n\nLeaders read many messages each day.\nYour update must be clear in three lines.\nYou follow a set order so decisions are easy.\n\nA clear update uses **Status** means the current condition in one short line.\nIt adds **Drivers** means top reasons the numbers changed.\nIt ends with **Actions** means the next steps with owners and dates.\n\n{% term_cards title=\"Key Risk Update Terms\" %}\n- **Financial Risk Specialists** — The team members who monitor and report risk every day.\n- **Status** — The current condition in one short line.\n- **Drivers** — The top one to two reasons the numbers changed.\n- **Actions** — The next steps with owners and due dates.\n- **Evidence folder** — The approved archive location for files and charts.\n- **priority** — The order of importance you set for tasks.\n- **handoff** — The moment you pass work with clear owners and dates.\n- **next step** — The single action that moves the work forward.\n- **VaR** — Value at Risk, a number that estimates possible loss for one day.\n- **Expected Shortfall** — The average loss on the worst 2.5% days.\n- **limit usage** — How much of an approved risk limit is used, shown as a percent.\n- **JIRA** — The tracking tool where you log issues and actions.\n{% /term_cards %}\n\n{% day_flow title=\"A Typical Morning for Clear Updates\" %}\n1. 8:30 — Open the dashboard and refresh today’s VaR and Expected Shortfall.\n2. 8:40 — Check top limit usage and note any change over 5%.\n3. 8:50 — Review data quality alerts and open JIRA if needed.\n4. 9:00 — Draft three lines: status, drivers, actions.\n5. 9:10 — Add links to the JIRA ticket and the evidence folder.\n6. 9:15 — Send the update to the list on time.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Use approved numbers only\" %}\nYou use numbers from the golden source only.\nDo not add new methods without approval.\nCorrect errors quickly and resend if needed.\n{% /callout %}\n\n## What you include\n\nYou include today’s VaR, Expected Shortfall, and top limit usage.\nYou state changes versus yesterday in whole percents.\nYou keep each line under 20 words.\n\nYou link the JIRA ticket and the evidence folder.\nYou do not attach raw files.\nYou confirm owners and due dates in writing.\n\n{% do_dont title=\"Writing the three-line update\" %}\n**Do:**\n- Use exact terms like VaR and limit usage.\n- List one to two drivers only.\n- State owners and dates for actions.\n\n**Don't:**\n- Add extra words or new methods.\n- Send late after 9:15.\n- Paste large tables into the email.\n{% /do_dont %}\n\n## Example and steps\n\nHere is a real example from Riverstone Capital at 9:05.\nVaR up 12% due to 25 bps rate move.\nCredit limit usage steady at 68%.\n\n{% scenario_walkthrough title=\"Write the three-line update\" scenario=\"VaR up 12% due to rate move. Credit limit usage steady. One data ticket open.\" %}\n1. Status — “VaR 12% higher; Expected Shortfall unchanged; top limit usage 68%.”\n2. Drivers — “Rates up 0.25%; positions unchanged in credit.”\n3. Actions — “Data team owner: Priya Nair; JIRA RISK-142 due 16:00; link in evidence folder.”\n{% /scenario_walkthrough %}\n\n{% spotlight title=\"Decisions you make\" eyebrow=\"Support-first\" %}\nYou decide the priority based on impact and due time.\nYou escalate if VaR rises over 10% or a limit nears 90%.\nYou document the handoff in the update.\n{% /spotlight %}\n\n## Accuracy checks before you send\n\n- Compare VaR and Expected Shortfall to yesterday’s values at 8:30.\n- Recalculate any change over 10% to confirm.\n- Open JIRA for any data quality gap within 5 minutes.\n- Add two links: one JIRA ticket and one evidence folder.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What are the three lines in a clear risk update?\" %}\nAnswer with the exact order.\n{% /checkpoint %}\n\n{% stat label=\"Send time target\" value=\"09:15\" /%}\n\n{% stat label=\"Limit alert level\" value=\"90%\" /%}\n\n{% stat label=\"VaR change to flag\" value=\">10%\" /%}\n\n{% stat label=\"Action due today\" value=\"16:00\" /%}\n\n---\n\n## Who to contact\n\nTeam Lead Jordan Wu reviews your first two weeks.\nData Manager Priya Nair owns data tickets and the evidence folder.\nYou work at Riverstone Capital on the 12th floor.\n\nSend questions before 9:00 so you meet the 9:15 send time.\nLink all updates to JIRA and the evidence folder.\nStay brief, accurate, and on time.",
+            "description": "Orientation page for Financial Risk Specialists at Riverstone Capital on writing clear three-line risk updates with status, drivers, and actions, including workflow, decisions, and accuracy checks."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz — Clear Risk Update Writing",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://cdn.prod.website-files.com/645258dee17c72222bca47d8/68629aac05995ab79b1bc821_8a1fdc27-764e-4f29-936f-bc2f4ac34304.webp",
+                      "label": "Status, Drivers, Actions"
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://cdn.prod.website-files.com/645258dee17c72222bca47d8/68629aad05995ab79b1bc850_d855a3fd-de63-4644-a9d6-d776300d023d.webp",
+                      "label": "Actions, Drivers, Status"
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://res.cloudinary.com/vondy/image/fetch/q_auto:best,f_auto,w_1200/https://protoinfrastack-myfirstbucketb8884501-fnnzvxt2ee5v.s3.amazonaws.com/n0vXecSsaud740EG1LwmGe8c8R42qCuqnzht.png",
+                      "label": "Traders write the update"
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://img.libertyielts.com/en/email-writing/2025/07-03/how-to-write-weekly-status-update-email-EN.webp?fit=cover&w=800&h=600",
+                      "label": "Include three tables per line"
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://cdn.prod.website-files.com/645258dee17c72222bca47d8/68629aad05995ab79b1bc84a_bc18b0d0-0c43-4e47-baf2-46b783478831.webp",
+                      "label": "Use any order you like"
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://images.unsplash.com/photo-1699316252686-38babd282ca3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwzfHxkaWdpdGFsJTIwY2xvY2slMjBkaXNwbGF5aW5nJTIwdGltZSUyMG5pbmUlMjB0d2VudHl8ZW58MHx8fHwxNzcyOTEzNzQwfDA&ixlib=rb-4.1.0&q=80&w=400",
+                      "label": "Send the update by 09:15"
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://www.groovypost.com/wp-content/uploads/2021/04/clock-calendar-schedule-featured.jpg",
+                      "label": "Send after 10:30"
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://i0.wp.com/office365itpros.com/wp-content/uploads/2019/04/Outlook-End-Meeting-Early-Option.jpg?resize=838,683&ssl=1",
+                      "label": "Managers send for you"
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://images.unsplash.com/photo-1571097408166-a6ccf9b96102?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHw1fHxkaWdpdGFsJTIwY2xvY2slMjBkaXNwbGF5aW5nJTIwdGltZSUyMG5pbmUlMjB0d2VudHl8ZW58MHx8fHwxNzcyOTEzNzQwfDA&ixlib=rb-4.1.0&q=80&w=400",
+                      "label": "No time target listed"
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://cdn.dribbble.com/userupload/11583585/file/still-f3c36cf88cacde44698488a8774c6b07.png?format=webp&resize=400x300&vertical=center",
+                      "label": "Escalate if VaR rises over 10%"
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://cdn.shopify.com/s/files/1/0596/5938/7030/products/7-Finance-KPIs-Dashboard-Financial-Profitability_1024x1024.png",
+                      "label": "Escalate only under 5%"
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://www.solverglobal.com/hs-fs/hubfs/Imported_Blog_Media/PowerBI_GL_Quickstart_24-scaled.jpg?width=2560&height=1440&name=PowerBI_GL_Quickstart_24-scaled.jpg",
+                      "label": "IT sets VaR thresholds"
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://www.solverglobal.com/hs-fs/hubfs/Imported_Blog_Media/PowerBI_GL_Quickstart_06-scaled-2.jpg?width=937&height=530&name=PowerBI_GL_Quickstart_06-scaled-2.jpg",
+                      "label": "Wait until month-end"
+                    },
+                    {
+                      "id": "opt-3e",
+                      "image": "http://www.machmall.com/images/store/439193/item/Monitor%20Display%20Panel%20(1).JPG_l.JPG",
+                      "label": "Escalate if limit nears 90%"
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Read once. Pick the exact match."
+            },
+            "description": "You check key facts. You show you know the three-line update. You keep answers short and clear."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Lines: Status and Drivers vs Actions",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-status-drivers",
+                  "name": "Status and Drivers",
+                  "color": "#0B7A75",
+                  "bgColor": "#E6F5F4",
+                  "borderColor": "#0B7A75",
+                  "description": "These lines show today’s numbers or explain reasons for change."
+                },
+                {
+                  "id": "bin-actions",
+                  "name": "Actions",
+                  "color": "#9B4F96",
+                  "bgColor": "#F6EAF6",
+                  "borderColor": "#9B4F96",
+                  "description": "These lines list next steps with owners and due dates."
+                },
+                {
+                  "id": "bin-best-fit",
+                  "name": "Best fit",
+                  "color": "#6B7280",
+                  "bgColor": "#F3F4F6",
+                  "borderColor": "#6B7280",
+                  "description": "Use this if a line does not match the other bins."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-1",
+                  "name": "VaR 12% higher; Expected Shortfall unchanged; top limit usage 68%.",
+                  "binId": "bin-status-drivers",
+                  "image": "https://images.pexels.com/photos/5849593/pexels-photo-5849593.jpeg?auto=compress&cs=tinysrgb&w=1920"
+                },
+                {
+                  "id": "item-2",
+                  "name": "Rates up 0.25%; positions unchanged in credit.",
+                  "binId": "bin-status-drivers",
+                  "image": "https://images.pexels.com/photos/5849593/pexels-photo-5849593.jpeg?auto=compress&cs=tinysrgb&w=1920"
+                },
+                {
+                  "id": "item-3",
+                  "name": "Data team owner: Priya Nair; JIRA RISK-142 due 16:00; link in evidence folder.",
+                  "binId": "bin-actions",
+                  "image": "https://www.nuclino.com/img/solutions/jira-screenshot.png"
+                },
+                {
+                  "id": "item-4",
+                  "name": "You send the update by 09:15.",
+                  "binId": "bin-best-fit",
+                  "image": "https://recurrr.com/website/images/articles/inline/project-status-update-email-template-2.jpg"
+                },
+                {
+                  "id": "item-5",
+                  "name": "You include VaR, Expected Shortfall, and top limit usage in status.",
+                  "binId": "bin-status-drivers",
+                  "image": "https://cdn.dribbble.com/userupload/11583585/file/still-f3c36cf88cacde44698488a8774c6b07.png?format=webp&resize=400x300&vertical=center"
+                },
+                {
+                  "id": "item-6",
+                  "name": "Open a JIRA data ticket within 5 minutes for a data gap.",
+                  "binId": "bin-actions",
+                  "image": "https://www.nuclino.com/img/solutions/jira-screenshot.png"
+                },
+                {
+                  "id": "item-7",
+                  "name": "Link the JIRA ticket and the evidence folder.",
+                  "binId": "bin-actions",
+                  "image": "https://media.gettyimages.com/id/1479606948/vector/file-manager-cabinet-icon.jpg?s=612x612&w=0&k=20&c=fVVz9P69U8vgaJSm79zBRMysm9Q5n0L4d0zACINVpNw="
+                },
+                {
+                  "id": "task-3-item-8",
+                  "name": "Keep the update to three lines.",
+                  "binId": "bin-actions",
+                  "image": "driver analysis example"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each line into the correct bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "You use three lines: status, drivers, actions. Sort each line to its bin."
+            },
+            "description": "You sort short update lines into the right bin. This builds clear writing skills."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Daily Risk Checks and Escalation — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 10,
+                "maxDurationSec": 300
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "order",
+                  "weight": 1,
+                  "description": "Learner keeps the order: status, drivers, actions."
+                },
+                {
+                  "id": "r2",
+                  "key": "terms",
+                  "weight": 1,
+                  "description": "Learner says VaR, Expected Shortfall, and limit usage exactly."
+                },
+                {
+                  "id": "r3",
+                  "key": "links",
+                  "weight": 1,
+                  "description": "Learner mentions both links or one clearly."
+                },
+                {
+                  "id": "r4",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner answers in short lines and accepts gentle hints."
+                }
+              ],
+              "persona": {
+                "name": "Team Lead Jordan Wu",
+                "role": "Team Lead, Riverstone Capital Market Risk",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per sentence. Keep it supportive.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Morning. You give a two-minute update as the junior specialist.",
+                "setting": "Riverstone Capital, Market Risk team stand-up. You speak first. I listen and help.",
+                "summary": "You share three lines. Status, drivers, actions. Use exact terms. Keep it brief. You link JIRA and the evidence folder."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the status line using exact terms.",
+                  "description": "Say the status line with VaR, Expected Shortfall, and top limit usage.",
+                  "completionSignal": "Learner says a one-line status that includes VaR, Expected Shortfall, and top limit usage."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Name one driver from the description.",
+                  "description": "Say one driver for the change using exact terms.",
+                  "completionSignal": "Learner names a driver such as rates up 0.25% or positions unchanged in credit."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State one action with owner and due date.",
+                  "description": "Say one action with the owner and a due time or date.",
+                  "completionSignal": "Learner states an action with Priya Nair and 16:00 from the scenario."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Reference the evidence folder or ticket link.",
+                  "description": "Point to the evidence folder or the JIRA ticket link in the update.",
+                  "completionSignal": "Learner mentions the JIRA ticket and/or evidence folder link."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short, friendly coaching chat to practice a three-line risk update with exact terms and links."
+          }
+        ],
+        "description": "You will read a chapter on writing a clear risk update. Then you answer a quiz, sort lines, and practice a spoken summary."
+      },
+      {
+        "goal": "Learn to write a short status, drivers, and actions update with the right terms.",
+        "name": "Clear Risk Update Writing",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Daily Risk Checks and Escalation — Clear Risk Update Writing",
+            "markdown": "## Daily Risk Checks and Escalation — Clear Risk Update Writing\n\n{% role_snapshot title=\"Your Role\" role=\"Financial Risk Specialist\" purpose=\"Inform leaders fast with clear, accurate updates\" %}\nAt Riverstone Capital, you work on the Market Risk team.\nYou report to Team Lead Jordan Wu.\nYou partner with Data Manager Priya Nair.\n{% /role_snapshot %}\n\nYou write short updates so leaders act fast.\nThis protects the company and saves time.\nYou keep numbers accurate and sources approved.\n\n---\n\n## Why this task matters\n\nLeaders read many messages each day.\nYour update must be clear in three lines.\nYou follow a set order so decisions are easy.\n\nA clear update uses **Status** means the current condition in one short line.\nIt adds **Drivers** means top reasons the numbers changed.\nIt ends with **Actions** means the next steps with owners and dates.\n\n{% term_cards title=\"Key Risk Update Terms\" %}\n- **Financial Risk Specialists** — The team members who monitor and report risk every day.\n- **Status** — The current condition in one short line.\n- **Drivers** — The top one to two reasons the numbers changed.\n- **Actions** — The next steps with owners and due dates.\n- **Evidence folder** — The approved archive location for files and charts.\n- **priority** — The order of importance you set for tasks.\n- **handoff** — The moment you pass work with clear owners and dates.\n- **next step** — The single action that moves the work forward.\n- **VaR** — Value at Risk, a number that estimates possible loss for one day.\n- **Expected Shortfall** — The average loss on the worst 2.5% days.\n- **limit usage** — How much of an approved risk limit is used, shown as a percent.\n- **JIRA** — The tracking tool where you log issues and actions.\n{% /term_cards %}\n\n{% day_flow title=\"A Typical Morning for Clear Updates\" %}\n1. 8:30 — Open the dashboard and refresh today’s VaR and Expected Shortfall.\n2. 8:40 — Check top limit usage and note any change over 5%.\n3. 8:50 — Review data quality alerts and open JIRA if needed.\n4. 9:00 — Draft three lines: status, drivers, actions.\n5. 9:10 — Add links to the JIRA ticket and the evidence folder.\n6. 9:15 — Send the update to the list on time.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Use approved numbers only\" %}\nYou use numbers from the golden source only.\nDo not add new methods without approval.\nCorrect errors quickly and resend if needed.\n{% /callout %}\n\n## What you include\n\nYou include today’s VaR, Expected Shortfall, and top limit usage.\nYou state changes versus yesterday in whole percents.\nYou keep each line under 20 words.\n\nYou link the JIRA ticket and the evidence folder.\nYou do not attach raw files.\nYou confirm owners and due dates in writing.\n\n{% do_dont title=\"Writing the three-line update\" %}\n**Do:**\n- Use exact terms like VaR and limit usage.\n- List one to two drivers only.\n- State owners and dates for actions.\n\n**Don't:**\n- Add extra words or new methods.\n- Send late after 9:15.\n- Paste large tables into the email.\n{% /do_dont %}\n\n## Example and steps\n\nHere is a real example from Riverstone Capital at 9:05.\nVaR up 12% due to 25 bps rate move.\nCredit limit usage steady at 68%.\n\n{% scenario_walkthrough title=\"Write the three-line update\" scenario=\"VaR up 12% due to rate move. Credit limit usage steady. One data ticket open.\" %}\n1. Status — “VaR 12% higher; Expected Shortfall unchanged; top limit usage 68%.”\n2. Drivers — “Rates up 0.25%; positions unchanged in credit.”\n3. Actions — “Data team owner: Priya Nair; JIRA RISK-142 due 16:00; link in evidence folder.”\n{% /scenario_walkthrough %}\n\n{% spotlight title=\"Decisions you make\" eyebrow=\"Support-first\" %}\nYou decide the priority based on impact and due time.\nYou escalate if VaR rises over 10% or a limit nears 90%.\nYou document the handoff in the update.\n{% /spotlight %}\n\n## Accuracy checks before you send\n\n- Compare VaR and Expected Shortfall to yesterday’s values at 8:30.\n- Recalculate any change over 10% to confirm.\n- Open JIRA for any data quality gap within 5 minutes.\n- Add two links: one JIRA ticket and one evidence folder.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What are the three lines in a clear risk update?\" %}\nAnswer with the exact order.\n{% /checkpoint %}\n\n{% stat label=\"Send time target\" value=\"09:15\" /%}\n\n{% stat label=\"Limit alert level\" value=\"90%\" /%}\n\n{% stat label=\"VaR change to flag\" value=\">10%\" /%}\n\n{% stat label=\"Action due today\" value=\"16:00\" /%}\n\n---\n\n## Who to contact\n\nTeam Lead Jordan Wu reviews your first two weeks.\nData Manager Priya Nair owns data tickets and the evidence folder.\nYou work at Riverstone Capital on the 12th floor.\n\nSend questions before 9:00 so you meet the 9:15 send time.\nLink all updates to JIRA and the evidence folder.\nStay brief, accurate, and on time.",
+            "description": "Orientation page for Financial Risk Specialists at Riverstone Capital on writing clear three-line risk updates with status, drivers, and actions, including workflow, decisions, and accuracy checks."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz — Clear Risk Update Writing",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://cdn.prod.website-files.com/645258dee17c72222bca47d8/68629aac05995ab79b1bc821_8a1fdc27-764e-4f29-936f-bc2f4ac34304.webp",
+                      "label": "Status, Drivers, Actions"
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://cdn.prod.website-files.com/645258dee17c72222bca47d8/68629aad05995ab79b1bc850_d855a3fd-de63-4644-a9d6-d776300d023d.webp",
+                      "label": "Actions, Drivers, Status"
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://res.cloudinary.com/vondy/image/fetch/q_auto:best,f_auto,w_1200/https://protoinfrastack-myfirstbucketb8884501-fnnzvxt2ee5v.s3.amazonaws.com/n0vXecSsaud740EG1LwmGe8c8R42qCuqnzht.png",
+                      "label": "Traders write the update"
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://img.libertyielts.com/en/email-writing/2025/07-03/how-to-write-weekly-status-update-email-EN.webp?fit=cover&w=800&h=600",
+                      "label": "Include three tables per line"
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://cdn.prod.website-files.com/645258dee17c72222bca47d8/68629aad05995ab79b1bc84a_bc18b0d0-0c43-4e47-baf2-46b783478831.webp",
+                      "label": "Use any order you like"
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://images.unsplash.com/photo-1699316252686-38babd282ca3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwzfHxkaWdpdGFsJTIwY2xvY2slMjBkaXNwbGF5aW5nJTIwdGltZSUyMG5pbmUlMjB0d2VudHl8ZW58MHx8fHwxNzcyOTEzNzQwfDA&ixlib=rb-4.1.0&q=80&w=400",
+                      "label": "Send the update by 09:15"
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://www.groovypost.com/wp-content/uploads/2021/04/clock-calendar-schedule-featured.jpg",
+                      "label": "Send after 10:30"
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://i0.wp.com/office365itpros.com/wp-content/uploads/2019/04/Outlook-End-Meeting-Early-Option.jpg?resize=838,683&ssl=1",
+                      "label": "Managers send for you"
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://images.unsplash.com/photo-1571097408166-a6ccf9b96102?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHw1fHxkaWdpdGFsJTIwY2xvY2slMjBkaXNwbGF5aW5nJTIwdGltZSUyMG5pbmUlMjB0d2VudHl8ZW58MHx8fHwxNzcyOTEzNzQwfDA&ixlib=rb-4.1.0&q=80&w=400",
+                      "label": "No time target listed"
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://cdn.dribbble.com/userupload/11583585/file/still-f3c36cf88cacde44698488a8774c6b07.png?format=webp&resize=400x300&vertical=center",
+                      "label": "Escalate if VaR rises over 10%"
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://cdn.shopify.com/s/files/1/0596/5938/7030/products/7-Finance-KPIs-Dashboard-Financial-Profitability_1024x1024.png",
+                      "label": "Escalate only under 5%"
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://www.solverglobal.com/hs-fs/hubfs/Imported_Blog_Media/PowerBI_GL_Quickstart_24-scaled.jpg?width=2560&height=1440&name=PowerBI_GL_Quickstart_24-scaled.jpg",
+                      "label": "IT sets VaR thresholds"
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://www.solverglobal.com/hs-fs/hubfs/Imported_Blog_Media/PowerBI_GL_Quickstart_06-scaled-2.jpg?width=937&height=530&name=PowerBI_GL_Quickstart_06-scaled-2.jpg",
+                      "label": "Wait until month-end"
+                    },
+                    {
+                      "id": "opt-3e",
+                      "image": "http://www.machmall.com/images/store/439193/item/Monitor%20Display%20Panel%20(1).JPG_l.JPG",
+                      "label": "Escalate if limit nears 90%"
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Read once. Pick the exact match."
+            },
+            "description": "You check key facts. You show you know the three-line update. You keep answers short and clear."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Lines: Status and Drivers vs Actions",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-status-drivers",
+                  "name": "Status and Drivers",
+                  "color": "#0B7A75",
+                  "bgColor": "#E6F5F4",
+                  "borderColor": "#0B7A75",
+                  "description": "These lines show today’s numbers or explain reasons for change."
+                },
+                {
+                  "id": "bin-actions",
+                  "name": "Actions",
+                  "color": "#9B4F96",
+                  "bgColor": "#F6EAF6",
+                  "borderColor": "#9B4F96",
+                  "description": "These lines list next steps with owners and due dates."
+                },
+                {
+                  "id": "bin-best-fit",
+                  "name": "Best fit",
+                  "color": "#6B7280",
+                  "bgColor": "#F3F4F6",
+                  "borderColor": "#6B7280",
+                  "description": "Use this if a line does not match the other bins."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-1",
+                  "name": "VaR 12% higher; Expected Shortfall unchanged; top limit usage 68%.",
+                  "binId": "bin-status-drivers",
+                  "image": "https://images.pexels.com/photos/5849593/pexels-photo-5849593.jpeg?auto=compress&cs=tinysrgb&w=1920"
+                },
+                {
+                  "id": "item-2",
+                  "name": "Rates up 0.25%; positions unchanged in credit.",
+                  "binId": "bin-status-drivers",
+                  "image": "https://images.pexels.com/photos/5849593/pexels-photo-5849593.jpeg?auto=compress&cs=tinysrgb&w=1920"
+                },
+                {
+                  "id": "item-3",
+                  "name": "Data team owner: Priya Nair; JIRA RISK-142 due 16:00; link in evidence folder.",
+                  "binId": "bin-actions",
+                  "image": "https://www.nuclino.com/img/solutions/jira-screenshot.png"
+                },
+                {
+                  "id": "item-4",
+                  "name": "You send the update by 09:15.",
+                  "binId": "bin-best-fit",
+                  "image": "https://recurrr.com/website/images/articles/inline/project-status-update-email-template-2.jpg"
+                },
+                {
+                  "id": "item-5",
+                  "name": "You include VaR, Expected Shortfall, and top limit usage in status.",
+                  "binId": "bin-status-drivers",
+                  "image": "https://cdn.dribbble.com/userupload/11583585/file/still-f3c36cf88cacde44698488a8774c6b07.png?format=webp&resize=400x300&vertical=center"
+                },
+                {
+                  "id": "item-6",
+                  "name": "Open a JIRA data ticket within 5 minutes for a data gap.",
+                  "binId": "bin-actions",
+                  "image": "https://www.nuclino.com/img/solutions/jira-screenshot.png"
+                },
+                {
+                  "id": "item-7",
+                  "name": "Link the JIRA ticket and the evidence folder.",
+                  "binId": "bin-actions",
+                  "image": "https://media.gettyimages.com/id/1479606948/vector/file-manager-cabinet-icon.jpg?s=612x612&w=0&k=20&c=fVVz9P69U8vgaJSm79zBRMysm9Q5n0L4d0zACINVpNw="
+                },
+                {
+                  "id": "task-3-item-8",
+                  "name": "Keep the update to three lines.",
+                  "binId": "bin-actions",
+                  "image": "driver analysis example"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each line into the correct bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "You use three lines: status, drivers, actions. Sort each line to its bin."
+            },
+            "description": "You sort short update lines into the right bin. This builds clear writing skills."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Daily Risk Checks and Escalation — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 10,
+                "maxDurationSec": 300
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "order",
+                  "weight": 1,
+                  "description": "Learner keeps the order: status, drivers, actions."
+                },
+                {
+                  "id": "r2",
+                  "key": "terms",
+                  "weight": 1,
+                  "description": "Learner says VaR, Expected Shortfall, and limit usage exactly."
+                },
+                {
+                  "id": "r3",
+                  "key": "links",
+                  "weight": 1,
+                  "description": "Learner mentions both links or one clearly."
+                },
+                {
+                  "id": "r4",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner answers in short lines and accepts gentle hints."
+                }
+              ],
+              "persona": {
+                "name": "Team Lead Jordan Wu",
+                "role": "Team Lead, Riverstone Capital Market Risk",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per sentence. Keep it supportive.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Morning. You give a two-minute update as the junior specialist.",
+                "setting": "Riverstone Capital, Market Risk team stand-up. You speak first. I listen and help.",
+                "summary": "You share three lines. Status, drivers, actions. Use exact terms. Keep it brief. You link JIRA and the evidence folder."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the status line using exact terms.",
+                  "description": "Say the status line with VaR, Expected Shortfall, and top limit usage.",
+                  "completionSignal": "Learner says a one-line status that includes VaR, Expected Shortfall, and top limit usage."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Name one driver from the description.",
+                  "description": "Say one driver for the change using exact terms.",
+                  "completionSignal": "Learner names a driver such as rates up 0.25% or positions unchanged in credit."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State one action with owner and due date.",
+                  "description": "Say one action with the owner and a due time or date.",
+                  "completionSignal": "Learner states an action with Priya Nair and 16:00 from the scenario."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Reference the evidence folder or ticket link.",
+                  "description": "Point to the evidence folder or the JIRA ticket link in the update.",
+                  "completionSignal": "Learner mentions the JIRA ticket and/or evidence folder link."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short, friendly coaching chat to practice a three-line risk update with exact terms and links."
+          }
+        ],
+        "description": "You will read a chapter on writing a clear risk update. Then you answer a quiz, sort lines, and practice a spoken summary."
+      }
+    ],
+    "session": {
+      "goal": "Build confidence with daily risk checks, limit monitoring, and clear escalation steps.",
+      "name": "Daily Risk Checks and Escalation",
+      "role": "Financial Risk Specialists",
+      "cluster": "Finance & Accounting",
+      "description": "You will monitor risk limits, check data quality, and explain risk alerts in a short update."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T17:45:33.778Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Learn to confirm a breach, capture evidence, notify owners, and track next steps.",
+          "name": "Limit Breach Triage",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Daily Risk Checks and Escalation — Limit Breach Triage",
+              "markdown": "## Daily Risk Checks and Escalation at BlueStar Capital Markets\n\n{% role_snapshot title=\"Your Role\" role=\"Financial Risk Specialist\" purpose=\"You keep risk within limits by triaging breaches fast and cleanly.\" %}\nYou work at BlueStar Capital Markets in New York.\nYou support Equities and Fixed Income desks.\nYou report to Risk Manager Priya Desai and Desk Head Marcus Chen.\n{% /role_snapshot %}\n\n{% spotlight title=\"Why this work matters\" eyebrow=\"Purpose first\" %}\nYou protect the firm and clients.\nYou keep trading within approved limits.\nYou act fast, with clear steps and clear records.\n{% /spotlight %}\n\n---\n\n## What a limit breach is\n\nA **Limit breach** means metric is above the approved limit.\nA **Timestamp** means the time the data was valid.\nAn **Owner** means the person who must act.\n**Severity** means how serious the issue is.\n\nEvidence must show metric value, limit level, and timestamp.\nYou verify in the **golden source** dashboard first.\nYou never change limits without documented approval.\n\n{% term_cards title=\"Key Risk Terms\" %}\n- **Financial Risk Specialists** — Analysts who watch limits and act on alerts.\n- **Limit breach** — Metric is above the approved limit.\n- **Owner** — The person who must act.\n- **Severity** — How serious the issue is.\n- **Remediation** — The fix steps to return within limit.\n- **Timestamp** — The time the data was valid.\n- **Priority** — The order to work items from highest to lowest.\n- **Handoff** — A clear transfer of next steps to the next person.\n{% /term_cards %}\n\n{% stat label=\"Daily alert checks\" value=\"4 times per day\" /%}\n\n## A typical morning flow\n\n{% day_flow title=\"Morning risk routine\" %}\n1. 08:45 — Log in and open the golden source dashboard.\n2. 09:00 — Scan alerts and check data freshness minutes.\n3. 09:10 — Review any red breach alert details.\n4. 09:20 — Capture screenshots if a breach is confirmed.\n5. 09:30 — Open or update the JIRA ticket.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Evidence rule\" %}\nScreenshots must show 3 things: metric value, limit level, and timestamp.\nInclude the dashboard URL and the capture time, like 09:12.\nStore files in the Risk Evidence folder for 30 days.\n{% /callout %}\n\n---\n\n## Example: Equities delta limit breach at 09:05\n\nYou see a red alert on the Equities desk.\nThe delta usage shows 105% at 09:05.\nData freshness shows 1 minute, so the data is fresh.\n\nMarcus Chen, Equities Desk Head, proposes a small hedge.\nRisk Manager Priya Desai wants a clean escalation.\nYou need to verify, document, notify, and track.\n\n{% scenario_walkthrough title=\"Limit Breach Triage Steps\" scenario=\"Equities desk delta is 105% at 09:05 with fresh data.\" %}\n1. Confirm the breach in the golden source dashboard.\n2. Validate timestamp and parameters on the metric view.\n3. Capture screenshots that show metric, limit, and time.\n4. Open a JIRA ticket with severity, owner, and due date.\n5. Send an escalation email to the desk head and risk manager.\n6. Record planned actions and due dates in JIRA.\n7. Monitor limit usage until it returns below limit.\n8. Close the ticket with final evidence and summary.\n{% /scenario_walkthrough %}\n\nInclude the ticket ID in the escalation email.\nKeep the email short: facts, impact, actions.\nUpdate the ticket status daily until closure.\n\n{% do_dont title=\"Verify before you escalate\" %}\n**Do:**\n- Check the golden source first.\n- Show value, limit, and timestamp in evidence.\n- Assign an owner and a due date.\n\n**Don't:**\n- Escalate before you verify.\n- Leave the ticket without a next action.\n- Change any limit without approval.\n{% /do_dont %}\n\n## What to write in JIRA and email\n\nSet **Severity** based on impact.\nFor 105% usage, set Severity 2 out of 4.\nSet due date for the hedge by 10:30.\n\nThe **Owner** is Marcus Chen for trading actions.\nThe **Owner** is Priya Desai for risk sign-off.\nAdd both as watchers.\n\nEmail subject: \"Equities delta limit breach — 105% at 09:05 — JIRA RSK-214\".\nBody: value, limit, timestamp, action, due 10:30, and ticket link.\nAdd final screenshots when usage drops to 99% or lower.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What 3 items must every screenshot show?\" %}\nThink about the evidence rule.\nAnswer with the exact 3 items.\n{% /checkpoint %}",
+              "description": "Day 1 orientation handbook for Financial Risk Specialists handling limit breach triage at BlueStar Capital Markets. Covers definitions, workflow, step-by-step escalation, evidence, JIRA and email content, roles, and quic"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz — Limit Breach Triage",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://cdn.dribbble.com/userupload/11583585/file/still-f3c36cf88cacde44698488a8774c6b07.png?format=webp&resize=400x300&vertical=center",
+                        "label": "Evidence shows value, limit, timestamp."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://business-docs.co.uk/wp-content/uploads/2021/06/BDUK31powerpointprojectdashboard01850-324x244.jpg",
+                        "label": "Evidence shows price trend and P&L only."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://pollackpeacebuilding.com/wp-content/uploads/2024/08/workplace-conflict-scenario.jpg",
+                        "label": "Only Compliance reviews screenshots."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://slideuplift.com/wp-content/uploads/2020/06/RAG-Status-03-PowerPoint-Template-212156-150x150.png",
+                        "label": "Screenshots need limit and owner only."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://business-docs.co.uk/wp-content/uploads/2021/06/BDUK76RAIDARProjectCrisisDashboardandLog06-324x215.png",
+                        "label": "Screenshots are optional for breaches."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://www.someka.net/wp-content/uploads/2023/01/Finance-KPI-Dashboard-Someka-Google-Sheets-Template-S16.png",
+                        "label": "Verify in the golden source first."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://images.ctfassets.net/zqoz8juqulxl/1l8zs9NsoQWz1o7OjlJ4o0/d5cafdd4729c59ec3ad5a7bd185fc769/MeetingMinutesTemplate-web.png?fm=webp&q=75",
+                        "label": "Verify in email threads first."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq",
+                        "label": "Front Office sets new limits alone."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://slideuplift.com/wp-content/uploads/2020/06/RAG-Status-03-PowerPoint-Template-212156-870x489.png",
+                        "label": "Skip verify if alert is red."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://staticx-tuner.zacks.com/images/articles/charts/44/126037.jpg?v=782092711",
+                        "label": "Verify in a news website first."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq",
+                        "label": "Email desk head and risk manager."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://pollackpeacebuilding.com/wp-content/uploads/2024/05/de-escalation-skills-2.jpg",
+                        "label": "Email clients first about limits."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://tomriha.com/wp-content/uploads/2025/03/image-66-1024x353.png",
+                        "label": "Only message IT support."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://peacefulleadersacademy.com/wp-content/uploads/2026/01/ChatGPT-Image-Jan-14-2026-01_24_31-PM-500x383.png",
+                        "label": "Post in public chat room."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://business-docs.co.uk/wp-content/uploads/2021/06/BDUK31powerpointprojectdashboard01850-324x244.jpg",
+                        "label": "Wait for end-of-day summary."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can look at the description panel while you answer."
+              },
+              "description": "You check quick facts from the chapter. You answer simple recall questions."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Risk Actions: Verify First, Then Escalate",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-verify",
+                    "name": "Verification Steps",
+                    "color": "#0B7285",
+                    "bgColor": "#E6F7FB",
+                    "borderColor": "#0B7285",
+                    "description": "Steps you do before you alert anyone. You confirm the **Limit breach** with proof."
+                  },
+                  {
+                    "id": "bin-esc-track",
+                    "name": "Escalation and Tracking",
+                    "color": "#5C2D91",
+                    "bgColor": "#F1E9FB",
+                    "borderColor": "#5C2D91",
+                    "description": "Steps you do to notify and track. You record owners, actions, and updates."
+                  },
+                  {
+                    "id": "task-2-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-1",
+                    "name": "Golden source dashboard",
+                    "binId": "bin-verify",
+                    "image": "https://cdn.dribbble.com/userupload/11583585/file/still-f3c36cf88cacde44698488a8774c6b07.png?format=webp&resize=400x300&vertical=center"
+                  },
+                  {
+                    "id": "item-2",
+                    "name": "Screenshots show metric value, limit level, and timestamp",
+                    "binId": "bin-verify",
+                    "image": "https://www.finereport.com/en/wp-content/uploads/2021/04/MKT-analysis-20210426C-1024x543.png"
+                  },
+                  {
+                    "id": "item-3",
+                    "name": "Equities delta usage 105% at 09:05",
+                    "binId": "bin-verify",
+                    "image": "https://atas.net/wp-content/uploads/2019/08/chto-takoe-delta-chart-cl-light-sweet-crude-futures-m5-comulative-delta-cluster-statistic.png"
+                  },
+                  {
+                    "id": "item-4",
+                    "name": "JIRA ticket with severity, owner, and due date",
+                    "binId": "bin-esc-track",
+                    "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-874-pub-jira-2c6382a4-7cc0-4eaa-b914-732b7624f156-screenshot-1722423264.png"
+                  },
+                  {
+                    "id": "item-5",
+                    "name": "Escalation email to desk head and risk manager",
+                    "binId": "bin-esc-track",
+                    "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq"
+                  },
+                  {
+                    "id": "item-6",
+                    "name": "Include ticket ID in the escalation email",
+                    "binId": "bin-esc-track",
+                    "image": "https://tomriha.com/wp-content/uploads/2025/03/image-66-1024x353.png"
+                  },
+                  {
+                    "id": "item-7",
+                    "name": "Update the ticket status daily until closure",
+                    "binId": "bin-esc-track",
+                    "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-874-pub-jira-2c6382a4-7cc0-4eaa-b914-732b7624f156-screenshot-1722423264.png"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Verify before you escalate.",
+                    "binId": "bin-esc-track",
+                    "image": "email escalation template risk"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items yet. Start sorting!"
+                },
+                "helpTip": "Purpose: You follow the workflow in order. Drag each item to the correct bin."
+              },
+              "description": "You build safe habits. You sort steps into verify first or communicate and track. You use the description panel to guide you."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Daily Risk Checks and Escalation — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "fact_recall",
+                    "weight": 1,
+                    "description": "Says 105%, limit 100%, 09:05. Says Marcus Chen and Priya Desai by title."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "ticket_details",
+                    "weight": 1,
+                    "description": "Says JIRA RSK-214, Severity High/Severity 2 context, and owners."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "action_due",
+                    "weight": 1,
+                    "description": "Asks for hedge and confirms 10:30 due time."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "monitor_close",
+                    "weight": 1,
+                    "description": "Says will monitor to 99% or lower. Add final screenshots before closure."
+                  }
+                ],
+                "persona": {
+                  "name": "BlueStar Colleague Coach",
+                  "role": "Financial Risk Specialist peer coach",
+                  "style": "Friendly, calm, and clear. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                  "voice": {
+                    "energy": "warm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, quick check-in on the Equities alert. Let’s share the key facts together.",
+                  "setting": "Phone update with Desk Head Marcus Chen and Risk Manager Priya Desai. You keep it short and factual.",
+                  "summary": "You are the junior specialist. You confirmed a **Limit breach**. You opened **JIRA**. You will call the desk head and the risk manager. You share numbers, the ticket, and next steps."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State breach value, limit, and timestamp",
+                    "description": "Say the metric value, the limit, and the timestamp from the example.",
+                    "completionSignal": "Learner says: 105% usage, limit 100%, time 09:05."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State JIRA ticket ID and owner",
+                    "description": "Say the JIRA ticket ID and who owns the action.",
+                    "completionSignal": "Learner says: JIRA RSK-214, Owner Marcus Chen for trading. Priya Desai for risk sign-off."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Request action and due time",
+                    "description": "Ask for the hedge and confirm the due time.",
+                    "completionSignal": "Learner asks for hedge and confirms due 10:30."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Commit to monitor until back within limit",
+                    "description": "State you will monitor until usage is back within limit and close with evidence.",
+                    "completionSignal": "Learner says they will monitor until 99% or lower and add final screenshots."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "You practice a short escalation call for a confirmed delta limit breach. You recall key facts and state them clearly."
+            }
+          ],
+          "description": "You will read a chapter on limit breaches. Then you answer a quiz, sort items, and practice an escalation call."
+        },
+        {
+          "goal": "Learn to write a short status, drivers, and actions update with the right terms.",
+          "name": "Clear Risk Update Writing",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Daily Risk Checks and Escalation — Clear Risk Update Writing",
+              "markdown": "## Daily Risk Checks and Escalation — Clear Risk Update Writing\n\n{% role_snapshot title=\"Your Role\" role=\"Financial Risk Specialist\" purpose=\"Inform leaders fast with clear, accurate updates\" %}\nAt Riverstone Capital, you work on the Market Risk team.\nYou report to Team Lead Jordan Wu.\nYou partner with Data Manager Priya Nair.\n{% /role_snapshot %}\n\nYou write short updates so leaders act fast.\nThis protects the company and saves time.\nYou keep numbers accurate and sources approved.\n\n---\n\n## Why this task matters\n\nLeaders read many messages each day.\nYour update must be clear in three lines.\nYou follow a set order so decisions are easy.\n\nA clear update uses **Status** means the current condition in one short line.\nIt adds **Drivers** means top reasons the numbers changed.\nIt ends with **Actions** means the next steps with owners and dates.\n\n{% term_cards title=\"Key Risk Update Terms\" %}\n- **Financial Risk Specialists** — The team members who monitor and report risk every day.\n- **Status** — The current condition in one short line.\n- **Drivers** — The top one to two reasons the numbers changed.\n- **Actions** — The next steps with owners and due dates.\n- **Evidence folder** — The approved archive location for files and charts.\n- **priority** — The order of importance you set for tasks.\n- **handoff** — The moment you pass work with clear owners and dates.\n- **next step** — The single action that moves the work forward.\n- **VaR** — Value at Risk, a number that estimates possible loss for one day.\n- **Expected Shortfall** — The average loss on the worst 2.5% days.\n- **limit usage** — How much of an approved risk limit is used, shown as a percent.\n- **JIRA** — The tracking tool where you log issues and actions.\n{% /term_cards %}\n\n{% day_flow title=\"A Typical Morning for Clear Updates\" %}\n1. 8:30 — Open the dashboard and refresh today’s VaR and Expected Shortfall.\n2. 8:40 — Check top limit usage and note any change over 5%.\n3. 8:50 — Review data quality alerts and open JIRA if needed.\n4. 9:00 — Draft three lines: status, drivers, actions.\n5. 9:10 — Add links to the JIRA ticket and the evidence folder.\n6. 9:15 — Send the update to the list on time.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Use approved numbers only\" %}\nYou use numbers from the golden source only.\nDo not add new methods without approval.\nCorrect errors quickly and resend if needed.\n{% /callout %}\n\n## What you include\n\nYou include today’s VaR, Expected Shortfall, and top limit usage.\nYou state changes versus yesterday in whole percents.\nYou keep each line under 20 words.\n\nYou link the JIRA ticket and the evidence folder.\nYou do not attach raw files.\nYou confirm owners and due dates in writing.\n\n{% do_dont title=\"Writing the three-line update\" %}\n**Do:**\n- Use exact terms like VaR and limit usage.\n- List one to two drivers only.\n- State owners and dates for actions.\n\n**Don't:**\n- Add extra words or new methods.\n- Send late after 9:15.\n- Paste large tables into the email.\n{% /do_dont %}\n\n## Example and steps\n\nHere is a real example from Riverstone Capital at 9:05.\nVaR up 12% due to 25 bps rate move.\nCredit limit usage steady at 68%.\n\n{% scenario_walkthrough title=\"Write the three-line update\" scenario=\"VaR up 12% due to rate move. Credit limit usage steady. One data ticket open.\" %}\n1. Status — “VaR 12% higher; Expected Shortfall unchanged; top limit usage 68%.”\n2. Drivers — “Rates up 0.25%; positions unchanged in credit.”\n3. Actions — “Data team owner: Priya Nair; JIRA RISK-142 due 16:00; link in evidence folder.”\n{% /scenario_walkthrough %}\n\n{% spotlight title=\"Decisions you make\" eyebrow=\"Support-first\" %}\nYou decide the priority based on impact and due time.\nYou escalate if VaR rises over 10% or a limit nears 90%.\nYou document the handoff in the update.\n{% /spotlight %}\n\n## Accuracy checks before you send\n\n- Compare VaR and Expected Shortfall to yesterday’s values at 8:30.\n- Recalculate any change over 10% to confirm.\n- Open JIRA for any data quality gap within 5 minutes.\n- Add two links: one JIRA ticket and one evidence folder.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What are the three lines in a clear risk update?\" %}\nAnswer with the exact order.\n{% /checkpoint %}\n\n{% stat label=\"Send time target\" value=\"09:15\" /%}\n\n{% stat label=\"Limit alert level\" value=\"90%\" /%}\n\n{% stat label=\"VaR change to flag\" value=\">10%\" /%}\n\n{% stat label=\"Action due today\" value=\"16:00\" /%}\n\n---\n\n## Who to contact\n\nTeam Lead Jordan Wu reviews your first two weeks.\nData Manager Priya Nair owns data tickets and the evidence folder.\nYou work at Riverstone Capital on the 12th floor.\n\nSend questions before 9:00 so you meet the 9:15 send time.\nLink all updates to JIRA and the evidence folder.\nStay brief, accurate, and on time.",
+              "description": "Orientation page for Financial Risk Specialists at Riverstone Capital on writing clear three-line risk updates with status, drivers, and actions, including workflow, decisions, and accuracy checks."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz — Clear Risk Update Writing",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://cdn.prod.website-files.com/645258dee17c72222bca47d8/68629aac05995ab79b1bc821_8a1fdc27-764e-4f29-936f-bc2f4ac34304.webp",
+                        "label": "Status, Drivers, Actions"
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://cdn.prod.website-files.com/645258dee17c72222bca47d8/68629aad05995ab79b1bc850_d855a3fd-de63-4644-a9d6-d776300d023d.webp",
+                        "label": "Actions, Drivers, Status"
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://res.cloudinary.com/vondy/image/fetch/q_auto:best,f_auto,w_1200/https://protoinfrastack-myfirstbucketb8884501-fnnzvxt2ee5v.s3.amazonaws.com/n0vXecSsaud740EG1LwmGe8c8R42qCuqnzht.png",
+                        "label": "Traders write the update"
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://img.libertyielts.com/en/email-writing/2025/07-03/how-to-write-weekly-status-update-email-EN.webp?fit=cover&w=800&h=600",
+                        "label": "Include three tables per line"
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://cdn.prod.website-files.com/645258dee17c72222bca47d8/68629aad05995ab79b1bc84a_bc18b0d0-0c43-4e47-baf2-46b783478831.webp",
+                        "label": "Use any order you like"
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://images.unsplash.com/photo-1699316252686-38babd282ca3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwzfHxkaWdpdGFsJTIwY2xvY2slMjBkaXNwbGF5aW5nJTIwdGltZSUyMG5pbmUlMjB0d2VudHl8ZW58MHx8fHwxNzcyOTEzNzQwfDA&ixlib=rb-4.1.0&q=80&w=400",
+                        "label": "Send the update by 09:15"
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://www.groovypost.com/wp-content/uploads/2021/04/clock-calendar-schedule-featured.jpg",
+                        "label": "Send after 10:30"
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://i0.wp.com/office365itpros.com/wp-content/uploads/2019/04/Outlook-End-Meeting-Early-Option.jpg?resize=838,683&ssl=1",
+                        "label": "Managers send for you"
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://images.unsplash.com/photo-1571097408166-a6ccf9b96102?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHw1fHxkaWdpdGFsJTIwY2xvY2slMjBkaXNwbGF5aW5nJTIwdGltZSUyMG5pbmUlMjB0d2VudHl8ZW58MHx8fHwxNzcyOTEzNzQwfDA&ixlib=rb-4.1.0&q=80&w=400",
+                        "label": "No time target listed"
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://cdn.dribbble.com/userupload/11583585/file/still-f3c36cf88cacde44698488a8774c6b07.png?format=webp&resize=400x300&vertical=center",
+                        "label": "Escalate if VaR rises over 10%"
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://cdn.shopify.com/s/files/1/0596/5938/7030/products/7-Finance-KPIs-Dashboard-Financial-Profitability_1024x1024.png",
+                        "label": "Escalate only under 5%"
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://www.solverglobal.com/hs-fs/hubfs/Imported_Blog_Media/PowerBI_GL_Quickstart_24-scaled.jpg?width=2560&height=1440&name=PowerBI_GL_Quickstart_24-scaled.jpg",
+                        "label": "IT sets VaR thresholds"
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://www.solverglobal.com/hs-fs/hubfs/Imported_Blog_Media/PowerBI_GL_Quickstart_06-scaled-2.jpg?width=937&height=530&name=PowerBI_GL_Quickstart_06-scaled-2.jpg",
+                        "label": "Wait until month-end"
+                      },
+                      {
+                        "id": "opt-3e",
+                        "image": "http://www.machmall.com/images/store/439193/item/Monitor%20Display%20Panel%20(1).JPG_l.JPG",
+                        "label": "Escalate if limit nears 90%"
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Read once. Pick the exact match."
+              },
+              "description": "You check key facts. You show you know the three-line update. You keep answers short and clear."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Lines: Status and Drivers vs Actions",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-status-drivers",
+                    "name": "Status and Drivers",
+                    "color": "#0B7A75",
+                    "bgColor": "#E6F5F4",
+                    "borderColor": "#0B7A75",
+                    "description": "These lines show today’s numbers or explain reasons for change."
+                  },
+                  {
+                    "id": "bin-actions",
+                    "name": "Actions",
+                    "color": "#9B4F96",
+                    "bgColor": "#F6EAF6",
+                    "borderColor": "#9B4F96",
+                    "description": "These lines list next steps with owners and due dates."
+                  },
+                  {
+                    "id": "bin-best-fit",
+                    "name": "Best fit",
+                    "color": "#6B7280",
+                    "bgColor": "#F3F4F6",
+                    "borderColor": "#6B7280",
+                    "description": "Use this if a line does not match the other bins."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-1",
+                    "name": "VaR 12% higher; Expected Shortfall unchanged; top limit usage 68%.",
+                    "binId": "bin-status-drivers",
+                    "image": "https://images.pexels.com/photos/5849593/pexels-photo-5849593.jpeg?auto=compress&cs=tinysrgb&w=1920"
+                  },
+                  {
+                    "id": "item-2",
+                    "name": "Rates up 0.25%; positions unchanged in credit.",
+                    "binId": "bin-status-drivers",
+                    "image": "https://images.pexels.com/photos/5849593/pexels-photo-5849593.jpeg?auto=compress&cs=tinysrgb&w=1920"
+                  },
+                  {
+                    "id": "item-3",
+                    "name": "Data team owner: Priya Nair; JIRA RISK-142 due 16:00; link in evidence folder.",
+                    "binId": "bin-actions",
+                    "image": "https://www.nuclino.com/img/solutions/jira-screenshot.png"
+                  },
+                  {
+                    "id": "item-4",
+                    "name": "You send the update by 09:15.",
+                    "binId": "bin-best-fit",
+                    "image": "https://recurrr.com/website/images/articles/inline/project-status-update-email-template-2.jpg"
+                  },
+                  {
+                    "id": "item-5",
+                    "name": "You include VaR, Expected Shortfall, and top limit usage in status.",
+                    "binId": "bin-status-drivers",
+                    "image": "https://cdn.dribbble.com/userupload/11583585/file/still-f3c36cf88cacde44698488a8774c6b07.png?format=webp&resize=400x300&vertical=center"
+                  },
+                  {
+                    "id": "item-6",
+                    "name": "Open a JIRA data ticket within 5 minutes for a data gap.",
+                    "binId": "bin-actions",
+                    "image": "https://www.nuclino.com/img/solutions/jira-screenshot.png"
+                  },
+                  {
+                    "id": "item-7",
+                    "name": "Link the JIRA ticket and the evidence folder.",
+                    "binId": "bin-actions",
+                    "image": "https://media.gettyimages.com/id/1479606948/vector/file-manager-cabinet-icon.jpg?s=612x612&w=0&k=20&c=fVVz9P69U8vgaJSm79zBRMysm9Q5n0L4d0zACINVpNw="
+                  },
+                  {
+                    "id": "task-3-item-8",
+                    "name": "Keep the update to three lines.",
+                    "binId": "bin-actions",
+                    "image": "driver analysis example"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each line into the correct bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "You use three lines: status, drivers, actions. Sort each line to its bin."
+              },
+              "description": "You sort short update lines into the right bin. This builds clear writing skills."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Daily Risk Checks and Escalation — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 10,
+                  "maxDurationSec": 300
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "order",
+                    "weight": 1,
+                    "description": "Learner keeps the order: status, drivers, actions."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "terms",
+                    "weight": 1,
+                    "description": "Learner says VaR, Expected Shortfall, and limit usage exactly."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "links",
+                    "weight": 1,
+                    "description": "Learner mentions both links or one clearly."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner answers in short lines and accepts gentle hints."
+                  }
+                ],
+                "persona": {
+                  "name": "Team Lead Jordan Wu",
+                  "role": "Team Lead, Riverstone Capital Market Risk",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per sentence. Keep it supportive.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Morning. You give a two-minute update as the junior specialist.",
+                  "setting": "Riverstone Capital, Market Risk team stand-up. You speak first. I listen and help.",
+                  "summary": "You share three lines. Status, drivers, actions. Use exact terms. Keep it brief. You link JIRA and the evidence folder."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the status line using exact terms.",
+                    "description": "Say the status line with VaR, Expected Shortfall, and top limit usage.",
+                    "completionSignal": "Learner says a one-line status that includes VaR, Expected Shortfall, and top limit usage."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Name one driver from the description.",
+                    "description": "Say one driver for the change using exact terms.",
+                    "completionSignal": "Learner names a driver such as rates up 0.25% or positions unchanged in credit."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State one action with owner and due date.",
+                    "description": "Say one action with the owner and a due time or date.",
+                    "completionSignal": "Learner states an action with Priya Nair and 16:00 from the scenario."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Reference the evidence folder or ticket link.",
+                    "description": "Point to the evidence folder or the JIRA ticket link in the update.",
+                    "completionSignal": "Learner mentions the JIRA ticket and/or evidence folder link."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short, friendly coaching chat to practice a three-line risk update with exact terms and links."
+            }
+          ],
+          "description": "You will read a chapter on writing a clear risk update. Then you answer a quiz, sort lines, and practice a spoken summary."
+        },
+        {
+          "goal": "Learn to write a short status, drivers, and actions update with the right terms.",
+          "name": "Clear Risk Update Writing",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Daily Risk Checks and Escalation — Clear Risk Update Writing",
+              "markdown": "## Daily Risk Checks and Escalation — Clear Risk Update Writing\n\n{% role_snapshot title=\"Your Role\" role=\"Financial Risk Specialist\" purpose=\"Inform leaders fast with clear, accurate updates\" %}\nAt Riverstone Capital, you work on the Market Risk team.\nYou report to Team Lead Jordan Wu.\nYou partner with Data Manager Priya Nair.\n{% /role_snapshot %}\n\nYou write short updates so leaders act fast.\nThis protects the company and saves time.\nYou keep numbers accurate and sources approved.\n\n---\n\n## Why this task matters\n\nLeaders read many messages each day.\nYour update must be clear in three lines.\nYou follow a set order so decisions are easy.\n\nA clear update uses **Status** means the current condition in one short line.\nIt adds **Drivers** means top reasons the numbers changed.\nIt ends with **Actions** means the next steps with owners and dates.\n\n{% term_cards title=\"Key Risk Update Terms\" %}\n- **Financial Risk Specialists** — The team members who monitor and report risk every day.\n- **Status** — The current condition in one short line.\n- **Drivers** — The top one to two reasons the numbers changed.\n- **Actions** — The next steps with owners and due dates.\n- **Evidence folder** — The approved archive location for files and charts.\n- **priority** — The order of importance you set for tasks.\n- **handoff** — The moment you pass work with clear owners and dates.\n- **next step** — The single action that moves the work forward.\n- **VaR** — Value at Risk, a number that estimates possible loss for one day.\n- **Expected Shortfall** — The average loss on the worst 2.5% days.\n- **limit usage** — How much of an approved risk limit is used, shown as a percent.\n- **JIRA** — The tracking tool where you log issues and actions.\n{% /term_cards %}\n\n{% day_flow title=\"A Typical Morning for Clear Updates\" %}\n1. 8:30 — Open the dashboard and refresh today’s VaR and Expected Shortfall.\n2. 8:40 — Check top limit usage and note any change over 5%.\n3. 8:50 — Review data quality alerts and open JIRA if needed.\n4. 9:00 — Draft three lines: status, drivers, actions.\n5. 9:10 — Add links to the JIRA ticket and the evidence folder.\n6. 9:15 — Send the update to the list on time.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Use approved numbers only\" %}\nYou use numbers from the golden source only.\nDo not add new methods without approval.\nCorrect errors quickly and resend if needed.\n{% /callout %}\n\n## What you include\n\nYou include today’s VaR, Expected Shortfall, and top limit usage.\nYou state changes versus yesterday in whole percents.\nYou keep each line under 20 words.\n\nYou link the JIRA ticket and the evidence folder.\nYou do not attach raw files.\nYou confirm owners and due dates in writing.\n\n{% do_dont title=\"Writing the three-line update\" %}\n**Do:**\n- Use exact terms like VaR and limit usage.\n- List one to two drivers only.\n- State owners and dates for actions.\n\n**Don't:**\n- Add extra words or new methods.\n- Send late after 9:15.\n- Paste large tables into the email.\n{% /do_dont %}\n\n## Example and steps\n\nHere is a real example from Riverstone Capital at 9:05.\nVaR up 12% due to 25 bps rate move.\nCredit limit usage steady at 68%.\n\n{% scenario_walkthrough title=\"Write the three-line update\" scenario=\"VaR up 12% due to rate move. Credit limit usage steady. One data ticket open.\" %}\n1. Status — “VaR 12% higher; Expected Shortfall unchanged; top limit usage 68%.”\n2. Drivers — “Rates up 0.25%; positions unchanged in credit.”\n3. Actions — “Data team owner: Priya Nair; JIRA RISK-142 due 16:00; link in evidence folder.”\n{% /scenario_walkthrough %}\n\n{% spotlight title=\"Decisions you make\" eyebrow=\"Support-first\" %}\nYou decide the priority based on impact and due time.\nYou escalate if VaR rises over 10% or a limit nears 90%.\nYou document the handoff in the update.\n{% /spotlight %}\n\n## Accuracy checks before you send\n\n- Compare VaR and Expected Shortfall to yesterday’s values at 8:30.\n- Recalculate any change over 10% to confirm.\n- Open JIRA for any data quality gap within 5 minutes.\n- Add two links: one JIRA ticket and one evidence folder.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What are the three lines in a clear risk update?\" %}\nAnswer with the exact order.\n{% /checkpoint %}\n\n{% stat label=\"Send time target\" value=\"09:15\" /%}\n\n{% stat label=\"Limit alert level\" value=\"90%\" /%}\n\n{% stat label=\"VaR change to flag\" value=\">10%\" /%}\n\n{% stat label=\"Action due today\" value=\"16:00\" /%}\n\n---\n\n## Who to contact\n\nTeam Lead Jordan Wu reviews your first two weeks.\nData Manager Priya Nair owns data tickets and the evidence folder.\nYou work at Riverstone Capital on the 12th floor.\n\nSend questions before 9:00 so you meet the 9:15 send time.\nLink all updates to JIRA and the evidence folder.\nStay brief, accurate, and on time.",
+              "description": "Orientation page for Financial Risk Specialists at Riverstone Capital on writing clear three-line risk updates with status, drivers, and actions, including workflow, decisions, and accuracy checks."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz — Clear Risk Update Writing",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://cdn.prod.website-files.com/645258dee17c72222bca47d8/68629aac05995ab79b1bc821_8a1fdc27-764e-4f29-936f-bc2f4ac34304.webp",
+                        "label": "Status, Drivers, Actions"
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://cdn.prod.website-files.com/645258dee17c72222bca47d8/68629aad05995ab79b1bc850_d855a3fd-de63-4644-a9d6-d776300d023d.webp",
+                        "label": "Actions, Drivers, Status"
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://res.cloudinary.com/vondy/image/fetch/q_auto:best,f_auto,w_1200/https://protoinfrastack-myfirstbucketb8884501-fnnzvxt2ee5v.s3.amazonaws.com/n0vXecSsaud740EG1LwmGe8c8R42qCuqnzht.png",
+                        "label": "Traders write the update"
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://img.libertyielts.com/en/email-writing/2025/07-03/how-to-write-weekly-status-update-email-EN.webp?fit=cover&w=800&h=600",
+                        "label": "Include three tables per line"
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://cdn.prod.website-files.com/645258dee17c72222bca47d8/68629aad05995ab79b1bc84a_bc18b0d0-0c43-4e47-baf2-46b783478831.webp",
+                        "label": "Use any order you like"
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://images.unsplash.com/photo-1699316252686-38babd282ca3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwzfHxkaWdpdGFsJTIwY2xvY2slMjBkaXNwbGF5aW5nJTIwdGltZSUyMG5pbmUlMjB0d2VudHl8ZW58MHx8fHwxNzcyOTEzNzQwfDA&ixlib=rb-4.1.0&q=80&w=400",
+                        "label": "Send the update by 09:15"
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://www.groovypost.com/wp-content/uploads/2021/04/clock-calendar-schedule-featured.jpg",
+                        "label": "Send after 10:30"
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://i0.wp.com/office365itpros.com/wp-content/uploads/2019/04/Outlook-End-Meeting-Early-Option.jpg?resize=838,683&ssl=1",
+                        "label": "Managers send for you"
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://images.unsplash.com/photo-1571097408166-a6ccf9b96102?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHw1fHxkaWdpdGFsJTIwY2xvY2slMjBkaXNwbGF5aW5nJTIwdGltZSUyMG5pbmUlMjB0d2VudHl8ZW58MHx8fHwxNzcyOTEzNzQwfDA&ixlib=rb-4.1.0&q=80&w=400",
+                        "label": "No time target listed"
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://cdn.dribbble.com/userupload/11583585/file/still-f3c36cf88cacde44698488a8774c6b07.png?format=webp&resize=400x300&vertical=center",
+                        "label": "Escalate if VaR rises over 10%"
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://cdn.shopify.com/s/files/1/0596/5938/7030/products/7-Finance-KPIs-Dashboard-Financial-Profitability_1024x1024.png",
+                        "label": "Escalate only under 5%"
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://www.solverglobal.com/hs-fs/hubfs/Imported_Blog_Media/PowerBI_GL_Quickstart_24-scaled.jpg?width=2560&height=1440&name=PowerBI_GL_Quickstart_24-scaled.jpg",
+                        "label": "IT sets VaR thresholds"
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://www.solverglobal.com/hs-fs/hubfs/Imported_Blog_Media/PowerBI_GL_Quickstart_06-scaled-2.jpg?width=937&height=530&name=PowerBI_GL_Quickstart_06-scaled-2.jpg",
+                        "label": "Wait until month-end"
+                      },
+                      {
+                        "id": "opt-3e",
+                        "image": "http://www.machmall.com/images/store/439193/item/Monitor%20Display%20Panel%20(1).JPG_l.JPG",
+                        "label": "Escalate if limit nears 90%"
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Read once. Pick the exact match."
+              },
+              "description": "You check key facts. You show you know the three-line update. You keep answers short and clear."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Lines: Status and Drivers vs Actions",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-status-drivers",
+                    "name": "Status and Drivers",
+                    "color": "#0B7A75",
+                    "bgColor": "#E6F5F4",
+                    "borderColor": "#0B7A75",
+                    "description": "These lines show today’s numbers or explain reasons for change."
+                  },
+                  {
+                    "id": "bin-actions",
+                    "name": "Actions",
+                    "color": "#9B4F96",
+                    "bgColor": "#F6EAF6",
+                    "borderColor": "#9B4F96",
+                    "description": "These lines list next steps with owners and due dates."
+                  },
+                  {
+                    "id": "bin-best-fit",
+                    "name": "Best fit",
+                    "color": "#6B7280",
+                    "bgColor": "#F3F4F6",
+                    "borderColor": "#6B7280",
+                    "description": "Use this if a line does not match the other bins."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-1",
+                    "name": "VaR 12% higher; Expected Shortfall unchanged; top limit usage 68%.",
+                    "binId": "bin-status-drivers",
+                    "image": "https://images.pexels.com/photos/5849593/pexels-photo-5849593.jpeg?auto=compress&cs=tinysrgb&w=1920"
+                  },
+                  {
+                    "id": "item-2",
+                    "name": "Rates up 0.25%; positions unchanged in credit.",
+                    "binId": "bin-status-drivers",
+                    "image": "https://images.pexels.com/photos/5849593/pexels-photo-5849593.jpeg?auto=compress&cs=tinysrgb&w=1920"
+                  },
+                  {
+                    "id": "item-3",
+                    "name": "Data team owner: Priya Nair; JIRA RISK-142 due 16:00; link in evidence folder.",
+                    "binId": "bin-actions",
+                    "image": "https://www.nuclino.com/img/solutions/jira-screenshot.png"
+                  },
+                  {
+                    "id": "item-4",
+                    "name": "You send the update by 09:15.",
+                    "binId": "bin-best-fit",
+                    "image": "https://recurrr.com/website/images/articles/inline/project-status-update-email-template-2.jpg"
+                  },
+                  {
+                    "id": "item-5",
+                    "name": "You include VaR, Expected Shortfall, and top limit usage in status.",
+                    "binId": "bin-status-drivers",
+                    "image": "https://cdn.dribbble.com/userupload/11583585/file/still-f3c36cf88cacde44698488a8774c6b07.png?format=webp&resize=400x300&vertical=center"
+                  },
+                  {
+                    "id": "item-6",
+                    "name": "Open a JIRA data ticket within 5 minutes for a data gap.",
+                    "binId": "bin-actions",
+                    "image": "https://www.nuclino.com/img/solutions/jira-screenshot.png"
+                  },
+                  {
+                    "id": "item-7",
+                    "name": "Link the JIRA ticket and the evidence folder.",
+                    "binId": "bin-actions",
+                    "image": "https://media.gettyimages.com/id/1479606948/vector/file-manager-cabinet-icon.jpg?s=612x612&w=0&k=20&c=fVVz9P69U8vgaJSm79zBRMysm9Q5n0L4d0zACINVpNw="
+                  },
+                  {
+                    "id": "task-3-item-8",
+                    "name": "Keep the update to three lines.",
+                    "binId": "bin-actions",
+                    "image": "driver analysis example"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each line into the correct bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "You use three lines: status, drivers, actions. Sort each line to its bin."
+              },
+              "description": "You sort short update lines into the right bin. This builds clear writing skills."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Daily Risk Checks and Escalation — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 10,
+                  "maxDurationSec": 300
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "order",
+                    "weight": 1,
+                    "description": "Learner keeps the order: status, drivers, actions."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "terms",
+                    "weight": 1,
+                    "description": "Learner says VaR, Expected Shortfall, and limit usage exactly."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "links",
+                    "weight": 1,
+                    "description": "Learner mentions both links or one clearly."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner answers in short lines and accepts gentle hints."
+                  }
+                ],
+                "persona": {
+                  "name": "Team Lead Jordan Wu",
+                  "role": "Team Lead, Riverstone Capital Market Risk",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per sentence. Keep it supportive.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Morning. You give a two-minute update as the junior specialist.",
+                  "setting": "Riverstone Capital, Market Risk team stand-up. You speak first. I listen and help.",
+                  "summary": "You share three lines. Status, drivers, actions. Use exact terms. Keep it brief. You link JIRA and the evidence folder."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the status line using exact terms.",
+                    "description": "Say the status line with VaR, Expected Shortfall, and top limit usage.",
+                    "completionSignal": "Learner says a one-line status that includes VaR, Expected Shortfall, and top limit usage."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Name one driver from the description.",
+                    "description": "Say one driver for the change using exact terms.",
+                    "completionSignal": "Learner names a driver such as rates up 0.25% or positions unchanged in credit."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State one action with owner and due date.",
+                    "description": "Say one action with the owner and a due time or date.",
+                    "completionSignal": "Learner states an action with Priya Nair and 16:00 from the scenario."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Reference the evidence folder or ticket link.",
+                    "description": "Point to the evidence folder or the JIRA ticket link in the update.",
+                    "completionSignal": "Learner mentions the JIRA ticket and/or evidence folder link."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short, friendly coaching chat to practice a three-line risk update with exact terms and links."
+            }
+          ],
+          "description": "You will read a chapter on writing a clear risk update. Then you answer a quiz, sort lines, and practice a spoken summary."
+        }
+      ],
+      "session": {
+        "goal": "Build confidence with daily risk checks, limit monitoring, and clear escalation steps.",
+        "name": "Daily Risk Checks and Escalation",
+        "role": "Financial Risk Specialists",
+        "cluster": "Finance & Accounting",
+        "description": "You will monitor risk limits, check data quality, and explain risk alerts in a short update."
+      }
+    }
+  }
+}

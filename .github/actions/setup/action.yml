@@ -1,0 +1,61 @@
+name: "Setup ThorneAI"
+description: "Install pnpm/Node, restore caches, install deps. Requires actions/checkout BEFORE this action."
+
+inputs:
+  install-deps:
+    description: "Run pnpm install (set false for jobs that don't need node_modules)"
+    required: false
+    default: "true"
+  generate-prisma:
+    description: "Run prisma generate (cached if schema unchanged)"
+    required: false
+    default: "true"
+
+runs:
+  using: "composite"
+  steps:
+    - name: Setup pnpm
+      uses: pnpm/action-setup@v4
+
+    - name: Setup Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: "22"
+        cache: pnpm
+
+    - name: Cache pnpm store (fallback)
+      uses: actions/cache@v4
+      with:
+        path: ~/.local/share/pnpm/store
+        key: pnpm-store-${{ runner.os }}-${{ hashFiles('pnpm-lock.yaml') }}
+        restore-keys: |
+          pnpm-store-${{ runner.os }}-
+
+    - name: Cache Prisma client
+      if: inputs.generate-prisma == 'true'
+      id: prisma-cache
+      uses: actions/cache@v4
+      with:
+        path: packages/db/src/generated
+        key: prisma-${{ runner.os }}-${{ hashFiles('packages/db/prisma/schema.prisma') }}
+
+    - name: Cache TypeScript build info
+      uses: actions/cache@v4
+      with:
+        path: |
+          **/*.tsbuildinfo
+          **/tsconfig.tsbuildinfo
+          !**/node_modules/**
+        key: tsbuildinfo-${{ runner.os }}-${{ hashFiles('**/tsconfig*.json', 'pnpm-lock.yaml') }}
+        restore-keys: |
+          tsbuildinfo-${{ runner.os }}-
+
+    - name: Install dependencies
+      if: inputs.install-deps == 'true'
+      shell: bash
+      run: pnpm install --frozen-lockfile --prefer-offline
+
+    - name: Generate Prisma client
+      if: inputs.generate-prisma == 'true' && steps.prisma-cache.outputs.cache-hit != 'true'
+      shell: bash
+      run: pnpm --filter db db:generate

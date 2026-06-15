@@ -1,0 +1,1750 @@
+{
+  "cluster": "Transportation & Material Moving",
+  "role": "Bus Driver, Transit and Intercity",
+  "variantIndex": 1,
+  "name": "City Bus Driver: Safe Route Ops",
+  "description": "Practice pre-trip safety checks, passenger boarding with ADA steps, and radio updates during delays.",
+  "goal": "Build confidence with bus safety checks, ADA boarding, and clear dispatch communication.",
+  "hasImage": true,
+  "imageUrl": "https://fleetimages.bobitstudios.com/upload/school-bus-fleet/content/news/2022-01/radios-__-720x516-s.jpg",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T18:59:35.690Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Complete a safe pre-trip and set the bus up correctly.",
+        "name": "Pre-Trip and Sign-On",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "City Bus Driver: Safe Route Ops — Pre-Trip and Sign-On",
+            "markdown": "## City Bus Driver: Pre-Trip and Sign-On at RiverCity Transit\n\n{% role_snapshot title=\"Your Role\" role=\"Bus Driver, Transit and Intercity\" purpose=\"Operate a city bus safely and on time\" %}\nYou work at RiverCity Transit in the Operations Yard.\nYou report to Shift Supervisor Carlos Rivera.\nYou also coordinate with Dispatch Lead Priya Shah.\n{% /role_snapshot %}\n\nSafety comes first.\nA safe bus keeps riders and you protected.\nYou follow a fixed checklist before service.\n\n---\n\n## Why this task matters\n\nYou carry many people.\nOne missed step risks safety.\nYou build trust when the bus is ready at 6:00 AM.\n\n{% stat label=\"Arrive early\" value=\"15 minutes\" trend=\"up\" /%}\n\n## What you set up before service\n\nYou inspect and set up coach 245 for Route 12.\nYou check parts, set systems, and confirm accessibility.\nYou do this before leaving the yard gate.\n\n{% term_cards title=\"Key Transit Terms\" %}\n- **MDT** — Mobile Data Terminal. The touch screen for sign-on, blocks, and messages.\n- **DVIR** — Driver Vehicle Inspection Report. The form where you record defects.\n- **Headsign** — The route display sign. It shows route and destination to riders.\n- **Kneeling** — A feature that lowers the front of the bus for easier boarding.\n- **Priority** — What comes first when tasks compete. Safety is the priority.\n- **Handoff** — The clear message you give to dispatch or maintenance.\n- **Next step** — The very next action you take in the sequence.\n{% /term_cards %}\n\n{% day_flow title=\"A Typical Start of Shift\" %}\n1. 5:45 AM — Arrive, get keys and radio, put on safety vest.\n2. 5:50 AM — Open the bus, set the parking brake, place chocks if required.\n3. 5:52 AM — Start exterior walk-around for tires, lights, and leaks.\n4. 5:58 AM — Enter, power systems, test doors, kneeling, ramp, and securement.\n5. 6:02 AM — Sign on to the MDT and set the headsign for Route 12 Downtown.\n6. 6:05 AM — Complete the DVIR, call dispatch for any defect, then pull out.\n{% /day_flow %}\n\n## How to complete the pre-trip\n\nFollow these steps in order.\nSafety stays the priority over schedule.\nYou do not take an unsafe bus.\n\n{% scenario_walkthrough title=\"Pre-Trip and Sign-On Procedure\" scenario=\"Set up coach 245 for Route 12 before service\" %}\n1. Arrive 15 minutes early. Pick up keys and radio.\n2. Open the bus and set the parking brake. The wheels must not roll.\n3. Do an exterior walk-around. Check 6 tires, 8 lights, and look for leaks.\n4. Check mirrors and windshield. Clean if dirty. Adjust mirrors for your view.\n5. Enter and power on. Test horn, wipers, farebox, and interior lights.\n6. Test doors, kneeling, and ramp. Test 4 securement straps for locking.\n7. Sign on to the MDT with the assigned block or run. Confirm the run number.\n8. Set the headsign to Route 12 Downtown. Check the front and side displays.\n9. Complete the DVIR. If a defect affects safety, stop and call dispatch.\n{% /scenario_walkthrough %}\n\n{% callout type=\"warning\" title=\"Yard Safety\" %}\nKeep speed low in the yard, under 10 mph.\nWear a safety vest during inspections.\nSet the parking brake before any test.\n{% /callout %}\n\n## Example: a defect before service\n\nYou prepare coach 245 for Route 12.\nThe right turn signal does not flash during step 3.\nThis is a safety defect.\n\nFollow the priority.\nYour next step is to log it in the DVIR.\nThen you request a change-off with a clear handoff to dispatch.\n\n{% do_dont title=\"Defect Reporting\" %}\n**Do:**\n- Say: \"Coach 245. Right turn signal out. Found at 5:55 AM. Request change-off.\"\n- Enter the defect in the DVIR with time and location.\n- Wait for dispatch instructions before moving.\n\n**Don't:**\n- Leave the yard with a signal defect.\n- Cover the light with tape or try a quick fix.\n- Skip the DVIR entry.\n{% /do_dont %}\n\n{% spotlight title=\"Dispatch Message Script\" eyebrow=\"Use calm, clear words\" %}\n\"Dispatch, this is Driver Taylor. Coach 245, Route 12 Downtown. Right turn signal out. DVIR entered. Request change-off and next step.\"\n{% /spotlight %}\n\n---\n\n## Quick check and confidence\n\nYou focus on the main goal.\nComplete a safe pre-trip and set up correctly.\nYou ask for help when safety is at risk.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What must you set before any test?\" %}\nAnswer using one exact term from this page.\n{% /checkpoint %}",
+            "description": "Day 1 Orientation Handbook for RiverCity Transit bus drivers. Learn why pre-trip matters, what to check, and how to sign on to the MDT, set the headsign, and complete the DVIR. Includes ADA ramp and securement testing, d"
+          },
+          {
+            "type": "CHOICE",
+            "title": "City Bus Driver: Safe Route Ops — Pop Quiz",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://images.sample.net/wp-content/uploads/2020/07/Vehicle-Final-Inspection-Checklist-Form-.jpg",
+                      "label": "Arrive 15 minutes early."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://cdn.opplehouse.com/wp-content/uploads/2024/06/flashing-parking-brake-light-1024x576.jpeg",
+                      "label": "Arrive 5 minutes early."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://2wayradiodirect.com/wp-content/uploads/2025/12/1-Coordinating-Large-Events-with-Reliable-Two-Way-Radios.jpg",
+                      "label": "Arrive when dispatch calls."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://data.militaryembedded.com/uploads/resize/320/200/external/data.militaryembedded.com/uploads/articles/wp/8800/photos-4022306556312066421.jpg",
+                      "label": "Arrive 30 minutes late."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://eld.kellerencompass.com/adobe/dynamicmedia/deliver/dm-aid--c2f5ce4f-c0b8-4f0b-b765-1570f3aeae99/box-truck-dvir-tablet-nz75634-alt720x350.jpg?preferwebp=true&quality=90",
+                      "label": "Arrive after the DVIR."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://cdn.opplehouse.com/wp-content/uploads/2024/06/flashing-parking-brake-light-1024x576.jpeg",
+                      "label": "Set the parking brake before any test."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://ifpmag.com/wp-content/uploads/2023/07/Bus-Fire-Suppression-1024x1024.jpg",
+                      "label": "Release the brake to test doors."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://www.hazmatschool.com/wp-content/uploads/2023/06/02-what-is-an-annual-dot-inspection.jpg",
+                      "label": "Let maintenance set the brake."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://images.sample.net/wp-content/uploads/2020/07/Vehicle-Final-Inspection-Checklist-Form-.jpg",
+                      "label": "Skip the brake during pre-trip."
+                    },
+                    {
+                      "id": "opt-e",
+                      "image": "https://data.militaryembedded.com/uploads/resize/320/200/external/data.militaryembedded.com/uploads/articles/wp/8800/photos-4022306556312066421.jpg",
+                      "label": "Set chocks only. Skip the brake."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-i",
+                      "image": "https://s.alicdn.com/@sc02/kf/H63003ec67804453cac1ebe352a4546aee.jpg",
+                      "label": "Sign on to the MDT with the run."
+                    },
+                    {
+                      "id": "opt-ii",
+                      "image": "https://eld.kellerencompass.com/adobe/dynamicmedia/deliver/dm-aid--c2f5ce4f-c0b8-4f0b-b765-1570f3aeae99/box-truck-dvir-tablet-nz75634-alt720x350.jpg?preferwebp=true&quality=90",
+                      "label": "Sign on to the farebox with the run."
+                    },
+                    {
+                      "id": "opt-iii",
+                      "image": "https://fleetimages.bobitstudios.com/upload/school-bus-fleet/content/news/2022-01/radios-__-720x516-s.jpg",
+                      "label": "Ask passengers to set the run."
+                    },
+                    {
+                      "id": "opt-iv",
+                      "image": "https://s.alicdn.com/@sc02/kf/A08980c9a706346ee9bb18545e912307bG.jpg",
+                      "label": "Set the headsign in the MDT menu."
+                    },
+                    {
+                      "id": "opt-v",
+                      "image": "https://2wayradiodirect.com/wp-content/uploads/2025/12/3-Coordinating-Large-Events-with-Reliable-Two-Way-Radios.jpg",
+                      "label": "Skip sign-on if on time."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-i"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Answer using what you just read. Look for exact words."
+            },
+            "description": "Quick recall check. You can view the reference panel while you answer."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Pre-Trip Findings: What action do you take?",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-safety",
+                  "name": "Safety-Critical Defects",
+                  "color": "#FFFFFF",
+                  "bgColor": "#B00020",
+                  "borderColor": "#7A0018",
+                  "description": "Items that make the bus unsafe. You stop and report before service."
+                },
+                {
+                  "id": "bin-non",
+                  "name": "Non-Safety Items",
+                  "color": "#000000",
+                  "bgColor": "#E0E0E0",
+                  "borderColor": "#9E9E9E",
+                  "description": "Items you set up or note that do not stop service."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#000000",
+                  "bgColor": "#FFF3CD",
+                  "borderColor": "#FFD966",
+                  "description": "If unsure, place here. You will review with the panel."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-rt-signal",
+                  "name": "right turn signal out",
+                  "binId": "bin-safety",
+                  "image": "https://ewscripps.brightspotcdn.com/dims4/default/9f4dfcf/2147483647/strip/true/crop/3020x1676+0+0/resize/1280x710!/quality/90/?url=http://ewscripps-brightspot.s3.amazonaws.com/e1/64/ecaf24524f91a0eb8e5bcc8ac5b8/screenshot-2026-01-16-at-4-21-07-am.png"
+                },
+                {
+                  "id": "item-leaks",
+                  "name": "leaks",
+                  "binId": "bin-safety",
+                  "image": "https://pridetransportation.blob.core.windows.net/uploads/cms/Blog/CDL%20Pre-Trip%20Inspect.jpg"
+                },
+                {
+                  "id": "item-ramp-securement",
+                  "name": "securement straps",
+                  "binId": "bin-non",
+                  "image": "https://wheelersvanrentals.com/wp-content/uploads/Copy-of-WVR-Newsletter-Blog-Promo-Image.png"
+                },
+                {
+                  "id": "item-mdt",
+                  "name": "MDT",
+                  "binId": "bin-non",
+                  "image": "https://s.alicdn.com/@sc02/kf/H9550c1cea9534fd887400dcfe6b6e647u.jpg"
+                },
+                {
+                  "id": "item-headsign",
+                  "name": "Headsign",
+                  "binId": "bin-non",
+                  "image": "https://s.alicdn.com/@sc02/kf/A08980c9a706346ee9bb18545e912307bG.jpg"
+                },
+                {
+                  "id": "item-dvir",
+                  "name": "DVIR",
+                  "binId": "bin-non",
+                  "image": "https://www.shipyourcarnow.com/wp-content/uploads/2024/05/8782aac9-ea1f-4806-870a-e79c4cd53963.jpg"
+                },
+                {
+                  "id": "item-parking-brake",
+                  "name": "parking brake",
+                  "binId": "bin-non",
+                  "image": "https://cdn.opplehouse.com/wp-content/uploads/2024/06/flashing-parking-brake-light-1024x576.jpeg"
+                },
+                {
+                  "id": "item-farebox",
+                  "name": "farebox",
+                  "binId": "bin-non",
+                  "image": "https://s.alicdn.com/@sc02/kf/H63003ec67804453cac1ebe352a4546aee.jpg"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check My Sorting",
+                "itemsHeading": "Drag each item to the right bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "Use the description panel. Match each exact term to its bin."
+            },
+            "description": "You sort pre-trip findings by action level. This keeps riders safe. You place each item in the correct bin. You aim for quick, clear choices."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "City Bus Driver: Safe Route Ops — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "accuracy",
+                  "weight": 1,
+                  "description": "Names the right turn signal defect on coach 245. Says **DVIR** completed. Requests change-off. Says to wait for dispatch before moving."
+                },
+                {
+                  "id": "r2",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Keeps radio message short and clear. Uses exact terms like **DVIR**, **MDT**, and coach 245 when needed."
+                },
+                {
+                  "id": "r3",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Accepts hints and corrects statements when guided. Partial credit if close."
+                },
+                {
+                  "id": "r4",
+                  "key": "priority",
+                  "weight": 1,
+                  "description": "Chooses not to take an unsafe bus. Waits for dispatch instructions."
+                }
+              ],
+              "persona": {
+                "name": "Dispatch Lead Priya Shah",
+                "role": "Dispatch Lead",
+                "style": "Friendly, patient coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Support-first wording: purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey driver. You are on coach 245 for Route 12. You found something on pre-trip. Let’s report it the safe way.",
+                "setting": "Radio call between driver and dispatch in the yard during pre-trip.",
+                "summary": "You found a right turn signal failure during pre-trip on coach 245. You talk to dispatch. You keep safety first over schedule. You follow the fixed checklist."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State safety defect",
+                  "description": "State that the bus has a safety defect: right turn signal out on coach 245.",
+                  "completionSignal": "Learner says there is a safety defect and names the right turn signal out."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State DVIR completed",
+                  "description": "State that the **DVIR** is completed for the defect.",
+                  "completionSignal": "Learner says **DVIR** completed or **DVIR** entered."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Request change-off",
+                  "description": "Request a change-off before leaving the yard.",
+                  "completionSignal": "Learner asks dispatch for a change-off."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State best next step",
+                  "description": "State the best next step for pre-trip and sign-on sequence after reporting: wait for dispatch instructions and do not leave the yard.",
+                  "completionSignal": "Learner says to wait for dispatch instructions and not pull out."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Brief coaching chat to practice pre-trip and sign-on reporting with dispatch."
+          }
+        ],
+        "description": "You learn how to check the bus and sign on before service."
+      },
+      {
+        "goal": "Report delays clearly and keep riders informed.",
+        "name": "Delays and Radio Calls",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "City Bus Driver: Safe Route Ops — Delays and Radio Calls",
+            "markdown": "## City Bus Driver: Delays and Radio Calls — Day 1 Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Bus Drivers, Transit and Intercity\" purpose=\"You keep service safe and reliable with clear updates.\" %}\nYou work at RiverCity Transit Depot.\nYou report to Operations Supervisor Priya Nandakumar.\nYour dispatcher today is Dispatch Lead Marcus Lee.\n{% /role_snapshot %}\n\nSafety comes first.\nThen schedule.\nClear updates help riders and dispatch make good choices.\n\n---\n\n## Why this matters\n\nDelays can create safety risks and confusion.\nYou reduce stress when you share clear, short facts.\nYou follow steps so riders and dispatch trust you.\n\n{% term_cards title=\"Key Terms for This Task\" %}\n- **MDT** — Mobile Data Terminal. The screen that shows route info and messages.\n- **AVL** — Automatic Vehicle Location. The system that tracks bus location on a map.\n- **PA** — Public Address announcement system. The speaker you use to talk to riders.\n- **Time point** — A listed control stop where you cannot leave early.\n- **Priority** — What you handle first when there are many demands.\n- **Handoff** — Notes you leave for the next driver or supervisor.\n- **Next step** — The very next action you take to move forward.\n{% /term_cards %}\n\n{% spotlight title=\"Your Goal\" eyebrow=\"Stay focused\" %}\nReport delays clearly and keep riders informed without risking safety.\n{% /spotlight %}\n\n---\n\n## What you use and check\n\nYou check delay status on the **MDT** or **AVL**.\nYou use the radio to call dispatch.\nYou use the **PA** to update riders in one short sentence.\n\n{% day_flow title=\"A Typical Delay Moment\" %}\n1. 07:45 — You leave the depot on time.\n2. 08:10 — Traffic slows near Main St.\n3. 08:18 — You see you are 10 minutes late on the MDT.\n4. 08:20 — You call dispatch and make a short PA.\n5. 08:25 — You reach the next time point and adjust if told.\n{% /day_flow %}\n\n{% stat label=\"Radio call length\" value=\"Under 30 seconds\" trend=\"down\" /%}\n\n{% callout type=\"info\" title=\"Do not promise exact times\" %}\nYou do not promise arrival times you cannot control.\nSay what you know and what you do next.\nFollow dispatch directions exactly.\n{% /callout %}\n\n## How decisions are made\n\nYou call dispatch when delay meets the call threshold.\nYour agency sets the threshold.\nUse the posted number today: 8 minutes late.\nYou never skip safety checks to save time.\n\n---\n\n## Example: Route 12, Crash on Main St\n\nYou drive coach 412 on Route 12.\nIt is 08:18, and you are 10 minutes late.\nA crash blocks two lanes on Main St at 5th Ave.\n\n{% scenario_walkthrough title=\"Make the Radio Call and Rider PA\" scenario=\"You are 10 minutes late due to a crash on Main St.\" %}\n1. State who and where: “Coach 412, Route 12, eastbound, Main and 5th.”\n2. State facts: “10 minutes late due to a crash blocking two lanes.”\n3. Ask for help only if needed: “Request detour guidance if available.”\n4. Acknowledge: “Copy any instructions.”\n5. Make the rider PA: “Delay due to a crash ahead. We move as soon as it is safe.”\n{% /scenario_walkthrough %}\n\nExplain:\nYou give coach, route, and location first so dispatch can act fast.\nYou share only facts, minutes late, and the cause.\nYou keep the rider PA under 10 seconds.\n\nAsk:\nWhat three items do you say first on the radio?\nAnswer: Coach number, route, and location.\n\n---\n\n## Do and Don’t for Messages\n\n{% do_dont title=\"Radio and PA Messages\" %}\n**Do:**\n- Keep the radio call under 30 seconds.\n- Say coach, route, and location first.\n- Give minutes late and the cause.\n\n**Don't:**\n- Promise exact arrival times.\n- Skip a safety check to catch up.\n- Leave a time point early.\n{% /do_dont %}\n\n## After the call\n\nFollow any dispatch instruction.\nAdjust at the next **Time point** only if told.\nNote the delay and location at layover for handoff.\n\n### 4-Step Mini Procedure: Delay and Radio Calls\n\n1. Check the **MDT** or **AVL** for delay minutes.\n2. Decide if delay is 8 minutes or more.\n3. Make the radio call and short **PA**.\n4. Document the issue at layover.\n\n{% checkpoint title=\"Quick Check\" prompt=\"When do you call dispatch about a delay today?\" %}\nYou call when you are 8 minutes late or more.\n{% /checkpoint %}\n\n{% cta href=\"#practice\" label=\"Continue to practice the script\" /%}",
+            "description": "Day 1 orientation for Bus Drivers, Transit and Intercity at RiverCity Transit. Learn when and how to call dispatch about delays, make a short PA to riders, and document a clear handoff. Uses a simple 4-step procedure wit"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Delays and Radio Calls",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://www.chicomm.com/hs-fs/hubfs/How%20Two-Way%20Radios%20Improve%20School%20Bus%20Safety%20in%202025.png?width=400&height=267&name=How%20Two-Way%20Radios%20Improve%20School%20Bus%20Safety%20in%202025.png",
+                      "label": "Say coach, route, location first."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://2wayradiodirect.com/wp-content/uploads/2025/12/1-Coordinating-Large-Events-with-Reliable-Two-Way-Radios.jpg",
+                      "label": "Say location, route, coach last."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://eld.kellerencompass.com/adobe/dynamicmedia/deliver/dm-aid--c2f5ce4f-c0b8-4f0b-b765-1570f3aeae99/box-truck-dvir-tablet-nz75634-alt720x350.jpg?preferwebp=true&quality=90",
+                      "label": "Give your lunch break time first."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://fleetimages.bobitstudios.com/upload/school-bus-fleet/content/news/2022-01/radios-__-720x516-s.jpg",
+                      "label": "Ask riders for detour ideas first."
+                    },
+                    {
+                      "id": "opt-e",
+                      "image": "https://2wayradiodirect.com/wp-content/uploads/2025/12/3-Coordinating-Large-Events-with-Reliable-Two-Way-Radios.jpg",
+                      "label": "Wait for dispatch to ask who you are."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Look for the exact words."
+            },
+            "description": "You practice one key fact. You choose the correct radio order."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort the Delay Messages: Radio vs Rider PA",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-radio",
+                  "name": "Radio Content",
+                  "color": "#0B62A4",
+                  "bgColor": "#E6F2FF",
+                  "borderColor": "#0B62A4",
+                  "description": "Use these words in the radio call to dispatch only."
+                },
+                {
+                  "id": "bin-pa",
+                  "name": "Rider PA Content",
+                  "color": "#2B8A3E",
+                  "bgColor": "#ECF8EE",
+                  "borderColor": "#2B8A3E",
+                  "description": "Use these words in a short PA to riders only."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#6B7280",
+                  "bgColor": "#F3F4F6",
+                  "borderColor": "#6B7280",
+                  "description": "If unsure, place here. Then review the side panel facts."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-1",
+                  "name": "“Coach 412, Route 12, eastbound, Main and 5th.”",
+                  "binId": "bin-radio",
+                  "image": "https://www.chicomm.com/hs-fs/hubfs/How%20Two-Way%20Radios%20Improve%20School%20Bus%20Safety%20in%202025.png?width=400&height=267&name=How%20Two-Way%20Radios%20Improve%20School%20Bus%20Safety%20in%202025.png"
+                },
+                {
+                  "id": "item-2",
+                  "name": "“10 minutes late due to a crash blocking two lanes.”",
+                  "binId": "bin-radio",
+                  "image": "https://globalnews.ca/wp-content/uploads/2022/05/20220519-Proudfoot-Crash-e1652975914969.jpg?quality=85&strip=all"
+                },
+                {
+                  "id": "item-3",
+                  "name": "“Request detour guidance if available.”",
+                  "binId": "bin-radio",
+                  "image": "https://www.chicomm.com/hs-fs/hubfs/How%20Two-Way%20Radios%20Improve%20School%20Bus%20Safety%20in%202025.png?width=400&height=267&name=How%20Two-Way%20Radios%20Improve%20School%20Bus%20Safety%20in%202025.png"
+                },
+                {
+                  "id": "item-4",
+                  "name": "“Delay due to a crash ahead. We move as soon as it is safe.”",
+                  "binId": "bin-pa",
+                  "image": "https://s.alicdn.com/@sc02/kf/H63003ec67804453cac1ebe352a4546aee.jpg"
+                },
+                {
+                  "id": "item-5",
+                  "name": "“Thanks for your patience.”",
+                  "binId": "bin-pa",
+                  "image": "https://s.alicdn.com/@sc02/kf/H63003ec67804453cac1ebe352a4546aee.jpg"
+                },
+                {
+                  "id": "item-6",
+                  "name": "“Copy any instructions.”",
+                  "binId": "bin-radio",
+                  "image": "https://www.chicomm.com/hs-fs/hubfs/How%20Two-Way%20Radios%20Improve%20School%20Bus%20Safety%20in%202025.png?width=400&height=267&name=How%20Two-Way%20Radios%20Improve%20School%20Bus%20Safety%20in%202025.png"
+                },
+                {
+                  "id": "item-7",
+                  "name": "“We will update you again soon.”",
+                  "binId": "bin-pa",
+                  "image": "https://s.alicdn.com/@sc02/kf/H63003ec67804453cac1ebe352a4546aee.jpg"
+                },
+                {
+                  "id": "task-3-item-8",
+                  "name": "Safety first, then on-time.",
+                  "binId": "bin-pa",
+                  "image": "MDT delay message screen"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check My Sort",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "Why: This keeps updates clear. What: Sort each phrase. How: Drag to the right bin."
+            },
+            "description": "You practice clear messages. You sort each phrase. You build confidence fast."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "City Bus Driver: Safe Route Ops — Practice: Delays and Radio Calls",
+            "content": {
+              "limits": {
+                "maxTurns": 16,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner attempts an answer before hints."
+                },
+                {
+                  "id": "r2",
+                  "key": "recall",
+                  "weight": 2,
+                  "description": "Learner states the exact fact from the description."
+                },
+                {
+                  "id": "r3",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Learner keeps answers short and concrete."
+                },
+                {
+                  "id": "r4",
+                  "key": "terms",
+                  "weight": 1,
+                  "description": "Learner uses the exact term like **PA**, **MDT**, **AVL**, or **Time point** when needed."
+                }
+              ],
+              "persona": {
+                "name": "Dispatch Lead Marcus Lee",
+                "role": "Dispatch Lead at RiverCity Transit Depot",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use plain words. Short sentences. One step at a time.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey driver. You are at Oak and 5th. You are 10 minutes late due to a crash. Let’s practice the quick call and rider message.",
+                "setting": "You drive coach 412 on Route 12. It is 08:18. The crash blocks two lanes on Main St at 5th Ave.",
+                "summary": "You report a delay, then update riders. You keep it short. You do not promise exact times."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State call threshold",
+                  "description": "Say the call threshold for delays today is 8 minutes late or more.",
+                  "completionSignal": "Learner says: 8 minutes late or more."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Say first three radio items",
+                  "description": "Say coach number, route, and location first on the radio.",
+                  "completionSignal": "Learner says: coach, route, location."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State delay facts",
+                  "description": "Say the delay cause and that you are 10 minutes late.",
+                  "completionSignal": "Learner says: 10 minutes late due to a crash."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Make short PA rule",
+                  "description": "Say that you use the **PA** without promising exact times.",
+                  "completionSignal": "Learner says: short **PA** with no exact times."
+                },
+                {
+                  "id": "obj-5",
+                  "label": "Best next step",
+                  "description": "Say you document the delay at layover for handoff.",
+                  "completionSignal": "Learner says: document at layover for handoff."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short coaching chat to practice delay calls and rider updates."
+          }
+        ],
+        "description": "You learn how to manage delays and speak to dispatch."
+      },
+      {
+        "goal": "Report delays clearly and keep riders informed.",
+        "name": "Delays and Radio Calls",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "City Bus Driver: Safe Route Ops — Delays and Radio Calls",
+            "markdown": "## City Bus Driver: Safe Route Ops — Delays and Radio Calls\n\n{% role_snapshot title=\"Your Role\" role=\"Bus Drivers, Transit and Intercity\" purpose=\"You keep service safe and reliable with clear updates.\" %}\nYou drive fixed routes for RiverCity Transit.\nYou report to Operations Supervisor Carla Mendes.\nYou coordinate with Dispatch Lead Marcus Hill.\n{% /role_snapshot %}\n\nSafety comes first.\nClear messages prevent confusion.\nYou use short, factual updates.\n\n---\n\n## Why this task matters\n\nDelays happen.\nYour calm steps keep riders safe and informed.\nYou protect on-time goals and reduce stress.\n\n{% spotlight title=\"Main Goal\" eyebrow=\"Focus first\" %}\nKeep safety first, then on-time.\nReport delays clearly to dispatch.\nGive riders a short, honest **PA** message.\n{% /spotlight %}\n\n---\n\n## Key tools and terms\n\nYou check delay status on the **MDT** which means Mobile Data Terminal.\nYou also see location on **AVL** which means Automatic Vehicle Location.\nA **Time point** means a listed control stop used to hold schedule.\nA **PA** means Public Address announcement system for rider messages.\n\n{% term_cards title=\"Delays and Radio Calls Terms\" %}\n- **MDT** — Mobile Data Terminal. The screen that shows route, schedule, and delay minutes.\n- **AVL** — Automatic Vehicle Location. The map that tracks your bus location in real time.\n- **Time point** — A listed control stop where you avoid early departures.\n- **PA** — Public Address system. The microphone you use to speak to riders.\n- **Priority** — The order you follow: safety, then on-time, then comfort.\n- **Handoff** — A short note you leave for the next driver or supervisor.\n- **Next step** — The immediate action that moves the task forward.\n{% /term_cards %}\n\n{% stat label=\"Call threshold example\" value=\"10 minutes late\" trend=\"up\" /%}\n\n---\n\n## A typical delay moment\n\nYou are on Route 12 at 4:15 PM.\nYou reach Main St and 3rd Ave.\nTraffic from a crash makes you 10 minutes late.\n\n{% day_flow title=\"What you do in order\" %}\n1. 4:15 PM — Check the **MDT** for delay minutes and the next **Time point**.\n2. 4:16 PM — Decide if delay meets the call threshold, like 10 minutes.\n3. 4:17 PM — Make a radio call with coach number, route, and location.\n4. 4:18 PM — State cause, impact, and support need.\n5. 4:19 PM — Make a short **PA** to riders.\n6. 4:20 PM — Follow dispatch directions and continue safely.\n7. 4:25 PM — Note the issue at the layover for **Handoff**.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Radio order\" %}\nSay coach, route, and location first.\nKeep the message under 20 seconds.\nShare only facts.\n{% /callout %}\n\n## Simple radio script\n\nExplain first.\nYou keep messages short and clear.\nExample next.\n\n{% scenario_walkthrough title=\"Call to Dispatch\" scenario=\"Route 12 is 10 minutes late due to a crash on Main St.\" %}\n1. Identify: \"Coach 2845, Route 12, at Main and 3rd.\"\n2. State delay: \"We are 10 minutes late.\"\n3. Give cause: \"Delay due to crash blocking two lanes.\"\n4. Need: \"Request guidance on holding at the next **Time point**.\"\n5. Close: \"Continuing safely.\"\n{% /scenario_walkthrough %}\n\nAsk last.\nWhat is the first thing you say on the radio?\nAnswer with the order only.\n\nNow make a rider **PA**.\nKeep it under 10 seconds.\nDo not promise exact times.\n\nExample rider **PA**:\n\"We are delayed about 10 minutes due to a crash.\nWe will continue safely.\nThank you for your patience.\"\n\n{% do_dont title=\"Rider Messages\" %}\n**Do:**\n- Say the delay minutes.\n- State the cause in simple words.\n- Keep it short and calm.\n\n**Don't:**\n- Promise exact arrival times.\n- Blame other drivers or riders.\n- Skip safety checks to save time.\n{% /do_dont %}\n\n---\n\n## Decisions you make\n\nYou avoid early departures at any **Time point**.\nYou call dispatch when delay meets policy threshold, like 10 minutes.\nYou request help only if needed.\n\nYou follow dispatch instructions every time.\nYou log the issue at layover within 5 minutes.\nYou document coach, route, time, and location.\n\n{% callout type=\"warning\" title=\"Safety first\" %}\nNever rush the bus to recover time.\nUse mirrors and space cushions.\nKeep doors closed while moving.\n{% /callout %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What do you say first on the radio during a delay?\" %}\nAnswer with the order only.\n{% /checkpoint %}\n\n{% cta href=\"#practice\" label=\"Continue to practice the script\" /%}",
+            "description": "Day 1 orientation page for transit bus drivers on handling delays and making clear, safe radio calls and rider announcements."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz — Delays and Radio Calls",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://2wayradiodirect.com/wp-content/uploads/2025/12/1-Coordinating-Large-Events-with-Reliable-Two-Way-Radios.jpg",
+                      "label": "Coach, route, location first"
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://fleetimages.bobitstudios.com/upload/school-bus-fleet/content/news/2022-01/radios-__-720x516-s.jpg",
+                      "label": "Location, route, coach first"
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://kingradios.net/wp-content/uploads/2023/04/two-way-radio-500x383.jpeg",
+                      "label": "Driver name, then issue first"
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://www.asset.edu.au/wp-content/uploads/2026/02/Radio-Communication-During-Incidents.jpg",
+                      "label": "Only say the cause first"
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://www.chicomm.com/hs-fs/hubfs/How%20Two-Way%20Radios%20Improve%20School%20Bus%20Safety%20in%202025.png?width=400&height=267&name=How%20Two-Way%20Radios%20Improve%20School%20Bus%20Safety%20in%202025.png",
+                      "label": "Start with delay minutes first"
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-6",
+                      "image": "https://chiefcarriers.com/wp-content/uploads/2025/06/pensive-truck-driver-dispatch-delay-1080x720.jpg",
+                      "label": "Call dispatch at 10 minutes late"
+                    },
+                    {
+                      "id": "opt-7",
+                      "image": "https://chiefcarriers.com/wp-content/uploads/2025/06/truck-driver-on-phone-dispatch-delay-1080x721.jpg",
+                      "label": "Call dispatch at 2 minutes late"
+                    },
+                    {
+                      "id": "opt-8",
+                      "image": "https://chiefcarriers.com/wp-content/uploads/2025/06/truck-driver-waiting-dispatch-delay-1080x670.jpg",
+                      "label": "Only call at the end of shift"
+                    },
+                    {
+                      "id": "opt-9",
+                      "image": "https://www.statefarm.com/content/dam/sf-library/en-us/secure/legacy/simple-insights/driving-distracted-and-how-to-avoid-wide.jpg",
+                      "label": "Text dispatch instead of calling"
+                    },
+                    {
+                      "id": "opt-10",
+                      "image": "https://eld.kellerencompass.com/adobe/dynamicmedia/deliver/dm-aid--c2f5ce4f-c0b8-4f0b-b765-1570f3aeae99/box-truck-dvir-tablet-nz75634-alt720x350.jpg?preferwebp=true&quality=90",
+                      "label": "Wait until riders complain"
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-6"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-11",
+                      "image": "https://eld.kellerencompass.com/adobe/dynamicmedia/deliver/dm-aid--c2f5ce4f-c0b8-4f0b-b765-1570f3aeae99/box-truck-dvir-tablet-nz75634-alt720x350.jpg?preferwebp=true&quality=90",
+                      "label": "MDT shows route and delay minutes"
+                    },
+                    {
+                      "id": "opt-12",
+                      "image": "https://cdn.prod.website-files.com/63d256598b9a13621548953f/661d360305d77f2a74abe024_77558bf99568593951c2f7f59bda11ae_Dock%20Exterior.webp",
+                      "label": "AVL shows rider complaints"
+                    },
+                    {
+                      "id": "opt-13",
+                      "image": "https://s.alicdn.com/@sc02/kf/H9550c1cea9534fd887400dcfe6b6e647u.jpg",
+                      "label": "Time point means early departures"
+                    },
+                    {
+                      "id": "opt-14",
+                      "image": "https://2wayradiodirect.com/wp-content/uploads/2025/12/3-Coordinating-Large-Events-with-Reliable-Two-Way-Radios.jpg",
+                      "label": "PA is for dispatch calls"
+                    },
+                    {
+                      "id": "opt-15",
+                      "image": "https://www.asset.edu.au/wp-content/uploads/2026/02/Radios-Used-in-Security-Operations.jpg",
+                      "label": "MDT tracks other bus fuel use"
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-11"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Read the side panel. Look for the exact words. Then choose."
+            },
+            "description": "You check one fact. You pick the correct answer. Read each option. Choose the one that matches the description."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort: Radio vs Rider Announcements",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_radio",
+                  "name": "Radio Content",
+                  "color": "#0B6EF3",
+                  "bgColor": "#E8F0FE",
+                  "borderColor": "#0B6EF3",
+                  "description": "You say this to dispatch on the radio. Keep it factual."
+                },
+                {
+                  "id": "bin_pa",
+                  "name": "Rider PA Content",
+                  "color": "#0E9F6E",
+                  "bgColor": "#E6F7F0",
+                  "borderColor": "#0E9F6E",
+                  "description": "You say this to riders on the PA. Keep it under 10 seconds."
+                },
+                {
+                  "id": "bin_bestfit",
+                  "name": "Best fit",
+                  "color": "#8A3FFC",
+                  "bgColor": "#F3F0FF",
+                  "borderColor": "#8A3FFC",
+                  "description": "If unsure, place it here. Then check the side panel."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item1",
+                  "name": "Coach 2845, Route 12, at Main and 3rd.",
+                  "binId": "bin_radio",
+                  "image": "https://2wayradiodirect.com/wp-content/uploads/2025/12/1-Coordinating-Large-Events-with-Reliable-Two-Way-Radios.jpg"
+                },
+                {
+                  "id": "item2",
+                  "name": "We are 10 minutes late.",
+                  "binId": "bin_radio",
+                  "image": "https://www.paj-gps.com/wp-content/uploads/2023/06/flottenmanagment-fuhrparkmanagment-lkw-1.webp"
+                },
+                {
+                  "id": "item3",
+                  "name": "Delay due to crash blocking two lanes.",
+                  "binId": "bin_radio",
+                  "image": "https://lh3.googleusercontent.com/Hs_X_tR-5jz4dWFxVWxPAwhchIvbZRCSV6BP9Nk-PkCO76Krm_kVEyVMnMxgnRXApM3fPnVqiXgSqWE7PwTy4_hTzjbTNPgMqSy9NQ=e365-pa-nu-s0"
+                },
+                {
+                  "id": "item4",
+                  "name": "Request guidance on holding at the next Time point.",
+                  "binId": "bin_radio",
+                  "image": "https://s.alicdn.com/@sc02/kf/A08980c9a706346ee9bb18545e912307bG.jpg"
+                },
+                {
+                  "id": "item5",
+                  "name": "We are delayed about 10 minutes due to a crash.",
+                  "binId": "bin_pa",
+                  "image": "https://s.alicdn.com/@sc02/kf/Aebe9606e3b754c3dbe04c4ef4613a1e3z.jpg"
+                },
+                {
+                  "id": "item6",
+                  "name": "We will continue safely.",
+                  "binId": "bin_pa",
+                  "image": "https://s.alicdn.com/@sc02/kf/H63003ec67804453cac1ebe352a4546aee.jpg"
+                },
+                {
+                  "id": "item7",
+                  "name": "Thank you for your patience.",
+                  "binId": "bin_pa",
+                  "image": "https://2wayradiodirect.com/wp-content/uploads/2025/12/3-Coordinating-Large-Events-with-Reliable-Two-Way-Radios.jpg"
+                },
+                {
+                  "id": "task-3-item-8",
+                  "name": "Safety first, then on-time.",
+                  "binId": "bin_pa",
+                  "image": "MDT delay message screen"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each phrase into the right bin.",
+                "emptyStateMessage": "No items yet. Drag a phrase to start."
+              },
+              "helpTip": "Goal: Place each phrase in the best bin. Use the side panel for help."
+            },
+            "description": "You sort short phrases. This builds clear, safe messages."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice Conversation — Delays and Radio Calls",
+            "content": {
+              "limits": {
+                "maxTurns": 10,
+                "maxDurationSec": 300
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "order_first",
+                  "weight": 1,
+                  "description": "Gives the three items in correct order before other details."
+                },
+                {
+                  "id": "r2",
+                  "key": "delay_facts",
+                  "weight": 1,
+                  "description": "Says 10 minutes late and gives the crash cause. Keeps it factual."
+                },
+                {
+                  "id": "r3",
+                  "key": "pa_brief_honest",
+                  "weight": 1,
+                  "description": "Keeps **PA** under 10 seconds. Does not promise exact times."
+                },
+                {
+                  "id": "r4",
+                  "key": "next_step",
+                  "weight": 1,
+                  "description": "Says to follow dispatch, continue safely, and note a handoff at layover."
+                }
+              ],
+              "persona": {
+                "name": "Dispatch Lead Marcus Hill",
+                "role": "Dispatch Lead at RiverCity Transit",
+                "style": "Friendly coach voice. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use plain words. Short sentences. Support-first: why, what, how. Keep calm and kind.",
+                "voice": {
+                  "energy": "warm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey driver. You are 10 minutes late at Oak and 5th due to a crash. Let’s practice the delay steps now.",
+                "setting": "RiverCity Transit operations channel, then a short rider **PA** on the bus.",
+                "summary": "You call dispatch when delay meets policy threshold. You state coach, route, and location first. You keep radio messages under 20 seconds. You give riders a short **PA** under 10 seconds. You do not promise exact times. You follow dispatch instructions. Safety first, then on-time."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj1",
+                  "label": "State coach, route, and location first to dispatch.",
+                  "description": "You say coach, route, and location first on the radio.",
+                  "completionSignal": "Learner says the three items in order."
+                },
+                {
+                  "id": "obj2",
+                  "label": "State the delay cause and minutes late.",
+                  "description": "You share the cause and say you are 10 minutes late.",
+                  "completionSignal": "Learner includes cause and 10 minutes late."
+                },
+                {
+                  "id": "obj3",
+                  "label": "Make a short **PA** without promises.",
+                  "description": "You give a rider **PA** under 10 seconds and do not promise exact times.",
+                  "completionSignal": "Learner gives a short **PA** with no exact times promised."
+                },
+                {
+                  "id": "obj4",
+                  "label": "Best next step for delays and radio calls.",
+                  "description": "You say the next step: follow dispatch directions and continue safely. Note a handoff at layover.",
+                  "completionSignal": "Learner states follow directions, continue safely, and note a handoff at layover."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short coaching chat to practice delay radio calls and rider PA at RiverCity Transit."
+          }
+        ],
+        "description": "You learn how to manage delays and speak to dispatch."
+      }
+    ],
+    "session": {
+      "goal": "Build confidence with bus safety checks, ADA boarding, and clear dispatch communication.",
+      "name": "City Bus Driver: Safe Route Ops",
+      "role": "Bus Drivers, Transit and Intercity",
+      "cluster": "Transportation & Material Moving",
+      "description": "Practice pre-trip safety checks, passenger boarding with ADA steps, and radio updates during delays."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T18:59:35.690Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Complete a safe pre-trip and set the bus up correctly.",
+          "name": "Pre-Trip and Sign-On",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "City Bus Driver: Safe Route Ops — Pre-Trip and Sign-On",
+              "markdown": "## City Bus Driver: Pre-Trip and Sign-On at RiverCity Transit\n\n{% role_snapshot title=\"Your Role\" role=\"Bus Driver, Transit and Intercity\" purpose=\"Operate a city bus safely and on time\" %}\nYou work at RiverCity Transit in the Operations Yard.\nYou report to Shift Supervisor Carlos Rivera.\nYou also coordinate with Dispatch Lead Priya Shah.\n{% /role_snapshot %}\n\nSafety comes first.\nA safe bus keeps riders and you protected.\nYou follow a fixed checklist before service.\n\n---\n\n## Why this task matters\n\nYou carry many people.\nOne missed step risks safety.\nYou build trust when the bus is ready at 6:00 AM.\n\n{% stat label=\"Arrive early\" value=\"15 minutes\" trend=\"up\" /%}\n\n## What you set up before service\n\nYou inspect and set up coach 245 for Route 12.\nYou check parts, set systems, and confirm accessibility.\nYou do this before leaving the yard gate.\n\n{% term_cards title=\"Key Transit Terms\" %}\n- **MDT** — Mobile Data Terminal. The touch screen for sign-on, blocks, and messages.\n- **DVIR** — Driver Vehicle Inspection Report. The form where you record defects.\n- **Headsign** — The route display sign. It shows route and destination to riders.\n- **Kneeling** — A feature that lowers the front of the bus for easier boarding.\n- **Priority** — What comes first when tasks compete. Safety is the priority.\n- **Handoff** — The clear message you give to dispatch or maintenance.\n- **Next step** — The very next action you take in the sequence.\n{% /term_cards %}\n\n{% day_flow title=\"A Typical Start of Shift\" %}\n1. 5:45 AM — Arrive, get keys and radio, put on safety vest.\n2. 5:50 AM — Open the bus, set the parking brake, place chocks if required.\n3. 5:52 AM — Start exterior walk-around for tires, lights, and leaks.\n4. 5:58 AM — Enter, power systems, test doors, kneeling, ramp, and securement.\n5. 6:02 AM — Sign on to the MDT and set the headsign for Route 12 Downtown.\n6. 6:05 AM — Complete the DVIR, call dispatch for any defect, then pull out.\n{% /day_flow %}\n\n## How to complete the pre-trip\n\nFollow these steps in order.\nSafety stays the priority over schedule.\nYou do not take an unsafe bus.\n\n{% scenario_walkthrough title=\"Pre-Trip and Sign-On Procedure\" scenario=\"Set up coach 245 for Route 12 before service\" %}\n1. Arrive 15 minutes early. Pick up keys and radio.\n2. Open the bus and set the parking brake. The wheels must not roll.\n3. Do an exterior walk-around. Check 6 tires, 8 lights, and look for leaks.\n4. Check mirrors and windshield. Clean if dirty. Adjust mirrors for your view.\n5. Enter and power on. Test horn, wipers, farebox, and interior lights.\n6. Test doors, kneeling, and ramp. Test 4 securement straps for locking.\n7. Sign on to the MDT with the assigned block or run. Confirm the run number.\n8. Set the headsign to Route 12 Downtown. Check the front and side displays.\n9. Complete the DVIR. If a defect affects safety, stop and call dispatch.\n{% /scenario_walkthrough %}\n\n{% callout type=\"warning\" title=\"Yard Safety\" %}\nKeep speed low in the yard, under 10 mph.\nWear a safety vest during inspections.\nSet the parking brake before any test.\n{% /callout %}\n\n## Example: a defect before service\n\nYou prepare coach 245 for Route 12.\nThe right turn signal does not flash during step 3.\nThis is a safety defect.\n\nFollow the priority.\nYour next step is to log it in the DVIR.\nThen you request a change-off with a clear handoff to dispatch.\n\n{% do_dont title=\"Defect Reporting\" %}\n**Do:**\n- Say: \"Coach 245. Right turn signal out. Found at 5:55 AM. Request change-off.\"\n- Enter the defect in the DVIR with time and location.\n- Wait for dispatch instructions before moving.\n\n**Don't:**\n- Leave the yard with a signal defect.\n- Cover the light with tape or try a quick fix.\n- Skip the DVIR entry.\n{% /do_dont %}\n\n{% spotlight title=\"Dispatch Message Script\" eyebrow=\"Use calm, clear words\" %}\n\"Dispatch, this is Driver Taylor. Coach 245, Route 12 Downtown. Right turn signal out. DVIR entered. Request change-off and next step.\"\n{% /spotlight %}\n\n---\n\n## Quick check and confidence\n\nYou focus on the main goal.\nComplete a safe pre-trip and set up correctly.\nYou ask for help when safety is at risk.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What must you set before any test?\" %}\nAnswer using one exact term from this page.\n{% /checkpoint %}",
+              "description": "Day 1 Orientation Handbook for RiverCity Transit bus drivers. Learn why pre-trip matters, what to check, and how to sign on to the MDT, set the headsign, and complete the DVIR. Includes ADA ramp and securement testing, d"
+            },
+            {
+              "type": "CHOICE",
+              "title": "City Bus Driver: Safe Route Ops — Pop Quiz",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://images.sample.net/wp-content/uploads/2020/07/Vehicle-Final-Inspection-Checklist-Form-.jpg",
+                        "label": "Arrive 15 minutes early."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://cdn.opplehouse.com/wp-content/uploads/2024/06/flashing-parking-brake-light-1024x576.jpeg",
+                        "label": "Arrive 5 minutes early."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://2wayradiodirect.com/wp-content/uploads/2025/12/1-Coordinating-Large-Events-with-Reliable-Two-Way-Radios.jpg",
+                        "label": "Arrive when dispatch calls."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://data.militaryembedded.com/uploads/resize/320/200/external/data.militaryembedded.com/uploads/articles/wp/8800/photos-4022306556312066421.jpg",
+                        "label": "Arrive 30 minutes late."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://eld.kellerencompass.com/adobe/dynamicmedia/deliver/dm-aid--c2f5ce4f-c0b8-4f0b-b765-1570f3aeae99/box-truck-dvir-tablet-nz75634-alt720x350.jpg?preferwebp=true&quality=90",
+                        "label": "Arrive after the DVIR."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://cdn.opplehouse.com/wp-content/uploads/2024/06/flashing-parking-brake-light-1024x576.jpeg",
+                        "label": "Set the parking brake before any test."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://ifpmag.com/wp-content/uploads/2023/07/Bus-Fire-Suppression-1024x1024.jpg",
+                        "label": "Release the brake to test doors."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://www.hazmatschool.com/wp-content/uploads/2023/06/02-what-is-an-annual-dot-inspection.jpg",
+                        "label": "Let maintenance set the brake."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://images.sample.net/wp-content/uploads/2020/07/Vehicle-Final-Inspection-Checklist-Form-.jpg",
+                        "label": "Skip the brake during pre-trip."
+                      },
+                      {
+                        "id": "opt-e",
+                        "image": "https://data.militaryembedded.com/uploads/resize/320/200/external/data.militaryembedded.com/uploads/articles/wp/8800/photos-4022306556312066421.jpg",
+                        "label": "Set chocks only. Skip the brake."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-i",
+                        "image": "https://s.alicdn.com/@sc02/kf/H63003ec67804453cac1ebe352a4546aee.jpg",
+                        "label": "Sign on to the MDT with the run."
+                      },
+                      {
+                        "id": "opt-ii",
+                        "image": "https://eld.kellerencompass.com/adobe/dynamicmedia/deliver/dm-aid--c2f5ce4f-c0b8-4f0b-b765-1570f3aeae99/box-truck-dvir-tablet-nz75634-alt720x350.jpg?preferwebp=true&quality=90",
+                        "label": "Sign on to the farebox with the run."
+                      },
+                      {
+                        "id": "opt-iii",
+                        "image": "https://fleetimages.bobitstudios.com/upload/school-bus-fleet/content/news/2022-01/radios-__-720x516-s.jpg",
+                        "label": "Ask passengers to set the run."
+                      },
+                      {
+                        "id": "opt-iv",
+                        "image": "https://s.alicdn.com/@sc02/kf/A08980c9a706346ee9bb18545e912307bG.jpg",
+                        "label": "Set the headsign in the MDT menu."
+                      },
+                      {
+                        "id": "opt-v",
+                        "image": "https://2wayradiodirect.com/wp-content/uploads/2025/12/3-Coordinating-Large-Events-with-Reliable-Two-Way-Radios.jpg",
+                        "label": "Skip sign-on if on time."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-i"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Answer using what you just read. Look for exact words."
+              },
+              "description": "Quick recall check. You can view the reference panel while you answer."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Pre-Trip Findings: What action do you take?",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-safety",
+                    "name": "Safety-Critical Defects",
+                    "color": "#FFFFFF",
+                    "bgColor": "#B00020",
+                    "borderColor": "#7A0018",
+                    "description": "Items that make the bus unsafe. You stop and report before service."
+                  },
+                  {
+                    "id": "bin-non",
+                    "name": "Non-Safety Items",
+                    "color": "#000000",
+                    "bgColor": "#E0E0E0",
+                    "borderColor": "#9E9E9E",
+                    "description": "Items you set up or note that do not stop service."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#000000",
+                    "bgColor": "#FFF3CD",
+                    "borderColor": "#FFD966",
+                    "description": "If unsure, place here. You will review with the panel."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-rt-signal",
+                    "name": "right turn signal out",
+                    "binId": "bin-safety",
+                    "image": "https://ewscripps.brightspotcdn.com/dims4/default/9f4dfcf/2147483647/strip/true/crop/3020x1676+0+0/resize/1280x710!/quality/90/?url=http://ewscripps-brightspot.s3.amazonaws.com/e1/64/ecaf24524f91a0eb8e5bcc8ac5b8/screenshot-2026-01-16-at-4-21-07-am.png"
+                  },
+                  {
+                    "id": "item-leaks",
+                    "name": "leaks",
+                    "binId": "bin-safety",
+                    "image": "https://pridetransportation.blob.core.windows.net/uploads/cms/Blog/CDL%20Pre-Trip%20Inspect.jpg"
+                  },
+                  {
+                    "id": "item-ramp-securement",
+                    "name": "securement straps",
+                    "binId": "bin-non",
+                    "image": "https://wheelersvanrentals.com/wp-content/uploads/Copy-of-WVR-Newsletter-Blog-Promo-Image.png"
+                  },
+                  {
+                    "id": "item-mdt",
+                    "name": "MDT",
+                    "binId": "bin-non",
+                    "image": "https://s.alicdn.com/@sc02/kf/H9550c1cea9534fd887400dcfe6b6e647u.jpg"
+                  },
+                  {
+                    "id": "item-headsign",
+                    "name": "Headsign",
+                    "binId": "bin-non",
+                    "image": "https://s.alicdn.com/@sc02/kf/A08980c9a706346ee9bb18545e912307bG.jpg"
+                  },
+                  {
+                    "id": "item-dvir",
+                    "name": "DVIR",
+                    "binId": "bin-non",
+                    "image": "https://www.shipyourcarnow.com/wp-content/uploads/2024/05/8782aac9-ea1f-4806-870a-e79c4cd53963.jpg"
+                  },
+                  {
+                    "id": "item-parking-brake",
+                    "name": "parking brake",
+                    "binId": "bin-non",
+                    "image": "https://cdn.opplehouse.com/wp-content/uploads/2024/06/flashing-parking-brake-light-1024x576.jpeg"
+                  },
+                  {
+                    "id": "item-farebox",
+                    "name": "farebox",
+                    "binId": "bin-non",
+                    "image": "https://s.alicdn.com/@sc02/kf/H63003ec67804453cac1ebe352a4546aee.jpg"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check My Sorting",
+                  "itemsHeading": "Drag each item to the right bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "Use the description panel. Match each exact term to its bin."
+              },
+              "description": "You sort pre-trip findings by action level. This keeps riders safe. You place each item in the correct bin. You aim for quick, clear choices."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "City Bus Driver: Safe Route Ops — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "accuracy",
+                    "weight": 1,
+                    "description": "Names the right turn signal defect on coach 245. Says **DVIR** completed. Requests change-off. Says to wait for dispatch before moving."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Keeps radio message short and clear. Uses exact terms like **DVIR**, **MDT**, and coach 245 when needed."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Accepts hints and corrects statements when guided. Partial credit if close."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "priority",
+                    "weight": 1,
+                    "description": "Chooses not to take an unsafe bus. Waits for dispatch instructions."
+                  }
+                ],
+                "persona": {
+                  "name": "Dispatch Lead Priya Shah",
+                  "role": "Dispatch Lead",
+                  "style": "Friendly, patient coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Support-first wording: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey driver. You are on coach 245 for Route 12. You found something on pre-trip. Let’s report it the safe way.",
+                  "setting": "Radio call between driver and dispatch in the yard during pre-trip.",
+                  "summary": "You found a right turn signal failure during pre-trip on coach 245. You talk to dispatch. You keep safety first over schedule. You follow the fixed checklist."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State safety defect",
+                    "description": "State that the bus has a safety defect: right turn signal out on coach 245.",
+                    "completionSignal": "Learner says there is a safety defect and names the right turn signal out."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State DVIR completed",
+                    "description": "State that the **DVIR** is completed for the defect.",
+                    "completionSignal": "Learner says **DVIR** completed or **DVIR** entered."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Request change-off",
+                    "description": "Request a change-off before leaving the yard.",
+                    "completionSignal": "Learner asks dispatch for a change-off."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State best next step",
+                    "description": "State the best next step for pre-trip and sign-on sequence after reporting: wait for dispatch instructions and do not leave the yard.",
+                    "completionSignal": "Learner says to wait for dispatch instructions and not pull out."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Brief coaching chat to practice pre-trip and sign-on reporting with dispatch."
+            }
+          ],
+          "description": "You learn how to check the bus and sign on before service."
+        },
+        {
+          "goal": "Report delays clearly and keep riders informed.",
+          "name": "Delays and Radio Calls",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "City Bus Driver: Safe Route Ops — Delays and Radio Calls",
+              "markdown": "## City Bus Driver: Delays and Radio Calls — Day 1 Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Bus Drivers, Transit and Intercity\" purpose=\"You keep service safe and reliable with clear updates.\" %}\nYou work at RiverCity Transit Depot.\nYou report to Operations Supervisor Priya Nandakumar.\nYour dispatcher today is Dispatch Lead Marcus Lee.\n{% /role_snapshot %}\n\nSafety comes first.\nThen schedule.\nClear updates help riders and dispatch make good choices.\n\n---\n\n## Why this matters\n\nDelays can create safety risks and confusion.\nYou reduce stress when you share clear, short facts.\nYou follow steps so riders and dispatch trust you.\n\n{% term_cards title=\"Key Terms for This Task\" %}\n- **MDT** — Mobile Data Terminal. The screen that shows route info and messages.\n- **AVL** — Automatic Vehicle Location. The system that tracks bus location on a map.\n- **PA** — Public Address announcement system. The speaker you use to talk to riders.\n- **Time point** — A listed control stop where you cannot leave early.\n- **Priority** — What you handle first when there are many demands.\n- **Handoff** — Notes you leave for the next driver or supervisor.\n- **Next step** — The very next action you take to move forward.\n{% /term_cards %}\n\n{% spotlight title=\"Your Goal\" eyebrow=\"Stay focused\" %}\nReport delays clearly and keep riders informed without risking safety.\n{% /spotlight %}\n\n---\n\n## What you use and check\n\nYou check delay status on the **MDT** or **AVL**.\nYou use the radio to call dispatch.\nYou use the **PA** to update riders in one short sentence.\n\n{% day_flow title=\"A Typical Delay Moment\" %}\n1. 07:45 — You leave the depot on time.\n2. 08:10 — Traffic slows near Main St.\n3. 08:18 — You see you are 10 minutes late on the MDT.\n4. 08:20 — You call dispatch and make a short PA.\n5. 08:25 — You reach the next time point and adjust if told.\n{% /day_flow %}\n\n{% stat label=\"Radio call length\" value=\"Under 30 seconds\" trend=\"down\" /%}\n\n{% callout type=\"info\" title=\"Do not promise exact times\" %}\nYou do not promise arrival times you cannot control.\nSay what you know and what you do next.\nFollow dispatch directions exactly.\n{% /callout %}\n\n## How decisions are made\n\nYou call dispatch when delay meets the call threshold.\nYour agency sets the threshold.\nUse the posted number today: 8 minutes late.\nYou never skip safety checks to save time.\n\n---\n\n## Example: Route 12, Crash on Main St\n\nYou drive coach 412 on Route 12.\nIt is 08:18, and you are 10 minutes late.\nA crash blocks two lanes on Main St at 5th Ave.\n\n{% scenario_walkthrough title=\"Make the Radio Call and Rider PA\" scenario=\"You are 10 minutes late due to a crash on Main St.\" %}\n1. State who and where: “Coach 412, Route 12, eastbound, Main and 5th.”\n2. State facts: “10 minutes late due to a crash blocking two lanes.”\n3. Ask for help only if needed: “Request detour guidance if available.”\n4. Acknowledge: “Copy any instructions.”\n5. Make the rider PA: “Delay due to a crash ahead. We move as soon as it is safe.”\n{% /scenario_walkthrough %}\n\nExplain:\nYou give coach, route, and location first so dispatch can act fast.\nYou share only facts, minutes late, and the cause.\nYou keep the rider PA under 10 seconds.\n\nAsk:\nWhat three items do you say first on the radio?\nAnswer: Coach number, route, and location.\n\n---\n\n## Do and Don’t for Messages\n\n{% do_dont title=\"Radio and PA Messages\" %}\n**Do:**\n- Keep the radio call under 30 seconds.\n- Say coach, route, and location first.\n- Give minutes late and the cause.\n\n**Don't:**\n- Promise exact arrival times.\n- Skip a safety check to catch up.\n- Leave a time point early.\n{% /do_dont %}\n\n## After the call\n\nFollow any dispatch instruction.\nAdjust at the next **Time point** only if told.\nNote the delay and location at layover for handoff.\n\n### 4-Step Mini Procedure: Delay and Radio Calls\n\n1. Check the **MDT** or **AVL** for delay minutes.\n2. Decide if delay is 8 minutes or more.\n3. Make the radio call and short **PA**.\n4. Document the issue at layover.\n\n{% checkpoint title=\"Quick Check\" prompt=\"When do you call dispatch about a delay today?\" %}\nYou call when you are 8 minutes late or more.\n{% /checkpoint %}\n\n{% cta href=\"#practice\" label=\"Continue to practice the script\" /%}",
+              "description": "Day 1 orientation for Bus Drivers, Transit and Intercity at RiverCity Transit. Learn when and how to call dispatch about delays, make a short PA to riders, and document a clear handoff. Uses a simple 4-step procedure wit"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Delays and Radio Calls",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://www.chicomm.com/hs-fs/hubfs/How%20Two-Way%20Radios%20Improve%20School%20Bus%20Safety%20in%202025.png?width=400&height=267&name=How%20Two-Way%20Radios%20Improve%20School%20Bus%20Safety%20in%202025.png",
+                        "label": "Say coach, route, location first."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://2wayradiodirect.com/wp-content/uploads/2025/12/1-Coordinating-Large-Events-with-Reliable-Two-Way-Radios.jpg",
+                        "label": "Say location, route, coach last."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://eld.kellerencompass.com/adobe/dynamicmedia/deliver/dm-aid--c2f5ce4f-c0b8-4f0b-b765-1570f3aeae99/box-truck-dvir-tablet-nz75634-alt720x350.jpg?preferwebp=true&quality=90",
+                        "label": "Give your lunch break time first."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://fleetimages.bobitstudios.com/upload/school-bus-fleet/content/news/2022-01/radios-__-720x516-s.jpg",
+                        "label": "Ask riders for detour ideas first."
+                      },
+                      {
+                        "id": "opt-e",
+                        "image": "https://2wayradiodirect.com/wp-content/uploads/2025/12/3-Coordinating-Large-Events-with-Reliable-Two-Way-Radios.jpg",
+                        "label": "Wait for dispatch to ask who you are."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Look for the exact words."
+              },
+              "description": "You practice one key fact. You choose the correct radio order."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort the Delay Messages: Radio vs Rider PA",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-radio",
+                    "name": "Radio Content",
+                    "color": "#0B62A4",
+                    "bgColor": "#E6F2FF",
+                    "borderColor": "#0B62A4",
+                    "description": "Use these words in the radio call to dispatch only."
+                  },
+                  {
+                    "id": "bin-pa",
+                    "name": "Rider PA Content",
+                    "color": "#2B8A3E",
+                    "bgColor": "#ECF8EE",
+                    "borderColor": "#2B8A3E",
+                    "description": "Use these words in a short PA to riders only."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#6B7280",
+                    "bgColor": "#F3F4F6",
+                    "borderColor": "#6B7280",
+                    "description": "If unsure, place here. Then review the side panel facts."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-1",
+                    "name": "“Coach 412, Route 12, eastbound, Main and 5th.”",
+                    "binId": "bin-radio",
+                    "image": "https://www.chicomm.com/hs-fs/hubfs/How%20Two-Way%20Radios%20Improve%20School%20Bus%20Safety%20in%202025.png?width=400&height=267&name=How%20Two-Way%20Radios%20Improve%20School%20Bus%20Safety%20in%202025.png"
+                  },
+                  {
+                    "id": "item-2",
+                    "name": "“10 minutes late due to a crash blocking two lanes.”",
+                    "binId": "bin-radio",
+                    "image": "https://globalnews.ca/wp-content/uploads/2022/05/20220519-Proudfoot-Crash-e1652975914969.jpg?quality=85&strip=all"
+                  },
+                  {
+                    "id": "item-3",
+                    "name": "“Request detour guidance if available.”",
+                    "binId": "bin-radio",
+                    "image": "https://www.chicomm.com/hs-fs/hubfs/How%20Two-Way%20Radios%20Improve%20School%20Bus%20Safety%20in%202025.png?width=400&height=267&name=How%20Two-Way%20Radios%20Improve%20School%20Bus%20Safety%20in%202025.png"
+                  },
+                  {
+                    "id": "item-4",
+                    "name": "“Delay due to a crash ahead. We move as soon as it is safe.”",
+                    "binId": "bin-pa",
+                    "image": "https://s.alicdn.com/@sc02/kf/H63003ec67804453cac1ebe352a4546aee.jpg"
+                  },
+                  {
+                    "id": "item-5",
+                    "name": "“Thanks for your patience.”",
+                    "binId": "bin-pa",
+                    "image": "https://s.alicdn.com/@sc02/kf/H63003ec67804453cac1ebe352a4546aee.jpg"
+                  },
+                  {
+                    "id": "item-6",
+                    "name": "“Copy any instructions.”",
+                    "binId": "bin-radio",
+                    "image": "https://www.chicomm.com/hs-fs/hubfs/How%20Two-Way%20Radios%20Improve%20School%20Bus%20Safety%20in%202025.png?width=400&height=267&name=How%20Two-Way%20Radios%20Improve%20School%20Bus%20Safety%20in%202025.png"
+                  },
+                  {
+                    "id": "item-7",
+                    "name": "“We will update you again soon.”",
+                    "binId": "bin-pa",
+                    "image": "https://s.alicdn.com/@sc02/kf/H63003ec67804453cac1ebe352a4546aee.jpg"
+                  },
+                  {
+                    "id": "task-3-item-8",
+                    "name": "Safety first, then on-time.",
+                    "binId": "bin-pa",
+                    "image": "MDT delay message screen"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check My Sort",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "Why: This keeps updates clear. What: Sort each phrase. How: Drag to the right bin."
+              },
+              "description": "You practice clear messages. You sort each phrase. You build confidence fast."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "City Bus Driver: Safe Route Ops — Practice: Delays and Radio Calls",
+              "content": {
+                "limits": {
+                  "maxTurns": 16,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner attempts an answer before hints."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "recall",
+                    "weight": 2,
+                    "description": "Learner states the exact fact from the description."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Learner keeps answers short and concrete."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "terms",
+                    "weight": 1,
+                    "description": "Learner uses the exact term like **PA**, **MDT**, **AVL**, or **Time point** when needed."
+                  }
+                ],
+                "persona": {
+                  "name": "Dispatch Lead Marcus Lee",
+                  "role": "Dispatch Lead at RiverCity Transit Depot",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use plain words. Short sentences. One step at a time.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey driver. You are at Oak and 5th. You are 10 minutes late due to a crash. Let’s practice the quick call and rider message.",
+                  "setting": "You drive coach 412 on Route 12. It is 08:18. The crash blocks two lanes on Main St at 5th Ave.",
+                  "summary": "You report a delay, then update riders. You keep it short. You do not promise exact times."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State call threshold",
+                    "description": "Say the call threshold for delays today is 8 minutes late or more.",
+                    "completionSignal": "Learner says: 8 minutes late or more."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Say first three radio items",
+                    "description": "Say coach number, route, and location first on the radio.",
+                    "completionSignal": "Learner says: coach, route, location."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State delay facts",
+                    "description": "Say the delay cause and that you are 10 minutes late.",
+                    "completionSignal": "Learner says: 10 minutes late due to a crash."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Make short PA rule",
+                    "description": "Say that you use the **PA** without promising exact times.",
+                    "completionSignal": "Learner says: short **PA** with no exact times."
+                  },
+                  {
+                    "id": "obj-5",
+                    "label": "Best next step",
+                    "description": "Say you document the delay at layover for handoff.",
+                    "completionSignal": "Learner says: document at layover for handoff."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short coaching chat to practice delay calls and rider updates."
+            }
+          ],
+          "description": "You learn how to manage delays and speak to dispatch."
+        },
+        {
+          "goal": "Report delays clearly and keep riders informed.",
+          "name": "Delays and Radio Calls",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "City Bus Driver: Safe Route Ops — Delays and Radio Calls",
+              "markdown": "## City Bus Driver: Safe Route Ops — Delays and Radio Calls\n\n{% role_snapshot title=\"Your Role\" role=\"Bus Drivers, Transit and Intercity\" purpose=\"You keep service safe and reliable with clear updates.\" %}\nYou drive fixed routes for RiverCity Transit.\nYou report to Operations Supervisor Carla Mendes.\nYou coordinate with Dispatch Lead Marcus Hill.\n{% /role_snapshot %}\n\nSafety comes first.\nClear messages prevent confusion.\nYou use short, factual updates.\n\n---\n\n## Why this task matters\n\nDelays happen.\nYour calm steps keep riders safe and informed.\nYou protect on-time goals and reduce stress.\n\n{% spotlight title=\"Main Goal\" eyebrow=\"Focus first\" %}\nKeep safety first, then on-time.\nReport delays clearly to dispatch.\nGive riders a short, honest **PA** message.\n{% /spotlight %}\n\n---\n\n## Key tools and terms\n\nYou check delay status on the **MDT** which means Mobile Data Terminal.\nYou also see location on **AVL** which means Automatic Vehicle Location.\nA **Time point** means a listed control stop used to hold schedule.\nA **PA** means Public Address announcement system for rider messages.\n\n{% term_cards title=\"Delays and Radio Calls Terms\" %}\n- **MDT** — Mobile Data Terminal. The screen that shows route, schedule, and delay minutes.\n- **AVL** — Automatic Vehicle Location. The map that tracks your bus location in real time.\n- **Time point** — A listed control stop where you avoid early departures.\n- **PA** — Public Address system. The microphone you use to speak to riders.\n- **Priority** — The order you follow: safety, then on-time, then comfort.\n- **Handoff** — A short note you leave for the next driver or supervisor.\n- **Next step** — The immediate action that moves the task forward.\n{% /term_cards %}\n\n{% stat label=\"Call threshold example\" value=\"10 minutes late\" trend=\"up\" /%}\n\n---\n\n## A typical delay moment\n\nYou are on Route 12 at 4:15 PM.\nYou reach Main St and 3rd Ave.\nTraffic from a crash makes you 10 minutes late.\n\n{% day_flow title=\"What you do in order\" %}\n1. 4:15 PM — Check the **MDT** for delay minutes and the next **Time point**.\n2. 4:16 PM — Decide if delay meets the call threshold, like 10 minutes.\n3. 4:17 PM — Make a radio call with coach number, route, and location.\n4. 4:18 PM — State cause, impact, and support need.\n5. 4:19 PM — Make a short **PA** to riders.\n6. 4:20 PM — Follow dispatch directions and continue safely.\n7. 4:25 PM — Note the issue at the layover for **Handoff**.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Radio order\" %}\nSay coach, route, and location first.\nKeep the message under 20 seconds.\nShare only facts.\n{% /callout %}\n\n## Simple radio script\n\nExplain first.\nYou keep messages short and clear.\nExample next.\n\n{% scenario_walkthrough title=\"Call to Dispatch\" scenario=\"Route 12 is 10 minutes late due to a crash on Main St.\" %}\n1. Identify: \"Coach 2845, Route 12, at Main and 3rd.\"\n2. State delay: \"We are 10 minutes late.\"\n3. Give cause: \"Delay due to crash blocking two lanes.\"\n4. Need: \"Request guidance on holding at the next **Time point**.\"\n5. Close: \"Continuing safely.\"\n{% /scenario_walkthrough %}\n\nAsk last.\nWhat is the first thing you say on the radio?\nAnswer with the order only.\n\nNow make a rider **PA**.\nKeep it under 10 seconds.\nDo not promise exact times.\n\nExample rider **PA**:\n\"We are delayed about 10 minutes due to a crash.\nWe will continue safely.\nThank you for your patience.\"\n\n{% do_dont title=\"Rider Messages\" %}\n**Do:**\n- Say the delay minutes.\n- State the cause in simple words.\n- Keep it short and calm.\n\n**Don't:**\n- Promise exact arrival times.\n- Blame other drivers or riders.\n- Skip safety checks to save time.\n{% /do_dont %}\n\n---\n\n## Decisions you make\n\nYou avoid early departures at any **Time point**.\nYou call dispatch when delay meets policy threshold, like 10 minutes.\nYou request help only if needed.\n\nYou follow dispatch instructions every time.\nYou log the issue at layover within 5 minutes.\nYou document coach, route, time, and location.\n\n{% callout type=\"warning\" title=\"Safety first\" %}\nNever rush the bus to recover time.\nUse mirrors and space cushions.\nKeep doors closed while moving.\n{% /callout %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What do you say first on the radio during a delay?\" %}\nAnswer with the order only.\n{% /checkpoint %}\n\n{% cta href=\"#practice\" label=\"Continue to practice the script\" /%}",
+              "description": "Day 1 orientation page for transit bus drivers on handling delays and making clear, safe radio calls and rider announcements."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz — Delays and Radio Calls",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://2wayradiodirect.com/wp-content/uploads/2025/12/1-Coordinating-Large-Events-with-Reliable-Two-Way-Radios.jpg",
+                        "label": "Coach, route, location first"
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://fleetimages.bobitstudios.com/upload/school-bus-fleet/content/news/2022-01/radios-__-720x516-s.jpg",
+                        "label": "Location, route, coach first"
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://kingradios.net/wp-content/uploads/2023/04/two-way-radio-500x383.jpeg",
+                        "label": "Driver name, then issue first"
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://www.asset.edu.au/wp-content/uploads/2026/02/Radio-Communication-During-Incidents.jpg",
+                        "label": "Only say the cause first"
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://www.chicomm.com/hs-fs/hubfs/How%20Two-Way%20Radios%20Improve%20School%20Bus%20Safety%20in%202025.png?width=400&height=267&name=How%20Two-Way%20Radios%20Improve%20School%20Bus%20Safety%20in%202025.png",
+                        "label": "Start with delay minutes first"
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-6",
+                        "image": "https://chiefcarriers.com/wp-content/uploads/2025/06/pensive-truck-driver-dispatch-delay-1080x720.jpg",
+                        "label": "Call dispatch at 10 minutes late"
+                      },
+                      {
+                        "id": "opt-7",
+                        "image": "https://chiefcarriers.com/wp-content/uploads/2025/06/truck-driver-on-phone-dispatch-delay-1080x721.jpg",
+                        "label": "Call dispatch at 2 minutes late"
+                      },
+                      {
+                        "id": "opt-8",
+                        "image": "https://chiefcarriers.com/wp-content/uploads/2025/06/truck-driver-waiting-dispatch-delay-1080x670.jpg",
+                        "label": "Only call at the end of shift"
+                      },
+                      {
+                        "id": "opt-9",
+                        "image": "https://www.statefarm.com/content/dam/sf-library/en-us/secure/legacy/simple-insights/driving-distracted-and-how-to-avoid-wide.jpg",
+                        "label": "Text dispatch instead of calling"
+                      },
+                      {
+                        "id": "opt-10",
+                        "image": "https://eld.kellerencompass.com/adobe/dynamicmedia/deliver/dm-aid--c2f5ce4f-c0b8-4f0b-b765-1570f3aeae99/box-truck-dvir-tablet-nz75634-alt720x350.jpg?preferwebp=true&quality=90",
+                        "label": "Wait until riders complain"
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-6"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-11",
+                        "image": "https://eld.kellerencompass.com/adobe/dynamicmedia/deliver/dm-aid--c2f5ce4f-c0b8-4f0b-b765-1570f3aeae99/box-truck-dvir-tablet-nz75634-alt720x350.jpg?preferwebp=true&quality=90",
+                        "label": "MDT shows route and delay minutes"
+                      },
+                      {
+                        "id": "opt-12",
+                        "image": "https://cdn.prod.website-files.com/63d256598b9a13621548953f/661d360305d77f2a74abe024_77558bf99568593951c2f7f59bda11ae_Dock%20Exterior.webp",
+                        "label": "AVL shows rider complaints"
+                      },
+                      {
+                        "id": "opt-13",
+                        "image": "https://s.alicdn.com/@sc02/kf/H9550c1cea9534fd887400dcfe6b6e647u.jpg",
+                        "label": "Time point means early departures"
+                      },
+                      {
+                        "id": "opt-14",
+                        "image": "https://2wayradiodirect.com/wp-content/uploads/2025/12/3-Coordinating-Large-Events-with-Reliable-Two-Way-Radios.jpg",
+                        "label": "PA is for dispatch calls"
+                      },
+                      {
+                        "id": "opt-15",
+                        "image": "https://www.asset.edu.au/wp-content/uploads/2026/02/Radios-Used-in-Security-Operations.jpg",
+                        "label": "MDT tracks other bus fuel use"
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-11"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Read the side panel. Look for the exact words. Then choose."
+              },
+              "description": "You check one fact. You pick the correct answer. Read each option. Choose the one that matches the description."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort: Radio vs Rider Announcements",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_radio",
+                    "name": "Radio Content",
+                    "color": "#0B6EF3",
+                    "bgColor": "#E8F0FE",
+                    "borderColor": "#0B6EF3",
+                    "description": "You say this to dispatch on the radio. Keep it factual."
+                  },
+                  {
+                    "id": "bin_pa",
+                    "name": "Rider PA Content",
+                    "color": "#0E9F6E",
+                    "bgColor": "#E6F7F0",
+                    "borderColor": "#0E9F6E",
+                    "description": "You say this to riders on the PA. Keep it under 10 seconds."
+                  },
+                  {
+                    "id": "bin_bestfit",
+                    "name": "Best fit",
+                    "color": "#8A3FFC",
+                    "bgColor": "#F3F0FF",
+                    "borderColor": "#8A3FFC",
+                    "description": "If unsure, place it here. Then check the side panel."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item1",
+                    "name": "Coach 2845, Route 12, at Main and 3rd.",
+                    "binId": "bin_radio",
+                    "image": "https://2wayradiodirect.com/wp-content/uploads/2025/12/1-Coordinating-Large-Events-with-Reliable-Two-Way-Radios.jpg"
+                  },
+                  {
+                    "id": "item2",
+                    "name": "We are 10 minutes late.",
+                    "binId": "bin_radio",
+                    "image": "https://www.paj-gps.com/wp-content/uploads/2023/06/flottenmanagment-fuhrparkmanagment-lkw-1.webp"
+                  },
+                  {
+                    "id": "item3",
+                    "name": "Delay due to crash blocking two lanes.",
+                    "binId": "bin_radio",
+                    "image": "https://lh3.googleusercontent.com/Hs_X_tR-5jz4dWFxVWxPAwhchIvbZRCSV6BP9Nk-PkCO76Krm_kVEyVMnMxgnRXApM3fPnVqiXgSqWE7PwTy4_hTzjbTNPgMqSy9NQ=e365-pa-nu-s0"
+                  },
+                  {
+                    "id": "item4",
+                    "name": "Request guidance on holding at the next Time point.",
+                    "binId": "bin_radio",
+                    "image": "https://s.alicdn.com/@sc02/kf/A08980c9a706346ee9bb18545e912307bG.jpg"
+                  },
+                  {
+                    "id": "item5",
+                    "name": "We are delayed about 10 minutes due to a crash.",
+                    "binId": "bin_pa",
+                    "image": "https://s.alicdn.com/@sc02/kf/Aebe9606e3b754c3dbe04c4ef4613a1e3z.jpg"
+                  },
+                  {
+                    "id": "item6",
+                    "name": "We will continue safely.",
+                    "binId": "bin_pa",
+                    "image": "https://s.alicdn.com/@sc02/kf/H63003ec67804453cac1ebe352a4546aee.jpg"
+                  },
+                  {
+                    "id": "item7",
+                    "name": "Thank you for your patience.",
+                    "binId": "bin_pa",
+                    "image": "https://2wayradiodirect.com/wp-content/uploads/2025/12/3-Coordinating-Large-Events-with-Reliable-Two-Way-Radios.jpg"
+                  },
+                  {
+                    "id": "task-3-item-8",
+                    "name": "Safety first, then on-time.",
+                    "binId": "bin_pa",
+                    "image": "MDT delay message screen"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each phrase into the right bin.",
+                  "emptyStateMessage": "No items yet. Drag a phrase to start."
+                },
+                "helpTip": "Goal: Place each phrase in the best bin. Use the side panel for help."
+              },
+              "description": "You sort short phrases. This builds clear, safe messages."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice Conversation — Delays and Radio Calls",
+              "content": {
+                "limits": {
+                  "maxTurns": 10,
+                  "maxDurationSec": 300
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "order_first",
+                    "weight": 1,
+                    "description": "Gives the three items in correct order before other details."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "delay_facts",
+                    "weight": 1,
+                    "description": "Says 10 minutes late and gives the crash cause. Keeps it factual."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "pa_brief_honest",
+                    "weight": 1,
+                    "description": "Keeps **PA** under 10 seconds. Does not promise exact times."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "next_step",
+                    "weight": 1,
+                    "description": "Says to follow dispatch, continue safely, and note a handoff at layover."
+                  }
+                ],
+                "persona": {
+                  "name": "Dispatch Lead Marcus Hill",
+                  "role": "Dispatch Lead at RiverCity Transit",
+                  "style": "Friendly coach voice. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use plain words. Short sentences. Support-first: why, what, how. Keep calm and kind.",
+                  "voice": {
+                    "energy": "warm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey driver. You are 10 minutes late at Oak and 5th due to a crash. Let’s practice the delay steps now.",
+                  "setting": "RiverCity Transit operations channel, then a short rider **PA** on the bus.",
+                  "summary": "You call dispatch when delay meets policy threshold. You state coach, route, and location first. You keep radio messages under 20 seconds. You give riders a short **PA** under 10 seconds. You do not promise exact times. You follow dispatch instructions. Safety first, then on-time."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj1",
+                    "label": "State coach, route, and location first to dispatch.",
+                    "description": "You say coach, route, and location first on the radio.",
+                    "completionSignal": "Learner says the three items in order."
+                  },
+                  {
+                    "id": "obj2",
+                    "label": "State the delay cause and minutes late.",
+                    "description": "You share the cause and say you are 10 minutes late.",
+                    "completionSignal": "Learner includes cause and 10 minutes late."
+                  },
+                  {
+                    "id": "obj3",
+                    "label": "Make a short **PA** without promises.",
+                    "description": "You give a rider **PA** under 10 seconds and do not promise exact times.",
+                    "completionSignal": "Learner gives a short **PA** with no exact times promised."
+                  },
+                  {
+                    "id": "obj4",
+                    "label": "Best next step for delays and radio calls.",
+                    "description": "You say the next step: follow dispatch directions and continue safely. Note a handoff at layover.",
+                    "completionSignal": "Learner states follow directions, continue safely, and note a handoff at layover."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short coaching chat to practice delay radio calls and rider PA at RiverCity Transit."
+            }
+          ],
+          "description": "You learn how to manage delays and speak to dispatch."
+        }
+      ],
+      "session": {
+        "goal": "Build confidence with bus safety checks, ADA boarding, and clear dispatch communication.",
+        "name": "City Bus Driver: Safe Route Ops",
+        "role": "Bus Drivers, Transit and Intercity",
+        "cluster": "Transportation & Material Moving",
+        "description": "Practice pre-trip safety checks, passenger boarding with ADA steps, and radio updates during delays."
+      }
+    }
+  }
+}

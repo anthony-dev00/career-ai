@@ -1,0 +1,1818 @@
+{
+  "cluster": "Transportation & Material Moving",
+  "role": "Pump Operator Except Wellhead Pumpers",
+  "variantIndex": 1,
+  "name": "Terminal Pump Operator Basics",
+  "description": "You practice safe start-up, monitoring, shutdown, and spill response for liquid transfer pumps.",
+  "goal": "Build confidence with pump checks, gauges, valves, logs, and spill steps.",
+  "hasImage": true,
+  "imageUrl": "https://www.radiocoms.co.uk/wp-content/uploads/2021/02/Oil-Gas-refinery-case-study-Radiocoms-MOTOTRBO-DMR-Two-way-radios-for-lone-workers.jpg",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T18:52:34.795Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Complete a safe start-up with correct checks and settings.",
+        "name": "Start-Up and Pre-Transfer Checks",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Terminal Pump Operator Basics",
+            "markdown": "## Terminal Pump Operator Basics at HarborView Fuel Terminal\n\n{% role_snapshot title=\"Your Role\" role=\"Pump Operators Except Wellhead Pumpers\" purpose=\"Move liquids safely and on time using pumps and valves\" %}\nYou work at HarborView Fuel Terminal in Bay 3.\nYou report to Shift Supervisor Carlos Rivera.\nYou coordinate with Safety Officer Priya Desai.\n{% /role_snapshot %}\n\nYou keep people safe and protect equipment.\nYou prevent spills, fires, and delays.\nYou do careful checks before any start-up.\n\n---\n\n## Why Start-Up and Pre-Transfer Checks Matter\n\nChecks prevent injury and damage.\nChecks also prevent moving the wrong product.\nChecks save time by catching problems early.\n\n{% term_cards title=\"Key Terms for This Task\" %}\n- **Suction valve** — the valve on the inlet side of the pump.\n- **Discharge valve** — the valve on the outlet side of the pump.\n- **Work order** — the written job plan for the transfer.\n- **Prime** — remove air from the pump so liquid can move.\n- **Lockout tag** — a safety tag that blocks use until cleared.\n- **Gauge** — a device that shows pressure or flow.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Today’s Scenario\" %}\nYou prepare to transfer diesel from Tank 12 to the loading rack.\nThis is Day Shift from 07:00 to 15:00.\nTarget flow is 180 gallons per minute.\n{% /callout %}\n\n{% stat label=\"Start of shift\" value=\"07:00\" /%}\n\n{% stat label=\"Target flow\" value=\"180 gpm\" /%}\n\n---\n\n## What You Check Before Power On\n\nYou read the prior shift log first.\nYou note any alarms, repairs, and times.\nYou stop if a lockout tag is still in place.\n\nYou confirm the tank and product match the work order.\nYou stop if the tank number or product is wrong.\nYou call Carlos Rivera if anything does not match.\n\nYou inspect hoses, gaskets, and couplings.\nYou look for wet spots, drips, or cracks.\nYou check 4 connection points by sight and touch.\n\nYou set valves for safe start.\nYou open the suction valve fully.\nYou keep the discharge valve cracked open about a quarter turn.\n\nYou check the gauges.\nYou read suction pressure and discharge pressure.\nYou compare to the safe range in the work order.\n\n{% callout type=\"warning\" title=\"When to Stop Before Start\" %}\nStop if the work order and tank do not match.\nStop if you see a lockout tag on the pump.\nStop if the pump type needs prime and it is not primed.\n{% /callout %}\n\n---\n\n## How to Start Up Safely\n\n{% scenario_walkthrough title=\"Start-Up and Pre-Transfer Checks\" scenario=\"Diesel from Tank 12 to loading rack\" %}\n1. Read the shift log and check for alarms from the last 12 hours.\n2. Verify the work order, tank number 12, and product name match exactly.\n3. Inspect hoses, gaskets, and couplings for leaks at 4 points.\n4. Confirm lockout tags are removed and documented as cleared.\n5. Open the suction valve fully. Crack the discharge valve slightly.\n6. Prime the pump if your pump type requires it.\n7. Start the pump. Open the discharge valve slowly to reach 180 gpm.\n8. Record start time, suction pressure, and discharge pressure in the log.\n{% /scenario_walkthrough %}\n\nYou record the time in 24-hour format.\nYou write your initials after each log entry.\nYou log pressures in pounds per square inch.\n\n{% do_dont title=\"Valve Positions at Start\" %}\n**Do:**\n- Open the suction valve fully before start.\n- Keep the discharge valve cracked open at start.\n- Raise flow slowly to target.\n\n**Don't:**\n- Start with the discharge valve closed.\n- Dry-run a pump that needs prime.\n- Skip the work order match.\n{% /do_dont %}\n\n---\n\n## Example Log Entry\n\nStart 07:10. Suction 12 psi. Discharge 38 psi. Tank 12 diesel. JD.\nYou check again at 07:20 and 07:40.\nYou update if pressure moves more than 5 psi.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What valve is fully open before start?\" %}\nAnswer this from the section above.\n{% /checkpoint %}",
+            "description": "Day 1 orientation handbook for Start-Up and Pre-Transfer Checks at a fuel terminal."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Terminal Pump Operator Basics — Quick Pop Quiz",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://www.visualworkplaceinc.com/wp-content/uploads/2018/03/025_Press-Shift-Log_36x24-1-600x600.jpg",
+                      "label": "Day Shift starts at 07:00."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://www.shiftforce.com/hubfs/ShiftForce%20Hotel%20Manager%20Logbook%202.jpg",
+                      "label": "Day Shift starts at 06:30."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://www.shiftforce.com/hs-fs/hubfs/ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg?width=1200&height=800&name=ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg",
+                      "label": "Night Shift starts at 22:00."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://www.visualworkplaceinc.com/wp-content/uploads/2018/03/025_Press-Shift-Log_36x24-1-100x100.jpg",
+                      "label": "Day Shift starts at sunrise."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://www.tangovalve.com/wp-content/uploads/2024/12/pipe-valve-system1.jpg",
+                      "label": "Open the suction valve fully before start."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://whatispiping.com/wp-content/uploads/2020/08/Valves-in-Piping-Valve-types.png",
+                      "label": "Keep the suction valve closed at start."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://www.tangovalve.com/wp-content/uploads/2024/12/pipe-valve-system5.jpg",
+                      "label": "Close both valves, then start."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://pov-valve.com/wp-content/uploads/2025/11/Industrial-Valve-6-450x274.jpg",
+                      "label": "Crack the suction valve and close discharge."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://backflowparts.com/wp-content/uploads/2021/06/Gauge_2.jpg",
+                      "label": "Target flow is 180 gpm."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://cdn11.bigcommerce.com/s-3of87tnd2m/images/stencil/800x800/products/3753/20858/Model-1559-63mm-LF-Brass-Internals-SST-Case-Gauge__32470.1757052600.jpg?c=1",
+                      "label": "Target flow is 120 gpm."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://shoprelevant.com/media/catalog/product/cache/fdff5fa6f863f3f4726b33d5e517c92f/a/m/ametek_656liquidfill_series_pressuregauge_1.jpg",
+                      "label": "Hold flow at 60 gpm all day."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://images-na.ssl-images-amazon.com/images/I/81ZoHyKgSdL.jpg",
+                      "label": "Use maximum flow, no target."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Tip: Read the side panel. Match the exact words."
+            },
+            "description": "You check key facts from the handbook. These are simple recall questions. You can look at the side panel anytime."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Actions: Start-Up vs Stop and Report",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_start",
+                  "name": "Start-up Required",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EC",
+                  "borderColor": "#0B6E4F",
+                  "description": "Actions you do to proceed with a safe start-up."
+                },
+                {
+                  "id": "bin_stop",
+                  "name": "Stop and Report",
+                  "color": "#B00020",
+                  "bgColor": "#FDECEC",
+                  "borderColor": "#B00020",
+                  "description": "Conditions that make you stop and call Carlos Rivera."
+                },
+                {
+                  "id": "bin_best",
+                  "name": "Best fit",
+                  "color": "#5C6BC0",
+                  "bgColor": "#EEF0FF",
+                  "borderColor": "#5C6BC0",
+                  "description": "Use if an action does not clearly match the other bins."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_shift_log",
+                  "name": "Read the shift log first",
+                  "binId": "bin_start",
+                  "image": "https://www.visualworkplaceinc.com/wp-content/uploads/2018/03/025_Press-Shift-Log_36x24-1-600x600.jpg"
+                },
+                {
+                  "id": "item_work_order_match",
+                  "name": "Confirm tank and product match the work order",
+                  "binId": "bin_start",
+                  "image": "https://klariti.com/wp-content/uploads/2011/06/issue-log-template-word.gif"
+                },
+                {
+                  "id": "item_suction_open",
+                  "name": "Open the suction valve fully",
+                  "binId": "bin_start",
+                  "image": "https://pov-valve.com/wp-content/uploads/2025/11/Industrial-Valve-6-450x274.jpg"
+                },
+                {
+                  "id": "item_discharge_cracked",
+                  "name": "Keep the discharge valve cracked open at start",
+                  "binId": "bin_start",
+                  "image": "https://backflowparts.com/wp-content/uploads/2021/06/Gauge_2.jpg"
+                },
+                {
+                  "id": "item_lockout_tag_stop",
+                  "name": "Stop if you see a lockout tag on the pump",
+                  "binId": "bin_stop",
+                  "image": "https://cdn11.bigcommerce.com/s-5i2skulqce/images/stencil/500x659/products/4784/31422/7357_and_7358_-_Back__20926.1722290110.jpg?c=2"
+                },
+                {
+                  "id": "item_wrong_match_stop",
+                  "name": "Stop if the work order and tank do not match",
+                  "binId": "bin_stop",
+                  "image": "https://klariti.com/wp-content/uploads/2011/06/qa-issue-log-template-excel.gif"
+                },
+                {
+                  "id": "item_prime_needed_stop",
+                  "name": "Stop if the pump needs prime and it is not primed",
+                  "binId": "bin_stop",
+                  "image": "https://shoprelevant.com/media/catalog/product/cache/fdff5fa6f863f3f4726b33d5e517c92f/a/m/ametek_656liquidfill_series_pressuregauge_1.jpg"
+                },
+                {
+                  "id": "item_record_log",
+                  "name": "Record start time, suction pressure, and discharge pressure",
+                  "binId": "bin_start",
+                  "image": "https://shoprelevant.com/media/catalog/product/cache/fdff5fa6f863f3f4726b33d5e517c92f/a/m/ametek_656liquidfill_series_pressuregauge_1.jpg"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check My Sort",
+                "itemsHeading": "Drag each action into the correct bin.",
+                "emptyStateMessage": "No items yet. Drag an action to begin."
+              },
+              "helpTip": "You keep people safe. Read each action. Decide if you proceed or you stop and report."
+            },
+            "description": "You practice safe choices. You sort each action to the right bin. You use the description panel for help."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Terminal Pump Operator Basics — Practice Chat: Start-Up and Pre-Transfer Checks",
+            "content": {
+              "limits": {
+                "maxTurns": 16,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner responds to each prompt within 2 turns."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy",
+                  "weight": 1,
+                  "description": "Learner states the exact fact from the guide for each objective."
+                },
+                {
+                  "id": "r3",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Learner uses the same terms: suction valve, discharge valve, work order, log."
+                },
+                {
+                  "id": "r4",
+                  "key": "support_follow",
+                  "weight": 1,
+                  "description": "Learner follows hints and corrects if needed."
+                }
+              ],
+              "persona": {
+                "name": "Shift Supervisor Carlos Rivera",
+                "role": "Shift Supervisor",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Use support-first wording: purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_turbo_v2",
+                  "voiceId": "SAz9YHcvj6GT2YYXdXww"
+                }
+              },
+              "briefing": {
+                "opening": "Morning. We set up a diesel transfer from Tank 12 to the rack. Let’s walk your start-up steps. I will cue you. You tell me the key facts from your guide.",
+                "setting": "You are at Bay 3. Day Shift starts at 07:00. You plan a diesel transfer from Tank 12 to the loading rack.",
+                "summary": "You practice four start-up facts: valve positions, work order match, and logging readings. You speak as the pump operator at HarborView Fuel Terminal, Bay 3."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State suction valve open fully before start",
+                  "description": "Say you open the suction valve fully before starting the pump.",
+                  "completionSignal": "Learner says: 'Open the suction valve fully before start.'"
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State discharge valve cracked open at start",
+                  "description": "Say you keep the discharge valve cracked open at start.",
+                  "completionSignal": "Learner says: 'Keep the discharge valve cracked open at start.'"
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State work order match check",
+                  "description": "Say you confirm the product and tank match the work order.",
+                  "completionSignal": "Learner says: 'Confirm tank and product match the work order.'"
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State initial log items",
+                  "description": "Say you record start time, suction pressure, and discharge pressure in the log.",
+                  "completionSignal": "Learner lists time, suction pressure, and discharge pressure."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Friendly coaching chat to recall key start-up steps for Tank 12 diesel transfer at HarborView Fuel Terminal, Bay 3."
+          }
+        ],
+        "description": "You learn why checks matter, what to inspect, and how to start a pump safely."
+      },
+      {
+        "goal": "Complete a safe start-up with correct checks and settings.",
+        "name": "Start-Up and Pre-Transfer Checks",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Terminal Pump Operator Basics",
+            "markdown": "## Terminal Pump Operator Basics at HarborView Fuel Terminal\n\n{% role_snapshot title=\"Your Role\" role=\"Pump Operators Except Wellhead Pumpers\" purpose=\"Move liquids safely and on time using pumps and valves\" %}\nYou work at HarborView Fuel Terminal in Bay 3.\nYou report to Shift Supervisor Carlos Rivera.\nYou coordinate with Safety Officer Priya Desai.\n{% /role_snapshot %}\n\nYou keep people safe and protect equipment.\nYou prevent spills, fires, and delays.\nYou do careful checks before any start-up.\n\n---\n\n## Why Start-Up and Pre-Transfer Checks Matter\n\nChecks prevent injury and damage.\nChecks also prevent moving the wrong product.\nChecks save time by catching problems early.\n\n{% term_cards title=\"Key Terms for This Task\" %}\n- **Suction valve** — the valve on the inlet side of the pump.\n- **Discharge valve** — the valve on the outlet side of the pump.\n- **Work order** — the written job plan for the transfer.\n- **Prime** — remove air from the pump so liquid can move.\n- **Lockout tag** — a safety tag that blocks use until cleared.\n- **Gauge** — a device that shows pressure or flow.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Today’s Scenario\" %}\nYou prepare to transfer diesel from Tank 12 to the loading rack.\nThis is Day Shift from 07:00 to 15:00.\nTarget flow is 180 gallons per minute.\n{% /callout %}\n\n{% stat label=\"Start of shift\" value=\"07:00\" /%}\n\n{% stat label=\"Target flow\" value=\"180 gpm\" /%}\n\n---\n\n## What You Check Before Power On\n\nYou read the prior shift log first.\nYou note any alarms, repairs, and times.\nYou stop if a lockout tag is still in place.\n\nYou confirm the tank and product match the work order.\nYou stop if the tank number or product is wrong.\nYou call Carlos Rivera if anything does not match.\n\nYou inspect hoses, gaskets, and couplings.\nYou look for wet spots, drips, or cracks.\nYou check 4 connection points by sight and touch.\n\nYou set valves for safe start.\nYou open the suction valve fully.\nYou keep the discharge valve cracked open about a quarter turn.\n\nYou check the gauges.\nYou read suction pressure and discharge pressure.\nYou compare to the safe range in the work order.\n\n{% callout type=\"warning\" title=\"When to Stop Before Start\" %}\nStop if the work order and tank do not match.\nStop if you see a lockout tag on the pump.\nStop if the pump type needs prime and it is not primed.\n{% /callout %}\n\n---\n\n## How to Start Up Safely\n\n{% scenario_walkthrough title=\"Start-Up and Pre-Transfer Checks\" scenario=\"Diesel from Tank 12 to loading rack\" %}\n1. Read the shift log and check for alarms from the last 12 hours.\n2. Verify the work order, tank number 12, and product name match exactly.\n3. Inspect hoses, gaskets, and couplings for leaks at 4 points.\n4. Confirm lockout tags are removed and documented as cleared.\n5. Open the suction valve fully. Crack the discharge valve slightly.\n6. Prime the pump if your pump type requires it.\n7. Start the pump. Open the discharge valve slowly to reach 180 gpm.\n8. Record start time, suction pressure, and discharge pressure in the log.\n{% /scenario_walkthrough %}\n\nYou record the time in 24-hour format.\nYou write your initials after each log entry.\nYou log pressures in pounds per square inch.\n\n{% do_dont title=\"Valve Positions at Start\" %}\n**Do:**\n- Open the suction valve fully before start.\n- Keep the discharge valve cracked open at start.\n- Raise flow slowly to target.\n\n**Don't:**\n- Start with the discharge valve closed.\n- Dry-run a pump that needs prime.\n- Skip the work order match.\n{% /do_dont %}\n\n---\n\n## Example Log Entry\n\nStart 07:10. Suction 12 psi. Discharge 38 psi. Tank 12 diesel. JD.\nYou check again at 07:20 and 07:40.\nYou update if pressure moves more than 5 psi.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What valve is fully open before start?\" %}\nAnswer this from the section above.\n{% /checkpoint %}",
+            "description": "Day 1 orientation handbook for Start-Up and Pre-Transfer Checks at a fuel terminal."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Terminal Pump Operator Basics — Quick Pop Quiz",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://www.visualworkplaceinc.com/wp-content/uploads/2018/03/025_Press-Shift-Log_36x24-1-600x600.jpg",
+                      "label": "Day Shift starts at 07:00."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://www.shiftforce.com/hubfs/ShiftForce%20Hotel%20Manager%20Logbook%202.jpg",
+                      "label": "Day Shift starts at 06:30."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://www.shiftforce.com/hs-fs/hubfs/ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg?width=1200&height=800&name=ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg",
+                      "label": "Night Shift starts at 22:00."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://www.visualworkplaceinc.com/wp-content/uploads/2018/03/025_Press-Shift-Log_36x24-1-100x100.jpg",
+                      "label": "Day Shift starts at sunrise."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://www.tangovalve.com/wp-content/uploads/2024/12/pipe-valve-system1.jpg",
+                      "label": "Open the suction valve fully before start."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://whatispiping.com/wp-content/uploads/2020/08/Valves-in-Piping-Valve-types.png",
+                      "label": "Keep the suction valve closed at start."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://www.tangovalve.com/wp-content/uploads/2024/12/pipe-valve-system5.jpg",
+                      "label": "Close both valves, then start."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://pov-valve.com/wp-content/uploads/2025/11/Industrial-Valve-6-450x274.jpg",
+                      "label": "Crack the suction valve and close discharge."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://backflowparts.com/wp-content/uploads/2021/06/Gauge_2.jpg",
+                      "label": "Target flow is 180 gpm."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://cdn11.bigcommerce.com/s-3of87tnd2m/images/stencil/800x800/products/3753/20858/Model-1559-63mm-LF-Brass-Internals-SST-Case-Gauge__32470.1757052600.jpg?c=1",
+                      "label": "Target flow is 120 gpm."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://shoprelevant.com/media/catalog/product/cache/fdff5fa6f863f3f4726b33d5e517c92f/a/m/ametek_656liquidfill_series_pressuregauge_1.jpg",
+                      "label": "Hold flow at 60 gpm all day."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://images-na.ssl-images-amazon.com/images/I/81ZoHyKgSdL.jpg",
+                      "label": "Use maximum flow, no target."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Tip: Read the side panel. Match the exact words."
+            },
+            "description": "You check key facts from the handbook. These are simple recall questions. You can look at the side panel anytime."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Actions: Start-Up vs Stop and Report",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_start",
+                  "name": "Start-up Required",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EC",
+                  "borderColor": "#0B6E4F",
+                  "description": "Actions you do to proceed with a safe start-up."
+                },
+                {
+                  "id": "bin_stop",
+                  "name": "Stop and Report",
+                  "color": "#B00020",
+                  "bgColor": "#FDECEC",
+                  "borderColor": "#B00020",
+                  "description": "Conditions that make you stop and call Carlos Rivera."
+                },
+                {
+                  "id": "bin_best",
+                  "name": "Best fit",
+                  "color": "#5C6BC0",
+                  "bgColor": "#EEF0FF",
+                  "borderColor": "#5C6BC0",
+                  "description": "Use if an action does not clearly match the other bins."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_shift_log",
+                  "name": "Read the shift log first",
+                  "binId": "bin_start",
+                  "image": "https://www.visualworkplaceinc.com/wp-content/uploads/2018/03/025_Press-Shift-Log_36x24-1-600x600.jpg"
+                },
+                {
+                  "id": "item_work_order_match",
+                  "name": "Confirm tank and product match the work order",
+                  "binId": "bin_start",
+                  "image": "https://klariti.com/wp-content/uploads/2011/06/issue-log-template-word.gif"
+                },
+                {
+                  "id": "item_suction_open",
+                  "name": "Open the suction valve fully",
+                  "binId": "bin_start",
+                  "image": "https://pov-valve.com/wp-content/uploads/2025/11/Industrial-Valve-6-450x274.jpg"
+                },
+                {
+                  "id": "item_discharge_cracked",
+                  "name": "Keep the discharge valve cracked open at start",
+                  "binId": "bin_start",
+                  "image": "https://backflowparts.com/wp-content/uploads/2021/06/Gauge_2.jpg"
+                },
+                {
+                  "id": "item_lockout_tag_stop",
+                  "name": "Stop if you see a lockout tag on the pump",
+                  "binId": "bin_stop",
+                  "image": "https://cdn11.bigcommerce.com/s-5i2skulqce/images/stencil/500x659/products/4784/31422/7357_and_7358_-_Back__20926.1722290110.jpg?c=2"
+                },
+                {
+                  "id": "item_wrong_match_stop",
+                  "name": "Stop if the work order and tank do not match",
+                  "binId": "bin_stop",
+                  "image": "https://klariti.com/wp-content/uploads/2011/06/qa-issue-log-template-excel.gif"
+                },
+                {
+                  "id": "item_prime_needed_stop",
+                  "name": "Stop if the pump needs prime and it is not primed",
+                  "binId": "bin_stop",
+                  "image": "https://shoprelevant.com/media/catalog/product/cache/fdff5fa6f863f3f4726b33d5e517c92f/a/m/ametek_656liquidfill_series_pressuregauge_1.jpg"
+                },
+                {
+                  "id": "item_record_log",
+                  "name": "Record start time, suction pressure, and discharge pressure",
+                  "binId": "bin_start",
+                  "image": "https://shoprelevant.com/media/catalog/product/cache/fdff5fa6f863f3f4726b33d5e517c92f/a/m/ametek_656liquidfill_series_pressuregauge_1.jpg"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check My Sort",
+                "itemsHeading": "Drag each action into the correct bin.",
+                "emptyStateMessage": "No items yet. Drag an action to begin."
+              },
+              "helpTip": "You keep people safe. Read each action. Decide if you proceed or you stop and report."
+            },
+            "description": "You practice safe choices. You sort each action to the right bin. You use the description panel for help."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Terminal Pump Operator Basics — Practice Chat: Start-Up and Pre-Transfer Checks",
+            "content": {
+              "limits": {
+                "maxTurns": 16,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner responds to each prompt within 2 turns."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy",
+                  "weight": 1,
+                  "description": "Learner states the exact fact from the guide for each objective."
+                },
+                {
+                  "id": "r3",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Learner uses the same terms: suction valve, discharge valve, work order, log."
+                },
+                {
+                  "id": "r4",
+                  "key": "support_follow",
+                  "weight": 1,
+                  "description": "Learner follows hints and corrects if needed."
+                }
+              ],
+              "persona": {
+                "name": "Shift Supervisor Carlos Rivera",
+                "role": "Shift Supervisor",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Use support-first wording: purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_turbo_v2",
+                  "voiceId": "SAz9YHcvj6GT2YYXdXww"
+                }
+              },
+              "briefing": {
+                "opening": "Morning. We set up a diesel transfer from Tank 12 to the rack. Let’s walk your start-up steps. I will cue you. You tell me the key facts from your guide.",
+                "setting": "You are at Bay 3. Day Shift starts at 07:00. You plan a diesel transfer from Tank 12 to the loading rack.",
+                "summary": "You practice four start-up facts: valve positions, work order match, and logging readings. You speak as the pump operator at HarborView Fuel Terminal, Bay 3."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State suction valve open fully before start",
+                  "description": "Say you open the suction valve fully before starting the pump.",
+                  "completionSignal": "Learner says: 'Open the suction valve fully before start.'"
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State discharge valve cracked open at start",
+                  "description": "Say you keep the discharge valve cracked open at start.",
+                  "completionSignal": "Learner says: 'Keep the discharge valve cracked open at start.'"
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State work order match check",
+                  "description": "Say you confirm the product and tank match the work order.",
+                  "completionSignal": "Learner says: 'Confirm tank and product match the work order.'"
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State initial log items",
+                  "description": "Say you record start time, suction pressure, and discharge pressure in the log.",
+                  "completionSignal": "Learner lists time, suction pressure, and discharge pressure."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Friendly coaching chat to recall key start-up steps for Tank 12 diesel transfer at HarborView Fuel Terminal, Bay 3."
+          }
+        ],
+        "description": "You learn why checks matter, what to inspect, and how to start a pump safely."
+      },
+      {
+        "goal": "Finish the job safely and handle a minor spill step by step.",
+        "name": "Shutdown and Spill Response Basics",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Terminal Pump Operator Basics — Shutdown and Spill Response",
+            "markdown": "# Terminal Pump Operator Basics — Shutdown and Spill Response\n\n{% role_snapshot title=\"Your Role\" role=\"Terminal Pump Operator\" purpose=\"End transfers safely and contain small spills\" %}\nYou work at **HarborPoint Fuel Terminal**. You report to **Shift Supervisor Maya Patel**.\n\nYou are part of **Pump Operators Except Wellhead Pumpers**. You end transfers safely and cleanly.\n\nYou get support from **Operations Lead Carlos Rivera**. You ask for help when you face a hazard.\n{% /role_snapshot %}\n\n{% stat label=\"Goal today\" value=\"Safe shutdown + small spill response\" trend=\"up\" /%}\n\n## Why this task matters\n\nYou protect people, equipment, and the environment.\n\nYou reduce pressure first. This prevents surges and leaks.\n\nYou contain small spills fast. This keeps liquid from spreading.\n\n{% spotlight title=\"Main goal\" eyebrow=\"Focus first\" %}\nFinish the transfer without a pressure spike, a spread, or a mess.\n{% /spotlight %}\n\n---\n\n## Key tools and terms\n\n**Emergency stop** means a fast stop button for hazards. Use it only for danger.\n\n**Spill kit** means supplies to contain and absorb a spill. Keep it nearby.\n\n**Contain** means keep liquid from spreading. Build a small barrier.\n\n**Waste container** means the marked bin for used pads. It has a yellow label.\n\n**Priority** means what you do first because it protects safety.\n\n**Handoff** means what you tell the next person so work continues.\n\n**Next step** means the exact action you take after the current one.\n\n{% term_cards title=\"Gear you use\" %}\n- **Gauges** — Dials that show pressure or flow in numbers.\n- **Discharge valve** — The valve on the outlet line that controls flow out.\n- **Suction valve** — The valve on the inlet line that feeds the pump.\n- **Drip pan** — A shallow pan that catches small drips under fittings.\n- **Absorbent pad** — A pad from the spill kit that soaks up liquid.\n- **Log** — The record where you write times, readings, and notes.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Concrete numbers you use\" %}\n- Normal shift break is **15 minutes** at mid-shift.\n- Small spill in this drill is **under 2 liters**.\n- You check for leaks for **2 minutes** after shutdown.\n- Final log time and pressure must be written within **5 minutes** of stop.\n{% /callout %}\n\n## A typical shutdown flow\n\n{% day_flow title=\"Timeline for one kerosene transfer\" %}\n1. **14:00** — Flow is steady at 120 gpm. You prepare to stop.\n2. **14:03** — You reduce flow using the discharge valve.\n3. **14:04** — You press the normal stop on the pump.\n4. **14:05** — You close discharge, then close suction.\n5. **14:07** — You place drip pans and inspect hoses and flanges.\n6. **14:10** — You log readings and notify the supervisor.\n{% /day_flow %}\n\n## Scenario: Small drip after shutdown\n\nYou finish a kerosene transfer. You see a small drip at a flange.\n\nYour priority is safety and containment.\n\nFollow the steps in order.\n\n{% scenario_walkthrough title=\"Shutdown and small spill response\" scenario=\"A small drip appears at a flange after a kerosene transfer\" %}\n1. Reduce flow with the discharge valve until the gauge drops by 20 psi.\n2. Use the normal stop. Use the **Emergency stop** only if there is danger.\n3. Close the **discharge valve**, then close the **suction valve**.\n4. Place **drip pans** under the flange. Check hoses and flanges for **2 minutes**.\n5. Use the **spill kit** to **contain** the drip with socks and pads.\n6. Put used pads in the **Waste container** with the yellow label.\n7. Complete the **log**. Write the stop time **14:04**, pressures, and spill notes.\n8. Notify **Shift Supervisor Maya Patel** and **Operations Lead Carlos Rivera**.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Normal stop vs Emergency stop\" %}\n**Do:**\n- Use the normal stop when flow is already reduced.\n- Reach for the **Emergency stop** only for hazards.\n- Tell Maya Patel if you use the **Emergency stop**.\n\n**Don't:**\n- Hit **Emergency stop** for routine shutdown.\n- Skip reducing flow first.\n- Leave without logging the final readings.\n{% /do_dont %}\n\n## Decisions you make\n\nYou choose normal stop or **Emergency stop** based on hazard.\n\nYou choose pad or sock based on the spill shape and size.\n\nYou write clear **handoff** notes with time, pressure, and any **next step**.\n\n{% callout type=\"warning\" title=\"Safety first\" %}\nIf you see a spray, fire, or a strong odor, hit **Emergency stop**.\n\nThen move upwind **10 meters** and call for help.\n{% /callout %}\n\n## Finish strong\n\nYour **priority** is order: reduce, stop, close, check, contain, dispose, log, notify.\n\nThis keeps shutdown clean and safe.\n\nYou leave a clear **handoff** so the next shift knows the **next step**.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which valve do you close first at shutdown?\" %}\nPick the correct valve based on the steps above.\n{% /checkpoint %}",
+            "description": "Day 1 orientation handbook page for Terminal Pump Operator at HarborPoint Fuel Terminal. Focus on safe shutdown, small spill response, logs, and notifications."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz — Shutdown and Spill Response Basics",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1-a",
+                      "image": "https://media.gettyimages.com/id/1169520520/photo/at-the-gas-station.jpg?s=612x612&w=0&k=20&c=dYjolj10M0UEdjHgUFBMvBdeBrZs8bU5O5CkuZsjs5o=",
+                      "label": "Close the discharge valve first."
+                    },
+                    {
+                      "id": "opt-1-b",
+                      "image": "https://www.tangovalve.com/wp-content/uploads/2024/12/pipe-valve-system5.jpg",
+                      "label": "Close the suction valve first."
+                    },
+                    {
+                      "id": "opt-1-c",
+                      "image": "https://www.asset.edu.au/wp-content/uploads/2026/02/Radio-Communication-During-Incidents.jpg",
+                      "label": "Call maintenance to close valves."
+                    },
+                    {
+                      "id": "opt-1-d",
+                      "image": "https://hardhatengineer.com/wp-content/uploads/2020/10/Multistage-Centrifugal-Pump-Diagram-1024x726.jpg",
+                      "label": "Leave both valves open to drain."
+                    },
+                    {
+                      "id": "opt-1-e",
+                      "image": "https://www.rowse-automation.co.uk/static/images/blog/posts/YuAVYORBq1Oky6h9.jpg",
+                      "label": "Press **Emergency stop** before any valves."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2-a",
+                      "image": "https://i.ebayimg.com/thumbs/images/g/n7oAAOSwsQRoHPbi/s-l400.webp",
+                      "label": "Check for leaks for 2 minutes."
+                    },
+                    {
+                      "id": "opt-2-b",
+                      "image": "https://www.garbermetrology.com/wp-content/uploads/2023/02/Pressure-Vacuum-500x500-1.jpg",
+                      "label": "Check for leaks for 20 minutes."
+                    },
+                    {
+                      "id": "opt-2-c",
+                      "image": "https://dannysengineportal.com/wp-content/uploads/Oil-Leaking-From-Engine-Oil-Pan-2-326x245.jpg",
+                      "label": "Skip leak checks after shutdown."
+                    },
+                    {
+                      "id": "opt-2-d",
+                      "image": "https://blog.ashcroft.com/hs-fs/hubfs/Repost-ISO17025%EF%80%A2NIST_BLOG_V1.jpg?width=1600&height=534&name=Repost-ISO17025%EF%80%A2NIST_BLOG_V1.jpg",
+                      "label": "Only maintenance checks for leaks."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3-a",
+                      "image": "https://www.sharpsmart.co.uk/wp-content/uploads/2024/12/S32-Access-Plus-Non-Medicinal-Sharps-Container-3.png",
+                      "label": "Put used pads in the yellow-labeled waste container."
+                    },
+                    {
+                      "id": "opt-3-b",
+                      "image": "https://cdn11.bigcommerce.com/s-10c6f/images/stencil/500x659/products/29848/48931/LS32069-46__86085.1572016021.jpg?c=2",
+                      "label": "Throw used pads in regular trash."
+                    },
+                    {
+                      "id": "opt-3-c",
+                      "image": "https://cdn.shopify.com/s/files/1/0403/8760/8730/files/how-to-clean-chemical-spills_1024x1024.webp?v=1733430150",
+                      "label": "Store used pads back in the spill kit."
+                    },
+                    {
+                      "id": "opt-3-d",
+                      "image": "https://cdn11.bigcommerce.com/s-3pbmh1zmv/images/stencil/300x300/products/3343/3623/842-label__14093.1739388411.png?c=1",
+                      "label": "Burn used pads to dispose of them."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can view the handbook in the side panel. Read the steps. Then choose."
+            },
+            "description": "You check recall on shutdown order, leak check time, and waste steps. Read each question. Pick the one correct statement."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort the steps: Shutdown vs Small Spill",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_shutdown",
+                  "name": "Normal Shutdown Steps",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EE",
+                  "borderColor": "#0B6E4F",
+                  "description": "Steps you do for a clean, normal stop with no hazard."
+                },
+                {
+                  "id": "bin_spill",
+                  "name": "Spill Response Steps",
+                  "color": "#8A3FFC",
+                  "bgColor": "#F1EDFD",
+                  "borderColor": "#8A3FFC",
+                  "description": "Steps you do to contain and clean a small spill."
+                },
+                {
+                  "id": "task-3-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_reduce_flow",
+                  "name": "Reduce flow with the discharge valve",
+                  "binId": "bin_shutdown",
+                  "image": "https://www.tangovalve.com/wp-content/uploads/2024/12/pipe-valve-system5.jpg"
+                },
+                {
+                  "id": "item_normal_stop",
+                  "name": "Use the normal stop",
+                  "binId": "bin_shutdown",
+                  "image": "https://www.tangovalve.com/wp-content/uploads/2024/12/pipe-valve-system1.jpg"
+                },
+                {
+                  "id": "item_close_discharge_then_suction",
+                  "name": "Close discharge, then close suction",
+                  "binId": "bin_shutdown",
+                  "image": "https://hardhatengineer.com/wp-content/uploads/2020/10/Single-stage-closed-impeller-pump-diagram-1024x691.jpg"
+                },
+                {
+                  "id": "item_check_2_minutes",
+                  "name": "Check hoses and flanges for 2 minutes",
+                  "binId": "bin_shutdown",
+                  "image": "https://i.ebayimg.com/thumbs/images/g/n7oAAOSwsQRoHPbi/s-l400.webp"
+                },
+                {
+                  "id": "item_spill_kit_contain",
+                  "name": "Use the Spill kit to contain the drip",
+                  "binId": "bin_spill",
+                  "image": "https://cdn.shopify.com/s/files/1/0403/8760/8730/files/hazmat-spill-response_1024x1024.webp?v=1736272396"
+                },
+                {
+                  "id": "item_absorbent_pads_in_waste_container",
+                  "name": "Put used pads in the Waste container with the yellow label",
+                  "binId": "bin_spill",
+                  "image": "https://m.media-amazon.com/images/I/516QXUV1SWL.jpg"
+                },
+                {
+                  "id": "item_complete_log",
+                  "name": "Complete the log within 5 minutes",
+                  "binId": "bin_shutdown",
+                  "image": "https://klariti.com/wp-content/uploads/2011/06/issue-log-template-word.gif"
+                },
+                {
+                  "id": "item_notify_supervisors",
+                  "name": "Notify Shift Supervisor Maya Patel and Operations Lead Carlos Rivera",
+                  "binId": "bin_shutdown",
+                  "image": "https://www.acscatalog.com/v/vspfiles/photos/201101-COL-1.jpg"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items left. Nice work."
+              },
+              "helpTip": "You focus on the main goal first. Sort each exact term where it belongs."
+            },
+            "description": "You sort clear steps into the right bin. This builds your shutdown and spill response habits."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Terminal Pump Operator Basics — Practice Chat: Shutdown and Spill Response",
+            "content": {
+              "limits": {
+                "maxTurns": 8,
+                "maxDurationSec": 360
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner gives a simple answer for each prompt. Pauses are okay."
+                },
+                {
+                  "id": "r2",
+                  "key": "fact1",
+                  "weight": 1,
+                  "description": "Awards full credit if learner states reducing flow before stop."
+                },
+                {
+                  "id": "r3",
+                  "key": "fact2",
+                  "weight": 1,
+                  "description": "Awards full credit if learner states discharge first, then suction."
+                },
+                {
+                  "id": "r4",
+                  "key": "fact3",
+                  "weight": 1,
+                  "description": "Awards full credit if learner names spill kit and waste container yellow label."
+                },
+                {
+                  "id": "r5",
+                  "key": "fact4",
+                  "weight": 1,
+                  "description": "Awards credit if learner states the log timing and notification."
+                }
+              ],
+              "persona": {
+                "name": "Shift Supervisor Maya Patel",
+                "role": "Shift Supervisor at HarborPoint Fuel Terminal",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use plain words. Short steps. One idea at a time.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, you just ended a kerosene transfer. Walk me through your shutdown and small drip steps.",
+                "setting": "You are the pump operator at HarborPoint Fuel Terminal. You speak with Shift Supervisor Maya Patel after a kerosene transfer.",
+                "summary": "You explain your normal stop, valve order, small spill steps, and logging. I will guide you if you pause. We focus on one fact per step."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "Reduce flow before stop",
+                  "description": "State you reduce flow before stopping the pump.",
+                  "completionSignal": "Learner says: reduce flow before stopping the pump."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Discharge valve order",
+                  "description": "State you close the discharge valve before the suction valve at shutdown.",
+                  "completionSignal": "Learner says: close discharge first, then suction."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Spill kit and waste",
+                  "description": "State you use the spill kit and put used pads in the waste container with the yellow label.",
+                  "completionSignal": "Learner says: use spill kit; pads go in the waste container with yellow label."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step",
+                  "description": "State the best next step after shutdown and spill response basics: complete the log within 5 minutes and notify the supervisor.",
+                  "completionSignal": "Learner says: complete the log within 5 minutes and notify the supervisor."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "You practice a short coaching chat on clean shutdown and small spill response."
+          }
+        ],
+        "description": "You learn how to shut down cleanly and how to respond to a small spill."
+      }
+    ],
+    "session": {
+      "goal": "Build confidence with pump checks, gauges, valves, logs, and spill steps.",
+      "name": "Terminal Pump Operator Basics",
+      "role": "Pump Operators Except Wellhead Pumpers",
+      "cluster": "Transportation & Material Moving",
+      "description": "You practice safe start-up, monitoring, shutdown, and spill response for liquid transfer pumps."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T18:52:34.795Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Complete a safe start-up with correct checks and settings.",
+          "name": "Start-Up and Pre-Transfer Checks",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Terminal Pump Operator Basics",
+              "markdown": "## Terminal Pump Operator Basics at HarborView Fuel Terminal\n\n{% role_snapshot title=\"Your Role\" role=\"Pump Operators Except Wellhead Pumpers\" purpose=\"Move liquids safely and on time using pumps and valves\" %}\nYou work at HarborView Fuel Terminal in Bay 3.\nYou report to Shift Supervisor Carlos Rivera.\nYou coordinate with Safety Officer Priya Desai.\n{% /role_snapshot %}\n\nYou keep people safe and protect equipment.\nYou prevent spills, fires, and delays.\nYou do careful checks before any start-up.\n\n---\n\n## Why Start-Up and Pre-Transfer Checks Matter\n\nChecks prevent injury and damage.\nChecks also prevent moving the wrong product.\nChecks save time by catching problems early.\n\n{% term_cards title=\"Key Terms for This Task\" %}\n- **Suction valve** — the valve on the inlet side of the pump.\n- **Discharge valve** — the valve on the outlet side of the pump.\n- **Work order** — the written job plan for the transfer.\n- **Prime** — remove air from the pump so liquid can move.\n- **Lockout tag** — a safety tag that blocks use until cleared.\n- **Gauge** — a device that shows pressure or flow.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Today’s Scenario\" %}\nYou prepare to transfer diesel from Tank 12 to the loading rack.\nThis is Day Shift from 07:00 to 15:00.\nTarget flow is 180 gallons per minute.\n{% /callout %}\n\n{% stat label=\"Start of shift\" value=\"07:00\" /%}\n\n{% stat label=\"Target flow\" value=\"180 gpm\" /%}\n\n---\n\n## What You Check Before Power On\n\nYou read the prior shift log first.\nYou note any alarms, repairs, and times.\nYou stop if a lockout tag is still in place.\n\nYou confirm the tank and product match the work order.\nYou stop if the tank number or product is wrong.\nYou call Carlos Rivera if anything does not match.\n\nYou inspect hoses, gaskets, and couplings.\nYou look for wet spots, drips, or cracks.\nYou check 4 connection points by sight and touch.\n\nYou set valves for safe start.\nYou open the suction valve fully.\nYou keep the discharge valve cracked open about a quarter turn.\n\nYou check the gauges.\nYou read suction pressure and discharge pressure.\nYou compare to the safe range in the work order.\n\n{% callout type=\"warning\" title=\"When to Stop Before Start\" %}\nStop if the work order and tank do not match.\nStop if you see a lockout tag on the pump.\nStop if the pump type needs prime and it is not primed.\n{% /callout %}\n\n---\n\n## How to Start Up Safely\n\n{% scenario_walkthrough title=\"Start-Up and Pre-Transfer Checks\" scenario=\"Diesel from Tank 12 to loading rack\" %}\n1. Read the shift log and check for alarms from the last 12 hours.\n2. Verify the work order, tank number 12, and product name match exactly.\n3. Inspect hoses, gaskets, and couplings for leaks at 4 points.\n4. Confirm lockout tags are removed and documented as cleared.\n5. Open the suction valve fully. Crack the discharge valve slightly.\n6. Prime the pump if your pump type requires it.\n7. Start the pump. Open the discharge valve slowly to reach 180 gpm.\n8. Record start time, suction pressure, and discharge pressure in the log.\n{% /scenario_walkthrough %}\n\nYou record the time in 24-hour format.\nYou write your initials after each log entry.\nYou log pressures in pounds per square inch.\n\n{% do_dont title=\"Valve Positions at Start\" %}\n**Do:**\n- Open the suction valve fully before start.\n- Keep the discharge valve cracked open at start.\n- Raise flow slowly to target.\n\n**Don't:**\n- Start with the discharge valve closed.\n- Dry-run a pump that needs prime.\n- Skip the work order match.\n{% /do_dont %}\n\n---\n\n## Example Log Entry\n\nStart 07:10. Suction 12 psi. Discharge 38 psi. Tank 12 diesel. JD.\nYou check again at 07:20 and 07:40.\nYou update if pressure moves more than 5 psi.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What valve is fully open before start?\" %}\nAnswer this from the section above.\n{% /checkpoint %}",
+              "description": "Day 1 orientation handbook for Start-Up and Pre-Transfer Checks at a fuel terminal."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Terminal Pump Operator Basics — Quick Pop Quiz",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://www.visualworkplaceinc.com/wp-content/uploads/2018/03/025_Press-Shift-Log_36x24-1-600x600.jpg",
+                        "label": "Day Shift starts at 07:00."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://www.shiftforce.com/hubfs/ShiftForce%20Hotel%20Manager%20Logbook%202.jpg",
+                        "label": "Day Shift starts at 06:30."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://www.shiftforce.com/hs-fs/hubfs/ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg?width=1200&height=800&name=ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg",
+                        "label": "Night Shift starts at 22:00."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://www.visualworkplaceinc.com/wp-content/uploads/2018/03/025_Press-Shift-Log_36x24-1-100x100.jpg",
+                        "label": "Day Shift starts at sunrise."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://www.tangovalve.com/wp-content/uploads/2024/12/pipe-valve-system1.jpg",
+                        "label": "Open the suction valve fully before start."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://whatispiping.com/wp-content/uploads/2020/08/Valves-in-Piping-Valve-types.png",
+                        "label": "Keep the suction valve closed at start."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://www.tangovalve.com/wp-content/uploads/2024/12/pipe-valve-system5.jpg",
+                        "label": "Close both valves, then start."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://pov-valve.com/wp-content/uploads/2025/11/Industrial-Valve-6-450x274.jpg",
+                        "label": "Crack the suction valve and close discharge."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://backflowparts.com/wp-content/uploads/2021/06/Gauge_2.jpg",
+                        "label": "Target flow is 180 gpm."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://cdn11.bigcommerce.com/s-3of87tnd2m/images/stencil/800x800/products/3753/20858/Model-1559-63mm-LF-Brass-Internals-SST-Case-Gauge__32470.1757052600.jpg?c=1",
+                        "label": "Target flow is 120 gpm."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://shoprelevant.com/media/catalog/product/cache/fdff5fa6f863f3f4726b33d5e517c92f/a/m/ametek_656liquidfill_series_pressuregauge_1.jpg",
+                        "label": "Hold flow at 60 gpm all day."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://images-na.ssl-images-amazon.com/images/I/81ZoHyKgSdL.jpg",
+                        "label": "Use maximum flow, no target."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Tip: Read the side panel. Match the exact words."
+              },
+              "description": "You check key facts from the handbook. These are simple recall questions. You can look at the side panel anytime."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Actions: Start-Up vs Stop and Report",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_start",
+                    "name": "Start-up Required",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EC",
+                    "borderColor": "#0B6E4F",
+                    "description": "Actions you do to proceed with a safe start-up."
+                  },
+                  {
+                    "id": "bin_stop",
+                    "name": "Stop and Report",
+                    "color": "#B00020",
+                    "bgColor": "#FDECEC",
+                    "borderColor": "#B00020",
+                    "description": "Conditions that make you stop and call Carlos Rivera."
+                  },
+                  {
+                    "id": "bin_best",
+                    "name": "Best fit",
+                    "color": "#5C6BC0",
+                    "bgColor": "#EEF0FF",
+                    "borderColor": "#5C6BC0",
+                    "description": "Use if an action does not clearly match the other bins."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_shift_log",
+                    "name": "Read the shift log first",
+                    "binId": "bin_start",
+                    "image": "https://www.visualworkplaceinc.com/wp-content/uploads/2018/03/025_Press-Shift-Log_36x24-1-600x600.jpg"
+                  },
+                  {
+                    "id": "item_work_order_match",
+                    "name": "Confirm tank and product match the work order",
+                    "binId": "bin_start",
+                    "image": "https://klariti.com/wp-content/uploads/2011/06/issue-log-template-word.gif"
+                  },
+                  {
+                    "id": "item_suction_open",
+                    "name": "Open the suction valve fully",
+                    "binId": "bin_start",
+                    "image": "https://pov-valve.com/wp-content/uploads/2025/11/Industrial-Valve-6-450x274.jpg"
+                  },
+                  {
+                    "id": "item_discharge_cracked",
+                    "name": "Keep the discharge valve cracked open at start",
+                    "binId": "bin_start",
+                    "image": "https://backflowparts.com/wp-content/uploads/2021/06/Gauge_2.jpg"
+                  },
+                  {
+                    "id": "item_lockout_tag_stop",
+                    "name": "Stop if you see a lockout tag on the pump",
+                    "binId": "bin_stop",
+                    "image": "https://cdn11.bigcommerce.com/s-5i2skulqce/images/stencil/500x659/products/4784/31422/7357_and_7358_-_Back__20926.1722290110.jpg?c=2"
+                  },
+                  {
+                    "id": "item_wrong_match_stop",
+                    "name": "Stop if the work order and tank do not match",
+                    "binId": "bin_stop",
+                    "image": "https://klariti.com/wp-content/uploads/2011/06/qa-issue-log-template-excel.gif"
+                  },
+                  {
+                    "id": "item_prime_needed_stop",
+                    "name": "Stop if the pump needs prime and it is not primed",
+                    "binId": "bin_stop",
+                    "image": "https://shoprelevant.com/media/catalog/product/cache/fdff5fa6f863f3f4726b33d5e517c92f/a/m/ametek_656liquidfill_series_pressuregauge_1.jpg"
+                  },
+                  {
+                    "id": "item_record_log",
+                    "name": "Record start time, suction pressure, and discharge pressure",
+                    "binId": "bin_start",
+                    "image": "https://shoprelevant.com/media/catalog/product/cache/fdff5fa6f863f3f4726b33d5e517c92f/a/m/ametek_656liquidfill_series_pressuregauge_1.jpg"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check My Sort",
+                  "itemsHeading": "Drag each action into the correct bin.",
+                  "emptyStateMessage": "No items yet. Drag an action to begin."
+                },
+                "helpTip": "You keep people safe. Read each action. Decide if you proceed or you stop and report."
+              },
+              "description": "You practice safe choices. You sort each action to the right bin. You use the description panel for help."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Terminal Pump Operator Basics — Practice Chat: Start-Up and Pre-Transfer Checks",
+              "content": {
+                "limits": {
+                  "maxTurns": 16,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner responds to each prompt within 2 turns."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy",
+                    "weight": 1,
+                    "description": "Learner states the exact fact from the guide for each objective."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Learner uses the same terms: suction valve, discharge valve, work order, log."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "support_follow",
+                    "weight": 1,
+                    "description": "Learner follows hints and corrects if needed."
+                  }
+                ],
+                "persona": {
+                  "name": "Shift Supervisor Carlos Rivera",
+                  "role": "Shift Supervisor",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Use support-first wording: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_turbo_v2",
+                    "voiceId": "SAz9YHcvj6GT2YYXdXww"
+                  }
+                },
+                "briefing": {
+                  "opening": "Morning. We set up a diesel transfer from Tank 12 to the rack. Let’s walk your start-up steps. I will cue you. You tell me the key facts from your guide.",
+                  "setting": "You are at Bay 3. Day Shift starts at 07:00. You plan a diesel transfer from Tank 12 to the loading rack.",
+                  "summary": "You practice four start-up facts: valve positions, work order match, and logging readings. You speak as the pump operator at HarborView Fuel Terminal, Bay 3."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State suction valve open fully before start",
+                    "description": "Say you open the suction valve fully before starting the pump.",
+                    "completionSignal": "Learner says: 'Open the suction valve fully before start.'"
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State discharge valve cracked open at start",
+                    "description": "Say you keep the discharge valve cracked open at start.",
+                    "completionSignal": "Learner says: 'Keep the discharge valve cracked open at start.'"
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State work order match check",
+                    "description": "Say you confirm the product and tank match the work order.",
+                    "completionSignal": "Learner says: 'Confirm tank and product match the work order.'"
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State initial log items",
+                    "description": "Say you record start time, suction pressure, and discharge pressure in the log.",
+                    "completionSignal": "Learner lists time, suction pressure, and discharge pressure."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Friendly coaching chat to recall key start-up steps for Tank 12 diesel transfer at HarborView Fuel Terminal, Bay 3."
+            }
+          ],
+          "description": "You learn why checks matter, what to inspect, and how to start a pump safely."
+        },
+        {
+          "goal": "Complete a safe start-up with correct checks and settings.",
+          "name": "Start-Up and Pre-Transfer Checks",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Terminal Pump Operator Basics",
+              "markdown": "## Terminal Pump Operator Basics at HarborView Fuel Terminal\n\n{% role_snapshot title=\"Your Role\" role=\"Pump Operators Except Wellhead Pumpers\" purpose=\"Move liquids safely and on time using pumps and valves\" %}\nYou work at HarborView Fuel Terminal in Bay 3.\nYou report to Shift Supervisor Carlos Rivera.\nYou coordinate with Safety Officer Priya Desai.\n{% /role_snapshot %}\n\nYou keep people safe and protect equipment.\nYou prevent spills, fires, and delays.\nYou do careful checks before any start-up.\n\n---\n\n## Why Start-Up and Pre-Transfer Checks Matter\n\nChecks prevent injury and damage.\nChecks also prevent moving the wrong product.\nChecks save time by catching problems early.\n\n{% term_cards title=\"Key Terms for This Task\" %}\n- **Suction valve** — the valve on the inlet side of the pump.\n- **Discharge valve** — the valve on the outlet side of the pump.\n- **Work order** — the written job plan for the transfer.\n- **Prime** — remove air from the pump so liquid can move.\n- **Lockout tag** — a safety tag that blocks use until cleared.\n- **Gauge** — a device that shows pressure or flow.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Today’s Scenario\" %}\nYou prepare to transfer diesel from Tank 12 to the loading rack.\nThis is Day Shift from 07:00 to 15:00.\nTarget flow is 180 gallons per minute.\n{% /callout %}\n\n{% stat label=\"Start of shift\" value=\"07:00\" /%}\n\n{% stat label=\"Target flow\" value=\"180 gpm\" /%}\n\n---\n\n## What You Check Before Power On\n\nYou read the prior shift log first.\nYou note any alarms, repairs, and times.\nYou stop if a lockout tag is still in place.\n\nYou confirm the tank and product match the work order.\nYou stop if the tank number or product is wrong.\nYou call Carlos Rivera if anything does not match.\n\nYou inspect hoses, gaskets, and couplings.\nYou look for wet spots, drips, or cracks.\nYou check 4 connection points by sight and touch.\n\nYou set valves for safe start.\nYou open the suction valve fully.\nYou keep the discharge valve cracked open about a quarter turn.\n\nYou check the gauges.\nYou read suction pressure and discharge pressure.\nYou compare to the safe range in the work order.\n\n{% callout type=\"warning\" title=\"When to Stop Before Start\" %}\nStop if the work order and tank do not match.\nStop if you see a lockout tag on the pump.\nStop if the pump type needs prime and it is not primed.\n{% /callout %}\n\n---\n\n## How to Start Up Safely\n\n{% scenario_walkthrough title=\"Start-Up and Pre-Transfer Checks\" scenario=\"Diesel from Tank 12 to loading rack\" %}\n1. Read the shift log and check for alarms from the last 12 hours.\n2. Verify the work order, tank number 12, and product name match exactly.\n3. Inspect hoses, gaskets, and couplings for leaks at 4 points.\n4. Confirm lockout tags are removed and documented as cleared.\n5. Open the suction valve fully. Crack the discharge valve slightly.\n6. Prime the pump if your pump type requires it.\n7. Start the pump. Open the discharge valve slowly to reach 180 gpm.\n8. Record start time, suction pressure, and discharge pressure in the log.\n{% /scenario_walkthrough %}\n\nYou record the time in 24-hour format.\nYou write your initials after each log entry.\nYou log pressures in pounds per square inch.\n\n{% do_dont title=\"Valve Positions at Start\" %}\n**Do:**\n- Open the suction valve fully before start.\n- Keep the discharge valve cracked open at start.\n- Raise flow slowly to target.\n\n**Don't:**\n- Start with the discharge valve closed.\n- Dry-run a pump that needs prime.\n- Skip the work order match.\n{% /do_dont %}\n\n---\n\n## Example Log Entry\n\nStart 07:10. Suction 12 psi. Discharge 38 psi. Tank 12 diesel. JD.\nYou check again at 07:20 and 07:40.\nYou update if pressure moves more than 5 psi.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What valve is fully open before start?\" %}\nAnswer this from the section above.\n{% /checkpoint %}",
+              "description": "Day 1 orientation handbook for Start-Up and Pre-Transfer Checks at a fuel terminal."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Terminal Pump Operator Basics — Quick Pop Quiz",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://www.visualworkplaceinc.com/wp-content/uploads/2018/03/025_Press-Shift-Log_36x24-1-600x600.jpg",
+                        "label": "Day Shift starts at 07:00."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://www.shiftforce.com/hubfs/ShiftForce%20Hotel%20Manager%20Logbook%202.jpg",
+                        "label": "Day Shift starts at 06:30."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://www.shiftforce.com/hs-fs/hubfs/ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg?width=1200&height=800&name=ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg",
+                        "label": "Night Shift starts at 22:00."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://www.visualworkplaceinc.com/wp-content/uploads/2018/03/025_Press-Shift-Log_36x24-1-100x100.jpg",
+                        "label": "Day Shift starts at sunrise."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://www.tangovalve.com/wp-content/uploads/2024/12/pipe-valve-system1.jpg",
+                        "label": "Open the suction valve fully before start."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://whatispiping.com/wp-content/uploads/2020/08/Valves-in-Piping-Valve-types.png",
+                        "label": "Keep the suction valve closed at start."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://www.tangovalve.com/wp-content/uploads/2024/12/pipe-valve-system5.jpg",
+                        "label": "Close both valves, then start."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://pov-valve.com/wp-content/uploads/2025/11/Industrial-Valve-6-450x274.jpg",
+                        "label": "Crack the suction valve and close discharge."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://backflowparts.com/wp-content/uploads/2021/06/Gauge_2.jpg",
+                        "label": "Target flow is 180 gpm."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://cdn11.bigcommerce.com/s-3of87tnd2m/images/stencil/800x800/products/3753/20858/Model-1559-63mm-LF-Brass-Internals-SST-Case-Gauge__32470.1757052600.jpg?c=1",
+                        "label": "Target flow is 120 gpm."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://shoprelevant.com/media/catalog/product/cache/fdff5fa6f863f3f4726b33d5e517c92f/a/m/ametek_656liquidfill_series_pressuregauge_1.jpg",
+                        "label": "Hold flow at 60 gpm all day."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://images-na.ssl-images-amazon.com/images/I/81ZoHyKgSdL.jpg",
+                        "label": "Use maximum flow, no target."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Tip: Read the side panel. Match the exact words."
+              },
+              "description": "You check key facts from the handbook. These are simple recall questions. You can look at the side panel anytime."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Actions: Start-Up vs Stop and Report",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_start",
+                    "name": "Start-up Required",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EC",
+                    "borderColor": "#0B6E4F",
+                    "description": "Actions you do to proceed with a safe start-up."
+                  },
+                  {
+                    "id": "bin_stop",
+                    "name": "Stop and Report",
+                    "color": "#B00020",
+                    "bgColor": "#FDECEC",
+                    "borderColor": "#B00020",
+                    "description": "Conditions that make you stop and call Carlos Rivera."
+                  },
+                  {
+                    "id": "bin_best",
+                    "name": "Best fit",
+                    "color": "#5C6BC0",
+                    "bgColor": "#EEF0FF",
+                    "borderColor": "#5C6BC0",
+                    "description": "Use if an action does not clearly match the other bins."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_shift_log",
+                    "name": "Read the shift log first",
+                    "binId": "bin_start",
+                    "image": "https://www.visualworkplaceinc.com/wp-content/uploads/2018/03/025_Press-Shift-Log_36x24-1-600x600.jpg"
+                  },
+                  {
+                    "id": "item_work_order_match",
+                    "name": "Confirm tank and product match the work order",
+                    "binId": "bin_start",
+                    "image": "https://klariti.com/wp-content/uploads/2011/06/issue-log-template-word.gif"
+                  },
+                  {
+                    "id": "item_suction_open",
+                    "name": "Open the suction valve fully",
+                    "binId": "bin_start",
+                    "image": "https://pov-valve.com/wp-content/uploads/2025/11/Industrial-Valve-6-450x274.jpg"
+                  },
+                  {
+                    "id": "item_discharge_cracked",
+                    "name": "Keep the discharge valve cracked open at start",
+                    "binId": "bin_start",
+                    "image": "https://backflowparts.com/wp-content/uploads/2021/06/Gauge_2.jpg"
+                  },
+                  {
+                    "id": "item_lockout_tag_stop",
+                    "name": "Stop if you see a lockout tag on the pump",
+                    "binId": "bin_stop",
+                    "image": "https://cdn11.bigcommerce.com/s-5i2skulqce/images/stencil/500x659/products/4784/31422/7357_and_7358_-_Back__20926.1722290110.jpg?c=2"
+                  },
+                  {
+                    "id": "item_wrong_match_stop",
+                    "name": "Stop if the work order and tank do not match",
+                    "binId": "bin_stop",
+                    "image": "https://klariti.com/wp-content/uploads/2011/06/qa-issue-log-template-excel.gif"
+                  },
+                  {
+                    "id": "item_prime_needed_stop",
+                    "name": "Stop if the pump needs prime and it is not primed",
+                    "binId": "bin_stop",
+                    "image": "https://shoprelevant.com/media/catalog/product/cache/fdff5fa6f863f3f4726b33d5e517c92f/a/m/ametek_656liquidfill_series_pressuregauge_1.jpg"
+                  },
+                  {
+                    "id": "item_record_log",
+                    "name": "Record start time, suction pressure, and discharge pressure",
+                    "binId": "bin_start",
+                    "image": "https://shoprelevant.com/media/catalog/product/cache/fdff5fa6f863f3f4726b33d5e517c92f/a/m/ametek_656liquidfill_series_pressuregauge_1.jpg"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check My Sort",
+                  "itemsHeading": "Drag each action into the correct bin.",
+                  "emptyStateMessage": "No items yet. Drag an action to begin."
+                },
+                "helpTip": "You keep people safe. Read each action. Decide if you proceed or you stop and report."
+              },
+              "description": "You practice safe choices. You sort each action to the right bin. You use the description panel for help."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Terminal Pump Operator Basics — Practice Chat: Start-Up and Pre-Transfer Checks",
+              "content": {
+                "limits": {
+                  "maxTurns": 16,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner responds to each prompt within 2 turns."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy",
+                    "weight": 1,
+                    "description": "Learner states the exact fact from the guide for each objective."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Learner uses the same terms: suction valve, discharge valve, work order, log."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "support_follow",
+                    "weight": 1,
+                    "description": "Learner follows hints and corrects if needed."
+                  }
+                ],
+                "persona": {
+                  "name": "Shift Supervisor Carlos Rivera",
+                  "role": "Shift Supervisor",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Use support-first wording: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_turbo_v2",
+                    "voiceId": "SAz9YHcvj6GT2YYXdXww"
+                  }
+                },
+                "briefing": {
+                  "opening": "Morning. We set up a diesel transfer from Tank 12 to the rack. Let’s walk your start-up steps. I will cue you. You tell me the key facts from your guide.",
+                  "setting": "You are at Bay 3. Day Shift starts at 07:00. You plan a diesel transfer from Tank 12 to the loading rack.",
+                  "summary": "You practice four start-up facts: valve positions, work order match, and logging readings. You speak as the pump operator at HarborView Fuel Terminal, Bay 3."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State suction valve open fully before start",
+                    "description": "Say you open the suction valve fully before starting the pump.",
+                    "completionSignal": "Learner says: 'Open the suction valve fully before start.'"
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State discharge valve cracked open at start",
+                    "description": "Say you keep the discharge valve cracked open at start.",
+                    "completionSignal": "Learner says: 'Keep the discharge valve cracked open at start.'"
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State work order match check",
+                    "description": "Say you confirm the product and tank match the work order.",
+                    "completionSignal": "Learner says: 'Confirm tank and product match the work order.'"
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State initial log items",
+                    "description": "Say you record start time, suction pressure, and discharge pressure in the log.",
+                    "completionSignal": "Learner lists time, suction pressure, and discharge pressure."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Friendly coaching chat to recall key start-up steps for Tank 12 diesel transfer at HarborView Fuel Terminal, Bay 3."
+            }
+          ],
+          "description": "You learn why checks matter, what to inspect, and how to start a pump safely."
+        },
+        {
+          "goal": "Finish the job safely and handle a minor spill step by step.",
+          "name": "Shutdown and Spill Response Basics",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Terminal Pump Operator Basics — Shutdown and Spill Response",
+              "markdown": "# Terminal Pump Operator Basics — Shutdown and Spill Response\n\n{% role_snapshot title=\"Your Role\" role=\"Terminal Pump Operator\" purpose=\"End transfers safely and contain small spills\" %}\nYou work at **HarborPoint Fuel Terminal**. You report to **Shift Supervisor Maya Patel**.\n\nYou are part of **Pump Operators Except Wellhead Pumpers**. You end transfers safely and cleanly.\n\nYou get support from **Operations Lead Carlos Rivera**. You ask for help when you face a hazard.\n{% /role_snapshot %}\n\n{% stat label=\"Goal today\" value=\"Safe shutdown + small spill response\" trend=\"up\" /%}\n\n## Why this task matters\n\nYou protect people, equipment, and the environment.\n\nYou reduce pressure first. This prevents surges and leaks.\n\nYou contain small spills fast. This keeps liquid from spreading.\n\n{% spotlight title=\"Main goal\" eyebrow=\"Focus first\" %}\nFinish the transfer without a pressure spike, a spread, or a mess.\n{% /spotlight %}\n\n---\n\n## Key tools and terms\n\n**Emergency stop** means a fast stop button for hazards. Use it only for danger.\n\n**Spill kit** means supplies to contain and absorb a spill. Keep it nearby.\n\n**Contain** means keep liquid from spreading. Build a small barrier.\n\n**Waste container** means the marked bin for used pads. It has a yellow label.\n\n**Priority** means what you do first because it protects safety.\n\n**Handoff** means what you tell the next person so work continues.\n\n**Next step** means the exact action you take after the current one.\n\n{% term_cards title=\"Gear you use\" %}\n- **Gauges** — Dials that show pressure or flow in numbers.\n- **Discharge valve** — The valve on the outlet line that controls flow out.\n- **Suction valve** — The valve on the inlet line that feeds the pump.\n- **Drip pan** — A shallow pan that catches small drips under fittings.\n- **Absorbent pad** — A pad from the spill kit that soaks up liquid.\n- **Log** — The record where you write times, readings, and notes.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Concrete numbers you use\" %}\n- Normal shift break is **15 minutes** at mid-shift.\n- Small spill in this drill is **under 2 liters**.\n- You check for leaks for **2 minutes** after shutdown.\n- Final log time and pressure must be written within **5 minutes** of stop.\n{% /callout %}\n\n## A typical shutdown flow\n\n{% day_flow title=\"Timeline for one kerosene transfer\" %}\n1. **14:00** — Flow is steady at 120 gpm. You prepare to stop.\n2. **14:03** — You reduce flow using the discharge valve.\n3. **14:04** — You press the normal stop on the pump.\n4. **14:05** — You close discharge, then close suction.\n5. **14:07** — You place drip pans and inspect hoses and flanges.\n6. **14:10** — You log readings and notify the supervisor.\n{% /day_flow %}\n\n## Scenario: Small drip after shutdown\n\nYou finish a kerosene transfer. You see a small drip at a flange.\n\nYour priority is safety and containment.\n\nFollow the steps in order.\n\n{% scenario_walkthrough title=\"Shutdown and small spill response\" scenario=\"A small drip appears at a flange after a kerosene transfer\" %}\n1. Reduce flow with the discharge valve until the gauge drops by 20 psi.\n2. Use the normal stop. Use the **Emergency stop** only if there is danger.\n3. Close the **discharge valve**, then close the **suction valve**.\n4. Place **drip pans** under the flange. Check hoses and flanges for **2 minutes**.\n5. Use the **spill kit** to **contain** the drip with socks and pads.\n6. Put used pads in the **Waste container** with the yellow label.\n7. Complete the **log**. Write the stop time **14:04**, pressures, and spill notes.\n8. Notify **Shift Supervisor Maya Patel** and **Operations Lead Carlos Rivera**.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Normal stop vs Emergency stop\" %}\n**Do:**\n- Use the normal stop when flow is already reduced.\n- Reach for the **Emergency stop** only for hazards.\n- Tell Maya Patel if you use the **Emergency stop**.\n\n**Don't:**\n- Hit **Emergency stop** for routine shutdown.\n- Skip reducing flow first.\n- Leave without logging the final readings.\n{% /do_dont %}\n\n## Decisions you make\n\nYou choose normal stop or **Emergency stop** based on hazard.\n\nYou choose pad or sock based on the spill shape and size.\n\nYou write clear **handoff** notes with time, pressure, and any **next step**.\n\n{% callout type=\"warning\" title=\"Safety first\" %}\nIf you see a spray, fire, or a strong odor, hit **Emergency stop**.\n\nThen move upwind **10 meters** and call for help.\n{% /callout %}\n\n## Finish strong\n\nYour **priority** is order: reduce, stop, close, check, contain, dispose, log, notify.\n\nThis keeps shutdown clean and safe.\n\nYou leave a clear **handoff** so the next shift knows the **next step**.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which valve do you close first at shutdown?\" %}\nPick the correct valve based on the steps above.\n{% /checkpoint %}",
+              "description": "Day 1 orientation handbook page for Terminal Pump Operator at HarborPoint Fuel Terminal. Focus on safe shutdown, small spill response, logs, and notifications."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz — Shutdown and Spill Response Basics",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1-a",
+                        "image": "https://media.gettyimages.com/id/1169520520/photo/at-the-gas-station.jpg?s=612x612&w=0&k=20&c=dYjolj10M0UEdjHgUFBMvBdeBrZs8bU5O5CkuZsjs5o=",
+                        "label": "Close the discharge valve first."
+                      },
+                      {
+                        "id": "opt-1-b",
+                        "image": "https://www.tangovalve.com/wp-content/uploads/2024/12/pipe-valve-system5.jpg",
+                        "label": "Close the suction valve first."
+                      },
+                      {
+                        "id": "opt-1-c",
+                        "image": "https://www.asset.edu.au/wp-content/uploads/2026/02/Radio-Communication-During-Incidents.jpg",
+                        "label": "Call maintenance to close valves."
+                      },
+                      {
+                        "id": "opt-1-d",
+                        "image": "https://hardhatengineer.com/wp-content/uploads/2020/10/Multistage-Centrifugal-Pump-Diagram-1024x726.jpg",
+                        "label": "Leave both valves open to drain."
+                      },
+                      {
+                        "id": "opt-1-e",
+                        "image": "https://www.rowse-automation.co.uk/static/images/blog/posts/YuAVYORBq1Oky6h9.jpg",
+                        "label": "Press **Emergency stop** before any valves."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2-a",
+                        "image": "https://i.ebayimg.com/thumbs/images/g/n7oAAOSwsQRoHPbi/s-l400.webp",
+                        "label": "Check for leaks for 2 minutes."
+                      },
+                      {
+                        "id": "opt-2-b",
+                        "image": "https://www.garbermetrology.com/wp-content/uploads/2023/02/Pressure-Vacuum-500x500-1.jpg",
+                        "label": "Check for leaks for 20 minutes."
+                      },
+                      {
+                        "id": "opt-2-c",
+                        "image": "https://dannysengineportal.com/wp-content/uploads/Oil-Leaking-From-Engine-Oil-Pan-2-326x245.jpg",
+                        "label": "Skip leak checks after shutdown."
+                      },
+                      {
+                        "id": "opt-2-d",
+                        "image": "https://blog.ashcroft.com/hs-fs/hubfs/Repost-ISO17025%EF%80%A2NIST_BLOG_V1.jpg?width=1600&height=534&name=Repost-ISO17025%EF%80%A2NIST_BLOG_V1.jpg",
+                        "label": "Only maintenance checks for leaks."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3-a",
+                        "image": "https://www.sharpsmart.co.uk/wp-content/uploads/2024/12/S32-Access-Plus-Non-Medicinal-Sharps-Container-3.png",
+                        "label": "Put used pads in the yellow-labeled waste container."
+                      },
+                      {
+                        "id": "opt-3-b",
+                        "image": "https://cdn11.bigcommerce.com/s-10c6f/images/stencil/500x659/products/29848/48931/LS32069-46__86085.1572016021.jpg?c=2",
+                        "label": "Throw used pads in regular trash."
+                      },
+                      {
+                        "id": "opt-3-c",
+                        "image": "https://cdn.shopify.com/s/files/1/0403/8760/8730/files/how-to-clean-chemical-spills_1024x1024.webp?v=1733430150",
+                        "label": "Store used pads back in the spill kit."
+                      },
+                      {
+                        "id": "opt-3-d",
+                        "image": "https://cdn11.bigcommerce.com/s-3pbmh1zmv/images/stencil/300x300/products/3343/3623/842-label__14093.1739388411.png?c=1",
+                        "label": "Burn used pads to dispose of them."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can view the handbook in the side panel. Read the steps. Then choose."
+              },
+              "description": "You check recall on shutdown order, leak check time, and waste steps. Read each question. Pick the one correct statement."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort the steps: Shutdown vs Small Spill",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_shutdown",
+                    "name": "Normal Shutdown Steps",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EE",
+                    "borderColor": "#0B6E4F",
+                    "description": "Steps you do for a clean, normal stop with no hazard."
+                  },
+                  {
+                    "id": "bin_spill",
+                    "name": "Spill Response Steps",
+                    "color": "#8A3FFC",
+                    "bgColor": "#F1EDFD",
+                    "borderColor": "#8A3FFC",
+                    "description": "Steps you do to contain and clean a small spill."
+                  },
+                  {
+                    "id": "task-3-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_reduce_flow",
+                    "name": "Reduce flow with the discharge valve",
+                    "binId": "bin_shutdown",
+                    "image": "https://www.tangovalve.com/wp-content/uploads/2024/12/pipe-valve-system5.jpg"
+                  },
+                  {
+                    "id": "item_normal_stop",
+                    "name": "Use the normal stop",
+                    "binId": "bin_shutdown",
+                    "image": "https://www.tangovalve.com/wp-content/uploads/2024/12/pipe-valve-system1.jpg"
+                  },
+                  {
+                    "id": "item_close_discharge_then_suction",
+                    "name": "Close discharge, then close suction",
+                    "binId": "bin_shutdown",
+                    "image": "https://hardhatengineer.com/wp-content/uploads/2020/10/Single-stage-closed-impeller-pump-diagram-1024x691.jpg"
+                  },
+                  {
+                    "id": "item_check_2_minutes",
+                    "name": "Check hoses and flanges for 2 minutes",
+                    "binId": "bin_shutdown",
+                    "image": "https://i.ebayimg.com/thumbs/images/g/n7oAAOSwsQRoHPbi/s-l400.webp"
+                  },
+                  {
+                    "id": "item_spill_kit_contain",
+                    "name": "Use the Spill kit to contain the drip",
+                    "binId": "bin_spill",
+                    "image": "https://cdn.shopify.com/s/files/1/0403/8760/8730/files/hazmat-spill-response_1024x1024.webp?v=1736272396"
+                  },
+                  {
+                    "id": "item_absorbent_pads_in_waste_container",
+                    "name": "Put used pads in the Waste container with the yellow label",
+                    "binId": "bin_spill",
+                    "image": "https://m.media-amazon.com/images/I/516QXUV1SWL.jpg"
+                  },
+                  {
+                    "id": "item_complete_log",
+                    "name": "Complete the log within 5 minutes",
+                    "binId": "bin_shutdown",
+                    "image": "https://klariti.com/wp-content/uploads/2011/06/issue-log-template-word.gif"
+                  },
+                  {
+                    "id": "item_notify_supervisors",
+                    "name": "Notify Shift Supervisor Maya Patel and Operations Lead Carlos Rivera",
+                    "binId": "bin_shutdown",
+                    "image": "https://www.acscatalog.com/v/vspfiles/photos/201101-COL-1.jpg"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items left. Nice work."
+                },
+                "helpTip": "You focus on the main goal first. Sort each exact term where it belongs."
+              },
+              "description": "You sort clear steps into the right bin. This builds your shutdown and spill response habits."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Terminal Pump Operator Basics — Practice Chat: Shutdown and Spill Response",
+              "content": {
+                "limits": {
+                  "maxTurns": 8,
+                  "maxDurationSec": 360
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner gives a simple answer for each prompt. Pauses are okay."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "fact1",
+                    "weight": 1,
+                    "description": "Awards full credit if learner states reducing flow before stop."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "fact2",
+                    "weight": 1,
+                    "description": "Awards full credit if learner states discharge first, then suction."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "fact3",
+                    "weight": 1,
+                    "description": "Awards full credit if learner names spill kit and waste container yellow label."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "fact4",
+                    "weight": 1,
+                    "description": "Awards credit if learner states the log timing and notification."
+                  }
+                ],
+                "persona": {
+                  "name": "Shift Supervisor Maya Patel",
+                  "role": "Shift Supervisor at HarborPoint Fuel Terminal",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use plain words. Short steps. One idea at a time.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, you just ended a kerosene transfer. Walk me through your shutdown and small drip steps.",
+                  "setting": "You are the pump operator at HarborPoint Fuel Terminal. You speak with Shift Supervisor Maya Patel after a kerosene transfer.",
+                  "summary": "You explain your normal stop, valve order, small spill steps, and logging. I will guide you if you pause. We focus on one fact per step."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "Reduce flow before stop",
+                    "description": "State you reduce flow before stopping the pump.",
+                    "completionSignal": "Learner says: reduce flow before stopping the pump."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Discharge valve order",
+                    "description": "State you close the discharge valve before the suction valve at shutdown.",
+                    "completionSignal": "Learner says: close discharge first, then suction."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Spill kit and waste",
+                    "description": "State you use the spill kit and put used pads in the waste container with the yellow label.",
+                    "completionSignal": "Learner says: use spill kit; pads go in the waste container with yellow label."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step",
+                    "description": "State the best next step after shutdown and spill response basics: complete the log within 5 minutes and notify the supervisor.",
+                    "completionSignal": "Learner says: complete the log within 5 minutes and notify the supervisor."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "You practice a short coaching chat on clean shutdown and small spill response."
+            }
+          ],
+          "description": "You learn how to shut down cleanly and how to respond to a small spill."
+        }
+      ],
+      "session": {
+        "goal": "Build confidence with pump checks, gauges, valves, logs, and spill steps.",
+        "name": "Terminal Pump Operator Basics",
+        "role": "Pump Operators Except Wellhead Pumpers",
+        "cluster": "Transportation & Material Moving",
+        "description": "You practice safe start-up, monitoring, shutdown, and spill response for liquid transfer pumps."
+      }
+    }
+  }
+}

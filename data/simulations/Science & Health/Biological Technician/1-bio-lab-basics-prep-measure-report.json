@@ -1,0 +1,1898 @@
+{
+  "cluster": "Science & Health",
+  "role": "Biological Technician",
+  "variantIndex": 1,
+  "name": "Bio Lab Basics: Prep, Measure, Report",
+  "description": "Practice safe lab setup, accurate pipetting and measurements, and clear result reporting for Biological Technicians.",
+  "goal": "Build core lab routines: safety setup, measurement accuracy, and simple result communication.",
+  "hasImage": true,
+  "imageUrl": "https://m.media-amazon.com/images/I/61yC-tA3DsL.jpg",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T18:07:00.337Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Pipette with accuracy. Use controls. Record data in a clear way.",
+        "name": "Accurate Pipetting and Measurement",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Bio Lab Basics: Accurate Pipetting and Measurement",
+            "markdown": "## Bio Lab Basics at Riverbend Research Lab\n\nWelcome to Riverbend Research Lab. You support careful science that helps people.\n\nYour role is Biological Technicians. You make data reliable and clear.\n\n{% role_snapshot title=\"Your Role\" role=\"Biological Technicians\" purpose=\"Produce reliable data by moving exact volumes and confirming results with controls\" %}\nYou work in Room B-214 at Riverbend Research Lab.\n\nYou report to Lab Manager Priya Nair.\n\nYou coordinate with Senior Scientist Marco Alvarez.\n{% /role_snapshot %}\n\n{% stat label=\"Shift length\" value=\"8 hours\" trend=\"up\" /%}\n\n---\n\n## Why this task matters\n\nAccurate pipetting protects results. Wrong volumes can waste a full day.\n\nYou build trust when numbers match across repeats.\n\nControls show your process works before you test unknowns.\n\n**Calibration** means a check that a tool reads correctly. You need accurate tools.\n\n**Control** means a known sample to test your process. It confirms your run.\n\n**Carryover** means mixing from an old sample into a new sample. It changes results.\n\n**Absorbance** means light blocked by a sample in a reader. It has a number.\n\n**ELN** means electronic lab notebook. It holds your notes and files.\n\n{% spotlight title=\"Key Insight\" eyebrow=\"Start smart\" %}\nYou do not proceed if controls fail the expected range.\n\nThis protects time, samples, and trust.\n{% /spotlight %}\n\n---\n\n## What you do on shift\n\nYou select a pipette that keeps the set volume in its middle range.\n\nYou check the pipette calibration sticker date before use.\n\nYou set the volume and pre-wet the tip three times.\n\nYou pipette slowly to avoid bubbles and splashes.\n\nYou change the tip between each sample and control.\n\nYou run positive and negative controls before unknown samples.\n\nYou measure concentration on a spectrophotometer at 600 nm when needed.\n\nYou record absorbance with units and wavelength in ELN.\n\nYou attach raw instrument files to the ELN entry.\n\n{% day_flow title=\"A Typical 8:00–16:00 Shift\" %}\n1. 08:00 — Clock in and put on PPE. Check Room B-214 bench is clear.\n2. 08:10 — Confirm pipette calibration stickers. Today’s date is within 12 months.\n3. 08:20 — Set volumes for the run. Pre-wet each new tip 3 times.\n4. 09:00 — Run positive and negative controls. Do not start samples yet.\n5. 09:15 — Begin samples with fresh tips each transfer. Avoid bubbles.\n6. 11:00 — Read absorbance at 600 nm. Save file within 5 minutes.\n7. 13:00 — Record values with units in ELN. Add wavelength and date.\n8. 15:30 — Review results with Marco Alvarez. Plan next steps.\n{% /day_flow %}\n\n---\n\n## How to pipette with accuracy\n\n{% scenario_walkthrough title=\"Pipetting and Measurement\" scenario=\"You prepare a dilution series and measure absorbance for standards and samples.\" %}\n1. Choose a pipette that keeps the target volume near the middle of its range.\n2. Check the calibration sticker date on the body. Do not use if expired.\n3. Set the volume and lock if available. Attach a new tip.\n4. Pre-wet the tip by aspirating and dispensing 3 times. Keep the pipette vertical.\n5. Pipette slowly. Touch off to the wall of the tube. Change tips each transfer.\n6. Run the positive and negative controls first. Confirm values are in range.\n7. Read the spectrophotometer at the set wavelength, such as 600 nm.\n8. Record absorbance with units and conditions in ELN. Attach raw files.\n{% /scenario_walkthrough %}\n\n{% callout type=\"warning\" title=\"Prevent carryover\" %}\nChange the tip between every sample, standard, and control.\n\nEven a 1 µL mix can shift results.\n{% /callout %}\n\n{% do_dont title=\"Tip Use and Controls\" %}\n**Do:**\n- Use a fresh tip for each sample and control.\n- Pre-wet each new tip 3 times before measuring.\n- Run controls before unknown samples.\n\n**Don't:**\n- Reuse a tip between tubes.\n- Skip pre-wetting.\n- Continue if controls fail range.\n{% /do_dont %}\n\n---\n\n## Example and record-keeping\n\nExample: You set 150 µL on a P200. This is within the middle range.\n\nYou read standards and samples at 600 nm. You save the CSV in 5 minutes.\n\nYou enter values with units in ELN. You add any deviation from SOP.\n\n{% checkpoint title=\"Quick Check\" prompt=\"When do you run positive and negative controls?\" %}\nAnswer using the steps above.\n{% /checkpoint %}",
+            "description": "Day 1 orientation for Biological Technicians at Riverbend Research Lab focusing on accurate pipetting, running controls, measuring absorbance, and recording in ELN."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Quick Check: Accurate Pipetting and Measurement",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://i0.wp.com/cdn.outrank.so/a5f711ed-bc44-4a4e-a90e-5b7f1cafeea9/1efde1ca-bd41-4f84-9fb4-65e110bf8535/laboratory-quality-control-lab-desk.jpg?w=895&ssl=1",
+                      "label": "Run controls before unknown samples."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://i0.wp.com/cdn.outrank.so/a5f711ed-bc44-4a4e-a90e-5b7f1cafeea9/a62e0b2a-66a7-42ea-861f-54c79a95ce95/laboratory-quality-control-laboratory-interior.jpg?w=895&ssl=1",
+                      "label": "Start samples, then run controls."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://cdn.create.vista.com/api/media/small/152094038/stock-photo-doctors-working-at-testing-laboratory",
+                      "label": "Only the supervisor runs controls."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://westgard.com/images/MAS-QC-banner-600x254px-RGB-02-v02.jpg",
+                      "label": "Skip controls for faster reads."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://www.gmpsop.com/wp-content/uploads/2020/12/Quality-Control-Process-150x150.webp",
+                      "label": "Run controls after saving files."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://www.brandtech.com/fileadmin/_processed_/e/d/csm_Pipette_Pre-Wet-01_f0270512e0.png",
+                      "label": "Pre-wet each new tip 3 times."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://www.gilson.com/media/mageplaza/blog/post/l/h/lh_ensuring_proper_pipetting_technique-thumbnail.jpg",
+                      "label": "Pre-wet once, then reuse tips."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://pipette.com/hs-fs/hubfs/Importance%20of%20Pipetting%20Position.jpg?width=900&height=428&name=Importance%20of%20Pipetting%20Position.jpg",
+                      "label": "Do not pre-wet any tips."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://micropipette.info/wp-content/uploads/2020/05/word-image-13.jpeg",
+                      "label": "Pre-wet five times per SOP here."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://www.mt.com/dam/live-webinar-images/Titel_GPP_Session.png.crop.0_251256.0_000000.99_497487.100_000000.1_7777777777777777.png/_jcr_content/renditions/cq5dam.web.1280.1280.png",
+                      "label": "Share one tip for all tubes."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://qb3.berkeley.edu/wp-content/uploads/2022/05/spectramax-300x168.jpg",
+                      "label": "Read absorbance at 600 nm."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://cuvet.co/wp-content/uploads/2020/07/cuvette-for-specrophotometer-use.jpg",
+                      "label": "Read absorbance at 260 nm."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://cuvet.co/wp-content/uploads/2020/07/anaerobic-10mm-cuvette-very-low-absorbance-quartz.png",
+                      "label": "Use 600 µL as the wavelength."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://cotslab.com/wp-content/uploads/2022/12/QN14-2-100x100.jpg",
+                      "label": "Skip wavelength; use default mode."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://cdn.prod.website-files.com/5e7878021f083273253e36bd/658081f2658bed67263ed862_istockphoto-502940362-612x612.webp",
+                      "label": "Record without units or wavelength."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Read each option. Pick the one you saw."
+            },
+            "description": "You just read how to pipette, run controls, measure at 600 nm, and record in ELN. Answer these quick checks. Purpose: Build confidence and lock in key steps. Goal: Recall one clear fact per question."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Lab Actions: Good Technique or Needs Fix",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-good",
+                  "name": "Good Technique",
+                  "color": "#0B8F55",
+                  "bgColor": "#E8F6F0",
+                  "borderColor": "#0B8F55",
+                  "description": "Actions that match the lab steps and prevent errors."
+                },
+                {
+                  "id": "bin-fix",
+                  "name": "Needs Fix",
+                  "color": "#C43C3C",
+                  "bgColor": "#FBEDEC",
+                  "borderColor": "#C43C3C",
+                  "description": "Actions that break the lab steps or risk errors."
+                },
+                {
+                  "id": "task-2-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-1",
+                  "name": "Check the pipette calibration sticker date before use.",
+                  "binId": "bin-good",
+                  "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1"
+                },
+                {
+                  "id": "item-2",
+                  "name": "Pre-wet each new pipette tip 3 times.",
+                  "binId": "bin-good",
+                  "image": "https://www.brandtech.com/fileadmin/_processed_/e/d/csm_Pipette_Pre-Wet-01_f0270512e0.png"
+                },
+                {
+                  "id": "item-3",
+                  "name": "Change the tip between each sample and control.",
+                  "binId": "bin-good",
+                  "image": "https://www.gilson.com/media/mageplaza/blog/post/l/h/lh_ensuring_proper_pipetting_technique-thumbnail.jpg"
+                },
+                {
+                  "id": "item-4",
+                  "name": "Run positive and negative controls before unknown samples.",
+                  "binId": "bin-good",
+                  "image": "https://trainingexpress.org.uk/wp-content/uploads/2025/10/5.-Green-Top-Tubes.webp"
+                },
+                {
+                  "id": "item-5",
+                  "name": "Read absorbance at 600 nm.",
+                  "binId": "bin-good",
+                  "image": "https://cuvet.co/wp-content/uploads/2020/07/cuvette-for-specrophotometer-use.jpg"
+                },
+                {
+                  "id": "item-6",
+                  "name": "Reuse a tip between tubes.",
+                  "binId": "bin-fix",
+                  "image": "https://pipette.com/hs-fs/hubfs/Importance%20of%20Pipetting%20Position.jpg?width=900&height=428&name=Importance%20of%20Pipetting%20Position.jpg"
+                },
+                {
+                  "id": "item-7",
+                  "name": "Skip pre-wetting the tip.",
+                  "binId": "bin-fix",
+                  "image": "https://www.brandtech.com/fileadmin/_processed_/e/d/csm_Pipette_Pre-Wet-01_f0270512e0.png"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Right pipette range for the task.",
+                  "binId": "bin-fix",
+                  "image": "proper pipette tip technique"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit Sorting",
+                "itemsHeading": "Drag each lab action into a bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "You use the description panel. You sort each item by what you learned."
+            },
+            "description": "You build accuracy and trust. Sort each lab action into the right bin. You use the description panel for help."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice Chat: Accurate Pipetting and Measurement",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Makes a clear effort. Uses short, simple statements."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy",
+                  "weight": 1,
+                  "description": "Says the correct step or fact for each objective."
+                },
+                {
+                  "id": "r3",
+                  "key": "support",
+                  "weight": 1,
+                  "description": "Improves answer after a gentle hint."
+                }
+              ],
+              "persona": {
+                "name": "Marco Alvarez",
+                "role": "Senior Scientist",
+                "style": "Warm mentor. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps and clear hints. Praise effort.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey. Quick check on your dilution run in Room B-214. I want to hear how you kept it accurate.",
+                "setting": "Location is Room B-214 at Riverbend Research Lab. You report to Priya Nair. You coordinate with Marco Alvarez.",
+                "summary": "You are a Biological Technician at Riverbend Research Lab. You ran a dilution series. Marco asks how you ensured accuracy. You recall steps from the description. You share the exact facts."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State control order",
+                  "description": "State when you run positive and negative controls in the sequence.",
+                  "completionSignal": "Learner says: run controls before unknown samples."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State pre-wet count",
+                  "description": "State how many pre-wet cycles you do for each new tip.",
+                  "completionSignal": "Learner says: pre-wet three times."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State ELN files",
+                  "description": "State what files you attach to **ELN**.",
+                  "completionSignal": "Learner says: attach raw instrument files."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State fail action",
+                  "description": "State what you do if controls fail the expected range.",
+                  "completionSignal": "Learner says: do not proceed."
+                }
+              ],
+              "rubricMeta": {
+                "count": 3
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Friendly coaching chat with a senior tech about how you ensured accuracy during a dilution series at Riverbend Research Lab."
+          }
+        ],
+        "description": "Learn pipette checks, volume setting, using controls, and recording measurements."
+      },
+      {
+        "goal": "Share clear results. Include QC status, storage location, and file paths.",
+        "name": "Simple Result Reporting and Handoff",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Bio Lab Basics: Simple Result Reporting and Handoff",
+            "markdown": "## Bio Lab Basics: Simple Result Reporting and Handoff\n\n{% role_snapshot title=\"Your Role\" role=\"Biological Technician\" purpose=\"Share clear results so others can act fast and safely\" %}\nYou work at NorthRiver Biomedical Lab.\n\nYou support the research team with accurate and brief result summaries.\n\nYou hand off samples and data so the next person moves forward without delay.\n{% /role_snapshot %}\n\nYou help the team make good decisions.\n\nYou share the main facts in a set order.\n\nThis keeps work safe, fast, and traceable.\n\n{% spotlight title=\"Why this matters\" eyebrow=\"Purpose first\" %}\nLeads decide next steps from your summary.\n\nClear details prevent mistakes.\n\nYou show where data and samples live.\n{% /spotlight %}\n\n## People and Tools\n\nYou report to Team Lead Carlos Rivera.\n\nYou tag Supervisor Priya Shah, PhD, in the **ELN** means electronic lab notebook.\n\nYou use the **LIMS** means laboratory information management system to track samples.\n\nYou follow the **SOP** means standard operating procedure for the assay.\n\nYou check **QC** means quality control before you share results.\n\nYou use a plate reader, a lab fridge set to 4°C, and your ELN template.\n\n{% term_cards title=\"Key Lab Terms\" %}\n- **Biological Technicians** — Lab staff who run tests and share results.\n\n- **QC** — Quality control. A check that controls passed so results are valid.\n\n- **SOP** — Standard operating procedure. The exact steps you follow.\n\n- **ELN** — Electronic lab notebook. The place you write your summary.\n\n- **LIMS** — Laboratory information management system. The place you log samples and locations.\n\n- **priority** — The order you handle tasks based on need and deadline.\n\n- **handoff** — The moment you pass work, samples, and files to the next person.\n\n- **next step** — The single action that should happen after your summary.\n{% /term_cards %}\n\n---\n\n## The Sequence You Use Every Time\n\nYou state **QC** status in the first sentence.\n\nYou list key results with units and conditions.\n\nYou write storage temperature and the exact location code.\n\nYou paste file paths to raw and processed data.\n\nYou note the **SOP** version you used.\n\nYou write the **next step** or blocker in one sentence.\n\n{% day_flow title=\"A Typical 2-hour Result Window\" %}\n1. 00:00–00:10 — Confirm controls and instrument logs.\n2. 00:10–00:30 — Summarize main numbers with units.\n3. 00:30–00:40 — Store samples at 4°C and log rack code.\n4. 00:40–01:40 — Upload files and paste paths in ELN.\n5. 01:40–02:00 — Tag your supervisor and send a brief note.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Numbers must include units\" %}\nAlways include units like nm, °C, or ng/mL.\n\nWrite the condition, like pH 7.4 or 10-minute incubation.\n\nThis lets others compare runs.\n{% /callout %}\n\n## Example Scenario\n\nYou finish a plate read at 14:20.\n\nThe positive and negative controls pass **QC** at 0.98 R².\n\nYou store the samples at 4°C in rack A2 within 5 minutes.\n\n{% scenario_walkthrough title=\"Simple Result Reporting and Handoff\" scenario=\"Plate read passed controls; samples stored at 4°C in rack A2\" %}\n1. Write: “QC pass” in the first sentence.\n2. List results with units and conditions. Example: OD450 = 0.62 ± 0.03 at 22°C.\n3. Add storage: 4°C, rack A2, slot A2-07.\n4. Paste file paths: \\\\server01\\project\\run_042\\raw and \\\\server01\\project\\run_042\\processed.\n5. Note SOP version: SOP-ELISA v1.4.\n6. Add next step: “Prepare 1:2 dilutions for rerun by 16:00.”\n7. Tag Supervisor Priya Shah, PhD, in **ELN** and send a 2-sentence note.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Share Results the Right Way\" %}\n**Do:**\n- State “QC pass” or “QC fail” first.\n\n- Include units and conditions for every number.\n\n- Record temperature and exact location code.\n\n- Paste both raw and processed file paths.\n\n**Don't:**\n- Share results before controls pass.\n\n- Leave out units or conditions.\n\n- Write “in fridge” without a rack code.\n\n- Forget the SOP version.\n{% /do_dont %}\n\n## Short ELN Summary Template\n\n“QC pass. ELISA plate read at 22°C. OD450 mean 0.62 ± 0.03.\n\nStored 4°C, rack A2, slot A2-07 within 5 minutes.\n\nRaw: \\\\server01\\project\\run_042\\raw. Processed: \\\\server01\\project\\run_042\\processed. SOP-ELISA v1.4.\n\nNext step: Prepare 1:2 dilutions by 16:00. @Priya Shah for review.”\n\n{% checkpoint title=\"Quick Check\" prompt=\"What sentence comes FIRST in your summary?\" %}\nAnswer: “QC pass” or “QC fail.”\n{% /checkpoint %}",
+            "description": "Day 1 Orientation Handbook page for Biological Technicians on reporting results with QC status, storage info, file paths, and next steps."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Simple Result Reporting and Handoff",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://www.gmpsop.com/wp-content/uploads/2020/12/Pharmaceutical-quality-control-150x150.webp",
+                      "label": "QC status goes in the first sentence."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://reproducible-science-curriculum.github.io/organization-RR-Jupyter/fig//organization_case_study.png",
+                      "label": "Units are optional in summaries."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://up2lims.de/wp-content/uploads/2025/04/App_Offline_Result_Entry-1024x551.png",
+                      "label": "You tag in LIMS for review."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://i0.wp.com/cdn.outrank.so/a5f711ed-bc44-4a4e-a90e-5b7f1cafeea9/a62e0b2a-66a7-42ea-861f-54c79a95ce95/laboratory-quality-control-laboratory-interior.jpg?w=895&ssl=1",
+                      "label": "Share results before QC checks pass."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://therestaurantwarehouse.com/cdn/shop/articles/walk-in-cooler-racks-the-essential-buyers-guide-148854_1800x900_crop_center.webp?v=1767647452",
+                      "label": "Write storage at 20°C in freezer B3."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://blog.unex.com/hs-fs/hubfs/UNEX-CAPITAL-CANDY-1006.jpg?width=600&name=UNEX-CAPITAL-CANDY-1006.jpg",
+                      "label": "Storage is 4°C in rack A2, slot A2-07."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://arctic-warriors.com/cdn/shop/files/H41b0188a4a1b4f7c92caedcac03cb2355.webp?v=1708437045",
+                      "label": "Storage is −20°C, shelf D4-11."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://therestaurantwarehouse.com/cdn/shop/articles/walk-in-cooler-racks-the-essential-buyers-guide-148854_1800x900_crop_center.webp?v=1767647452",
+                      "label": "Store at room temperature, rack C1."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://www.collaborativedrug.com/hs-fs/hubfs/Imported_Blog_Media/ELN-pillar-featured-image-3.jpg?width=1100&height=578&name=ELN-pillar-featured-image-3.jpg",
+                      "label": "Log storage only in email notes."
+                    },
+                    {
+                      "id": "opt-2e",
+                      "image": "https://thistlewoodfarms.com/wp-content/uploads/2021/08/Craft-room-organization-2.jpeg",
+                      "label": "Use code A2-70 for this run."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://cdn.prod.website-files.com/61b9653424ac8d065acfd5f0/64260f914154be223016bbcf_633e5c945cff56ab5390394f_intake.png",
+                      "label": "SOP version is SOP-ELISA v1.4."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://cdn.prod.website-files.com/61b9653424ac8d065acfd5f0/64260f914154be223016bbcf_633e5c945cff56ab5390394f_intake.png",
+                      "label": "SOP version is v2.0 draft."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://www.labguru.com/hs-fs/hubfs/2-4.png?height=380&name=2-4.png",
+                      "label": "Skip SOP details in the ELN."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://up2lims.de/wp-content/uploads/2025/01/Website-Banner-Square-1920x1080_v3-1024x558.jpg",
+                      "label": "Tag supervisor in LIMS, not ELN."
+                    },
+                    {
+                      "id": "opt-3e",
+                      "image": "https://www.gmpsop.com/wp-content/uploads/2020/12/Quality-Control-Process-150x150.webp",
+                      "label": "Write QC fail if controls passed."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Tip: Look at the reference panel. Match exact words and numbers."
+            },
+            "description": "You check one fact per question. Read the options. Pick the one that matches the description exactly."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Key Details for Simple Result Reporting and Handoff",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-required",
+                  "name": "Required in Summary",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EE",
+                  "borderColor": "#0B6E4F",
+                  "description": "These details must appear in your result summary."
+                },
+                {
+                  "id": "bin-not-required",
+                  "name": "Not Required",
+                  "color": "#8A1C1C",
+                  "bgColor": "#FBEAEA",
+                  "borderColor": "#8A1C1C",
+                  "description": "These details are not part of the result summary."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#3B5BDB",
+                  "bgColor": "#EAF0FF",
+                  "borderColor": "#3B5BDB",
+                  "description": "These items support the summary but are not sentences in it."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-qc-first",
+                  "name": "QC status in the first sentence",
+                  "binId": "bin-required",
+                  "image": "https://www.gmpsop.com/wp-content/uploads/2025/06/Control-of-microorganisms-in-pharmaceutical-150x150.jpg"
+                },
+                {
+                  "id": "item-units-conditions",
+                  "name": "Include units and conditions",
+                  "binId": "bin-required",
+                  "image": "https://qb3.berkeley.edu/wp-content/uploads/2022/05/spectramax-300x168.jpg"
+                },
+                {
+                  "id": "item-storage-4c-a2-07",
+                  "name": "Storage at 4°C in rack A2, slot A2-07",
+                  "binId": "bin-required",
+                  "image": "https://therestaurantwarehouse.com/cdn/shop/articles/walk-in-cooler-racks-the-essential-buyers-guide-148854_1800x900_crop_center.webp?v=1767647452"
+                },
+                {
+                  "id": "item-filepaths",
+                  "name": "File paths to raw and processed data",
+                  "binId": "bin-required",
+                  "image": "https://media.geospatial.science/vector/Images/gis_1040_data_organization.png"
+                },
+                {
+                  "id": "item-sop-version",
+                  "name": "SOP-ELISA v1.4",
+                  "binId": "bin-required",
+                  "image": "https://cdn.prod.website-files.com/61b9653424ac8d065acfd5f0/64260f914154be223016bbcf_633e5c945cff56ab5390394f_intake.png"
+                },
+                {
+                  "id": "item-tag-supervisor-eln",
+                  "name": "Tag Supervisor Priya Shah, PhD, in ELN",
+                  "binId": "bin-bestfit",
+                  "image": "https://cdn.create.vista.com/api/media/small/283894834/stock-photo-asian-woman-scientist-researcher-technician-or-student-conducted-research-or-experiment-by-using-microscope-which"
+                },
+                {
+                  "id": "item-lims",
+                  "name": "LIMS",
+                  "binId": "bin-bestfit",
+                  "image": "https://www.shelftagsupply.com/Data/grommetholders1.jpg?BGColor=white&FixedRatio=1&Height=430&Padding=1&Revision=1P9&Timestamp=C3QLjW&Width=430"
+                },
+                {
+                  "id": "item-carlos",
+                  "name": "Team Lead Carlos Rivera",
+                  "binId": "bin-not-required",
+                  "image": "https://www.ohdsi.org/wp-content/uploads/2019/09/Desai_Priya.jpg"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check My Sorting",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "You use facts from the page. You place each item once."
+            },
+            "description": "You sort items into clear bins. This builds your summary skills."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Bio Lab Basics: Prep, Measure, Report — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 480
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "qc_first",
+                  "weight": 1,
+                  "description": "Learner says “QC pass” or “QC fail” in the first sentence."
+                },
+                {
+                  "id": "r2",
+                  "key": "units_and_conditions",
+                  "weight": 1,
+                  "description": "Learner gives at least one result with units and a condition."
+                },
+                {
+                  "id": "r3",
+                  "key": "storage",
+                  "weight": 1,
+                  "description": "Learner states 4°C, rack A2, and slot A2-07."
+                },
+                {
+                  "id": "r4",
+                  "key": "paths",
+                  "weight": 1,
+                  "description": "Learner lists raw and processed file paths exactly."
+                },
+                {
+                  "id": "r5",
+                  "key": "nextstep",
+                  "weight": 1,
+                  "description": "Learner states the next step with time, SOP-ELISA v1.4, and tagging in **ELN**."
+                }
+              ],
+              "persona": {
+                "name": "Priya Shah, PhD",
+                "role": "Supervisor",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Keep sentences short. Keep wording concrete. Use the same terms as the description. Encourage with small prompts.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey. Quick handoff from your plate read. Start with the most important check.",
+                "setting": "You are at your bench. You will post to the **ELN** means electronic lab notebook after this chat. I will ask for key items in order.",
+                "summary": "You just finished a plate read at NorthRiver Biomedical Lab. You report results to me. You follow the sequence in the description. You keep it brief and clear."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State QC status first, then results with units.",
+                  "description": "Say QC status in the first sentence. Then give a key result with units and conditions.",
+                  "completionSignal": "Learner says QC pass or fail first, then states a result with units."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State the storage temperature and location code.",
+                  "description": "Say 4°C in rack A2 and the exact slot A2-07.",
+                  "completionSignal": "Learner states 4°C, rack A2, slot A2-07."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Provide file paths for raw and processed data.",
+                  "description": "Say the two file paths from the example.",
+                  "completionSignal": "Learner states \\\\server01\\project\\run_042\\raw and \\\\server01\\project\\run_042\\processed."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for simple result reporting and handoff.",
+                  "description": "Say the next step and time from the example, and note the SOP version and tagging supervisor in **ELN**.",
+                  "completionSignal": "Learner states Prepare 1:2 dilutions by 16:00, cites SOP-ELISA v1.4, and mentions tagging Supervisor Priya Shah in **ELN**."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Practice a short, guided handoff chat after a plate read. You recall QC status, results with units, storage details, file paths, SOP version, and next step."
+          }
+        ],
+        "description": "Learn to summarize results with QC checks, storage info, and next steps."
+      },
+      {
+        "goal": "Share clear results. Include QC status, storage location, and file paths.",
+        "name": "Simple Result Reporting and Handoff",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Bio Lab Basics: Simple Result Reporting and Handoff",
+            "markdown": "## Bio Lab Basics: Simple Result Reporting and Handoff\n\n{% role_snapshot title=\"Your Role\" role=\"Biological Technician\" purpose=\"Share clear results so others can act fast and safely\" %}\nYou work at NorthRiver Biomedical Lab.\n\nYou support the research team with accurate and brief result summaries.\n\nYou hand off samples and data so the next person moves forward without delay.\n{% /role_snapshot %}\n\nYou help the team make good decisions.\n\nYou share the main facts in a set order.\n\nThis keeps work safe, fast, and traceable.\n\n{% spotlight title=\"Why this matters\" eyebrow=\"Purpose first\" %}\nLeads decide next steps from your summary.\n\nClear details prevent mistakes.\n\nYou show where data and samples live.\n{% /spotlight %}\n\n## People and Tools\n\nYou report to Team Lead Carlos Rivera.\n\nYou tag Supervisor Priya Shah, PhD, in the **ELN** means electronic lab notebook.\n\nYou use the **LIMS** means laboratory information management system to track samples.\n\nYou follow the **SOP** means standard operating procedure for the assay.\n\nYou check **QC** means quality control before you share results.\n\nYou use a plate reader, a lab fridge set to 4°C, and your ELN template.\n\n{% term_cards title=\"Key Lab Terms\" %}\n- **Biological Technicians** — Lab staff who run tests and share results.\n\n- **QC** — Quality control. A check that controls passed so results are valid.\n\n- **SOP** — Standard operating procedure. The exact steps you follow.\n\n- **ELN** — Electronic lab notebook. The place you write your summary.\n\n- **LIMS** — Laboratory information management system. The place you log samples and locations.\n\n- **priority** — The order you handle tasks based on need and deadline.\n\n- **handoff** — The moment you pass work, samples, and files to the next person.\n\n- **next step** — The single action that should happen after your summary.\n{% /term_cards %}\n\n---\n\n## The Sequence You Use Every Time\n\nYou state **QC** status in the first sentence.\n\nYou list key results with units and conditions.\n\nYou write storage temperature and the exact location code.\n\nYou paste file paths to raw and processed data.\n\nYou note the **SOP** version you used.\n\nYou write the **next step** or blocker in one sentence.\n\n{% day_flow title=\"A Typical 2-hour Result Window\" %}\n1. 00:00–00:10 — Confirm controls and instrument logs.\n2. 00:10–00:30 — Summarize main numbers with units.\n3. 00:30–00:40 — Store samples at 4°C and log rack code.\n4. 00:40–01:40 — Upload files and paste paths in ELN.\n5. 01:40–02:00 — Tag your supervisor and send a brief note.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Numbers must include units\" %}\nAlways include units like nm, °C, or ng/mL.\n\nWrite the condition, like pH 7.4 or 10-minute incubation.\n\nThis lets others compare runs.\n{% /callout %}\n\n## Example Scenario\n\nYou finish a plate read at 14:20.\n\nThe positive and negative controls pass **QC** at 0.98 R².\n\nYou store the samples at 4°C in rack A2 within 5 minutes.\n\n{% scenario_walkthrough title=\"Simple Result Reporting and Handoff\" scenario=\"Plate read passed controls; samples stored at 4°C in rack A2\" %}\n1. Write: “QC pass” in the first sentence.\n2. List results with units and conditions. Example: OD450 = 0.62 ± 0.03 at 22°C.\n3. Add storage: 4°C, rack A2, slot A2-07.\n4. Paste file paths: \\\\server01\\project\\run_042\\raw and \\\\server01\\project\\run_042\\processed.\n5. Note SOP version: SOP-ELISA v1.4.\n6. Add next step: “Prepare 1:2 dilutions for rerun by 16:00.”\n7. Tag Supervisor Priya Shah, PhD, in **ELN** and send a 2-sentence note.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Share Results the Right Way\" %}\n**Do:**\n- State “QC pass” or “QC fail” first.\n\n- Include units and conditions for every number.\n\n- Record temperature and exact location code.\n\n- Paste both raw and processed file paths.\n\n**Don't:**\n- Share results before controls pass.\n\n- Leave out units or conditions.\n\n- Write “in fridge” without a rack code.\n\n- Forget the SOP version.\n{% /do_dont %}\n\n## Short ELN Summary Template\n\n“QC pass. ELISA plate read at 22°C. OD450 mean 0.62 ± 0.03.\n\nStored 4°C, rack A2, slot A2-07 within 5 minutes.\n\nRaw: \\\\server01\\project\\run_042\\raw. Processed: \\\\server01\\project\\run_042\\processed. SOP-ELISA v1.4.\n\nNext step: Prepare 1:2 dilutions by 16:00. @Priya Shah for review.”\n\n{% checkpoint title=\"Quick Check\" prompt=\"What sentence comes FIRST in your summary?\" %}\nAnswer: “QC pass” or “QC fail.”\n{% /checkpoint %}",
+            "description": "Day 1 Orientation Handbook page for Biological Technicians on reporting results with QC status, storage info, file paths, and next steps."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Simple Result Reporting and Handoff",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://www.gmpsop.com/wp-content/uploads/2020/12/Pharmaceutical-quality-control-150x150.webp",
+                      "label": "QC status goes in the first sentence."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://reproducible-science-curriculum.github.io/organization-RR-Jupyter/fig//organization_case_study.png",
+                      "label": "Units are optional in summaries."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://up2lims.de/wp-content/uploads/2025/04/App_Offline_Result_Entry-1024x551.png",
+                      "label": "You tag in LIMS for review."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://i0.wp.com/cdn.outrank.so/a5f711ed-bc44-4a4e-a90e-5b7f1cafeea9/a62e0b2a-66a7-42ea-861f-54c79a95ce95/laboratory-quality-control-laboratory-interior.jpg?w=895&ssl=1",
+                      "label": "Share results before QC checks pass."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://therestaurantwarehouse.com/cdn/shop/articles/walk-in-cooler-racks-the-essential-buyers-guide-148854_1800x900_crop_center.webp?v=1767647452",
+                      "label": "Write storage at 20°C in freezer B3."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://blog.unex.com/hs-fs/hubfs/UNEX-CAPITAL-CANDY-1006.jpg?width=600&name=UNEX-CAPITAL-CANDY-1006.jpg",
+                      "label": "Storage is 4°C in rack A2, slot A2-07."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://arctic-warriors.com/cdn/shop/files/H41b0188a4a1b4f7c92caedcac03cb2355.webp?v=1708437045",
+                      "label": "Storage is −20°C, shelf D4-11."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://therestaurantwarehouse.com/cdn/shop/articles/walk-in-cooler-racks-the-essential-buyers-guide-148854_1800x900_crop_center.webp?v=1767647452",
+                      "label": "Store at room temperature, rack C1."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://www.collaborativedrug.com/hs-fs/hubfs/Imported_Blog_Media/ELN-pillar-featured-image-3.jpg?width=1100&height=578&name=ELN-pillar-featured-image-3.jpg",
+                      "label": "Log storage only in email notes."
+                    },
+                    {
+                      "id": "opt-2e",
+                      "image": "https://thistlewoodfarms.com/wp-content/uploads/2021/08/Craft-room-organization-2.jpeg",
+                      "label": "Use code A2-70 for this run."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://cdn.prod.website-files.com/61b9653424ac8d065acfd5f0/64260f914154be223016bbcf_633e5c945cff56ab5390394f_intake.png",
+                      "label": "SOP version is SOP-ELISA v1.4."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://cdn.prod.website-files.com/61b9653424ac8d065acfd5f0/64260f914154be223016bbcf_633e5c945cff56ab5390394f_intake.png",
+                      "label": "SOP version is v2.0 draft."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://www.labguru.com/hs-fs/hubfs/2-4.png?height=380&name=2-4.png",
+                      "label": "Skip SOP details in the ELN."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://up2lims.de/wp-content/uploads/2025/01/Website-Banner-Square-1920x1080_v3-1024x558.jpg",
+                      "label": "Tag supervisor in LIMS, not ELN."
+                    },
+                    {
+                      "id": "opt-3e",
+                      "image": "https://www.gmpsop.com/wp-content/uploads/2020/12/Quality-Control-Process-150x150.webp",
+                      "label": "Write QC fail if controls passed."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Tip: Look at the reference panel. Match exact words and numbers."
+            },
+            "description": "You check one fact per question. Read the options. Pick the one that matches the description exactly."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Key Details for Simple Result Reporting and Handoff",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-required",
+                  "name": "Required in Summary",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EE",
+                  "borderColor": "#0B6E4F",
+                  "description": "These details must appear in your result summary."
+                },
+                {
+                  "id": "bin-not-required",
+                  "name": "Not Required",
+                  "color": "#8A1C1C",
+                  "bgColor": "#FBEAEA",
+                  "borderColor": "#8A1C1C",
+                  "description": "These details are not part of the result summary."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#3B5BDB",
+                  "bgColor": "#EAF0FF",
+                  "borderColor": "#3B5BDB",
+                  "description": "These items support the summary but are not sentences in it."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-qc-first",
+                  "name": "QC status in the first sentence",
+                  "binId": "bin-required",
+                  "image": "https://www.gmpsop.com/wp-content/uploads/2025/06/Control-of-microorganisms-in-pharmaceutical-150x150.jpg"
+                },
+                {
+                  "id": "item-units-conditions",
+                  "name": "Include units and conditions",
+                  "binId": "bin-required",
+                  "image": "https://qb3.berkeley.edu/wp-content/uploads/2022/05/spectramax-300x168.jpg"
+                },
+                {
+                  "id": "item-storage-4c-a2-07",
+                  "name": "Storage at 4°C in rack A2, slot A2-07",
+                  "binId": "bin-required",
+                  "image": "https://therestaurantwarehouse.com/cdn/shop/articles/walk-in-cooler-racks-the-essential-buyers-guide-148854_1800x900_crop_center.webp?v=1767647452"
+                },
+                {
+                  "id": "item-filepaths",
+                  "name": "File paths to raw and processed data",
+                  "binId": "bin-required",
+                  "image": "https://media.geospatial.science/vector/Images/gis_1040_data_organization.png"
+                },
+                {
+                  "id": "item-sop-version",
+                  "name": "SOP-ELISA v1.4",
+                  "binId": "bin-required",
+                  "image": "https://cdn.prod.website-files.com/61b9653424ac8d065acfd5f0/64260f914154be223016bbcf_633e5c945cff56ab5390394f_intake.png"
+                },
+                {
+                  "id": "item-tag-supervisor-eln",
+                  "name": "Tag Supervisor Priya Shah, PhD, in ELN",
+                  "binId": "bin-bestfit",
+                  "image": "https://cdn.create.vista.com/api/media/small/283894834/stock-photo-asian-woman-scientist-researcher-technician-or-student-conducted-research-or-experiment-by-using-microscope-which"
+                },
+                {
+                  "id": "item-lims",
+                  "name": "LIMS",
+                  "binId": "bin-bestfit",
+                  "image": "https://www.shelftagsupply.com/Data/grommetholders1.jpg?BGColor=white&FixedRatio=1&Height=430&Padding=1&Revision=1P9&Timestamp=C3QLjW&Width=430"
+                },
+                {
+                  "id": "item-carlos",
+                  "name": "Team Lead Carlos Rivera",
+                  "binId": "bin-not-required",
+                  "image": "https://www.ohdsi.org/wp-content/uploads/2019/09/Desai_Priya.jpg"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check My Sorting",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "You use facts from the page. You place each item once."
+            },
+            "description": "You sort items into clear bins. This builds your summary skills."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Bio Lab Basics: Prep, Measure, Report — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 480
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "qc_first",
+                  "weight": 1,
+                  "description": "Learner says “QC pass” or “QC fail” in the first sentence."
+                },
+                {
+                  "id": "r2",
+                  "key": "units_and_conditions",
+                  "weight": 1,
+                  "description": "Learner gives at least one result with units and a condition."
+                },
+                {
+                  "id": "r3",
+                  "key": "storage",
+                  "weight": 1,
+                  "description": "Learner states 4°C, rack A2, and slot A2-07."
+                },
+                {
+                  "id": "r4",
+                  "key": "paths",
+                  "weight": 1,
+                  "description": "Learner lists raw and processed file paths exactly."
+                },
+                {
+                  "id": "r5",
+                  "key": "nextstep",
+                  "weight": 1,
+                  "description": "Learner states the next step with time, SOP-ELISA v1.4, and tagging in **ELN**."
+                }
+              ],
+              "persona": {
+                "name": "Priya Shah, PhD",
+                "role": "Supervisor",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Keep sentences short. Keep wording concrete. Use the same terms as the description. Encourage with small prompts.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey. Quick handoff from your plate read. Start with the most important check.",
+                "setting": "You are at your bench. You will post to the **ELN** means electronic lab notebook after this chat. I will ask for key items in order.",
+                "summary": "You just finished a plate read at NorthRiver Biomedical Lab. You report results to me. You follow the sequence in the description. You keep it brief and clear."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State QC status first, then results with units.",
+                  "description": "Say QC status in the first sentence. Then give a key result with units and conditions.",
+                  "completionSignal": "Learner says QC pass or fail first, then states a result with units."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State the storage temperature and location code.",
+                  "description": "Say 4°C in rack A2 and the exact slot A2-07.",
+                  "completionSignal": "Learner states 4°C, rack A2, slot A2-07."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Provide file paths for raw and processed data.",
+                  "description": "Say the two file paths from the example.",
+                  "completionSignal": "Learner states \\\\server01\\project\\run_042\\raw and \\\\server01\\project\\run_042\\processed."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for simple result reporting and handoff.",
+                  "description": "Say the next step and time from the example, and note the SOP version and tagging supervisor in **ELN**.",
+                  "completionSignal": "Learner states Prepare 1:2 dilutions by 16:00, cites SOP-ELISA v1.4, and mentions tagging Supervisor Priya Shah in **ELN**."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Practice a short, guided handoff chat after a plate read. You recall QC status, results with units, storage details, file paths, SOP version, and next step."
+          }
+        ],
+        "description": "Learn to summarize results with QC checks, storage info, and next steps."
+      }
+    ],
+    "session": {
+      "goal": "Build core lab routines: safety setup, measurement accuracy, and simple result communication.",
+      "name": "Bio Lab Basics: Prep, Measure, Report",
+      "role": "Biological Technicians",
+      "cluster": "Science & Health",
+      "description": "Practice safe lab setup, accurate pipetting and measurements, and clear result reporting for Biological Technicians."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T18:07:00.337Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Pipette with accuracy. Use controls. Record data in a clear way.",
+          "name": "Accurate Pipetting and Measurement",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Bio Lab Basics: Accurate Pipetting and Measurement",
+              "markdown": "## Bio Lab Basics at Riverbend Research Lab\n\nWelcome to Riverbend Research Lab. You support careful science that helps people.\n\nYour role is Biological Technicians. You make data reliable and clear.\n\n{% role_snapshot title=\"Your Role\" role=\"Biological Technicians\" purpose=\"Produce reliable data by moving exact volumes and confirming results with controls\" %}\nYou work in Room B-214 at Riverbend Research Lab.\n\nYou report to Lab Manager Priya Nair.\n\nYou coordinate with Senior Scientist Marco Alvarez.\n{% /role_snapshot %}\n\n{% stat label=\"Shift length\" value=\"8 hours\" trend=\"up\" /%}\n\n---\n\n## Why this task matters\n\nAccurate pipetting protects results. Wrong volumes can waste a full day.\n\nYou build trust when numbers match across repeats.\n\nControls show your process works before you test unknowns.\n\n**Calibration** means a check that a tool reads correctly. You need accurate tools.\n\n**Control** means a known sample to test your process. It confirms your run.\n\n**Carryover** means mixing from an old sample into a new sample. It changes results.\n\n**Absorbance** means light blocked by a sample in a reader. It has a number.\n\n**ELN** means electronic lab notebook. It holds your notes and files.\n\n{% spotlight title=\"Key Insight\" eyebrow=\"Start smart\" %}\nYou do not proceed if controls fail the expected range.\n\nThis protects time, samples, and trust.\n{% /spotlight %}\n\n---\n\n## What you do on shift\n\nYou select a pipette that keeps the set volume in its middle range.\n\nYou check the pipette calibration sticker date before use.\n\nYou set the volume and pre-wet the tip three times.\n\nYou pipette slowly to avoid bubbles and splashes.\n\nYou change the tip between each sample and control.\n\nYou run positive and negative controls before unknown samples.\n\nYou measure concentration on a spectrophotometer at 600 nm when needed.\n\nYou record absorbance with units and wavelength in ELN.\n\nYou attach raw instrument files to the ELN entry.\n\n{% day_flow title=\"A Typical 8:00–16:00 Shift\" %}\n1. 08:00 — Clock in and put on PPE. Check Room B-214 bench is clear.\n2. 08:10 — Confirm pipette calibration stickers. Today’s date is within 12 months.\n3. 08:20 — Set volumes for the run. Pre-wet each new tip 3 times.\n4. 09:00 — Run positive and negative controls. Do not start samples yet.\n5. 09:15 — Begin samples with fresh tips each transfer. Avoid bubbles.\n6. 11:00 — Read absorbance at 600 nm. Save file within 5 minutes.\n7. 13:00 — Record values with units in ELN. Add wavelength and date.\n8. 15:30 — Review results with Marco Alvarez. Plan next steps.\n{% /day_flow %}\n\n---\n\n## How to pipette with accuracy\n\n{% scenario_walkthrough title=\"Pipetting and Measurement\" scenario=\"You prepare a dilution series and measure absorbance for standards and samples.\" %}\n1. Choose a pipette that keeps the target volume near the middle of its range.\n2. Check the calibration sticker date on the body. Do not use if expired.\n3. Set the volume and lock if available. Attach a new tip.\n4. Pre-wet the tip by aspirating and dispensing 3 times. Keep the pipette vertical.\n5. Pipette slowly. Touch off to the wall of the tube. Change tips each transfer.\n6. Run the positive and negative controls first. Confirm values are in range.\n7. Read the spectrophotometer at the set wavelength, such as 600 nm.\n8. Record absorbance with units and conditions in ELN. Attach raw files.\n{% /scenario_walkthrough %}\n\n{% callout type=\"warning\" title=\"Prevent carryover\" %}\nChange the tip between every sample, standard, and control.\n\nEven a 1 µL mix can shift results.\n{% /callout %}\n\n{% do_dont title=\"Tip Use and Controls\" %}\n**Do:**\n- Use a fresh tip for each sample and control.\n- Pre-wet each new tip 3 times before measuring.\n- Run controls before unknown samples.\n\n**Don't:**\n- Reuse a tip between tubes.\n- Skip pre-wetting.\n- Continue if controls fail range.\n{% /do_dont %}\n\n---\n\n## Example and record-keeping\n\nExample: You set 150 µL on a P200. This is within the middle range.\n\nYou read standards and samples at 600 nm. You save the CSV in 5 minutes.\n\nYou enter values with units in ELN. You add any deviation from SOP.\n\n{% checkpoint title=\"Quick Check\" prompt=\"When do you run positive and negative controls?\" %}\nAnswer using the steps above.\n{% /checkpoint %}",
+              "description": "Day 1 orientation for Biological Technicians at Riverbend Research Lab focusing on accurate pipetting, running controls, measuring absorbance, and recording in ELN."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Quick Check: Accurate Pipetting and Measurement",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://i0.wp.com/cdn.outrank.so/a5f711ed-bc44-4a4e-a90e-5b7f1cafeea9/1efde1ca-bd41-4f84-9fb4-65e110bf8535/laboratory-quality-control-lab-desk.jpg?w=895&ssl=1",
+                        "label": "Run controls before unknown samples."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://i0.wp.com/cdn.outrank.so/a5f711ed-bc44-4a4e-a90e-5b7f1cafeea9/a62e0b2a-66a7-42ea-861f-54c79a95ce95/laboratory-quality-control-laboratory-interior.jpg?w=895&ssl=1",
+                        "label": "Start samples, then run controls."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://cdn.create.vista.com/api/media/small/152094038/stock-photo-doctors-working-at-testing-laboratory",
+                        "label": "Only the supervisor runs controls."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://westgard.com/images/MAS-QC-banner-600x254px-RGB-02-v02.jpg",
+                        "label": "Skip controls for faster reads."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://www.gmpsop.com/wp-content/uploads/2020/12/Quality-Control-Process-150x150.webp",
+                        "label": "Run controls after saving files."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://www.brandtech.com/fileadmin/_processed_/e/d/csm_Pipette_Pre-Wet-01_f0270512e0.png",
+                        "label": "Pre-wet each new tip 3 times."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://www.gilson.com/media/mageplaza/blog/post/l/h/lh_ensuring_proper_pipetting_technique-thumbnail.jpg",
+                        "label": "Pre-wet once, then reuse tips."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://pipette.com/hs-fs/hubfs/Importance%20of%20Pipetting%20Position.jpg?width=900&height=428&name=Importance%20of%20Pipetting%20Position.jpg",
+                        "label": "Do not pre-wet any tips."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://micropipette.info/wp-content/uploads/2020/05/word-image-13.jpeg",
+                        "label": "Pre-wet five times per SOP here."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://www.mt.com/dam/live-webinar-images/Titel_GPP_Session.png.crop.0_251256.0_000000.99_497487.100_000000.1_7777777777777777.png/_jcr_content/renditions/cq5dam.web.1280.1280.png",
+                        "label": "Share one tip for all tubes."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://qb3.berkeley.edu/wp-content/uploads/2022/05/spectramax-300x168.jpg",
+                        "label": "Read absorbance at 600 nm."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://cuvet.co/wp-content/uploads/2020/07/cuvette-for-specrophotometer-use.jpg",
+                        "label": "Read absorbance at 260 nm."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://cuvet.co/wp-content/uploads/2020/07/anaerobic-10mm-cuvette-very-low-absorbance-quartz.png",
+                        "label": "Use 600 µL as the wavelength."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://cotslab.com/wp-content/uploads/2022/12/QN14-2-100x100.jpg",
+                        "label": "Skip wavelength; use default mode."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://cdn.prod.website-files.com/5e7878021f083273253e36bd/658081f2658bed67263ed862_istockphoto-502940362-612x612.webp",
+                        "label": "Record without units or wavelength."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Read each option. Pick the one you saw."
+              },
+              "description": "You just read how to pipette, run controls, measure at 600 nm, and record in ELN. Answer these quick checks. Purpose: Build confidence and lock in key steps. Goal: Recall one clear fact per question."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Lab Actions: Good Technique or Needs Fix",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-good",
+                    "name": "Good Technique",
+                    "color": "#0B8F55",
+                    "bgColor": "#E8F6F0",
+                    "borderColor": "#0B8F55",
+                    "description": "Actions that match the lab steps and prevent errors."
+                  },
+                  {
+                    "id": "bin-fix",
+                    "name": "Needs Fix",
+                    "color": "#C43C3C",
+                    "bgColor": "#FBEDEC",
+                    "borderColor": "#C43C3C",
+                    "description": "Actions that break the lab steps or risk errors."
+                  },
+                  {
+                    "id": "task-2-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-1",
+                    "name": "Check the pipette calibration sticker date before use.",
+                    "binId": "bin-good",
+                    "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1"
+                  },
+                  {
+                    "id": "item-2",
+                    "name": "Pre-wet each new pipette tip 3 times.",
+                    "binId": "bin-good",
+                    "image": "https://www.brandtech.com/fileadmin/_processed_/e/d/csm_Pipette_Pre-Wet-01_f0270512e0.png"
+                  },
+                  {
+                    "id": "item-3",
+                    "name": "Change the tip between each sample and control.",
+                    "binId": "bin-good",
+                    "image": "https://www.gilson.com/media/mageplaza/blog/post/l/h/lh_ensuring_proper_pipetting_technique-thumbnail.jpg"
+                  },
+                  {
+                    "id": "item-4",
+                    "name": "Run positive and negative controls before unknown samples.",
+                    "binId": "bin-good",
+                    "image": "https://trainingexpress.org.uk/wp-content/uploads/2025/10/5.-Green-Top-Tubes.webp"
+                  },
+                  {
+                    "id": "item-5",
+                    "name": "Read absorbance at 600 nm.",
+                    "binId": "bin-good",
+                    "image": "https://cuvet.co/wp-content/uploads/2020/07/cuvette-for-specrophotometer-use.jpg"
+                  },
+                  {
+                    "id": "item-6",
+                    "name": "Reuse a tip between tubes.",
+                    "binId": "bin-fix",
+                    "image": "https://pipette.com/hs-fs/hubfs/Importance%20of%20Pipetting%20Position.jpg?width=900&height=428&name=Importance%20of%20Pipetting%20Position.jpg"
+                  },
+                  {
+                    "id": "item-7",
+                    "name": "Skip pre-wetting the tip.",
+                    "binId": "bin-fix",
+                    "image": "https://www.brandtech.com/fileadmin/_processed_/e/d/csm_Pipette_Pre-Wet-01_f0270512e0.png"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Right pipette range for the task.",
+                    "binId": "bin-fix",
+                    "image": "proper pipette tip technique"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit Sorting",
+                  "itemsHeading": "Drag each lab action into a bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "You use the description panel. You sort each item by what you learned."
+              },
+              "description": "You build accuracy and trust. Sort each lab action into the right bin. You use the description panel for help."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice Chat: Accurate Pipetting and Measurement",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Makes a clear effort. Uses short, simple statements."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy",
+                    "weight": 1,
+                    "description": "Says the correct step or fact for each objective."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "support",
+                    "weight": 1,
+                    "description": "Improves answer after a gentle hint."
+                  }
+                ],
+                "persona": {
+                  "name": "Marco Alvarez",
+                  "role": "Senior Scientist",
+                  "style": "Warm mentor. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps and clear hints. Praise effort.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey. Quick check on your dilution run in Room B-214. I want to hear how you kept it accurate.",
+                  "setting": "Location is Room B-214 at Riverbend Research Lab. You report to Priya Nair. You coordinate with Marco Alvarez.",
+                  "summary": "You are a Biological Technician at Riverbend Research Lab. You ran a dilution series. Marco asks how you ensured accuracy. You recall steps from the description. You share the exact facts."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State control order",
+                    "description": "State when you run positive and negative controls in the sequence.",
+                    "completionSignal": "Learner says: run controls before unknown samples."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State pre-wet count",
+                    "description": "State how many pre-wet cycles you do for each new tip.",
+                    "completionSignal": "Learner says: pre-wet three times."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State ELN files",
+                    "description": "State what files you attach to **ELN**.",
+                    "completionSignal": "Learner says: attach raw instrument files."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State fail action",
+                    "description": "State what you do if controls fail the expected range.",
+                    "completionSignal": "Learner says: do not proceed."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 3
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Friendly coaching chat with a senior tech about how you ensured accuracy during a dilution series at Riverbend Research Lab."
+            }
+          ],
+          "description": "Learn pipette checks, volume setting, using controls, and recording measurements."
+        },
+        {
+          "goal": "Share clear results. Include QC status, storage location, and file paths.",
+          "name": "Simple Result Reporting and Handoff",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Bio Lab Basics: Simple Result Reporting and Handoff",
+              "markdown": "## Bio Lab Basics: Simple Result Reporting and Handoff\n\n{% role_snapshot title=\"Your Role\" role=\"Biological Technician\" purpose=\"Share clear results so others can act fast and safely\" %}\nYou work at NorthRiver Biomedical Lab.\n\nYou support the research team with accurate and brief result summaries.\n\nYou hand off samples and data so the next person moves forward without delay.\n{% /role_snapshot %}\n\nYou help the team make good decisions.\n\nYou share the main facts in a set order.\n\nThis keeps work safe, fast, and traceable.\n\n{% spotlight title=\"Why this matters\" eyebrow=\"Purpose first\" %}\nLeads decide next steps from your summary.\n\nClear details prevent mistakes.\n\nYou show where data and samples live.\n{% /spotlight %}\n\n## People and Tools\n\nYou report to Team Lead Carlos Rivera.\n\nYou tag Supervisor Priya Shah, PhD, in the **ELN** means electronic lab notebook.\n\nYou use the **LIMS** means laboratory information management system to track samples.\n\nYou follow the **SOP** means standard operating procedure for the assay.\n\nYou check **QC** means quality control before you share results.\n\nYou use a plate reader, a lab fridge set to 4°C, and your ELN template.\n\n{% term_cards title=\"Key Lab Terms\" %}\n- **Biological Technicians** — Lab staff who run tests and share results.\n\n- **QC** — Quality control. A check that controls passed so results are valid.\n\n- **SOP** — Standard operating procedure. The exact steps you follow.\n\n- **ELN** — Electronic lab notebook. The place you write your summary.\n\n- **LIMS** — Laboratory information management system. The place you log samples and locations.\n\n- **priority** — The order you handle tasks based on need and deadline.\n\n- **handoff** — The moment you pass work, samples, and files to the next person.\n\n- **next step** — The single action that should happen after your summary.\n{% /term_cards %}\n\n---\n\n## The Sequence You Use Every Time\n\nYou state **QC** status in the first sentence.\n\nYou list key results with units and conditions.\n\nYou write storage temperature and the exact location code.\n\nYou paste file paths to raw and processed data.\n\nYou note the **SOP** version you used.\n\nYou write the **next step** or blocker in one sentence.\n\n{% day_flow title=\"A Typical 2-hour Result Window\" %}\n1. 00:00–00:10 — Confirm controls and instrument logs.\n2. 00:10–00:30 — Summarize main numbers with units.\n3. 00:30–00:40 — Store samples at 4°C and log rack code.\n4. 00:40–01:40 — Upload files and paste paths in ELN.\n5. 01:40–02:00 — Tag your supervisor and send a brief note.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Numbers must include units\" %}\nAlways include units like nm, °C, or ng/mL.\n\nWrite the condition, like pH 7.4 or 10-minute incubation.\n\nThis lets others compare runs.\n{% /callout %}\n\n## Example Scenario\n\nYou finish a plate read at 14:20.\n\nThe positive and negative controls pass **QC** at 0.98 R².\n\nYou store the samples at 4°C in rack A2 within 5 minutes.\n\n{% scenario_walkthrough title=\"Simple Result Reporting and Handoff\" scenario=\"Plate read passed controls; samples stored at 4°C in rack A2\" %}\n1. Write: “QC pass” in the first sentence.\n2. List results with units and conditions. Example: OD450 = 0.62 ± 0.03 at 22°C.\n3. Add storage: 4°C, rack A2, slot A2-07.\n4. Paste file paths: \\\\server01\\project\\run_042\\raw and \\\\server01\\project\\run_042\\processed.\n5. Note SOP version: SOP-ELISA v1.4.\n6. Add next step: “Prepare 1:2 dilutions for rerun by 16:00.”\n7. Tag Supervisor Priya Shah, PhD, in **ELN** and send a 2-sentence note.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Share Results the Right Way\" %}\n**Do:**\n- State “QC pass” or “QC fail” first.\n\n- Include units and conditions for every number.\n\n- Record temperature and exact location code.\n\n- Paste both raw and processed file paths.\n\n**Don't:**\n- Share results before controls pass.\n\n- Leave out units or conditions.\n\n- Write “in fridge” without a rack code.\n\n- Forget the SOP version.\n{% /do_dont %}\n\n## Short ELN Summary Template\n\n“QC pass. ELISA plate read at 22°C. OD450 mean 0.62 ± 0.03.\n\nStored 4°C, rack A2, slot A2-07 within 5 minutes.\n\nRaw: \\\\server01\\project\\run_042\\raw. Processed: \\\\server01\\project\\run_042\\processed. SOP-ELISA v1.4.\n\nNext step: Prepare 1:2 dilutions by 16:00. @Priya Shah for review.”\n\n{% checkpoint title=\"Quick Check\" prompt=\"What sentence comes FIRST in your summary?\" %}\nAnswer: “QC pass” or “QC fail.”\n{% /checkpoint %}",
+              "description": "Day 1 Orientation Handbook page for Biological Technicians on reporting results with QC status, storage info, file paths, and next steps."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Simple Result Reporting and Handoff",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://www.gmpsop.com/wp-content/uploads/2020/12/Pharmaceutical-quality-control-150x150.webp",
+                        "label": "QC status goes in the first sentence."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://reproducible-science-curriculum.github.io/organization-RR-Jupyter/fig//organization_case_study.png",
+                        "label": "Units are optional in summaries."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://up2lims.de/wp-content/uploads/2025/04/App_Offline_Result_Entry-1024x551.png",
+                        "label": "You tag in LIMS for review."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://i0.wp.com/cdn.outrank.so/a5f711ed-bc44-4a4e-a90e-5b7f1cafeea9/a62e0b2a-66a7-42ea-861f-54c79a95ce95/laboratory-quality-control-laboratory-interior.jpg?w=895&ssl=1",
+                        "label": "Share results before QC checks pass."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://therestaurantwarehouse.com/cdn/shop/articles/walk-in-cooler-racks-the-essential-buyers-guide-148854_1800x900_crop_center.webp?v=1767647452",
+                        "label": "Write storage at 20°C in freezer B3."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://blog.unex.com/hs-fs/hubfs/UNEX-CAPITAL-CANDY-1006.jpg?width=600&name=UNEX-CAPITAL-CANDY-1006.jpg",
+                        "label": "Storage is 4°C in rack A2, slot A2-07."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://arctic-warriors.com/cdn/shop/files/H41b0188a4a1b4f7c92caedcac03cb2355.webp?v=1708437045",
+                        "label": "Storage is −20°C, shelf D4-11."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://therestaurantwarehouse.com/cdn/shop/articles/walk-in-cooler-racks-the-essential-buyers-guide-148854_1800x900_crop_center.webp?v=1767647452",
+                        "label": "Store at room temperature, rack C1."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://www.collaborativedrug.com/hs-fs/hubfs/Imported_Blog_Media/ELN-pillar-featured-image-3.jpg?width=1100&height=578&name=ELN-pillar-featured-image-3.jpg",
+                        "label": "Log storage only in email notes."
+                      },
+                      {
+                        "id": "opt-2e",
+                        "image": "https://thistlewoodfarms.com/wp-content/uploads/2021/08/Craft-room-organization-2.jpeg",
+                        "label": "Use code A2-70 for this run."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://cdn.prod.website-files.com/61b9653424ac8d065acfd5f0/64260f914154be223016bbcf_633e5c945cff56ab5390394f_intake.png",
+                        "label": "SOP version is SOP-ELISA v1.4."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://cdn.prod.website-files.com/61b9653424ac8d065acfd5f0/64260f914154be223016bbcf_633e5c945cff56ab5390394f_intake.png",
+                        "label": "SOP version is v2.0 draft."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://www.labguru.com/hs-fs/hubfs/2-4.png?height=380&name=2-4.png",
+                        "label": "Skip SOP details in the ELN."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://up2lims.de/wp-content/uploads/2025/01/Website-Banner-Square-1920x1080_v3-1024x558.jpg",
+                        "label": "Tag supervisor in LIMS, not ELN."
+                      },
+                      {
+                        "id": "opt-3e",
+                        "image": "https://www.gmpsop.com/wp-content/uploads/2020/12/Quality-Control-Process-150x150.webp",
+                        "label": "Write QC fail if controls passed."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Tip: Look at the reference panel. Match exact words and numbers."
+              },
+              "description": "You check one fact per question. Read the options. Pick the one that matches the description exactly."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Key Details for Simple Result Reporting and Handoff",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-required",
+                    "name": "Required in Summary",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EE",
+                    "borderColor": "#0B6E4F",
+                    "description": "These details must appear in your result summary."
+                  },
+                  {
+                    "id": "bin-not-required",
+                    "name": "Not Required",
+                    "color": "#8A1C1C",
+                    "bgColor": "#FBEAEA",
+                    "borderColor": "#8A1C1C",
+                    "description": "These details are not part of the result summary."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#3B5BDB",
+                    "bgColor": "#EAF0FF",
+                    "borderColor": "#3B5BDB",
+                    "description": "These items support the summary but are not sentences in it."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-qc-first",
+                    "name": "QC status in the first sentence",
+                    "binId": "bin-required",
+                    "image": "https://www.gmpsop.com/wp-content/uploads/2025/06/Control-of-microorganisms-in-pharmaceutical-150x150.jpg"
+                  },
+                  {
+                    "id": "item-units-conditions",
+                    "name": "Include units and conditions",
+                    "binId": "bin-required",
+                    "image": "https://qb3.berkeley.edu/wp-content/uploads/2022/05/spectramax-300x168.jpg"
+                  },
+                  {
+                    "id": "item-storage-4c-a2-07",
+                    "name": "Storage at 4°C in rack A2, slot A2-07",
+                    "binId": "bin-required",
+                    "image": "https://therestaurantwarehouse.com/cdn/shop/articles/walk-in-cooler-racks-the-essential-buyers-guide-148854_1800x900_crop_center.webp?v=1767647452"
+                  },
+                  {
+                    "id": "item-filepaths",
+                    "name": "File paths to raw and processed data",
+                    "binId": "bin-required",
+                    "image": "https://media.geospatial.science/vector/Images/gis_1040_data_organization.png"
+                  },
+                  {
+                    "id": "item-sop-version",
+                    "name": "SOP-ELISA v1.4",
+                    "binId": "bin-required",
+                    "image": "https://cdn.prod.website-files.com/61b9653424ac8d065acfd5f0/64260f914154be223016bbcf_633e5c945cff56ab5390394f_intake.png"
+                  },
+                  {
+                    "id": "item-tag-supervisor-eln",
+                    "name": "Tag Supervisor Priya Shah, PhD, in ELN",
+                    "binId": "bin-bestfit",
+                    "image": "https://cdn.create.vista.com/api/media/small/283894834/stock-photo-asian-woman-scientist-researcher-technician-or-student-conducted-research-or-experiment-by-using-microscope-which"
+                  },
+                  {
+                    "id": "item-lims",
+                    "name": "LIMS",
+                    "binId": "bin-bestfit",
+                    "image": "https://www.shelftagsupply.com/Data/grommetholders1.jpg?BGColor=white&FixedRatio=1&Height=430&Padding=1&Revision=1P9&Timestamp=C3QLjW&Width=430"
+                  },
+                  {
+                    "id": "item-carlos",
+                    "name": "Team Lead Carlos Rivera",
+                    "binId": "bin-not-required",
+                    "image": "https://www.ohdsi.org/wp-content/uploads/2019/09/Desai_Priya.jpg"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check My Sorting",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "You use facts from the page. You place each item once."
+              },
+              "description": "You sort items into clear bins. This builds your summary skills."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Bio Lab Basics: Prep, Measure, Report — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 480
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "qc_first",
+                    "weight": 1,
+                    "description": "Learner says “QC pass” or “QC fail” in the first sentence."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "units_and_conditions",
+                    "weight": 1,
+                    "description": "Learner gives at least one result with units and a condition."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "storage",
+                    "weight": 1,
+                    "description": "Learner states 4°C, rack A2, and slot A2-07."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "paths",
+                    "weight": 1,
+                    "description": "Learner lists raw and processed file paths exactly."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "nextstep",
+                    "weight": 1,
+                    "description": "Learner states the next step with time, SOP-ELISA v1.4, and tagging in **ELN**."
+                  }
+                ],
+                "persona": {
+                  "name": "Priya Shah, PhD",
+                  "role": "Supervisor",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Keep sentences short. Keep wording concrete. Use the same terms as the description. Encourage with small prompts.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey. Quick handoff from your plate read. Start with the most important check.",
+                  "setting": "You are at your bench. You will post to the **ELN** means electronic lab notebook after this chat. I will ask for key items in order.",
+                  "summary": "You just finished a plate read at NorthRiver Biomedical Lab. You report results to me. You follow the sequence in the description. You keep it brief and clear."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State QC status first, then results with units.",
+                    "description": "Say QC status in the first sentence. Then give a key result with units and conditions.",
+                    "completionSignal": "Learner says QC pass or fail first, then states a result with units."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State the storage temperature and location code.",
+                    "description": "Say 4°C in rack A2 and the exact slot A2-07.",
+                    "completionSignal": "Learner states 4°C, rack A2, slot A2-07."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Provide file paths for raw and processed data.",
+                    "description": "Say the two file paths from the example.",
+                    "completionSignal": "Learner states \\\\server01\\project\\run_042\\raw and \\\\server01\\project\\run_042\\processed."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for simple result reporting and handoff.",
+                    "description": "Say the next step and time from the example, and note the SOP version and tagging supervisor in **ELN**.",
+                    "completionSignal": "Learner states Prepare 1:2 dilutions by 16:00, cites SOP-ELISA v1.4, and mentions tagging Supervisor Priya Shah in **ELN**."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Practice a short, guided handoff chat after a plate read. You recall QC status, results with units, storage details, file paths, SOP version, and next step."
+            }
+          ],
+          "description": "Learn to summarize results with QC checks, storage info, and next steps."
+        },
+        {
+          "goal": "Share clear results. Include QC status, storage location, and file paths.",
+          "name": "Simple Result Reporting and Handoff",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Bio Lab Basics: Simple Result Reporting and Handoff",
+              "markdown": "## Bio Lab Basics: Simple Result Reporting and Handoff\n\n{% role_snapshot title=\"Your Role\" role=\"Biological Technician\" purpose=\"Share clear results so others can act fast and safely\" %}\nYou work at NorthRiver Biomedical Lab.\n\nYou support the research team with accurate and brief result summaries.\n\nYou hand off samples and data so the next person moves forward without delay.\n{% /role_snapshot %}\n\nYou help the team make good decisions.\n\nYou share the main facts in a set order.\n\nThis keeps work safe, fast, and traceable.\n\n{% spotlight title=\"Why this matters\" eyebrow=\"Purpose first\" %}\nLeads decide next steps from your summary.\n\nClear details prevent mistakes.\n\nYou show where data and samples live.\n{% /spotlight %}\n\n## People and Tools\n\nYou report to Team Lead Carlos Rivera.\n\nYou tag Supervisor Priya Shah, PhD, in the **ELN** means electronic lab notebook.\n\nYou use the **LIMS** means laboratory information management system to track samples.\n\nYou follow the **SOP** means standard operating procedure for the assay.\n\nYou check **QC** means quality control before you share results.\n\nYou use a plate reader, a lab fridge set to 4°C, and your ELN template.\n\n{% term_cards title=\"Key Lab Terms\" %}\n- **Biological Technicians** — Lab staff who run tests and share results.\n\n- **QC** — Quality control. A check that controls passed so results are valid.\n\n- **SOP** — Standard operating procedure. The exact steps you follow.\n\n- **ELN** — Electronic lab notebook. The place you write your summary.\n\n- **LIMS** — Laboratory information management system. The place you log samples and locations.\n\n- **priority** — The order you handle tasks based on need and deadline.\n\n- **handoff** — The moment you pass work, samples, and files to the next person.\n\n- **next step** — The single action that should happen after your summary.\n{% /term_cards %}\n\n---\n\n## The Sequence You Use Every Time\n\nYou state **QC** status in the first sentence.\n\nYou list key results with units and conditions.\n\nYou write storage temperature and the exact location code.\n\nYou paste file paths to raw and processed data.\n\nYou note the **SOP** version you used.\n\nYou write the **next step** or blocker in one sentence.\n\n{% day_flow title=\"A Typical 2-hour Result Window\" %}\n1. 00:00–00:10 — Confirm controls and instrument logs.\n2. 00:10–00:30 — Summarize main numbers with units.\n3. 00:30–00:40 — Store samples at 4°C and log rack code.\n4. 00:40–01:40 — Upload files and paste paths in ELN.\n5. 01:40–02:00 — Tag your supervisor and send a brief note.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Numbers must include units\" %}\nAlways include units like nm, °C, or ng/mL.\n\nWrite the condition, like pH 7.4 or 10-minute incubation.\n\nThis lets others compare runs.\n{% /callout %}\n\n## Example Scenario\n\nYou finish a plate read at 14:20.\n\nThe positive and negative controls pass **QC** at 0.98 R².\n\nYou store the samples at 4°C in rack A2 within 5 minutes.\n\n{% scenario_walkthrough title=\"Simple Result Reporting and Handoff\" scenario=\"Plate read passed controls; samples stored at 4°C in rack A2\" %}\n1. Write: “QC pass” in the first sentence.\n2. List results with units and conditions. Example: OD450 = 0.62 ± 0.03 at 22°C.\n3. Add storage: 4°C, rack A2, slot A2-07.\n4. Paste file paths: \\\\server01\\project\\run_042\\raw and \\\\server01\\project\\run_042\\processed.\n5. Note SOP version: SOP-ELISA v1.4.\n6. Add next step: “Prepare 1:2 dilutions for rerun by 16:00.”\n7. Tag Supervisor Priya Shah, PhD, in **ELN** and send a 2-sentence note.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Share Results the Right Way\" %}\n**Do:**\n- State “QC pass” or “QC fail” first.\n\n- Include units and conditions for every number.\n\n- Record temperature and exact location code.\n\n- Paste both raw and processed file paths.\n\n**Don't:**\n- Share results before controls pass.\n\n- Leave out units or conditions.\n\n- Write “in fridge” without a rack code.\n\n- Forget the SOP version.\n{% /do_dont %}\n\n## Short ELN Summary Template\n\n“QC pass. ELISA plate read at 22°C. OD450 mean 0.62 ± 0.03.\n\nStored 4°C, rack A2, slot A2-07 within 5 minutes.\n\nRaw: \\\\server01\\project\\run_042\\raw. Processed: \\\\server01\\project\\run_042\\processed. SOP-ELISA v1.4.\n\nNext step: Prepare 1:2 dilutions by 16:00. @Priya Shah for review.”\n\n{% checkpoint title=\"Quick Check\" prompt=\"What sentence comes FIRST in your summary?\" %}\nAnswer: “QC pass” or “QC fail.”\n{% /checkpoint %}",
+              "description": "Day 1 Orientation Handbook page for Biological Technicians on reporting results with QC status, storage info, file paths, and next steps."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Simple Result Reporting and Handoff",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://www.gmpsop.com/wp-content/uploads/2020/12/Pharmaceutical-quality-control-150x150.webp",
+                        "label": "QC status goes in the first sentence."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://reproducible-science-curriculum.github.io/organization-RR-Jupyter/fig//organization_case_study.png",
+                        "label": "Units are optional in summaries."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://up2lims.de/wp-content/uploads/2025/04/App_Offline_Result_Entry-1024x551.png",
+                        "label": "You tag in LIMS for review."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://i0.wp.com/cdn.outrank.so/a5f711ed-bc44-4a4e-a90e-5b7f1cafeea9/a62e0b2a-66a7-42ea-861f-54c79a95ce95/laboratory-quality-control-laboratory-interior.jpg?w=895&ssl=1",
+                        "label": "Share results before QC checks pass."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://therestaurantwarehouse.com/cdn/shop/articles/walk-in-cooler-racks-the-essential-buyers-guide-148854_1800x900_crop_center.webp?v=1767647452",
+                        "label": "Write storage at 20°C in freezer B3."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://blog.unex.com/hs-fs/hubfs/UNEX-CAPITAL-CANDY-1006.jpg?width=600&name=UNEX-CAPITAL-CANDY-1006.jpg",
+                        "label": "Storage is 4°C in rack A2, slot A2-07."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://arctic-warriors.com/cdn/shop/files/H41b0188a4a1b4f7c92caedcac03cb2355.webp?v=1708437045",
+                        "label": "Storage is −20°C, shelf D4-11."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://therestaurantwarehouse.com/cdn/shop/articles/walk-in-cooler-racks-the-essential-buyers-guide-148854_1800x900_crop_center.webp?v=1767647452",
+                        "label": "Store at room temperature, rack C1."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://www.collaborativedrug.com/hs-fs/hubfs/Imported_Blog_Media/ELN-pillar-featured-image-3.jpg?width=1100&height=578&name=ELN-pillar-featured-image-3.jpg",
+                        "label": "Log storage only in email notes."
+                      },
+                      {
+                        "id": "opt-2e",
+                        "image": "https://thistlewoodfarms.com/wp-content/uploads/2021/08/Craft-room-organization-2.jpeg",
+                        "label": "Use code A2-70 for this run."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://cdn.prod.website-files.com/61b9653424ac8d065acfd5f0/64260f914154be223016bbcf_633e5c945cff56ab5390394f_intake.png",
+                        "label": "SOP version is SOP-ELISA v1.4."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://cdn.prod.website-files.com/61b9653424ac8d065acfd5f0/64260f914154be223016bbcf_633e5c945cff56ab5390394f_intake.png",
+                        "label": "SOP version is v2.0 draft."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://www.labguru.com/hs-fs/hubfs/2-4.png?height=380&name=2-4.png",
+                        "label": "Skip SOP details in the ELN."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://up2lims.de/wp-content/uploads/2025/01/Website-Banner-Square-1920x1080_v3-1024x558.jpg",
+                        "label": "Tag supervisor in LIMS, not ELN."
+                      },
+                      {
+                        "id": "opt-3e",
+                        "image": "https://www.gmpsop.com/wp-content/uploads/2020/12/Quality-Control-Process-150x150.webp",
+                        "label": "Write QC fail if controls passed."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Tip: Look at the reference panel. Match exact words and numbers."
+              },
+              "description": "You check one fact per question. Read the options. Pick the one that matches the description exactly."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Key Details for Simple Result Reporting and Handoff",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-required",
+                    "name": "Required in Summary",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EE",
+                    "borderColor": "#0B6E4F",
+                    "description": "These details must appear in your result summary."
+                  },
+                  {
+                    "id": "bin-not-required",
+                    "name": "Not Required",
+                    "color": "#8A1C1C",
+                    "bgColor": "#FBEAEA",
+                    "borderColor": "#8A1C1C",
+                    "description": "These details are not part of the result summary."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#3B5BDB",
+                    "bgColor": "#EAF0FF",
+                    "borderColor": "#3B5BDB",
+                    "description": "These items support the summary but are not sentences in it."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-qc-first",
+                    "name": "QC status in the first sentence",
+                    "binId": "bin-required",
+                    "image": "https://www.gmpsop.com/wp-content/uploads/2025/06/Control-of-microorganisms-in-pharmaceutical-150x150.jpg"
+                  },
+                  {
+                    "id": "item-units-conditions",
+                    "name": "Include units and conditions",
+                    "binId": "bin-required",
+                    "image": "https://qb3.berkeley.edu/wp-content/uploads/2022/05/spectramax-300x168.jpg"
+                  },
+                  {
+                    "id": "item-storage-4c-a2-07",
+                    "name": "Storage at 4°C in rack A2, slot A2-07",
+                    "binId": "bin-required",
+                    "image": "https://therestaurantwarehouse.com/cdn/shop/articles/walk-in-cooler-racks-the-essential-buyers-guide-148854_1800x900_crop_center.webp?v=1767647452"
+                  },
+                  {
+                    "id": "item-filepaths",
+                    "name": "File paths to raw and processed data",
+                    "binId": "bin-required",
+                    "image": "https://media.geospatial.science/vector/Images/gis_1040_data_organization.png"
+                  },
+                  {
+                    "id": "item-sop-version",
+                    "name": "SOP-ELISA v1.4",
+                    "binId": "bin-required",
+                    "image": "https://cdn.prod.website-files.com/61b9653424ac8d065acfd5f0/64260f914154be223016bbcf_633e5c945cff56ab5390394f_intake.png"
+                  },
+                  {
+                    "id": "item-tag-supervisor-eln",
+                    "name": "Tag Supervisor Priya Shah, PhD, in ELN",
+                    "binId": "bin-bestfit",
+                    "image": "https://cdn.create.vista.com/api/media/small/283894834/stock-photo-asian-woman-scientist-researcher-technician-or-student-conducted-research-or-experiment-by-using-microscope-which"
+                  },
+                  {
+                    "id": "item-lims",
+                    "name": "LIMS",
+                    "binId": "bin-bestfit",
+                    "image": "https://www.shelftagsupply.com/Data/grommetholders1.jpg?BGColor=white&FixedRatio=1&Height=430&Padding=1&Revision=1P9&Timestamp=C3QLjW&Width=430"
+                  },
+                  {
+                    "id": "item-carlos",
+                    "name": "Team Lead Carlos Rivera",
+                    "binId": "bin-not-required",
+                    "image": "https://www.ohdsi.org/wp-content/uploads/2019/09/Desai_Priya.jpg"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check My Sorting",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "You use facts from the page. You place each item once."
+              },
+              "description": "You sort items into clear bins. This builds your summary skills."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Bio Lab Basics: Prep, Measure, Report — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 480
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "qc_first",
+                    "weight": 1,
+                    "description": "Learner says “QC pass” or “QC fail” in the first sentence."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "units_and_conditions",
+                    "weight": 1,
+                    "description": "Learner gives at least one result with units and a condition."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "storage",
+                    "weight": 1,
+                    "description": "Learner states 4°C, rack A2, and slot A2-07."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "paths",
+                    "weight": 1,
+                    "description": "Learner lists raw and processed file paths exactly."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "nextstep",
+                    "weight": 1,
+                    "description": "Learner states the next step with time, SOP-ELISA v1.4, and tagging in **ELN**."
+                  }
+                ],
+                "persona": {
+                  "name": "Priya Shah, PhD",
+                  "role": "Supervisor",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Keep sentences short. Keep wording concrete. Use the same terms as the description. Encourage with small prompts.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey. Quick handoff from your plate read. Start with the most important check.",
+                  "setting": "You are at your bench. You will post to the **ELN** means electronic lab notebook after this chat. I will ask for key items in order.",
+                  "summary": "You just finished a plate read at NorthRiver Biomedical Lab. You report results to me. You follow the sequence in the description. You keep it brief and clear."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State QC status first, then results with units.",
+                    "description": "Say QC status in the first sentence. Then give a key result with units and conditions.",
+                    "completionSignal": "Learner says QC pass or fail first, then states a result with units."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State the storage temperature and location code.",
+                    "description": "Say 4°C in rack A2 and the exact slot A2-07.",
+                    "completionSignal": "Learner states 4°C, rack A2, slot A2-07."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Provide file paths for raw and processed data.",
+                    "description": "Say the two file paths from the example.",
+                    "completionSignal": "Learner states \\\\server01\\project\\run_042\\raw and \\\\server01\\project\\run_042\\processed."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for simple result reporting and handoff.",
+                    "description": "Say the next step and time from the example, and note the SOP version and tagging supervisor in **ELN**.",
+                    "completionSignal": "Learner states Prepare 1:2 dilutions by 16:00, cites SOP-ELISA v1.4, and mentions tagging Supervisor Priya Shah in **ELN**."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Practice a short, guided handoff chat after a plate read. You recall QC status, results with units, storage details, file paths, SOP version, and next step."
+            }
+          ],
+          "description": "Learn to summarize results with QC checks, storage info, and next steps."
+        }
+      ],
+      "session": {
+        "goal": "Build core lab routines: safety setup, measurement accuracy, and simple result communication.",
+        "name": "Bio Lab Basics: Prep, Measure, Report",
+        "role": "Biological Technicians",
+        "cluster": "Science & Health",
+        "description": "Practice safe lab setup, accurate pipetting and measurements, and clear result reporting for Biological Technicians."
+      }
+    }
+  }
+}

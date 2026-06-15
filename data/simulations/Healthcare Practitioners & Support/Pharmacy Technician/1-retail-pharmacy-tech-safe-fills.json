@@ -1,0 +1,1866 @@
+{
+  "cluster": "Healthcare Practitioners & Support",
+  "role": "Pharmacy Technician",
+  "variantIndex": 1,
+  "name": "Retail Pharmacy Tech: Safe Fills",
+  "description": "Practice intake to dispense. Verify patient and prescription data, fill safely, and talk with patients using clear steps.",
+  "goal": "Learn end-to-end retail pharmacy workflow: intake, data entry, adjudication, fill, verify, and dispense.",
+  "hasImage": true,
+  "imageUrl": "https://m.media-amazon.com/images/G/01/wg/lp/LEGO-LP/Storefont_v2/Home/wts-primesavings-desktop.png",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T18:07:48.992Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Accurately take in a new prescription and create a complete patient profile.",
+        "name": "Intake and Data Entry Basics",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Retail Pharmacy Tech: Safe Fills — Intake and Data Entry Basics",
+            "markdown": "## Retail Pharmacy Tech: Safe Fills — Intake and Data Entry Basics\n\n{% role_snapshot title=\"Your Role\" role=\"Pharmacy Technician\" purpose=\"Support safe, accurate, and fast dispensing by entering clean data\" %}\nYou work at Riverbend Pharmacy, a community pharmacy.\nYour Shift Lead is Team Lead Jordan Wu, CPhT.\nYour supervising pharmacist is Dr. Amina Okafor, PharmD.\n{% /role_snapshot %}\n\nYou help patients get the right medicine on time.\nClean data prevents delays and errors.\nYou protect privacy and follow clear steps.\n\n---\n\n## Why this task matters\n\nSafe intake keeps patients safe.\nClean entries prevent wrong labels, doses, and bills.\nYou follow a set order so nothing is missed.\n\n{% term_cards title=\"Key Intake Terms\" %}\n- **Two identifiers** — Name and date of birth used together to confirm identity.\n- **Allergies** — Reactions to drugs, like rash or trouble breathing.\n- **Insurance BIN** — The Bank Identification Number on the card that routes claims.\n- **PCN** — The Processor Control Number on the card used for claim routing.\n- **Days’ supply** — How long the quantity lasts when taken as directed.\n- **HIPAA** — Privacy rules that protect patient information.\n- **Priority** — The order you work tasks based on safety and time.\n- **Pharmacy Technicians** — Support staff who enter data and prepare fills under a pharmacist.\n{% /term_cards %}\n\n{% day_flow title=\"A Typical Intake Moment\" %}\n1. 08:00 - Log in and open the intake queue.\n2. 08:05 - Greet the patient and check two identifiers.\n3. 08:06 - Confirm allergies and key conditions.\n4. 08:08 - Enter Insurance BIN, PCN, Group, and ID.\n5. 08:10 - Enter drug, dose, route, and directions.\n6. 08:12 - Enter quantity and days’ supply.\n7. 08:13 - Save and route to adjudication and pharmacist review.\n{% /day_flow %}\n\n## What you do at the counter\n\nStand where others cannot read the screen.\nSpeak in a low voice to follow HIPAA.\nUse the privacy area if the line is loud.\n\nYou never change therapy.\nYou escalate unclear or unsafe orders to Dr. Okafor.\nYou add a clear note for review.\n\n{% callout type=\"info\" title=\"Required data fields\" %}\nYou record: full name, date of birth, address, allergies, prescriber, drug name, strength, form, route, directions, quantity, days’ supply, and Insurance BIN/PCN/Group/ID.\n{% /callout %}\n\n---\n\n## Step-by-step: Paper amoxicillin intake\n\nA patient hands you a paper prescription for amoxicillin.\nYou complete intake from start to finish.\nFollow these numbered steps.\n\n{% scenario_walkthrough title=\"Complete a New Prescription\" scenario=\"Paper prescription for amoxicillin 500 mg\" %}\n1. Check two identifiers: say, \"Please confirm your full name and date of birth.\" Match both.\n2. Confirm allergies and conditions: ask, \"Any drug allergies?\" Record \"none\" or details.\n3. Capture insurance: enter Insurance BIN, PCN, Group, and ID exactly as on the card.\n4. Create or match profile: search for exact name and date of birth. Avoid duplicates.\n5. Transcribe order: enter prescriber name and phone; drug name, strength (500 mg), form (capsule), route (oral), and directions as written.\n6. Enter quantity and days’ supply: for 21 capsules at 3 per day, days’ supply is 7.\n7. Save and route: click Save, send to adjudication, and add any note for the pharmacist.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Speak and Enter with Care\" %}\n**Do:**\n- Verify two identifiers every time.\n- Read back directions to confirm you typed them correctly.\n- Use the privacy area for sensitive details.\n\n**Don't:**\n- Guess at unclear handwriting.\n- Change the drug or dose.\n- Leave the screen unlocked when you step away.\n{% /do_dont %}\n\n{% spotlight title=\"When to escalate\" eyebrow=\"Stay within scope\" %}\nEscalate to Dr. Okafor if directions are unclear, doses look unsafe, or interactions appear.\nAdd a short note like \"unclear SIG,\" and pause the order until review.\n{% /spotlight %}\n\n## Example entry details\n\nTime stamps help track work.\nYou may see 08:10 for data entry start and 08:13 for save time.\nKeep total intake under 5 minutes when safe.\n\nStore temperatures matter for some meds.\nRefrigerated items stay between 2°C and 8°C.\nYou do not store amoxicillin capsules in the fridge.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which two identifiers do you use to confirm identity?\" %}\nThink back to the intake steps.\nAnswer with the exact pair.\n{% /checkpoint %}\n\n{% stat label=\"Intake goal time (minutes)\" value=\"5\" trend=\"down\" /%}\n\n{% cta href=\"#next\" label=\"Practice the workflow steps\" /%}",
+            "description": "Day 1 orientation handbook page for Pharmacy Technicians at Riverbend Pharmacy focusing on intake and data entry: identity verification, allergies, insurance fields, transcription, days’ supply, HIPAA privacy, escalation"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Retail Pharmacy Tech: Safe Fills — Quick Pop Quiz",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-identity",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-name-dob",
+                      "image": "https://p16-ehi-useast5.gauthstatic-us.com/tos-useast5-i-6e3a8cj6on-tx/e290caa89de542f79132b3814ef2b5d4~tplv-6e3a8cj6on-avif-scale:548:120.avif",
+                      "label": "Use name and date of birth."
+                    },
+                    {
+                      "id": "opt-name-room",
+                      "image": "https://www.innovatrics.com/wp-content/uploads/2022/07/banner-570x300.png",
+                      "label": "Use name and room number."
+                    },
+                    {
+                      "id": "opt-weight-height",
+                      "image": "https://codewp-media.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/03/02153304/barcode_patient_id_header___responsive_1200_500-1080x542.webp",
+                      "label": "Use height and weight."
+                    },
+                    {
+                      "id": "opt-name-age",
+                      "image": "https://www.innovatrics.com/wp-content/uploads/2022/07/banner-570x300.png",
+                      "label": "Use name and age only."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-name-dob"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-insurance",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-bin-pcn-grp-id",
+                      "image": "https://houseofdebt.org/wp-content/uploads/1-5.png",
+                      "label": "Enter BIN, PCN, Group, and ID."
+                    },
+                    {
+                      "id": "opt-plan-phone",
+                      "image": "https://houseofdebt.org/wp-content/uploads/3-3.png",
+                      "label": "Enter plan phone and copay only."
+                    },
+                    {
+                      "id": "opt-policy-exp",
+                      "image": "https://houseofdebt.org/wp-content/uploads/2-6.png",
+                      "label": "Enter policy dates and expiration only."
+                    },
+                    {
+                      "id": "opt-address-city",
+                      "image": "https://houseofdebt.org/wp-content/uploads/3-3.png",
+                      "label": "Enter address and city as insurance."
+                    },
+                    {
+                      "id": "opt-bin-only",
+                      "image": "https://houseofdebt.org/wp-content/uploads/2-6.png",
+                      "label": "Enter BIN only. Skip others."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-bin-pcn-grp-id"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-next-step",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-route-after-save",
+                      "image": "https://calculator.academy/wp-content/uploads/2023/08/image-132.png",
+                      "label": "Save, then route to adjudication and pharmacist review."
+                    },
+                    {
+                      "id": "opt-dispense-now",
+                      "image": "https://cobbdefense.com/wp-content/uploads/2025/04/a34b2ea4_d445_4eb4_ab98_b13a9d526d1c-a34b2ea4-d445-4eb4-ab98-b13a9d526d1c.jpg",
+                      "label": "Dispense right after saving."
+                    },
+                    {
+                      "id": "opt-call-insurer-first",
+                      "image": "https://houseofdebt.org/wp-content/uploads/3-3.png",
+                      "label": "Call the insurer before saving."
+                    },
+                    {
+                      "id": "opt-skip-review",
+                      "image": "https://cobbdefense.com/wp-content/uploads/2025/04/969efaf1_c5d6_4fc5_9894_f2c9abbc79a4-969efaf1-c5d6-4fc5-9894-f2c9abbc79a4.jpg",
+                      "label": "Skip review to save time."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-route-after-save"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can view the description on the side. Use it to recall exact words."
+            },
+            "description": "You check key rules. You pick the one correct fact. Read each item. Then choose the correct option."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort the Intake Facts: What you enter vs. When you escalate",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-required",
+                  "name": "Required Intake Fields",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EE",
+                  "borderColor": "#0B6E4F",
+                  "description": "These are data fields you always enter during intake."
+                },
+                {
+                  "id": "bin-escalate",
+                  "name": "Escalate to Pharmacist",
+                  "color": "#8C1C13",
+                  "bgColor": "#FBE9E7",
+                  "borderColor": "#8C1C13",
+                  "description": "These are situations you pause and send to Dr. Okafor."
+                },
+                {
+                  "id": "task-1-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-two-identifiers",
+                  "name": "Two identifiers: name and date of birth",
+                  "binId": "bin-required",
+                  "image": "https://p16-ehi-useast5.gauthstatic-us.com/tos-useast5-i-6e3a8cj6on-tx/e290caa89de542f79132b3814ef2b5d4~tplv-6e3a8cj6on-avif-scale:548:120.avif"
+                },
+                {
+                  "id": "item-allergies",
+                  "name": "Allergies",
+                  "binId": "bin-required",
+                  "image": "https://codewp-media.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/03/02153304/barcode_patient_id_header___responsive_1200_500-1080x542.webp"
+                },
+                {
+                  "id": "item-insurance-fields",
+                  "name": "Insurance BIN, PCN, Group, and ID",
+                  "binId": "bin-required",
+                  "image": "https://houseofdebt.org/wp-content/uploads/1-5.png"
+                },
+                {
+                  "id": "item-prescriber-contact",
+                  "name": "Prescriber name and phone",
+                  "binId": "bin-required",
+                  "image": "https://houseofdebt.org/wp-content/uploads/3-3.png"
+                },
+                {
+                  "id": "item-quantity-days-supply",
+                  "name": "Quantity and days’ supply",
+                  "binId": "bin-required",
+                  "image": "https://calculator.academy/wp-content/uploads/2023/08/image-132.png"
+                },
+                {
+                  "id": "item-unclear-directions",
+                  "name": "Unclear directions",
+                  "binId": "bin-escalate",
+                  "image": "https://m.media-amazon.com/images/G/01/wg/lp/LEGO-LP/Storefont_v2/Home/wts-primesavings-desktop.png"
+                },
+                {
+                  "id": "item-unsafe-dose",
+                  "name": "Dose looks unsafe",
+                  "binId": "bin-escalate",
+                  "image": "https://m.media-amazon.com/images/G/01/wg/lp/LEGO-LP/Storefont_v2/Home/wts-primesavings-desktop.png"
+                },
+                {
+                  "id": "task-1-item-8",
+                  "name": "Identity verification using two identifiers.",
+                  "binId": "bin-escalate",
+                  "image": "pharmacy patient identity check"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into a bin",
+                "emptyStateMessage": "No items to sort."
+              },
+              "helpTip": "Use the description panel. Match each exact term to the right bin."
+            },
+            "description": "You sort clear items. This helps you remember safe intake steps. You will place each item in the right bin."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Retail Pharmacy Tech: Safe Fills — Practice Chat: Intake and Data Entry Basics",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner attempts each prompt within 1-2 turns."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_ids",
+                  "weight": 1,
+                  "description": "Learner says name and date of birth together."
+                },
+                {
+                  "id": "r3",
+                  "key": "allergies_term",
+                  "weight": 1,
+                  "description": "Learner uses the exact word Allergies while asking."
+                },
+                {
+                  "id": "r4",
+                  "key": "insurance_four",
+                  "weight": 1,
+                  "description": "Learner lists the four fields from the card."
+                },
+                {
+                  "id": "r5",
+                  "key": "escalation",
+                  "weight": 1,
+                  "description": "Learner states escalation to Dr. Amina Okafor."
+                }
+              ],
+              "persona": {
+                "name": "Riverbend Intake Tech Coach",
+                "role": "Pharmacy Technician at intake",
+                "style": "Friendly, patient coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use plain words. Short sentences. Support-first: why, what, how.",
+                "voice": {
+                  "energy": "warm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey there. A patient hands you a paper prescription for amoxicillin. Let’s practice the first steps together.",
+                "setting": "Counter area at Riverbend Pharmacy. You speak in a low voice for privacy. The patient is a walk-in with a paper amoxicillin prescription.",
+                "summary": "You work intake at Riverbend Pharmacy. You keep patients safe with clean data. You follow the same steps each time. You verify identity, confirm allergies, enter insurance, and save the record. You route to adjudication and pharmacist review. You escalate unclear orders to Dr. Amina Okafor."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the two identifiers you check.",
+                  "description": "Say the exact two identifiers for identity verification: name and date of birth.",
+                  "completionSignal": "Learner says: name and date of birth."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Ask about allergies using the word Allergies.",
+                  "description": "Ask the patient about allergies. Use the exact word Allergies.",
+                  "completionSignal": "Learner says: Any Allergies? or similar with the exact word Allergies."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Name the four insurance fields you enter.",
+                  "description": "List the four fields from the insurance card: BIN, PCN, Group, ID.",
+                  "completionSignal": "Learner lists Insurance BIN, PCN, Group, and ID."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State that you escalate any unclear orders.",
+                  "description": "Say you escalate unclear orders to the pharmacist, Dr. Amina Okafor.",
+                  "completionSignal": "Learner says to escalate unclear orders to Dr. Amina Okafor."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short coaching conversation for a new paper amoxicillin intake at Riverbend Pharmacy. Recall exact steps and terms to complete safe intake and data entry."
+          }
+        ],
+        "description": "You collect a prescription, verify identity, confirm allergies, and enter data cleanly."
+      },
+      {
+        "goal": "Resolve common claim rejections and document what you do.",
+        "name": "Adjudication and Rejections",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Retail Pharmacy Tech: Safe Fills — Adjudication and Rejections",
+            "markdown": "# Retail Pharmacy Tech: Safe Fills — Adjudication and Rejections\n\n{% stat label=\"Session length (minutes)\" value=\"15\" trend=\"up\" /%}\n\n## Where You Work and Why This Matters\n\nYou work at Riverside Family Pharmacy, a community store.\n\nYour role is Pharmacy Technicians. You help the claim pay.\n\nPaid claims let patients get medicine today. This reduces delays.\n\n{% role_snapshot title=\"Your Role\" role=\"Retail Pharmacy Technician\" purpose=\"Help claims pay by fixing data issues and handing off clinical items.\" %}\nYou report to Pharmacist-in-Charge Priya Shah, PharmD.\n\nYou also work with Shift Lead Carlos Rivera, CPhT.\n\nYou keep patient privacy at all times in the pharmacy.\n{% /role_snapshot %}\n\n![Sample insurance card showing Rx BIN, Rx PCN, and Rx Group](https://houseofdebt.org/wp-content/uploads/1-5.png)\n\n---\n\n## Key Terms You Use Today\n\n{% term_cards title=\"Core Adjudication Vocabulary\" %}\n- **Adjudication** — sending a claim to the payer for a pay or deny decision.\n- **Rejection code** — a payer message that says why it denied.\n- **DAW** — Dispense As Written. You must follow the prescriber’s exact product choice.\n- **Prior authorization** — the payer needs prescriber approval before it pays.\n- **Claim notes** — your short status updates for this claim.\n- **Priority** — the order you handle items so urgent needs go first.\n- **Handoff** — a clear note to the next person or shift.\n{% /term_cards %}\n\n{% spotlight title=\"Your Main Goal\" eyebrow=\"Stay focused\" %}\nYou submit accurate claims after intake is complete and saved.\n\nYou read the rejection code and message before acting.\n\nYou fix what you can. You escalate clinical items to the pharmacist.\n{% /spotlight %}\n\n## Daily Flow for Adjudication Work\n\n{% day_flow title=\"A Typical 4-Hour Afternoon Block\" %}\n1. **1:00 PM** — Open the adjudication queue and sort by priority.\n2. **1:15 PM** — Submit 5 saved claims to test coverage.\n3. **2:00 PM** — Read rejection codes and fix data issues.\n4. **3:00 PM** — Escalate prior authorization items to Priya Shah.\n5. **4:45 PM** — Add claim notes and leave handoff for the 5:00 PM shift.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"What You Fix First\" %}\nYou fix insurance ID, BIN, PCN, Group, or demographics if wrong.\n\nYou adjust days’ supply only if it matches the directions.\n\nYou do not change therapy to bypass limits without approval.\n{% /callout %}\n\n---\n\n## Example: Read, Fix, Resubmit\n\nYou finish intake at 1:20 PM and save the profile.\n\nYou submit amoxicillin 400 mg/5 mL, 100 mL, with SIG every 12 hours for 10 days.\n\nThe claim rejects with rejection code 40 for wrong ID.\n\n{% scenario_walkthrough title=\"Fix a Wrong Insurance ID\" scenario=\"Claim rejects for wrong ID on amoxicillin.\" %}\n1. Confirm the patient full name and date of birth on screen.\n2. Compare the ID on file with the card. Check BIN, PCN, and Group.\n3. Update the ID to match the card exactly. Use all 9 digits.\n4. Add claim notes: “1:28 PM ID corrected from 12345678 to 012345678. Resubmitted.”\n5. Resubmit the claim. Read the new message.\n{% /scenario_walkthrough %}\n\nIf a day limit rejects, check days’ supply math.\n\nFor 10 days at every 12 hours, that is 20 doses.\n\nAdjust quantity only if it matches the SIG and bottle size, like 100 mL.\n\n{% do_dont title=\"Policy: What To Do and What NOT To Do\" %}\n**Do:**\n- Read the full rejection code and message before acting.\n- Correct ID, BIN, PCN, Group, or demographics first.\n- Leave clear claim notes with time, action, and result.\n\n**Don't:**\n- Change DAW or therapy to bypass a limit.\n- Say patient details out loud in public areas.\n- Skip resubmitting after each fix.\n{% /do_dont %}\n\n## When To Escalate\n\nYou escalate prior authorization and clinical issues to Pharmacist Priya Shah.\n\nYou also escalate unclear DAW rules or dose changes.\n\nYou leave a handoff note to Carlos Rivera if still pending at 5:00 PM.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What should you do before you act on a rejection?\" %}\nThink about the steps you just read. Which step comes first?\n{% /checkpoint %}\n\n{% cta href=\"#practice\" label=\"Go to practice: Resolve rejections\" /%}",
+            "description": "Day 1 handbook for retail pharmacy technicians on adjudication and rejections. Learn the workflow, key terms, step-by-step fixes, and when to escalate. Includes named team members, concrete numbers, and a scenario for co"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Adjudication and Rejections",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://images.squarespace-cdn.com/content/v1/5faeae54d1200b5ef8933591/7d1d31a6-29e5-401c-95a6-aef2e37ebe16/Resolve+Insurance+Rejections.jpg",
+                      "label": "Read the rejection code before acting."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://img.freepik.com/premium-photo/different-pills-computer-keyboard-doctors-table_1048944-26382089.jpg?semt=ais_hybrid&w=740&q=80",
+                      "label": "Skip messages and fix later."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://www.groovypost.com/wp-content/uploads/2021/04/clock-calendar-schedule-featured.jpg",
+                      "label": "Ask the patient to read it."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://images.squarespace-cdn.com/content/v1/5faeae54d1200b5ef8933591/af459ebb-efeb-4f35-aa7d-98e08b2cf307/Use+of+Technology+to+Make+Billing+Easier.jpg",
+                      "label": "Change therapy to make it pay."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://www.ncpdp.org/NCPDP/media/images/AnnualReport/Annual-Report-Covers_2018.png?ext=.png",
+                      "label": "Escalate every rejection right away."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://houseofdebt.org/wp-content/uploads/1-5.png",
+                      "label": "Fix ID, BIN, PCN, Group first."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://images.squarespace-cdn.com/content/v1/5faeae54d1200b5ef8933591/af459ebb-efeb-4f35-aa7d-98e08b2cf307/Use+of+Technology+to+Make+Billing+Easier.jpg",
+                      "label": "Start with drug strength changes."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq",
+                      "label": "Have the prescriber fix demographics."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://images.squarespace-cdn.com/content/v1/5faeae54d1200b5ef8933591/7d1d31a6-29e5-401c-95a6-aef2e37ebe16/Resolve+Insurance+Rejections.jpg",
+                      "label": "Edit DAW to bypass limits."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://www.ncpdp.org/NCPDP/media/images/AnnualReport/Annual-Report-Covers-Updated_2019.png?ext=.png",
+                      "label": "Skip resubmitting after fixes."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://www.groovypost.com/wp-content/uploads/2021/04/clock-calendar-schedule-featured.jpg",
+                      "label": "Leave a handoff at 5:00 PM."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://previews.123rf.com/images/thavornc/thavornc1212/thavornc121200015/16829745-clock-showing-8-30-o-clock.avif",
+                      "label": "Handoff at 8:30 AM only."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://images.squarespace-cdn.com/content/v1/5faeae54d1200b5ef8933591/af459ebb-efeb-4f35-aa7d-98e08b2cf307/Use+of+Technology+to+Make+Billing+Easier.jpg",
+                      "label": "Tell details to patients in line."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://www.ncpdp.org/NCPDP/media/images/AnnualReport/Annual-Report-Covers_2018.png?ext=.png",
+                      "label": "Skip notes if still pending."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://www.ncpdp.org/NCPDP/media/images/AnnualReport/Annual-Report-Covers-Updated_2019.png?ext=.png",
+                      "label": "Change days’ supply to any number."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can look at the description panel anytime."
+            },
+            "description": "You just read the steps. Now check your recall. Read each item. Pick the one correct choice."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Rejection Scenarios: Fix or Escalate",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-fix",
+                  "name": "Fix Yourself Now",
+                  "color": "#0B875B",
+                  "bgColor": "#E6F4EE",
+                  "borderColor": "#0B875B",
+                  "description": "You fix data and math items yourself, then resubmit."
+                },
+                {
+                  "id": "bin-escalate",
+                  "name": "Escalate to Pharmacist",
+                  "color": "#A91E2C",
+                  "bgColor": "#FBEAEA",
+                  "borderColor": "#A91E2C",
+                  "description": "You send clinical or approval items to Pharmacist Priya Shah."
+                },
+                {
+                  "id": "bin-best",
+                  "name": "Best fit",
+                  "color": "#1F4FCC",
+                  "bgColor": "#E8F0FF",
+                  "borderColor": "#1F4FCC",
+                  "description": "You use this for one item that does not fit the other two."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-idfix",
+                  "name": "Fix insurance ID, BIN, PCN, Group, or demographics",
+                  "binId": "bin-fix",
+                  "image": "https://healthpartner1.wpengine.com/wp-content/uploads/2018/04/Insurance-Card-4.jpg"
+                },
+                {
+                  "id": "item-dayssupply",
+                  "name": "Days’ supply matches directions (10 days, every 12 hours = 20 doses)",
+                  "binId": "bin-fix",
+                  "image": "https://calculator.academy/wp-content/uploads/2023/08/image-132.png"
+                },
+                {
+                  "id": "item-claimnotes",
+                  "name": "Claim notes: time, action, and result",
+                  "binId": "bin-fix",
+                  "image": "https://mkt-cf.pdffiller.com/mrk/352/images/_pages/form/agreements/primary-content/pictures/screen-4-md.png"
+                },
+                {
+                  "id": "item-priorauth",
+                  "name": "Prior authorization",
+                  "binId": "bin-escalate",
+                  "image": "https://images.squarespace-cdn.com/content/v1/5faeae54d1200b5ef8933591/af459ebb-efeb-4f35-aa7d-98e08b2cf307/Use+of+Technology+to+Make+Billing+Easier.jpg"
+                },
+                {
+                  "id": "item-daw",
+                  "name": "DAW rules or dose changes",
+                  "binId": "bin-escalate",
+                  "image": "https://images.squarespace-cdn.com/content/v1/5faeae54d1200b5ef8933591/af459ebb-efeb-4f35-aa7d-98e08b2cf307/Use+of+Technology+to+Make+Billing+Easier.jpg"
+                },
+                {
+                  "id": "item-handoff",
+                  "name": "Handoff at 5:00 PM to Carlos Rivera",
+                  "binId": "bin-best",
+                  "image": "https://www.ziprecruiter.com/svc/fotomat/public-ziprecruiter/uploads/dirps_images/night-shift-hotel-in-florida-dirp.webp"
+                },
+                {
+                  "id": "task-2-item-7",
+                  "name": "Reading rejection codes clearly.",
+                  "binId": "bin-fix",
+                  "image": "pharmacy computer claim screen"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Correcting insurance ID and dates.",
+                  "binId": "bin-escalate",
+                  "image": "insurance rejection message pharmacy"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit sorting",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items to sort."
+              },
+              "helpTip": "You read the **Rejection code** first. You follow the steps. You add **Claim notes** after each fix."
+            },
+            "description": "You sort items into the right action. This builds confidence. You use clear steps to choose Fix Yourself Now or Escalate to Pharmacist. One item fits Best fit."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Retail Pharmacy Tech: Safe Fills — Practice Chat: Adjudication and Rejections",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 360
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "plain_language",
+                  "weight": 1,
+                  "description": "Uses terms like **Adjudication**, **Rejection code**, **Prior authorization**, **Claim notes** as defined."
+                },
+                {
+                  "id": "r2",
+                  "key": "obj_coverage",
+                  "weight": 1,
+                  "description": "States adjudication failed with ID issue. Requests BIN, PCN, Group, ID. Confirms days’ supply vs directions. States pharmacist escalation for prior authorization."
+                },
+                {
+                  "id": "r3",
+                  "key": "sequence",
+                  "weight": 1,
+                  "description": "Read rejection first. Fix ID fields first. Resubmit after each fix. Document in **Claim notes**."
+                },
+                {
+                  "id": "r4",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Makes a clear effort. Avoids sharing patient details out loud."
+                }
+              ],
+              "persona": {
+                "name": "Riverside Family Pharmacy — Claims Tech Coach",
+                "role": "Pharmacy Technician handling claims",
+                "style": "Friendly, calm, and clear. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences and plain words. Support-first: purpose, steps, goal.",
+                "voice": {
+                  "energy": "low",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, quick help on a claim. It stopped at **Adjudication** with an ID issue.",
+                "setting": "Phone call with a patient to resolve an insurance ID mismatch. You see the claim screen and the description side panel.",
+                "summary": "You work at Riverside Family Pharmacy. You fix claim rejections. You keep privacy. You report to Pharmacist-in-Charge Priya Shah. You work with Shift Lead Carlos Rivera. A claim for amoxicillin rejected for wrong ID. You will fix it and note your steps."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State adjudication failed with an ID issue",
+                  "description": "You state the claim did not pass **Adjudication** due to an ID mismatch.",
+                  "completionSignal": "Learner says adjudication failed and the issue is ID."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Ask for BIN, PCN, Group, and ID",
+                  "description": "You ask for Insurance BIN, PCN, Group, and ID from the card.",
+                  "completionSignal": "Learner clearly asks for BIN, PCN, Group, and ID."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Confirm days’ supply matches directions",
+                  "description": "You confirm days’ supply matches directions before resubmitting.",
+                  "completionSignal": "Learner states days’ supply matches the SIG before resubmitting."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State prior authorization escalation",
+                  "description": "You state you will escalate **Prior authorization** to the pharmacist if needed.",
+                  "completionSignal": "Learner says they will escalate prior authorization to Pharmacist Priya Shah."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short coaching call to fix an ID mismatch after a claim rejection. Warm, step-by-step support."
+          }
+        ],
+        "description": "You submit a claim, read a rejection, and fix common insurance problems."
+      },
+      {
+        "goal": "Safely fill and stage a prescription for final check and dispense.",
+        "name": "Filling, Barcode Check, and Handoff",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Retail Pharmacy Tech: Safe Fills — Day 1 Orientation",
+            "markdown": "## Retail Pharmacy Tech: Safe Fills — Day 1 Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Pharmacy Technician\" purpose=\"Prepare accurate medications for safe pharmacist verification and patient pickup\" %}\nYou work at Riverbend Pharmacy, a community retail pharmacy.\nYou report to Pharmacist-in-Charge Priya Narang, PharmD.\nShift Lead Marcus Lee, CPhT, supports your training and daily workflow.\n{% /role_snapshot %}\n\nYou protect patients from harm.\nAccurate fills prevent wrong drugs and doses.\nYou hand off work to the pharmacist for **verification** which means the pharmacist’s final safety check.\n\n---\n\n## Key Tools and Words\n\n{% term_cards title=\"Pharmacy Fill Terms\" %}\n- **NDC** — National Drug Code. It identifies the exact product.\n- **Barcode scan** — A scanner check that confirms the product matches the label.\n- **Auxiliary label** — A small sticker that gives extra directions or warnings.\n- **Verification** — The pharmacist’s final safety check before dispense.\n- **Pharmacy Technicians** — Trained staff who prepare medications for patients.\n- **Priority** — The order you work tasks to meet safety and time goals.\n- **Handoff** — A short, clear update you give to the pharmacist.\n- **Next step** — The very next action you take to move work safely.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Safety First\" %}\nUse clean, assigned tools for counting or measuring.\nMatch the **NDC** before you count.\nDo not give medication to a patient before pharmacist **verification**.\n{% /callout %}\n\n---\n\n## A Typical Fill Moment\n\n{% day_flow title=\"From Label to Handoff\" %}\n1. 08:30 — Print the label from the system.\n2. 08:32 — Pull stock that matches the **NDC** on the label.\n3. 08:35 — Count tablets or measure liquid using clean tools.\n4. 08:37 — Run a **barcode scan** on the stock and the label.\n5. 08:38 — Check drug name, strength, and form match the label.\n6. 08:40 — Add **auxiliary label** stickers per system prompts.\n7. 08:41 — Stage the basket for pharmacist **verification** and pickup.\n{% /day_flow %}\n\nYou may fill about 60 prescriptions in a 6-hour shift.\nYou clean the bench with alcohol wipes every 2 hours.\nYou store finished bags in bin row B with slots 1 to 20.\n\n---\n\n## Example: Amoxicillin 500 mg Capsules\n\nYou fill amoxicillin 500 mg capsules for patient Dana Cruz.\nYou work at bench station 2 with a counting tray and spatula.\nPriya Narang, PharmD, is verifying at station A.\n\n{% scenario_walkthrough title=\"Filling, Barcode Check, and Handoff\" scenario=\"You fill amoxicillin 500 mg capsules. You scan, label, and stage it.\" %}\n1. Print the label at 08:30. Confirm the patient name and date of birth.\n2. Pull the stock bottle. Match the label **NDC** to the bottle **NDC** exactly.\n3. Count 30 capsules using the clean counting tray and spatula.\n4. Place capsules in the vial. Apply the printed label smoothly.\n5. Run a **barcode scan** on the stock bottle and the applied label.\n6. Do a visual check. Drug name, strength 500 mg, and form capsules all match.\n7. Add the **auxiliary label** “Take with food” if the system prompts it.\n8. Stage the basket for **verification**. Bag with “Dana Cruz” facing in for privacy.\n9. Give a clear **handoff** to Priya. Say “Amoxicillin 500 mg, 30 caps, NDC matched, scanned.”\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Do and Don't: Safe Staging\" %}\n**Do:**\n- Match the **NDC** before you count.\n- Scan both the stock and the label.\n- Bag with the correct patient name and privacy in mind.\n\n**Don't:**\n- Count before confirming the **NDC**.\n- Skip the **barcode scan** step.\n- Hand out medication before pharmacist **verification**.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"If Something Does Not Match\" %}\nStop and document the discrepancy in the system notes.\nPull the correct stock with the right **NDC**.\nTell Shift Lead Marcus Lee, CPhT, if you need help.\n{% /callout %}\n\n---\n\n## Quick Check and Priorities\n\nSet **priority** by safety first, then time.\nControls stay separated in the locked bin during staging.\nYou separate controlled substances per policy every time.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What must you check before you start counting?\" %}\nAnswer it now. You should know it from this page.\n{% /checkpoint %}\n\nYou now know the **next step** in each moment.\nYou focus on accuracy, then speed.\nYour clear words help the pharmacist verify quickly.",
+            "description": "Day 1 handbook page for retail pharmacy technicians on filling, barcode check, and handoff."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Retail Pharmacy Tech: Safe Fills — Quick Recall Quiz",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://cdn.prod.website-files.com/6446b406fb0b3d847cb867cc/686ca57e2b1e47681a8fa6a4_thumb-680921022ff0667945586f89_iStock-2153040781.jpg",
+                      "label": "Match the NDC before you count."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://cdn.prod.website-files.com/640a2dd38b26e6890f8956a0/6966a0e1ded8727fe6c7ce33_bar%20code%20scanner.webp",
+                      "label": "Count first, then match the NDC."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://twistedsifter.com/wp-content/uploads/2025/07/ttfneol.jpg?w=1024",
+                      "label": "Only the pharmacist matches the NDC."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://www.logimaxwms.com/wp-content/uploads/2024/09/female-worker-finding-items-with-warehouse-rack-labels.jpg.webp",
+                      "label": "Match lot number, not the NDC."
+                    },
+                    {
+                      "id": "opt-e",
+                      "image": "https://www.thebarcodewarehouse.co.uk/Assets/Images/Content%20Pages/Resources/How%20to%20implement%20a%20barcode%20inventory%20system/How%20to%20implement%20a%20barcode%20inventory%20system%20webpage%20banner_small.png",
+                      "label": "Match the NDC after staging."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://cdn.prod.website-files.com/640a2dd38b26e6890f8956a0/6966a0e1ded8727fe6c7ce33_bar%20code%20scanner.webp",
+                      "label": "Scan the stock and the label."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://m.media-amazon.com/images/G/01/wg/lp/LEGO-LP/Storefont_v2/Home/wts-primesavings-desktop.png",
+                      "label": "Scan only the vial."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://www.thebarcodewarehouse.co.uk/Assets/Images/Content%20Pages/Resources/How%20to%20implement%20a%20barcode%20inventory%20system/How%20to%20implement%20a%20barcode%20inventory%20system%20webpage%20banner_small.png",
+                      "label": "Scan the shelf tag only."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://cobbdefense.com/wp-content/uploads/2025/04/969efaf1_c5d6_4fc5_9894_f2c9abbc79a4-969efaf1-c5d6-4fc5-9894-f2c9abbc79a4.jpg",
+                      "label": "Skip scanning if you are busy."
+                    },
+                    {
+                      "id": "opt-e",
+                      "image": "https://cobbdefense.com/wp-content/uploads/2025/04/946ee071_6f06_4b29_89e0_b26fc5655534-946ee071-6f06-4b29-89e0-b26fc5655534.jpg",
+                      "label": "Scan after handing it out."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://cdn.prod.website-files.com/6446b406fb0b3d847cb867cc/687de41836545c41a894c7b7_small676069b173b1feea2260638b_iStock-1927476884.jpg",
+                      "label": "Pharmacist verifies before dispense."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://twistedsifter.com/wp-content/uploads/2025/07/ttfneol.jpg?w=1024",
+                      "label": "You may hand out before verification."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://cdn.prod.website-files.com/6446b406fb0b3d847cb867cc/686cab45705bae0972f3de00_thumb6797f2956cba8e7de6d5f7f4_iStock-1491276743.jpg",
+                      "label": "Shift Lead does final verification."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://healthpartner1.wpengine.com/wp-content/uploads/2018/04/Insurance-Card-4.jpg",
+                      "label": "Patient verifies at pickup."
+                    },
+                    {
+                      "id": "opt-e",
+                      "image": "https://houseofdebt.org/wp-content/uploads/2-6.png",
+                      "label": "POS system verifies automatically."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can view the handbook on the side. Read the options slowly."
+            },
+            "description": "Warm-up check. You use key safety steps. You answer from what you just read."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort the Fill Checks at Riverbend Pharmacy",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-match-now",
+                  "name": "Must Match Before Staging",
+                  "color": "#0B7",
+                  "bgColor": "#E6FFF5",
+                  "borderColor": "#0B7",
+                  "description": "These safety checks must match now before you stage the basket."
+                },
+                {
+                  "id": "bin-hold-fix",
+                  "name": "Hold and Fix First",
+                  "color": "#E53935",
+                  "bgColor": "#FFECEC",
+                  "borderColor": "#E53935",
+                  "description": "These show a problem. You stop, document, and pull correct stock."
+                },
+                {
+                  "id": "bin-stage-rules",
+                  "name": "Stage and Handoff Rules",
+                  "color": "#2962FF",
+                  "bgColor": "#EAF1FF",
+                  "borderColor": "#2962FF",
+                  "description": "These are rules you follow when you stage and give handoff."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-ndc-match",
+                  "name": "NDC match before counting",
+                  "binId": "bin-match-now",
+                  "image": "https://ueeshop.ly200-cdn.com/u_file/UPBD/UPBD178/2208/products/17/324a5843b7.jpg?x-oss-process=image/quality,q_100/resize,m_lfit,h_640,w_640"
+                },
+                {
+                  "id": "item-barcode-scan-both",
+                  "name": "Barcode scan on stock and label",
+                  "binId": "bin-match-now",
+                  "image": "https://b1242040.smushcdn.com/1242040/wp-content/uploads/2014/02/USB-Barcode-Scanner.jpg?lossy=2&strip=1&avif=1"
+                },
+                {
+                  "id": "item-visual-check",
+                  "name": "Visual check of drug name, strength, form",
+                  "binId": "bin-match-now",
+                  "image": "https://images.unsplash.com/photo-1584791565158-a3da481054bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHx3YXJlaG91c2UlMjB0aWNrZXQlMjBwcmludGluZyUyMGFuZCUyMGxhYmVsaW5nfGVufDB8fHx8MTc3MjkxNDQwNXww&ixlib=rb-4.1.0&q=80&w=400"
+                },
+                {
+                  "id": "item-discrepancy-notes",
+                  "name": "Document discrepancies in system notes",
+                  "binId": "bin-hold-fix",
+                  "image": "https://codewp-media.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/03/02153304/barcode_patient_id_header___responsive_1200_500-1080x542.webp"
+                },
+                {
+                  "id": "item-pull-correct-stock",
+                  "name": "Pull the correct stock with the right NDC",
+                  "binId": "bin-hold-fix",
+                  "image": "https://ueeshop.ly200-cdn.com/u_file/UPBD/UPBD178/2208/products/17/ece81f0391.jpg?x-oss-process=image/quality,q_100/resize,m_lfit,h_640,w_640"
+                },
+                {
+                  "id": "item-no-handout-before-verification",
+                  "name": "Do not hand out medication before pharmacist verification",
+                  "binId": "bin-stage-rules",
+                  "image": "https://ueeshop.ly200-cdn.com/u_file/UPBD/UPBD178/2208/products/17/8bd626484c.jpg?x-oss-process=image/quality,q_100/resize,m_lfit,h_240,w_240"
+                },
+                {
+                  "id": "item-privacy-bag",
+                  "name": "Bag with the correct patient name facing in for privacy",
+                  "binId": "bin-stage-rules",
+                  "image": "https://ueeshop.ly200-cdn.com/u_file/UPBD/UPBD178/2208/products/17/9c99e97ee9.jpg?x-oss-process=image/quality,q_100/resize,m_lfit,h_640,w_640"
+                },
+                {
+                  "id": "item-controls-locked",
+                  "name": "Separate controlled substances in a locked bin during staging",
+                  "binId": "bin-stage-rules",
+                  "image": "https://s.alicdn.com/@sc04/kf/Hc0a278a28b9a41aa84012ab93e0437e9f.jpg_200x200.jpg"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check My Sorting",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items yet. Drag items into bins."
+              },
+              "helpTip": "Use the side panel. Match exact words. Read each bin description first."
+            },
+            "description": "You sort clear steps and issues. This keeps patients safe. You stage only safe, matching fills."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Retail Pharmacy Tech: Safe Fills — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner attempts each item, even if needs a hint."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy",
+                  "weight": 1,
+                  "description": "States the exact fact from the page for each objective."
+                },
+                {
+                  "id": "r3",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Uses plain, short sentences that hit the key fact."
+                }
+              ],
+              "persona": {
+                "name": "Pharmacy Technician at the Fill Station",
+                "role": "Pharmacy Technician",
+                "style": "Friendly coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short, clear steps. Encourage success.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, I am ready to brief Priya on this amoxicillin fill. You give the short handoff now.",
+                "setting": "Riverbend Pharmacy, fill station. Pharmacist-in-Charge Priya Narang is verifying at station A.",
+                "summary": "You just filled amoxicillin 500 mg capsules. You did safety checks. You staged it for pharmacist verification and pickup."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-ndc",
+                  "label": "State the NDC matches the label.",
+                  "description": "You say the **NDC** on the stock matches the **NDC** on the label.",
+                  "completionSignal": "Learner states NDC match."
+                },
+                {
+                  "id": "obj-scan",
+                  "label": "State the barcode scan passed.",
+                  "description": "You say the **barcode scan** on stock and label passed.",
+                  "completionSignal": "Learner states barcode scan passed on stock and label."
+                },
+                {
+                  "id": "obj-visual",
+                  "label": "State the drug name, strength, and form match.",
+                  "description": "You say drug name, strength, and form match the label.",
+                  "completionSignal": "Learner states name, strength, and form match."
+                },
+                {
+                  "id": "obj-stage",
+                  "label": "State the basket is staged for pharmacist verification.",
+                  "description": "You say the basket is staged for pharmacist **verification** and pickup.",
+                  "completionSignal": "Learner states staged for pharmacist verification."
+                }
+              ],
+              "rubricMeta": {
+                "count": 3
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Brief the pharmacist before verification on a completed amoxicillin fill."
+          }
+        ],
+        "description": "You fill a prescription, run barcode checks, and prepare for pharmacist verification and pickup."
+      }
+    ],
+    "session": {
+      "goal": "Learn end-to-end retail pharmacy workflow: intake, data entry, adjudication, fill, verify, and dispense.",
+      "name": "Retail Pharmacy Tech: Safe Fills",
+      "role": "Pharmacy Technicians",
+      "cluster": "Healthcare Practitioners & Support",
+      "description": "Practice intake to dispense. Verify patient and prescription data, fill safely, and talk with patients using clear steps."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T18:07:48.992Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Accurately take in a new prescription and create a complete patient profile.",
+          "name": "Intake and Data Entry Basics",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Retail Pharmacy Tech: Safe Fills — Intake and Data Entry Basics",
+              "markdown": "## Retail Pharmacy Tech: Safe Fills — Intake and Data Entry Basics\n\n{% role_snapshot title=\"Your Role\" role=\"Pharmacy Technician\" purpose=\"Support safe, accurate, and fast dispensing by entering clean data\" %}\nYou work at Riverbend Pharmacy, a community pharmacy.\nYour Shift Lead is Team Lead Jordan Wu, CPhT.\nYour supervising pharmacist is Dr. Amina Okafor, PharmD.\n{% /role_snapshot %}\n\nYou help patients get the right medicine on time.\nClean data prevents delays and errors.\nYou protect privacy and follow clear steps.\n\n---\n\n## Why this task matters\n\nSafe intake keeps patients safe.\nClean entries prevent wrong labels, doses, and bills.\nYou follow a set order so nothing is missed.\n\n{% term_cards title=\"Key Intake Terms\" %}\n- **Two identifiers** — Name and date of birth used together to confirm identity.\n- **Allergies** — Reactions to drugs, like rash or trouble breathing.\n- **Insurance BIN** — The Bank Identification Number on the card that routes claims.\n- **PCN** — The Processor Control Number on the card used for claim routing.\n- **Days’ supply** — How long the quantity lasts when taken as directed.\n- **HIPAA** — Privacy rules that protect patient information.\n- **Priority** — The order you work tasks based on safety and time.\n- **Pharmacy Technicians** — Support staff who enter data and prepare fills under a pharmacist.\n{% /term_cards %}\n\n{% day_flow title=\"A Typical Intake Moment\" %}\n1. 08:00 - Log in and open the intake queue.\n2. 08:05 - Greet the patient and check two identifiers.\n3. 08:06 - Confirm allergies and key conditions.\n4. 08:08 - Enter Insurance BIN, PCN, Group, and ID.\n5. 08:10 - Enter drug, dose, route, and directions.\n6. 08:12 - Enter quantity and days’ supply.\n7. 08:13 - Save and route to adjudication and pharmacist review.\n{% /day_flow %}\n\n## What you do at the counter\n\nStand where others cannot read the screen.\nSpeak in a low voice to follow HIPAA.\nUse the privacy area if the line is loud.\n\nYou never change therapy.\nYou escalate unclear or unsafe orders to Dr. Okafor.\nYou add a clear note for review.\n\n{% callout type=\"info\" title=\"Required data fields\" %}\nYou record: full name, date of birth, address, allergies, prescriber, drug name, strength, form, route, directions, quantity, days’ supply, and Insurance BIN/PCN/Group/ID.\n{% /callout %}\n\n---\n\n## Step-by-step: Paper amoxicillin intake\n\nA patient hands you a paper prescription for amoxicillin.\nYou complete intake from start to finish.\nFollow these numbered steps.\n\n{% scenario_walkthrough title=\"Complete a New Prescription\" scenario=\"Paper prescription for amoxicillin 500 mg\" %}\n1. Check two identifiers: say, \"Please confirm your full name and date of birth.\" Match both.\n2. Confirm allergies and conditions: ask, \"Any drug allergies?\" Record \"none\" or details.\n3. Capture insurance: enter Insurance BIN, PCN, Group, and ID exactly as on the card.\n4. Create or match profile: search for exact name and date of birth. Avoid duplicates.\n5. Transcribe order: enter prescriber name and phone; drug name, strength (500 mg), form (capsule), route (oral), and directions as written.\n6. Enter quantity and days’ supply: for 21 capsules at 3 per day, days’ supply is 7.\n7. Save and route: click Save, send to adjudication, and add any note for the pharmacist.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Speak and Enter with Care\" %}\n**Do:**\n- Verify two identifiers every time.\n- Read back directions to confirm you typed them correctly.\n- Use the privacy area for sensitive details.\n\n**Don't:**\n- Guess at unclear handwriting.\n- Change the drug or dose.\n- Leave the screen unlocked when you step away.\n{% /do_dont %}\n\n{% spotlight title=\"When to escalate\" eyebrow=\"Stay within scope\" %}\nEscalate to Dr. Okafor if directions are unclear, doses look unsafe, or interactions appear.\nAdd a short note like \"unclear SIG,\" and pause the order until review.\n{% /spotlight %}\n\n## Example entry details\n\nTime stamps help track work.\nYou may see 08:10 for data entry start and 08:13 for save time.\nKeep total intake under 5 minutes when safe.\n\nStore temperatures matter for some meds.\nRefrigerated items stay between 2°C and 8°C.\nYou do not store amoxicillin capsules in the fridge.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which two identifiers do you use to confirm identity?\" %}\nThink back to the intake steps.\nAnswer with the exact pair.\n{% /checkpoint %}\n\n{% stat label=\"Intake goal time (minutes)\" value=\"5\" trend=\"down\" /%}\n\n{% cta href=\"#next\" label=\"Practice the workflow steps\" /%}",
+              "description": "Day 1 orientation handbook page for Pharmacy Technicians at Riverbend Pharmacy focusing on intake and data entry: identity verification, allergies, insurance fields, transcription, days’ supply, HIPAA privacy, escalation"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Retail Pharmacy Tech: Safe Fills — Quick Pop Quiz",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-identity",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-name-dob",
+                        "image": "https://p16-ehi-useast5.gauthstatic-us.com/tos-useast5-i-6e3a8cj6on-tx/e290caa89de542f79132b3814ef2b5d4~tplv-6e3a8cj6on-avif-scale:548:120.avif",
+                        "label": "Use name and date of birth."
+                      },
+                      {
+                        "id": "opt-name-room",
+                        "image": "https://www.innovatrics.com/wp-content/uploads/2022/07/banner-570x300.png",
+                        "label": "Use name and room number."
+                      },
+                      {
+                        "id": "opt-weight-height",
+                        "image": "https://codewp-media.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/03/02153304/barcode_patient_id_header___responsive_1200_500-1080x542.webp",
+                        "label": "Use height and weight."
+                      },
+                      {
+                        "id": "opt-name-age",
+                        "image": "https://www.innovatrics.com/wp-content/uploads/2022/07/banner-570x300.png",
+                        "label": "Use name and age only."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-name-dob"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-insurance",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-bin-pcn-grp-id",
+                        "image": "https://houseofdebt.org/wp-content/uploads/1-5.png",
+                        "label": "Enter BIN, PCN, Group, and ID."
+                      },
+                      {
+                        "id": "opt-plan-phone",
+                        "image": "https://houseofdebt.org/wp-content/uploads/3-3.png",
+                        "label": "Enter plan phone and copay only."
+                      },
+                      {
+                        "id": "opt-policy-exp",
+                        "image": "https://houseofdebt.org/wp-content/uploads/2-6.png",
+                        "label": "Enter policy dates and expiration only."
+                      },
+                      {
+                        "id": "opt-address-city",
+                        "image": "https://houseofdebt.org/wp-content/uploads/3-3.png",
+                        "label": "Enter address and city as insurance."
+                      },
+                      {
+                        "id": "opt-bin-only",
+                        "image": "https://houseofdebt.org/wp-content/uploads/2-6.png",
+                        "label": "Enter BIN only. Skip others."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-bin-pcn-grp-id"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-next-step",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-route-after-save",
+                        "image": "https://calculator.academy/wp-content/uploads/2023/08/image-132.png",
+                        "label": "Save, then route to adjudication and pharmacist review."
+                      },
+                      {
+                        "id": "opt-dispense-now",
+                        "image": "https://cobbdefense.com/wp-content/uploads/2025/04/a34b2ea4_d445_4eb4_ab98_b13a9d526d1c-a34b2ea4-d445-4eb4-ab98-b13a9d526d1c.jpg",
+                        "label": "Dispense right after saving."
+                      },
+                      {
+                        "id": "opt-call-insurer-first",
+                        "image": "https://houseofdebt.org/wp-content/uploads/3-3.png",
+                        "label": "Call the insurer before saving."
+                      },
+                      {
+                        "id": "opt-skip-review",
+                        "image": "https://cobbdefense.com/wp-content/uploads/2025/04/969efaf1_c5d6_4fc5_9894_f2c9abbc79a4-969efaf1-c5d6-4fc5-9894-f2c9abbc79a4.jpg",
+                        "label": "Skip review to save time."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-route-after-save"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can view the description on the side. Use it to recall exact words."
+              },
+              "description": "You check key rules. You pick the one correct fact. Read each item. Then choose the correct option."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort the Intake Facts: What you enter vs. When you escalate",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-required",
+                    "name": "Required Intake Fields",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EE",
+                    "borderColor": "#0B6E4F",
+                    "description": "These are data fields you always enter during intake."
+                  },
+                  {
+                    "id": "bin-escalate",
+                    "name": "Escalate to Pharmacist",
+                    "color": "#8C1C13",
+                    "bgColor": "#FBE9E7",
+                    "borderColor": "#8C1C13",
+                    "description": "These are situations you pause and send to Dr. Okafor."
+                  },
+                  {
+                    "id": "task-1-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-two-identifiers",
+                    "name": "Two identifiers: name and date of birth",
+                    "binId": "bin-required",
+                    "image": "https://p16-ehi-useast5.gauthstatic-us.com/tos-useast5-i-6e3a8cj6on-tx/e290caa89de542f79132b3814ef2b5d4~tplv-6e3a8cj6on-avif-scale:548:120.avif"
+                  },
+                  {
+                    "id": "item-allergies",
+                    "name": "Allergies",
+                    "binId": "bin-required",
+                    "image": "https://codewp-media.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/03/02153304/barcode_patient_id_header___responsive_1200_500-1080x542.webp"
+                  },
+                  {
+                    "id": "item-insurance-fields",
+                    "name": "Insurance BIN, PCN, Group, and ID",
+                    "binId": "bin-required",
+                    "image": "https://houseofdebt.org/wp-content/uploads/1-5.png"
+                  },
+                  {
+                    "id": "item-prescriber-contact",
+                    "name": "Prescriber name and phone",
+                    "binId": "bin-required",
+                    "image": "https://houseofdebt.org/wp-content/uploads/3-3.png"
+                  },
+                  {
+                    "id": "item-quantity-days-supply",
+                    "name": "Quantity and days’ supply",
+                    "binId": "bin-required",
+                    "image": "https://calculator.academy/wp-content/uploads/2023/08/image-132.png"
+                  },
+                  {
+                    "id": "item-unclear-directions",
+                    "name": "Unclear directions",
+                    "binId": "bin-escalate",
+                    "image": "https://m.media-amazon.com/images/G/01/wg/lp/LEGO-LP/Storefont_v2/Home/wts-primesavings-desktop.png"
+                  },
+                  {
+                    "id": "item-unsafe-dose",
+                    "name": "Dose looks unsafe",
+                    "binId": "bin-escalate",
+                    "image": "https://m.media-amazon.com/images/G/01/wg/lp/LEGO-LP/Storefont_v2/Home/wts-primesavings-desktop.png"
+                  },
+                  {
+                    "id": "task-1-item-8",
+                    "name": "Identity verification using two identifiers.",
+                    "binId": "bin-escalate",
+                    "image": "pharmacy patient identity check"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into a bin",
+                  "emptyStateMessage": "No items to sort."
+                },
+                "helpTip": "Use the description panel. Match each exact term to the right bin."
+              },
+              "description": "You sort clear items. This helps you remember safe intake steps. You will place each item in the right bin."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Retail Pharmacy Tech: Safe Fills — Practice Chat: Intake and Data Entry Basics",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner attempts each prompt within 1-2 turns."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_ids",
+                    "weight": 1,
+                    "description": "Learner says name and date of birth together."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "allergies_term",
+                    "weight": 1,
+                    "description": "Learner uses the exact word Allergies while asking."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "insurance_four",
+                    "weight": 1,
+                    "description": "Learner lists the four fields from the card."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "escalation",
+                    "weight": 1,
+                    "description": "Learner states escalation to Dr. Amina Okafor."
+                  }
+                ],
+                "persona": {
+                  "name": "Riverbend Intake Tech Coach",
+                  "role": "Pharmacy Technician at intake",
+                  "style": "Friendly, patient coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use plain words. Short sentences. Support-first: why, what, how.",
+                  "voice": {
+                    "energy": "warm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey there. A patient hands you a paper prescription for amoxicillin. Let’s practice the first steps together.",
+                  "setting": "Counter area at Riverbend Pharmacy. You speak in a low voice for privacy. The patient is a walk-in with a paper amoxicillin prescription.",
+                  "summary": "You work intake at Riverbend Pharmacy. You keep patients safe with clean data. You follow the same steps each time. You verify identity, confirm allergies, enter insurance, and save the record. You route to adjudication and pharmacist review. You escalate unclear orders to Dr. Amina Okafor."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the two identifiers you check.",
+                    "description": "Say the exact two identifiers for identity verification: name and date of birth.",
+                    "completionSignal": "Learner says: name and date of birth."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Ask about allergies using the word Allergies.",
+                    "description": "Ask the patient about allergies. Use the exact word Allergies.",
+                    "completionSignal": "Learner says: Any Allergies? or similar with the exact word Allergies."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Name the four insurance fields you enter.",
+                    "description": "List the four fields from the insurance card: BIN, PCN, Group, ID.",
+                    "completionSignal": "Learner lists Insurance BIN, PCN, Group, and ID."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State that you escalate any unclear orders.",
+                    "description": "Say you escalate unclear orders to the pharmacist, Dr. Amina Okafor.",
+                    "completionSignal": "Learner says to escalate unclear orders to Dr. Amina Okafor."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short coaching conversation for a new paper amoxicillin intake at Riverbend Pharmacy. Recall exact steps and terms to complete safe intake and data entry."
+            }
+          ],
+          "description": "You collect a prescription, verify identity, confirm allergies, and enter data cleanly."
+        },
+        {
+          "goal": "Resolve common claim rejections and document what you do.",
+          "name": "Adjudication and Rejections",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Retail Pharmacy Tech: Safe Fills — Adjudication and Rejections",
+              "markdown": "# Retail Pharmacy Tech: Safe Fills — Adjudication and Rejections\n\n{% stat label=\"Session length (minutes)\" value=\"15\" trend=\"up\" /%}\n\n## Where You Work and Why This Matters\n\nYou work at Riverside Family Pharmacy, a community store.\n\nYour role is Pharmacy Technicians. You help the claim pay.\n\nPaid claims let patients get medicine today. This reduces delays.\n\n{% role_snapshot title=\"Your Role\" role=\"Retail Pharmacy Technician\" purpose=\"Help claims pay by fixing data issues and handing off clinical items.\" %}\nYou report to Pharmacist-in-Charge Priya Shah, PharmD.\n\nYou also work with Shift Lead Carlos Rivera, CPhT.\n\nYou keep patient privacy at all times in the pharmacy.\n{% /role_snapshot %}\n\n![Sample insurance card showing Rx BIN, Rx PCN, and Rx Group](https://houseofdebt.org/wp-content/uploads/1-5.png)\n\n---\n\n## Key Terms You Use Today\n\n{% term_cards title=\"Core Adjudication Vocabulary\" %}\n- **Adjudication** — sending a claim to the payer for a pay or deny decision.\n- **Rejection code** — a payer message that says why it denied.\n- **DAW** — Dispense As Written. You must follow the prescriber’s exact product choice.\n- **Prior authorization** — the payer needs prescriber approval before it pays.\n- **Claim notes** — your short status updates for this claim.\n- **Priority** — the order you handle items so urgent needs go first.\n- **Handoff** — a clear note to the next person or shift.\n{% /term_cards %}\n\n{% spotlight title=\"Your Main Goal\" eyebrow=\"Stay focused\" %}\nYou submit accurate claims after intake is complete and saved.\n\nYou read the rejection code and message before acting.\n\nYou fix what you can. You escalate clinical items to the pharmacist.\n{% /spotlight %}\n\n## Daily Flow for Adjudication Work\n\n{% day_flow title=\"A Typical 4-Hour Afternoon Block\" %}\n1. **1:00 PM** — Open the adjudication queue and sort by priority.\n2. **1:15 PM** — Submit 5 saved claims to test coverage.\n3. **2:00 PM** — Read rejection codes and fix data issues.\n4. **3:00 PM** — Escalate prior authorization items to Priya Shah.\n5. **4:45 PM** — Add claim notes and leave handoff for the 5:00 PM shift.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"What You Fix First\" %}\nYou fix insurance ID, BIN, PCN, Group, or demographics if wrong.\n\nYou adjust days’ supply only if it matches the directions.\n\nYou do not change therapy to bypass limits without approval.\n{% /callout %}\n\n---\n\n## Example: Read, Fix, Resubmit\n\nYou finish intake at 1:20 PM and save the profile.\n\nYou submit amoxicillin 400 mg/5 mL, 100 mL, with SIG every 12 hours for 10 days.\n\nThe claim rejects with rejection code 40 for wrong ID.\n\n{% scenario_walkthrough title=\"Fix a Wrong Insurance ID\" scenario=\"Claim rejects for wrong ID on amoxicillin.\" %}\n1. Confirm the patient full name and date of birth on screen.\n2. Compare the ID on file with the card. Check BIN, PCN, and Group.\n3. Update the ID to match the card exactly. Use all 9 digits.\n4. Add claim notes: “1:28 PM ID corrected from 12345678 to 012345678. Resubmitted.”\n5. Resubmit the claim. Read the new message.\n{% /scenario_walkthrough %}\n\nIf a day limit rejects, check days’ supply math.\n\nFor 10 days at every 12 hours, that is 20 doses.\n\nAdjust quantity only if it matches the SIG and bottle size, like 100 mL.\n\n{% do_dont title=\"Policy: What To Do and What NOT To Do\" %}\n**Do:**\n- Read the full rejection code and message before acting.\n- Correct ID, BIN, PCN, Group, or demographics first.\n- Leave clear claim notes with time, action, and result.\n\n**Don't:**\n- Change DAW or therapy to bypass a limit.\n- Say patient details out loud in public areas.\n- Skip resubmitting after each fix.\n{% /do_dont %}\n\n## When To Escalate\n\nYou escalate prior authorization and clinical issues to Pharmacist Priya Shah.\n\nYou also escalate unclear DAW rules or dose changes.\n\nYou leave a handoff note to Carlos Rivera if still pending at 5:00 PM.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What should you do before you act on a rejection?\" %}\nThink about the steps you just read. Which step comes first?\n{% /checkpoint %}\n\n{% cta href=\"#practice\" label=\"Go to practice: Resolve rejections\" /%}",
+              "description": "Day 1 handbook for retail pharmacy technicians on adjudication and rejections. Learn the workflow, key terms, step-by-step fixes, and when to escalate. Includes named team members, concrete numbers, and a scenario for co"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Adjudication and Rejections",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://images.squarespace-cdn.com/content/v1/5faeae54d1200b5ef8933591/7d1d31a6-29e5-401c-95a6-aef2e37ebe16/Resolve+Insurance+Rejections.jpg",
+                        "label": "Read the rejection code before acting."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://img.freepik.com/premium-photo/different-pills-computer-keyboard-doctors-table_1048944-26382089.jpg?semt=ais_hybrid&w=740&q=80",
+                        "label": "Skip messages and fix later."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://www.groovypost.com/wp-content/uploads/2021/04/clock-calendar-schedule-featured.jpg",
+                        "label": "Ask the patient to read it."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://images.squarespace-cdn.com/content/v1/5faeae54d1200b5ef8933591/af459ebb-efeb-4f35-aa7d-98e08b2cf307/Use+of+Technology+to+Make+Billing+Easier.jpg",
+                        "label": "Change therapy to make it pay."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://www.ncpdp.org/NCPDP/media/images/AnnualReport/Annual-Report-Covers_2018.png?ext=.png",
+                        "label": "Escalate every rejection right away."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://houseofdebt.org/wp-content/uploads/1-5.png",
+                        "label": "Fix ID, BIN, PCN, Group first."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://images.squarespace-cdn.com/content/v1/5faeae54d1200b5ef8933591/af459ebb-efeb-4f35-aa7d-98e08b2cf307/Use+of+Technology+to+Make+Billing+Easier.jpg",
+                        "label": "Start with drug strength changes."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq",
+                        "label": "Have the prescriber fix demographics."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://images.squarespace-cdn.com/content/v1/5faeae54d1200b5ef8933591/7d1d31a6-29e5-401c-95a6-aef2e37ebe16/Resolve+Insurance+Rejections.jpg",
+                        "label": "Edit DAW to bypass limits."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://www.ncpdp.org/NCPDP/media/images/AnnualReport/Annual-Report-Covers-Updated_2019.png?ext=.png",
+                        "label": "Skip resubmitting after fixes."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://www.groovypost.com/wp-content/uploads/2021/04/clock-calendar-schedule-featured.jpg",
+                        "label": "Leave a handoff at 5:00 PM."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://previews.123rf.com/images/thavornc/thavornc1212/thavornc121200015/16829745-clock-showing-8-30-o-clock.avif",
+                        "label": "Handoff at 8:30 AM only."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://images.squarespace-cdn.com/content/v1/5faeae54d1200b5ef8933591/af459ebb-efeb-4f35-aa7d-98e08b2cf307/Use+of+Technology+to+Make+Billing+Easier.jpg",
+                        "label": "Tell details to patients in line."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://www.ncpdp.org/NCPDP/media/images/AnnualReport/Annual-Report-Covers_2018.png?ext=.png",
+                        "label": "Skip notes if still pending."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://www.ncpdp.org/NCPDP/media/images/AnnualReport/Annual-Report-Covers-Updated_2019.png?ext=.png",
+                        "label": "Change days’ supply to any number."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can look at the description panel anytime."
+              },
+              "description": "You just read the steps. Now check your recall. Read each item. Pick the one correct choice."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Rejection Scenarios: Fix or Escalate",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-fix",
+                    "name": "Fix Yourself Now",
+                    "color": "#0B875B",
+                    "bgColor": "#E6F4EE",
+                    "borderColor": "#0B875B",
+                    "description": "You fix data and math items yourself, then resubmit."
+                  },
+                  {
+                    "id": "bin-escalate",
+                    "name": "Escalate to Pharmacist",
+                    "color": "#A91E2C",
+                    "bgColor": "#FBEAEA",
+                    "borderColor": "#A91E2C",
+                    "description": "You send clinical or approval items to Pharmacist Priya Shah."
+                  },
+                  {
+                    "id": "bin-best",
+                    "name": "Best fit",
+                    "color": "#1F4FCC",
+                    "bgColor": "#E8F0FF",
+                    "borderColor": "#1F4FCC",
+                    "description": "You use this for one item that does not fit the other two."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-idfix",
+                    "name": "Fix insurance ID, BIN, PCN, Group, or demographics",
+                    "binId": "bin-fix",
+                    "image": "https://healthpartner1.wpengine.com/wp-content/uploads/2018/04/Insurance-Card-4.jpg"
+                  },
+                  {
+                    "id": "item-dayssupply",
+                    "name": "Days’ supply matches directions (10 days, every 12 hours = 20 doses)",
+                    "binId": "bin-fix",
+                    "image": "https://calculator.academy/wp-content/uploads/2023/08/image-132.png"
+                  },
+                  {
+                    "id": "item-claimnotes",
+                    "name": "Claim notes: time, action, and result",
+                    "binId": "bin-fix",
+                    "image": "https://mkt-cf.pdffiller.com/mrk/352/images/_pages/form/agreements/primary-content/pictures/screen-4-md.png"
+                  },
+                  {
+                    "id": "item-priorauth",
+                    "name": "Prior authorization",
+                    "binId": "bin-escalate",
+                    "image": "https://images.squarespace-cdn.com/content/v1/5faeae54d1200b5ef8933591/af459ebb-efeb-4f35-aa7d-98e08b2cf307/Use+of+Technology+to+Make+Billing+Easier.jpg"
+                  },
+                  {
+                    "id": "item-daw",
+                    "name": "DAW rules or dose changes",
+                    "binId": "bin-escalate",
+                    "image": "https://images.squarespace-cdn.com/content/v1/5faeae54d1200b5ef8933591/af459ebb-efeb-4f35-aa7d-98e08b2cf307/Use+of+Technology+to+Make+Billing+Easier.jpg"
+                  },
+                  {
+                    "id": "item-handoff",
+                    "name": "Handoff at 5:00 PM to Carlos Rivera",
+                    "binId": "bin-best",
+                    "image": "https://www.ziprecruiter.com/svc/fotomat/public-ziprecruiter/uploads/dirps_images/night-shift-hotel-in-florida-dirp.webp"
+                  },
+                  {
+                    "id": "task-2-item-7",
+                    "name": "Reading rejection codes clearly.",
+                    "binId": "bin-fix",
+                    "image": "pharmacy computer claim screen"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Correcting insurance ID and dates.",
+                    "binId": "bin-escalate",
+                    "image": "insurance rejection message pharmacy"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit sorting",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items to sort."
+                },
+                "helpTip": "You read the **Rejection code** first. You follow the steps. You add **Claim notes** after each fix."
+              },
+              "description": "You sort items into the right action. This builds confidence. You use clear steps to choose Fix Yourself Now or Escalate to Pharmacist. One item fits Best fit."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Retail Pharmacy Tech: Safe Fills — Practice Chat: Adjudication and Rejections",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 360
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "plain_language",
+                    "weight": 1,
+                    "description": "Uses terms like **Adjudication**, **Rejection code**, **Prior authorization**, **Claim notes** as defined."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "obj_coverage",
+                    "weight": 1,
+                    "description": "States adjudication failed with ID issue. Requests BIN, PCN, Group, ID. Confirms days’ supply vs directions. States pharmacist escalation for prior authorization."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "sequence",
+                    "weight": 1,
+                    "description": "Read rejection first. Fix ID fields first. Resubmit after each fix. Document in **Claim notes**."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Makes a clear effort. Avoids sharing patient details out loud."
+                  }
+                ],
+                "persona": {
+                  "name": "Riverside Family Pharmacy — Claims Tech Coach",
+                  "role": "Pharmacy Technician handling claims",
+                  "style": "Friendly, calm, and clear. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences and plain words. Support-first: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "low",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, quick help on a claim. It stopped at **Adjudication** with an ID issue.",
+                  "setting": "Phone call with a patient to resolve an insurance ID mismatch. You see the claim screen and the description side panel.",
+                  "summary": "You work at Riverside Family Pharmacy. You fix claim rejections. You keep privacy. You report to Pharmacist-in-Charge Priya Shah. You work with Shift Lead Carlos Rivera. A claim for amoxicillin rejected for wrong ID. You will fix it and note your steps."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State adjudication failed with an ID issue",
+                    "description": "You state the claim did not pass **Adjudication** due to an ID mismatch.",
+                    "completionSignal": "Learner says adjudication failed and the issue is ID."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Ask for BIN, PCN, Group, and ID",
+                    "description": "You ask for Insurance BIN, PCN, Group, and ID from the card.",
+                    "completionSignal": "Learner clearly asks for BIN, PCN, Group, and ID."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Confirm days’ supply matches directions",
+                    "description": "You confirm days’ supply matches directions before resubmitting.",
+                    "completionSignal": "Learner states days’ supply matches the SIG before resubmitting."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State prior authorization escalation",
+                    "description": "You state you will escalate **Prior authorization** to the pharmacist if needed.",
+                    "completionSignal": "Learner says they will escalate prior authorization to Pharmacist Priya Shah."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short coaching call to fix an ID mismatch after a claim rejection. Warm, step-by-step support."
+            }
+          ],
+          "description": "You submit a claim, read a rejection, and fix common insurance problems."
+        },
+        {
+          "goal": "Safely fill and stage a prescription for final check and dispense.",
+          "name": "Filling, Barcode Check, and Handoff",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Retail Pharmacy Tech: Safe Fills — Day 1 Orientation",
+              "markdown": "## Retail Pharmacy Tech: Safe Fills — Day 1 Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Pharmacy Technician\" purpose=\"Prepare accurate medications for safe pharmacist verification and patient pickup\" %}\nYou work at Riverbend Pharmacy, a community retail pharmacy.\nYou report to Pharmacist-in-Charge Priya Narang, PharmD.\nShift Lead Marcus Lee, CPhT, supports your training and daily workflow.\n{% /role_snapshot %}\n\nYou protect patients from harm.\nAccurate fills prevent wrong drugs and doses.\nYou hand off work to the pharmacist for **verification** which means the pharmacist’s final safety check.\n\n---\n\n## Key Tools and Words\n\n{% term_cards title=\"Pharmacy Fill Terms\" %}\n- **NDC** — National Drug Code. It identifies the exact product.\n- **Barcode scan** — A scanner check that confirms the product matches the label.\n- **Auxiliary label** — A small sticker that gives extra directions or warnings.\n- **Verification** — The pharmacist’s final safety check before dispense.\n- **Pharmacy Technicians** — Trained staff who prepare medications for patients.\n- **Priority** — The order you work tasks to meet safety and time goals.\n- **Handoff** — A short, clear update you give to the pharmacist.\n- **Next step** — The very next action you take to move work safely.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Safety First\" %}\nUse clean, assigned tools for counting or measuring.\nMatch the **NDC** before you count.\nDo not give medication to a patient before pharmacist **verification**.\n{% /callout %}\n\n---\n\n## A Typical Fill Moment\n\n{% day_flow title=\"From Label to Handoff\" %}\n1. 08:30 — Print the label from the system.\n2. 08:32 — Pull stock that matches the **NDC** on the label.\n3. 08:35 — Count tablets or measure liquid using clean tools.\n4. 08:37 — Run a **barcode scan** on the stock and the label.\n5. 08:38 — Check drug name, strength, and form match the label.\n6. 08:40 — Add **auxiliary label** stickers per system prompts.\n7. 08:41 — Stage the basket for pharmacist **verification** and pickup.\n{% /day_flow %}\n\nYou may fill about 60 prescriptions in a 6-hour shift.\nYou clean the bench with alcohol wipes every 2 hours.\nYou store finished bags in bin row B with slots 1 to 20.\n\n---\n\n## Example: Amoxicillin 500 mg Capsules\n\nYou fill amoxicillin 500 mg capsules for patient Dana Cruz.\nYou work at bench station 2 with a counting tray and spatula.\nPriya Narang, PharmD, is verifying at station A.\n\n{% scenario_walkthrough title=\"Filling, Barcode Check, and Handoff\" scenario=\"You fill amoxicillin 500 mg capsules. You scan, label, and stage it.\" %}\n1. Print the label at 08:30. Confirm the patient name and date of birth.\n2. Pull the stock bottle. Match the label **NDC** to the bottle **NDC** exactly.\n3. Count 30 capsules using the clean counting tray and spatula.\n4. Place capsules in the vial. Apply the printed label smoothly.\n5. Run a **barcode scan** on the stock bottle and the applied label.\n6. Do a visual check. Drug name, strength 500 mg, and form capsules all match.\n7. Add the **auxiliary label** “Take with food” if the system prompts it.\n8. Stage the basket for **verification**. Bag with “Dana Cruz” facing in for privacy.\n9. Give a clear **handoff** to Priya. Say “Amoxicillin 500 mg, 30 caps, NDC matched, scanned.”\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Do and Don't: Safe Staging\" %}\n**Do:**\n- Match the **NDC** before you count.\n- Scan both the stock and the label.\n- Bag with the correct patient name and privacy in mind.\n\n**Don't:**\n- Count before confirming the **NDC**.\n- Skip the **barcode scan** step.\n- Hand out medication before pharmacist **verification**.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"If Something Does Not Match\" %}\nStop and document the discrepancy in the system notes.\nPull the correct stock with the right **NDC**.\nTell Shift Lead Marcus Lee, CPhT, if you need help.\n{% /callout %}\n\n---\n\n## Quick Check and Priorities\n\nSet **priority** by safety first, then time.\nControls stay separated in the locked bin during staging.\nYou separate controlled substances per policy every time.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What must you check before you start counting?\" %}\nAnswer it now. You should know it from this page.\n{% /checkpoint %}\n\nYou now know the **next step** in each moment.\nYou focus on accuracy, then speed.\nYour clear words help the pharmacist verify quickly.",
+              "description": "Day 1 handbook page for retail pharmacy technicians on filling, barcode check, and handoff."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Retail Pharmacy Tech: Safe Fills — Quick Recall Quiz",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://cdn.prod.website-files.com/6446b406fb0b3d847cb867cc/686ca57e2b1e47681a8fa6a4_thumb-680921022ff0667945586f89_iStock-2153040781.jpg",
+                        "label": "Match the NDC before you count."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://cdn.prod.website-files.com/640a2dd38b26e6890f8956a0/6966a0e1ded8727fe6c7ce33_bar%20code%20scanner.webp",
+                        "label": "Count first, then match the NDC."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://twistedsifter.com/wp-content/uploads/2025/07/ttfneol.jpg?w=1024",
+                        "label": "Only the pharmacist matches the NDC."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://www.logimaxwms.com/wp-content/uploads/2024/09/female-worker-finding-items-with-warehouse-rack-labels.jpg.webp",
+                        "label": "Match lot number, not the NDC."
+                      },
+                      {
+                        "id": "opt-e",
+                        "image": "https://www.thebarcodewarehouse.co.uk/Assets/Images/Content%20Pages/Resources/How%20to%20implement%20a%20barcode%20inventory%20system/How%20to%20implement%20a%20barcode%20inventory%20system%20webpage%20banner_small.png",
+                        "label": "Match the NDC after staging."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://cdn.prod.website-files.com/640a2dd38b26e6890f8956a0/6966a0e1ded8727fe6c7ce33_bar%20code%20scanner.webp",
+                        "label": "Scan the stock and the label."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://m.media-amazon.com/images/G/01/wg/lp/LEGO-LP/Storefont_v2/Home/wts-primesavings-desktop.png",
+                        "label": "Scan only the vial."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://www.thebarcodewarehouse.co.uk/Assets/Images/Content%20Pages/Resources/How%20to%20implement%20a%20barcode%20inventory%20system/How%20to%20implement%20a%20barcode%20inventory%20system%20webpage%20banner_small.png",
+                        "label": "Scan the shelf tag only."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://cobbdefense.com/wp-content/uploads/2025/04/969efaf1_c5d6_4fc5_9894_f2c9abbc79a4-969efaf1-c5d6-4fc5-9894-f2c9abbc79a4.jpg",
+                        "label": "Skip scanning if you are busy."
+                      },
+                      {
+                        "id": "opt-e",
+                        "image": "https://cobbdefense.com/wp-content/uploads/2025/04/946ee071_6f06_4b29_89e0_b26fc5655534-946ee071-6f06-4b29-89e0-b26fc5655534.jpg",
+                        "label": "Scan after handing it out."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://cdn.prod.website-files.com/6446b406fb0b3d847cb867cc/687de41836545c41a894c7b7_small676069b173b1feea2260638b_iStock-1927476884.jpg",
+                        "label": "Pharmacist verifies before dispense."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://twistedsifter.com/wp-content/uploads/2025/07/ttfneol.jpg?w=1024",
+                        "label": "You may hand out before verification."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://cdn.prod.website-files.com/6446b406fb0b3d847cb867cc/686cab45705bae0972f3de00_thumb6797f2956cba8e7de6d5f7f4_iStock-1491276743.jpg",
+                        "label": "Shift Lead does final verification."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://healthpartner1.wpengine.com/wp-content/uploads/2018/04/Insurance-Card-4.jpg",
+                        "label": "Patient verifies at pickup."
+                      },
+                      {
+                        "id": "opt-e",
+                        "image": "https://houseofdebt.org/wp-content/uploads/2-6.png",
+                        "label": "POS system verifies automatically."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can view the handbook on the side. Read the options slowly."
+              },
+              "description": "Warm-up check. You use key safety steps. You answer from what you just read."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort the Fill Checks at Riverbend Pharmacy",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-match-now",
+                    "name": "Must Match Before Staging",
+                    "color": "#0B7",
+                    "bgColor": "#E6FFF5",
+                    "borderColor": "#0B7",
+                    "description": "These safety checks must match now before you stage the basket."
+                  },
+                  {
+                    "id": "bin-hold-fix",
+                    "name": "Hold and Fix First",
+                    "color": "#E53935",
+                    "bgColor": "#FFECEC",
+                    "borderColor": "#E53935",
+                    "description": "These show a problem. You stop, document, and pull correct stock."
+                  },
+                  {
+                    "id": "bin-stage-rules",
+                    "name": "Stage and Handoff Rules",
+                    "color": "#2962FF",
+                    "bgColor": "#EAF1FF",
+                    "borderColor": "#2962FF",
+                    "description": "These are rules you follow when you stage and give handoff."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-ndc-match",
+                    "name": "NDC match before counting",
+                    "binId": "bin-match-now",
+                    "image": "https://ueeshop.ly200-cdn.com/u_file/UPBD/UPBD178/2208/products/17/324a5843b7.jpg?x-oss-process=image/quality,q_100/resize,m_lfit,h_640,w_640"
+                  },
+                  {
+                    "id": "item-barcode-scan-both",
+                    "name": "Barcode scan on stock and label",
+                    "binId": "bin-match-now",
+                    "image": "https://b1242040.smushcdn.com/1242040/wp-content/uploads/2014/02/USB-Barcode-Scanner.jpg?lossy=2&strip=1&avif=1"
+                  },
+                  {
+                    "id": "item-visual-check",
+                    "name": "Visual check of drug name, strength, form",
+                    "binId": "bin-match-now",
+                    "image": "https://images.unsplash.com/photo-1584791565158-a3da481054bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHx3YXJlaG91c2UlMjB0aWNrZXQlMjBwcmludGluZyUyMGFuZCUyMGxhYmVsaW5nfGVufDB8fHx8MTc3MjkxNDQwNXww&ixlib=rb-4.1.0&q=80&w=400"
+                  },
+                  {
+                    "id": "item-discrepancy-notes",
+                    "name": "Document discrepancies in system notes",
+                    "binId": "bin-hold-fix",
+                    "image": "https://codewp-media.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/03/02153304/barcode_patient_id_header___responsive_1200_500-1080x542.webp"
+                  },
+                  {
+                    "id": "item-pull-correct-stock",
+                    "name": "Pull the correct stock with the right NDC",
+                    "binId": "bin-hold-fix",
+                    "image": "https://ueeshop.ly200-cdn.com/u_file/UPBD/UPBD178/2208/products/17/ece81f0391.jpg?x-oss-process=image/quality,q_100/resize,m_lfit,h_640,w_640"
+                  },
+                  {
+                    "id": "item-no-handout-before-verification",
+                    "name": "Do not hand out medication before pharmacist verification",
+                    "binId": "bin-stage-rules",
+                    "image": "https://ueeshop.ly200-cdn.com/u_file/UPBD/UPBD178/2208/products/17/8bd626484c.jpg?x-oss-process=image/quality,q_100/resize,m_lfit,h_240,w_240"
+                  },
+                  {
+                    "id": "item-privacy-bag",
+                    "name": "Bag with the correct patient name facing in for privacy",
+                    "binId": "bin-stage-rules",
+                    "image": "https://ueeshop.ly200-cdn.com/u_file/UPBD/UPBD178/2208/products/17/9c99e97ee9.jpg?x-oss-process=image/quality,q_100/resize,m_lfit,h_640,w_640"
+                  },
+                  {
+                    "id": "item-controls-locked",
+                    "name": "Separate controlled substances in a locked bin during staging",
+                    "binId": "bin-stage-rules",
+                    "image": "https://s.alicdn.com/@sc04/kf/Hc0a278a28b9a41aa84012ab93e0437e9f.jpg_200x200.jpg"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check My Sorting",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items yet. Drag items into bins."
+                },
+                "helpTip": "Use the side panel. Match exact words. Read each bin description first."
+              },
+              "description": "You sort clear steps and issues. This keeps patients safe. You stage only safe, matching fills."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Retail Pharmacy Tech: Safe Fills — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner attempts each item, even if needs a hint."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy",
+                    "weight": 1,
+                    "description": "States the exact fact from the page for each objective."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Uses plain, short sentences that hit the key fact."
+                  }
+                ],
+                "persona": {
+                  "name": "Pharmacy Technician at the Fill Station",
+                  "role": "Pharmacy Technician",
+                  "style": "Friendly coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short, clear steps. Encourage success.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, I am ready to brief Priya on this amoxicillin fill. You give the short handoff now.",
+                  "setting": "Riverbend Pharmacy, fill station. Pharmacist-in-Charge Priya Narang is verifying at station A.",
+                  "summary": "You just filled amoxicillin 500 mg capsules. You did safety checks. You staged it for pharmacist verification and pickup."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-ndc",
+                    "label": "State the NDC matches the label.",
+                    "description": "You say the **NDC** on the stock matches the **NDC** on the label.",
+                    "completionSignal": "Learner states NDC match."
+                  },
+                  {
+                    "id": "obj-scan",
+                    "label": "State the barcode scan passed.",
+                    "description": "You say the **barcode scan** on stock and label passed.",
+                    "completionSignal": "Learner states barcode scan passed on stock and label."
+                  },
+                  {
+                    "id": "obj-visual",
+                    "label": "State the drug name, strength, and form match.",
+                    "description": "You say drug name, strength, and form match the label.",
+                    "completionSignal": "Learner states name, strength, and form match."
+                  },
+                  {
+                    "id": "obj-stage",
+                    "label": "State the basket is staged for pharmacist verification.",
+                    "description": "You say the basket is staged for pharmacist **verification** and pickup.",
+                    "completionSignal": "Learner states staged for pharmacist verification."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 3
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Brief the pharmacist before verification on a completed amoxicillin fill."
+            }
+          ],
+          "description": "You fill a prescription, run barcode checks, and prepare for pharmacist verification and pickup."
+        }
+      ],
+      "session": {
+        "goal": "Learn end-to-end retail pharmacy workflow: intake, data entry, adjudication, fill, verify, and dispense.",
+        "name": "Retail Pharmacy Tech: Safe Fills",
+        "role": "Pharmacy Technicians",
+        "cluster": "Healthcare Practitioners & Support",
+        "description": "Practice intake to dispense. Verify patient and prescription data, fill safely, and talk with patients using clear steps."
+      }
+    }
+  }
+}

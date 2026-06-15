@@ -1,0 +1,1922 @@
+{
+  "cluster": "Maintenance, Construction, & Skilled Trades",
+  "role": "Avionics Technician",
+  "variantIndex": 1,
+  "name": "Avionics Basics: Safe, Clean, Correct",
+  "description": "Practice safe power, tool control, and clean work on aircraft avionics tasks.",
+  "goal": "Build core habits: power safety, ESD, tool control, clean installs, and clear notes.",
+  "hasImage": true,
+  "imageUrl": "https://continentaltesting.com/wp-content/uploads/2017/06/cot-logo.png",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T18:13:55.520Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Use BITE and continuity checks to isolate and confirm a simple LRU fault.",
+        "name": "Troubleshoot a COM Radio Fault",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Avionics Basics: Safe, Clean, Correct — Day 1 Orientation",
+            "markdown": "## Avionics Basics: Safe, Clean, Correct — Day 1 Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Avionics Technician\" purpose=\"Restore a working COM radio for safe flight\" %}\nYou work at SkyBridge Maintenance Hangar in Bay 4.\nYou report to Lead Avionics Technician Priya Natarajan.\nYou coordinate ops checks with Captain Luis Romero on the flight deck.\n{% /role_snapshot %}\n\nYou focus on one goal.\nYou return COM radios to service so crews can talk.\nYou follow a clear sequence, without guessing.\n\n---\n\n## Why this task matters\n\nPilots need clear voice contact on every flight.\nA working COM radio supports ATC calls during taxi, climb, and landing.\nYour careful steps prevent repeat faults and delays.\n\n{% term_cards title=\"Key Avionics Terms\" %}\n- **Avionics Technicians** — Electronics specialists who maintain and repair aircraft systems.\n- **Work card** — The job document you follow and sign for each task.\n- **Fault code** — The number or text from BITE that points to a fault.\n- **BITE** — Built-In Test Equipment. The self-test in avionics that finds problems.\n- **LRU** — Line Replaceable Unit. A box you can remove and replace quickly.\n- **Ops check** — An operational test to confirm the system works.\n- **Priority** — The order you handle tasks based on safety and schedule.\n- **Handoff** — A short update to the next shift about status and next step.\n- **Next step** — The single action you plan to do after your current step.\n{% /term_cards %}\n\n{% spotlight title=\"Core Sequence\" eyebrow=\"Remember this order\" %}\nVerify → Isolate → Correct → Verify again.\nYou stay in this order for every COM radio squawk.\n{% /spotlight %}\n\n## Your shift moment: COM1 reports no transmit\n\nYou open the **work card** at 08:15 and read the squawk.\nThe pilot wrote, \"COM1 no transmit,\" at gate A12 yesterday at 17:40.\nYou note two past events in the history in the last 30 days.\n\n{% day_flow title=\"Troubleshoot a COM Radio Fault — Flow\" %}\n1. 08:15 — Read the squawk and recent notes in the work card.\n2. 08:20 — Set a power plan and ESD control before tests.\n3. 08:25 — Run COM radio BITE and record the fault code.\n4. 08:30 — Check the AMM fault table for the code meaning.\n5. 08:40 — Use continuity tests to decide LRU or wiring.\n6. 09:00 — Replace LRU if failed with correct part number.\n7. 09:20 — Perform an ops check with the flight deck.\n8. 09:30 — Record results and restore CBs and panels.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Power and ESD\" %}\nSet a clear power plan.\nTag needed circuit breakers.\nConnect your ESD wrist strap to a verified ground point before touching an LRU.\n{% /callout %}\n\n## Explain → Example → Ask\n\nYou verify the fault first.\nYou read the **work card**, then plan safe power and **ESD** control.\nYou run **BITE** and record the **fault code**.\n\nExample: You run BITE and see fault code 234.\nYou open the AMM fault table 23-51-00, page 4.\nIt says \"COM1 transmitter module fail.\"\n\nAsk: What do you do next?\nYou isolate the fault to the **LRU** or the wiring using continuity tests.\nYou only move on after you know which one fails.\n\n{% scenario_walkthrough title=\"Isolate and Correct — Step-by-Step\" scenario=\"COM1 no transmit after pilot report\" %}\n1. Verify: Read the work card and history. Confirm the squawk in the cockpit.\n2. Protect: Set power plan. Collar 2 circuit breakers and log them.\n3. Test: Run BITE. Record the fault code and time in notes.\n4. Look up: Open the AMM fault table. Match the fault code.\n5. Decide: Use continuity checks to choose LRU or wiring.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Tool and Document Control\" %}\n**Do:**\n- Use a calibrated multimeter set to continuity with 200 Ω range.\n- Record the fault code, time, and step number.\n- Replace only with the correct part number from the IPC.\n\n**Don't:**\n- Guess at settings not in the AMM.\n- Leave CBs open or panels off after tests.\n- Skip the ops check with the flight deck.\n{% /do_dont %}\n\nYou decide LRU vs wiring with data.\nA good harness shows less than 1 Ω on a short path under 1 meter.\nA failed path shows open or over 200 Ω on your meter.\n\nIf the **LRU** is failed, you replace it.\nUse the exact part number from the IPC, like 822-1234-001.\nTorque and latch per AMM in under 10 minutes.\n\nYou then run an **ops check** with Captain Luis Romero.\nSet COM1 to 121.500 and transmit for 5 seconds.\nYou confirm clear audio and correct side tone.\n\nYou close by restoring two CBs and the access panel with 12 fasteners.\nYou sign the **work card** and note the **next step** for any open items.\nYou give a clear **handoff** to Lead Avionics Technician Priya Natarajan if needed.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What comes first in the sequence: Verify, Isolate, Correct, or Verify again?\" %}\nThink about the flow you just read. Choose the first word.\n{% /checkpoint %}",
+            "description": "Day 1 handbook page for Avionics Technicians troubleshooting a COM radio fault using a verify–isolate–correct–verify loop with BITE and continuity checks."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Safe, Clean, Correct — COM Radio Fault",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://preview.redd.it/did-someone-say-fifi-v0-kcefr3jyxr5b1.jpg?width=640&crop=smart&auto=webp&s=7ac858c544b29ccbcb4fb00597629417606dbe0b",
+                      "label": "Look up the fault code in the AMM."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://www.blauparts.com/pub/media/magefan_blog/engine-oil-shelf-life-expiration-date-blauparts3.jpg",
+                      "label": "Guess the meaning from past jobs."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://image.slidesharecdn.com/communications-131220024125-phpapp01/75/B737-NG-Communications-70-2048.jpg",
+                      "label": "Ask the cabin crew to decide."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://media.istockphoto.com/id/539443310/photo/cockpit-radio-control-panel.jpg?s=612x612&w=0&k=20&c=bBAdcMugT9MfcCZCe_1wn_bvrURBXPC6_zcImOqkOaU=",
+                      "label": "Skip lookup if the radio lights up."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://cdn11.bigcommerce.com/s-q5rgh5tj4c/images/stencil/212x212/products/2093/1414/500B4-QT__91877.1692887657.PNG?c=1",
+                      "label": "Use the IPC for fault meanings."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://image.slidesharecdn.com/communications-131220024125-phpapp01/75/B737-NG-Communications-5-2048.jpg",
+                      "label": "Set a power plan and ESD first."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://allsportsystems.shop/cdn/shop/files/flight-simulator-panel-touchscreens-knobster.png?v=1738612922&width=1920",
+                      "label": "Run BITE before any power steps."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://data.militaryembedded.com/uploads/resize/320/200/external/data.militaryembedded.com/uploads/articles/wp/8800/photos-4022306556312066421.jpg",
+                      "label": "Have the pilot set power steps."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://i.etsystatic.com/45442140/r/il/ac562b/7273746296/il_300x300.7273746296_g10q.jpg",
+                      "label": "Skip ESD for quick tests."
+                    },
+                    {
+                      "id": "opt-2e",
+                      "image": "https://d29y7fsthxbb26.cloudfront.net/cache/218-200-/catalog/thumbnails/09-01631.jpg",
+                      "label": "Tag two circuit breakers for protection."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://www.pomonaelectronics.com/images/products/dmm-test-lead-set-with-right-angle-straight-plug-for-hand-held-meters-model-5907a.jpg",
+                      "label": "Use continuity to choose LRU or wiring."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://warwickts.com/cache/img/261/product|149&sz300x340&cp1&tn&ql1&fmjpg&bo&bc&sg6b33df2e94&ft1525693289&5519AReplacementTestLeadSet.jpg",
+                      "label": "Tap the LRU and retry BITE."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://www.pomonaelectronics.com/images/products/basic-electrical-dmm-test-lead-kit-model-5900a.jpg",
+                      "label": "Swap any similar part number."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://toolsweek.com/storage/2023/12/image-43-9.jpg",
+                      "label": "Use the ops check to choose."
+                    },
+                    {
+                      "id": "opt-3e",
+                      "image": "https://www.aviationtag.com/cdn/shop/files/Atag_B747_Kalitta-Air_Freisteller_Cardboard-Mockup_square_white.jpg?v=1769066211&width=1080",
+                      "label": "Ask cabin crew to decide wiring."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Tip: Read the question. Match the exact words from the page."
+            },
+            "description": "You just read the Day 1 page. Answer by recalling one clear fact. You can check the side panel. Keep your pace. You’ve got this."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Steps: Early Diagnose vs Final Fix",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-verify-isolate",
+                  "name": "Verify/Isolate Steps",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EC",
+                  "borderColor": "#0B6E4F",
+                  "description": "Early steps that confirm the fault and separate LRU vs wiring."
+                },
+                {
+                  "id": "bin-correct-verify",
+                  "name": "Correct/Verify Steps",
+                  "color": "#1F4DB3",
+                  "bgColor": "#E8F0FF",
+                  "borderColor": "#1F4DB3",
+                  "description": "Final steps that fix the issue and prove the radio works."
+                },
+                {
+                  "id": "task-3-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-read-work-card",
+                  "name": "Read the work card and history",
+                  "binId": "bin-verify-isolate",
+                  "image": "https://images.squarespace-cdn.com/content/v1/5230e9f8e4b06ab69d1d8068/1666303010436-ZZLLVPGEFMVJHZ8KQDVO/20200820_110549.jpg"
+                },
+                {
+                  "id": "item-power-esd",
+                  "name": "Set a power plan and ESD control",
+                  "binId": "bin-verify-isolate",
+                  "image": "https://elimstat.com/wp-content/uploads/2015/10/4720-Series-Bench-Mounted-Common-Point-Ground-for-ESD-Elimstat.jpg"
+                },
+                {
+                  "id": "item-run-bite-record-code",
+                  "name": "Run BITE and record the fault code",
+                  "binId": "bin-verify-isolate",
+                  "image": "https://media.istockphoto.com/id/539443310/photo/cockpit-radio-control-panel.jpg?s=612x612&w=0&k=20&c=bBAdcMugT9MfcCZCe_1wn_bvrURBXPC6_zcImOqkOaU="
+                },
+                {
+                  "id": "item-amm-fault-table",
+                  "name": "Check the AMM fault table for the code meaning",
+                  "binId": "bin-verify-isolate",
+                  "image": "https://preview.redd.it/did-someone-say-fifi-v0-kcefr3jyxr5b1.jpg?width=640&crop=smart&auto=webp&s=7ac858c544b29ccbcb4fb00597629417606dbe0b"
+                },
+                {
+                  "id": "item-continuity-decide",
+                  "name": "Use continuity tests to decide LRU or wiring",
+                  "binId": "bin-verify-isolate",
+                  "image": "https://toolsweek.com/storage/2023/12/image-43-12.jpg"
+                },
+                {
+                  "id": "item-replace-lru-ipc",
+                  "name": "Replace LRU with correct IPC part number",
+                  "binId": "bin-correct-verify",
+                  "image": "https://cdn11.bigcommerce.com/s-jifykode7m/images/stencil/500w/products/3041/142658/SGP10974_136_main__07648.1636433413.jpg?c=1"
+                },
+                {
+                  "id": "item-ops-check",
+                  "name": "Perform an ops check with the flight deck",
+                  "binId": "bin-correct-verify",
+                  "image": "https://media.istockphoto.com/id/539443310/photo/cockpit-radio-control-panel.jpg?s=612x612&w=0&k=20&c=bBAdcMugT9MfcCZCe_1wn_bvrURBXPC6_zcImOqkOaU="
+                },
+                {
+                  "id": "item-restore-sign",
+                  "name": "Restore CBs and panels, then sign the work card",
+                  "binId": "bin-correct-verify",
+                  "image": "https://cdn11.bigcommerce.com/s-jifykode7m/images/stencil/500w/products/3041/142658/SGP10974_136_main__07648.1636433413.jpg?c=1"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sort",
+                "itemsHeading": "Drag each action into the correct bin",
+                "emptyStateMessage": "No items yet. Items will load here."
+              },
+              "helpTip": "Why: This keeps work safe and correct. What: Sort each action. How: Drag each item into the best-fit bin."
+            },
+            "description": "You sort actions into two bins. This builds a clear workflow. You use the reference panel to help you succeed."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Avionics Basics: Safe, Clean, Correct — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 16,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "rubric-effort",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner answers each prompt with a short, clear statement."
+                },
+                {
+                  "id": "rubric-sequence",
+                  "key": "sequence",
+                  "weight": 3,
+                  "description": "Learner gives the exact order without extra steps."
+                },
+                {
+                  "id": "rubric-lookup",
+                  "key": "lookup",
+                  "weight": 2,
+                  "description": "Learner names AMM fault table for fault code meaning."
+                },
+                {
+                  "id": "rubric-restore",
+                  "key": "restore",
+                  "weight": 2,
+                  "description": "Learner states restore steps and signing the work card."
+                },
+                {
+                  "id": "rubric-next",
+                  "key": "next",
+                  "weight": 2,
+                  "description": "Learner states power plan and ESD control before BITE."
+                }
+              ],
+              "persona": {
+                "name": "Lead Avionics Technician Priya Natarajan",
+                "role": "Lead Avionics Technician",
+                "style": "Friendly, calm coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences and clear steps. Encourage and confirm progress.",
+                "voice": {
+                  "energy": "warm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey. Quick plan check before you start. What comes first in our flow?",
+                "setting": "You stand at Bay 4. You speak with the lead before testing. You will also report after the fix.",
+                "summary": "You practice safe steps to troubleshoot a COM radio fault. You say the core order. You name the right document for a fault code. You state restore and notes steps. You choose the best next step."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-sequence",
+                  "label": "State the sequence order",
+                  "description": "Say the exact order: Verify → Isolate → Correct → Verify again.",
+                  "completionSignal": "Learner states the sequence in the correct order."
+                },
+                {
+                  "id": "obj-lookup",
+                  "label": "State the lookup rule",
+                  "description": "Say where you look up a fault code: the AMM fault table.",
+                  "completionSignal": "Learner says AMM fault table."
+                },
+                {
+                  "id": "obj-restore-doc",
+                  "label": "State restore and documentation steps",
+                  "description": "Say you restore CBs and panels, then record results and sign the work card.",
+                  "completionSignal": "Learner mentions restoring CBs and panels, and signing the work card."
+                },
+                {
+                  "id": "obj-next-step",
+                  "label": "Best next step for COM radio fault",
+                  "description": "Say you set a power plan and ESD control before running BITE.",
+                  "completionSignal": "Learner says to set power plan and ESD control before BITE."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short coaching chat to recall the safe troubleshoot flow for a COM radio fault."
+          }
+        ],
+        "description": "Learn a simple verify–isolate–correct–verify loop for a COM radio squawk."
+      },
+      {
+        "goal": "Use BITE and continuity checks to isolate and confirm a simple LRU fault.",
+        "name": "Troubleshoot a COM Radio Fault",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Avionics Basics: Safe, Clean, Correct — Day 1 Orientation",
+            "markdown": "## Avionics Basics: Safe, Clean, Correct — Day 1 Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Avionics Technician\" purpose=\"Restore a working COM radio for safe flight\" %}\nYou work at SkyBridge Maintenance Hangar in Bay 4.\nYou report to Lead Avionics Technician Priya Natarajan.\nYou coordinate ops checks with Captain Luis Romero on the flight deck.\n{% /role_snapshot %}\n\nYou focus on one goal.\nYou return COM radios to service so crews can talk.\nYou follow a clear sequence, without guessing.\n\n---\n\n## Why this task matters\n\nPilots need clear voice contact on every flight.\nA working COM radio supports ATC calls during taxi, climb, and landing.\nYour careful steps prevent repeat faults and delays.\n\n{% term_cards title=\"Key Avionics Terms\" %}\n- **Avionics Technicians** — Electronics specialists who maintain and repair aircraft systems.\n- **Work card** — The job document you follow and sign for each task.\n- **Fault code** — The number or text from BITE that points to a fault.\n- **BITE** — Built-In Test Equipment. The self-test in avionics that finds problems.\n- **LRU** — Line Replaceable Unit. A box you can remove and replace quickly.\n- **Ops check** — An operational test to confirm the system works.\n- **Priority** — The order you handle tasks based on safety and schedule.\n- **Handoff** — A short update to the next shift about status and next step.\n- **Next step** — The single action you plan to do after your current step.\n{% /term_cards %}\n\n{% spotlight title=\"Core Sequence\" eyebrow=\"Remember this order\" %}\nVerify → Isolate → Correct → Verify again.\nYou stay in this order for every COM radio squawk.\n{% /spotlight %}\n\n## Your shift moment: COM1 reports no transmit\n\nYou open the **work card** at 08:15 and read the squawk.\nThe pilot wrote, \"COM1 no transmit,\" at gate A12 yesterday at 17:40.\nYou note two past events in the history in the last 30 days.\n\n{% day_flow title=\"Troubleshoot a COM Radio Fault — Flow\" %}\n1. 08:15 — Read the squawk and recent notes in the work card.\n2. 08:20 — Set a power plan and ESD control before tests.\n3. 08:25 — Run COM radio BITE and record the fault code.\n4. 08:30 — Check the AMM fault table for the code meaning.\n5. 08:40 — Use continuity tests to decide LRU or wiring.\n6. 09:00 — Replace LRU if failed with correct part number.\n7. 09:20 — Perform an ops check with the flight deck.\n8. 09:30 — Record results and restore CBs and panels.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Power and ESD\" %}\nSet a clear power plan.\nTag needed circuit breakers.\nConnect your ESD wrist strap to a verified ground point before touching an LRU.\n{% /callout %}\n\n## Explain → Example → Ask\n\nYou verify the fault first.\nYou read the **work card**, then plan safe power and **ESD** control.\nYou run **BITE** and record the **fault code**.\n\nExample: You run BITE and see fault code 234.\nYou open the AMM fault table 23-51-00, page 4.\nIt says \"COM1 transmitter module fail.\"\n\nAsk: What do you do next?\nYou isolate the fault to the **LRU** or the wiring using continuity tests.\nYou only move on after you know which one fails.\n\n{% scenario_walkthrough title=\"Isolate and Correct — Step-by-Step\" scenario=\"COM1 no transmit after pilot report\" %}\n1. Verify: Read the work card and history. Confirm the squawk in the cockpit.\n2. Protect: Set power plan. Collar 2 circuit breakers and log them.\n3. Test: Run BITE. Record the fault code and time in notes.\n4. Look up: Open the AMM fault table. Match the fault code.\n5. Decide: Use continuity checks to choose LRU or wiring.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Tool and Document Control\" %}\n**Do:**\n- Use a calibrated multimeter set to continuity with 200 Ω range.\n- Record the fault code, time, and step number.\n- Replace only with the correct part number from the IPC.\n\n**Don't:**\n- Guess at settings not in the AMM.\n- Leave CBs open or panels off after tests.\n- Skip the ops check with the flight deck.\n{% /do_dont %}\n\nYou decide LRU vs wiring with data.\nA good harness shows less than 1 Ω on a short path under 1 meter.\nA failed path shows open or over 200 Ω on your meter.\n\nIf the **LRU** is failed, you replace it.\nUse the exact part number from the IPC, like 822-1234-001.\nTorque and latch per AMM in under 10 minutes.\n\nYou then run an **ops check** with Captain Luis Romero.\nSet COM1 to 121.500 and transmit for 5 seconds.\nYou confirm clear audio and correct side tone.\n\nYou close by restoring two CBs and the access panel with 12 fasteners.\nYou sign the **work card** and note the **next step** for any open items.\nYou give a clear **handoff** to Lead Avionics Technician Priya Natarajan if needed.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What comes first in the sequence: Verify, Isolate, Correct, or Verify again?\" %}\nThink about the flow you just read. Choose the first word.\n{% /checkpoint %}",
+            "description": "Day 1 handbook page for Avionics Technicians troubleshooting a COM radio fault using a verify–isolate–correct–verify loop with BITE and continuity checks."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Safe, Clean, Correct — COM Radio Fault",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://preview.redd.it/did-someone-say-fifi-v0-kcefr3jyxr5b1.jpg?width=640&crop=smart&auto=webp&s=7ac858c544b29ccbcb4fb00597629417606dbe0b",
+                      "label": "Look up the fault code in the AMM."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://www.blauparts.com/pub/media/magefan_blog/engine-oil-shelf-life-expiration-date-blauparts3.jpg",
+                      "label": "Guess the meaning from past jobs."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://image.slidesharecdn.com/communications-131220024125-phpapp01/75/B737-NG-Communications-70-2048.jpg",
+                      "label": "Ask the cabin crew to decide."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://media.istockphoto.com/id/539443310/photo/cockpit-radio-control-panel.jpg?s=612x612&w=0&k=20&c=bBAdcMugT9MfcCZCe_1wn_bvrURBXPC6_zcImOqkOaU=",
+                      "label": "Skip lookup if the radio lights up."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://cdn11.bigcommerce.com/s-q5rgh5tj4c/images/stencil/212x212/products/2093/1414/500B4-QT__91877.1692887657.PNG?c=1",
+                      "label": "Use the IPC for fault meanings."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://image.slidesharecdn.com/communications-131220024125-phpapp01/75/B737-NG-Communications-5-2048.jpg",
+                      "label": "Set a power plan and ESD first."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://allsportsystems.shop/cdn/shop/files/flight-simulator-panel-touchscreens-knobster.png?v=1738612922&width=1920",
+                      "label": "Run BITE before any power steps."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://data.militaryembedded.com/uploads/resize/320/200/external/data.militaryembedded.com/uploads/articles/wp/8800/photos-4022306556312066421.jpg",
+                      "label": "Have the pilot set power steps."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://i.etsystatic.com/45442140/r/il/ac562b/7273746296/il_300x300.7273746296_g10q.jpg",
+                      "label": "Skip ESD for quick tests."
+                    },
+                    {
+                      "id": "opt-2e",
+                      "image": "https://d29y7fsthxbb26.cloudfront.net/cache/218-200-/catalog/thumbnails/09-01631.jpg",
+                      "label": "Tag two circuit breakers for protection."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://www.pomonaelectronics.com/images/products/dmm-test-lead-set-with-right-angle-straight-plug-for-hand-held-meters-model-5907a.jpg",
+                      "label": "Use continuity to choose LRU or wiring."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://warwickts.com/cache/img/261/product|149&sz300x340&cp1&tn&ql1&fmjpg&bo&bc&sg6b33df2e94&ft1525693289&5519AReplacementTestLeadSet.jpg",
+                      "label": "Tap the LRU and retry BITE."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://www.pomonaelectronics.com/images/products/basic-electrical-dmm-test-lead-kit-model-5900a.jpg",
+                      "label": "Swap any similar part number."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://toolsweek.com/storage/2023/12/image-43-9.jpg",
+                      "label": "Use the ops check to choose."
+                    },
+                    {
+                      "id": "opt-3e",
+                      "image": "https://www.aviationtag.com/cdn/shop/files/Atag_B747_Kalitta-Air_Freisteller_Cardboard-Mockup_square_white.jpg?v=1769066211&width=1080",
+                      "label": "Ask cabin crew to decide wiring."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Tip: Read the question. Match the exact words from the page."
+            },
+            "description": "You just read the Day 1 page. Answer by recalling one clear fact. You can check the side panel. Keep your pace. You’ve got this."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Steps: Early Diagnose vs Final Fix",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-verify-isolate",
+                  "name": "Verify/Isolate Steps",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EC",
+                  "borderColor": "#0B6E4F",
+                  "description": "Early steps that confirm the fault and separate LRU vs wiring."
+                },
+                {
+                  "id": "bin-correct-verify",
+                  "name": "Correct/Verify Steps",
+                  "color": "#1F4DB3",
+                  "bgColor": "#E8F0FF",
+                  "borderColor": "#1F4DB3",
+                  "description": "Final steps that fix the issue and prove the radio works."
+                },
+                {
+                  "id": "task-3-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-read-work-card",
+                  "name": "Read the work card and history",
+                  "binId": "bin-verify-isolate",
+                  "image": "https://images.squarespace-cdn.com/content/v1/5230e9f8e4b06ab69d1d8068/1666303010436-ZZLLVPGEFMVJHZ8KQDVO/20200820_110549.jpg"
+                },
+                {
+                  "id": "item-power-esd",
+                  "name": "Set a power plan and ESD control",
+                  "binId": "bin-verify-isolate",
+                  "image": "https://elimstat.com/wp-content/uploads/2015/10/4720-Series-Bench-Mounted-Common-Point-Ground-for-ESD-Elimstat.jpg"
+                },
+                {
+                  "id": "item-run-bite-record-code",
+                  "name": "Run BITE and record the fault code",
+                  "binId": "bin-verify-isolate",
+                  "image": "https://media.istockphoto.com/id/539443310/photo/cockpit-radio-control-panel.jpg?s=612x612&w=0&k=20&c=bBAdcMugT9MfcCZCe_1wn_bvrURBXPC6_zcImOqkOaU="
+                },
+                {
+                  "id": "item-amm-fault-table",
+                  "name": "Check the AMM fault table for the code meaning",
+                  "binId": "bin-verify-isolate",
+                  "image": "https://preview.redd.it/did-someone-say-fifi-v0-kcefr3jyxr5b1.jpg?width=640&crop=smart&auto=webp&s=7ac858c544b29ccbcb4fb00597629417606dbe0b"
+                },
+                {
+                  "id": "item-continuity-decide",
+                  "name": "Use continuity tests to decide LRU or wiring",
+                  "binId": "bin-verify-isolate",
+                  "image": "https://toolsweek.com/storage/2023/12/image-43-12.jpg"
+                },
+                {
+                  "id": "item-replace-lru-ipc",
+                  "name": "Replace LRU with correct IPC part number",
+                  "binId": "bin-correct-verify",
+                  "image": "https://cdn11.bigcommerce.com/s-jifykode7m/images/stencil/500w/products/3041/142658/SGP10974_136_main__07648.1636433413.jpg?c=1"
+                },
+                {
+                  "id": "item-ops-check",
+                  "name": "Perform an ops check with the flight deck",
+                  "binId": "bin-correct-verify",
+                  "image": "https://media.istockphoto.com/id/539443310/photo/cockpit-radio-control-panel.jpg?s=612x612&w=0&k=20&c=bBAdcMugT9MfcCZCe_1wn_bvrURBXPC6_zcImOqkOaU="
+                },
+                {
+                  "id": "item-restore-sign",
+                  "name": "Restore CBs and panels, then sign the work card",
+                  "binId": "bin-correct-verify",
+                  "image": "https://cdn11.bigcommerce.com/s-jifykode7m/images/stencil/500w/products/3041/142658/SGP10974_136_main__07648.1636433413.jpg?c=1"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sort",
+                "itemsHeading": "Drag each action into the correct bin",
+                "emptyStateMessage": "No items yet. Items will load here."
+              },
+              "helpTip": "Why: This keeps work safe and correct. What: Sort each action. How: Drag each item into the best-fit bin."
+            },
+            "description": "You sort actions into two bins. This builds a clear workflow. You use the reference panel to help you succeed."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Avionics Basics: Safe, Clean, Correct — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 16,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "rubric-effort",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner answers each prompt with a short, clear statement."
+                },
+                {
+                  "id": "rubric-sequence",
+                  "key": "sequence",
+                  "weight": 3,
+                  "description": "Learner gives the exact order without extra steps."
+                },
+                {
+                  "id": "rubric-lookup",
+                  "key": "lookup",
+                  "weight": 2,
+                  "description": "Learner names AMM fault table for fault code meaning."
+                },
+                {
+                  "id": "rubric-restore",
+                  "key": "restore",
+                  "weight": 2,
+                  "description": "Learner states restore steps and signing the work card."
+                },
+                {
+                  "id": "rubric-next",
+                  "key": "next",
+                  "weight": 2,
+                  "description": "Learner states power plan and ESD control before BITE."
+                }
+              ],
+              "persona": {
+                "name": "Lead Avionics Technician Priya Natarajan",
+                "role": "Lead Avionics Technician",
+                "style": "Friendly, calm coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences and clear steps. Encourage and confirm progress.",
+                "voice": {
+                  "energy": "warm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey. Quick plan check before you start. What comes first in our flow?",
+                "setting": "You stand at Bay 4. You speak with the lead before testing. You will also report after the fix.",
+                "summary": "You practice safe steps to troubleshoot a COM radio fault. You say the core order. You name the right document for a fault code. You state restore and notes steps. You choose the best next step."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-sequence",
+                  "label": "State the sequence order",
+                  "description": "Say the exact order: Verify → Isolate → Correct → Verify again.",
+                  "completionSignal": "Learner states the sequence in the correct order."
+                },
+                {
+                  "id": "obj-lookup",
+                  "label": "State the lookup rule",
+                  "description": "Say where you look up a fault code: the AMM fault table.",
+                  "completionSignal": "Learner says AMM fault table."
+                },
+                {
+                  "id": "obj-restore-doc",
+                  "label": "State restore and documentation steps",
+                  "description": "Say you restore CBs and panels, then record results and sign the work card.",
+                  "completionSignal": "Learner mentions restoring CBs and panels, and signing the work card."
+                },
+                {
+                  "id": "obj-next-step",
+                  "label": "Best next step for COM radio fault",
+                  "description": "Say you set a power plan and ESD control before running BITE.",
+                  "completionSignal": "Learner says to set power plan and ESD control before BITE."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short coaching chat to recall the safe troubleshoot flow for a COM radio fault."
+          }
+        ],
+        "description": "Learn a simple verify–isolate–correct–verify loop for a COM radio squawk."
+      },
+      {
+        "goal": "Use BITE and continuity checks to isolate and confirm a simple LRU fault.",
+        "name": "Troubleshoot a COM Radio Fault",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Avionics Basics: Safe, Clean, Correct — Day 1 Orientation",
+            "markdown": "## Avionics Basics: Safe, Clean, Correct — Day 1 Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Avionics Technician\" purpose=\"Restore a working COM radio for safe flight\" %}\nYou work at SkyBridge Maintenance Hangar in Bay 4.\nYou report to Lead Avionics Technician Priya Natarajan.\nYou coordinate ops checks with Captain Luis Romero on the flight deck.\n{% /role_snapshot %}\n\nYou focus on one goal.\nYou return COM radios to service so crews can talk.\nYou follow a clear sequence, without guessing.\n\n---\n\n## Why this task matters\n\nPilots need clear voice contact on every flight.\nA working COM radio supports ATC calls during taxi, climb, and landing.\nYour careful steps prevent repeat faults and delays.\n\n{% term_cards title=\"Key Avionics Terms\" %}\n- **Avionics Technicians** — Electronics specialists who maintain and repair aircraft systems.\n- **Work card** — The job document you follow and sign for each task.\n- **Fault code** — The number or text from BITE that points to a fault.\n- **BITE** — Built-In Test Equipment. The self-test in avionics that finds problems.\n- **LRU** — Line Replaceable Unit. A box you can remove and replace quickly.\n- **Ops check** — An operational test to confirm the system works.\n- **Priority** — The order you handle tasks based on safety and schedule.\n- **Handoff** — A short update to the next shift about status and next step.\n- **Next step** — The single action you plan to do after your current step.\n{% /term_cards %}\n\n{% spotlight title=\"Core Sequence\" eyebrow=\"Remember this order\" %}\nVerify → Isolate → Correct → Verify again.\nYou stay in this order for every COM radio squawk.\n{% /spotlight %}\n\n## Your shift moment: COM1 reports no transmit\n\nYou open the **work card** at 08:15 and read the squawk.\nThe pilot wrote, \"COM1 no transmit,\" at gate A12 yesterday at 17:40.\nYou note two past events in the history in the last 30 days.\n\n{% day_flow title=\"Troubleshoot a COM Radio Fault — Flow\" %}\n1. 08:15 — Read the squawk and recent notes in the work card.\n2. 08:20 — Set a power plan and ESD control before tests.\n3. 08:25 — Run COM radio BITE and record the fault code.\n4. 08:30 — Check the AMM fault table for the code meaning.\n5. 08:40 — Use continuity tests to decide LRU or wiring.\n6. 09:00 — Replace LRU if failed with correct part number.\n7. 09:20 — Perform an ops check with the flight deck.\n8. 09:30 — Record results and restore CBs and panels.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Power and ESD\" %}\nSet a clear power plan.\nTag needed circuit breakers.\nConnect your ESD wrist strap to a verified ground point before touching an LRU.\n{% /callout %}\n\n## Explain → Example → Ask\n\nYou verify the fault first.\nYou read the **work card**, then plan safe power and **ESD** control.\nYou run **BITE** and record the **fault code**.\n\nExample: You run BITE and see fault code 234.\nYou open the AMM fault table 23-51-00, page 4.\nIt says \"COM1 transmitter module fail.\"\n\nAsk: What do you do next?\nYou isolate the fault to the **LRU** or the wiring using continuity tests.\nYou only move on after you know which one fails.\n\n{% scenario_walkthrough title=\"Isolate and Correct — Step-by-Step\" scenario=\"COM1 no transmit after pilot report\" %}\n1. Verify: Read the work card and history. Confirm the squawk in the cockpit.\n2. Protect: Set power plan. Collar 2 circuit breakers and log them.\n3. Test: Run BITE. Record the fault code and time in notes.\n4. Look up: Open the AMM fault table. Match the fault code.\n5. Decide: Use continuity checks to choose LRU or wiring.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Tool and Document Control\" %}\n**Do:**\n- Use a calibrated multimeter set to continuity with 200 Ω range.\n- Record the fault code, time, and step number.\n- Replace only with the correct part number from the IPC.\n\n**Don't:**\n- Guess at settings not in the AMM.\n- Leave CBs open or panels off after tests.\n- Skip the ops check with the flight deck.\n{% /do_dont %}\n\nYou decide LRU vs wiring with data.\nA good harness shows less than 1 Ω on a short path under 1 meter.\nA failed path shows open or over 200 Ω on your meter.\n\nIf the **LRU** is failed, you replace it.\nUse the exact part number from the IPC, like 822-1234-001.\nTorque and latch per AMM in under 10 minutes.\n\nYou then run an **ops check** with Captain Luis Romero.\nSet COM1 to 121.500 and transmit for 5 seconds.\nYou confirm clear audio and correct side tone.\n\nYou close by restoring two CBs and the access panel with 12 fasteners.\nYou sign the **work card** and note the **next step** for any open items.\nYou give a clear **handoff** to Lead Avionics Technician Priya Natarajan if needed.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What comes first in the sequence: Verify, Isolate, Correct, or Verify again?\" %}\nThink about the flow you just read. Choose the first word.\n{% /checkpoint %}",
+            "description": "Day 1 handbook page for Avionics Technicians troubleshooting a COM radio fault using a verify–isolate–correct–verify loop with BITE and continuity checks."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Safe, Clean, Correct — COM Radio Fault",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://preview.redd.it/did-someone-say-fifi-v0-kcefr3jyxr5b1.jpg?width=640&crop=smart&auto=webp&s=7ac858c544b29ccbcb4fb00597629417606dbe0b",
+                      "label": "Look up the fault code in the AMM."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://www.blauparts.com/pub/media/magefan_blog/engine-oil-shelf-life-expiration-date-blauparts3.jpg",
+                      "label": "Guess the meaning from past jobs."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://image.slidesharecdn.com/communications-131220024125-phpapp01/75/B737-NG-Communications-70-2048.jpg",
+                      "label": "Ask the cabin crew to decide."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://media.istockphoto.com/id/539443310/photo/cockpit-radio-control-panel.jpg?s=612x612&w=0&k=20&c=bBAdcMugT9MfcCZCe_1wn_bvrURBXPC6_zcImOqkOaU=",
+                      "label": "Skip lookup if the radio lights up."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://cdn11.bigcommerce.com/s-q5rgh5tj4c/images/stencil/212x212/products/2093/1414/500B4-QT__91877.1692887657.PNG?c=1",
+                      "label": "Use the IPC for fault meanings."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://image.slidesharecdn.com/communications-131220024125-phpapp01/75/B737-NG-Communications-5-2048.jpg",
+                      "label": "Set a power plan and ESD first."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://allsportsystems.shop/cdn/shop/files/flight-simulator-panel-touchscreens-knobster.png?v=1738612922&width=1920",
+                      "label": "Run BITE before any power steps."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://data.militaryembedded.com/uploads/resize/320/200/external/data.militaryembedded.com/uploads/articles/wp/8800/photos-4022306556312066421.jpg",
+                      "label": "Have the pilot set power steps."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://i.etsystatic.com/45442140/r/il/ac562b/7273746296/il_300x300.7273746296_g10q.jpg",
+                      "label": "Skip ESD for quick tests."
+                    },
+                    {
+                      "id": "opt-2e",
+                      "image": "https://d29y7fsthxbb26.cloudfront.net/cache/218-200-/catalog/thumbnails/09-01631.jpg",
+                      "label": "Tag two circuit breakers for protection."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://www.pomonaelectronics.com/images/products/dmm-test-lead-set-with-right-angle-straight-plug-for-hand-held-meters-model-5907a.jpg",
+                      "label": "Use continuity to choose LRU or wiring."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://warwickts.com/cache/img/261/product|149&sz300x340&cp1&tn&ql1&fmjpg&bo&bc&sg6b33df2e94&ft1525693289&5519AReplacementTestLeadSet.jpg",
+                      "label": "Tap the LRU and retry BITE."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://www.pomonaelectronics.com/images/products/basic-electrical-dmm-test-lead-kit-model-5900a.jpg",
+                      "label": "Swap any similar part number."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://toolsweek.com/storage/2023/12/image-43-9.jpg",
+                      "label": "Use the ops check to choose."
+                    },
+                    {
+                      "id": "opt-3e",
+                      "image": "https://www.aviationtag.com/cdn/shop/files/Atag_B747_Kalitta-Air_Freisteller_Cardboard-Mockup_square_white.jpg?v=1769066211&width=1080",
+                      "label": "Ask cabin crew to decide wiring."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Tip: Read the question. Match the exact words from the page."
+            },
+            "description": "You just read the Day 1 page. Answer by recalling one clear fact. You can check the side panel. Keep your pace. You’ve got this."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Steps: Early Diagnose vs Final Fix",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-verify-isolate",
+                  "name": "Verify/Isolate Steps",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EC",
+                  "borderColor": "#0B6E4F",
+                  "description": "Early steps that confirm the fault and separate LRU vs wiring."
+                },
+                {
+                  "id": "bin-correct-verify",
+                  "name": "Correct/Verify Steps",
+                  "color": "#1F4DB3",
+                  "bgColor": "#E8F0FF",
+                  "borderColor": "#1F4DB3",
+                  "description": "Final steps that fix the issue and prove the radio works."
+                },
+                {
+                  "id": "task-3-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-read-work-card",
+                  "name": "Read the work card and history",
+                  "binId": "bin-verify-isolate",
+                  "image": "https://images.squarespace-cdn.com/content/v1/5230e9f8e4b06ab69d1d8068/1666303010436-ZZLLVPGEFMVJHZ8KQDVO/20200820_110549.jpg"
+                },
+                {
+                  "id": "item-power-esd",
+                  "name": "Set a power plan and ESD control",
+                  "binId": "bin-verify-isolate",
+                  "image": "https://elimstat.com/wp-content/uploads/2015/10/4720-Series-Bench-Mounted-Common-Point-Ground-for-ESD-Elimstat.jpg"
+                },
+                {
+                  "id": "item-run-bite-record-code",
+                  "name": "Run BITE and record the fault code",
+                  "binId": "bin-verify-isolate",
+                  "image": "https://media.istockphoto.com/id/539443310/photo/cockpit-radio-control-panel.jpg?s=612x612&w=0&k=20&c=bBAdcMugT9MfcCZCe_1wn_bvrURBXPC6_zcImOqkOaU="
+                },
+                {
+                  "id": "item-amm-fault-table",
+                  "name": "Check the AMM fault table for the code meaning",
+                  "binId": "bin-verify-isolate",
+                  "image": "https://preview.redd.it/did-someone-say-fifi-v0-kcefr3jyxr5b1.jpg?width=640&crop=smart&auto=webp&s=7ac858c544b29ccbcb4fb00597629417606dbe0b"
+                },
+                {
+                  "id": "item-continuity-decide",
+                  "name": "Use continuity tests to decide LRU or wiring",
+                  "binId": "bin-verify-isolate",
+                  "image": "https://toolsweek.com/storage/2023/12/image-43-12.jpg"
+                },
+                {
+                  "id": "item-replace-lru-ipc",
+                  "name": "Replace LRU with correct IPC part number",
+                  "binId": "bin-correct-verify",
+                  "image": "https://cdn11.bigcommerce.com/s-jifykode7m/images/stencil/500w/products/3041/142658/SGP10974_136_main__07648.1636433413.jpg?c=1"
+                },
+                {
+                  "id": "item-ops-check",
+                  "name": "Perform an ops check with the flight deck",
+                  "binId": "bin-correct-verify",
+                  "image": "https://media.istockphoto.com/id/539443310/photo/cockpit-radio-control-panel.jpg?s=612x612&w=0&k=20&c=bBAdcMugT9MfcCZCe_1wn_bvrURBXPC6_zcImOqkOaU="
+                },
+                {
+                  "id": "item-restore-sign",
+                  "name": "Restore CBs and panels, then sign the work card",
+                  "binId": "bin-correct-verify",
+                  "image": "https://cdn11.bigcommerce.com/s-jifykode7m/images/stencil/500w/products/3041/142658/SGP10974_136_main__07648.1636433413.jpg?c=1"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sort",
+                "itemsHeading": "Drag each action into the correct bin",
+                "emptyStateMessage": "No items yet. Items will load here."
+              },
+              "helpTip": "Why: This keeps work safe and correct. What: Sort each action. How: Drag each item into the best-fit bin."
+            },
+            "description": "You sort actions into two bins. This builds a clear workflow. You use the reference panel to help you succeed."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Avionics Basics: Safe, Clean, Correct — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 16,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "rubric-effort",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner answers each prompt with a short, clear statement."
+                },
+                {
+                  "id": "rubric-sequence",
+                  "key": "sequence",
+                  "weight": 3,
+                  "description": "Learner gives the exact order without extra steps."
+                },
+                {
+                  "id": "rubric-lookup",
+                  "key": "lookup",
+                  "weight": 2,
+                  "description": "Learner names AMM fault table for fault code meaning."
+                },
+                {
+                  "id": "rubric-restore",
+                  "key": "restore",
+                  "weight": 2,
+                  "description": "Learner states restore steps and signing the work card."
+                },
+                {
+                  "id": "rubric-next",
+                  "key": "next",
+                  "weight": 2,
+                  "description": "Learner states power plan and ESD control before BITE."
+                }
+              ],
+              "persona": {
+                "name": "Lead Avionics Technician Priya Natarajan",
+                "role": "Lead Avionics Technician",
+                "style": "Friendly, calm coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences and clear steps. Encourage and confirm progress.",
+                "voice": {
+                  "energy": "warm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey. Quick plan check before you start. What comes first in our flow?",
+                "setting": "You stand at Bay 4. You speak with the lead before testing. You will also report after the fix.",
+                "summary": "You practice safe steps to troubleshoot a COM radio fault. You say the core order. You name the right document for a fault code. You state restore and notes steps. You choose the best next step."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-sequence",
+                  "label": "State the sequence order",
+                  "description": "Say the exact order: Verify → Isolate → Correct → Verify again.",
+                  "completionSignal": "Learner states the sequence in the correct order."
+                },
+                {
+                  "id": "obj-lookup",
+                  "label": "State the lookup rule",
+                  "description": "Say where you look up a fault code: the AMM fault table.",
+                  "completionSignal": "Learner says AMM fault table."
+                },
+                {
+                  "id": "obj-restore-doc",
+                  "label": "State restore and documentation steps",
+                  "description": "Say you restore CBs and panels, then record results and sign the work card.",
+                  "completionSignal": "Learner mentions restoring CBs and panels, and signing the work card."
+                },
+                {
+                  "id": "obj-next-step",
+                  "label": "Best next step for COM radio fault",
+                  "description": "Say you set a power plan and ESD control before running BITE.",
+                  "completionSignal": "Learner says to set power plan and ESD control before BITE."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short coaching chat to recall the safe troubleshoot flow for a COM radio fault."
+          }
+        ],
+        "description": "Learn a simple verify–isolate–correct–verify loop for a COM radio squawk."
+      }
+    ],
+    "session": {
+      "goal": "Build core habits: power safety, ESD, tool control, clean installs, and clear notes.",
+      "name": "Avionics Basics: Safe, Clean, Correct",
+      "role": "Avionics Technicians",
+      "cluster": "Maintenance, Construction, & Skilled Trades",
+      "description": "Practice safe power, tool control, and clean work on aircraft avionics tasks."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T18:13:55.520Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Use BITE and continuity checks to isolate and confirm a simple LRU fault.",
+          "name": "Troubleshoot a COM Radio Fault",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Avionics Basics: Safe, Clean, Correct — Day 1 Orientation",
+              "markdown": "## Avionics Basics: Safe, Clean, Correct — Day 1 Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Avionics Technician\" purpose=\"Restore a working COM radio for safe flight\" %}\nYou work at SkyBridge Maintenance Hangar in Bay 4.\nYou report to Lead Avionics Technician Priya Natarajan.\nYou coordinate ops checks with Captain Luis Romero on the flight deck.\n{% /role_snapshot %}\n\nYou focus on one goal.\nYou return COM radios to service so crews can talk.\nYou follow a clear sequence, without guessing.\n\n---\n\n## Why this task matters\n\nPilots need clear voice contact on every flight.\nA working COM radio supports ATC calls during taxi, climb, and landing.\nYour careful steps prevent repeat faults and delays.\n\n{% term_cards title=\"Key Avionics Terms\" %}\n- **Avionics Technicians** — Electronics specialists who maintain and repair aircraft systems.\n- **Work card** — The job document you follow and sign for each task.\n- **Fault code** — The number or text from BITE that points to a fault.\n- **BITE** — Built-In Test Equipment. The self-test in avionics that finds problems.\n- **LRU** — Line Replaceable Unit. A box you can remove and replace quickly.\n- **Ops check** — An operational test to confirm the system works.\n- **Priority** — The order you handle tasks based on safety and schedule.\n- **Handoff** — A short update to the next shift about status and next step.\n- **Next step** — The single action you plan to do after your current step.\n{% /term_cards %}\n\n{% spotlight title=\"Core Sequence\" eyebrow=\"Remember this order\" %}\nVerify → Isolate → Correct → Verify again.\nYou stay in this order for every COM radio squawk.\n{% /spotlight %}\n\n## Your shift moment: COM1 reports no transmit\n\nYou open the **work card** at 08:15 and read the squawk.\nThe pilot wrote, \"COM1 no transmit,\" at gate A12 yesterday at 17:40.\nYou note two past events in the history in the last 30 days.\n\n{% day_flow title=\"Troubleshoot a COM Radio Fault — Flow\" %}\n1. 08:15 — Read the squawk and recent notes in the work card.\n2. 08:20 — Set a power plan and ESD control before tests.\n3. 08:25 — Run COM radio BITE and record the fault code.\n4. 08:30 — Check the AMM fault table for the code meaning.\n5. 08:40 — Use continuity tests to decide LRU or wiring.\n6. 09:00 — Replace LRU if failed with correct part number.\n7. 09:20 — Perform an ops check with the flight deck.\n8. 09:30 — Record results and restore CBs and panels.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Power and ESD\" %}\nSet a clear power plan.\nTag needed circuit breakers.\nConnect your ESD wrist strap to a verified ground point before touching an LRU.\n{% /callout %}\n\n## Explain → Example → Ask\n\nYou verify the fault first.\nYou read the **work card**, then plan safe power and **ESD** control.\nYou run **BITE** and record the **fault code**.\n\nExample: You run BITE and see fault code 234.\nYou open the AMM fault table 23-51-00, page 4.\nIt says \"COM1 transmitter module fail.\"\n\nAsk: What do you do next?\nYou isolate the fault to the **LRU** or the wiring using continuity tests.\nYou only move on after you know which one fails.\n\n{% scenario_walkthrough title=\"Isolate and Correct — Step-by-Step\" scenario=\"COM1 no transmit after pilot report\" %}\n1. Verify: Read the work card and history. Confirm the squawk in the cockpit.\n2. Protect: Set power plan. Collar 2 circuit breakers and log them.\n3. Test: Run BITE. Record the fault code and time in notes.\n4. Look up: Open the AMM fault table. Match the fault code.\n5. Decide: Use continuity checks to choose LRU or wiring.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Tool and Document Control\" %}\n**Do:**\n- Use a calibrated multimeter set to continuity with 200 Ω range.\n- Record the fault code, time, and step number.\n- Replace only with the correct part number from the IPC.\n\n**Don't:**\n- Guess at settings not in the AMM.\n- Leave CBs open or panels off after tests.\n- Skip the ops check with the flight deck.\n{% /do_dont %}\n\nYou decide LRU vs wiring with data.\nA good harness shows less than 1 Ω on a short path under 1 meter.\nA failed path shows open or over 200 Ω on your meter.\n\nIf the **LRU** is failed, you replace it.\nUse the exact part number from the IPC, like 822-1234-001.\nTorque and latch per AMM in under 10 minutes.\n\nYou then run an **ops check** with Captain Luis Romero.\nSet COM1 to 121.500 and transmit for 5 seconds.\nYou confirm clear audio and correct side tone.\n\nYou close by restoring two CBs and the access panel with 12 fasteners.\nYou sign the **work card** and note the **next step** for any open items.\nYou give a clear **handoff** to Lead Avionics Technician Priya Natarajan if needed.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What comes first in the sequence: Verify, Isolate, Correct, or Verify again?\" %}\nThink about the flow you just read. Choose the first word.\n{% /checkpoint %}",
+              "description": "Day 1 handbook page for Avionics Technicians troubleshooting a COM radio fault using a verify–isolate–correct–verify loop with BITE and continuity checks."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Safe, Clean, Correct — COM Radio Fault",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://preview.redd.it/did-someone-say-fifi-v0-kcefr3jyxr5b1.jpg?width=640&crop=smart&auto=webp&s=7ac858c544b29ccbcb4fb00597629417606dbe0b",
+                        "label": "Look up the fault code in the AMM."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://www.blauparts.com/pub/media/magefan_blog/engine-oil-shelf-life-expiration-date-blauparts3.jpg",
+                        "label": "Guess the meaning from past jobs."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://image.slidesharecdn.com/communications-131220024125-phpapp01/75/B737-NG-Communications-70-2048.jpg",
+                        "label": "Ask the cabin crew to decide."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://media.istockphoto.com/id/539443310/photo/cockpit-radio-control-panel.jpg?s=612x612&w=0&k=20&c=bBAdcMugT9MfcCZCe_1wn_bvrURBXPC6_zcImOqkOaU=",
+                        "label": "Skip lookup if the radio lights up."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://cdn11.bigcommerce.com/s-q5rgh5tj4c/images/stencil/212x212/products/2093/1414/500B4-QT__91877.1692887657.PNG?c=1",
+                        "label": "Use the IPC for fault meanings."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://image.slidesharecdn.com/communications-131220024125-phpapp01/75/B737-NG-Communications-5-2048.jpg",
+                        "label": "Set a power plan and ESD first."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://allsportsystems.shop/cdn/shop/files/flight-simulator-panel-touchscreens-knobster.png?v=1738612922&width=1920",
+                        "label": "Run BITE before any power steps."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://data.militaryembedded.com/uploads/resize/320/200/external/data.militaryembedded.com/uploads/articles/wp/8800/photos-4022306556312066421.jpg",
+                        "label": "Have the pilot set power steps."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://i.etsystatic.com/45442140/r/il/ac562b/7273746296/il_300x300.7273746296_g10q.jpg",
+                        "label": "Skip ESD for quick tests."
+                      },
+                      {
+                        "id": "opt-2e",
+                        "image": "https://d29y7fsthxbb26.cloudfront.net/cache/218-200-/catalog/thumbnails/09-01631.jpg",
+                        "label": "Tag two circuit breakers for protection."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://www.pomonaelectronics.com/images/products/dmm-test-lead-set-with-right-angle-straight-plug-for-hand-held-meters-model-5907a.jpg",
+                        "label": "Use continuity to choose LRU or wiring."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://warwickts.com/cache/img/261/product|149&sz300x340&cp1&tn&ql1&fmjpg&bo&bc&sg6b33df2e94&ft1525693289&5519AReplacementTestLeadSet.jpg",
+                        "label": "Tap the LRU and retry BITE."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://www.pomonaelectronics.com/images/products/basic-electrical-dmm-test-lead-kit-model-5900a.jpg",
+                        "label": "Swap any similar part number."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://toolsweek.com/storage/2023/12/image-43-9.jpg",
+                        "label": "Use the ops check to choose."
+                      },
+                      {
+                        "id": "opt-3e",
+                        "image": "https://www.aviationtag.com/cdn/shop/files/Atag_B747_Kalitta-Air_Freisteller_Cardboard-Mockup_square_white.jpg?v=1769066211&width=1080",
+                        "label": "Ask cabin crew to decide wiring."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Tip: Read the question. Match the exact words from the page."
+              },
+              "description": "You just read the Day 1 page. Answer by recalling one clear fact. You can check the side panel. Keep your pace. You’ve got this."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Steps: Early Diagnose vs Final Fix",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-verify-isolate",
+                    "name": "Verify/Isolate Steps",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EC",
+                    "borderColor": "#0B6E4F",
+                    "description": "Early steps that confirm the fault and separate LRU vs wiring."
+                  },
+                  {
+                    "id": "bin-correct-verify",
+                    "name": "Correct/Verify Steps",
+                    "color": "#1F4DB3",
+                    "bgColor": "#E8F0FF",
+                    "borderColor": "#1F4DB3",
+                    "description": "Final steps that fix the issue and prove the radio works."
+                  },
+                  {
+                    "id": "task-3-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-read-work-card",
+                    "name": "Read the work card and history",
+                    "binId": "bin-verify-isolate",
+                    "image": "https://images.squarespace-cdn.com/content/v1/5230e9f8e4b06ab69d1d8068/1666303010436-ZZLLVPGEFMVJHZ8KQDVO/20200820_110549.jpg"
+                  },
+                  {
+                    "id": "item-power-esd",
+                    "name": "Set a power plan and ESD control",
+                    "binId": "bin-verify-isolate",
+                    "image": "https://elimstat.com/wp-content/uploads/2015/10/4720-Series-Bench-Mounted-Common-Point-Ground-for-ESD-Elimstat.jpg"
+                  },
+                  {
+                    "id": "item-run-bite-record-code",
+                    "name": "Run BITE and record the fault code",
+                    "binId": "bin-verify-isolate",
+                    "image": "https://media.istockphoto.com/id/539443310/photo/cockpit-radio-control-panel.jpg?s=612x612&w=0&k=20&c=bBAdcMugT9MfcCZCe_1wn_bvrURBXPC6_zcImOqkOaU="
+                  },
+                  {
+                    "id": "item-amm-fault-table",
+                    "name": "Check the AMM fault table for the code meaning",
+                    "binId": "bin-verify-isolate",
+                    "image": "https://preview.redd.it/did-someone-say-fifi-v0-kcefr3jyxr5b1.jpg?width=640&crop=smart&auto=webp&s=7ac858c544b29ccbcb4fb00597629417606dbe0b"
+                  },
+                  {
+                    "id": "item-continuity-decide",
+                    "name": "Use continuity tests to decide LRU or wiring",
+                    "binId": "bin-verify-isolate",
+                    "image": "https://toolsweek.com/storage/2023/12/image-43-12.jpg"
+                  },
+                  {
+                    "id": "item-replace-lru-ipc",
+                    "name": "Replace LRU with correct IPC part number",
+                    "binId": "bin-correct-verify",
+                    "image": "https://cdn11.bigcommerce.com/s-jifykode7m/images/stencil/500w/products/3041/142658/SGP10974_136_main__07648.1636433413.jpg?c=1"
+                  },
+                  {
+                    "id": "item-ops-check",
+                    "name": "Perform an ops check with the flight deck",
+                    "binId": "bin-correct-verify",
+                    "image": "https://media.istockphoto.com/id/539443310/photo/cockpit-radio-control-panel.jpg?s=612x612&w=0&k=20&c=bBAdcMugT9MfcCZCe_1wn_bvrURBXPC6_zcImOqkOaU="
+                  },
+                  {
+                    "id": "item-restore-sign",
+                    "name": "Restore CBs and panels, then sign the work card",
+                    "binId": "bin-correct-verify",
+                    "image": "https://cdn11.bigcommerce.com/s-jifykode7m/images/stencil/500w/products/3041/142658/SGP10974_136_main__07648.1636433413.jpg?c=1"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sort",
+                  "itemsHeading": "Drag each action into the correct bin",
+                  "emptyStateMessage": "No items yet. Items will load here."
+                },
+                "helpTip": "Why: This keeps work safe and correct. What: Sort each action. How: Drag each item into the best-fit bin."
+              },
+              "description": "You sort actions into two bins. This builds a clear workflow. You use the reference panel to help you succeed."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Avionics Basics: Safe, Clean, Correct — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 16,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "rubric-effort",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner answers each prompt with a short, clear statement."
+                  },
+                  {
+                    "id": "rubric-sequence",
+                    "key": "sequence",
+                    "weight": 3,
+                    "description": "Learner gives the exact order without extra steps."
+                  },
+                  {
+                    "id": "rubric-lookup",
+                    "key": "lookup",
+                    "weight": 2,
+                    "description": "Learner names AMM fault table for fault code meaning."
+                  },
+                  {
+                    "id": "rubric-restore",
+                    "key": "restore",
+                    "weight": 2,
+                    "description": "Learner states restore steps and signing the work card."
+                  },
+                  {
+                    "id": "rubric-next",
+                    "key": "next",
+                    "weight": 2,
+                    "description": "Learner states power plan and ESD control before BITE."
+                  }
+                ],
+                "persona": {
+                  "name": "Lead Avionics Technician Priya Natarajan",
+                  "role": "Lead Avionics Technician",
+                  "style": "Friendly, calm coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences and clear steps. Encourage and confirm progress.",
+                  "voice": {
+                    "energy": "warm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey. Quick plan check before you start. What comes first in our flow?",
+                  "setting": "You stand at Bay 4. You speak with the lead before testing. You will also report after the fix.",
+                  "summary": "You practice safe steps to troubleshoot a COM radio fault. You say the core order. You name the right document for a fault code. You state restore and notes steps. You choose the best next step."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-sequence",
+                    "label": "State the sequence order",
+                    "description": "Say the exact order: Verify → Isolate → Correct → Verify again.",
+                    "completionSignal": "Learner states the sequence in the correct order."
+                  },
+                  {
+                    "id": "obj-lookup",
+                    "label": "State the lookup rule",
+                    "description": "Say where you look up a fault code: the AMM fault table.",
+                    "completionSignal": "Learner says AMM fault table."
+                  },
+                  {
+                    "id": "obj-restore-doc",
+                    "label": "State restore and documentation steps",
+                    "description": "Say you restore CBs and panels, then record results and sign the work card.",
+                    "completionSignal": "Learner mentions restoring CBs and panels, and signing the work card."
+                  },
+                  {
+                    "id": "obj-next-step",
+                    "label": "Best next step for COM radio fault",
+                    "description": "Say you set a power plan and ESD control before running BITE.",
+                    "completionSignal": "Learner says to set power plan and ESD control before BITE."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short coaching chat to recall the safe troubleshoot flow for a COM radio fault."
+            }
+          ],
+          "description": "Learn a simple verify–isolate–correct–verify loop for a COM radio squawk."
+        },
+        {
+          "goal": "Use BITE and continuity checks to isolate and confirm a simple LRU fault.",
+          "name": "Troubleshoot a COM Radio Fault",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Avionics Basics: Safe, Clean, Correct — Day 1 Orientation",
+              "markdown": "## Avionics Basics: Safe, Clean, Correct — Day 1 Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Avionics Technician\" purpose=\"Restore a working COM radio for safe flight\" %}\nYou work at SkyBridge Maintenance Hangar in Bay 4.\nYou report to Lead Avionics Technician Priya Natarajan.\nYou coordinate ops checks with Captain Luis Romero on the flight deck.\n{% /role_snapshot %}\n\nYou focus on one goal.\nYou return COM radios to service so crews can talk.\nYou follow a clear sequence, without guessing.\n\n---\n\n## Why this task matters\n\nPilots need clear voice contact on every flight.\nA working COM radio supports ATC calls during taxi, climb, and landing.\nYour careful steps prevent repeat faults and delays.\n\n{% term_cards title=\"Key Avionics Terms\" %}\n- **Avionics Technicians** — Electronics specialists who maintain and repair aircraft systems.\n- **Work card** — The job document you follow and sign for each task.\n- **Fault code** — The number or text from BITE that points to a fault.\n- **BITE** — Built-In Test Equipment. The self-test in avionics that finds problems.\n- **LRU** — Line Replaceable Unit. A box you can remove and replace quickly.\n- **Ops check** — An operational test to confirm the system works.\n- **Priority** — The order you handle tasks based on safety and schedule.\n- **Handoff** — A short update to the next shift about status and next step.\n- **Next step** — The single action you plan to do after your current step.\n{% /term_cards %}\n\n{% spotlight title=\"Core Sequence\" eyebrow=\"Remember this order\" %}\nVerify → Isolate → Correct → Verify again.\nYou stay in this order for every COM radio squawk.\n{% /spotlight %}\n\n## Your shift moment: COM1 reports no transmit\n\nYou open the **work card** at 08:15 and read the squawk.\nThe pilot wrote, \"COM1 no transmit,\" at gate A12 yesterday at 17:40.\nYou note two past events in the history in the last 30 days.\n\n{% day_flow title=\"Troubleshoot a COM Radio Fault — Flow\" %}\n1. 08:15 — Read the squawk and recent notes in the work card.\n2. 08:20 — Set a power plan and ESD control before tests.\n3. 08:25 — Run COM radio BITE and record the fault code.\n4. 08:30 — Check the AMM fault table for the code meaning.\n5. 08:40 — Use continuity tests to decide LRU or wiring.\n6. 09:00 — Replace LRU if failed with correct part number.\n7. 09:20 — Perform an ops check with the flight deck.\n8. 09:30 — Record results and restore CBs and panels.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Power and ESD\" %}\nSet a clear power plan.\nTag needed circuit breakers.\nConnect your ESD wrist strap to a verified ground point before touching an LRU.\n{% /callout %}\n\n## Explain → Example → Ask\n\nYou verify the fault first.\nYou read the **work card**, then plan safe power and **ESD** control.\nYou run **BITE** and record the **fault code**.\n\nExample: You run BITE and see fault code 234.\nYou open the AMM fault table 23-51-00, page 4.\nIt says \"COM1 transmitter module fail.\"\n\nAsk: What do you do next?\nYou isolate the fault to the **LRU** or the wiring using continuity tests.\nYou only move on after you know which one fails.\n\n{% scenario_walkthrough title=\"Isolate and Correct — Step-by-Step\" scenario=\"COM1 no transmit after pilot report\" %}\n1. Verify: Read the work card and history. Confirm the squawk in the cockpit.\n2. Protect: Set power plan. Collar 2 circuit breakers and log them.\n3. Test: Run BITE. Record the fault code and time in notes.\n4. Look up: Open the AMM fault table. Match the fault code.\n5. Decide: Use continuity checks to choose LRU or wiring.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Tool and Document Control\" %}\n**Do:**\n- Use a calibrated multimeter set to continuity with 200 Ω range.\n- Record the fault code, time, and step number.\n- Replace only with the correct part number from the IPC.\n\n**Don't:**\n- Guess at settings not in the AMM.\n- Leave CBs open or panels off after tests.\n- Skip the ops check with the flight deck.\n{% /do_dont %}\n\nYou decide LRU vs wiring with data.\nA good harness shows less than 1 Ω on a short path under 1 meter.\nA failed path shows open or over 200 Ω on your meter.\n\nIf the **LRU** is failed, you replace it.\nUse the exact part number from the IPC, like 822-1234-001.\nTorque and latch per AMM in under 10 minutes.\n\nYou then run an **ops check** with Captain Luis Romero.\nSet COM1 to 121.500 and transmit for 5 seconds.\nYou confirm clear audio and correct side tone.\n\nYou close by restoring two CBs and the access panel with 12 fasteners.\nYou sign the **work card** and note the **next step** for any open items.\nYou give a clear **handoff** to Lead Avionics Technician Priya Natarajan if needed.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What comes first in the sequence: Verify, Isolate, Correct, or Verify again?\" %}\nThink about the flow you just read. Choose the first word.\n{% /checkpoint %}",
+              "description": "Day 1 handbook page for Avionics Technicians troubleshooting a COM radio fault using a verify–isolate–correct–verify loop with BITE and continuity checks."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Safe, Clean, Correct — COM Radio Fault",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://preview.redd.it/did-someone-say-fifi-v0-kcefr3jyxr5b1.jpg?width=640&crop=smart&auto=webp&s=7ac858c544b29ccbcb4fb00597629417606dbe0b",
+                        "label": "Look up the fault code in the AMM."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://www.blauparts.com/pub/media/magefan_blog/engine-oil-shelf-life-expiration-date-blauparts3.jpg",
+                        "label": "Guess the meaning from past jobs."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://image.slidesharecdn.com/communications-131220024125-phpapp01/75/B737-NG-Communications-70-2048.jpg",
+                        "label": "Ask the cabin crew to decide."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://media.istockphoto.com/id/539443310/photo/cockpit-radio-control-panel.jpg?s=612x612&w=0&k=20&c=bBAdcMugT9MfcCZCe_1wn_bvrURBXPC6_zcImOqkOaU=",
+                        "label": "Skip lookup if the radio lights up."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://cdn11.bigcommerce.com/s-q5rgh5tj4c/images/stencil/212x212/products/2093/1414/500B4-QT__91877.1692887657.PNG?c=1",
+                        "label": "Use the IPC for fault meanings."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://image.slidesharecdn.com/communications-131220024125-phpapp01/75/B737-NG-Communications-5-2048.jpg",
+                        "label": "Set a power plan and ESD first."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://allsportsystems.shop/cdn/shop/files/flight-simulator-panel-touchscreens-knobster.png?v=1738612922&width=1920",
+                        "label": "Run BITE before any power steps."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://data.militaryembedded.com/uploads/resize/320/200/external/data.militaryembedded.com/uploads/articles/wp/8800/photos-4022306556312066421.jpg",
+                        "label": "Have the pilot set power steps."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://i.etsystatic.com/45442140/r/il/ac562b/7273746296/il_300x300.7273746296_g10q.jpg",
+                        "label": "Skip ESD for quick tests."
+                      },
+                      {
+                        "id": "opt-2e",
+                        "image": "https://d29y7fsthxbb26.cloudfront.net/cache/218-200-/catalog/thumbnails/09-01631.jpg",
+                        "label": "Tag two circuit breakers for protection."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://www.pomonaelectronics.com/images/products/dmm-test-lead-set-with-right-angle-straight-plug-for-hand-held-meters-model-5907a.jpg",
+                        "label": "Use continuity to choose LRU or wiring."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://warwickts.com/cache/img/261/product|149&sz300x340&cp1&tn&ql1&fmjpg&bo&bc&sg6b33df2e94&ft1525693289&5519AReplacementTestLeadSet.jpg",
+                        "label": "Tap the LRU and retry BITE."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://www.pomonaelectronics.com/images/products/basic-electrical-dmm-test-lead-kit-model-5900a.jpg",
+                        "label": "Swap any similar part number."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://toolsweek.com/storage/2023/12/image-43-9.jpg",
+                        "label": "Use the ops check to choose."
+                      },
+                      {
+                        "id": "opt-3e",
+                        "image": "https://www.aviationtag.com/cdn/shop/files/Atag_B747_Kalitta-Air_Freisteller_Cardboard-Mockup_square_white.jpg?v=1769066211&width=1080",
+                        "label": "Ask cabin crew to decide wiring."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Tip: Read the question. Match the exact words from the page."
+              },
+              "description": "You just read the Day 1 page. Answer by recalling one clear fact. You can check the side panel. Keep your pace. You’ve got this."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Steps: Early Diagnose vs Final Fix",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-verify-isolate",
+                    "name": "Verify/Isolate Steps",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EC",
+                    "borderColor": "#0B6E4F",
+                    "description": "Early steps that confirm the fault and separate LRU vs wiring."
+                  },
+                  {
+                    "id": "bin-correct-verify",
+                    "name": "Correct/Verify Steps",
+                    "color": "#1F4DB3",
+                    "bgColor": "#E8F0FF",
+                    "borderColor": "#1F4DB3",
+                    "description": "Final steps that fix the issue and prove the radio works."
+                  },
+                  {
+                    "id": "task-3-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-read-work-card",
+                    "name": "Read the work card and history",
+                    "binId": "bin-verify-isolate",
+                    "image": "https://images.squarespace-cdn.com/content/v1/5230e9f8e4b06ab69d1d8068/1666303010436-ZZLLVPGEFMVJHZ8KQDVO/20200820_110549.jpg"
+                  },
+                  {
+                    "id": "item-power-esd",
+                    "name": "Set a power plan and ESD control",
+                    "binId": "bin-verify-isolate",
+                    "image": "https://elimstat.com/wp-content/uploads/2015/10/4720-Series-Bench-Mounted-Common-Point-Ground-for-ESD-Elimstat.jpg"
+                  },
+                  {
+                    "id": "item-run-bite-record-code",
+                    "name": "Run BITE and record the fault code",
+                    "binId": "bin-verify-isolate",
+                    "image": "https://media.istockphoto.com/id/539443310/photo/cockpit-radio-control-panel.jpg?s=612x612&w=0&k=20&c=bBAdcMugT9MfcCZCe_1wn_bvrURBXPC6_zcImOqkOaU="
+                  },
+                  {
+                    "id": "item-amm-fault-table",
+                    "name": "Check the AMM fault table for the code meaning",
+                    "binId": "bin-verify-isolate",
+                    "image": "https://preview.redd.it/did-someone-say-fifi-v0-kcefr3jyxr5b1.jpg?width=640&crop=smart&auto=webp&s=7ac858c544b29ccbcb4fb00597629417606dbe0b"
+                  },
+                  {
+                    "id": "item-continuity-decide",
+                    "name": "Use continuity tests to decide LRU or wiring",
+                    "binId": "bin-verify-isolate",
+                    "image": "https://toolsweek.com/storage/2023/12/image-43-12.jpg"
+                  },
+                  {
+                    "id": "item-replace-lru-ipc",
+                    "name": "Replace LRU with correct IPC part number",
+                    "binId": "bin-correct-verify",
+                    "image": "https://cdn11.bigcommerce.com/s-jifykode7m/images/stencil/500w/products/3041/142658/SGP10974_136_main__07648.1636433413.jpg?c=1"
+                  },
+                  {
+                    "id": "item-ops-check",
+                    "name": "Perform an ops check with the flight deck",
+                    "binId": "bin-correct-verify",
+                    "image": "https://media.istockphoto.com/id/539443310/photo/cockpit-radio-control-panel.jpg?s=612x612&w=0&k=20&c=bBAdcMugT9MfcCZCe_1wn_bvrURBXPC6_zcImOqkOaU="
+                  },
+                  {
+                    "id": "item-restore-sign",
+                    "name": "Restore CBs and panels, then sign the work card",
+                    "binId": "bin-correct-verify",
+                    "image": "https://cdn11.bigcommerce.com/s-jifykode7m/images/stencil/500w/products/3041/142658/SGP10974_136_main__07648.1636433413.jpg?c=1"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sort",
+                  "itemsHeading": "Drag each action into the correct bin",
+                  "emptyStateMessage": "No items yet. Items will load here."
+                },
+                "helpTip": "Why: This keeps work safe and correct. What: Sort each action. How: Drag each item into the best-fit bin."
+              },
+              "description": "You sort actions into two bins. This builds a clear workflow. You use the reference panel to help you succeed."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Avionics Basics: Safe, Clean, Correct — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 16,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "rubric-effort",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner answers each prompt with a short, clear statement."
+                  },
+                  {
+                    "id": "rubric-sequence",
+                    "key": "sequence",
+                    "weight": 3,
+                    "description": "Learner gives the exact order without extra steps."
+                  },
+                  {
+                    "id": "rubric-lookup",
+                    "key": "lookup",
+                    "weight": 2,
+                    "description": "Learner names AMM fault table for fault code meaning."
+                  },
+                  {
+                    "id": "rubric-restore",
+                    "key": "restore",
+                    "weight": 2,
+                    "description": "Learner states restore steps and signing the work card."
+                  },
+                  {
+                    "id": "rubric-next",
+                    "key": "next",
+                    "weight": 2,
+                    "description": "Learner states power plan and ESD control before BITE."
+                  }
+                ],
+                "persona": {
+                  "name": "Lead Avionics Technician Priya Natarajan",
+                  "role": "Lead Avionics Technician",
+                  "style": "Friendly, calm coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences and clear steps. Encourage and confirm progress.",
+                  "voice": {
+                    "energy": "warm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey. Quick plan check before you start. What comes first in our flow?",
+                  "setting": "You stand at Bay 4. You speak with the lead before testing. You will also report after the fix.",
+                  "summary": "You practice safe steps to troubleshoot a COM radio fault. You say the core order. You name the right document for a fault code. You state restore and notes steps. You choose the best next step."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-sequence",
+                    "label": "State the sequence order",
+                    "description": "Say the exact order: Verify → Isolate → Correct → Verify again.",
+                    "completionSignal": "Learner states the sequence in the correct order."
+                  },
+                  {
+                    "id": "obj-lookup",
+                    "label": "State the lookup rule",
+                    "description": "Say where you look up a fault code: the AMM fault table.",
+                    "completionSignal": "Learner says AMM fault table."
+                  },
+                  {
+                    "id": "obj-restore-doc",
+                    "label": "State restore and documentation steps",
+                    "description": "Say you restore CBs and panels, then record results and sign the work card.",
+                    "completionSignal": "Learner mentions restoring CBs and panels, and signing the work card."
+                  },
+                  {
+                    "id": "obj-next-step",
+                    "label": "Best next step for COM radio fault",
+                    "description": "Say you set a power plan and ESD control before running BITE.",
+                    "completionSignal": "Learner says to set power plan and ESD control before BITE."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short coaching chat to recall the safe troubleshoot flow for a COM radio fault."
+            }
+          ],
+          "description": "Learn a simple verify–isolate–correct–verify loop for a COM radio squawk."
+        },
+        {
+          "goal": "Use BITE and continuity checks to isolate and confirm a simple LRU fault.",
+          "name": "Troubleshoot a COM Radio Fault",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Avionics Basics: Safe, Clean, Correct — Day 1 Orientation",
+              "markdown": "## Avionics Basics: Safe, Clean, Correct — Day 1 Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Avionics Technician\" purpose=\"Restore a working COM radio for safe flight\" %}\nYou work at SkyBridge Maintenance Hangar in Bay 4.\nYou report to Lead Avionics Technician Priya Natarajan.\nYou coordinate ops checks with Captain Luis Romero on the flight deck.\n{% /role_snapshot %}\n\nYou focus on one goal.\nYou return COM radios to service so crews can talk.\nYou follow a clear sequence, without guessing.\n\n---\n\n## Why this task matters\n\nPilots need clear voice contact on every flight.\nA working COM radio supports ATC calls during taxi, climb, and landing.\nYour careful steps prevent repeat faults and delays.\n\n{% term_cards title=\"Key Avionics Terms\" %}\n- **Avionics Technicians** — Electronics specialists who maintain and repair aircraft systems.\n- **Work card** — The job document you follow and sign for each task.\n- **Fault code** — The number or text from BITE that points to a fault.\n- **BITE** — Built-In Test Equipment. The self-test in avionics that finds problems.\n- **LRU** — Line Replaceable Unit. A box you can remove and replace quickly.\n- **Ops check** — An operational test to confirm the system works.\n- **Priority** — The order you handle tasks based on safety and schedule.\n- **Handoff** — A short update to the next shift about status and next step.\n- **Next step** — The single action you plan to do after your current step.\n{% /term_cards %}\n\n{% spotlight title=\"Core Sequence\" eyebrow=\"Remember this order\" %}\nVerify → Isolate → Correct → Verify again.\nYou stay in this order for every COM radio squawk.\n{% /spotlight %}\n\n## Your shift moment: COM1 reports no transmit\n\nYou open the **work card** at 08:15 and read the squawk.\nThe pilot wrote, \"COM1 no transmit,\" at gate A12 yesterday at 17:40.\nYou note two past events in the history in the last 30 days.\n\n{% day_flow title=\"Troubleshoot a COM Radio Fault — Flow\" %}\n1. 08:15 — Read the squawk and recent notes in the work card.\n2. 08:20 — Set a power plan and ESD control before tests.\n3. 08:25 — Run COM radio BITE and record the fault code.\n4. 08:30 — Check the AMM fault table for the code meaning.\n5. 08:40 — Use continuity tests to decide LRU or wiring.\n6. 09:00 — Replace LRU if failed with correct part number.\n7. 09:20 — Perform an ops check with the flight deck.\n8. 09:30 — Record results and restore CBs and panels.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Power and ESD\" %}\nSet a clear power plan.\nTag needed circuit breakers.\nConnect your ESD wrist strap to a verified ground point before touching an LRU.\n{% /callout %}\n\n## Explain → Example → Ask\n\nYou verify the fault first.\nYou read the **work card**, then plan safe power and **ESD** control.\nYou run **BITE** and record the **fault code**.\n\nExample: You run BITE and see fault code 234.\nYou open the AMM fault table 23-51-00, page 4.\nIt says \"COM1 transmitter module fail.\"\n\nAsk: What do you do next?\nYou isolate the fault to the **LRU** or the wiring using continuity tests.\nYou only move on after you know which one fails.\n\n{% scenario_walkthrough title=\"Isolate and Correct — Step-by-Step\" scenario=\"COM1 no transmit after pilot report\" %}\n1. Verify: Read the work card and history. Confirm the squawk in the cockpit.\n2. Protect: Set power plan. Collar 2 circuit breakers and log them.\n3. Test: Run BITE. Record the fault code and time in notes.\n4. Look up: Open the AMM fault table. Match the fault code.\n5. Decide: Use continuity checks to choose LRU or wiring.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Tool and Document Control\" %}\n**Do:**\n- Use a calibrated multimeter set to continuity with 200 Ω range.\n- Record the fault code, time, and step number.\n- Replace only with the correct part number from the IPC.\n\n**Don't:**\n- Guess at settings not in the AMM.\n- Leave CBs open or panels off after tests.\n- Skip the ops check with the flight deck.\n{% /do_dont %}\n\nYou decide LRU vs wiring with data.\nA good harness shows less than 1 Ω on a short path under 1 meter.\nA failed path shows open or over 200 Ω on your meter.\n\nIf the **LRU** is failed, you replace it.\nUse the exact part number from the IPC, like 822-1234-001.\nTorque and latch per AMM in under 10 minutes.\n\nYou then run an **ops check** with Captain Luis Romero.\nSet COM1 to 121.500 and transmit for 5 seconds.\nYou confirm clear audio and correct side tone.\n\nYou close by restoring two CBs and the access panel with 12 fasteners.\nYou sign the **work card** and note the **next step** for any open items.\nYou give a clear **handoff** to Lead Avionics Technician Priya Natarajan if needed.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What comes first in the sequence: Verify, Isolate, Correct, or Verify again?\" %}\nThink about the flow you just read. Choose the first word.\n{% /checkpoint %}",
+              "description": "Day 1 handbook page for Avionics Technicians troubleshooting a COM radio fault using a verify–isolate–correct–verify loop with BITE and continuity checks."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Safe, Clean, Correct — COM Radio Fault",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://preview.redd.it/did-someone-say-fifi-v0-kcefr3jyxr5b1.jpg?width=640&crop=smart&auto=webp&s=7ac858c544b29ccbcb4fb00597629417606dbe0b",
+                        "label": "Look up the fault code in the AMM."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://www.blauparts.com/pub/media/magefan_blog/engine-oil-shelf-life-expiration-date-blauparts3.jpg",
+                        "label": "Guess the meaning from past jobs."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://image.slidesharecdn.com/communications-131220024125-phpapp01/75/B737-NG-Communications-70-2048.jpg",
+                        "label": "Ask the cabin crew to decide."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://media.istockphoto.com/id/539443310/photo/cockpit-radio-control-panel.jpg?s=612x612&w=0&k=20&c=bBAdcMugT9MfcCZCe_1wn_bvrURBXPC6_zcImOqkOaU=",
+                        "label": "Skip lookup if the radio lights up."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://cdn11.bigcommerce.com/s-q5rgh5tj4c/images/stencil/212x212/products/2093/1414/500B4-QT__91877.1692887657.PNG?c=1",
+                        "label": "Use the IPC for fault meanings."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://image.slidesharecdn.com/communications-131220024125-phpapp01/75/B737-NG-Communications-5-2048.jpg",
+                        "label": "Set a power plan and ESD first."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://allsportsystems.shop/cdn/shop/files/flight-simulator-panel-touchscreens-knobster.png?v=1738612922&width=1920",
+                        "label": "Run BITE before any power steps."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://data.militaryembedded.com/uploads/resize/320/200/external/data.militaryembedded.com/uploads/articles/wp/8800/photos-4022306556312066421.jpg",
+                        "label": "Have the pilot set power steps."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://i.etsystatic.com/45442140/r/il/ac562b/7273746296/il_300x300.7273746296_g10q.jpg",
+                        "label": "Skip ESD for quick tests."
+                      },
+                      {
+                        "id": "opt-2e",
+                        "image": "https://d29y7fsthxbb26.cloudfront.net/cache/218-200-/catalog/thumbnails/09-01631.jpg",
+                        "label": "Tag two circuit breakers for protection."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://www.pomonaelectronics.com/images/products/dmm-test-lead-set-with-right-angle-straight-plug-for-hand-held-meters-model-5907a.jpg",
+                        "label": "Use continuity to choose LRU or wiring."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://warwickts.com/cache/img/261/product|149&sz300x340&cp1&tn&ql1&fmjpg&bo&bc&sg6b33df2e94&ft1525693289&5519AReplacementTestLeadSet.jpg",
+                        "label": "Tap the LRU and retry BITE."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://www.pomonaelectronics.com/images/products/basic-electrical-dmm-test-lead-kit-model-5900a.jpg",
+                        "label": "Swap any similar part number."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://toolsweek.com/storage/2023/12/image-43-9.jpg",
+                        "label": "Use the ops check to choose."
+                      },
+                      {
+                        "id": "opt-3e",
+                        "image": "https://www.aviationtag.com/cdn/shop/files/Atag_B747_Kalitta-Air_Freisteller_Cardboard-Mockup_square_white.jpg?v=1769066211&width=1080",
+                        "label": "Ask cabin crew to decide wiring."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Tip: Read the question. Match the exact words from the page."
+              },
+              "description": "You just read the Day 1 page. Answer by recalling one clear fact. You can check the side panel. Keep your pace. You’ve got this."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Steps: Early Diagnose vs Final Fix",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-verify-isolate",
+                    "name": "Verify/Isolate Steps",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EC",
+                    "borderColor": "#0B6E4F",
+                    "description": "Early steps that confirm the fault and separate LRU vs wiring."
+                  },
+                  {
+                    "id": "bin-correct-verify",
+                    "name": "Correct/Verify Steps",
+                    "color": "#1F4DB3",
+                    "bgColor": "#E8F0FF",
+                    "borderColor": "#1F4DB3",
+                    "description": "Final steps that fix the issue and prove the radio works."
+                  },
+                  {
+                    "id": "task-3-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-read-work-card",
+                    "name": "Read the work card and history",
+                    "binId": "bin-verify-isolate",
+                    "image": "https://images.squarespace-cdn.com/content/v1/5230e9f8e4b06ab69d1d8068/1666303010436-ZZLLVPGEFMVJHZ8KQDVO/20200820_110549.jpg"
+                  },
+                  {
+                    "id": "item-power-esd",
+                    "name": "Set a power plan and ESD control",
+                    "binId": "bin-verify-isolate",
+                    "image": "https://elimstat.com/wp-content/uploads/2015/10/4720-Series-Bench-Mounted-Common-Point-Ground-for-ESD-Elimstat.jpg"
+                  },
+                  {
+                    "id": "item-run-bite-record-code",
+                    "name": "Run BITE and record the fault code",
+                    "binId": "bin-verify-isolate",
+                    "image": "https://media.istockphoto.com/id/539443310/photo/cockpit-radio-control-panel.jpg?s=612x612&w=0&k=20&c=bBAdcMugT9MfcCZCe_1wn_bvrURBXPC6_zcImOqkOaU="
+                  },
+                  {
+                    "id": "item-amm-fault-table",
+                    "name": "Check the AMM fault table for the code meaning",
+                    "binId": "bin-verify-isolate",
+                    "image": "https://preview.redd.it/did-someone-say-fifi-v0-kcefr3jyxr5b1.jpg?width=640&crop=smart&auto=webp&s=7ac858c544b29ccbcb4fb00597629417606dbe0b"
+                  },
+                  {
+                    "id": "item-continuity-decide",
+                    "name": "Use continuity tests to decide LRU or wiring",
+                    "binId": "bin-verify-isolate",
+                    "image": "https://toolsweek.com/storage/2023/12/image-43-12.jpg"
+                  },
+                  {
+                    "id": "item-replace-lru-ipc",
+                    "name": "Replace LRU with correct IPC part number",
+                    "binId": "bin-correct-verify",
+                    "image": "https://cdn11.bigcommerce.com/s-jifykode7m/images/stencil/500w/products/3041/142658/SGP10974_136_main__07648.1636433413.jpg?c=1"
+                  },
+                  {
+                    "id": "item-ops-check",
+                    "name": "Perform an ops check with the flight deck",
+                    "binId": "bin-correct-verify",
+                    "image": "https://media.istockphoto.com/id/539443310/photo/cockpit-radio-control-panel.jpg?s=612x612&w=0&k=20&c=bBAdcMugT9MfcCZCe_1wn_bvrURBXPC6_zcImOqkOaU="
+                  },
+                  {
+                    "id": "item-restore-sign",
+                    "name": "Restore CBs and panels, then sign the work card",
+                    "binId": "bin-correct-verify",
+                    "image": "https://cdn11.bigcommerce.com/s-jifykode7m/images/stencil/500w/products/3041/142658/SGP10974_136_main__07648.1636433413.jpg?c=1"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sort",
+                  "itemsHeading": "Drag each action into the correct bin",
+                  "emptyStateMessage": "No items yet. Items will load here."
+                },
+                "helpTip": "Why: This keeps work safe and correct. What: Sort each action. How: Drag each item into the best-fit bin."
+              },
+              "description": "You sort actions into two bins. This builds a clear workflow. You use the reference panel to help you succeed."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Avionics Basics: Safe, Clean, Correct — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 16,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "rubric-effort",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner answers each prompt with a short, clear statement."
+                  },
+                  {
+                    "id": "rubric-sequence",
+                    "key": "sequence",
+                    "weight": 3,
+                    "description": "Learner gives the exact order without extra steps."
+                  },
+                  {
+                    "id": "rubric-lookup",
+                    "key": "lookup",
+                    "weight": 2,
+                    "description": "Learner names AMM fault table for fault code meaning."
+                  },
+                  {
+                    "id": "rubric-restore",
+                    "key": "restore",
+                    "weight": 2,
+                    "description": "Learner states restore steps and signing the work card."
+                  },
+                  {
+                    "id": "rubric-next",
+                    "key": "next",
+                    "weight": 2,
+                    "description": "Learner states power plan and ESD control before BITE."
+                  }
+                ],
+                "persona": {
+                  "name": "Lead Avionics Technician Priya Natarajan",
+                  "role": "Lead Avionics Technician",
+                  "style": "Friendly, calm coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences and clear steps. Encourage and confirm progress.",
+                  "voice": {
+                    "energy": "warm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey. Quick plan check before you start. What comes first in our flow?",
+                  "setting": "You stand at Bay 4. You speak with the lead before testing. You will also report after the fix.",
+                  "summary": "You practice safe steps to troubleshoot a COM radio fault. You say the core order. You name the right document for a fault code. You state restore and notes steps. You choose the best next step."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-sequence",
+                    "label": "State the sequence order",
+                    "description": "Say the exact order: Verify → Isolate → Correct → Verify again.",
+                    "completionSignal": "Learner states the sequence in the correct order."
+                  },
+                  {
+                    "id": "obj-lookup",
+                    "label": "State the lookup rule",
+                    "description": "Say where you look up a fault code: the AMM fault table.",
+                    "completionSignal": "Learner says AMM fault table."
+                  },
+                  {
+                    "id": "obj-restore-doc",
+                    "label": "State restore and documentation steps",
+                    "description": "Say you restore CBs and panels, then record results and sign the work card.",
+                    "completionSignal": "Learner mentions restoring CBs and panels, and signing the work card."
+                  },
+                  {
+                    "id": "obj-next-step",
+                    "label": "Best next step for COM radio fault",
+                    "description": "Say you set a power plan and ESD control before running BITE.",
+                    "completionSignal": "Learner says to set power plan and ESD control before BITE."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short coaching chat to recall the safe troubleshoot flow for a COM radio fault."
+            }
+          ],
+          "description": "Learn a simple verify–isolate–correct–verify loop for a COM radio squawk."
+        }
+      ],
+      "session": {
+        "goal": "Build core habits: power safety, ESD, tool control, clean installs, and clear notes.",
+        "name": "Avionics Basics: Safe, Clean, Correct",
+        "role": "Avionics Technicians",
+        "cluster": "Maintenance, Construction, & Skilled Trades",
+        "description": "Practice safe power, tool control, and clean work on aircraft avionics tasks."
+      }
+    }
+  }
+}

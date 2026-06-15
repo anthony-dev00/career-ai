@@ -1,0 +1,3 @@
+-- AlterEnum
+ALTER TYPE "notification_type" ADD VALUE 'PEER_REVIEW_FEEDBACK_RECEIVED';
+ALTER TYPE "notification_type" ADD VALUE 'ALL_REVIEWS_COMPLETED';

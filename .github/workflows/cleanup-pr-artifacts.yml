@@ -1,0 +1,69 @@
+name: Cleanup PR artifacts on close
+
+# Fires when a PR closes (merged or not) and deletes the Playwright
+# debug artifacts uploaded by ci.yml's "Upload Playwright artifacts"
+# step. Without this, artifacts hang around for the full retention
+# window (7 days as configured in ci.yml) even though the trace is
+# only useful while the PR is open.
+#
+# Cost: a single GitHub-hosted runner run, ~30s. The API calls inside
+# the script don't count against any quota.
+#
+# Net effect: typical PR generates a few hundred MB of artifacts, all
+# cleared within seconds of merge or close — keeps the org's Actions
+# storage near zero in steady state.
+
+on:
+  pull_request:
+    types: [closed]
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  cleanup:
+    name: Delete artifacts from this PR's runs
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Delete playwright-* artifacts
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const branch = context.payload.pull_request.head.ref;
+
+            // Page through all workflow runs that ran on this PR's branch.
+            // Up to 100 per page should cover any realistic PR history.
+            const runs = await github.paginate(
+              github.rest.actions.listWorkflowRunsForRepo,
+              { owner, repo, branch, per_page: 100 },
+            );
+
+            let deleted = 0;
+            for (const run of runs) {
+              const arts = await github.paginate(
+                github.rest.actions.listWorkflowRunArtifacts,
+                { owner, repo, run_id: run.id, per_page: 100 },
+              );
+              for (const art of arts) {
+                // Only target artifacts the CI workflow uploads; leave
+                // anything a future workflow might publish untouched.
+                if (!art.name.startsWith("playwright-")) continue;
+                try {
+                  await github.rest.actions.deleteArtifact({
+                    owner,
+                    repo,
+                    artifact_id: art.id,
+                  });
+                  deleted += 1;
+                } catch (err) {
+                  // Already-deleted artifacts return 404 — ignore.
+                  if (err.status !== 404) throw err;
+                }
+              }
+            }
+
+            core.info(`Deleted ${deleted} playwright artifact(s) for branch ${branch}`);

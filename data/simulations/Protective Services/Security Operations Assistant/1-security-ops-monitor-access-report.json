@@ -1,0 +1,1866 @@
+{
+  "cluster": "Protective Services",
+  "role": "Security Operations Assistant",
+  "variantIndex": 1,
+  "name": "Security Ops: Monitor, Access, Report",
+  "description": "You will monitor alarms, manage access, and log incidents using clear steps and terms.",
+  "goal": "Build core skills in monitoring, access support, and incident documentation.",
+  "hasImage": true,
+  "imageUrl": "https://www.sandiegosecurityguards.com/wp-content/uploads/2025/11/soc-Security-Operations-Center.webp",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T18:09:25.054Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Read events, verify quickly, choose priority, and dispatch with clear notes.",
+        "name": "Monitor and Dispatch Basics",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Security Ops: Monitor, Access, Report",
+            "markdown": "# Security Ops: Monitor, Access, Report\n\n{% stat label=\"Session Goal\" value=\"Monitor + Dispatch Basics\" trend=\"up\" /%}\n\nWelcome to BlueStar Logistics Warehouse.\n\nYou work in the Security Operations Center.\n\nYou keep people and places safe.\n\nYou watch systems and send help fast.\n\n{% role_snapshot title=\"Your Role\" role=\"Security Operations Assistant\" purpose=\"Monitor alarms, verify events, and dispatch officers\" %}\nYou support Team Lead Jordan Wu and Shift Supervisor Maya Patel.\n\nYou monitor screens, manage access, and log incidents.\n\nYou follow clear steps.\n{% /role_snapshot %}\n\n---\n\n## Why this task matters\n\nFast, accurate action prevents harm and loss.\n\nYou confirm facts before you send help.\n\nYou record actions so the next person understands the status.\n\n{% term_cards title=\"Key Security Terms\" %}\n- **Security Operations Assistant** — A team member who monitors, dispatches, and documents events.\n- **VMS** — Video Management System. Software that shows live and recorded camera video.\n- **Alarm panel** — The screen that lists new and active security alarms.\n- **Dispatch matrix** — A table that matches event types to actions and priority.\n- **Radio call sign** — The short name you use on radio, like \"Officer 12\".\n- **SOP** — Standard Operating Procedure. The written rule for each situation.\n- **priority** — The level of urgency you choose for a response.\n- **handoff** — The summary you give to the next shift at the end.\n{% /term_cards %}\n\n{% spotlight title=\"Your main rule\" eyebrow=\"Monitor and Dispatch Basics\" %}\nYou verify alarms on **VMS** before dispatch when possible.\n{% /spotlight %}\n\n## Your tools and numbers\n\nYou watch 16 camera tiles on the **VMS** wall screen.\n\nYou check the **Alarm panel** every 30 seconds during active periods.\n\nYour radio battery lasts about 8 hours per full charge.\n\nYou record times in 24-hour format, like 14:05, inside tickets.\n\n---\n\n## A typical first hour\n\n{% day_flow title=\"Start-of-shift timeline\" %}\n1. 06:55 — Arrive at the console. Read the handoff from the night shift.\n2. 07:00 — Log in to **VMS** and the **Alarm panel**.\n3. 07:05 — Run a camera check. Confirm 16 feeds load within 2 minutes.\n4. 07:10 — Test radio. Call \"Control for radio check\" and wait 5 seconds.\n5. 07:15 — Open the **dispatch matrix** tab and SOP folder.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Accuracy first\" %}\nSay the location first on radio.\n\nKeep messages under 7 seconds.\n{% /callout %}\n\n## Step-by-step: Monitor and Dispatch Basics\n\n{% scenario_walkthrough title=\"Door-forced alarm at Door A3\" scenario=\"You see a new door-forced alarm at Door A3 on the Alarm panel.\" %}\n1. Acknowledge on the **Alarm panel** to show you own the alarm.\n2. Use **VMS** to view Door A3 camera within 10 seconds.\n3. Verify the cause. Look for a person, damage, or propped door.\n4. Check the **dispatch matrix** for priority and action. Note the code.\n5. Call on **radio**: \"Door A3, door-forced, Officer 12 investigate.\" Pause for reply.\n6. Open an **incident ticket**. Add time, location, and priority.\n7. Update the ticket when Officer 12 reports back.\n8. Close or escalate per **SOP** when all steps are complete.\n{% /scenario_walkthrough %}\n\n### Example notes in the ticket\n\n14:02 Acknowledge alarm on **Alarm panel**.\n\n14:03 Verify on **VMS**. One person pushes door.\n\n14:04 Dispatch Officer 12. Priority 2.\n\n14:12 Officer 12 reports door secure. No damage.\n\n14:13 Close ticket per **SOP**.\n\n{% do_dont title=\"Radio and logging\" %}\n**Do:**\n- Say the exact location first.\n- Keep radio messages short and clear.\n- Timestamp each action inside the ticket.\n\n**Don't:**\n- Share names or sensitive details on radio.\n- Skip the **dispatch matrix** check.\n- Close a ticket before all steps are done.\n{% /do_dont %}\n\n## Decisions you make\n\nYou choose **priority** using the **dispatch matrix**.\n\nPriority 1 means immediate risk.\n\nPriority 2 means prompt response.\n\nPriority 3 means routine.\n\nYou escalate per **SOP** if risk is high or unclear.\n\n## Handoff at shift end\n\nYou prepare a **handoff** with open items and times.\n\nInclude ticket numbers, locations, and next steps.\n\nSay it in under 60 seconds to keep it clear.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What do you say first on every radio call?\" %}\nAnswer from the page above.\n{% /checkpoint %}\n\n{% cta href=\"#practice\" label=\"Continue to practice the steps\" /%}",
+            "description": "Day 1 Orientation Handbook for Security Operations Assistant — Monitor and Dispatch Basics"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Monitor and Dispatch Basics",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1-a",
+                      "image": "https://www.asset.edu.au/wp-content/uploads/2026/02/Radios-Used-in-Security-Operations.jpg",
+                      "label": "Say the location first on radio."
+                    },
+                    {
+                      "id": "opt-1-b",
+                      "image": "https://www.sandiegosecurityguards.com/wp-content/uploads/2025/11/soc-Security-Operations-Center.webp",
+                      "label": "Say your name first on radio."
+                    },
+                    {
+                      "id": "opt-1-c",
+                      "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-command-center-hero.png",
+                      "label": "Email the location after the call."
+                    },
+                    {
+                      "id": "opt-1-d",
+                      "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-response-management.png",
+                      "label": "Say the incident code before location."
+                    },
+                    {
+                      "id": "opt-1-e",
+                      "image": "https://content.cdntwrk.com/mediaproxy?url=https://i.ytimg.com/vi/sn6RRnfj3rE/hqdefault.jpg&size=1&version=1770311316&sig=6422c7faf0d336b861b87684c1fd1fbb&default=hubs/tilebg-videos.jpg",
+                      "label": "Start with “urgent update for all.”"
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2-a",
+                      "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-response-management.png",
+                      "label": "Check the Alarm panel every 30 seconds."
+                    },
+                    {
+                      "id": "opt-2-b",
+                      "image": "https://www.sandiegosecurityguards.com/wp-content/uploads/2025/11/soc-Security-Operations-Center.webp",
+                      "label": "Check the Alarm panel every 30 minutes."
+                    },
+                    {
+                      "id": "opt-2-c",
+                      "image": "https://content.cdntwrk.com/mediaproxy?url=https://i.ytimg.com/vi/sn6RRnfj3rE/hqdefault.jpg&size=1&version=1770311316&sig=6422c7faf0d336b861b87684c1fd1fbb&default=hubs/tilebg-videos.jpg",
+                      "label": "Only check the Alarm panel at shift end."
+                    },
+                    {
+                      "id": "opt-2-d",
+                      "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-command-center-hero.png",
+                      "label": "Check the Alarm panel once per hour."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3-a",
+                      "image": "https://www.vectorsolutions.com/wp-content/uploads/2024/02/Security-Risk-Matrix-Mockup.webp",
+                      "label": "Use the dispatch matrix to choose priority."
+                    },
+                    {
+                      "id": "opt-3-b",
+                      "image": "https://www.sandiegosecurityguards.com/wp-content/uploads/2025/11/soc-Security-Operations-Center.webp",
+                      "label": "Ask the officer to pick priority."
+                    },
+                    {
+                      "id": "opt-3-c",
+                      "image": "https://www.asset.edu.au/wp-content/uploads/2026/02/Radios-Used-in-Security-Operations.jpg",
+                      "label": "Use battery level to set priority."
+                    },
+                    {
+                      "id": "opt-3-d",
+                      "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-command-center-hero.png",
+                      "label": "Use email rules to choose priority."
+                    },
+                    {
+                      "id": "opt-3-e",
+                      "image": "https://content.cdntwrk.com/mediaproxy?url=https://i.ytimg.com/vi/sn6RRnfj3rE/hqdefault.jpg&size=1&version=1770311316&sig=6422c7faf0d336b861b87684c1fd1fbb&default=hubs/tilebg-videos.jpg",
+                      "label": "Pick the highest priority every time."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel if you need it. You’ve got this."
+            },
+            "description": "You just read the steps. Now check your recall. Read each item. Pick the one correct answer."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort the steps: Verify First vs Dispatch and Document",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-verify",
+                  "name": "Verify First",
+                  "color": "#0B7FAB",
+                  "bgColor": "#E6F4FA",
+                  "borderColor": "#0B7FAB",
+                  "description": "Steps you do to confirm the event before you send help."
+                },
+                {
+                  "id": "bin-dispatch",
+                  "name": "Dispatch and Document",
+                  "color": "#2A7E2E",
+                  "bgColor": "#EAF6EA",
+                  "borderColor": "#2A7E2E",
+                  "description": "Steps you do to send help and record what happened."
+                },
+                {
+                  "id": "task-1-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-acknowledge-alarm",
+                  "name": "Acknowledge on the Alarm panel to show you own the alarm.",
+                  "binId": "bin-verify",
+                  "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-response-management.png"
+                },
+                {
+                  "id": "item-view-vms",
+                  "name": "Use VMS to view the camera within 10 seconds.",
+                  "binId": "bin-verify",
+                  "image": "https://getsafeandsound.com/wp-content/uploads/2019/04/Video-Management-System-VMS-for-CCTV-1024x683.jpg"
+                },
+                {
+                  "id": "item-verify-cause",
+                  "name": "Verify the cause. Look for a person, damage, or propped door.",
+                  "binId": "bin-verify",
+                  "image": "https://www.sandiegosecurityguards.com/wp-content/uploads/2025/11/soc-Security-Operations-Center.webp"
+                },
+                {
+                  "id": "item-check-dispatch-matrix",
+                  "name": "Check the dispatch matrix for priority and action. Note the code.",
+                  "binId": "bin-dispatch",
+                  "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-877-pub-servicenow-screenshot-1722423281.png"
+                },
+                {
+                  "id": "item-radio-call",
+                  "name": "Call on radio: say location first, then message, then call sign.",
+                  "binId": "bin-dispatch",
+                  "image": "https://lrsuk.co.uk/Library/components/fullscreen-portfolio-links/images/crowd-control/two-way-radios-crowd-control-security.jpg"
+                },
+                {
+                  "id": "item-open-ticket",
+                  "name": "Open an incident ticket. Add time, location, and priority.",
+                  "binId": "bin-dispatch",
+                  "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-880-pub-asana-caa8f317-45a0-4944-af3b-c3a9ee112917-screenshot-1722423286.png"
+                },
+                {
+                  "id": "item-update-ticket",
+                  "name": "Update the ticket after officer check-in and outcome.",
+                  "binId": "bin-dispatch",
+                  "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-874-pub-jira-2c6382a4-7cc0-4eaa-b914-732b7624f156-screenshot-1722423264.png"
+                },
+                {
+                  "id": "item-close-or-escalate",
+                  "name": "Close or escalate per SOP when all steps are complete.",
+                  "binId": "bin-dispatch",
+                  "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-command-center-hero.png"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each action into the right bin.",
+                "emptyStateMessage": "No items yet. Drag actions into a bin."
+              },
+              "helpTip": "This keeps responses accurate. Sort verify steps first, then dispatch and document steps."
+            },
+            "description": "You practice the flow. You sort actions into clear groups."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Security Ops: Monitor, Access, Report — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "recall_core_rule",
+                  "weight": 1,
+                  "description": "States the main rule clearly."
+                },
+                {
+                  "id": "r2",
+                  "key": "radio_order",
+                  "weight": 1,
+                  "description": "Gives a short example with location first."
+                },
+                {
+                  "id": "r3",
+                  "key": "ticket_update",
+                  "weight": 1,
+                  "description": "Mentions timestamp or outcome after check-in."
+                },
+                {
+                  "id": "r4",
+                  "key": "next_step",
+                  "weight": 1,
+                  "description": "Says to finish by closing or escalating after updates."
+                }
+              ],
+              "persona": {
+                "name": "Security Operations Assistant on console",
+                "role": "Security Operations Assistant",
+                "style": "Friendly coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Praise small wins.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "A door alarm at Door A3 just triggered during business hours.",
+                "setting": "You sit at the Security Operations Center console. You see the Alarm panel and **VMS** on screens.",
+                "summary": "You handle a door-forced alarm at BlueStar Logistics Warehouse. You verify, choose priority, dispatch, and log updates. You keep radio calls short and clear."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State **VMS** verification",
+                  "description": "Say that you verify on **VMS** before dispatch.",
+                  "completionSignal": "Learner states they verify on **VMS** before dispatch."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Give sample radio call with location first",
+                  "description": "Give a sample radio call that starts with the location.",
+                  "completionSignal": "Learner gives a radio call with location first, like “Door A3 …”"
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Name one incident ticket update after check-in",
+                  "description": "Name one ticket update after the officer checks in with results.",
+                  "completionSignal": "Learner names an update, like ‘add the outcome’ or ‘timestamp the report.’"
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for monitor and dispatch basics",
+                  "description": "State the best next step after verification and dispatch, based on SOP and ticket flow.",
+                  "completionSignal": "Learner says to update the ticket and close or escalate per **SOP**."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short role-play to practice Monitor and Dispatch Basics at BlueStar Logistics Warehouse."
+          }
+        ],
+        "description": "You verify alarms on screens and dispatch officers using a checklist."
+      },
+      {
+        "goal": "Read events, verify quickly, choose priority, and dispatch with clear notes.",
+        "name": "Monitor and Dispatch Basics",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Security Ops: Monitor, Access, Report",
+            "markdown": "# Security Ops: Monitor, Access, Report\n\n{% stat label=\"Session Goal\" value=\"Monitor + Dispatch Basics\" trend=\"up\" /%}\n\nWelcome to BlueStar Logistics Warehouse.\n\nYou work in the Security Operations Center.\n\nYou keep people and places safe.\n\nYou watch systems and send help fast.\n\n{% role_snapshot title=\"Your Role\" role=\"Security Operations Assistant\" purpose=\"Monitor alarms, verify events, and dispatch officers\" %}\nYou support Team Lead Jordan Wu and Shift Supervisor Maya Patel.\n\nYou monitor screens, manage access, and log incidents.\n\nYou follow clear steps.\n{% /role_snapshot %}\n\n---\n\n## Why this task matters\n\nFast, accurate action prevents harm and loss.\n\nYou confirm facts before you send help.\n\nYou record actions so the next person understands the status.\n\n{% term_cards title=\"Key Security Terms\" %}\n- **Security Operations Assistant** — A team member who monitors, dispatches, and documents events.\n- **VMS** — Video Management System. Software that shows live and recorded camera video.\n- **Alarm panel** — The screen that lists new and active security alarms.\n- **Dispatch matrix** — A table that matches event types to actions and priority.\n- **Radio call sign** — The short name you use on radio, like \"Officer 12\".\n- **SOP** — Standard Operating Procedure. The written rule for each situation.\n- **priority** — The level of urgency you choose for a response.\n- **handoff** — The summary you give to the next shift at the end.\n{% /term_cards %}\n\n{% spotlight title=\"Your main rule\" eyebrow=\"Monitor and Dispatch Basics\" %}\nYou verify alarms on **VMS** before dispatch when possible.\n{% /spotlight %}\n\n## Your tools and numbers\n\nYou watch 16 camera tiles on the **VMS** wall screen.\n\nYou check the **Alarm panel** every 30 seconds during active periods.\n\nYour radio battery lasts about 8 hours per full charge.\n\nYou record times in 24-hour format, like 14:05, inside tickets.\n\n---\n\n## A typical first hour\n\n{% day_flow title=\"Start-of-shift timeline\" %}\n1. 06:55 — Arrive at the console. Read the handoff from the night shift.\n2. 07:00 — Log in to **VMS** and the **Alarm panel**.\n3. 07:05 — Run a camera check. Confirm 16 feeds load within 2 minutes.\n4. 07:10 — Test radio. Call \"Control for radio check\" and wait 5 seconds.\n5. 07:15 — Open the **dispatch matrix** tab and SOP folder.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Accuracy first\" %}\nSay the location first on radio.\n\nKeep messages under 7 seconds.\n{% /callout %}\n\n## Step-by-step: Monitor and Dispatch Basics\n\n{% scenario_walkthrough title=\"Door-forced alarm at Door A3\" scenario=\"You see a new door-forced alarm at Door A3 on the Alarm panel.\" %}\n1. Acknowledge on the **Alarm panel** to show you own the alarm.\n2. Use **VMS** to view Door A3 camera within 10 seconds.\n3. Verify the cause. Look for a person, damage, or propped door.\n4. Check the **dispatch matrix** for priority and action. Note the code.\n5. Call on **radio**: \"Door A3, door-forced, Officer 12 investigate.\" Pause for reply.\n6. Open an **incident ticket**. Add time, location, and priority.\n7. Update the ticket when Officer 12 reports back.\n8. Close or escalate per **SOP** when all steps are complete.\n{% /scenario_walkthrough %}\n\n### Example notes in the ticket\n\n14:02 Acknowledge alarm on **Alarm panel**.\n\n14:03 Verify on **VMS**. One person pushes door.\n\n14:04 Dispatch Officer 12. Priority 2.\n\n14:12 Officer 12 reports door secure. No damage.\n\n14:13 Close ticket per **SOP**.\n\n{% do_dont title=\"Radio and logging\" %}\n**Do:**\n- Say the exact location first.\n- Keep radio messages short and clear.\n- Timestamp each action inside the ticket.\n\n**Don't:**\n- Share names or sensitive details on radio.\n- Skip the **dispatch matrix** check.\n- Close a ticket before all steps are done.\n{% /do_dont %}\n\n## Decisions you make\n\nYou choose **priority** using the **dispatch matrix**.\n\nPriority 1 means immediate risk.\n\nPriority 2 means prompt response.\n\nPriority 3 means routine.\n\nYou escalate per **SOP** if risk is high or unclear.\n\n## Handoff at shift end\n\nYou prepare a **handoff** with open items and times.\n\nInclude ticket numbers, locations, and next steps.\n\nSay it in under 60 seconds to keep it clear.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What do you say first on every radio call?\" %}\nAnswer from the page above.\n{% /checkpoint %}\n\n{% cta href=\"#practice\" label=\"Continue to practice the steps\" /%}",
+            "description": "Day 1 Orientation Handbook for Security Operations Assistant — Monitor and Dispatch Basics"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Monitor and Dispatch Basics",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1-a",
+                      "image": "https://www.asset.edu.au/wp-content/uploads/2026/02/Radios-Used-in-Security-Operations.jpg",
+                      "label": "Say the location first on radio."
+                    },
+                    {
+                      "id": "opt-1-b",
+                      "image": "https://www.sandiegosecurityguards.com/wp-content/uploads/2025/11/soc-Security-Operations-Center.webp",
+                      "label": "Say your name first on radio."
+                    },
+                    {
+                      "id": "opt-1-c",
+                      "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-command-center-hero.png",
+                      "label": "Email the location after the call."
+                    },
+                    {
+                      "id": "opt-1-d",
+                      "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-response-management.png",
+                      "label": "Say the incident code before location."
+                    },
+                    {
+                      "id": "opt-1-e",
+                      "image": "https://content.cdntwrk.com/mediaproxy?url=https://i.ytimg.com/vi/sn6RRnfj3rE/hqdefault.jpg&size=1&version=1770311316&sig=6422c7faf0d336b861b87684c1fd1fbb&default=hubs/tilebg-videos.jpg",
+                      "label": "Start with “urgent update for all.”"
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2-a",
+                      "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-response-management.png",
+                      "label": "Check the Alarm panel every 30 seconds."
+                    },
+                    {
+                      "id": "opt-2-b",
+                      "image": "https://www.sandiegosecurityguards.com/wp-content/uploads/2025/11/soc-Security-Operations-Center.webp",
+                      "label": "Check the Alarm panel every 30 minutes."
+                    },
+                    {
+                      "id": "opt-2-c",
+                      "image": "https://content.cdntwrk.com/mediaproxy?url=https://i.ytimg.com/vi/sn6RRnfj3rE/hqdefault.jpg&size=1&version=1770311316&sig=6422c7faf0d336b861b87684c1fd1fbb&default=hubs/tilebg-videos.jpg",
+                      "label": "Only check the Alarm panel at shift end."
+                    },
+                    {
+                      "id": "opt-2-d",
+                      "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-command-center-hero.png",
+                      "label": "Check the Alarm panel once per hour."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3-a",
+                      "image": "https://www.vectorsolutions.com/wp-content/uploads/2024/02/Security-Risk-Matrix-Mockup.webp",
+                      "label": "Use the dispatch matrix to choose priority."
+                    },
+                    {
+                      "id": "opt-3-b",
+                      "image": "https://www.sandiegosecurityguards.com/wp-content/uploads/2025/11/soc-Security-Operations-Center.webp",
+                      "label": "Ask the officer to pick priority."
+                    },
+                    {
+                      "id": "opt-3-c",
+                      "image": "https://www.asset.edu.au/wp-content/uploads/2026/02/Radios-Used-in-Security-Operations.jpg",
+                      "label": "Use battery level to set priority."
+                    },
+                    {
+                      "id": "opt-3-d",
+                      "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-command-center-hero.png",
+                      "label": "Use email rules to choose priority."
+                    },
+                    {
+                      "id": "opt-3-e",
+                      "image": "https://content.cdntwrk.com/mediaproxy?url=https://i.ytimg.com/vi/sn6RRnfj3rE/hqdefault.jpg&size=1&version=1770311316&sig=6422c7faf0d336b861b87684c1fd1fbb&default=hubs/tilebg-videos.jpg",
+                      "label": "Pick the highest priority every time."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel if you need it. You’ve got this."
+            },
+            "description": "You just read the steps. Now check your recall. Read each item. Pick the one correct answer."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort the steps: Verify First vs Dispatch and Document",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-verify",
+                  "name": "Verify First",
+                  "color": "#0B7FAB",
+                  "bgColor": "#E6F4FA",
+                  "borderColor": "#0B7FAB",
+                  "description": "Steps you do to confirm the event before you send help."
+                },
+                {
+                  "id": "bin-dispatch",
+                  "name": "Dispatch and Document",
+                  "color": "#2A7E2E",
+                  "bgColor": "#EAF6EA",
+                  "borderColor": "#2A7E2E",
+                  "description": "Steps you do to send help and record what happened."
+                },
+                {
+                  "id": "task-1-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-acknowledge-alarm",
+                  "name": "Acknowledge on the Alarm panel to show you own the alarm.",
+                  "binId": "bin-verify",
+                  "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-response-management.png"
+                },
+                {
+                  "id": "item-view-vms",
+                  "name": "Use VMS to view the camera within 10 seconds.",
+                  "binId": "bin-verify",
+                  "image": "https://getsafeandsound.com/wp-content/uploads/2019/04/Video-Management-System-VMS-for-CCTV-1024x683.jpg"
+                },
+                {
+                  "id": "item-verify-cause",
+                  "name": "Verify the cause. Look for a person, damage, or propped door.",
+                  "binId": "bin-verify",
+                  "image": "https://www.sandiegosecurityguards.com/wp-content/uploads/2025/11/soc-Security-Operations-Center.webp"
+                },
+                {
+                  "id": "item-check-dispatch-matrix",
+                  "name": "Check the dispatch matrix for priority and action. Note the code.",
+                  "binId": "bin-dispatch",
+                  "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-877-pub-servicenow-screenshot-1722423281.png"
+                },
+                {
+                  "id": "item-radio-call",
+                  "name": "Call on radio: say location first, then message, then call sign.",
+                  "binId": "bin-dispatch",
+                  "image": "https://lrsuk.co.uk/Library/components/fullscreen-portfolio-links/images/crowd-control/two-way-radios-crowd-control-security.jpg"
+                },
+                {
+                  "id": "item-open-ticket",
+                  "name": "Open an incident ticket. Add time, location, and priority.",
+                  "binId": "bin-dispatch",
+                  "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-880-pub-asana-caa8f317-45a0-4944-af3b-c3a9ee112917-screenshot-1722423286.png"
+                },
+                {
+                  "id": "item-update-ticket",
+                  "name": "Update the ticket after officer check-in and outcome.",
+                  "binId": "bin-dispatch",
+                  "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-874-pub-jira-2c6382a4-7cc0-4eaa-b914-732b7624f156-screenshot-1722423264.png"
+                },
+                {
+                  "id": "item-close-or-escalate",
+                  "name": "Close or escalate per SOP when all steps are complete.",
+                  "binId": "bin-dispatch",
+                  "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-command-center-hero.png"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each action into the right bin.",
+                "emptyStateMessage": "No items yet. Drag actions into a bin."
+              },
+              "helpTip": "This keeps responses accurate. Sort verify steps first, then dispatch and document steps."
+            },
+            "description": "You practice the flow. You sort actions into clear groups."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Security Ops: Monitor, Access, Report — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "recall_core_rule",
+                  "weight": 1,
+                  "description": "States the main rule clearly."
+                },
+                {
+                  "id": "r2",
+                  "key": "radio_order",
+                  "weight": 1,
+                  "description": "Gives a short example with location first."
+                },
+                {
+                  "id": "r3",
+                  "key": "ticket_update",
+                  "weight": 1,
+                  "description": "Mentions timestamp or outcome after check-in."
+                },
+                {
+                  "id": "r4",
+                  "key": "next_step",
+                  "weight": 1,
+                  "description": "Says to finish by closing or escalating after updates."
+                }
+              ],
+              "persona": {
+                "name": "Security Operations Assistant on console",
+                "role": "Security Operations Assistant",
+                "style": "Friendly coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Praise small wins.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "A door alarm at Door A3 just triggered during business hours.",
+                "setting": "You sit at the Security Operations Center console. You see the Alarm panel and **VMS** on screens.",
+                "summary": "You handle a door-forced alarm at BlueStar Logistics Warehouse. You verify, choose priority, dispatch, and log updates. You keep radio calls short and clear."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State **VMS** verification",
+                  "description": "Say that you verify on **VMS** before dispatch.",
+                  "completionSignal": "Learner states they verify on **VMS** before dispatch."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Give sample radio call with location first",
+                  "description": "Give a sample radio call that starts with the location.",
+                  "completionSignal": "Learner gives a radio call with location first, like “Door A3 …”"
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Name one incident ticket update after check-in",
+                  "description": "Name one ticket update after the officer checks in with results.",
+                  "completionSignal": "Learner names an update, like ‘add the outcome’ or ‘timestamp the report.’"
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for monitor and dispatch basics",
+                  "description": "State the best next step after verification and dispatch, based on SOP and ticket flow.",
+                  "completionSignal": "Learner says to update the ticket and close or escalate per **SOP**."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short role-play to practice Monitor and Dispatch Basics at BlueStar Logistics Warehouse."
+          }
+        ],
+        "description": "You verify alarms on screens and dispatch officers using a checklist."
+      },
+      {
+        "goal": "Apply least-privilege rules, verify approvals, and log visitor details cleanly.",
+        "name": "Access Control and Visitor Support",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Security Ops: Monitor, Access, Report",
+            "markdown": "# Security Ops: Monitor, Access, Report\n\n{% stat label=\"Session Goal\" value=\"Monitor • Access • Report\" trend=\"up\" /%}\n\n## Your Role at RiverGate Tech Campus\n\n{% role_snapshot title=\"Security Operations Assistant\" role=\"Security Operations Assistant\" purpose=\"You protect doors and data by controlling who goes where and when.\" %}\nYou work at **RiverGate Tech Campus**, a mid-size office site with 6 floors.\nYou support Team Lead **Jordan Wu**, Security Supervisor.\nYou coordinate with **Maya Patel**, Facilities Manager.\n{% /role_snapshot %}\n\nYou help people enter safely and by rule.\nYou keep complete records so audits pass.\nYou follow a clear sequence from start to finish.\n\n{% term_cards title=\"Key Access Terms\" %}\n- **Visitor Management System** — The tool for visitor records. You add names, times, and hosts.\n- **Photo ID** — A government or employer card with a picture. You match name and face.\n- **Temporary badge** — A badge that works for a short time window. You collect it on exit.\n- **Escort required** — Someone must stay with the visitor. The escort is responsible.\n- **Least privilege** — Only the minimum access needed. Limit zones and times.\n- **Priority** — What you do first when tasks stack up. Safety and policy come first.\n- **Handoff** — A clean shift transfer. You give clear status and next steps.\n{% /term_cards %}\n\n---\n\n## Why This Task Matters\n\nYou prevent unauthorized entry.\nYou protect equipment and data on every floor.\nYou save time when audits ask for exact times and approvals.\n\n{% callout type=\"info\" title=\"Policy Anchor\" %}\nYou need **written approval** before any access change. Do not grant after-hours access without approval.\n{% /callout %}\n\n## What You Do: Access Control and Visitor Support\n\nYou pre-register visitors in the **Visitor Management System**.\nYou check **photo ID** before you print a **temporary badge**.\nYou explain rules like **escort required** when policy says so.\n\n{% day_flow title=\"A Typical 4-Hour Desk Block\" %}\n1. 08:00 — Log in and review today’s pre-registered visitors.\n2. 08:15 — Print 3 temporary badges for morning contractors.\n3. 09:00 — Verify two **photo ID** cards and confirm hosts.\n4. 10:00 — Audit badge returns from earlier visitors.\n5. 11:45 — Prepare your **handoff** notes for lunch relief.\n{% /day_flow %}\n\n## How You Do It: Core Sequence\n\nFollow these steps for every visitor.\nUse the same order every time.\nThis keeps records clean and decisions clear.\n\n{% scenario_walkthrough title=\"Access Control Core Steps\" scenario=\"A visitor arrives for a scheduled meeting at 10:00.\" %}\n1. Open the **Visitor Management System** and find the invite.\n2. Verify the **photo ID** matches the invite name.\n3. Issue a **temporary badge** with correct access zones and end time.\n4. Explain **escort required** if the policy says so.\n5. Log entry time and host in the system.\n6. For access changes, confirm **written approval**.\n7. Apply **least privilege** for zones and times.\n8. Collect the badge on exit and log return time.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Do / Don’t at the Desk\" %}\n**Do:**\n- Check **photo ID** before printing any badge.\n- Apply **least privilege** every time.\n- Record entry time at the minute, like 10:02.\n\n**Don't:**\n- Grant after-hours access without **written approval**.\n- Skip the host name field.\n- Forget to collect the **temporary badge** on exit.\n{% /do_dont %}\n\n---\n\n## Example: Contractor for 2nd Floor IT Closet\n\nTime window is 10:00 to 12:00.\nZones needed are Lobby and 2nd Floor IT Closet.\nEmail approval is from **Maya Patel**, Facilities Manager, at 09:30.\n\n- You open the **Visitor Management System** at 09:55.\n- You match the **photo ID** to the invite for \"Samir Khan, Network Contractor\".\n- You set the **temporary badge** to expire at 12:05 for buffer.\n- You limit zones using **least privilege** to Lobby and 2nd Floor.\n- You note \"Escort required: Host is Jordan Wu\" if policy says so.\n- You log entry time 10:01 and the host \"Jordan Wu\".\n- You attach the **written approval** email and save.\n- At 12:03, you collect the badge and log return time 12:04.\n\n{% spotlight title=\"Accuracy Wins Audits\" eyebrow=\"Keep times exact\" %}\nUse exact minutes. Aim for 00, 15, 30, or 45 marks when possible.\n{% /spotlight %}\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What must you confirm before any access change?\" %}\nAnswer in one phrase.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"Practice the steps next\" /%}",
+            "description": "Day 1 Orientation Handbook for a Security Operations Assistant handling Access Control and Visitor Support at RiverGate Tech Campus."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Access Control and Visitor Support",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://eagleprotectivegroup.com/wp-content/2020/12/egp_office.jpg",
+                      "label": "You work at RiverGate Tech Campus."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://eagleprotectivegroup.com/wp-content/uploads/2019/10/fired-300x248.jpg",
+                      "label": "You work at RiverGate Mall."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://media.compliancesigns.com/cdn-cgi/image/width=526,format=auto,quality=90/media/catalog/product/o/s/osha-restricted-area-sign-one-37301_1000.gif",
+                      "label": "You patrol a hospital ER."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://makesafetyvisible.com/cdn/shop/products/LCU4-0454_981x700.jpg?v=1706126867",
+                      "label": "You cover a stadium entrance."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://m.media-amazon.com/images/I/51seijcs65L.jpg",
+                      "label": "You guard a shipping port."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://www.247software.com/hs-fs/hubfs/Images/2026_Website/Images/Reporting%20and%20Analytics.webp?width=2000&height=1448&name=Reporting%20and%20Analytics.webp",
+                      "label": "You need written approval before any access change."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://lh7-rt.googleusercontent.com/docsz/AD_4nXdb5fPuietTQLSpZ06QAhTqKo9lNYug0Q7AJ0MfqprvYa6yGmQWHdqpVBlj-neVw9oY9HxRm6SZYZgTT4vBEqBP25kkqZMxhQ8gH2LPazScOzuqlmq3F_BJXbiMf2yJnYrC5o5JWsVt5FoNzfpExR-GzdGI?key=ofn-cBNG76v7JfxrFJ-1pw",
+                      "label": "You allow after-hours access without approval."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://www.zapium.com/wp-content/themes/fieldtitan/assets/layouts/img/bemifits/thumb4.webp",
+                      "label": "Your manager signs paper forms only."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://143408568.fs1.hubspotusercontent-eu1.net/hub/143408568/hubfs/Imported%20sitepage%20images/job-scheduling-software-1-4.png?width=600&height=400&name=job-scheduling-software-1-4.png",
+                      "label": "HR sets access during onboarding here."
+                    },
+                    {
+                      "id": "opt-2e",
+                      "image": "https://cdn.prod.website-files.com/65ae6673d2c6ecb99ee249d1/66951358534c830151b15c2b_Centralize.webp",
+                      "label": "Verbal OK is always enough."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://microblink.com/wp-content/uploads/2023/10/microblink-blinkid-hotel-check-in-1068x539.webp",
+                      "label": "You match photo ID to the invite name first."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://guestban.com/wp-content/webp-express/webp-images/uploads/2025/02/Capture-ID-Scans-Instantly.jpg.webp",
+                      "label": "You print the badge before any check."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://guestban.com/wp-content/uploads/2025/03/arrival-at-the-hotel-reception-desk-with-a-bell-in-the-hotel-lobby--380x250-jpg.webp",
+                      "label": "You accept a gym card as photo ID."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://blog.hotelogix.com/content/images/size/w2000/2025/02/ID-Scanners-for-Hotels.webp",
+                      "label": "The host checks ID, not you."
+                    },
+                    {
+                      "id": "opt-3e",
+                      "image": "https://guestban.com/wp-content/webp-express/webp-images/uploads/2023/04/ID-Scanning-for-Hotel-by-Guest-Ban.jpg.webp",
+                      "label": "You skip ID for repeat visitors."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can look at the description panel any time."
+            },
+            "description": "You check recall from the description. Read each item. Pick the one correct statement."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Access Requests: Allow or Hold",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-allow",
+                  "name": "Allow Now",
+                  "color": "#0E8A16",
+                  "bgColor": "#E8F5E9",
+                  "borderColor": "#A5D6A7",
+                  "description": "You have identity match and written approval. You allow access and log times."
+                },
+                {
+                  "id": "bin-hold",
+                  "name": "Hold or Escalate",
+                  "color": "#B71C1C",
+                  "bgColor": "#FFEBEE",
+                  "borderColor": "#EF9A9A",
+                  "description": "You see identity or approval issues. You pause and contact the approver."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#1565C0",
+                  "bgColor": "#E3F2FD",
+                  "borderColor": "#90CAF9",
+                  "description": "You apply least privilege and escort rules. You set the safe minimum."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-vms",
+                  "name": "Visitor Management System",
+                  "binId": "bin-allow",
+                  "image": "https://thehotelgm.com/wp-content/cache/thehotelgm.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-543-689-pub-roommaster-hms-by-innquest-screenshot-1729621114.png"
+                },
+                {
+                  "id": "item-photoid",
+                  "name": "Photo ID",
+                  "binId": "bin-allow",
+                  "image": "https://cdn.www3.dps.texas.gov/cdn/ff/6B7mGiSARe1UGUTl3qHdLWZg6qg6JQPqWVk9e9PpJl4/1755114790/public/2025-08/new-id-comp.png"
+                },
+                {
+                  "id": "item-written",
+                  "name": "Written approval",
+                  "binId": "bin-allow",
+                  "image": "https://www.omnisend.com/blog/wp-content/uploads/2025/10/NETGEAR-registration-confirmation.png"
+                },
+                {
+                  "id": "item-escort",
+                  "name": "Escort required",
+                  "binId": "bin-bestfit",
+                  "image": "https://researchassociates.com/wp-content/uploads/2025/07/surveillance-in-the-workplace.jpg"
+                },
+                {
+                  "id": "item-least",
+                  "name": "Least privilege",
+                  "binId": "bin-bestfit",
+                  "image": "https://www.wragbysolutions.com/wp-content/uploads/2025/03/Role-Based-Access-Control-vs.-Least-Privilege-Which-One-is-Right-for-Your-Business-6.png"
+                },
+                {
+                  "id": "item-tempbadge",
+                  "name": "Temporary badge",
+                  "binId": "bin-allow",
+                  "image": "https://socio.events/wp-content/uploads/2023/09/AdobeStock_580445162-1312x875.jpeg"
+                },
+                {
+                  "id": "item-afterhours",
+                  "name": "After-hours access without approval",
+                  "binId": "bin-hold",
+                  "image": "https://www.zippia.com/_next/image/?url=https://media.zippia.com/resume-examples-webp/security-site-supervisor-resume-1.webp&w=828&q=75"
+                },
+                {
+                  "id": "item-id-mismatch",
+                  "name": "Invite name and Photo ID do not match",
+                  "binId": "bin-hold",
+                  "image": "https://cdn.www3.dps.texas.gov/cdn/ff/6B7mGiSARe1UGUTl3qHdLWZg6qg6JQPqWVk9e9PpJl4/1755114790/public/2025-08/new-id-comp.png"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit Sorting",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "Use the description panel. Match each exact term to the right bin."
+            },
+            "description": "You make safe choices fast. You use rules from the scene. You sort each request into the right bin."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Security Ops: Monitor, Access, Report — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner gives a direct answer, even if brief."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy",
+                  "weight": 1,
+                  "description": "Mentions written approval, least privilege, times, and logging."
+                },
+                {
+                  "id": "r3",
+                  "key": "specificity",
+                  "weight": 1,
+                  "description": "Uses terms: **Visitor Management System**, **Photo ID**, **temporary badge**, **least privilege**."
+                },
+                {
+                  "id": "r4",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Keeps answers under 15 words per sentence."
+                }
+              ],
+              "persona": {
+                "name": "Access Desk Teammate",
+                "role": "Security Operations Assistant at RiverGate Tech Campus",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Peak hour at the access desk. A contractor asks for added access to the IT Closet for two hours. You keep policy first. You help them fast and by rule.",
+                "setting": "RiverGate Tech Campus lobby access desk during a busy morning.",
+                "summary": "Why: You protect doors and data. What: You verify identity, check approval, set least privilege, and log times. How: Use the **Visitor Management System**. Match **Photo ID**. Require **written approval** before changes. Log entry and return times. Collect the **temporary badge** on exit."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the approval rule",
+                  "description": "Say that you need **written approval** before any access change.",
+                  "completionSignal": "Learner says written approval is needed."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Set least privilege window and zone",
+                  "description": "Set a **least privilege** time window and zone for the IT Closet request.",
+                  "completionSignal": "Learner limits to IT Closet zone and a two-hour window."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Log exact entry and badge return plan",
+                  "description": "State the **entry time** you log and when you collect the badge.",
+                  "completionSignal": "Learner states entry time and says badge is collected on exit and logged."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Choose the best next step",
+                  "description": "Say the best next step for access control and visitor support.",
+                  "completionSignal": "Learner names the next step from the core sequence."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "You will practice access control and visitor support using clear steps and terms."
+          }
+        ],
+        "description": "You check identities, issue badges, and handle temporary access by rule."
+      }
+    ],
+    "session": {
+      "goal": "Build core skills in monitoring, access support, and incident documentation.",
+      "name": "Security Ops: Monitor, Access, Report",
+      "role": "Security Operations Assistant",
+      "cluster": "Protective Services",
+      "description": "You will monitor alarms, manage access, and log incidents using clear steps and terms."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T18:09:25.054Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Read events, verify quickly, choose priority, and dispatch with clear notes.",
+          "name": "Monitor and Dispatch Basics",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Security Ops: Monitor, Access, Report",
+              "markdown": "# Security Ops: Monitor, Access, Report\n\n{% stat label=\"Session Goal\" value=\"Monitor + Dispatch Basics\" trend=\"up\" /%}\n\nWelcome to BlueStar Logistics Warehouse.\n\nYou work in the Security Operations Center.\n\nYou keep people and places safe.\n\nYou watch systems and send help fast.\n\n{% role_snapshot title=\"Your Role\" role=\"Security Operations Assistant\" purpose=\"Monitor alarms, verify events, and dispatch officers\" %}\nYou support Team Lead Jordan Wu and Shift Supervisor Maya Patel.\n\nYou monitor screens, manage access, and log incidents.\n\nYou follow clear steps.\n{% /role_snapshot %}\n\n---\n\n## Why this task matters\n\nFast, accurate action prevents harm and loss.\n\nYou confirm facts before you send help.\n\nYou record actions so the next person understands the status.\n\n{% term_cards title=\"Key Security Terms\" %}\n- **Security Operations Assistant** — A team member who monitors, dispatches, and documents events.\n- **VMS** — Video Management System. Software that shows live and recorded camera video.\n- **Alarm panel** — The screen that lists new and active security alarms.\n- **Dispatch matrix** — A table that matches event types to actions and priority.\n- **Radio call sign** — The short name you use on radio, like \"Officer 12\".\n- **SOP** — Standard Operating Procedure. The written rule for each situation.\n- **priority** — The level of urgency you choose for a response.\n- **handoff** — The summary you give to the next shift at the end.\n{% /term_cards %}\n\n{% spotlight title=\"Your main rule\" eyebrow=\"Monitor and Dispatch Basics\" %}\nYou verify alarms on **VMS** before dispatch when possible.\n{% /spotlight %}\n\n## Your tools and numbers\n\nYou watch 16 camera tiles on the **VMS** wall screen.\n\nYou check the **Alarm panel** every 30 seconds during active periods.\n\nYour radio battery lasts about 8 hours per full charge.\n\nYou record times in 24-hour format, like 14:05, inside tickets.\n\n---\n\n## A typical first hour\n\n{% day_flow title=\"Start-of-shift timeline\" %}\n1. 06:55 — Arrive at the console. Read the handoff from the night shift.\n2. 07:00 — Log in to **VMS** and the **Alarm panel**.\n3. 07:05 — Run a camera check. Confirm 16 feeds load within 2 minutes.\n4. 07:10 — Test radio. Call \"Control for radio check\" and wait 5 seconds.\n5. 07:15 — Open the **dispatch matrix** tab and SOP folder.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Accuracy first\" %}\nSay the location first on radio.\n\nKeep messages under 7 seconds.\n{% /callout %}\n\n## Step-by-step: Monitor and Dispatch Basics\n\n{% scenario_walkthrough title=\"Door-forced alarm at Door A3\" scenario=\"You see a new door-forced alarm at Door A3 on the Alarm panel.\" %}\n1. Acknowledge on the **Alarm panel** to show you own the alarm.\n2. Use **VMS** to view Door A3 camera within 10 seconds.\n3. Verify the cause. Look for a person, damage, or propped door.\n4. Check the **dispatch matrix** for priority and action. Note the code.\n5. Call on **radio**: \"Door A3, door-forced, Officer 12 investigate.\" Pause for reply.\n6. Open an **incident ticket**. Add time, location, and priority.\n7. Update the ticket when Officer 12 reports back.\n8. Close or escalate per **SOP** when all steps are complete.\n{% /scenario_walkthrough %}\n\n### Example notes in the ticket\n\n14:02 Acknowledge alarm on **Alarm panel**.\n\n14:03 Verify on **VMS**. One person pushes door.\n\n14:04 Dispatch Officer 12. Priority 2.\n\n14:12 Officer 12 reports door secure. No damage.\n\n14:13 Close ticket per **SOP**.\n\n{% do_dont title=\"Radio and logging\" %}\n**Do:**\n- Say the exact location first.\n- Keep radio messages short and clear.\n- Timestamp each action inside the ticket.\n\n**Don't:**\n- Share names or sensitive details on radio.\n- Skip the **dispatch matrix** check.\n- Close a ticket before all steps are done.\n{% /do_dont %}\n\n## Decisions you make\n\nYou choose **priority** using the **dispatch matrix**.\n\nPriority 1 means immediate risk.\n\nPriority 2 means prompt response.\n\nPriority 3 means routine.\n\nYou escalate per **SOP** if risk is high or unclear.\n\n## Handoff at shift end\n\nYou prepare a **handoff** with open items and times.\n\nInclude ticket numbers, locations, and next steps.\n\nSay it in under 60 seconds to keep it clear.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What do you say first on every radio call?\" %}\nAnswer from the page above.\n{% /checkpoint %}\n\n{% cta href=\"#practice\" label=\"Continue to practice the steps\" /%}",
+              "description": "Day 1 Orientation Handbook for Security Operations Assistant — Monitor and Dispatch Basics"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Monitor and Dispatch Basics",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1-a",
+                        "image": "https://www.asset.edu.au/wp-content/uploads/2026/02/Radios-Used-in-Security-Operations.jpg",
+                        "label": "Say the location first on radio."
+                      },
+                      {
+                        "id": "opt-1-b",
+                        "image": "https://www.sandiegosecurityguards.com/wp-content/uploads/2025/11/soc-Security-Operations-Center.webp",
+                        "label": "Say your name first on radio."
+                      },
+                      {
+                        "id": "opt-1-c",
+                        "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-command-center-hero.png",
+                        "label": "Email the location after the call."
+                      },
+                      {
+                        "id": "opt-1-d",
+                        "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-response-management.png",
+                        "label": "Say the incident code before location."
+                      },
+                      {
+                        "id": "opt-1-e",
+                        "image": "https://content.cdntwrk.com/mediaproxy?url=https://i.ytimg.com/vi/sn6RRnfj3rE/hqdefault.jpg&size=1&version=1770311316&sig=6422c7faf0d336b861b87684c1fd1fbb&default=hubs/tilebg-videos.jpg",
+                        "label": "Start with “urgent update for all.”"
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2-a",
+                        "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-response-management.png",
+                        "label": "Check the Alarm panel every 30 seconds."
+                      },
+                      {
+                        "id": "opt-2-b",
+                        "image": "https://www.sandiegosecurityguards.com/wp-content/uploads/2025/11/soc-Security-Operations-Center.webp",
+                        "label": "Check the Alarm panel every 30 minutes."
+                      },
+                      {
+                        "id": "opt-2-c",
+                        "image": "https://content.cdntwrk.com/mediaproxy?url=https://i.ytimg.com/vi/sn6RRnfj3rE/hqdefault.jpg&size=1&version=1770311316&sig=6422c7faf0d336b861b87684c1fd1fbb&default=hubs/tilebg-videos.jpg",
+                        "label": "Only check the Alarm panel at shift end."
+                      },
+                      {
+                        "id": "opt-2-d",
+                        "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-command-center-hero.png",
+                        "label": "Check the Alarm panel once per hour."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3-a",
+                        "image": "https://www.vectorsolutions.com/wp-content/uploads/2024/02/Security-Risk-Matrix-Mockup.webp",
+                        "label": "Use the dispatch matrix to choose priority."
+                      },
+                      {
+                        "id": "opt-3-b",
+                        "image": "https://www.sandiegosecurityguards.com/wp-content/uploads/2025/11/soc-Security-Operations-Center.webp",
+                        "label": "Ask the officer to pick priority."
+                      },
+                      {
+                        "id": "opt-3-c",
+                        "image": "https://www.asset.edu.au/wp-content/uploads/2026/02/Radios-Used-in-Security-Operations.jpg",
+                        "label": "Use battery level to set priority."
+                      },
+                      {
+                        "id": "opt-3-d",
+                        "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-command-center-hero.png",
+                        "label": "Use email rules to choose priority."
+                      },
+                      {
+                        "id": "opt-3-e",
+                        "image": "https://content.cdntwrk.com/mediaproxy?url=https://i.ytimg.com/vi/sn6RRnfj3rE/hqdefault.jpg&size=1&version=1770311316&sig=6422c7faf0d336b861b87684c1fd1fbb&default=hubs/tilebg-videos.jpg",
+                        "label": "Pick the highest priority every time."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel if you need it. You’ve got this."
+              },
+              "description": "You just read the steps. Now check your recall. Read each item. Pick the one correct answer."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort the steps: Verify First vs Dispatch and Document",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-verify",
+                    "name": "Verify First",
+                    "color": "#0B7FAB",
+                    "bgColor": "#E6F4FA",
+                    "borderColor": "#0B7FAB",
+                    "description": "Steps you do to confirm the event before you send help."
+                  },
+                  {
+                    "id": "bin-dispatch",
+                    "name": "Dispatch and Document",
+                    "color": "#2A7E2E",
+                    "bgColor": "#EAF6EA",
+                    "borderColor": "#2A7E2E",
+                    "description": "Steps you do to send help and record what happened."
+                  },
+                  {
+                    "id": "task-1-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-acknowledge-alarm",
+                    "name": "Acknowledge on the Alarm panel to show you own the alarm.",
+                    "binId": "bin-verify",
+                    "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-response-management.png"
+                  },
+                  {
+                    "id": "item-view-vms",
+                    "name": "Use VMS to view the camera within 10 seconds.",
+                    "binId": "bin-verify",
+                    "image": "https://getsafeandsound.com/wp-content/uploads/2019/04/Video-Management-System-VMS-for-CCTV-1024x683.jpg"
+                  },
+                  {
+                    "id": "item-verify-cause",
+                    "name": "Verify the cause. Look for a person, damage, or propped door.",
+                    "binId": "bin-verify",
+                    "image": "https://www.sandiegosecurityguards.com/wp-content/uploads/2025/11/soc-Security-Operations-Center.webp"
+                  },
+                  {
+                    "id": "item-check-dispatch-matrix",
+                    "name": "Check the dispatch matrix for priority and action. Note the code.",
+                    "binId": "bin-dispatch",
+                    "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-877-pub-servicenow-screenshot-1722423281.png"
+                  },
+                  {
+                    "id": "item-radio-call",
+                    "name": "Call on radio: say location first, then message, then call sign.",
+                    "binId": "bin-dispatch",
+                    "image": "https://lrsuk.co.uk/Library/components/fullscreen-portfolio-links/images/crowd-control/two-way-radios-crowd-control-security.jpg"
+                  },
+                  {
+                    "id": "item-open-ticket",
+                    "name": "Open an incident ticket. Add time, location, and priority.",
+                    "binId": "bin-dispatch",
+                    "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-880-pub-asana-caa8f317-45a0-4944-af3b-c3a9ee112917-screenshot-1722423286.png"
+                  },
+                  {
+                    "id": "item-update-ticket",
+                    "name": "Update the ticket after officer check-in and outcome.",
+                    "binId": "bin-dispatch",
+                    "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-874-pub-jira-2c6382a4-7cc0-4eaa-b914-732b7624f156-screenshot-1722423264.png"
+                  },
+                  {
+                    "id": "item-close-or-escalate",
+                    "name": "Close or escalate per SOP when all steps are complete.",
+                    "binId": "bin-dispatch",
+                    "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-command-center-hero.png"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each action into the right bin.",
+                  "emptyStateMessage": "No items yet. Drag actions into a bin."
+                },
+                "helpTip": "This keeps responses accurate. Sort verify steps first, then dispatch and document steps."
+              },
+              "description": "You practice the flow. You sort actions into clear groups."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Security Ops: Monitor, Access, Report — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "recall_core_rule",
+                    "weight": 1,
+                    "description": "States the main rule clearly."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "radio_order",
+                    "weight": 1,
+                    "description": "Gives a short example with location first."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "ticket_update",
+                    "weight": 1,
+                    "description": "Mentions timestamp or outcome after check-in."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "next_step",
+                    "weight": 1,
+                    "description": "Says to finish by closing or escalating after updates."
+                  }
+                ],
+                "persona": {
+                  "name": "Security Operations Assistant on console",
+                  "role": "Security Operations Assistant",
+                  "style": "Friendly coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Praise small wins.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "A door alarm at Door A3 just triggered during business hours.",
+                  "setting": "You sit at the Security Operations Center console. You see the Alarm panel and **VMS** on screens.",
+                  "summary": "You handle a door-forced alarm at BlueStar Logistics Warehouse. You verify, choose priority, dispatch, and log updates. You keep radio calls short and clear."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State **VMS** verification",
+                    "description": "Say that you verify on **VMS** before dispatch.",
+                    "completionSignal": "Learner states they verify on **VMS** before dispatch."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Give sample radio call with location first",
+                    "description": "Give a sample radio call that starts with the location.",
+                    "completionSignal": "Learner gives a radio call with location first, like “Door A3 …”"
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Name one incident ticket update after check-in",
+                    "description": "Name one ticket update after the officer checks in with results.",
+                    "completionSignal": "Learner names an update, like ‘add the outcome’ or ‘timestamp the report.’"
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for monitor and dispatch basics",
+                    "description": "State the best next step after verification and dispatch, based on SOP and ticket flow.",
+                    "completionSignal": "Learner says to update the ticket and close or escalate per **SOP**."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short role-play to practice Monitor and Dispatch Basics at BlueStar Logistics Warehouse."
+            }
+          ],
+          "description": "You verify alarms on screens and dispatch officers using a checklist."
+        },
+        {
+          "goal": "Read events, verify quickly, choose priority, and dispatch with clear notes.",
+          "name": "Monitor and Dispatch Basics",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Security Ops: Monitor, Access, Report",
+              "markdown": "# Security Ops: Monitor, Access, Report\n\n{% stat label=\"Session Goal\" value=\"Monitor + Dispatch Basics\" trend=\"up\" /%}\n\nWelcome to BlueStar Logistics Warehouse.\n\nYou work in the Security Operations Center.\n\nYou keep people and places safe.\n\nYou watch systems and send help fast.\n\n{% role_snapshot title=\"Your Role\" role=\"Security Operations Assistant\" purpose=\"Monitor alarms, verify events, and dispatch officers\" %}\nYou support Team Lead Jordan Wu and Shift Supervisor Maya Patel.\n\nYou monitor screens, manage access, and log incidents.\n\nYou follow clear steps.\n{% /role_snapshot %}\n\n---\n\n## Why this task matters\n\nFast, accurate action prevents harm and loss.\n\nYou confirm facts before you send help.\n\nYou record actions so the next person understands the status.\n\n{% term_cards title=\"Key Security Terms\" %}\n- **Security Operations Assistant** — A team member who monitors, dispatches, and documents events.\n- **VMS** — Video Management System. Software that shows live and recorded camera video.\n- **Alarm panel** — The screen that lists new and active security alarms.\n- **Dispatch matrix** — A table that matches event types to actions and priority.\n- **Radio call sign** — The short name you use on radio, like \"Officer 12\".\n- **SOP** — Standard Operating Procedure. The written rule for each situation.\n- **priority** — The level of urgency you choose for a response.\n- **handoff** — The summary you give to the next shift at the end.\n{% /term_cards %}\n\n{% spotlight title=\"Your main rule\" eyebrow=\"Monitor and Dispatch Basics\" %}\nYou verify alarms on **VMS** before dispatch when possible.\n{% /spotlight %}\n\n## Your tools and numbers\n\nYou watch 16 camera tiles on the **VMS** wall screen.\n\nYou check the **Alarm panel** every 30 seconds during active periods.\n\nYour radio battery lasts about 8 hours per full charge.\n\nYou record times in 24-hour format, like 14:05, inside tickets.\n\n---\n\n## A typical first hour\n\n{% day_flow title=\"Start-of-shift timeline\" %}\n1. 06:55 — Arrive at the console. Read the handoff from the night shift.\n2. 07:00 — Log in to **VMS** and the **Alarm panel**.\n3. 07:05 — Run a camera check. Confirm 16 feeds load within 2 minutes.\n4. 07:10 — Test radio. Call \"Control for radio check\" and wait 5 seconds.\n5. 07:15 — Open the **dispatch matrix** tab and SOP folder.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Accuracy first\" %}\nSay the location first on radio.\n\nKeep messages under 7 seconds.\n{% /callout %}\n\n## Step-by-step: Monitor and Dispatch Basics\n\n{% scenario_walkthrough title=\"Door-forced alarm at Door A3\" scenario=\"You see a new door-forced alarm at Door A3 on the Alarm panel.\" %}\n1. Acknowledge on the **Alarm panel** to show you own the alarm.\n2. Use **VMS** to view Door A3 camera within 10 seconds.\n3. Verify the cause. Look for a person, damage, or propped door.\n4. Check the **dispatch matrix** for priority and action. Note the code.\n5. Call on **radio**: \"Door A3, door-forced, Officer 12 investigate.\" Pause for reply.\n6. Open an **incident ticket**. Add time, location, and priority.\n7. Update the ticket when Officer 12 reports back.\n8. Close or escalate per **SOP** when all steps are complete.\n{% /scenario_walkthrough %}\n\n### Example notes in the ticket\n\n14:02 Acknowledge alarm on **Alarm panel**.\n\n14:03 Verify on **VMS**. One person pushes door.\n\n14:04 Dispatch Officer 12. Priority 2.\n\n14:12 Officer 12 reports door secure. No damage.\n\n14:13 Close ticket per **SOP**.\n\n{% do_dont title=\"Radio and logging\" %}\n**Do:**\n- Say the exact location first.\n- Keep radio messages short and clear.\n- Timestamp each action inside the ticket.\n\n**Don't:**\n- Share names or sensitive details on radio.\n- Skip the **dispatch matrix** check.\n- Close a ticket before all steps are done.\n{% /do_dont %}\n\n## Decisions you make\n\nYou choose **priority** using the **dispatch matrix**.\n\nPriority 1 means immediate risk.\n\nPriority 2 means prompt response.\n\nPriority 3 means routine.\n\nYou escalate per **SOP** if risk is high or unclear.\n\n## Handoff at shift end\n\nYou prepare a **handoff** with open items and times.\n\nInclude ticket numbers, locations, and next steps.\n\nSay it in under 60 seconds to keep it clear.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What do you say first on every radio call?\" %}\nAnswer from the page above.\n{% /checkpoint %}\n\n{% cta href=\"#practice\" label=\"Continue to practice the steps\" /%}",
+              "description": "Day 1 Orientation Handbook for Security Operations Assistant — Monitor and Dispatch Basics"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Monitor and Dispatch Basics",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1-a",
+                        "image": "https://www.asset.edu.au/wp-content/uploads/2026/02/Radios-Used-in-Security-Operations.jpg",
+                        "label": "Say the location first on radio."
+                      },
+                      {
+                        "id": "opt-1-b",
+                        "image": "https://www.sandiegosecurityguards.com/wp-content/uploads/2025/11/soc-Security-Operations-Center.webp",
+                        "label": "Say your name first on radio."
+                      },
+                      {
+                        "id": "opt-1-c",
+                        "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-command-center-hero.png",
+                        "label": "Email the location after the call."
+                      },
+                      {
+                        "id": "opt-1-d",
+                        "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-response-management.png",
+                        "label": "Say the incident code before location."
+                      },
+                      {
+                        "id": "opt-1-e",
+                        "image": "https://content.cdntwrk.com/mediaproxy?url=https://i.ytimg.com/vi/sn6RRnfj3rE/hqdefault.jpg&size=1&version=1770311316&sig=6422c7faf0d336b861b87684c1fd1fbb&default=hubs/tilebg-videos.jpg",
+                        "label": "Start with “urgent update for all.”"
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2-a",
+                        "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-response-management.png",
+                        "label": "Check the Alarm panel every 30 seconds."
+                      },
+                      {
+                        "id": "opt-2-b",
+                        "image": "https://www.sandiegosecurityguards.com/wp-content/uploads/2025/11/soc-Security-Operations-Center.webp",
+                        "label": "Check the Alarm panel every 30 minutes."
+                      },
+                      {
+                        "id": "opt-2-c",
+                        "image": "https://content.cdntwrk.com/mediaproxy?url=https://i.ytimg.com/vi/sn6RRnfj3rE/hqdefault.jpg&size=1&version=1770311316&sig=6422c7faf0d336b861b87684c1fd1fbb&default=hubs/tilebg-videos.jpg",
+                        "label": "Only check the Alarm panel at shift end."
+                      },
+                      {
+                        "id": "opt-2-d",
+                        "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-command-center-hero.png",
+                        "label": "Check the Alarm panel once per hour."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3-a",
+                        "image": "https://www.vectorsolutions.com/wp-content/uploads/2024/02/Security-Risk-Matrix-Mockup.webp",
+                        "label": "Use the dispatch matrix to choose priority."
+                      },
+                      {
+                        "id": "opt-3-b",
+                        "image": "https://www.sandiegosecurityguards.com/wp-content/uploads/2025/11/soc-Security-Operations-Center.webp",
+                        "label": "Ask the officer to pick priority."
+                      },
+                      {
+                        "id": "opt-3-c",
+                        "image": "https://www.asset.edu.au/wp-content/uploads/2026/02/Radios-Used-in-Security-Operations.jpg",
+                        "label": "Use battery level to set priority."
+                      },
+                      {
+                        "id": "opt-3-d",
+                        "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-command-center-hero.png",
+                        "label": "Use email rules to choose priority."
+                      },
+                      {
+                        "id": "opt-3-e",
+                        "image": "https://content.cdntwrk.com/mediaproxy?url=https://i.ytimg.com/vi/sn6RRnfj3rE/hqdefault.jpg&size=1&version=1770311316&sig=6422c7faf0d336b861b87684c1fd1fbb&default=hubs/tilebg-videos.jpg",
+                        "label": "Pick the highest priority every time."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel if you need it. You’ve got this."
+              },
+              "description": "You just read the steps. Now check your recall. Read each item. Pick the one correct answer."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort the steps: Verify First vs Dispatch and Document",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-verify",
+                    "name": "Verify First",
+                    "color": "#0B7FAB",
+                    "bgColor": "#E6F4FA",
+                    "borderColor": "#0B7FAB",
+                    "description": "Steps you do to confirm the event before you send help."
+                  },
+                  {
+                    "id": "bin-dispatch",
+                    "name": "Dispatch and Document",
+                    "color": "#2A7E2E",
+                    "bgColor": "#EAF6EA",
+                    "borderColor": "#2A7E2E",
+                    "description": "Steps you do to send help and record what happened."
+                  },
+                  {
+                    "id": "task-1-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-acknowledge-alarm",
+                    "name": "Acknowledge on the Alarm panel to show you own the alarm.",
+                    "binId": "bin-verify",
+                    "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-response-management.png"
+                  },
+                  {
+                    "id": "item-view-vms",
+                    "name": "Use VMS to view the camera within 10 seconds.",
+                    "binId": "bin-verify",
+                    "image": "https://getsafeandsound.com/wp-content/uploads/2019/04/Video-Management-System-VMS-for-CCTV-1024x683.jpg"
+                  },
+                  {
+                    "id": "item-verify-cause",
+                    "name": "Verify the cause. Look for a person, damage, or propped door.",
+                    "binId": "bin-verify",
+                    "image": "https://www.sandiegosecurityguards.com/wp-content/uploads/2025/11/soc-Security-Operations-Center.webp"
+                  },
+                  {
+                    "id": "item-check-dispatch-matrix",
+                    "name": "Check the dispatch matrix for priority and action. Note the code.",
+                    "binId": "bin-dispatch",
+                    "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-877-pub-servicenow-screenshot-1722423281.png"
+                  },
+                  {
+                    "id": "item-radio-call",
+                    "name": "Call on radio: say location first, then message, then call sign.",
+                    "binId": "bin-dispatch",
+                    "image": "https://lrsuk.co.uk/Library/components/fullscreen-portfolio-links/images/crowd-control/two-way-radios-crowd-control-security.jpg"
+                  },
+                  {
+                    "id": "item-open-ticket",
+                    "name": "Open an incident ticket. Add time, location, and priority.",
+                    "binId": "bin-dispatch",
+                    "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-880-pub-asana-caa8f317-45a0-4944-af3b-c3a9ee112917-screenshot-1722423286.png"
+                  },
+                  {
+                    "id": "item-update-ticket",
+                    "name": "Update the ticket after officer check-in and outcome.",
+                    "binId": "bin-dispatch",
+                    "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-874-pub-jira-2c6382a4-7cc0-4eaa-b914-732b7624f156-screenshot-1722423264.png"
+                  },
+                  {
+                    "id": "item-close-or-escalate",
+                    "name": "Close or escalate per SOP when all steps are complete.",
+                    "binId": "bin-dispatch",
+                    "image": "https://www.resolver.com/wp-content/uploads/2022/10/img-command-center-hero.png"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each action into the right bin.",
+                  "emptyStateMessage": "No items yet. Drag actions into a bin."
+                },
+                "helpTip": "This keeps responses accurate. Sort verify steps first, then dispatch and document steps."
+              },
+              "description": "You practice the flow. You sort actions into clear groups."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Security Ops: Monitor, Access, Report — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "recall_core_rule",
+                    "weight": 1,
+                    "description": "States the main rule clearly."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "radio_order",
+                    "weight": 1,
+                    "description": "Gives a short example with location first."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "ticket_update",
+                    "weight": 1,
+                    "description": "Mentions timestamp or outcome after check-in."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "next_step",
+                    "weight": 1,
+                    "description": "Says to finish by closing or escalating after updates."
+                  }
+                ],
+                "persona": {
+                  "name": "Security Operations Assistant on console",
+                  "role": "Security Operations Assistant",
+                  "style": "Friendly coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Praise small wins.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "A door alarm at Door A3 just triggered during business hours.",
+                  "setting": "You sit at the Security Operations Center console. You see the Alarm panel and **VMS** on screens.",
+                  "summary": "You handle a door-forced alarm at BlueStar Logistics Warehouse. You verify, choose priority, dispatch, and log updates. You keep radio calls short and clear."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State **VMS** verification",
+                    "description": "Say that you verify on **VMS** before dispatch.",
+                    "completionSignal": "Learner states they verify on **VMS** before dispatch."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Give sample radio call with location first",
+                    "description": "Give a sample radio call that starts with the location.",
+                    "completionSignal": "Learner gives a radio call with location first, like “Door A3 …”"
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Name one incident ticket update after check-in",
+                    "description": "Name one ticket update after the officer checks in with results.",
+                    "completionSignal": "Learner names an update, like ‘add the outcome’ or ‘timestamp the report.’"
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for monitor and dispatch basics",
+                    "description": "State the best next step after verification and dispatch, based on SOP and ticket flow.",
+                    "completionSignal": "Learner says to update the ticket and close or escalate per **SOP**."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short role-play to practice Monitor and Dispatch Basics at BlueStar Logistics Warehouse."
+            }
+          ],
+          "description": "You verify alarms on screens and dispatch officers using a checklist."
+        },
+        {
+          "goal": "Apply least-privilege rules, verify approvals, and log visitor details cleanly.",
+          "name": "Access Control and Visitor Support",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Security Ops: Monitor, Access, Report",
+              "markdown": "# Security Ops: Monitor, Access, Report\n\n{% stat label=\"Session Goal\" value=\"Monitor • Access • Report\" trend=\"up\" /%}\n\n## Your Role at RiverGate Tech Campus\n\n{% role_snapshot title=\"Security Operations Assistant\" role=\"Security Operations Assistant\" purpose=\"You protect doors and data by controlling who goes where and when.\" %}\nYou work at **RiverGate Tech Campus**, a mid-size office site with 6 floors.\nYou support Team Lead **Jordan Wu**, Security Supervisor.\nYou coordinate with **Maya Patel**, Facilities Manager.\n{% /role_snapshot %}\n\nYou help people enter safely and by rule.\nYou keep complete records so audits pass.\nYou follow a clear sequence from start to finish.\n\n{% term_cards title=\"Key Access Terms\" %}\n- **Visitor Management System** — The tool for visitor records. You add names, times, and hosts.\n- **Photo ID** — A government or employer card with a picture. You match name and face.\n- **Temporary badge** — A badge that works for a short time window. You collect it on exit.\n- **Escort required** — Someone must stay with the visitor. The escort is responsible.\n- **Least privilege** — Only the minimum access needed. Limit zones and times.\n- **Priority** — What you do first when tasks stack up. Safety and policy come first.\n- **Handoff** — A clean shift transfer. You give clear status and next steps.\n{% /term_cards %}\n\n---\n\n## Why This Task Matters\n\nYou prevent unauthorized entry.\nYou protect equipment and data on every floor.\nYou save time when audits ask for exact times and approvals.\n\n{% callout type=\"info\" title=\"Policy Anchor\" %}\nYou need **written approval** before any access change. Do not grant after-hours access without approval.\n{% /callout %}\n\n## What You Do: Access Control and Visitor Support\n\nYou pre-register visitors in the **Visitor Management System**.\nYou check **photo ID** before you print a **temporary badge**.\nYou explain rules like **escort required** when policy says so.\n\n{% day_flow title=\"A Typical 4-Hour Desk Block\" %}\n1. 08:00 — Log in and review today’s pre-registered visitors.\n2. 08:15 — Print 3 temporary badges for morning contractors.\n3. 09:00 — Verify two **photo ID** cards and confirm hosts.\n4. 10:00 — Audit badge returns from earlier visitors.\n5. 11:45 — Prepare your **handoff** notes for lunch relief.\n{% /day_flow %}\n\n## How You Do It: Core Sequence\n\nFollow these steps for every visitor.\nUse the same order every time.\nThis keeps records clean and decisions clear.\n\n{% scenario_walkthrough title=\"Access Control Core Steps\" scenario=\"A visitor arrives for a scheduled meeting at 10:00.\" %}\n1. Open the **Visitor Management System** and find the invite.\n2. Verify the **photo ID** matches the invite name.\n3. Issue a **temporary badge** with correct access zones and end time.\n4. Explain **escort required** if the policy says so.\n5. Log entry time and host in the system.\n6. For access changes, confirm **written approval**.\n7. Apply **least privilege** for zones and times.\n8. Collect the badge on exit and log return time.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Do / Don’t at the Desk\" %}\n**Do:**\n- Check **photo ID** before printing any badge.\n- Apply **least privilege** every time.\n- Record entry time at the minute, like 10:02.\n\n**Don't:**\n- Grant after-hours access without **written approval**.\n- Skip the host name field.\n- Forget to collect the **temporary badge** on exit.\n{% /do_dont %}\n\n---\n\n## Example: Contractor for 2nd Floor IT Closet\n\nTime window is 10:00 to 12:00.\nZones needed are Lobby and 2nd Floor IT Closet.\nEmail approval is from **Maya Patel**, Facilities Manager, at 09:30.\n\n- You open the **Visitor Management System** at 09:55.\n- You match the **photo ID** to the invite for \"Samir Khan, Network Contractor\".\n- You set the **temporary badge** to expire at 12:05 for buffer.\n- You limit zones using **least privilege** to Lobby and 2nd Floor.\n- You note \"Escort required: Host is Jordan Wu\" if policy says so.\n- You log entry time 10:01 and the host \"Jordan Wu\".\n- You attach the **written approval** email and save.\n- At 12:03, you collect the badge and log return time 12:04.\n\n{% spotlight title=\"Accuracy Wins Audits\" eyebrow=\"Keep times exact\" %}\nUse exact minutes. Aim for 00, 15, 30, or 45 marks when possible.\n{% /spotlight %}\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What must you confirm before any access change?\" %}\nAnswer in one phrase.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"Practice the steps next\" /%}",
+              "description": "Day 1 Orientation Handbook for a Security Operations Assistant handling Access Control and Visitor Support at RiverGate Tech Campus."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Access Control and Visitor Support",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://eagleprotectivegroup.com/wp-content/2020/12/egp_office.jpg",
+                        "label": "You work at RiverGate Tech Campus."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://eagleprotectivegroup.com/wp-content/uploads/2019/10/fired-300x248.jpg",
+                        "label": "You work at RiverGate Mall."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://media.compliancesigns.com/cdn-cgi/image/width=526,format=auto,quality=90/media/catalog/product/o/s/osha-restricted-area-sign-one-37301_1000.gif",
+                        "label": "You patrol a hospital ER."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://makesafetyvisible.com/cdn/shop/products/LCU4-0454_981x700.jpg?v=1706126867",
+                        "label": "You cover a stadium entrance."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://m.media-amazon.com/images/I/51seijcs65L.jpg",
+                        "label": "You guard a shipping port."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://www.247software.com/hs-fs/hubfs/Images/2026_Website/Images/Reporting%20and%20Analytics.webp?width=2000&height=1448&name=Reporting%20and%20Analytics.webp",
+                        "label": "You need written approval before any access change."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://lh7-rt.googleusercontent.com/docsz/AD_4nXdb5fPuietTQLSpZ06QAhTqKo9lNYug0Q7AJ0MfqprvYa6yGmQWHdqpVBlj-neVw9oY9HxRm6SZYZgTT4vBEqBP25kkqZMxhQ8gH2LPazScOzuqlmq3F_BJXbiMf2yJnYrC5o5JWsVt5FoNzfpExR-GzdGI?key=ofn-cBNG76v7JfxrFJ-1pw",
+                        "label": "You allow after-hours access without approval."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://www.zapium.com/wp-content/themes/fieldtitan/assets/layouts/img/bemifits/thumb4.webp",
+                        "label": "Your manager signs paper forms only."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://143408568.fs1.hubspotusercontent-eu1.net/hub/143408568/hubfs/Imported%20sitepage%20images/job-scheduling-software-1-4.png?width=600&height=400&name=job-scheduling-software-1-4.png",
+                        "label": "HR sets access during onboarding here."
+                      },
+                      {
+                        "id": "opt-2e",
+                        "image": "https://cdn.prod.website-files.com/65ae6673d2c6ecb99ee249d1/66951358534c830151b15c2b_Centralize.webp",
+                        "label": "Verbal OK is always enough."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://microblink.com/wp-content/uploads/2023/10/microblink-blinkid-hotel-check-in-1068x539.webp",
+                        "label": "You match photo ID to the invite name first."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://guestban.com/wp-content/webp-express/webp-images/uploads/2025/02/Capture-ID-Scans-Instantly.jpg.webp",
+                        "label": "You print the badge before any check."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://guestban.com/wp-content/uploads/2025/03/arrival-at-the-hotel-reception-desk-with-a-bell-in-the-hotel-lobby--380x250-jpg.webp",
+                        "label": "You accept a gym card as photo ID."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://blog.hotelogix.com/content/images/size/w2000/2025/02/ID-Scanners-for-Hotels.webp",
+                        "label": "The host checks ID, not you."
+                      },
+                      {
+                        "id": "opt-3e",
+                        "image": "https://guestban.com/wp-content/webp-express/webp-images/uploads/2023/04/ID-Scanning-for-Hotel-by-Guest-Ban.jpg.webp",
+                        "label": "You skip ID for repeat visitors."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can look at the description panel any time."
+              },
+              "description": "You check recall from the description. Read each item. Pick the one correct statement."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Access Requests: Allow or Hold",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-allow",
+                    "name": "Allow Now",
+                    "color": "#0E8A16",
+                    "bgColor": "#E8F5E9",
+                    "borderColor": "#A5D6A7",
+                    "description": "You have identity match and written approval. You allow access and log times."
+                  },
+                  {
+                    "id": "bin-hold",
+                    "name": "Hold or Escalate",
+                    "color": "#B71C1C",
+                    "bgColor": "#FFEBEE",
+                    "borderColor": "#EF9A9A",
+                    "description": "You see identity or approval issues. You pause and contact the approver."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#1565C0",
+                    "bgColor": "#E3F2FD",
+                    "borderColor": "#90CAF9",
+                    "description": "You apply least privilege and escort rules. You set the safe minimum."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-vms",
+                    "name": "Visitor Management System",
+                    "binId": "bin-allow",
+                    "image": "https://thehotelgm.com/wp-content/cache/thehotelgm.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-543-689-pub-roommaster-hms-by-innquest-screenshot-1729621114.png"
+                  },
+                  {
+                    "id": "item-photoid",
+                    "name": "Photo ID",
+                    "binId": "bin-allow",
+                    "image": "https://cdn.www3.dps.texas.gov/cdn/ff/6B7mGiSARe1UGUTl3qHdLWZg6qg6JQPqWVk9e9PpJl4/1755114790/public/2025-08/new-id-comp.png"
+                  },
+                  {
+                    "id": "item-written",
+                    "name": "Written approval",
+                    "binId": "bin-allow",
+                    "image": "https://www.omnisend.com/blog/wp-content/uploads/2025/10/NETGEAR-registration-confirmation.png"
+                  },
+                  {
+                    "id": "item-escort",
+                    "name": "Escort required",
+                    "binId": "bin-bestfit",
+                    "image": "https://researchassociates.com/wp-content/uploads/2025/07/surveillance-in-the-workplace.jpg"
+                  },
+                  {
+                    "id": "item-least",
+                    "name": "Least privilege",
+                    "binId": "bin-bestfit",
+                    "image": "https://www.wragbysolutions.com/wp-content/uploads/2025/03/Role-Based-Access-Control-vs.-Least-Privilege-Which-One-is-Right-for-Your-Business-6.png"
+                  },
+                  {
+                    "id": "item-tempbadge",
+                    "name": "Temporary badge",
+                    "binId": "bin-allow",
+                    "image": "https://socio.events/wp-content/uploads/2023/09/AdobeStock_580445162-1312x875.jpeg"
+                  },
+                  {
+                    "id": "item-afterhours",
+                    "name": "After-hours access without approval",
+                    "binId": "bin-hold",
+                    "image": "https://www.zippia.com/_next/image/?url=https://media.zippia.com/resume-examples-webp/security-site-supervisor-resume-1.webp&w=828&q=75"
+                  },
+                  {
+                    "id": "item-id-mismatch",
+                    "name": "Invite name and Photo ID do not match",
+                    "binId": "bin-hold",
+                    "image": "https://cdn.www3.dps.texas.gov/cdn/ff/6B7mGiSARe1UGUTl3qHdLWZg6qg6JQPqWVk9e9PpJl4/1755114790/public/2025-08/new-id-comp.png"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit Sorting",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "Use the description panel. Match each exact term to the right bin."
+              },
+              "description": "You make safe choices fast. You use rules from the scene. You sort each request into the right bin."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Security Ops: Monitor, Access, Report — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner gives a direct answer, even if brief."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy",
+                    "weight": 1,
+                    "description": "Mentions written approval, least privilege, times, and logging."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "specificity",
+                    "weight": 1,
+                    "description": "Uses terms: **Visitor Management System**, **Photo ID**, **temporary badge**, **least privilege**."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Keeps answers under 15 words per sentence."
+                  }
+                ],
+                "persona": {
+                  "name": "Access Desk Teammate",
+                  "role": "Security Operations Assistant at RiverGate Tech Campus",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Peak hour at the access desk. A contractor asks for added access to the IT Closet for two hours. You keep policy first. You help them fast and by rule.",
+                  "setting": "RiverGate Tech Campus lobby access desk during a busy morning.",
+                  "summary": "Why: You protect doors and data. What: You verify identity, check approval, set least privilege, and log times. How: Use the **Visitor Management System**. Match **Photo ID**. Require **written approval** before changes. Log entry and return times. Collect the **temporary badge** on exit."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the approval rule",
+                    "description": "Say that you need **written approval** before any access change.",
+                    "completionSignal": "Learner says written approval is needed."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Set least privilege window and zone",
+                    "description": "Set a **least privilege** time window and zone for the IT Closet request.",
+                    "completionSignal": "Learner limits to IT Closet zone and a two-hour window."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Log exact entry and badge return plan",
+                    "description": "State the **entry time** you log and when you collect the badge.",
+                    "completionSignal": "Learner states entry time and says badge is collected on exit and logged."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Choose the best next step",
+                    "description": "Say the best next step for access control and visitor support.",
+                    "completionSignal": "Learner names the next step from the core sequence."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "You will practice access control and visitor support using clear steps and terms."
+            }
+          ],
+          "description": "You check identities, issue badges, and handle temporary access by rule."
+        }
+      ],
+      "session": {
+        "goal": "Build core skills in monitoring, access support, and incident documentation.",
+        "name": "Security Ops: Monitor, Access, Report",
+        "role": "Security Operations Assistant",
+        "cluster": "Protective Services",
+        "description": "You will monitor alarms, manage access, and log incidents using clear steps and terms."
+      }
+    }
+  }
+}

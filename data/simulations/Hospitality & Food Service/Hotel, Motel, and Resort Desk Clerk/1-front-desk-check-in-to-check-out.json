@@ -1,0 +1,1880 @@
+{
+  "cluster": "Hospitality & Food Service",
+  "role": "Hotel, Motel, and Resort Desk Clerk",
+  "variantIndex": 1,
+  "name": "Front Desk Check‑In to Check‑Out",
+  "description": "You practice hotel front desk basics. You check in guests, handle payments, fix problems, and close the shift.",
+  "goal": "Build accurate and friendly front desk flow from arrival to departure.",
+  "hasImage": true,
+  "imageUrl": "https://rezcontrol.com/wp-content/uploads/2024/07/Hotel-team-image-square-for-blog.jpg",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T18:12:17.395Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Resolve a declined card at check‑in using policy and clear steps.",
+        "name": "Handling Payment Issues",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Front Desk Check‑In to Check‑Out: Handling Payment Issues at Harborview Hotel",
+            "markdown": "## Front Desk Check‑In to Check‑Out: Handling Payment Issues at Harborview Hotel\n\n{% role_snapshot title=\"Your Role\" role=\"Hotel, Motel, and Resort Desk Clerk\" purpose=\"Protect the hotel and the guest while keeping the stay moving\" %}\nYou work at Harborview Hotel. You greet guests and handle payments.\n\nYou report to Front Office Manager Priya Shah. You work with Shift Lead Marcus Lee.\n{% /role_snapshot %}\n\nYou keep rooms secure and bills correct. You follow payment policy.\n\nYou use clear steps under pressure. You stay calm and kind.\n\n---\n\n## Key Tools and Terms\n\nYou use the **PMS** means Property Management System. It stores reservations, payments, and notes.\n\nYou see a **declined** means the bank did not approve the hold.\n\nYou run an **authorization** means bank approval to place a temporary hold.\n\nYou may take a **cash deposit** means money held as security.\n\nYou may need to **escalate** means inform a manager.\n\nYou choose a **priority** means the most important task to do first.\n\nYou make a **handoff** means a clear update to the next shift.\n\nYou pick the **next step** means the single action you do next.\n\n{% term_cards title=\"Front Desk Vocabulary\" %}\n- **PMS** — Property Management System. The hotel software for rooms, payments, and notes.\n- **Declined** — The bank did not approve the hold or charge.\n- **Authorization** — Bank approval to place a temporary hold.\n- **Cash deposit** — Money held as security, returned if no damage or debt.\n- **Escalate** — Inform a manager for help or a decision.\n- **Priority** — The most important task to do first.\n- **Handoff** — A note or talk to update the next shift.\n- **Next step** — The single action you do next.\n{% /term_cards %}\n\n{% stat label=\"Standard pre-auth hold\" value=\"$100 per night\" trend=\"neutral\" /%}\n\n{% stat label=\"Retry limit\" value=\"1 time\" trend=\"neutral\" /%}\n\n{% stat label=\"Cash deposit\" value=\"$200 flat\" trend=\"neutral\" /%}\n\n{% stat label=\"Receipt time\" value=\"Under 2 minutes\" trend=\"neutral\" /%}\n\n---\n\n## How the Flow Works\n\nYou explain the message in simple words. You do not argue.\n\nYou try the card again once. You use chip or tap per policy.\n\nYou offer options next. You offer a different card or a cash deposit.\n\nIf cash deposit is allowed, you follow the set amount. At Harborview Hotel, it is $200.\n\nYou record the method and notes in **PMS** at once. You include time and amount.\n\nYou give a receipt within 2 minutes. You store cash in the front desk safe.\n\nIf no valid method is given, you place the reservation on hold. You notify Priya Shah.\n\nYou add a clear final note in **PMS**. You keep the line moving and stay polite.\n\n{% day_flow title=\"A Typical Payment Issue Moment\" %}\n1. 03:00 PM — Pre-authorization for $100 per night runs.\n2. 03:01 PM — Declined message appears. You explain it in plain words.\n3. 03:02 PM — Retry once by chip or tap.\n4. 03:04 PM — Offer a different card or a $200 cash deposit.\n5. 03:06 PM — Record method and notes in PMS. Provide a receipt.\n{% /day_flow %}\n\n{% scenario_walkthrough title=\"Step-by-Step: Alex Kim’s Declined Card\" scenario=\"Alex Kim’s card declines during pre-authorization. Alex has another card and asks about cash options.\" %}\n1. Explain: “The bank did not approve the hold.” Stay calm and do not argue.\n2. Retry once: Run the card by chip or tap. Do not try again after one retry.\n3. Offer options: “We can try a different card or take a $200 cash deposit.”\n4. Process choice: If cash, count aloud, issue a receipt, and place cash in the safe.\n5. Document: In PMS, note time 3:06 PM, method used, last four digits, and outcome.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Do and Don’t During a Decline\" %}\n**Do:**\n- Use simple words. “The bank did not approve the hold.”\n- Retry the card once, then offer options.\n- Record notes in PMS right away.\n\n**Don't:**\n- Argue with the guest about bank decisions.\n- Run the card many times.\n- Leave cash at the desk without a receipt.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Privacy and Safety\" %}\nYou keep guest data private and follow PCI rules. You never write full card numbers in notes.\n\nYou store all cash in the approved safe. You count cash twice and log the drop.\n{% /callout %}\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What is the next step after one retry fails?\" %}\nOffer a different card or a $200 cash deposit.\n{% /checkpoint %}\n\n---\n\n## Team and Handoff\n\nYou update Shift Lead Marcus Lee if the issue delays check-in.\n\nIf no valid method is given, you escalate to Front Office Manager Priya Shah.\n\nYou write a clear handoff in PMS notes. Include time, method, and what happens next.",
+            "description": "Day 1 Orientation Handbook page for hotel desk clerks on handling declined cards using clear steps, options, and documentation in PMS."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Handling Payment Issues — Harborview Hotel",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://thehotelgm.com/wp-content/cache/thehotelgm.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-693-754-pub-sisense-screenshot-1723187153.png",
+                      "label": "Pre-authorization is $100 per night."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://thehotelgm.com/wp-content/cache/thehotelgm.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-539-224-pub-buildium-screenshot-1723187437.png",
+                      "label": "Pre-authorization is $50 per night."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://guestban.com/wp-content/webp-express/webp-images/uploads/2025/02/Capture-ID-Scans-Instantly.jpg.webp",
+                      "label": "Pre-authorization happens only at checkout."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://frontdesksupply.com/wp-content/uploads/2024/02/Keycard-Mockup.png",
+                      "label": "No hold is used at Harborview Hotel."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://frontdesksupply.com/wp-content/uploads/2023/12/Front-Desk-Supply-Key-Card-Case-Study-jpg.webp",
+                      "label": "Retry the card one time, then offer options."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://aura.eg/wp-content/uploads/2026/02/H0ffac64809e040e68b217562c2e4545dq.webp",
+                      "label": "Retry the card three times to be sure."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://deliverback.com/blog/wp-content/uploads/2024/09/front-desk-operations-min-768x439.png",
+                      "label": "Ask housekeeping to swipe the card."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://setupmyhotel.com/wp-content/uploads/2023/09/Guest-Complaint-Cycle-Hotels.jpg",
+                      "label": "Argue with the guest about the bank."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://guestban.com/wp-content/uploads/2025/03/arrival-at-the-hotel-reception-desk-with-a-bell-in-the-hotel-lobby--380x250-jpg.webp",
+                      "label": "Cash deposit is $200 flat."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://guestban.com/wp-content/webp-express/webp-images/uploads/2023/04/ID-Scanning-for-Hotel-by-Guest-Ban.jpg.webp",
+                      "label": "Cash deposit is $50 per night."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://aura.eg/wp-content/uploads/2026/02/Hf0a3854cb58d4fbd8bde762cb929636bO.webp",
+                      "label": "Cash deposit is not allowed here."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://frontdesksupply.com/wp-content/uploads/2024/02/Keycard-Mockup.png",
+                      "label": "Cash deposit is $300 if busy."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel if you need it. Read closely. Aim for 90%+."
+            },
+            "description": "You just read how to handle a declined card. These quick checks reward careful reading. Read each question. Pick the one correct answer."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Actions: Handling Payment Issues",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-required",
+                  "name": "Policy-required actions",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EE",
+                  "borderColor": "#0B6E4F",
+                  "description": "These actions are required by Harborview Hotel policy."
+                },
+                {
+                  "id": "bin-not-allowed",
+                  "name": "Not allowed actions",
+                  "color": "#9B1C1C",
+                  "bgColor": "#FDECEC",
+                  "borderColor": "#9B1C1C",
+                  "description": "These actions break policy or privacy rules."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#5C6AC4",
+                  "bgColor": "#EEF0FF",
+                  "borderColor": "#5C6AC4",
+                  "description": "Use this bin only if an item does not match other bins."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-retry-once",
+                  "name": "Try the card again once per policy.",
+                  "binId": "bin-required",
+                  "image": "https://lavu.com/wp-content/uploads/2023/09/16.webp"
+                },
+                {
+                  "id": "item-offer-options",
+                  "name": "Offer a different card or a $200 cash deposit.",
+                  "binId": "bin-required",
+                  "image": "https://bnbholiday.com/images/templates/how_to_create_a_hotel_receipt/how_to_create_a_hotel_receipt_step_14.png"
+                },
+                {
+                  "id": "item-receipt-2min",
+                  "name": "Provide a receipt within 2 minutes.",
+                  "binId": "bin-required",
+                  "image": "https://templatelab.com/wp-content/uploads/2019/06/hotel-receipt-25.jpg"
+                },
+                {
+                  "id": "item-store-safe",
+                  "name": "Store cash in the front desk safe.",
+                  "binId": "bin-required",
+                  "image": "https://images.trvl-media.com/lodging/49000000/48220000/48217800/48217742/12272c24.jpg?impolicy=fcrop&w=357&h=201&p=1&q=medium"
+                },
+                {
+                  "id": "item-document-pms",
+                  "name": "Record payment method and notes in PMS immediately.",
+                  "binId": "bin-required",
+                  "image": "https://www.easypms.com/wp-content/uploads/2019/08/folio2-min.jpg"
+                },
+                {
+                  "id": "item-no-argue",
+                  "name": "Do not argue about a declined message.",
+                  "binId": "bin-required",
+                  "image": "https://images.unsplash.com/photo-1581374820583-317d45555a82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwyfHxjdXN0b21lciUyMHNlcnZpY2UlMjBtYW5hZ2VyJTIwb2ZmaWNlJTIwY29tbXVuaWNhdGlvbiUyMHdvcmtwbGFjZXxlbnwwfHx8fDE3NzI5MTQ0Mjh8MA&ixlib=rb-4.1.0&q=80&w=400"
+                },
+                {
+                  "id": "item-privacy-note",
+                  "name": "Never write full card numbers in notes.",
+                  "binId": "bin-required",
+                  "image": "https://media.assettype.com/gulfnews/import/2024/12/05/STOCK-CREDIT-FRAUD-_193975a732d_large.jpg?w=480&auto=format,compress&fit=max"
+                },
+                {
+                  "id": "item-run-many",
+                  "name": "Run the card many times.",
+                  "binId": "bin-not-allowed",
+                  "image": "https://lavu.com/wp-content/uploads/2023/08/restaurant-owner-with-ipad-pos-2.webp"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "You use the description panel. Match each item to the correct bin."
+            },
+            "description": "You sort actions by policy at Harborview Hotel. This builds your check-in flow. You will sort simple, clear steps."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Front Desk Check‑In to Check‑Out: Handling Payment Issues — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r-1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner makes a clear attempt on each turn."
+                },
+                {
+                  "id": "r-2",
+                  "key": "accuracy_core",
+                  "weight": 1,
+                  "description": "States: retry once; $200 cash deposit; receipt under 2 minutes; store in safe."
+                },
+                {
+                  "id": "r-3",
+                  "key": "pms_note",
+                  "weight": 1,
+                  "description": "Includes time, method, last four digits only, and outcome. No full card number."
+                },
+                {
+                  "id": "r-4",
+                  "key": "next_step",
+                  "weight": 1,
+                  "description": "Offers options after one retry. Mentions Priya Shah and Marcus Lee when needed."
+                }
+              ],
+              "persona": {
+                "name": "Front Desk Clerk",
+                "role": "Hotel, Motel, and Resort Desk Clerk at Harborview Hotel",
+                "style": "Friendly, patient coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Use support-first wording: purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hi, I am your desk partner. Alex Kim’s pre-authorization just declined. I will coach. You will recall the steps from the page.",
+                "setting": "Harborview Hotel front desk at 3:05 PM during check-in. Alex offers another card and asks about cash deposit.",
+                "summary": "Purpose: Keep the stay moving and protect the hotel. You follow the decline flow. You try the card once more, then offer options. You follow the $200 cash deposit rule. You record notes in **PMS** means Property Management System. You avoid full card numbers. You escalate if needed."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the one retry then options rule.",
+                  "description": "Say that you retry the card one time, then offer a different card or a $200 cash deposit.",
+                  "completionSignal": "Learner states: retry once, then offer options."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State the cash deposit rule and receipt.",
+                  "description": "Say the cash deposit is $200 flat, receipt within 2 minutes, cash goes to the safe.",
+                  "completionSignal": "Learner states: $200 deposit, receipt within 2 minutes, store in safe."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Record a short PMS note as taught.",
+                  "description": "Say a short **PMS** note with time, method, last four digits only, and outcome.",
+                  "completionSignal": "Learner gives a note that includes time, method, last four only, and result."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for handling payment issues.",
+                  "description": "Say the next step after a failed retry is to offer a different card or a $200 cash deposit. If no valid method, place on hold and escalate to Priya Shah. Update Marcus Lee if delays.",
+                  "completionSignal": "Learner states correct next step and mentions escalation path when needed."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short coaching chat to practice handling a declined card with Alex Kim at Harborview Hotel. You recall policy steps, cash deposit rules, PMS notes, and the best next step."
+          }
+        ],
+        "description": "You handle declined cards. You try again, offer options, follow policy, and document in PMS."
+      },
+      {
+        "goal": "Resolve a guest issue within policy and document a room move in PMS.",
+        "name": "Service Recovery and Room Move",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Front Desk Check‑In to Check‑Out: Service Recovery and Room Move",
+            "markdown": "## Front Desk Check‑In to Check‑Out: Service Recovery and Room Move at HarborView Hotel\n\n{% stat label=\"Session goal\" value=\"Friendly, accurate recovery flow\" trend=\"up\" /%}\n\nYou work as a Hotel, Motel, and Resort Desk Clerk at HarborView Hotel.\nYou protect the stay experience.\nYou fix issues fast within policy.\n\n{% role_snapshot title=\"Your Role\" role=\"Front Desk Clerk\" purpose=\"Resolve guest issues and keep clear records\" %}\nYou report to Front Office Manager Priya Nair.\nYou work with Night Supervisor Marco Alvarez.\nYou use **PMS** means Property Management System to manage rooms and notes.\n{% /role_snapshot %}\n\n---\n\n## Why this task matters\n\nYou build trust when problems happen.\nYou keep the guest safe, calm, and informed.\nYou follow policy, then document.\n\n{% spotlight title=\"Key Insight\" eyebrow=\"Always start with care\" %}\nYou apologize and thank the guest before fixing the issue.\nThis lowers tension and shows respect.\nClose by confirming the next step.\n{% /spotlight %}\n\n## Key terms\n\n{% term_cards title=\"Front Desk Vocabulary\" %}\n- **Service recovery** — Fixing a guest problem with clear steps and care.\n- **Room move** — Changing the assigned room to a different room.\n- **Quiet hours** — Posted low-noise times, like 10:00 PM to 7:00 AM.\n- **Shift log** — The handoff notes for the team at the desk.\n- **PMS** — Property Management System. The software for rooms, folios, and notes.\n- **Folio** — The guest bill in PMS that lists charges and payments.\n- **Priority** — How urgent the task is compared to others.\n- **Handoff** — Passing clear notes and next steps to the next shift.\n- **Next step** — The very next action you take to move forward.\n{% /term_cards %}\n\n---\n\n## A typical moment: noise complaint flow\n\nAt 10:00 PM, quiet hours start.\nA guest reports loud noise next door.\nYou act fast and follow the sequence.\n\n{% day_flow title=\"Noise Complaint Timeline\" %}\n1. 10:00 PM - Guest reports noise at the desk or phone.\n2. 10:02 PM - You thank them and apologize.\n3. 10:04 PM - You check quiet rooms in PMS with same type or better.\n4. 10:06 PM - You offer options within policy.\n5. 10:10 PM - You move the room or plan a follow-up check.\n{% /day_flow %}\n\n![Key card encoding at front desk](https://s.alicdn.com/@sc02/kf/H5d62c159ff70403ea80d987594d18c1dY.jpg)\n\n## Example scenario\n\nAt 10:00 PM, Alex Kim reports loud noise in Room 412.\nYou find Room 618, same type on a quiet floor.\nYou offer a move now or a check at 10:30 PM.\n\n{% scenario_walkthrough title=\"Handle a Noise Complaint\" scenario=\"Guest reports loud noise at 10:00 PM\" %}\n1. Thank and apologize: “Thank you for telling me. I am sorry for the noise.”\n2. Check PMS for same type or better rooms.\n3. Offer a **room move** now or a timed follow-up after **quiet hours** checks.\n4. Update the **folio** and room assignment in **PMS**.\n5. Encode new keys and deactivate old keys.\n6. Give brief directions to the new room.\n7. Log the incident in **PMS** notes and the **shift log**.\n8. Inform the next shift about actions and any promises.\n{% /scenario_walkthrough %}\n\n![Shift log example](https://www.shiftforce.com/hs-fs/hubfs/ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg?width=1200&height=800&name=ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg)\n\n## Privacy and safety rules\n\nYou do not say the new room number aloud in public areas.\nYou keep guest data private during the move.\nYou escalate to security or a manager for safety concerns.\n\n{% do_dont title=\"Key Control and Privacy\" %}\n**Do:**\n- Encode new keys and deactivate old keys.\n- Speak softly and protect guest details.\n- Offer help with directions to the new room.\n\n**Don't:**\n- Say the new room number aloud.\n- Make promises outside policy.\n- Skip notes in PMS or the shift log.\n{% /do_dont %}\n\n{% callout type=\"info\" title=\"Numbers to remember\" %}\nQuiet hours run 10:00 PM to 7:00 AM.\nAim to offer options within 6 minutes.\nConfirm a follow-up time, like 10:30 PM.\nTwo keys per room are standard at HarborView Hotel.\n{% /callout %}\n\n## Explain → Example → Ask\n\nYou apologize first to show care.\nThen you check PMS and offer options.\nFinally, you make keys and log everything.\n\nExample: “Thank you for telling me. I am sorry for the noise.”\nYou move Alex Kim from 412 to 618.\nYou update PMS, make 2 keys, and add notes.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What do you do before making new keys?\" %}\nAnswer: Update the folio and room assignment in PMS.\n{% /checkpoint %}\n\n## When to escalate\n\nYou call Marco Alvarez if safety is at risk.\nYou alert Priya Nair for out-of-policy requests.\nYou document who you contacted and when.",
+            "description": "Day 1 Orientation Handbook page for Hotel, Motel, and Resort Desk Clerks handling a noise complaint with service recovery and room move at HarborView Hotel."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Service Recovery and Room Move",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "image": "https://contenu.nyc3.digitaloceanspaces.com/journalist/925777e8-39c3-4f34-9395-2d165e2831d7/thumbnail.jpeg",
+                      "label": "Quiet hours run 10:00 PM to 7:00 AM."
+                    },
+                    {
+                      "id": "opt2",
+                      "image": "https://hoteldata.com/wp-content/uploads/2025/07/Hoteliers-Guide-Blog-Header-image-1200-x-800-px.png",
+                      "label": "Quiet hours run 7:00 AM to 10:00 PM."
+                    },
+                    {
+                      "id": "opt3",
+                      "image": "https://www.knowland.com/wp-content/uploads/2025/06/interactive-158730043491.png",
+                      "label": "Housekeeping sets quiet hours for the hotel."
+                    },
+                    {
+                      "id": "opt4",
+                      "image": "https://cdn.prod.website-files.com/5c6d6c45eaa55f57c6367749/68880b61224f7acc775aa359_commoncomplaints072825.webp",
+                      "label": "Quiet hours depend on the guest’s request."
+                    },
+                    {
+                      "id": "opt5",
+                      "image": "https://cdn.prod.website-files.com/5c6d6c45eaa55f57c6367749/68880cce91f73350e94d3efc_blogbanner072825.webp",
+                      "label": "Quiet hours only apply on weekends."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "image": "https://thehotelgm.com/wp-content/cache/thehotelgm.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-543-689-pub-roommaster-hms-by-innquest-screenshot-1729621114.png",
+                      "label": "Update folio and room in PMS before making new keys."
+                    },
+                    {
+                      "id": "opt2",
+                      "image": "https://aura.eg/wp-content/uploads/2026/02/H0ffac64809e040e68b217562c2e4545dq.webp",
+                      "label": "Encode keys first, then update PMS later."
+                    },
+                    {
+                      "id": "opt3",
+                      "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq",
+                      "label": "Security updates PMS during a room move."
+                    },
+                    {
+                      "id": "opt4",
+                      "image": "https://www.easypms.com/wp-content/uploads/2019/08/crm-min.png",
+                      "label": "You only update notes, not the folio."
+                    },
+                    {
+                      "id": "opt5",
+                      "image": "https://lodgistics.com/wp-content/uploads/2023/04/Shadow-Image-in-Frame.png",
+                      "label": "You skip PMS if the guest is in a hurry."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "image": "https://images.surferseo.art/40b9c6df-b279-4fa1-8f28-71e154795e0a.png",
+                      "label": "Do not say the new room number aloud."
+                    },
+                    {
+                      "id": "opt2",
+                      "image": "https://cdn.prod.website-files.com/636bbf9c519296f08f480299/6499f61baf4113a831243b55_blog%20-%20inline%205%20-%20guide%20to%20meeting%20room%20signage.webp",
+                      "label": "Say the room number loudly to be clear."
+                    },
+                    {
+                      "id": "opt3",
+                      "image": "https://cdn.prod.website-files.com/636bbf9c519296f08f480299/6499f60a5cc83a987c6b51eb_blog%20-%20inline%203%20-%20guide%20to%20meeting%20room%20signage.webp",
+                      "label": "Share the room number with other guests."
+                    },
+                    {
+                      "id": "opt4",
+                      "image": "https://www.shiftforce.com/hubfs/ShiftForce%20Hotel%20Manager%20Logbook%201.jpg",
+                      "label": "Post room numbers on the shift log cover."
+                    },
+                    {
+                      "id": "opt5",
+                      "image": "https://www.shiftforce.com/hubfs/ShiftForce%20Hotel%20Manager%20Logbook%202.jpg",
+                      "label": "Write room numbers on a lobby whiteboard."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can peek at the description panel anytime. Look for exact words."
+            },
+            "description": "You just read the handbook page. Now check your recall. Read each item. Choose the one correct answer."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort the steps and the rules",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_steps",
+                  "name": "Service recovery steps",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EF",
+                  "borderColor": "#0B6E4F",
+                  "description": "Actions you take in order from apology to logging."
+                },
+                {
+                  "id": "bin_rules",
+                  "name": "Privacy and safety rules",
+                  "color": "#7A3E00",
+                  "bgColor": "#FFF4E6",
+                  "borderColor": "#7A3E00",
+                  "description": "Rules you follow to protect guests and stay safe."
+                },
+                {
+                  "id": "task-3-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_apologize_thank",
+                  "name": "Apologize and thank before solutions",
+                  "binId": "bin_steps",
+                  "image": "https://cdn.prod.website-files.com/5c6d6c45eaa55f57c6367749/68880cce91f73350e94d3efc_blogbanner072825.webp"
+                },
+                {
+                  "id": "item_check_pms",
+                  "name": "Check PMS for same type or better",
+                  "binId": "bin_steps",
+                  "image": "https://www.siteminder.com/wp-content/uploads/2024/01/property-management-system-image-1.png"
+                },
+                {
+                  "id": "item_offer_options",
+                  "name": "Offer room move or timed follow-up",
+                  "binId": "bin_steps",
+                  "image": "https://travel.ku.edu/sites/travel/files/images/2025/Hotel%20Info%20a%20Selection.png"
+                },
+                {
+                  "id": "item_keys_control",
+                  "name": "Encode new keys and deactivate old keys",
+                  "binId": "bin_steps",
+                  "image": "https://s.alicdn.com/@sc02/kf/H5d62c159ff70403ea80d987594d18c1dY.jpg"
+                },
+                {
+                  "id": "item_log_notes",
+                  "name": "Log in PMS notes and shift log",
+                  "binId": "bin_steps",
+                  "image": "https://www.shiftforce.com/hs-fs/hubfs/ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg?width=1200&height=800&name=ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg"
+                },
+                {
+                  "id": "item_privacy_rule",
+                  "name": "Do not say room numbers aloud",
+                  "binId": "bin_rules",
+                  "image": "https://bsign-store.com/cdn/shop/products/door-numbers-unit-numbers-room-plaque-1_400x.jpeg?v=1733863103"
+                },
+                {
+                  "id": "item_quiet_hours",
+                  "name": "Quiet hours 10:00 PM to 7:00 AM",
+                  "binId": "bin_rules",
+                  "image": "https://contenu.nyc3.digitaloceanspaces.com/journalist/925777e8-39c3-4f34-9395-2d165e2831d7/thumbnail.jpeg"
+                },
+                {
+                  "id": "item_escalate_safety",
+                  "name": "Escalate to security or a manager for safety concerns",
+                  "binId": "bin_rules",
+                  "image": "https://www.cvent.com/sites/default/files/styles/focus_scale_and_crop_800x450/public/image/2021-11/hotel%20general%20manager%20smiling%20in%20lobby%20.jpg.webp?itok=mX7vvryb"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "You use the description panel. You sort each item once. You aim for 90% or better."
+            },
+            "description": "You practice clear sorting. You match steps and rules. You build smooth service recovery."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Front Desk Check‑In to Check‑Out: Service Recovery and Room Move — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 14,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner responds to each prompt, even if brief."
+                },
+                {
+                  "id": "r2",
+                  "key": "recall_apology",
+                  "weight": 1,
+                  "description": "States apology and thanks before fixes."
+                },
+                {
+                  "id": "r3",
+                  "key": "recall_pms_before_keys",
+                  "weight": 1,
+                  "description": "Names folio and room assignment update before encoding keys."
+                },
+                {
+                  "id": "r4",
+                  "key": "recall_privacy",
+                  "weight": 1,
+                  "description": "States the exact privacy rule for room numbers."
+                },
+                {
+                  "id": "r5",
+                  "key": "recall_logging",
+                  "weight": 1,
+                  "description": "Names both PMS notes and the shift log."
+                }
+              ],
+              "persona": {
+                "name": "Front Desk Clerk",
+                "role": "Front Desk Clerk at HarborView Hotel",
+                "style": "Friendly coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Keep one idea per step. Coach with Explain → Example → Ask.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey there. It is 10:00 PM. Alex Kim reported noise. Let’s walk the recovery steps together.",
+                "setting": "You are at the front desk. Alex Kim stands at the counter. You can see the description panel with the steps and rules.",
+                "summary": "Why: You calm the guest and fix the problem fast. What: You apologize, check **PMS** means Property Management System. You offer options, update records, make keys, and log notes. How: Follow the sequence from the handbook. Keep privacy and safety rules."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the apology first step.",
+                  "description": "Say that you apologize and thank the guest before fixing the issue.",
+                  "completionSignal": "Learner states apology and thanks come first."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State the PMS update before keys.",
+                  "description": "Say you update the folio and room assignment in **PMS** before making keys.",
+                  "completionSignal": "Learner states PMS folio and room assignment update happens before keys."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State the rule to not say room numbers aloud.",
+                  "description": "Say you do not say the new room number aloud in public areas.",
+                  "completionSignal": "Learner states the privacy rule about room numbers."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State what you log in **PMS** and shift log.",
+                  "description": "Say you log the incident and actions in **PMS** notes and the shift log.",
+                  "completionSignal": "Learner names both logging places."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "You practice a short coaching chat on handling a 10:00 PM noise complaint. You recall steps, privacy, PMS updates, and logging. Friendly coworker tone helps you succeed fast."
+          }
+        ],
+        "description": "You handle a noise complaint. You listen, apologize, offer options, move rooms if needed, and document."
+      },
+      {
+        "goal": "Resolve a guest issue within policy and document a room move in PMS.",
+        "name": "Service Recovery and Room Move",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Front Desk Check‑In to Check‑Out: Service Recovery and Room Move",
+            "markdown": "## Front Desk Check‑In to Check‑Out: Service Recovery and Room Move at HarborView Hotel\n\n{% stat label=\"Session goal\" value=\"Friendly, accurate recovery flow\" trend=\"up\" /%}\n\nYou work as a Hotel, Motel, and Resort Desk Clerk at HarborView Hotel.\nYou protect the stay experience.\nYou fix issues fast within policy.\n\n{% role_snapshot title=\"Your Role\" role=\"Front Desk Clerk\" purpose=\"Resolve guest issues and keep clear records\" %}\nYou report to Front Office Manager Priya Nair.\nYou work with Night Supervisor Marco Alvarez.\nYou use **PMS** means Property Management System to manage rooms and notes.\n{% /role_snapshot %}\n\n---\n\n## Why this task matters\n\nYou build trust when problems happen.\nYou keep the guest safe, calm, and informed.\nYou follow policy, then document.\n\n{% spotlight title=\"Key Insight\" eyebrow=\"Always start with care\" %}\nYou apologize and thank the guest before fixing the issue.\nThis lowers tension and shows respect.\nClose by confirming the next step.\n{% /spotlight %}\n\n## Key terms\n\n{% term_cards title=\"Front Desk Vocabulary\" %}\n- **Service recovery** — Fixing a guest problem with clear steps and care.\n- **Room move** — Changing the assigned room to a different room.\n- **Quiet hours** — Posted low-noise times, like 10:00 PM to 7:00 AM.\n- **Shift log** — The handoff notes for the team at the desk.\n- **PMS** — Property Management System. The software for rooms, folios, and notes.\n- **Folio** — The guest bill in PMS that lists charges and payments.\n- **Priority** — How urgent the task is compared to others.\n- **Handoff** — Passing clear notes and next steps to the next shift.\n- **Next step** — The very next action you take to move forward.\n{% /term_cards %}\n\n---\n\n## A typical moment: noise complaint flow\n\nAt 10:00 PM, quiet hours start.\nA guest reports loud noise next door.\nYou act fast and follow the sequence.\n\n{% day_flow title=\"Noise Complaint Timeline\" %}\n1. 10:00 PM - Guest reports noise at the desk or phone.\n2. 10:02 PM - You thank them and apologize.\n3. 10:04 PM - You check quiet rooms in PMS with same type or better.\n4. 10:06 PM - You offer options within policy.\n5. 10:10 PM - You move the room or plan a follow-up check.\n{% /day_flow %}\n\n![Key card encoding at front desk](https://s.alicdn.com/@sc02/kf/H5d62c159ff70403ea80d987594d18c1dY.jpg)\n\n## Example scenario\n\nAt 10:00 PM, Alex Kim reports loud noise in Room 412.\nYou find Room 618, same type on a quiet floor.\nYou offer a move now or a check at 10:30 PM.\n\n{% scenario_walkthrough title=\"Handle a Noise Complaint\" scenario=\"Guest reports loud noise at 10:00 PM\" %}\n1. Thank and apologize: “Thank you for telling me. I am sorry for the noise.”\n2. Check PMS for same type or better rooms.\n3. Offer a **room move** now or a timed follow-up after **quiet hours** checks.\n4. Update the **folio** and room assignment in **PMS**.\n5. Encode new keys and deactivate old keys.\n6. Give brief directions to the new room.\n7. Log the incident in **PMS** notes and the **shift log**.\n8. Inform the next shift about actions and any promises.\n{% /scenario_walkthrough %}\n\n![Shift log example](https://www.shiftforce.com/hs-fs/hubfs/ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg?width=1200&height=800&name=ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg)\n\n## Privacy and safety rules\n\nYou do not say the new room number aloud in public areas.\nYou keep guest data private during the move.\nYou escalate to security or a manager for safety concerns.\n\n{% do_dont title=\"Key Control and Privacy\" %}\n**Do:**\n- Encode new keys and deactivate old keys.\n- Speak softly and protect guest details.\n- Offer help with directions to the new room.\n\n**Don't:**\n- Say the new room number aloud.\n- Make promises outside policy.\n- Skip notes in PMS or the shift log.\n{% /do_dont %}\n\n{% callout type=\"info\" title=\"Numbers to remember\" %}\nQuiet hours run 10:00 PM to 7:00 AM.\nAim to offer options within 6 minutes.\nConfirm a follow-up time, like 10:30 PM.\nTwo keys per room are standard at HarborView Hotel.\n{% /callout %}\n\n## Explain → Example → Ask\n\nYou apologize first to show care.\nThen you check PMS and offer options.\nFinally, you make keys and log everything.\n\nExample: “Thank you for telling me. I am sorry for the noise.”\nYou move Alex Kim from 412 to 618.\nYou update PMS, make 2 keys, and add notes.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What do you do before making new keys?\" %}\nAnswer: Update the folio and room assignment in PMS.\n{% /checkpoint %}\n\n## When to escalate\n\nYou call Marco Alvarez if safety is at risk.\nYou alert Priya Nair for out-of-policy requests.\nYou document who you contacted and when.",
+            "description": "Day 1 Orientation Handbook page for Hotel, Motel, and Resort Desk Clerks handling a noise complaint with service recovery and room move at HarborView Hotel."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Service Recovery and Room Move",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "image": "https://contenu.nyc3.digitaloceanspaces.com/journalist/925777e8-39c3-4f34-9395-2d165e2831d7/thumbnail.jpeg",
+                      "label": "Quiet hours run 10:00 PM to 7:00 AM."
+                    },
+                    {
+                      "id": "opt2",
+                      "image": "https://hoteldata.com/wp-content/uploads/2025/07/Hoteliers-Guide-Blog-Header-image-1200-x-800-px.png",
+                      "label": "Quiet hours run 7:00 AM to 10:00 PM."
+                    },
+                    {
+                      "id": "opt3",
+                      "image": "https://www.knowland.com/wp-content/uploads/2025/06/interactive-158730043491.png",
+                      "label": "Housekeeping sets quiet hours for the hotel."
+                    },
+                    {
+                      "id": "opt4",
+                      "image": "https://cdn.prod.website-files.com/5c6d6c45eaa55f57c6367749/68880b61224f7acc775aa359_commoncomplaints072825.webp",
+                      "label": "Quiet hours depend on the guest’s request."
+                    },
+                    {
+                      "id": "opt5",
+                      "image": "https://cdn.prod.website-files.com/5c6d6c45eaa55f57c6367749/68880cce91f73350e94d3efc_blogbanner072825.webp",
+                      "label": "Quiet hours only apply on weekends."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "image": "https://thehotelgm.com/wp-content/cache/thehotelgm.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-543-689-pub-roommaster-hms-by-innquest-screenshot-1729621114.png",
+                      "label": "Update folio and room in PMS before making new keys."
+                    },
+                    {
+                      "id": "opt2",
+                      "image": "https://aura.eg/wp-content/uploads/2026/02/H0ffac64809e040e68b217562c2e4545dq.webp",
+                      "label": "Encode keys first, then update PMS later."
+                    },
+                    {
+                      "id": "opt3",
+                      "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq",
+                      "label": "Security updates PMS during a room move."
+                    },
+                    {
+                      "id": "opt4",
+                      "image": "https://www.easypms.com/wp-content/uploads/2019/08/crm-min.png",
+                      "label": "You only update notes, not the folio."
+                    },
+                    {
+                      "id": "opt5",
+                      "image": "https://lodgistics.com/wp-content/uploads/2023/04/Shadow-Image-in-Frame.png",
+                      "label": "You skip PMS if the guest is in a hurry."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "image": "https://images.surferseo.art/40b9c6df-b279-4fa1-8f28-71e154795e0a.png",
+                      "label": "Do not say the new room number aloud."
+                    },
+                    {
+                      "id": "opt2",
+                      "image": "https://cdn.prod.website-files.com/636bbf9c519296f08f480299/6499f61baf4113a831243b55_blog%20-%20inline%205%20-%20guide%20to%20meeting%20room%20signage.webp",
+                      "label": "Say the room number loudly to be clear."
+                    },
+                    {
+                      "id": "opt3",
+                      "image": "https://cdn.prod.website-files.com/636bbf9c519296f08f480299/6499f60a5cc83a987c6b51eb_blog%20-%20inline%203%20-%20guide%20to%20meeting%20room%20signage.webp",
+                      "label": "Share the room number with other guests."
+                    },
+                    {
+                      "id": "opt4",
+                      "image": "https://www.shiftforce.com/hubfs/ShiftForce%20Hotel%20Manager%20Logbook%201.jpg",
+                      "label": "Post room numbers on the shift log cover."
+                    },
+                    {
+                      "id": "opt5",
+                      "image": "https://www.shiftforce.com/hubfs/ShiftForce%20Hotel%20Manager%20Logbook%202.jpg",
+                      "label": "Write room numbers on a lobby whiteboard."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can peek at the description panel anytime. Look for exact words."
+            },
+            "description": "You just read the handbook page. Now check your recall. Read each item. Choose the one correct answer."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort the steps and the rules",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_steps",
+                  "name": "Service recovery steps",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EF",
+                  "borderColor": "#0B6E4F",
+                  "description": "Actions you take in order from apology to logging."
+                },
+                {
+                  "id": "bin_rules",
+                  "name": "Privacy and safety rules",
+                  "color": "#7A3E00",
+                  "bgColor": "#FFF4E6",
+                  "borderColor": "#7A3E00",
+                  "description": "Rules you follow to protect guests and stay safe."
+                },
+                {
+                  "id": "task-3-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_apologize_thank",
+                  "name": "Apologize and thank before solutions",
+                  "binId": "bin_steps",
+                  "image": "https://cdn.prod.website-files.com/5c6d6c45eaa55f57c6367749/68880cce91f73350e94d3efc_blogbanner072825.webp"
+                },
+                {
+                  "id": "item_check_pms",
+                  "name": "Check PMS for same type or better",
+                  "binId": "bin_steps",
+                  "image": "https://www.siteminder.com/wp-content/uploads/2024/01/property-management-system-image-1.png"
+                },
+                {
+                  "id": "item_offer_options",
+                  "name": "Offer room move or timed follow-up",
+                  "binId": "bin_steps",
+                  "image": "https://travel.ku.edu/sites/travel/files/images/2025/Hotel%20Info%20a%20Selection.png"
+                },
+                {
+                  "id": "item_keys_control",
+                  "name": "Encode new keys and deactivate old keys",
+                  "binId": "bin_steps",
+                  "image": "https://s.alicdn.com/@sc02/kf/H5d62c159ff70403ea80d987594d18c1dY.jpg"
+                },
+                {
+                  "id": "item_log_notes",
+                  "name": "Log in PMS notes and shift log",
+                  "binId": "bin_steps",
+                  "image": "https://www.shiftforce.com/hs-fs/hubfs/ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg?width=1200&height=800&name=ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg"
+                },
+                {
+                  "id": "item_privacy_rule",
+                  "name": "Do not say room numbers aloud",
+                  "binId": "bin_rules",
+                  "image": "https://bsign-store.com/cdn/shop/products/door-numbers-unit-numbers-room-plaque-1_400x.jpeg?v=1733863103"
+                },
+                {
+                  "id": "item_quiet_hours",
+                  "name": "Quiet hours 10:00 PM to 7:00 AM",
+                  "binId": "bin_rules",
+                  "image": "https://contenu.nyc3.digitaloceanspaces.com/journalist/925777e8-39c3-4f34-9395-2d165e2831d7/thumbnail.jpeg"
+                },
+                {
+                  "id": "item_escalate_safety",
+                  "name": "Escalate to security or a manager for safety concerns",
+                  "binId": "bin_rules",
+                  "image": "https://www.cvent.com/sites/default/files/styles/focus_scale_and_crop_800x450/public/image/2021-11/hotel%20general%20manager%20smiling%20in%20lobby%20.jpg.webp?itok=mX7vvryb"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "You use the description panel. You sort each item once. You aim for 90% or better."
+            },
+            "description": "You practice clear sorting. You match steps and rules. You build smooth service recovery."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Front Desk Check‑In to Check‑Out: Service Recovery and Room Move — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 14,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner responds to each prompt, even if brief."
+                },
+                {
+                  "id": "r2",
+                  "key": "recall_apology",
+                  "weight": 1,
+                  "description": "States apology and thanks before fixes."
+                },
+                {
+                  "id": "r3",
+                  "key": "recall_pms_before_keys",
+                  "weight": 1,
+                  "description": "Names folio and room assignment update before encoding keys."
+                },
+                {
+                  "id": "r4",
+                  "key": "recall_privacy",
+                  "weight": 1,
+                  "description": "States the exact privacy rule for room numbers."
+                },
+                {
+                  "id": "r5",
+                  "key": "recall_logging",
+                  "weight": 1,
+                  "description": "Names both PMS notes and the shift log."
+                }
+              ],
+              "persona": {
+                "name": "Front Desk Clerk",
+                "role": "Front Desk Clerk at HarborView Hotel",
+                "style": "Friendly coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Keep one idea per step. Coach with Explain → Example → Ask.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey there. It is 10:00 PM. Alex Kim reported noise. Let’s walk the recovery steps together.",
+                "setting": "You are at the front desk. Alex Kim stands at the counter. You can see the description panel with the steps and rules.",
+                "summary": "Why: You calm the guest and fix the problem fast. What: You apologize, check **PMS** means Property Management System. You offer options, update records, make keys, and log notes. How: Follow the sequence from the handbook. Keep privacy and safety rules."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the apology first step.",
+                  "description": "Say that you apologize and thank the guest before fixing the issue.",
+                  "completionSignal": "Learner states apology and thanks come first."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State the PMS update before keys.",
+                  "description": "Say you update the folio and room assignment in **PMS** before making keys.",
+                  "completionSignal": "Learner states PMS folio and room assignment update happens before keys."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State the rule to not say room numbers aloud.",
+                  "description": "Say you do not say the new room number aloud in public areas.",
+                  "completionSignal": "Learner states the privacy rule about room numbers."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State what you log in **PMS** and shift log.",
+                  "description": "Say you log the incident and actions in **PMS** notes and the shift log.",
+                  "completionSignal": "Learner names both logging places."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "You practice a short coaching chat on handling a 10:00 PM noise complaint. You recall steps, privacy, PMS updates, and logging. Friendly coworker tone helps you succeed fast."
+          }
+        ],
+        "description": "You handle a noise complaint. You listen, apologize, offer options, move rooms if needed, and document."
+      }
+    ],
+    "session": {
+      "goal": "Build accurate and friendly front desk flow from arrival to departure.",
+      "name": "Front Desk Check‑In to Check‑Out",
+      "role": "Hotel, Motel, and Resort Desk Clerks",
+      "cluster": "Hospitality & Food Service",
+      "description": "You practice hotel front desk basics. You check in guests, handle payments, fix problems, and close the shift."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T18:12:17.395Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Resolve a declined card at check‑in using policy and clear steps.",
+          "name": "Handling Payment Issues",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Front Desk Check‑In to Check‑Out: Handling Payment Issues at Harborview Hotel",
+              "markdown": "## Front Desk Check‑In to Check‑Out: Handling Payment Issues at Harborview Hotel\n\n{% role_snapshot title=\"Your Role\" role=\"Hotel, Motel, and Resort Desk Clerk\" purpose=\"Protect the hotel and the guest while keeping the stay moving\" %}\nYou work at Harborview Hotel. You greet guests and handle payments.\n\nYou report to Front Office Manager Priya Shah. You work with Shift Lead Marcus Lee.\n{% /role_snapshot %}\n\nYou keep rooms secure and bills correct. You follow payment policy.\n\nYou use clear steps under pressure. You stay calm and kind.\n\n---\n\n## Key Tools and Terms\n\nYou use the **PMS** means Property Management System. It stores reservations, payments, and notes.\n\nYou see a **declined** means the bank did not approve the hold.\n\nYou run an **authorization** means bank approval to place a temporary hold.\n\nYou may take a **cash deposit** means money held as security.\n\nYou may need to **escalate** means inform a manager.\n\nYou choose a **priority** means the most important task to do first.\n\nYou make a **handoff** means a clear update to the next shift.\n\nYou pick the **next step** means the single action you do next.\n\n{% term_cards title=\"Front Desk Vocabulary\" %}\n- **PMS** — Property Management System. The hotel software for rooms, payments, and notes.\n- **Declined** — The bank did not approve the hold or charge.\n- **Authorization** — Bank approval to place a temporary hold.\n- **Cash deposit** — Money held as security, returned if no damage or debt.\n- **Escalate** — Inform a manager for help or a decision.\n- **Priority** — The most important task to do first.\n- **Handoff** — A note or talk to update the next shift.\n- **Next step** — The single action you do next.\n{% /term_cards %}\n\n{% stat label=\"Standard pre-auth hold\" value=\"$100 per night\" trend=\"neutral\" /%}\n\n{% stat label=\"Retry limit\" value=\"1 time\" trend=\"neutral\" /%}\n\n{% stat label=\"Cash deposit\" value=\"$200 flat\" trend=\"neutral\" /%}\n\n{% stat label=\"Receipt time\" value=\"Under 2 minutes\" trend=\"neutral\" /%}\n\n---\n\n## How the Flow Works\n\nYou explain the message in simple words. You do not argue.\n\nYou try the card again once. You use chip or tap per policy.\n\nYou offer options next. You offer a different card or a cash deposit.\n\nIf cash deposit is allowed, you follow the set amount. At Harborview Hotel, it is $200.\n\nYou record the method and notes in **PMS** at once. You include time and amount.\n\nYou give a receipt within 2 minutes. You store cash in the front desk safe.\n\nIf no valid method is given, you place the reservation on hold. You notify Priya Shah.\n\nYou add a clear final note in **PMS**. You keep the line moving and stay polite.\n\n{% day_flow title=\"A Typical Payment Issue Moment\" %}\n1. 03:00 PM — Pre-authorization for $100 per night runs.\n2. 03:01 PM — Declined message appears. You explain it in plain words.\n3. 03:02 PM — Retry once by chip or tap.\n4. 03:04 PM — Offer a different card or a $200 cash deposit.\n5. 03:06 PM — Record method and notes in PMS. Provide a receipt.\n{% /day_flow %}\n\n{% scenario_walkthrough title=\"Step-by-Step: Alex Kim’s Declined Card\" scenario=\"Alex Kim’s card declines during pre-authorization. Alex has another card and asks about cash options.\" %}\n1. Explain: “The bank did not approve the hold.” Stay calm and do not argue.\n2. Retry once: Run the card by chip or tap. Do not try again after one retry.\n3. Offer options: “We can try a different card or take a $200 cash deposit.”\n4. Process choice: If cash, count aloud, issue a receipt, and place cash in the safe.\n5. Document: In PMS, note time 3:06 PM, method used, last four digits, and outcome.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Do and Don’t During a Decline\" %}\n**Do:**\n- Use simple words. “The bank did not approve the hold.”\n- Retry the card once, then offer options.\n- Record notes in PMS right away.\n\n**Don't:**\n- Argue with the guest about bank decisions.\n- Run the card many times.\n- Leave cash at the desk without a receipt.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Privacy and Safety\" %}\nYou keep guest data private and follow PCI rules. You never write full card numbers in notes.\n\nYou store all cash in the approved safe. You count cash twice and log the drop.\n{% /callout %}\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What is the next step after one retry fails?\" %}\nOffer a different card or a $200 cash deposit.\n{% /checkpoint %}\n\n---\n\n## Team and Handoff\n\nYou update Shift Lead Marcus Lee if the issue delays check-in.\n\nIf no valid method is given, you escalate to Front Office Manager Priya Shah.\n\nYou write a clear handoff in PMS notes. Include time, method, and what happens next.",
+              "description": "Day 1 Orientation Handbook page for hotel desk clerks on handling declined cards using clear steps, options, and documentation in PMS."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Handling Payment Issues — Harborview Hotel",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://thehotelgm.com/wp-content/cache/thehotelgm.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-693-754-pub-sisense-screenshot-1723187153.png",
+                        "label": "Pre-authorization is $100 per night."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://thehotelgm.com/wp-content/cache/thehotelgm.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-539-224-pub-buildium-screenshot-1723187437.png",
+                        "label": "Pre-authorization is $50 per night."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://guestban.com/wp-content/webp-express/webp-images/uploads/2025/02/Capture-ID-Scans-Instantly.jpg.webp",
+                        "label": "Pre-authorization happens only at checkout."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://frontdesksupply.com/wp-content/uploads/2024/02/Keycard-Mockup.png",
+                        "label": "No hold is used at Harborview Hotel."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://frontdesksupply.com/wp-content/uploads/2023/12/Front-Desk-Supply-Key-Card-Case-Study-jpg.webp",
+                        "label": "Retry the card one time, then offer options."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://aura.eg/wp-content/uploads/2026/02/H0ffac64809e040e68b217562c2e4545dq.webp",
+                        "label": "Retry the card three times to be sure."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://deliverback.com/blog/wp-content/uploads/2024/09/front-desk-operations-min-768x439.png",
+                        "label": "Ask housekeeping to swipe the card."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://setupmyhotel.com/wp-content/uploads/2023/09/Guest-Complaint-Cycle-Hotels.jpg",
+                        "label": "Argue with the guest about the bank."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://guestban.com/wp-content/uploads/2025/03/arrival-at-the-hotel-reception-desk-with-a-bell-in-the-hotel-lobby--380x250-jpg.webp",
+                        "label": "Cash deposit is $200 flat."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://guestban.com/wp-content/webp-express/webp-images/uploads/2023/04/ID-Scanning-for-Hotel-by-Guest-Ban.jpg.webp",
+                        "label": "Cash deposit is $50 per night."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://aura.eg/wp-content/uploads/2026/02/Hf0a3854cb58d4fbd8bde762cb929636bO.webp",
+                        "label": "Cash deposit is not allowed here."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://frontdesksupply.com/wp-content/uploads/2024/02/Keycard-Mockup.png",
+                        "label": "Cash deposit is $300 if busy."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel if you need it. Read closely. Aim for 90%+."
+              },
+              "description": "You just read how to handle a declined card. These quick checks reward careful reading. Read each question. Pick the one correct answer."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Actions: Handling Payment Issues",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-required",
+                    "name": "Policy-required actions",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EE",
+                    "borderColor": "#0B6E4F",
+                    "description": "These actions are required by Harborview Hotel policy."
+                  },
+                  {
+                    "id": "bin-not-allowed",
+                    "name": "Not allowed actions",
+                    "color": "#9B1C1C",
+                    "bgColor": "#FDECEC",
+                    "borderColor": "#9B1C1C",
+                    "description": "These actions break policy or privacy rules."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#5C6AC4",
+                    "bgColor": "#EEF0FF",
+                    "borderColor": "#5C6AC4",
+                    "description": "Use this bin only if an item does not match other bins."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-retry-once",
+                    "name": "Try the card again once per policy.",
+                    "binId": "bin-required",
+                    "image": "https://lavu.com/wp-content/uploads/2023/09/16.webp"
+                  },
+                  {
+                    "id": "item-offer-options",
+                    "name": "Offer a different card or a $200 cash deposit.",
+                    "binId": "bin-required",
+                    "image": "https://bnbholiday.com/images/templates/how_to_create_a_hotel_receipt/how_to_create_a_hotel_receipt_step_14.png"
+                  },
+                  {
+                    "id": "item-receipt-2min",
+                    "name": "Provide a receipt within 2 minutes.",
+                    "binId": "bin-required",
+                    "image": "https://templatelab.com/wp-content/uploads/2019/06/hotel-receipt-25.jpg"
+                  },
+                  {
+                    "id": "item-store-safe",
+                    "name": "Store cash in the front desk safe.",
+                    "binId": "bin-required",
+                    "image": "https://images.trvl-media.com/lodging/49000000/48220000/48217800/48217742/12272c24.jpg?impolicy=fcrop&w=357&h=201&p=1&q=medium"
+                  },
+                  {
+                    "id": "item-document-pms",
+                    "name": "Record payment method and notes in PMS immediately.",
+                    "binId": "bin-required",
+                    "image": "https://www.easypms.com/wp-content/uploads/2019/08/folio2-min.jpg"
+                  },
+                  {
+                    "id": "item-no-argue",
+                    "name": "Do not argue about a declined message.",
+                    "binId": "bin-required",
+                    "image": "https://images.unsplash.com/photo-1581374820583-317d45555a82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwyfHxjdXN0b21lciUyMHNlcnZpY2UlMjBtYW5hZ2VyJTIwb2ZmaWNlJTIwY29tbXVuaWNhdGlvbiUyMHdvcmtwbGFjZXxlbnwwfHx8fDE3NzI5MTQ0Mjh8MA&ixlib=rb-4.1.0&q=80&w=400"
+                  },
+                  {
+                    "id": "item-privacy-note",
+                    "name": "Never write full card numbers in notes.",
+                    "binId": "bin-required",
+                    "image": "https://media.assettype.com/gulfnews/import/2024/12/05/STOCK-CREDIT-FRAUD-_193975a732d_large.jpg?w=480&auto=format,compress&fit=max"
+                  },
+                  {
+                    "id": "item-run-many",
+                    "name": "Run the card many times.",
+                    "binId": "bin-not-allowed",
+                    "image": "https://lavu.com/wp-content/uploads/2023/08/restaurant-owner-with-ipad-pos-2.webp"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "You use the description panel. Match each item to the correct bin."
+              },
+              "description": "You sort actions by policy at Harborview Hotel. This builds your check-in flow. You will sort simple, clear steps."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Front Desk Check‑In to Check‑Out: Handling Payment Issues — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r-1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner makes a clear attempt on each turn."
+                  },
+                  {
+                    "id": "r-2",
+                    "key": "accuracy_core",
+                    "weight": 1,
+                    "description": "States: retry once; $200 cash deposit; receipt under 2 minutes; store in safe."
+                  },
+                  {
+                    "id": "r-3",
+                    "key": "pms_note",
+                    "weight": 1,
+                    "description": "Includes time, method, last four digits only, and outcome. No full card number."
+                  },
+                  {
+                    "id": "r-4",
+                    "key": "next_step",
+                    "weight": 1,
+                    "description": "Offers options after one retry. Mentions Priya Shah and Marcus Lee when needed."
+                  }
+                ],
+                "persona": {
+                  "name": "Front Desk Clerk",
+                  "role": "Hotel, Motel, and Resort Desk Clerk at Harborview Hotel",
+                  "style": "Friendly, patient coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Use support-first wording: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hi, I am your desk partner. Alex Kim’s pre-authorization just declined. I will coach. You will recall the steps from the page.",
+                  "setting": "Harborview Hotel front desk at 3:05 PM during check-in. Alex offers another card and asks about cash deposit.",
+                  "summary": "Purpose: Keep the stay moving and protect the hotel. You follow the decline flow. You try the card once more, then offer options. You follow the $200 cash deposit rule. You record notes in **PMS** means Property Management System. You avoid full card numbers. You escalate if needed."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the one retry then options rule.",
+                    "description": "Say that you retry the card one time, then offer a different card or a $200 cash deposit.",
+                    "completionSignal": "Learner states: retry once, then offer options."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State the cash deposit rule and receipt.",
+                    "description": "Say the cash deposit is $200 flat, receipt within 2 minutes, cash goes to the safe.",
+                    "completionSignal": "Learner states: $200 deposit, receipt within 2 minutes, store in safe."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Record a short PMS note as taught.",
+                    "description": "Say a short **PMS** note with time, method, last four digits only, and outcome.",
+                    "completionSignal": "Learner gives a note that includes time, method, last four only, and result."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for handling payment issues.",
+                    "description": "Say the next step after a failed retry is to offer a different card or a $200 cash deposit. If no valid method, place on hold and escalate to Priya Shah. Update Marcus Lee if delays.",
+                    "completionSignal": "Learner states correct next step and mentions escalation path when needed."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short coaching chat to practice handling a declined card with Alex Kim at Harborview Hotel. You recall policy steps, cash deposit rules, PMS notes, and the best next step."
+            }
+          ],
+          "description": "You handle declined cards. You try again, offer options, follow policy, and document in PMS."
+        },
+        {
+          "goal": "Resolve a guest issue within policy and document a room move in PMS.",
+          "name": "Service Recovery and Room Move",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Front Desk Check‑In to Check‑Out: Service Recovery and Room Move",
+              "markdown": "## Front Desk Check‑In to Check‑Out: Service Recovery and Room Move at HarborView Hotel\n\n{% stat label=\"Session goal\" value=\"Friendly, accurate recovery flow\" trend=\"up\" /%}\n\nYou work as a Hotel, Motel, and Resort Desk Clerk at HarborView Hotel.\nYou protect the stay experience.\nYou fix issues fast within policy.\n\n{% role_snapshot title=\"Your Role\" role=\"Front Desk Clerk\" purpose=\"Resolve guest issues and keep clear records\" %}\nYou report to Front Office Manager Priya Nair.\nYou work with Night Supervisor Marco Alvarez.\nYou use **PMS** means Property Management System to manage rooms and notes.\n{% /role_snapshot %}\n\n---\n\n## Why this task matters\n\nYou build trust when problems happen.\nYou keep the guest safe, calm, and informed.\nYou follow policy, then document.\n\n{% spotlight title=\"Key Insight\" eyebrow=\"Always start with care\" %}\nYou apologize and thank the guest before fixing the issue.\nThis lowers tension and shows respect.\nClose by confirming the next step.\n{% /spotlight %}\n\n## Key terms\n\n{% term_cards title=\"Front Desk Vocabulary\" %}\n- **Service recovery** — Fixing a guest problem with clear steps and care.\n- **Room move** — Changing the assigned room to a different room.\n- **Quiet hours** — Posted low-noise times, like 10:00 PM to 7:00 AM.\n- **Shift log** — The handoff notes for the team at the desk.\n- **PMS** — Property Management System. The software for rooms, folios, and notes.\n- **Folio** — The guest bill in PMS that lists charges and payments.\n- **Priority** — How urgent the task is compared to others.\n- **Handoff** — Passing clear notes and next steps to the next shift.\n- **Next step** — The very next action you take to move forward.\n{% /term_cards %}\n\n---\n\n## A typical moment: noise complaint flow\n\nAt 10:00 PM, quiet hours start.\nA guest reports loud noise next door.\nYou act fast and follow the sequence.\n\n{% day_flow title=\"Noise Complaint Timeline\" %}\n1. 10:00 PM - Guest reports noise at the desk or phone.\n2. 10:02 PM - You thank them and apologize.\n3. 10:04 PM - You check quiet rooms in PMS with same type or better.\n4. 10:06 PM - You offer options within policy.\n5. 10:10 PM - You move the room or plan a follow-up check.\n{% /day_flow %}\n\n![Key card encoding at front desk](https://s.alicdn.com/@sc02/kf/H5d62c159ff70403ea80d987594d18c1dY.jpg)\n\n## Example scenario\n\nAt 10:00 PM, Alex Kim reports loud noise in Room 412.\nYou find Room 618, same type on a quiet floor.\nYou offer a move now or a check at 10:30 PM.\n\n{% scenario_walkthrough title=\"Handle a Noise Complaint\" scenario=\"Guest reports loud noise at 10:00 PM\" %}\n1. Thank and apologize: “Thank you for telling me. I am sorry for the noise.”\n2. Check PMS for same type or better rooms.\n3. Offer a **room move** now or a timed follow-up after **quiet hours** checks.\n4. Update the **folio** and room assignment in **PMS**.\n5. Encode new keys and deactivate old keys.\n6. Give brief directions to the new room.\n7. Log the incident in **PMS** notes and the **shift log**.\n8. Inform the next shift about actions and any promises.\n{% /scenario_walkthrough %}\n\n![Shift log example](https://www.shiftforce.com/hs-fs/hubfs/ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg?width=1200&height=800&name=ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg)\n\n## Privacy and safety rules\n\nYou do not say the new room number aloud in public areas.\nYou keep guest data private during the move.\nYou escalate to security or a manager for safety concerns.\n\n{% do_dont title=\"Key Control and Privacy\" %}\n**Do:**\n- Encode new keys and deactivate old keys.\n- Speak softly and protect guest details.\n- Offer help with directions to the new room.\n\n**Don't:**\n- Say the new room number aloud.\n- Make promises outside policy.\n- Skip notes in PMS or the shift log.\n{% /do_dont %}\n\n{% callout type=\"info\" title=\"Numbers to remember\" %}\nQuiet hours run 10:00 PM to 7:00 AM.\nAim to offer options within 6 minutes.\nConfirm a follow-up time, like 10:30 PM.\nTwo keys per room are standard at HarborView Hotel.\n{% /callout %}\n\n## Explain → Example → Ask\n\nYou apologize first to show care.\nThen you check PMS and offer options.\nFinally, you make keys and log everything.\n\nExample: “Thank you for telling me. I am sorry for the noise.”\nYou move Alex Kim from 412 to 618.\nYou update PMS, make 2 keys, and add notes.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What do you do before making new keys?\" %}\nAnswer: Update the folio and room assignment in PMS.\n{% /checkpoint %}\n\n## When to escalate\n\nYou call Marco Alvarez if safety is at risk.\nYou alert Priya Nair for out-of-policy requests.\nYou document who you contacted and when.",
+              "description": "Day 1 Orientation Handbook page for Hotel, Motel, and Resort Desk Clerks handling a noise complaint with service recovery and room move at HarborView Hotel."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Service Recovery and Room Move",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt1",
+                        "image": "https://contenu.nyc3.digitaloceanspaces.com/journalist/925777e8-39c3-4f34-9395-2d165e2831d7/thumbnail.jpeg",
+                        "label": "Quiet hours run 10:00 PM to 7:00 AM."
+                      },
+                      {
+                        "id": "opt2",
+                        "image": "https://hoteldata.com/wp-content/uploads/2025/07/Hoteliers-Guide-Blog-Header-image-1200-x-800-px.png",
+                        "label": "Quiet hours run 7:00 AM to 10:00 PM."
+                      },
+                      {
+                        "id": "opt3",
+                        "image": "https://www.knowland.com/wp-content/uploads/2025/06/interactive-158730043491.png",
+                        "label": "Housekeeping sets quiet hours for the hotel."
+                      },
+                      {
+                        "id": "opt4",
+                        "image": "https://cdn.prod.website-files.com/5c6d6c45eaa55f57c6367749/68880b61224f7acc775aa359_commoncomplaints072825.webp",
+                        "label": "Quiet hours depend on the guest’s request."
+                      },
+                      {
+                        "id": "opt5",
+                        "image": "https://cdn.prod.website-files.com/5c6d6c45eaa55f57c6367749/68880cce91f73350e94d3efc_blogbanner072825.webp",
+                        "label": "Quiet hours only apply on weekends."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt1",
+                        "image": "https://thehotelgm.com/wp-content/cache/thehotelgm.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-543-689-pub-roommaster-hms-by-innquest-screenshot-1729621114.png",
+                        "label": "Update folio and room in PMS before making new keys."
+                      },
+                      {
+                        "id": "opt2",
+                        "image": "https://aura.eg/wp-content/uploads/2026/02/H0ffac64809e040e68b217562c2e4545dq.webp",
+                        "label": "Encode keys first, then update PMS later."
+                      },
+                      {
+                        "id": "opt3",
+                        "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq",
+                        "label": "Security updates PMS during a room move."
+                      },
+                      {
+                        "id": "opt4",
+                        "image": "https://www.easypms.com/wp-content/uploads/2019/08/crm-min.png",
+                        "label": "You only update notes, not the folio."
+                      },
+                      {
+                        "id": "opt5",
+                        "image": "https://lodgistics.com/wp-content/uploads/2023/04/Shadow-Image-in-Frame.png",
+                        "label": "You skip PMS if the guest is in a hurry."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt1",
+                        "image": "https://images.surferseo.art/40b9c6df-b279-4fa1-8f28-71e154795e0a.png",
+                        "label": "Do not say the new room number aloud."
+                      },
+                      {
+                        "id": "opt2",
+                        "image": "https://cdn.prod.website-files.com/636bbf9c519296f08f480299/6499f61baf4113a831243b55_blog%20-%20inline%205%20-%20guide%20to%20meeting%20room%20signage.webp",
+                        "label": "Say the room number loudly to be clear."
+                      },
+                      {
+                        "id": "opt3",
+                        "image": "https://cdn.prod.website-files.com/636bbf9c519296f08f480299/6499f60a5cc83a987c6b51eb_blog%20-%20inline%203%20-%20guide%20to%20meeting%20room%20signage.webp",
+                        "label": "Share the room number with other guests."
+                      },
+                      {
+                        "id": "opt4",
+                        "image": "https://www.shiftforce.com/hubfs/ShiftForce%20Hotel%20Manager%20Logbook%201.jpg",
+                        "label": "Post room numbers on the shift log cover."
+                      },
+                      {
+                        "id": "opt5",
+                        "image": "https://www.shiftforce.com/hubfs/ShiftForce%20Hotel%20Manager%20Logbook%202.jpg",
+                        "label": "Write room numbers on a lobby whiteboard."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can peek at the description panel anytime. Look for exact words."
+              },
+              "description": "You just read the handbook page. Now check your recall. Read each item. Choose the one correct answer."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort the steps and the rules",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_steps",
+                    "name": "Service recovery steps",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EF",
+                    "borderColor": "#0B6E4F",
+                    "description": "Actions you take in order from apology to logging."
+                  },
+                  {
+                    "id": "bin_rules",
+                    "name": "Privacy and safety rules",
+                    "color": "#7A3E00",
+                    "bgColor": "#FFF4E6",
+                    "borderColor": "#7A3E00",
+                    "description": "Rules you follow to protect guests and stay safe."
+                  },
+                  {
+                    "id": "task-3-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_apologize_thank",
+                    "name": "Apologize and thank before solutions",
+                    "binId": "bin_steps",
+                    "image": "https://cdn.prod.website-files.com/5c6d6c45eaa55f57c6367749/68880cce91f73350e94d3efc_blogbanner072825.webp"
+                  },
+                  {
+                    "id": "item_check_pms",
+                    "name": "Check PMS for same type or better",
+                    "binId": "bin_steps",
+                    "image": "https://www.siteminder.com/wp-content/uploads/2024/01/property-management-system-image-1.png"
+                  },
+                  {
+                    "id": "item_offer_options",
+                    "name": "Offer room move or timed follow-up",
+                    "binId": "bin_steps",
+                    "image": "https://travel.ku.edu/sites/travel/files/images/2025/Hotel%20Info%20a%20Selection.png"
+                  },
+                  {
+                    "id": "item_keys_control",
+                    "name": "Encode new keys and deactivate old keys",
+                    "binId": "bin_steps",
+                    "image": "https://s.alicdn.com/@sc02/kf/H5d62c159ff70403ea80d987594d18c1dY.jpg"
+                  },
+                  {
+                    "id": "item_log_notes",
+                    "name": "Log in PMS notes and shift log",
+                    "binId": "bin_steps",
+                    "image": "https://www.shiftforce.com/hs-fs/hubfs/ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg?width=1200&height=800&name=ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg"
+                  },
+                  {
+                    "id": "item_privacy_rule",
+                    "name": "Do not say room numbers aloud",
+                    "binId": "bin_rules",
+                    "image": "https://bsign-store.com/cdn/shop/products/door-numbers-unit-numbers-room-plaque-1_400x.jpeg?v=1733863103"
+                  },
+                  {
+                    "id": "item_quiet_hours",
+                    "name": "Quiet hours 10:00 PM to 7:00 AM",
+                    "binId": "bin_rules",
+                    "image": "https://contenu.nyc3.digitaloceanspaces.com/journalist/925777e8-39c3-4f34-9395-2d165e2831d7/thumbnail.jpeg"
+                  },
+                  {
+                    "id": "item_escalate_safety",
+                    "name": "Escalate to security or a manager for safety concerns",
+                    "binId": "bin_rules",
+                    "image": "https://www.cvent.com/sites/default/files/styles/focus_scale_and_crop_800x450/public/image/2021-11/hotel%20general%20manager%20smiling%20in%20lobby%20.jpg.webp?itok=mX7vvryb"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "You use the description panel. You sort each item once. You aim for 90% or better."
+              },
+              "description": "You practice clear sorting. You match steps and rules. You build smooth service recovery."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Front Desk Check‑In to Check‑Out: Service Recovery and Room Move — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 14,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner responds to each prompt, even if brief."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "recall_apology",
+                    "weight": 1,
+                    "description": "States apology and thanks before fixes."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "recall_pms_before_keys",
+                    "weight": 1,
+                    "description": "Names folio and room assignment update before encoding keys."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "recall_privacy",
+                    "weight": 1,
+                    "description": "States the exact privacy rule for room numbers."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "recall_logging",
+                    "weight": 1,
+                    "description": "Names both PMS notes and the shift log."
+                  }
+                ],
+                "persona": {
+                  "name": "Front Desk Clerk",
+                  "role": "Front Desk Clerk at HarborView Hotel",
+                  "style": "Friendly coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Keep one idea per step. Coach with Explain → Example → Ask.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey there. It is 10:00 PM. Alex Kim reported noise. Let’s walk the recovery steps together.",
+                  "setting": "You are at the front desk. Alex Kim stands at the counter. You can see the description panel with the steps and rules.",
+                  "summary": "Why: You calm the guest and fix the problem fast. What: You apologize, check **PMS** means Property Management System. You offer options, update records, make keys, and log notes. How: Follow the sequence from the handbook. Keep privacy and safety rules."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the apology first step.",
+                    "description": "Say that you apologize and thank the guest before fixing the issue.",
+                    "completionSignal": "Learner states apology and thanks come first."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State the PMS update before keys.",
+                    "description": "Say you update the folio and room assignment in **PMS** before making keys.",
+                    "completionSignal": "Learner states PMS folio and room assignment update happens before keys."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State the rule to not say room numbers aloud.",
+                    "description": "Say you do not say the new room number aloud in public areas.",
+                    "completionSignal": "Learner states the privacy rule about room numbers."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State what you log in **PMS** and shift log.",
+                    "description": "Say you log the incident and actions in **PMS** notes and the shift log.",
+                    "completionSignal": "Learner names both logging places."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "You practice a short coaching chat on handling a 10:00 PM noise complaint. You recall steps, privacy, PMS updates, and logging. Friendly coworker tone helps you succeed fast."
+            }
+          ],
+          "description": "You handle a noise complaint. You listen, apologize, offer options, move rooms if needed, and document."
+        },
+        {
+          "goal": "Resolve a guest issue within policy and document a room move in PMS.",
+          "name": "Service Recovery and Room Move",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Front Desk Check‑In to Check‑Out: Service Recovery and Room Move",
+              "markdown": "## Front Desk Check‑In to Check‑Out: Service Recovery and Room Move at HarborView Hotel\n\n{% stat label=\"Session goal\" value=\"Friendly, accurate recovery flow\" trend=\"up\" /%}\n\nYou work as a Hotel, Motel, and Resort Desk Clerk at HarborView Hotel.\nYou protect the stay experience.\nYou fix issues fast within policy.\n\n{% role_snapshot title=\"Your Role\" role=\"Front Desk Clerk\" purpose=\"Resolve guest issues and keep clear records\" %}\nYou report to Front Office Manager Priya Nair.\nYou work with Night Supervisor Marco Alvarez.\nYou use **PMS** means Property Management System to manage rooms and notes.\n{% /role_snapshot %}\n\n---\n\n## Why this task matters\n\nYou build trust when problems happen.\nYou keep the guest safe, calm, and informed.\nYou follow policy, then document.\n\n{% spotlight title=\"Key Insight\" eyebrow=\"Always start with care\" %}\nYou apologize and thank the guest before fixing the issue.\nThis lowers tension and shows respect.\nClose by confirming the next step.\n{% /spotlight %}\n\n## Key terms\n\n{% term_cards title=\"Front Desk Vocabulary\" %}\n- **Service recovery** — Fixing a guest problem with clear steps and care.\n- **Room move** — Changing the assigned room to a different room.\n- **Quiet hours** — Posted low-noise times, like 10:00 PM to 7:00 AM.\n- **Shift log** — The handoff notes for the team at the desk.\n- **PMS** — Property Management System. The software for rooms, folios, and notes.\n- **Folio** — The guest bill in PMS that lists charges and payments.\n- **Priority** — How urgent the task is compared to others.\n- **Handoff** — Passing clear notes and next steps to the next shift.\n- **Next step** — The very next action you take to move forward.\n{% /term_cards %}\n\n---\n\n## A typical moment: noise complaint flow\n\nAt 10:00 PM, quiet hours start.\nA guest reports loud noise next door.\nYou act fast and follow the sequence.\n\n{% day_flow title=\"Noise Complaint Timeline\" %}\n1. 10:00 PM - Guest reports noise at the desk or phone.\n2. 10:02 PM - You thank them and apologize.\n3. 10:04 PM - You check quiet rooms in PMS with same type or better.\n4. 10:06 PM - You offer options within policy.\n5. 10:10 PM - You move the room or plan a follow-up check.\n{% /day_flow %}\n\n![Key card encoding at front desk](https://s.alicdn.com/@sc02/kf/H5d62c159ff70403ea80d987594d18c1dY.jpg)\n\n## Example scenario\n\nAt 10:00 PM, Alex Kim reports loud noise in Room 412.\nYou find Room 618, same type on a quiet floor.\nYou offer a move now or a check at 10:30 PM.\n\n{% scenario_walkthrough title=\"Handle a Noise Complaint\" scenario=\"Guest reports loud noise at 10:00 PM\" %}\n1. Thank and apologize: “Thank you for telling me. I am sorry for the noise.”\n2. Check PMS for same type or better rooms.\n3. Offer a **room move** now or a timed follow-up after **quiet hours** checks.\n4. Update the **folio** and room assignment in **PMS**.\n5. Encode new keys and deactivate old keys.\n6. Give brief directions to the new room.\n7. Log the incident in **PMS** notes and the **shift log**.\n8. Inform the next shift about actions and any promises.\n{% /scenario_walkthrough %}\n\n![Shift log example](https://www.shiftforce.com/hs-fs/hubfs/ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg?width=1200&height=800&name=ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg)\n\n## Privacy and safety rules\n\nYou do not say the new room number aloud in public areas.\nYou keep guest data private during the move.\nYou escalate to security or a manager for safety concerns.\n\n{% do_dont title=\"Key Control and Privacy\" %}\n**Do:**\n- Encode new keys and deactivate old keys.\n- Speak softly and protect guest details.\n- Offer help with directions to the new room.\n\n**Don't:**\n- Say the new room number aloud.\n- Make promises outside policy.\n- Skip notes in PMS or the shift log.\n{% /do_dont %}\n\n{% callout type=\"info\" title=\"Numbers to remember\" %}\nQuiet hours run 10:00 PM to 7:00 AM.\nAim to offer options within 6 minutes.\nConfirm a follow-up time, like 10:30 PM.\nTwo keys per room are standard at HarborView Hotel.\n{% /callout %}\n\n## Explain → Example → Ask\n\nYou apologize first to show care.\nThen you check PMS and offer options.\nFinally, you make keys and log everything.\n\nExample: “Thank you for telling me. I am sorry for the noise.”\nYou move Alex Kim from 412 to 618.\nYou update PMS, make 2 keys, and add notes.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What do you do before making new keys?\" %}\nAnswer: Update the folio and room assignment in PMS.\n{% /checkpoint %}\n\n## When to escalate\n\nYou call Marco Alvarez if safety is at risk.\nYou alert Priya Nair for out-of-policy requests.\nYou document who you contacted and when.",
+              "description": "Day 1 Orientation Handbook page for Hotel, Motel, and Resort Desk Clerks handling a noise complaint with service recovery and room move at HarborView Hotel."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Service Recovery and Room Move",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt1",
+                        "image": "https://contenu.nyc3.digitaloceanspaces.com/journalist/925777e8-39c3-4f34-9395-2d165e2831d7/thumbnail.jpeg",
+                        "label": "Quiet hours run 10:00 PM to 7:00 AM."
+                      },
+                      {
+                        "id": "opt2",
+                        "image": "https://hoteldata.com/wp-content/uploads/2025/07/Hoteliers-Guide-Blog-Header-image-1200-x-800-px.png",
+                        "label": "Quiet hours run 7:00 AM to 10:00 PM."
+                      },
+                      {
+                        "id": "opt3",
+                        "image": "https://www.knowland.com/wp-content/uploads/2025/06/interactive-158730043491.png",
+                        "label": "Housekeeping sets quiet hours for the hotel."
+                      },
+                      {
+                        "id": "opt4",
+                        "image": "https://cdn.prod.website-files.com/5c6d6c45eaa55f57c6367749/68880b61224f7acc775aa359_commoncomplaints072825.webp",
+                        "label": "Quiet hours depend on the guest’s request."
+                      },
+                      {
+                        "id": "opt5",
+                        "image": "https://cdn.prod.website-files.com/5c6d6c45eaa55f57c6367749/68880cce91f73350e94d3efc_blogbanner072825.webp",
+                        "label": "Quiet hours only apply on weekends."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt1",
+                        "image": "https://thehotelgm.com/wp-content/cache/thehotelgm.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-543-689-pub-roommaster-hms-by-innquest-screenshot-1729621114.png",
+                        "label": "Update folio and room in PMS before making new keys."
+                      },
+                      {
+                        "id": "opt2",
+                        "image": "https://aura.eg/wp-content/uploads/2026/02/H0ffac64809e040e68b217562c2e4545dq.webp",
+                        "label": "Encode keys first, then update PMS later."
+                      },
+                      {
+                        "id": "opt3",
+                        "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq",
+                        "label": "Security updates PMS during a room move."
+                      },
+                      {
+                        "id": "opt4",
+                        "image": "https://www.easypms.com/wp-content/uploads/2019/08/crm-min.png",
+                        "label": "You only update notes, not the folio."
+                      },
+                      {
+                        "id": "opt5",
+                        "image": "https://lodgistics.com/wp-content/uploads/2023/04/Shadow-Image-in-Frame.png",
+                        "label": "You skip PMS if the guest is in a hurry."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt1",
+                        "image": "https://images.surferseo.art/40b9c6df-b279-4fa1-8f28-71e154795e0a.png",
+                        "label": "Do not say the new room number aloud."
+                      },
+                      {
+                        "id": "opt2",
+                        "image": "https://cdn.prod.website-files.com/636bbf9c519296f08f480299/6499f61baf4113a831243b55_blog%20-%20inline%205%20-%20guide%20to%20meeting%20room%20signage.webp",
+                        "label": "Say the room number loudly to be clear."
+                      },
+                      {
+                        "id": "opt3",
+                        "image": "https://cdn.prod.website-files.com/636bbf9c519296f08f480299/6499f60a5cc83a987c6b51eb_blog%20-%20inline%203%20-%20guide%20to%20meeting%20room%20signage.webp",
+                        "label": "Share the room number with other guests."
+                      },
+                      {
+                        "id": "opt4",
+                        "image": "https://www.shiftforce.com/hubfs/ShiftForce%20Hotel%20Manager%20Logbook%201.jpg",
+                        "label": "Post room numbers on the shift log cover."
+                      },
+                      {
+                        "id": "opt5",
+                        "image": "https://www.shiftforce.com/hubfs/ShiftForce%20Hotel%20Manager%20Logbook%202.jpg",
+                        "label": "Write room numbers on a lobby whiteboard."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can peek at the description panel anytime. Look for exact words."
+              },
+              "description": "You just read the handbook page. Now check your recall. Read each item. Choose the one correct answer."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort the steps and the rules",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_steps",
+                    "name": "Service recovery steps",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EF",
+                    "borderColor": "#0B6E4F",
+                    "description": "Actions you take in order from apology to logging."
+                  },
+                  {
+                    "id": "bin_rules",
+                    "name": "Privacy and safety rules",
+                    "color": "#7A3E00",
+                    "bgColor": "#FFF4E6",
+                    "borderColor": "#7A3E00",
+                    "description": "Rules you follow to protect guests and stay safe."
+                  },
+                  {
+                    "id": "task-3-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_apologize_thank",
+                    "name": "Apologize and thank before solutions",
+                    "binId": "bin_steps",
+                    "image": "https://cdn.prod.website-files.com/5c6d6c45eaa55f57c6367749/68880cce91f73350e94d3efc_blogbanner072825.webp"
+                  },
+                  {
+                    "id": "item_check_pms",
+                    "name": "Check PMS for same type or better",
+                    "binId": "bin_steps",
+                    "image": "https://www.siteminder.com/wp-content/uploads/2024/01/property-management-system-image-1.png"
+                  },
+                  {
+                    "id": "item_offer_options",
+                    "name": "Offer room move or timed follow-up",
+                    "binId": "bin_steps",
+                    "image": "https://travel.ku.edu/sites/travel/files/images/2025/Hotel%20Info%20a%20Selection.png"
+                  },
+                  {
+                    "id": "item_keys_control",
+                    "name": "Encode new keys and deactivate old keys",
+                    "binId": "bin_steps",
+                    "image": "https://s.alicdn.com/@sc02/kf/H5d62c159ff70403ea80d987594d18c1dY.jpg"
+                  },
+                  {
+                    "id": "item_log_notes",
+                    "name": "Log in PMS notes and shift log",
+                    "binId": "bin_steps",
+                    "image": "https://www.shiftforce.com/hs-fs/hubfs/ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg?width=1200&height=800&name=ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg"
+                  },
+                  {
+                    "id": "item_privacy_rule",
+                    "name": "Do not say room numbers aloud",
+                    "binId": "bin_rules",
+                    "image": "https://bsign-store.com/cdn/shop/products/door-numbers-unit-numbers-room-plaque-1_400x.jpeg?v=1733863103"
+                  },
+                  {
+                    "id": "item_quiet_hours",
+                    "name": "Quiet hours 10:00 PM to 7:00 AM",
+                    "binId": "bin_rules",
+                    "image": "https://contenu.nyc3.digitaloceanspaces.com/journalist/925777e8-39c3-4f34-9395-2d165e2831d7/thumbnail.jpeg"
+                  },
+                  {
+                    "id": "item_escalate_safety",
+                    "name": "Escalate to security or a manager for safety concerns",
+                    "binId": "bin_rules",
+                    "image": "https://www.cvent.com/sites/default/files/styles/focus_scale_and_crop_800x450/public/image/2021-11/hotel%20general%20manager%20smiling%20in%20lobby%20.jpg.webp?itok=mX7vvryb"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "You use the description panel. You sort each item once. You aim for 90% or better."
+              },
+              "description": "You practice clear sorting. You match steps and rules. You build smooth service recovery."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Front Desk Check‑In to Check‑Out: Service Recovery and Room Move — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 14,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner responds to each prompt, even if brief."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "recall_apology",
+                    "weight": 1,
+                    "description": "States apology and thanks before fixes."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "recall_pms_before_keys",
+                    "weight": 1,
+                    "description": "Names folio and room assignment update before encoding keys."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "recall_privacy",
+                    "weight": 1,
+                    "description": "States the exact privacy rule for room numbers."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "recall_logging",
+                    "weight": 1,
+                    "description": "Names both PMS notes and the shift log."
+                  }
+                ],
+                "persona": {
+                  "name": "Front Desk Clerk",
+                  "role": "Front Desk Clerk at HarborView Hotel",
+                  "style": "Friendly coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Keep one idea per step. Coach with Explain → Example → Ask.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey there. It is 10:00 PM. Alex Kim reported noise. Let’s walk the recovery steps together.",
+                  "setting": "You are at the front desk. Alex Kim stands at the counter. You can see the description panel with the steps and rules.",
+                  "summary": "Why: You calm the guest and fix the problem fast. What: You apologize, check **PMS** means Property Management System. You offer options, update records, make keys, and log notes. How: Follow the sequence from the handbook. Keep privacy and safety rules."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the apology first step.",
+                    "description": "Say that you apologize and thank the guest before fixing the issue.",
+                    "completionSignal": "Learner states apology and thanks come first."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State the PMS update before keys.",
+                    "description": "Say you update the folio and room assignment in **PMS** before making keys.",
+                    "completionSignal": "Learner states PMS folio and room assignment update happens before keys."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State the rule to not say room numbers aloud.",
+                    "description": "Say you do not say the new room number aloud in public areas.",
+                    "completionSignal": "Learner states the privacy rule about room numbers."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State what you log in **PMS** and shift log.",
+                    "description": "Say you log the incident and actions in **PMS** notes and the shift log.",
+                    "completionSignal": "Learner names both logging places."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "You practice a short coaching chat on handling a 10:00 PM noise complaint. You recall steps, privacy, PMS updates, and logging. Friendly coworker tone helps you succeed fast."
+            }
+          ],
+          "description": "You handle a noise complaint. You listen, apologize, offer options, move rooms if needed, and document."
+        }
+      ],
+      "session": {
+        "goal": "Build accurate and friendly front desk flow from arrival to departure.",
+        "name": "Front Desk Check‑In to Check‑Out",
+        "role": "Hotel, Motel, and Resort Desk Clerks",
+        "cluster": "Hospitality & Food Service",
+        "description": "You practice hotel front desk basics. You check in guests, handle payments, fix problems, and close the shift."
+      }
+    }
+  }
+}

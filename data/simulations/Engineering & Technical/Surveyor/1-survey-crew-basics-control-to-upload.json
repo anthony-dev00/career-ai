@@ -1,0 +1,1826 @@
+{
+  "cluster": "Engineering & Technical",
+  "role": "Surveyor",
+  "variantIndex": 1,
+  "name": "Survey Crew Basics: Control to Upload",
+  "description": "You will set control, collect points, sort field data, and speak with a supervisor using clear survey terms.",
+  "goal": "Build confidence with survey control, data collection, QC, and status updates.",
+  "hasImage": true,
+  "imageUrl": "https://www.thejournalshop.com/cdn/shop/products/FNC47_rocks_1024x1024.jpg?v=1670519047",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T18:06:53.841Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "You collect coded points and note checks within tolerance.",
+        "name": "Collect Topo Points Safely",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Survey Crew Basics: Control to Upload — Collect Topo Points Safely",
+            "markdown": "## Survey Crew Basics at Riverstone Survey Group\n\n{% role_snapshot title=\"Your Role\" role=\"Survey Technician\" purpose=\"Collect topo points safely with clear codes and notes\" %}\nYou work at Riverstone Survey Group in a two-person crew.\nYou report to Crew Chief Carlos Rivera.\nProject Manager Dana Singh reviews your data each day.\n{% /role_snapshot %}\n\nYou help design teams trust the surface model.\nYou collect accurate points and notes.\nYou back up data the same day.\n\n---\n\n## Why This Task Matters\n\nDesign teams make plans from your points.\nAccurate points prevent rework and delays.\nSafe methods protect you, equipment, and the site.\n\n{% term_cards title=\"Key Survey Terms\" %}\n- **Feature code** means a short tag that describes a point.\n- **Breakline** means a line where the surface changes sharply.\n- **GNSS** means satellite-based position system for survey.\n- **Metadata** means notes like time, method, and code.\n- **Canopy** means tree cover that can block satellites.\n- **Surveyors** means people who measure land to map and design.\n- **Priority** means the most important items you do first.\n- **Handoff** means how you pass clean data to the next person.\n{% /term_cards %}\n\n{% day_flow title=\"Morning Flow: Parking Lot Topo\" %}\n1. 07:30 — Meet at the truck. Check batteries and storage.\n2. 07:45 — Confirm units and coordinate system on the data collector.\n3. 08:00 — Choose method: GNSS in open sky, total station under canopy.\n4. 08:10 — Start shots along curbs, drains, and utility boxes.\n5. 12:00 — Do a QC shot on a known point. Review codes.\n{% /day_flow %}\n\n---\n\n## What You Do on Site\n\nYou set the correct coordinate system and units before shots.\nYou choose a method based on sky and accuracy needs.\nYou enter a code before each shot.\n\nUse GNSS under clear sky for speed.\nUse total station under canopy for stable accuracy.\nHold the pole plumb to protect elevation quality.\n\nYou record **breakline** points along curb edges.\nYou add short descriptions like \"CB grate\" or \"water box lid\".\nYou add photos for complex features.\n\n{% callout type=\"info\" title=\"Device Settings\" %}\nSet length units to feet or meters as the project states.\nConfirm vertical datum and geoid once per project.\nLog **metadata** like method, dwell time, and operator initials.\n{% /callout %}\n\n{% scenario_walkthrough title=\"Collect Topo Points Safely\" scenario=\"You map a small parking lot with curbs, drains, utility boxes, and striping.\" %}\n1. Confirm units and the project coordinate system on the device.\n2. Pick GNSS if sky is open. Pick total station under trees.\n3. Enter a **feature code** before each shot, like CURB_T or DRAIN.\n4. Hold the pole plumb and dwell for 3–5 seconds. Take the shot.\n5. Mark **breakline** points along the curb every 5–10 feet.\n6. Mid-day, shoot a known point. Compare to control within 0.03 ft.\n7. Add a description and a photo for special items.\n8. Back up point files to the project folder before 16:30.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Do and Don't for Safe, Clean Data\" %}\n**Do:**\n- Keep the pole bubble centered during each shot.\n- Enter the **feature code** before pressing measure.\n- Follow a clear path to avoid gaps.\n- Stop and call Carlos Rivera if QC is outside tolerance.\n\n**Don't:**\n- Guess the coordinate system or units.\n- Shoot under heavy **canopy** with GNSS when a total station is ready.\n- Leave without a same-day backup.\n- Rename files without the project format from Dana Singh.\n{% /do_dont %}\n\n## Example: Parking Lot Coding\n\nYou label curb top as CURB_T.\nYou label curb bottom as CURB_B.\nYou label a grate drain as DRAIN.\n\nTake shots every 5 feet on curves.\nTake shots every 10 feet on straight runs.\nShot count may reach 120 points in 4 hours.\n\n---\n\n{% spotlight title=\"Mid-Day QC Rule\" eyebrow=\"Quality First\" %}\nAt 12:00, take a QC shot on a known point.\nThe difference must be 0.03 ft or less.\nIf not, pause work and call Carlos Rivera.\n{% /spotlight %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What time must you complete the same-day data backup by?\" %}\nAnswer using the steps above.\n{% /checkpoint %}\n\n{% stat label=\"Target dwell per shot\" value=\"3–5 seconds\" /%}\n\n{% cta href=\"#upload\" label=\"Finish and Upload Data\" /%}",
+            "description": "Day 1 Orientation Handbook page for Survey Technicians collecting topographic points safely with GNSS or total station, using clear feature codes, breaklines, metadata, QC checks, and same-day backup at Riverstone Survey"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz — Collect Topo Points Safely",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-method-choice",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-ts-canopy",
+                      "image": "https://surveypro.us.com/cdn/shop/files/manual-starter-kit_1024x1024.png?v=1700508218",
+                      "label": "Use total station under canopy."
+                    },
+                    {
+                      "id": "opt-gnss-canopy",
+                      "image": "https://rtkgpssurveyequipment.com/wp-content/uploads/Clipart-Base-and-Rover-Base-1024x768.png",
+                      "label": "Use GNSS under canopy."
+                    },
+                    {
+                      "id": "opt-supervisor-pick",
+                      "image": "https://mindful-org-acbm.imgix.net/workspaces/default/uploads/2024/12/PVM_CRAFCO-INC_NS-23729_1600X900.aKmMXI7Xsm.jpg?crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=167&w=250&auto=format,compress&q=70",
+                      "label": "Let Dana pick the method."
+                    },
+                    {
+                      "id": "opt-laser-level",
+                      "image": "https://myconstructiontechnology.com/wp-content/uploads/2021/08/How-Are-Laser-Levels-Used-in-Surveying-and-Construction.jpeg",
+                      "label": "Use a laser level for canopy."
+                    },
+                    {
+                      "id": "opt-any-weather",
+                      "image": "https://www.ultratechcement.com/content/ultratechcement/in/en/home/for-homebuilders/home-building-explained-single/descriptive-articles/levelling-in-surveying-for-construction/_jcr_content/root/container/container_1646056284/teaser.coreimg.jpeg/1741674375310/leveling-survey-4.jpeg",
+                      "label": "Use any tool in any weather."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-ts-canopy"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-dwell-time",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-dwell-3-5",
+                      "image": "https://www.surv-kap.com/image/catalog/SitePro/Optical%20Instruments/44-D8834%20Hero%20LT6-900.jpg",
+                      "label": "Dwell 3–5 seconds each shot."
+                    },
+                    {
+                      "id": "opt-dwell-10",
+                      "image": "https://thumbs.dreamstime.com/b/surveying-total-station-chroma-key-background-high-precision-stands-ready-geodetic-engineering-tasks-isolated-green-415428886.jpg",
+                      "label": "Dwell 10 seconds each shot."
+                    },
+                    {
+                      "id": "opt-no-dwell",
+                      "image": "https://myconstructiontechnology.com/wp-content/uploads/2021/08/How-Are-Laser-Levels-Used-in-Surveying-and-Construction.jpeg",
+                      "label": "Do not dwell. Tap fast."
+                    },
+                    {
+                      "id": "opt-hourly-dwell",
+                      "image": "https://www.ultratechcement.com/content/ultratechcement/in/en/home/for-homebuilders/home-building-explained-single/descriptive-articles/levelling-in-surveying-for-construction/_jcr_content/root/container/container_1646056284/teaser.coreimg.jpeg/1741674375310/leveling-survey-4.jpeg",
+                      "label": "Dwell only every hour."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-dwell-3-5"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-qc-time",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-qc-1200",
+                      "image": "https://twistedsifter.com/wp-content/uploads/2025/08/Twisted-Sifter-1287.jpg?resize=188,128",
+                      "label": "QC shot at 12:00."
+                    },
+                    {
+                      "id": "opt-qc-1500",
+                      "image": "https://twistedsifter.com/wp-content/uploads/2025/08/Screenshot-2025-08-13-at-2.56.40-PM.png",
+                      "label": "QC shot at 15:00."
+                    },
+                    {
+                      "id": "opt-qc-start",
+                      "image": "https://mindful-org-acbm.imgix.net/workspaces/default/uploads/2024/12/PVM_CRAFCO-INC_NS-23729_1600X900.aKmMXI7Xsm.jpg?ar=16:9&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=135&w=240&auto=format,compress&q=70",
+                      "label": "QC shot at 07:30."
+                    },
+                    {
+                      "id": "opt-qc-end",
+                      "image": "https://projectbyn.com/wp-content/uploads/2025/04/Revit-File.jpg",
+                      "label": "QC shot after upload."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-qc-1200"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Look for exact words and numbers."
+            },
+            "description": "You check recall from the page you just read. Read each item. Pick the one correct answer. You can view the page in the side panel."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort: Method Choice vs Feature Coding",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-method",
+                  "name": "Method choice rules",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EE",
+                  "borderColor": "#0B6E4F",
+                  "description": "Rules you use to pick GNSS or total station based on conditions."
+                },
+                {
+                  "id": "bin-coding",
+                  "name": "Feature coding rules",
+                  "color": "#1D4ED8",
+                  "bgColor": "#E8F0FE",
+                  "borderColor": "#1D4ED8",
+                  "description": "Rules you use to enter a feature code and collect points."
+                },
+                {
+                  "id": "task-2-bin-3",
+                  "name": "Method choice",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match method choice."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-gnss-open-sky",
+                  "name": "Use **GNSS** under clear sky for speed.",
+                  "binId": "bin-method",
+                  "image": "https://mindful-org-acbm.imgix.net/workspaces/default/uploads/2024/12/PVM_CRAFCO-INC_NS-23729_1600X900.aKmMXI7Xsm.jpg?ar=16:9&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=135&w=240&auto=format,compress&q=70"
+                },
+                {
+                  "id": "item-total-under-canopy",
+                  "name": "Use total station under **canopy** for stable accuracy.",
+                  "binId": "bin-method",
+                  "image": "https://thumbs.dreamstime.com/b/surveying-total-station-chroma-key-background-high-precision-stands-ready-geodetic-engineering-tasks-isolated-green-415428886.jpg"
+                },
+                {
+                  "id": "item-enter-feature-code",
+                  "name": "Enter a **feature code** before each shot.",
+                  "binId": "bin-coding",
+                  "image": "https://www.zonkafeedback.com/hubfs/feature%20img%20(8).jpg"
+                },
+                {
+                  "id": "item-breakline-curb-5-10",
+                  "name": "Mark **breakline** points along the curb every 5–10 feet.",
+                  "binId": "bin-coding",
+                  "image": "https://mindful-org-acbm.imgix.net/workspaces/default/uploads/2024/12/PVM_CRAFCO-INC_NS-23729_1600X900.aKmMXI7Xsm.jpg?ar=16:9&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=135&w=240&auto=format,compress&q=70"
+                },
+                {
+                  "id": "item-dwell-3-5",
+                  "name": "Dwell 3–5 seconds and keep the pole plumb.",
+                  "binId": "bin-coding",
+                  "image": "https://www.zonkafeedback.com/hubfs/feature%20img%20(8).jpg"
+                },
+                {
+                  "id": "item-canopy-definition",
+                  "name": "**Canopy** means tree cover that can block satellites.",
+                  "binId": "bin-method",
+                  "image": "https://www.un-spider.org/sites/default/files/8_3.png"
+                },
+                {
+                  "id": "item-curb-drain-code",
+                  "name": "Use codes like CURB_T, CURB_B, and DRAIN.",
+                  "binId": "bin-coding",
+                  "image": "https://www.superiorrivers.org/wp-content/uploads/2020/09/AM-Rd-high-flow-e1601310954640-301x226.jpg"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Use the correct coordinate system and units.",
+                  "binId": "bin-coding",
+                  "image": "total station with prism pole"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check My Sort",
+                "itemsHeading": "Drag each item into the right bin",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "Why: This keeps points accurate and clean. What: Sort each item by its rule set. How: Drag each item into the best-fit bin."
+            },
+            "description": "You sort items into clear bins. This builds your confidence with method choice and feature coding."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Survey Crew Basics: Control to Upload — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner attempts each item, even if needs a hint."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_terms",
+                  "weight": 1,
+                  "description": "Learner uses the bolded key terms correctly: **GNSS**, **canopy**, **feature code**, **breakline**."
+                },
+                {
+                  "id": "r3",
+                  "key": "fact_recall",
+                  "weight": 1,
+                  "description": "Learner states the specific facts: method by canopy, 12:00 QC, 0.03 ft tolerance, one code, safe next step."
+                },
+                {
+                  "id": "r4",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Learner gives short answers in 1–2 sentences."
+                }
+              ],
+              "persona": {
+                "name": "Crew Chief Carlos Rivera",
+                "role": "Crew Chief at Riverstone Survey Group",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Short steps. Clear terms. Confidence-building.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_turbo_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, it is our mid-day check-in. You give a short update. Start with your method choice under today’s sky.",
+                "setting": "Phone call during lunch at the parking lot topo site.",
+                "summary": "You are the junior surveyor. You give Carlos a mid-day update on topo points and QC. You report method by **canopy**, a QC result at 12:00, one **feature code**, and the best next safe step."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State method choice by canopy",
+                  "description": "Say why you used **GNSS** or total station based on **canopy**.",
+                  "completionSignal": "Learner states: GNSS in open sky for speed, or total station under canopy for stable accuracy."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Report mid-day QC result",
+                  "description": "Say the 12:00 QC result on a known point and compare to 0.03 ft.",
+                  "completionSignal": "Learner reports QC time 12:00 and states within 0.03 ft or outside and action."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Name one feature code",
+                  "description": "Give one **feature code** used for a curb or a drain.",
+                  "completionSignal": "Learner says CURB_T, CURB_B, or DRAIN."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next safe step",
+                  "description": "State the best next step to collect topo points safely.",
+                  "completionSignal": "Learner states a correct next step like hold pole plumb, dwell 3–5 seconds, record **breakline** points every 5–10 feet, or back up before 16:30 depending on timing."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Mid-day update call about topo progress and QC. You recall key steps and terms from the handbook."
+          }
+        ],
+        "description": "Learn to collect topo points with clear codes. You choose GNSS or total station and log metadata."
+      },
+      {
+        "goal": "You collect coded points and note checks within tolerance.",
+        "name": "Collect Topo Points Safely",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Survey Crew Basics: Control to Upload — Collect Topo Points Safely",
+            "markdown": "## Survey Crew Basics at Riverstone Survey Group\n\n{% role_snapshot title=\"Your Role\" role=\"Survey Technician\" purpose=\"Collect topo points safely with clear codes and notes\" %}\nYou work at Riverstone Survey Group in a two-person crew.\nYou report to Crew Chief Carlos Rivera.\nProject Manager Dana Singh reviews your data each day.\n{% /role_snapshot %}\n\nYou help design teams trust the surface model.\nYou collect accurate points and notes.\nYou back up data the same day.\n\n---\n\n## Why This Task Matters\n\nDesign teams make plans from your points.\nAccurate points prevent rework and delays.\nSafe methods protect you, equipment, and the site.\n\n{% term_cards title=\"Key Survey Terms\" %}\n- **Feature code** means a short tag that describes a point.\n- **Breakline** means a line where the surface changes sharply.\n- **GNSS** means satellite-based position system for survey.\n- **Metadata** means notes like time, method, and code.\n- **Canopy** means tree cover that can block satellites.\n- **Surveyors** means people who measure land to map and design.\n- **Priority** means the most important items you do first.\n- **Handoff** means how you pass clean data to the next person.\n{% /term_cards %}\n\n{% day_flow title=\"Morning Flow: Parking Lot Topo\" %}\n1. 07:30 — Meet at the truck. Check batteries and storage.\n2. 07:45 — Confirm units and coordinate system on the data collector.\n3. 08:00 — Choose method: GNSS in open sky, total station under canopy.\n4. 08:10 — Start shots along curbs, drains, and utility boxes.\n5. 12:00 — Do a QC shot on a known point. Review codes.\n{% /day_flow %}\n\n---\n\n## What You Do on Site\n\nYou set the correct coordinate system and units before shots.\nYou choose a method based on sky and accuracy needs.\nYou enter a code before each shot.\n\nUse GNSS under clear sky for speed.\nUse total station under canopy for stable accuracy.\nHold the pole plumb to protect elevation quality.\n\nYou record **breakline** points along curb edges.\nYou add short descriptions like \"CB grate\" or \"water box lid\".\nYou add photos for complex features.\n\n{% callout type=\"info\" title=\"Device Settings\" %}\nSet length units to feet or meters as the project states.\nConfirm vertical datum and geoid once per project.\nLog **metadata** like method, dwell time, and operator initials.\n{% /callout %}\n\n{% scenario_walkthrough title=\"Collect Topo Points Safely\" scenario=\"You map a small parking lot with curbs, drains, utility boxes, and striping.\" %}\n1. Confirm units and the project coordinate system on the device.\n2. Pick GNSS if sky is open. Pick total station under trees.\n3. Enter a **feature code** before each shot, like CURB_T or DRAIN.\n4. Hold the pole plumb and dwell for 3–5 seconds. Take the shot.\n5. Mark **breakline** points along the curb every 5–10 feet.\n6. Mid-day, shoot a known point. Compare to control within 0.03 ft.\n7. Add a description and a photo for special items.\n8. Back up point files to the project folder before 16:30.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Do and Don't for Safe, Clean Data\" %}\n**Do:**\n- Keep the pole bubble centered during each shot.\n- Enter the **feature code** before pressing measure.\n- Follow a clear path to avoid gaps.\n- Stop and call Carlos Rivera if QC is outside tolerance.\n\n**Don't:**\n- Guess the coordinate system or units.\n- Shoot under heavy **canopy** with GNSS when a total station is ready.\n- Leave without a same-day backup.\n- Rename files without the project format from Dana Singh.\n{% /do_dont %}\n\n## Example: Parking Lot Coding\n\nYou label curb top as CURB_T.\nYou label curb bottom as CURB_B.\nYou label a grate drain as DRAIN.\n\nTake shots every 5 feet on curves.\nTake shots every 10 feet on straight runs.\nShot count may reach 120 points in 4 hours.\n\n---\n\n{% spotlight title=\"Mid-Day QC Rule\" eyebrow=\"Quality First\" %}\nAt 12:00, take a QC shot on a known point.\nThe difference must be 0.03 ft or less.\nIf not, pause work and call Carlos Rivera.\n{% /spotlight %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What time must you complete the same-day data backup by?\" %}\nAnswer using the steps above.\n{% /checkpoint %}\n\n{% stat label=\"Target dwell per shot\" value=\"3–5 seconds\" /%}\n\n{% cta href=\"#upload\" label=\"Finish and Upload Data\" /%}",
+            "description": "Day 1 Orientation Handbook page for Survey Technicians collecting topographic points safely with GNSS or total station, using clear feature codes, breaklines, metadata, QC checks, and same-day backup at Riverstone Survey"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz — Collect Topo Points Safely",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-method-choice",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-ts-canopy",
+                      "image": "https://surveypro.us.com/cdn/shop/files/manual-starter-kit_1024x1024.png?v=1700508218",
+                      "label": "Use total station under canopy."
+                    },
+                    {
+                      "id": "opt-gnss-canopy",
+                      "image": "https://rtkgpssurveyequipment.com/wp-content/uploads/Clipart-Base-and-Rover-Base-1024x768.png",
+                      "label": "Use GNSS under canopy."
+                    },
+                    {
+                      "id": "opt-supervisor-pick",
+                      "image": "https://mindful-org-acbm.imgix.net/workspaces/default/uploads/2024/12/PVM_CRAFCO-INC_NS-23729_1600X900.aKmMXI7Xsm.jpg?crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=167&w=250&auto=format,compress&q=70",
+                      "label": "Let Dana pick the method."
+                    },
+                    {
+                      "id": "opt-laser-level",
+                      "image": "https://myconstructiontechnology.com/wp-content/uploads/2021/08/How-Are-Laser-Levels-Used-in-Surveying-and-Construction.jpeg",
+                      "label": "Use a laser level for canopy."
+                    },
+                    {
+                      "id": "opt-any-weather",
+                      "image": "https://www.ultratechcement.com/content/ultratechcement/in/en/home/for-homebuilders/home-building-explained-single/descriptive-articles/levelling-in-surveying-for-construction/_jcr_content/root/container/container_1646056284/teaser.coreimg.jpeg/1741674375310/leveling-survey-4.jpeg",
+                      "label": "Use any tool in any weather."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-ts-canopy"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-dwell-time",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-dwell-3-5",
+                      "image": "https://www.surv-kap.com/image/catalog/SitePro/Optical%20Instruments/44-D8834%20Hero%20LT6-900.jpg",
+                      "label": "Dwell 3–5 seconds each shot."
+                    },
+                    {
+                      "id": "opt-dwell-10",
+                      "image": "https://thumbs.dreamstime.com/b/surveying-total-station-chroma-key-background-high-precision-stands-ready-geodetic-engineering-tasks-isolated-green-415428886.jpg",
+                      "label": "Dwell 10 seconds each shot."
+                    },
+                    {
+                      "id": "opt-no-dwell",
+                      "image": "https://myconstructiontechnology.com/wp-content/uploads/2021/08/How-Are-Laser-Levels-Used-in-Surveying-and-Construction.jpeg",
+                      "label": "Do not dwell. Tap fast."
+                    },
+                    {
+                      "id": "opt-hourly-dwell",
+                      "image": "https://www.ultratechcement.com/content/ultratechcement/in/en/home/for-homebuilders/home-building-explained-single/descriptive-articles/levelling-in-surveying-for-construction/_jcr_content/root/container/container_1646056284/teaser.coreimg.jpeg/1741674375310/leveling-survey-4.jpeg",
+                      "label": "Dwell only every hour."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-dwell-3-5"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-qc-time",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-qc-1200",
+                      "image": "https://twistedsifter.com/wp-content/uploads/2025/08/Twisted-Sifter-1287.jpg?resize=188,128",
+                      "label": "QC shot at 12:00."
+                    },
+                    {
+                      "id": "opt-qc-1500",
+                      "image": "https://twistedsifter.com/wp-content/uploads/2025/08/Screenshot-2025-08-13-at-2.56.40-PM.png",
+                      "label": "QC shot at 15:00."
+                    },
+                    {
+                      "id": "opt-qc-start",
+                      "image": "https://mindful-org-acbm.imgix.net/workspaces/default/uploads/2024/12/PVM_CRAFCO-INC_NS-23729_1600X900.aKmMXI7Xsm.jpg?ar=16:9&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=135&w=240&auto=format,compress&q=70",
+                      "label": "QC shot at 07:30."
+                    },
+                    {
+                      "id": "opt-qc-end",
+                      "image": "https://projectbyn.com/wp-content/uploads/2025/04/Revit-File.jpg",
+                      "label": "QC shot after upload."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-qc-1200"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Look for exact words and numbers."
+            },
+            "description": "You check recall from the page you just read. Read each item. Pick the one correct answer. You can view the page in the side panel."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort: Method Choice vs Feature Coding",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-method",
+                  "name": "Method choice rules",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EE",
+                  "borderColor": "#0B6E4F",
+                  "description": "Rules you use to pick GNSS or total station based on conditions."
+                },
+                {
+                  "id": "bin-coding",
+                  "name": "Feature coding rules",
+                  "color": "#1D4ED8",
+                  "bgColor": "#E8F0FE",
+                  "borderColor": "#1D4ED8",
+                  "description": "Rules you use to enter a feature code and collect points."
+                },
+                {
+                  "id": "task-2-bin-3",
+                  "name": "Method choice",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match method choice."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-gnss-open-sky",
+                  "name": "Use **GNSS** under clear sky for speed.",
+                  "binId": "bin-method",
+                  "image": "https://mindful-org-acbm.imgix.net/workspaces/default/uploads/2024/12/PVM_CRAFCO-INC_NS-23729_1600X900.aKmMXI7Xsm.jpg?ar=16:9&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=135&w=240&auto=format,compress&q=70"
+                },
+                {
+                  "id": "item-total-under-canopy",
+                  "name": "Use total station under **canopy** for stable accuracy.",
+                  "binId": "bin-method",
+                  "image": "https://thumbs.dreamstime.com/b/surveying-total-station-chroma-key-background-high-precision-stands-ready-geodetic-engineering-tasks-isolated-green-415428886.jpg"
+                },
+                {
+                  "id": "item-enter-feature-code",
+                  "name": "Enter a **feature code** before each shot.",
+                  "binId": "bin-coding",
+                  "image": "https://www.zonkafeedback.com/hubfs/feature%20img%20(8).jpg"
+                },
+                {
+                  "id": "item-breakline-curb-5-10",
+                  "name": "Mark **breakline** points along the curb every 5–10 feet.",
+                  "binId": "bin-coding",
+                  "image": "https://mindful-org-acbm.imgix.net/workspaces/default/uploads/2024/12/PVM_CRAFCO-INC_NS-23729_1600X900.aKmMXI7Xsm.jpg?ar=16:9&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=135&w=240&auto=format,compress&q=70"
+                },
+                {
+                  "id": "item-dwell-3-5",
+                  "name": "Dwell 3–5 seconds and keep the pole plumb.",
+                  "binId": "bin-coding",
+                  "image": "https://www.zonkafeedback.com/hubfs/feature%20img%20(8).jpg"
+                },
+                {
+                  "id": "item-canopy-definition",
+                  "name": "**Canopy** means tree cover that can block satellites.",
+                  "binId": "bin-method",
+                  "image": "https://www.un-spider.org/sites/default/files/8_3.png"
+                },
+                {
+                  "id": "item-curb-drain-code",
+                  "name": "Use codes like CURB_T, CURB_B, and DRAIN.",
+                  "binId": "bin-coding",
+                  "image": "https://www.superiorrivers.org/wp-content/uploads/2020/09/AM-Rd-high-flow-e1601310954640-301x226.jpg"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Use the correct coordinate system and units.",
+                  "binId": "bin-coding",
+                  "image": "total station with prism pole"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check My Sort",
+                "itemsHeading": "Drag each item into the right bin",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "Why: This keeps points accurate and clean. What: Sort each item by its rule set. How: Drag each item into the best-fit bin."
+            },
+            "description": "You sort items into clear bins. This builds your confidence with method choice and feature coding."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Survey Crew Basics: Control to Upload — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner attempts each item, even if needs a hint."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_terms",
+                  "weight": 1,
+                  "description": "Learner uses the bolded key terms correctly: **GNSS**, **canopy**, **feature code**, **breakline**."
+                },
+                {
+                  "id": "r3",
+                  "key": "fact_recall",
+                  "weight": 1,
+                  "description": "Learner states the specific facts: method by canopy, 12:00 QC, 0.03 ft tolerance, one code, safe next step."
+                },
+                {
+                  "id": "r4",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Learner gives short answers in 1–2 sentences."
+                }
+              ],
+              "persona": {
+                "name": "Crew Chief Carlos Rivera",
+                "role": "Crew Chief at Riverstone Survey Group",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Short steps. Clear terms. Confidence-building.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_turbo_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, it is our mid-day check-in. You give a short update. Start with your method choice under today’s sky.",
+                "setting": "Phone call during lunch at the parking lot topo site.",
+                "summary": "You are the junior surveyor. You give Carlos a mid-day update on topo points and QC. You report method by **canopy**, a QC result at 12:00, one **feature code**, and the best next safe step."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State method choice by canopy",
+                  "description": "Say why you used **GNSS** or total station based on **canopy**.",
+                  "completionSignal": "Learner states: GNSS in open sky for speed, or total station under canopy for stable accuracy."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Report mid-day QC result",
+                  "description": "Say the 12:00 QC result on a known point and compare to 0.03 ft.",
+                  "completionSignal": "Learner reports QC time 12:00 and states within 0.03 ft or outside and action."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Name one feature code",
+                  "description": "Give one **feature code** used for a curb or a drain.",
+                  "completionSignal": "Learner says CURB_T, CURB_B, or DRAIN."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next safe step",
+                  "description": "State the best next step to collect topo points safely.",
+                  "completionSignal": "Learner states a correct next step like hold pole plumb, dwell 3–5 seconds, record **breakline** points every 5–10 feet, or back up before 16:30 depending on timing."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Mid-day update call about topo progress and QC. You recall key steps and terms from the handbook."
+          }
+        ],
+        "description": "Learn to collect topo points with clear codes. You choose GNSS or total station and log metadata."
+      },
+      {
+        "goal": "You collect coded points and note checks within tolerance.",
+        "name": "Collect Topo Points Safely",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Survey Crew Basics: Control to Upload — Collect Topo Points Safely",
+            "markdown": "## Survey Crew Basics at Riverstone Survey Group\n\n{% role_snapshot title=\"Your Role\" role=\"Survey Technician\" purpose=\"Collect topo points safely with clear codes and notes\" %}\nYou work at Riverstone Survey Group in a two-person crew.\nYou report to Crew Chief Carlos Rivera.\nProject Manager Dana Singh reviews your data each day.\n{% /role_snapshot %}\n\nYou help design teams trust the surface model.\nYou collect accurate points and notes.\nYou back up data the same day.\n\n---\n\n## Why This Task Matters\n\nDesign teams make plans from your points.\nAccurate points prevent rework and delays.\nSafe methods protect you, equipment, and the site.\n\n{% term_cards title=\"Key Survey Terms\" %}\n- **Feature code** means a short tag that describes a point.\n- **Breakline** means a line where the surface changes sharply.\n- **GNSS** means satellite-based position system for survey.\n- **Metadata** means notes like time, method, and code.\n- **Canopy** means tree cover that can block satellites.\n- **Surveyors** means people who measure land to map and design.\n- **Priority** means the most important items you do first.\n- **Handoff** means how you pass clean data to the next person.\n{% /term_cards %}\n\n{% day_flow title=\"Morning Flow: Parking Lot Topo\" %}\n1. 07:30 — Meet at the truck. Check batteries and storage.\n2. 07:45 — Confirm units and coordinate system on the data collector.\n3. 08:00 — Choose method: GNSS in open sky, total station under canopy.\n4. 08:10 — Start shots along curbs, drains, and utility boxes.\n5. 12:00 — Do a QC shot on a known point. Review codes.\n{% /day_flow %}\n\n---\n\n## What You Do on Site\n\nYou set the correct coordinate system and units before shots.\nYou choose a method based on sky and accuracy needs.\nYou enter a code before each shot.\n\nUse GNSS under clear sky for speed.\nUse total station under canopy for stable accuracy.\nHold the pole plumb to protect elevation quality.\n\nYou record **breakline** points along curb edges.\nYou add short descriptions like \"CB grate\" or \"water box lid\".\nYou add photos for complex features.\n\n{% callout type=\"info\" title=\"Device Settings\" %}\nSet length units to feet or meters as the project states.\nConfirm vertical datum and geoid once per project.\nLog **metadata** like method, dwell time, and operator initials.\n{% /callout %}\n\n{% scenario_walkthrough title=\"Collect Topo Points Safely\" scenario=\"You map a small parking lot with curbs, drains, utility boxes, and striping.\" %}\n1. Confirm units and the project coordinate system on the device.\n2. Pick GNSS if sky is open. Pick total station under trees.\n3. Enter a **feature code** before each shot, like CURB_T or DRAIN.\n4. Hold the pole plumb and dwell for 3–5 seconds. Take the shot.\n5. Mark **breakline** points along the curb every 5–10 feet.\n6. Mid-day, shoot a known point. Compare to control within 0.03 ft.\n7. Add a description and a photo for special items.\n8. Back up point files to the project folder before 16:30.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Do and Don't for Safe, Clean Data\" %}\n**Do:**\n- Keep the pole bubble centered during each shot.\n- Enter the **feature code** before pressing measure.\n- Follow a clear path to avoid gaps.\n- Stop and call Carlos Rivera if QC is outside tolerance.\n\n**Don't:**\n- Guess the coordinate system or units.\n- Shoot under heavy **canopy** with GNSS when a total station is ready.\n- Leave without a same-day backup.\n- Rename files without the project format from Dana Singh.\n{% /do_dont %}\n\n## Example: Parking Lot Coding\n\nYou label curb top as CURB_T.\nYou label curb bottom as CURB_B.\nYou label a grate drain as DRAIN.\n\nTake shots every 5 feet on curves.\nTake shots every 10 feet on straight runs.\nShot count may reach 120 points in 4 hours.\n\n---\n\n{% spotlight title=\"Mid-Day QC Rule\" eyebrow=\"Quality First\" %}\nAt 12:00, take a QC shot on a known point.\nThe difference must be 0.03 ft or less.\nIf not, pause work and call Carlos Rivera.\n{% /spotlight %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What time must you complete the same-day data backup by?\" %}\nAnswer using the steps above.\n{% /checkpoint %}\n\n{% stat label=\"Target dwell per shot\" value=\"3–5 seconds\" /%}\n\n{% cta href=\"#upload\" label=\"Finish and Upload Data\" /%}",
+            "description": "Day 1 Orientation Handbook page for Survey Technicians collecting topographic points safely with GNSS or total station, using clear feature codes, breaklines, metadata, QC checks, and same-day backup at Riverstone Survey"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz — Collect Topo Points Safely",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-method-choice",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-ts-canopy",
+                      "image": "https://surveypro.us.com/cdn/shop/files/manual-starter-kit_1024x1024.png?v=1700508218",
+                      "label": "Use total station under canopy."
+                    },
+                    {
+                      "id": "opt-gnss-canopy",
+                      "image": "https://rtkgpssurveyequipment.com/wp-content/uploads/Clipart-Base-and-Rover-Base-1024x768.png",
+                      "label": "Use GNSS under canopy."
+                    },
+                    {
+                      "id": "opt-supervisor-pick",
+                      "image": "https://mindful-org-acbm.imgix.net/workspaces/default/uploads/2024/12/PVM_CRAFCO-INC_NS-23729_1600X900.aKmMXI7Xsm.jpg?crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=167&w=250&auto=format,compress&q=70",
+                      "label": "Let Dana pick the method."
+                    },
+                    {
+                      "id": "opt-laser-level",
+                      "image": "https://myconstructiontechnology.com/wp-content/uploads/2021/08/How-Are-Laser-Levels-Used-in-Surveying-and-Construction.jpeg",
+                      "label": "Use a laser level for canopy."
+                    },
+                    {
+                      "id": "opt-any-weather",
+                      "image": "https://www.ultratechcement.com/content/ultratechcement/in/en/home/for-homebuilders/home-building-explained-single/descriptive-articles/levelling-in-surveying-for-construction/_jcr_content/root/container/container_1646056284/teaser.coreimg.jpeg/1741674375310/leveling-survey-4.jpeg",
+                      "label": "Use any tool in any weather."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-ts-canopy"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-dwell-time",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-dwell-3-5",
+                      "image": "https://www.surv-kap.com/image/catalog/SitePro/Optical%20Instruments/44-D8834%20Hero%20LT6-900.jpg",
+                      "label": "Dwell 3–5 seconds each shot."
+                    },
+                    {
+                      "id": "opt-dwell-10",
+                      "image": "https://thumbs.dreamstime.com/b/surveying-total-station-chroma-key-background-high-precision-stands-ready-geodetic-engineering-tasks-isolated-green-415428886.jpg",
+                      "label": "Dwell 10 seconds each shot."
+                    },
+                    {
+                      "id": "opt-no-dwell",
+                      "image": "https://myconstructiontechnology.com/wp-content/uploads/2021/08/How-Are-Laser-Levels-Used-in-Surveying-and-Construction.jpeg",
+                      "label": "Do not dwell. Tap fast."
+                    },
+                    {
+                      "id": "opt-hourly-dwell",
+                      "image": "https://www.ultratechcement.com/content/ultratechcement/in/en/home/for-homebuilders/home-building-explained-single/descriptive-articles/levelling-in-surveying-for-construction/_jcr_content/root/container/container_1646056284/teaser.coreimg.jpeg/1741674375310/leveling-survey-4.jpeg",
+                      "label": "Dwell only every hour."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-dwell-3-5"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-qc-time",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-qc-1200",
+                      "image": "https://twistedsifter.com/wp-content/uploads/2025/08/Twisted-Sifter-1287.jpg?resize=188,128",
+                      "label": "QC shot at 12:00."
+                    },
+                    {
+                      "id": "opt-qc-1500",
+                      "image": "https://twistedsifter.com/wp-content/uploads/2025/08/Screenshot-2025-08-13-at-2.56.40-PM.png",
+                      "label": "QC shot at 15:00."
+                    },
+                    {
+                      "id": "opt-qc-start",
+                      "image": "https://mindful-org-acbm.imgix.net/workspaces/default/uploads/2024/12/PVM_CRAFCO-INC_NS-23729_1600X900.aKmMXI7Xsm.jpg?ar=16:9&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=135&w=240&auto=format,compress&q=70",
+                      "label": "QC shot at 07:30."
+                    },
+                    {
+                      "id": "opt-qc-end",
+                      "image": "https://projectbyn.com/wp-content/uploads/2025/04/Revit-File.jpg",
+                      "label": "QC shot after upload."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-qc-1200"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Look for exact words and numbers."
+            },
+            "description": "You check recall from the page you just read. Read each item. Pick the one correct answer. You can view the page in the side panel."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort: Method Choice vs Feature Coding",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-method",
+                  "name": "Method choice rules",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EE",
+                  "borderColor": "#0B6E4F",
+                  "description": "Rules you use to pick GNSS or total station based on conditions."
+                },
+                {
+                  "id": "bin-coding",
+                  "name": "Feature coding rules",
+                  "color": "#1D4ED8",
+                  "bgColor": "#E8F0FE",
+                  "borderColor": "#1D4ED8",
+                  "description": "Rules you use to enter a feature code and collect points."
+                },
+                {
+                  "id": "task-2-bin-3",
+                  "name": "Method choice",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match method choice."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-gnss-open-sky",
+                  "name": "Use **GNSS** under clear sky for speed.",
+                  "binId": "bin-method",
+                  "image": "https://mindful-org-acbm.imgix.net/workspaces/default/uploads/2024/12/PVM_CRAFCO-INC_NS-23729_1600X900.aKmMXI7Xsm.jpg?ar=16:9&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=135&w=240&auto=format,compress&q=70"
+                },
+                {
+                  "id": "item-total-under-canopy",
+                  "name": "Use total station under **canopy** for stable accuracy.",
+                  "binId": "bin-method",
+                  "image": "https://thumbs.dreamstime.com/b/surveying-total-station-chroma-key-background-high-precision-stands-ready-geodetic-engineering-tasks-isolated-green-415428886.jpg"
+                },
+                {
+                  "id": "item-enter-feature-code",
+                  "name": "Enter a **feature code** before each shot.",
+                  "binId": "bin-coding",
+                  "image": "https://www.zonkafeedback.com/hubfs/feature%20img%20(8).jpg"
+                },
+                {
+                  "id": "item-breakline-curb-5-10",
+                  "name": "Mark **breakline** points along the curb every 5–10 feet.",
+                  "binId": "bin-coding",
+                  "image": "https://mindful-org-acbm.imgix.net/workspaces/default/uploads/2024/12/PVM_CRAFCO-INC_NS-23729_1600X900.aKmMXI7Xsm.jpg?ar=16:9&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=135&w=240&auto=format,compress&q=70"
+                },
+                {
+                  "id": "item-dwell-3-5",
+                  "name": "Dwell 3–5 seconds and keep the pole plumb.",
+                  "binId": "bin-coding",
+                  "image": "https://www.zonkafeedback.com/hubfs/feature%20img%20(8).jpg"
+                },
+                {
+                  "id": "item-canopy-definition",
+                  "name": "**Canopy** means tree cover that can block satellites.",
+                  "binId": "bin-method",
+                  "image": "https://www.un-spider.org/sites/default/files/8_3.png"
+                },
+                {
+                  "id": "item-curb-drain-code",
+                  "name": "Use codes like CURB_T, CURB_B, and DRAIN.",
+                  "binId": "bin-coding",
+                  "image": "https://www.superiorrivers.org/wp-content/uploads/2020/09/AM-Rd-high-flow-e1601310954640-301x226.jpg"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Use the correct coordinate system and units.",
+                  "binId": "bin-coding",
+                  "image": "total station with prism pole"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check My Sort",
+                "itemsHeading": "Drag each item into the right bin",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "Why: This keeps points accurate and clean. What: Sort each item by its rule set. How: Drag each item into the best-fit bin."
+            },
+            "description": "You sort items into clear bins. This builds your confidence with method choice and feature coding."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Survey Crew Basics: Control to Upload — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner attempts each item, even if needs a hint."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_terms",
+                  "weight": 1,
+                  "description": "Learner uses the bolded key terms correctly: **GNSS**, **canopy**, **feature code**, **breakline**."
+                },
+                {
+                  "id": "r3",
+                  "key": "fact_recall",
+                  "weight": 1,
+                  "description": "Learner states the specific facts: method by canopy, 12:00 QC, 0.03 ft tolerance, one code, safe next step."
+                },
+                {
+                  "id": "r4",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Learner gives short answers in 1–2 sentences."
+                }
+              ],
+              "persona": {
+                "name": "Crew Chief Carlos Rivera",
+                "role": "Crew Chief at Riverstone Survey Group",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Short steps. Clear terms. Confidence-building.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_turbo_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, it is our mid-day check-in. You give a short update. Start with your method choice under today’s sky.",
+                "setting": "Phone call during lunch at the parking lot topo site.",
+                "summary": "You are the junior surveyor. You give Carlos a mid-day update on topo points and QC. You report method by **canopy**, a QC result at 12:00, one **feature code**, and the best next safe step."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State method choice by canopy",
+                  "description": "Say why you used **GNSS** or total station based on **canopy**.",
+                  "completionSignal": "Learner states: GNSS in open sky for speed, or total station under canopy for stable accuracy."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Report mid-day QC result",
+                  "description": "Say the 12:00 QC result on a known point and compare to 0.03 ft.",
+                  "completionSignal": "Learner reports QC time 12:00 and states within 0.03 ft or outside and action."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Name one feature code",
+                  "description": "Give one **feature code** used for a curb or a drain.",
+                  "completionSignal": "Learner says CURB_T, CURB_B, or DRAIN."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next safe step",
+                  "description": "State the best next step to collect topo points safely.",
+                  "completionSignal": "Learner states a correct next step like hold pole plumb, dwell 3–5 seconds, record **breakline** points every 5–10 feet, or back up before 16:30 depending on timing."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Mid-day update call about topo progress and QC. You recall key steps and terms from the handbook."
+          }
+        ],
+        "description": "Learn to collect topo points with clear codes. You choose GNSS or total station and log metadata."
+      }
+    ],
+    "session": {
+      "goal": "Build confidence with survey control, data collection, QC, and status updates.",
+      "name": "Survey Crew Basics: Control to Upload",
+      "role": "Surveyors",
+      "cluster": "Engineering & Technical",
+      "description": "You will set control, collect points, sort field data, and speak with a supervisor using clear survey terms."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T18:06:53.841Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "You collect coded points and note checks within tolerance.",
+          "name": "Collect Topo Points Safely",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Survey Crew Basics: Control to Upload — Collect Topo Points Safely",
+              "markdown": "## Survey Crew Basics at Riverstone Survey Group\n\n{% role_snapshot title=\"Your Role\" role=\"Survey Technician\" purpose=\"Collect topo points safely with clear codes and notes\" %}\nYou work at Riverstone Survey Group in a two-person crew.\nYou report to Crew Chief Carlos Rivera.\nProject Manager Dana Singh reviews your data each day.\n{% /role_snapshot %}\n\nYou help design teams trust the surface model.\nYou collect accurate points and notes.\nYou back up data the same day.\n\n---\n\n## Why This Task Matters\n\nDesign teams make plans from your points.\nAccurate points prevent rework and delays.\nSafe methods protect you, equipment, and the site.\n\n{% term_cards title=\"Key Survey Terms\" %}\n- **Feature code** means a short tag that describes a point.\n- **Breakline** means a line where the surface changes sharply.\n- **GNSS** means satellite-based position system for survey.\n- **Metadata** means notes like time, method, and code.\n- **Canopy** means tree cover that can block satellites.\n- **Surveyors** means people who measure land to map and design.\n- **Priority** means the most important items you do first.\n- **Handoff** means how you pass clean data to the next person.\n{% /term_cards %}\n\n{% day_flow title=\"Morning Flow: Parking Lot Topo\" %}\n1. 07:30 — Meet at the truck. Check batteries and storage.\n2. 07:45 — Confirm units and coordinate system on the data collector.\n3. 08:00 — Choose method: GNSS in open sky, total station under canopy.\n4. 08:10 — Start shots along curbs, drains, and utility boxes.\n5. 12:00 — Do a QC shot on a known point. Review codes.\n{% /day_flow %}\n\n---\n\n## What You Do on Site\n\nYou set the correct coordinate system and units before shots.\nYou choose a method based on sky and accuracy needs.\nYou enter a code before each shot.\n\nUse GNSS under clear sky for speed.\nUse total station under canopy for stable accuracy.\nHold the pole plumb to protect elevation quality.\n\nYou record **breakline** points along curb edges.\nYou add short descriptions like \"CB grate\" or \"water box lid\".\nYou add photos for complex features.\n\n{% callout type=\"info\" title=\"Device Settings\" %}\nSet length units to feet or meters as the project states.\nConfirm vertical datum and geoid once per project.\nLog **metadata** like method, dwell time, and operator initials.\n{% /callout %}\n\n{% scenario_walkthrough title=\"Collect Topo Points Safely\" scenario=\"You map a small parking lot with curbs, drains, utility boxes, and striping.\" %}\n1. Confirm units and the project coordinate system on the device.\n2. Pick GNSS if sky is open. Pick total station under trees.\n3. Enter a **feature code** before each shot, like CURB_T or DRAIN.\n4. Hold the pole plumb and dwell for 3–5 seconds. Take the shot.\n5. Mark **breakline** points along the curb every 5–10 feet.\n6. Mid-day, shoot a known point. Compare to control within 0.03 ft.\n7. Add a description and a photo for special items.\n8. Back up point files to the project folder before 16:30.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Do and Don't for Safe, Clean Data\" %}\n**Do:**\n- Keep the pole bubble centered during each shot.\n- Enter the **feature code** before pressing measure.\n- Follow a clear path to avoid gaps.\n- Stop and call Carlos Rivera if QC is outside tolerance.\n\n**Don't:**\n- Guess the coordinate system or units.\n- Shoot under heavy **canopy** with GNSS when a total station is ready.\n- Leave without a same-day backup.\n- Rename files without the project format from Dana Singh.\n{% /do_dont %}\n\n## Example: Parking Lot Coding\n\nYou label curb top as CURB_T.\nYou label curb bottom as CURB_B.\nYou label a grate drain as DRAIN.\n\nTake shots every 5 feet on curves.\nTake shots every 10 feet on straight runs.\nShot count may reach 120 points in 4 hours.\n\n---\n\n{% spotlight title=\"Mid-Day QC Rule\" eyebrow=\"Quality First\" %}\nAt 12:00, take a QC shot on a known point.\nThe difference must be 0.03 ft or less.\nIf not, pause work and call Carlos Rivera.\n{% /spotlight %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What time must you complete the same-day data backup by?\" %}\nAnswer using the steps above.\n{% /checkpoint %}\n\n{% stat label=\"Target dwell per shot\" value=\"3–5 seconds\" /%}\n\n{% cta href=\"#upload\" label=\"Finish and Upload Data\" /%}",
+              "description": "Day 1 Orientation Handbook page for Survey Technicians collecting topographic points safely with GNSS or total station, using clear feature codes, breaklines, metadata, QC checks, and same-day backup at Riverstone Survey"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz — Collect Topo Points Safely",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-method-choice",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-ts-canopy",
+                        "image": "https://surveypro.us.com/cdn/shop/files/manual-starter-kit_1024x1024.png?v=1700508218",
+                        "label": "Use total station under canopy."
+                      },
+                      {
+                        "id": "opt-gnss-canopy",
+                        "image": "https://rtkgpssurveyequipment.com/wp-content/uploads/Clipart-Base-and-Rover-Base-1024x768.png",
+                        "label": "Use GNSS under canopy."
+                      },
+                      {
+                        "id": "opt-supervisor-pick",
+                        "image": "https://mindful-org-acbm.imgix.net/workspaces/default/uploads/2024/12/PVM_CRAFCO-INC_NS-23729_1600X900.aKmMXI7Xsm.jpg?crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=167&w=250&auto=format,compress&q=70",
+                        "label": "Let Dana pick the method."
+                      },
+                      {
+                        "id": "opt-laser-level",
+                        "image": "https://myconstructiontechnology.com/wp-content/uploads/2021/08/How-Are-Laser-Levels-Used-in-Surveying-and-Construction.jpeg",
+                        "label": "Use a laser level for canopy."
+                      },
+                      {
+                        "id": "opt-any-weather",
+                        "image": "https://www.ultratechcement.com/content/ultratechcement/in/en/home/for-homebuilders/home-building-explained-single/descriptive-articles/levelling-in-surveying-for-construction/_jcr_content/root/container/container_1646056284/teaser.coreimg.jpeg/1741674375310/leveling-survey-4.jpeg",
+                        "label": "Use any tool in any weather."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-ts-canopy"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-dwell-time",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-dwell-3-5",
+                        "image": "https://www.surv-kap.com/image/catalog/SitePro/Optical%20Instruments/44-D8834%20Hero%20LT6-900.jpg",
+                        "label": "Dwell 3–5 seconds each shot."
+                      },
+                      {
+                        "id": "opt-dwell-10",
+                        "image": "https://thumbs.dreamstime.com/b/surveying-total-station-chroma-key-background-high-precision-stands-ready-geodetic-engineering-tasks-isolated-green-415428886.jpg",
+                        "label": "Dwell 10 seconds each shot."
+                      },
+                      {
+                        "id": "opt-no-dwell",
+                        "image": "https://myconstructiontechnology.com/wp-content/uploads/2021/08/How-Are-Laser-Levels-Used-in-Surveying-and-Construction.jpeg",
+                        "label": "Do not dwell. Tap fast."
+                      },
+                      {
+                        "id": "opt-hourly-dwell",
+                        "image": "https://www.ultratechcement.com/content/ultratechcement/in/en/home/for-homebuilders/home-building-explained-single/descriptive-articles/levelling-in-surveying-for-construction/_jcr_content/root/container/container_1646056284/teaser.coreimg.jpeg/1741674375310/leveling-survey-4.jpeg",
+                        "label": "Dwell only every hour."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-dwell-3-5"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-qc-time",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-qc-1200",
+                        "image": "https://twistedsifter.com/wp-content/uploads/2025/08/Twisted-Sifter-1287.jpg?resize=188,128",
+                        "label": "QC shot at 12:00."
+                      },
+                      {
+                        "id": "opt-qc-1500",
+                        "image": "https://twistedsifter.com/wp-content/uploads/2025/08/Screenshot-2025-08-13-at-2.56.40-PM.png",
+                        "label": "QC shot at 15:00."
+                      },
+                      {
+                        "id": "opt-qc-start",
+                        "image": "https://mindful-org-acbm.imgix.net/workspaces/default/uploads/2024/12/PVM_CRAFCO-INC_NS-23729_1600X900.aKmMXI7Xsm.jpg?ar=16:9&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=135&w=240&auto=format,compress&q=70",
+                        "label": "QC shot at 07:30."
+                      },
+                      {
+                        "id": "opt-qc-end",
+                        "image": "https://projectbyn.com/wp-content/uploads/2025/04/Revit-File.jpg",
+                        "label": "QC shot after upload."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-qc-1200"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Look for exact words and numbers."
+              },
+              "description": "You check recall from the page you just read. Read each item. Pick the one correct answer. You can view the page in the side panel."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort: Method Choice vs Feature Coding",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-method",
+                    "name": "Method choice rules",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EE",
+                    "borderColor": "#0B6E4F",
+                    "description": "Rules you use to pick GNSS or total station based on conditions."
+                  },
+                  {
+                    "id": "bin-coding",
+                    "name": "Feature coding rules",
+                    "color": "#1D4ED8",
+                    "bgColor": "#E8F0FE",
+                    "borderColor": "#1D4ED8",
+                    "description": "Rules you use to enter a feature code and collect points."
+                  },
+                  {
+                    "id": "task-2-bin-3",
+                    "name": "Method choice",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match method choice."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-gnss-open-sky",
+                    "name": "Use **GNSS** under clear sky for speed.",
+                    "binId": "bin-method",
+                    "image": "https://mindful-org-acbm.imgix.net/workspaces/default/uploads/2024/12/PVM_CRAFCO-INC_NS-23729_1600X900.aKmMXI7Xsm.jpg?ar=16:9&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=135&w=240&auto=format,compress&q=70"
+                  },
+                  {
+                    "id": "item-total-under-canopy",
+                    "name": "Use total station under **canopy** for stable accuracy.",
+                    "binId": "bin-method",
+                    "image": "https://thumbs.dreamstime.com/b/surveying-total-station-chroma-key-background-high-precision-stands-ready-geodetic-engineering-tasks-isolated-green-415428886.jpg"
+                  },
+                  {
+                    "id": "item-enter-feature-code",
+                    "name": "Enter a **feature code** before each shot.",
+                    "binId": "bin-coding",
+                    "image": "https://www.zonkafeedback.com/hubfs/feature%20img%20(8).jpg"
+                  },
+                  {
+                    "id": "item-breakline-curb-5-10",
+                    "name": "Mark **breakline** points along the curb every 5–10 feet.",
+                    "binId": "bin-coding",
+                    "image": "https://mindful-org-acbm.imgix.net/workspaces/default/uploads/2024/12/PVM_CRAFCO-INC_NS-23729_1600X900.aKmMXI7Xsm.jpg?ar=16:9&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=135&w=240&auto=format,compress&q=70"
+                  },
+                  {
+                    "id": "item-dwell-3-5",
+                    "name": "Dwell 3–5 seconds and keep the pole plumb.",
+                    "binId": "bin-coding",
+                    "image": "https://www.zonkafeedback.com/hubfs/feature%20img%20(8).jpg"
+                  },
+                  {
+                    "id": "item-canopy-definition",
+                    "name": "**Canopy** means tree cover that can block satellites.",
+                    "binId": "bin-method",
+                    "image": "https://www.un-spider.org/sites/default/files/8_3.png"
+                  },
+                  {
+                    "id": "item-curb-drain-code",
+                    "name": "Use codes like CURB_T, CURB_B, and DRAIN.",
+                    "binId": "bin-coding",
+                    "image": "https://www.superiorrivers.org/wp-content/uploads/2020/09/AM-Rd-high-flow-e1601310954640-301x226.jpg"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Use the correct coordinate system and units.",
+                    "binId": "bin-coding",
+                    "image": "total station with prism pole"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check My Sort",
+                  "itemsHeading": "Drag each item into the right bin",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "Why: This keeps points accurate and clean. What: Sort each item by its rule set. How: Drag each item into the best-fit bin."
+              },
+              "description": "You sort items into clear bins. This builds your confidence with method choice and feature coding."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Survey Crew Basics: Control to Upload — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner attempts each item, even if needs a hint."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_terms",
+                    "weight": 1,
+                    "description": "Learner uses the bolded key terms correctly: **GNSS**, **canopy**, **feature code**, **breakline**."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "fact_recall",
+                    "weight": 1,
+                    "description": "Learner states the specific facts: method by canopy, 12:00 QC, 0.03 ft tolerance, one code, safe next step."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Learner gives short answers in 1–2 sentences."
+                  }
+                ],
+                "persona": {
+                  "name": "Crew Chief Carlos Rivera",
+                  "role": "Crew Chief at Riverstone Survey Group",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Short steps. Clear terms. Confidence-building.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_turbo_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, it is our mid-day check-in. You give a short update. Start with your method choice under today’s sky.",
+                  "setting": "Phone call during lunch at the parking lot topo site.",
+                  "summary": "You are the junior surveyor. You give Carlos a mid-day update on topo points and QC. You report method by **canopy**, a QC result at 12:00, one **feature code**, and the best next safe step."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State method choice by canopy",
+                    "description": "Say why you used **GNSS** or total station based on **canopy**.",
+                    "completionSignal": "Learner states: GNSS in open sky for speed, or total station under canopy for stable accuracy."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Report mid-day QC result",
+                    "description": "Say the 12:00 QC result on a known point and compare to 0.03 ft.",
+                    "completionSignal": "Learner reports QC time 12:00 and states within 0.03 ft or outside and action."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Name one feature code",
+                    "description": "Give one **feature code** used for a curb or a drain.",
+                    "completionSignal": "Learner says CURB_T, CURB_B, or DRAIN."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next safe step",
+                    "description": "State the best next step to collect topo points safely.",
+                    "completionSignal": "Learner states a correct next step like hold pole plumb, dwell 3–5 seconds, record **breakline** points every 5–10 feet, or back up before 16:30 depending on timing."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Mid-day update call about topo progress and QC. You recall key steps and terms from the handbook."
+            }
+          ],
+          "description": "Learn to collect topo points with clear codes. You choose GNSS or total station and log metadata."
+        },
+        {
+          "goal": "You collect coded points and note checks within tolerance.",
+          "name": "Collect Topo Points Safely",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Survey Crew Basics: Control to Upload — Collect Topo Points Safely",
+              "markdown": "## Survey Crew Basics at Riverstone Survey Group\n\n{% role_snapshot title=\"Your Role\" role=\"Survey Technician\" purpose=\"Collect topo points safely with clear codes and notes\" %}\nYou work at Riverstone Survey Group in a two-person crew.\nYou report to Crew Chief Carlos Rivera.\nProject Manager Dana Singh reviews your data each day.\n{% /role_snapshot %}\n\nYou help design teams trust the surface model.\nYou collect accurate points and notes.\nYou back up data the same day.\n\n---\n\n## Why This Task Matters\n\nDesign teams make plans from your points.\nAccurate points prevent rework and delays.\nSafe methods protect you, equipment, and the site.\n\n{% term_cards title=\"Key Survey Terms\" %}\n- **Feature code** means a short tag that describes a point.\n- **Breakline** means a line where the surface changes sharply.\n- **GNSS** means satellite-based position system for survey.\n- **Metadata** means notes like time, method, and code.\n- **Canopy** means tree cover that can block satellites.\n- **Surveyors** means people who measure land to map and design.\n- **Priority** means the most important items you do first.\n- **Handoff** means how you pass clean data to the next person.\n{% /term_cards %}\n\n{% day_flow title=\"Morning Flow: Parking Lot Topo\" %}\n1. 07:30 — Meet at the truck. Check batteries and storage.\n2. 07:45 — Confirm units and coordinate system on the data collector.\n3. 08:00 — Choose method: GNSS in open sky, total station under canopy.\n4. 08:10 — Start shots along curbs, drains, and utility boxes.\n5. 12:00 — Do a QC shot on a known point. Review codes.\n{% /day_flow %}\n\n---\n\n## What You Do on Site\n\nYou set the correct coordinate system and units before shots.\nYou choose a method based on sky and accuracy needs.\nYou enter a code before each shot.\n\nUse GNSS under clear sky for speed.\nUse total station under canopy for stable accuracy.\nHold the pole plumb to protect elevation quality.\n\nYou record **breakline** points along curb edges.\nYou add short descriptions like \"CB grate\" or \"water box lid\".\nYou add photos for complex features.\n\n{% callout type=\"info\" title=\"Device Settings\" %}\nSet length units to feet or meters as the project states.\nConfirm vertical datum and geoid once per project.\nLog **metadata** like method, dwell time, and operator initials.\n{% /callout %}\n\n{% scenario_walkthrough title=\"Collect Topo Points Safely\" scenario=\"You map a small parking lot with curbs, drains, utility boxes, and striping.\" %}\n1. Confirm units and the project coordinate system on the device.\n2. Pick GNSS if sky is open. Pick total station under trees.\n3. Enter a **feature code** before each shot, like CURB_T or DRAIN.\n4. Hold the pole plumb and dwell for 3–5 seconds. Take the shot.\n5. Mark **breakline** points along the curb every 5–10 feet.\n6. Mid-day, shoot a known point. Compare to control within 0.03 ft.\n7. Add a description and a photo for special items.\n8. Back up point files to the project folder before 16:30.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Do and Don't for Safe, Clean Data\" %}\n**Do:**\n- Keep the pole bubble centered during each shot.\n- Enter the **feature code** before pressing measure.\n- Follow a clear path to avoid gaps.\n- Stop and call Carlos Rivera if QC is outside tolerance.\n\n**Don't:**\n- Guess the coordinate system or units.\n- Shoot under heavy **canopy** with GNSS when a total station is ready.\n- Leave without a same-day backup.\n- Rename files without the project format from Dana Singh.\n{% /do_dont %}\n\n## Example: Parking Lot Coding\n\nYou label curb top as CURB_T.\nYou label curb bottom as CURB_B.\nYou label a grate drain as DRAIN.\n\nTake shots every 5 feet on curves.\nTake shots every 10 feet on straight runs.\nShot count may reach 120 points in 4 hours.\n\n---\n\n{% spotlight title=\"Mid-Day QC Rule\" eyebrow=\"Quality First\" %}\nAt 12:00, take a QC shot on a known point.\nThe difference must be 0.03 ft or less.\nIf not, pause work and call Carlos Rivera.\n{% /spotlight %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What time must you complete the same-day data backup by?\" %}\nAnswer using the steps above.\n{% /checkpoint %}\n\n{% stat label=\"Target dwell per shot\" value=\"3–5 seconds\" /%}\n\n{% cta href=\"#upload\" label=\"Finish and Upload Data\" /%}",
+              "description": "Day 1 Orientation Handbook page for Survey Technicians collecting topographic points safely with GNSS or total station, using clear feature codes, breaklines, metadata, QC checks, and same-day backup at Riverstone Survey"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz — Collect Topo Points Safely",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-method-choice",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-ts-canopy",
+                        "image": "https://surveypro.us.com/cdn/shop/files/manual-starter-kit_1024x1024.png?v=1700508218",
+                        "label": "Use total station under canopy."
+                      },
+                      {
+                        "id": "opt-gnss-canopy",
+                        "image": "https://rtkgpssurveyequipment.com/wp-content/uploads/Clipart-Base-and-Rover-Base-1024x768.png",
+                        "label": "Use GNSS under canopy."
+                      },
+                      {
+                        "id": "opt-supervisor-pick",
+                        "image": "https://mindful-org-acbm.imgix.net/workspaces/default/uploads/2024/12/PVM_CRAFCO-INC_NS-23729_1600X900.aKmMXI7Xsm.jpg?crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=167&w=250&auto=format,compress&q=70",
+                        "label": "Let Dana pick the method."
+                      },
+                      {
+                        "id": "opt-laser-level",
+                        "image": "https://myconstructiontechnology.com/wp-content/uploads/2021/08/How-Are-Laser-Levels-Used-in-Surveying-and-Construction.jpeg",
+                        "label": "Use a laser level for canopy."
+                      },
+                      {
+                        "id": "opt-any-weather",
+                        "image": "https://www.ultratechcement.com/content/ultratechcement/in/en/home/for-homebuilders/home-building-explained-single/descriptive-articles/levelling-in-surveying-for-construction/_jcr_content/root/container/container_1646056284/teaser.coreimg.jpeg/1741674375310/leveling-survey-4.jpeg",
+                        "label": "Use any tool in any weather."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-ts-canopy"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-dwell-time",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-dwell-3-5",
+                        "image": "https://www.surv-kap.com/image/catalog/SitePro/Optical%20Instruments/44-D8834%20Hero%20LT6-900.jpg",
+                        "label": "Dwell 3–5 seconds each shot."
+                      },
+                      {
+                        "id": "opt-dwell-10",
+                        "image": "https://thumbs.dreamstime.com/b/surveying-total-station-chroma-key-background-high-precision-stands-ready-geodetic-engineering-tasks-isolated-green-415428886.jpg",
+                        "label": "Dwell 10 seconds each shot."
+                      },
+                      {
+                        "id": "opt-no-dwell",
+                        "image": "https://myconstructiontechnology.com/wp-content/uploads/2021/08/How-Are-Laser-Levels-Used-in-Surveying-and-Construction.jpeg",
+                        "label": "Do not dwell. Tap fast."
+                      },
+                      {
+                        "id": "opt-hourly-dwell",
+                        "image": "https://www.ultratechcement.com/content/ultratechcement/in/en/home/for-homebuilders/home-building-explained-single/descriptive-articles/levelling-in-surveying-for-construction/_jcr_content/root/container/container_1646056284/teaser.coreimg.jpeg/1741674375310/leveling-survey-4.jpeg",
+                        "label": "Dwell only every hour."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-dwell-3-5"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-qc-time",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-qc-1200",
+                        "image": "https://twistedsifter.com/wp-content/uploads/2025/08/Twisted-Sifter-1287.jpg?resize=188,128",
+                        "label": "QC shot at 12:00."
+                      },
+                      {
+                        "id": "opt-qc-1500",
+                        "image": "https://twistedsifter.com/wp-content/uploads/2025/08/Screenshot-2025-08-13-at-2.56.40-PM.png",
+                        "label": "QC shot at 15:00."
+                      },
+                      {
+                        "id": "opt-qc-start",
+                        "image": "https://mindful-org-acbm.imgix.net/workspaces/default/uploads/2024/12/PVM_CRAFCO-INC_NS-23729_1600X900.aKmMXI7Xsm.jpg?ar=16:9&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=135&w=240&auto=format,compress&q=70",
+                        "label": "QC shot at 07:30."
+                      },
+                      {
+                        "id": "opt-qc-end",
+                        "image": "https://projectbyn.com/wp-content/uploads/2025/04/Revit-File.jpg",
+                        "label": "QC shot after upload."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-qc-1200"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Look for exact words and numbers."
+              },
+              "description": "You check recall from the page you just read. Read each item. Pick the one correct answer. You can view the page in the side panel."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort: Method Choice vs Feature Coding",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-method",
+                    "name": "Method choice rules",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EE",
+                    "borderColor": "#0B6E4F",
+                    "description": "Rules you use to pick GNSS or total station based on conditions."
+                  },
+                  {
+                    "id": "bin-coding",
+                    "name": "Feature coding rules",
+                    "color": "#1D4ED8",
+                    "bgColor": "#E8F0FE",
+                    "borderColor": "#1D4ED8",
+                    "description": "Rules you use to enter a feature code and collect points."
+                  },
+                  {
+                    "id": "task-2-bin-3",
+                    "name": "Method choice",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match method choice."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-gnss-open-sky",
+                    "name": "Use **GNSS** under clear sky for speed.",
+                    "binId": "bin-method",
+                    "image": "https://mindful-org-acbm.imgix.net/workspaces/default/uploads/2024/12/PVM_CRAFCO-INC_NS-23729_1600X900.aKmMXI7Xsm.jpg?ar=16:9&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=135&w=240&auto=format,compress&q=70"
+                  },
+                  {
+                    "id": "item-total-under-canopy",
+                    "name": "Use total station under **canopy** for stable accuracy.",
+                    "binId": "bin-method",
+                    "image": "https://thumbs.dreamstime.com/b/surveying-total-station-chroma-key-background-high-precision-stands-ready-geodetic-engineering-tasks-isolated-green-415428886.jpg"
+                  },
+                  {
+                    "id": "item-enter-feature-code",
+                    "name": "Enter a **feature code** before each shot.",
+                    "binId": "bin-coding",
+                    "image": "https://www.zonkafeedback.com/hubfs/feature%20img%20(8).jpg"
+                  },
+                  {
+                    "id": "item-breakline-curb-5-10",
+                    "name": "Mark **breakline** points along the curb every 5–10 feet.",
+                    "binId": "bin-coding",
+                    "image": "https://mindful-org-acbm.imgix.net/workspaces/default/uploads/2024/12/PVM_CRAFCO-INC_NS-23729_1600X900.aKmMXI7Xsm.jpg?ar=16:9&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=135&w=240&auto=format,compress&q=70"
+                  },
+                  {
+                    "id": "item-dwell-3-5",
+                    "name": "Dwell 3–5 seconds and keep the pole plumb.",
+                    "binId": "bin-coding",
+                    "image": "https://www.zonkafeedback.com/hubfs/feature%20img%20(8).jpg"
+                  },
+                  {
+                    "id": "item-canopy-definition",
+                    "name": "**Canopy** means tree cover that can block satellites.",
+                    "binId": "bin-method",
+                    "image": "https://www.un-spider.org/sites/default/files/8_3.png"
+                  },
+                  {
+                    "id": "item-curb-drain-code",
+                    "name": "Use codes like CURB_T, CURB_B, and DRAIN.",
+                    "binId": "bin-coding",
+                    "image": "https://www.superiorrivers.org/wp-content/uploads/2020/09/AM-Rd-high-flow-e1601310954640-301x226.jpg"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Use the correct coordinate system and units.",
+                    "binId": "bin-coding",
+                    "image": "total station with prism pole"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check My Sort",
+                  "itemsHeading": "Drag each item into the right bin",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "Why: This keeps points accurate and clean. What: Sort each item by its rule set. How: Drag each item into the best-fit bin."
+              },
+              "description": "You sort items into clear bins. This builds your confidence with method choice and feature coding."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Survey Crew Basics: Control to Upload — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner attempts each item, even if needs a hint."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_terms",
+                    "weight": 1,
+                    "description": "Learner uses the bolded key terms correctly: **GNSS**, **canopy**, **feature code**, **breakline**."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "fact_recall",
+                    "weight": 1,
+                    "description": "Learner states the specific facts: method by canopy, 12:00 QC, 0.03 ft tolerance, one code, safe next step."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Learner gives short answers in 1–2 sentences."
+                  }
+                ],
+                "persona": {
+                  "name": "Crew Chief Carlos Rivera",
+                  "role": "Crew Chief at Riverstone Survey Group",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Short steps. Clear terms. Confidence-building.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_turbo_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, it is our mid-day check-in. You give a short update. Start with your method choice under today’s sky.",
+                  "setting": "Phone call during lunch at the parking lot topo site.",
+                  "summary": "You are the junior surveyor. You give Carlos a mid-day update on topo points and QC. You report method by **canopy**, a QC result at 12:00, one **feature code**, and the best next safe step."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State method choice by canopy",
+                    "description": "Say why you used **GNSS** or total station based on **canopy**.",
+                    "completionSignal": "Learner states: GNSS in open sky for speed, or total station under canopy for stable accuracy."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Report mid-day QC result",
+                    "description": "Say the 12:00 QC result on a known point and compare to 0.03 ft.",
+                    "completionSignal": "Learner reports QC time 12:00 and states within 0.03 ft or outside and action."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Name one feature code",
+                    "description": "Give one **feature code** used for a curb or a drain.",
+                    "completionSignal": "Learner says CURB_T, CURB_B, or DRAIN."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next safe step",
+                    "description": "State the best next step to collect topo points safely.",
+                    "completionSignal": "Learner states a correct next step like hold pole plumb, dwell 3–5 seconds, record **breakline** points every 5–10 feet, or back up before 16:30 depending on timing."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Mid-day update call about topo progress and QC. You recall key steps and terms from the handbook."
+            }
+          ],
+          "description": "Learn to collect topo points with clear codes. You choose GNSS or total station and log metadata."
+        },
+        {
+          "goal": "You collect coded points and note checks within tolerance.",
+          "name": "Collect Topo Points Safely",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Survey Crew Basics: Control to Upload — Collect Topo Points Safely",
+              "markdown": "## Survey Crew Basics at Riverstone Survey Group\n\n{% role_snapshot title=\"Your Role\" role=\"Survey Technician\" purpose=\"Collect topo points safely with clear codes and notes\" %}\nYou work at Riverstone Survey Group in a two-person crew.\nYou report to Crew Chief Carlos Rivera.\nProject Manager Dana Singh reviews your data each day.\n{% /role_snapshot %}\n\nYou help design teams trust the surface model.\nYou collect accurate points and notes.\nYou back up data the same day.\n\n---\n\n## Why This Task Matters\n\nDesign teams make plans from your points.\nAccurate points prevent rework and delays.\nSafe methods protect you, equipment, and the site.\n\n{% term_cards title=\"Key Survey Terms\" %}\n- **Feature code** means a short tag that describes a point.\n- **Breakline** means a line where the surface changes sharply.\n- **GNSS** means satellite-based position system for survey.\n- **Metadata** means notes like time, method, and code.\n- **Canopy** means tree cover that can block satellites.\n- **Surveyors** means people who measure land to map and design.\n- **Priority** means the most important items you do first.\n- **Handoff** means how you pass clean data to the next person.\n{% /term_cards %}\n\n{% day_flow title=\"Morning Flow: Parking Lot Topo\" %}\n1. 07:30 — Meet at the truck. Check batteries and storage.\n2. 07:45 — Confirm units and coordinate system on the data collector.\n3. 08:00 — Choose method: GNSS in open sky, total station under canopy.\n4. 08:10 — Start shots along curbs, drains, and utility boxes.\n5. 12:00 — Do a QC shot on a known point. Review codes.\n{% /day_flow %}\n\n---\n\n## What You Do on Site\n\nYou set the correct coordinate system and units before shots.\nYou choose a method based on sky and accuracy needs.\nYou enter a code before each shot.\n\nUse GNSS under clear sky for speed.\nUse total station under canopy for stable accuracy.\nHold the pole plumb to protect elevation quality.\n\nYou record **breakline** points along curb edges.\nYou add short descriptions like \"CB grate\" or \"water box lid\".\nYou add photos for complex features.\n\n{% callout type=\"info\" title=\"Device Settings\" %}\nSet length units to feet or meters as the project states.\nConfirm vertical datum and geoid once per project.\nLog **metadata** like method, dwell time, and operator initials.\n{% /callout %}\n\n{% scenario_walkthrough title=\"Collect Topo Points Safely\" scenario=\"You map a small parking lot with curbs, drains, utility boxes, and striping.\" %}\n1. Confirm units and the project coordinate system on the device.\n2. Pick GNSS if sky is open. Pick total station under trees.\n3. Enter a **feature code** before each shot, like CURB_T or DRAIN.\n4. Hold the pole plumb and dwell for 3–5 seconds. Take the shot.\n5. Mark **breakline** points along the curb every 5–10 feet.\n6. Mid-day, shoot a known point. Compare to control within 0.03 ft.\n7. Add a description and a photo for special items.\n8. Back up point files to the project folder before 16:30.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Do and Don't for Safe, Clean Data\" %}\n**Do:**\n- Keep the pole bubble centered during each shot.\n- Enter the **feature code** before pressing measure.\n- Follow a clear path to avoid gaps.\n- Stop and call Carlos Rivera if QC is outside tolerance.\n\n**Don't:**\n- Guess the coordinate system or units.\n- Shoot under heavy **canopy** with GNSS when a total station is ready.\n- Leave without a same-day backup.\n- Rename files without the project format from Dana Singh.\n{% /do_dont %}\n\n## Example: Parking Lot Coding\n\nYou label curb top as CURB_T.\nYou label curb bottom as CURB_B.\nYou label a grate drain as DRAIN.\n\nTake shots every 5 feet on curves.\nTake shots every 10 feet on straight runs.\nShot count may reach 120 points in 4 hours.\n\n---\n\n{% spotlight title=\"Mid-Day QC Rule\" eyebrow=\"Quality First\" %}\nAt 12:00, take a QC shot on a known point.\nThe difference must be 0.03 ft or less.\nIf not, pause work and call Carlos Rivera.\n{% /spotlight %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What time must you complete the same-day data backup by?\" %}\nAnswer using the steps above.\n{% /checkpoint %}\n\n{% stat label=\"Target dwell per shot\" value=\"3–5 seconds\" /%}\n\n{% cta href=\"#upload\" label=\"Finish and Upload Data\" /%}",
+              "description": "Day 1 Orientation Handbook page for Survey Technicians collecting topographic points safely with GNSS or total station, using clear feature codes, breaklines, metadata, QC checks, and same-day backup at Riverstone Survey"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz — Collect Topo Points Safely",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-method-choice",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-ts-canopy",
+                        "image": "https://surveypro.us.com/cdn/shop/files/manual-starter-kit_1024x1024.png?v=1700508218",
+                        "label": "Use total station under canopy."
+                      },
+                      {
+                        "id": "opt-gnss-canopy",
+                        "image": "https://rtkgpssurveyequipment.com/wp-content/uploads/Clipart-Base-and-Rover-Base-1024x768.png",
+                        "label": "Use GNSS under canopy."
+                      },
+                      {
+                        "id": "opt-supervisor-pick",
+                        "image": "https://mindful-org-acbm.imgix.net/workspaces/default/uploads/2024/12/PVM_CRAFCO-INC_NS-23729_1600X900.aKmMXI7Xsm.jpg?crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=167&w=250&auto=format,compress&q=70",
+                        "label": "Let Dana pick the method."
+                      },
+                      {
+                        "id": "opt-laser-level",
+                        "image": "https://myconstructiontechnology.com/wp-content/uploads/2021/08/How-Are-Laser-Levels-Used-in-Surveying-and-Construction.jpeg",
+                        "label": "Use a laser level for canopy."
+                      },
+                      {
+                        "id": "opt-any-weather",
+                        "image": "https://www.ultratechcement.com/content/ultratechcement/in/en/home/for-homebuilders/home-building-explained-single/descriptive-articles/levelling-in-surveying-for-construction/_jcr_content/root/container/container_1646056284/teaser.coreimg.jpeg/1741674375310/leveling-survey-4.jpeg",
+                        "label": "Use any tool in any weather."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-ts-canopy"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-dwell-time",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-dwell-3-5",
+                        "image": "https://www.surv-kap.com/image/catalog/SitePro/Optical%20Instruments/44-D8834%20Hero%20LT6-900.jpg",
+                        "label": "Dwell 3–5 seconds each shot."
+                      },
+                      {
+                        "id": "opt-dwell-10",
+                        "image": "https://thumbs.dreamstime.com/b/surveying-total-station-chroma-key-background-high-precision-stands-ready-geodetic-engineering-tasks-isolated-green-415428886.jpg",
+                        "label": "Dwell 10 seconds each shot."
+                      },
+                      {
+                        "id": "opt-no-dwell",
+                        "image": "https://myconstructiontechnology.com/wp-content/uploads/2021/08/How-Are-Laser-Levels-Used-in-Surveying-and-Construction.jpeg",
+                        "label": "Do not dwell. Tap fast."
+                      },
+                      {
+                        "id": "opt-hourly-dwell",
+                        "image": "https://www.ultratechcement.com/content/ultratechcement/in/en/home/for-homebuilders/home-building-explained-single/descriptive-articles/levelling-in-surveying-for-construction/_jcr_content/root/container/container_1646056284/teaser.coreimg.jpeg/1741674375310/leveling-survey-4.jpeg",
+                        "label": "Dwell only every hour."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-dwell-3-5"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-qc-time",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-qc-1200",
+                        "image": "https://twistedsifter.com/wp-content/uploads/2025/08/Twisted-Sifter-1287.jpg?resize=188,128",
+                        "label": "QC shot at 12:00."
+                      },
+                      {
+                        "id": "opt-qc-1500",
+                        "image": "https://twistedsifter.com/wp-content/uploads/2025/08/Screenshot-2025-08-13-at-2.56.40-PM.png",
+                        "label": "QC shot at 15:00."
+                      },
+                      {
+                        "id": "opt-qc-start",
+                        "image": "https://mindful-org-acbm.imgix.net/workspaces/default/uploads/2024/12/PVM_CRAFCO-INC_NS-23729_1600X900.aKmMXI7Xsm.jpg?ar=16:9&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=135&w=240&auto=format,compress&q=70",
+                        "label": "QC shot at 07:30."
+                      },
+                      {
+                        "id": "opt-qc-end",
+                        "image": "https://projectbyn.com/wp-content/uploads/2025/04/Revit-File.jpg",
+                        "label": "QC shot after upload."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-qc-1200"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Look for exact words and numbers."
+              },
+              "description": "You check recall from the page you just read. Read each item. Pick the one correct answer. You can view the page in the side panel."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort: Method Choice vs Feature Coding",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-method",
+                    "name": "Method choice rules",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EE",
+                    "borderColor": "#0B6E4F",
+                    "description": "Rules you use to pick GNSS or total station based on conditions."
+                  },
+                  {
+                    "id": "bin-coding",
+                    "name": "Feature coding rules",
+                    "color": "#1D4ED8",
+                    "bgColor": "#E8F0FE",
+                    "borderColor": "#1D4ED8",
+                    "description": "Rules you use to enter a feature code and collect points."
+                  },
+                  {
+                    "id": "task-2-bin-3",
+                    "name": "Method choice",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match method choice."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-gnss-open-sky",
+                    "name": "Use **GNSS** under clear sky for speed.",
+                    "binId": "bin-method",
+                    "image": "https://mindful-org-acbm.imgix.net/workspaces/default/uploads/2024/12/PVM_CRAFCO-INC_NS-23729_1600X900.aKmMXI7Xsm.jpg?ar=16:9&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=135&w=240&auto=format,compress&q=70"
+                  },
+                  {
+                    "id": "item-total-under-canopy",
+                    "name": "Use total station under **canopy** for stable accuracy.",
+                    "binId": "bin-method",
+                    "image": "https://thumbs.dreamstime.com/b/surveying-total-station-chroma-key-background-high-precision-stands-ready-geodetic-engineering-tasks-isolated-green-415428886.jpg"
+                  },
+                  {
+                    "id": "item-enter-feature-code",
+                    "name": "Enter a **feature code** before each shot.",
+                    "binId": "bin-coding",
+                    "image": "https://www.zonkafeedback.com/hubfs/feature%20img%20(8).jpg"
+                  },
+                  {
+                    "id": "item-breakline-curb-5-10",
+                    "name": "Mark **breakline** points along the curb every 5–10 feet.",
+                    "binId": "bin-coding",
+                    "image": "https://mindful-org-acbm.imgix.net/workspaces/default/uploads/2024/12/PVM_CRAFCO-INC_NS-23729_1600X900.aKmMXI7Xsm.jpg?ar=16:9&crop=focalpoint&fit=crop&fp-x=0.5&fp-y=0.5&h=135&w=240&auto=format,compress&q=70"
+                  },
+                  {
+                    "id": "item-dwell-3-5",
+                    "name": "Dwell 3–5 seconds and keep the pole plumb.",
+                    "binId": "bin-coding",
+                    "image": "https://www.zonkafeedback.com/hubfs/feature%20img%20(8).jpg"
+                  },
+                  {
+                    "id": "item-canopy-definition",
+                    "name": "**Canopy** means tree cover that can block satellites.",
+                    "binId": "bin-method",
+                    "image": "https://www.un-spider.org/sites/default/files/8_3.png"
+                  },
+                  {
+                    "id": "item-curb-drain-code",
+                    "name": "Use codes like CURB_T, CURB_B, and DRAIN.",
+                    "binId": "bin-coding",
+                    "image": "https://www.superiorrivers.org/wp-content/uploads/2020/09/AM-Rd-high-flow-e1601310954640-301x226.jpg"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Use the correct coordinate system and units.",
+                    "binId": "bin-coding",
+                    "image": "total station with prism pole"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check My Sort",
+                  "itemsHeading": "Drag each item into the right bin",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "Why: This keeps points accurate and clean. What: Sort each item by its rule set. How: Drag each item into the best-fit bin."
+              },
+              "description": "You sort items into clear bins. This builds your confidence with method choice and feature coding."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Survey Crew Basics: Control to Upload — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner attempts each item, even if needs a hint."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_terms",
+                    "weight": 1,
+                    "description": "Learner uses the bolded key terms correctly: **GNSS**, **canopy**, **feature code**, **breakline**."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "fact_recall",
+                    "weight": 1,
+                    "description": "Learner states the specific facts: method by canopy, 12:00 QC, 0.03 ft tolerance, one code, safe next step."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Learner gives short answers in 1–2 sentences."
+                  }
+                ],
+                "persona": {
+                  "name": "Crew Chief Carlos Rivera",
+                  "role": "Crew Chief at Riverstone Survey Group",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Short steps. Clear terms. Confidence-building.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_turbo_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, it is our mid-day check-in. You give a short update. Start with your method choice under today’s sky.",
+                  "setting": "Phone call during lunch at the parking lot topo site.",
+                  "summary": "You are the junior surveyor. You give Carlos a mid-day update on topo points and QC. You report method by **canopy**, a QC result at 12:00, one **feature code**, and the best next safe step."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State method choice by canopy",
+                    "description": "Say why you used **GNSS** or total station based on **canopy**.",
+                    "completionSignal": "Learner states: GNSS in open sky for speed, or total station under canopy for stable accuracy."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Report mid-day QC result",
+                    "description": "Say the 12:00 QC result on a known point and compare to 0.03 ft.",
+                    "completionSignal": "Learner reports QC time 12:00 and states within 0.03 ft or outside and action."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Name one feature code",
+                    "description": "Give one **feature code** used for a curb or a drain.",
+                    "completionSignal": "Learner says CURB_T, CURB_B, or DRAIN."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next safe step",
+                    "description": "State the best next step to collect topo points safely.",
+                    "completionSignal": "Learner states a correct next step like hold pole plumb, dwell 3–5 seconds, record **breakline** points every 5–10 feet, or back up before 16:30 depending on timing."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Mid-day update call about topo progress and QC. You recall key steps and terms from the handbook."
+            }
+          ],
+          "description": "Learn to collect topo points with clear codes. You choose GNSS or total station and log metadata."
+        }
+      ],
+      "session": {
+        "goal": "Build confidence with survey control, data collection, QC, and status updates.",
+        "name": "Survey Crew Basics: Control to Upload",
+        "role": "Surveyors",
+        "cluster": "Engineering & Technical",
+        "description": "You will set control, collect points, sort field data, and speak with a supervisor using clear survey terms."
+      }
+    }
+  }
+}

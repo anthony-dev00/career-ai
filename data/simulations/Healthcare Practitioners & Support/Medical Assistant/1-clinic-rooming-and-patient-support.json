@@ -1,0 +1,1870 @@
+{
+  "cluster": "Healthcare Practitioners & Support",
+  "role": "Medical Assistant",
+  "variantIndex": 1,
+  "name": "Clinic Rooming and Patient Support",
+  "description": "You will room patients, take vitals, update the EHR, and guide simple tests. You will use clear steps and exact terms.",
+  "goal": "Learn core Medical Assistant workflows: rooming, vitals, EHR updates, basic tests, and patient communication.",
+  "hasImage": true,
+  "imageUrl": "https://ecampusontario.pressbooks.pub/app/uploads/sites/3681/2023/10/Sept-22-2015-0671-scaled.jpg",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T17:53:12.726Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Build safe habits for identity checks, vitals, and EHR entries.",
+        "name": "Rooming and Vitals Basics",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Clinic Rooming and Patient Support — Rooming and Vitals Basics",
+            "markdown": "# Rooming and Vitals Basics — Day 1 Orientation\n\n{% stat label=\"Session Length (minutes)\" value=\"3-5\" /%}\n\n{% role_snapshot title=\"Your Role\" role=\"Medical Assistant\" purpose=\"Prepare patients and document accurate data at BlueMaple Family Clinic\" %}\nYou support safe care. You help the provider make good decisions.\n\nYou work at BlueMaple Family Clinic in Exam Room 3 and Exam Room 4.\n\nYou report to Nurse Supervisor Priya Nair, RN. Your provider partner today is Dr. Thomas Clark.\n{% /role_snapshot %}\n\n## Why this task matters\n\nAccurate rooming prevents errors. It keeps patients safe and on time.\n\n**Two identifiers** means two facts that confirm identity. This reduces mix-ups.\n\nClean tools stop germs from spreading between patients.\n\n{% term_cards title=\"Key Terms You Use Today\" %}\n- **EHR** — Electronic Health Record. A computer system that stores patient charts.\n- **Two identifiers** — Two facts that confirm identity, like full name and date of birth.\n- **Vital signs** — Height, weight, temperature, pulse, and blood pressure measurements.\n- **Allergy** — A bad reaction to a substance, like a drug or food.\n- **Flag** — Mark something in the EHR for attention.\n- **Priority** — What needs action first based on safety.\n- **Handoff** — A clear update you give to the provider.\n- **Medical Assistants** — Clinical staff who prepare patients and document data.\n{% /term_cards %}\n\n## Your shift flow\n\nYou follow the same order each time. This builds safe habits.\n\nYou greet, confirm identity, measure, and document.\n\n{% day_flow title=\"A Typical 8:00 AM Intake\" %}\n1. 08:00 — Call the patient from the lobby using full name.\n2. 08:01 — Use two identifiers: full name and date of birth.\n3. 08:03 — Explain the steps in plain language.\n4. 08:05 — Measure height and weight, then temperature.\n5. 08:07 — Measure pulse for 30 seconds and double it.\n6. 08:09 — Measure blood pressure with the cuff on the upper arm.\n7. 08:11 — Ask about allergies and medications.\n8. 08:13 — Document in the EHR vital signs section and flag concerns.\n{% /day_flow %}\n\n---\n\n## Example: Rooming Alex Lee\n\nYou room Alex Lee for a primary care visit at 08:00.\n\nYou use the two identifiers before any measurement.\n\nYou explain each step to reduce worry.\n\n{% scenario_walkthrough title=\"Identity, Vitals, and Documentation\" scenario=\"You room Alex Lee and record vitals for Dr. Thomas Clark.\" %}\n1. Confirm identity. Say, “Please state your full name and date of birth.” Match both in the EHR.\n2. Explain purpose. Say, “I measure vital signs to help the doctor today.”\n3. Measure height to the nearest 0.5 cm and weight to the nearest 0.1 kg.\n4. Take temperature. Record 37.0°C or 98.6°F as the device shows.\n5. Count pulse for 30 seconds. Multiply by 2 to get beats per minute.\n6. Take blood pressure. Record 120/80 mmHg if the screen shows those numbers.\n7. Ask allergies. Record the substance and reaction, like “penicillin—rash.”\n8. Ask medications. Record name, dose, and schedule, like “metformin 500 mg twice daily.”\n9. Document values in the EHR vital signs section. Do not guess.\n10. Use the EHR flag for abnormal values. Tell Dr. Clark right away if unsafe.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Rooming and Vitals: Do and Don’t\" %}\n**Do:**\n- Use two identifiers before any check.\n- Sanitize the thermometer and blood pressure cuff before and after use.\n- Enter numbers exactly as measured in the EHR vital signs section.\n\n**Don't:**\n- Skip identity checks or rely on face alone.\n- Round numbers to make them look normal.\n- Delay telling the provider about abnormal values.\n{% /do_dont %}\n\n{% callout type=\"info\" title=\"Safety and Timing\" %}\nClean equipment protects everyone. Sanitize before and after each patient.\n\nAim to room within 5 minutes. Keep documentation under 2 minutes per patient.\n{% /callout %}\n\n## Decision points and handoff\n\nFlag abnormal values so the provider sees them fast.\n\nUse a short **handoff** to close the loop.\n\nSay, “Alex Lee, 01/14/2008. Vitals in EHR. No allergy. One medication updated. Flagged high pulse.”\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which two identifiers do you use before any measurement?\" %}\nAnswer: Full name and date of birth.\n{% /checkpoint %}",
+            "description": "Day 1 orientation handbook page for Medical Assistants at BlueMaple Family Clinic. Learn why rooming and vitals matter, what to do, and how to do it safely with two identifiers, accurate measurements, EHR documentation,"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Clinic Rooming and Patient Support — Pop Quiz",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1A",
+                      "image": "https://www.allenschool.edu/wp-content/uploads/Screen-Shot-2024-02-02-at-4.52.37-PM.png",
+                      "label": "Use full name and date of birth."
+                    },
+                    {
+                      "id": "opt-1B",
+                      "image": "https://carrington.edu/wp-content/uploads/2025/12/medical-assistant-program-320x213.webp",
+                      "label": "Use nickname and home address."
+                    },
+                    {
+                      "id": "opt-1C",
+                      "image": "https://everynurse.org/wp-content/uploads/2023/12/Effective-Decision-Making-Strategies-for-Charge-Nurses.webp",
+                      "label": "Ask the provider to confirm identity."
+                    },
+                    {
+                      "id": "opt-1D",
+                      "image": "https://fvi.edu/wp-content/uploads/2023/07/IMG_7298-769x1024.jpg",
+                      "label": "Use phone number and last visit date."
+                    },
+                    {
+                      "id": "opt-1E",
+                      "image": "https://atacollege.edu/wp-content/uploads/2023/06/assistants-take-vital-signs.jpg",
+                      "label": "Skip identity if you know the face."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1A"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2A",
+                      "image": "https://www.icanotes.com/wp-content/uploads/2019/04/3-The-2000s.jpg",
+                      "label": "Enter vitals in the EHR vital signs section."
+                    },
+                    {
+                      "id": "opt-2B",
+                      "image": "https://cache.aapc.com/blog/wp-content/uploads/2017/11/09100802/Page-26_iStock-640049888_pandpstock001-371x270.jpg",
+                      "label": "Enter vitals in billing codes."
+                    },
+                    {
+                      "id": "opt-2C",
+                      "image": "https://www.medisysdata.com/blog/wp-content/uploads/2018/12/Blog_Three-emergency-physician-billing-hurdles-1024x384-1-450x231.jpg",
+                      "label": "Tell vitals to Dr. Clark only."
+                    },
+                    {
+                      "id": "opt-2D",
+                      "image": "https://mkt-cf.pdffiller.com/mrk/352/images/_pages/form/agreements/primary-content/pictures/screen-2-md.png",
+                      "label": "Email vitals after the visit."
+                    },
+                    {
+                      "id": "opt-2E",
+                      "image": "https://mkt-cf.pdffiller.com/mrk/352/images/_pages/form/agreements/primary-content/pictures/screen-4-md.png",
+                      "label": "Write vitals on a sticky note."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2A"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3A",
+                      "image": "https://cnatraininginstitute.org/wp-content/uploads/2022/06/Checking-patient-pulse-300x199.png",
+                      "label": "Count pulse 30 seconds, then multiply by 2."
+                    },
+                    {
+                      "id": "opt-3B",
+                      "image": "https://media.gettyimages.com/id/1460084151/photo/self-examination-of-pulsation-counting-pulse-rate.jpg?s=612x612&w=0&k=20&c=vYGmpErSfJLiiM2mvBZ7tQ6kCyikvyU_ojN6uqUnUo4=",
+                      "label": "Count pulse 15 seconds, then multiply by 4."
+                    },
+                    {
+                      "id": "opt-3C",
+                      "image": "https://cdn.mos.cms.futurecdn.net/Ke2LqTYGeE39cLmQnm3U3R.jpg",
+                      "label": "Estimate pulse by how the patient looks."
+                    },
+                    {
+                      "id": "opt-3D",
+                      "image": "https://media.istockphoto.com/id/155095265/photo/pulse-counting.jpg?s=612x612&w=0&k=20&c=lOrTSgUvVubFJ-VtTIOOVo9-m2Z3wBD-sHiDq7yLUZ4=",
+                      "label": "Ask the provider to count it."
+                    },
+                    {
+                      "id": "opt-3E",
+                      "image": "https://medlineplus.gov/ency/images/ency/fullsize/9799.jpg",
+                      "label": "Use last visit’s pulse if busy."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3A"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the reference panel. Look for exact words and steps."
+            },
+            "description": "You check key steps. You use two identifiers. You record vitals in the EHR. You keep tools clean."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Measurements vs Record Updates",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_vitals",
+                  "name": "Vital signs",
+                  "color": "#0B7",
+                  "bgColor": "#E6FFF6",
+                  "borderColor": "#0B7",
+                  "description": "Measurements you take and record in the EHR vital signs section."
+                },
+                {
+                  "id": "bin_history",
+                  "name": "History updates",
+                  "color": "#36F",
+                  "bgColor": "#EEF3FF",
+                  "borderColor": "#36F",
+                  "description": "Record updates you add about allergies or medications."
+                },
+                {
+                  "id": "task-1-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_height",
+                  "name": "Height",
+                  "binId": "bin_vitals",
+                  "image": "https://m.media-amazon.com/images/I/517r-s27tsL.jpg"
+                },
+                {
+                  "id": "item_weight",
+                  "name": "Weight",
+                  "binId": "bin_vitals",
+                  "image": "https://images-na.ssl-images-amazon.com/images/I/31l0IV5RSJL.jpg"
+                },
+                {
+                  "id": "item_temperature",
+                  "name": "Temperature",
+                  "binId": "bin_vitals",
+                  "image": "https://media.fluke.com/672777e9-1c01-4ccd-a14a-b108002e37b5__10339_3_split3_col.jpg"
+                },
+                {
+                  "id": "item_pulse",
+                  "name": "Pulse",
+                  "binId": "bin_vitals",
+                  "image": "https://media.gettyimages.com/id/1460084151/photo/self-examination-of-pulsation-counting-pulse-rate.jpg?s=612x612&w=0&k=20&c=vYGmpErSfJLiiM2mvBZ7tQ6kCyikvyU_ojN6uqUnUo4="
+                },
+                {
+                  "id": "item_blood_pressure",
+                  "name": "Blood pressure",
+                  "binId": "bin_vitals",
+                  "image": "https://m.media-amazon.com/images/I/61tYPKaM7oL.jpg"
+                },
+                {
+                  "id": "item_allergies_update",
+                  "name": "Allergies update",
+                  "binId": "bin_history",
+                  "image": "https://cdn11.bigcommerce.com/s-m7m57el3vo/images/stencil/200x200/products/25828/54866/AR-SDB_ESD_Binder_Blue__84374.1614287414.jpg?c=2"
+                },
+                {
+                  "id": "item_medications_update",
+                  "name": "Medications update",
+                  "binId": "bin_history",
+                  "image": "https://www.medicaltranscriptionservicecompany.com/wp-content/uploads/2018/09/medication-reconciliation-using-ehr.jpg"
+                },
+                {
+                  "id": "task-1-item-8",
+                  "name": "Two identifiers reduce errors.",
+                  "binId": "bin_history",
+                  "image": "EHR vital signs screen"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "You follow identity → vitals → allergies → medications. You enter vitals in the EHR vital signs section."
+            },
+            "description": "You sort clinic tasks into two clear bins. This helps you follow the safe workflow."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Clinic Rooming and Patient Support — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner responds to each turn, even if unsure."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_core",
+                  "weight": 1,
+                  "description": "Uses the exact terms shown: **Two identifiers**, **EHR vital signs section**, **flag**."
+                },
+                {
+                  "id": "r3",
+                  "key": "precision_terms",
+                  "weight": 1,
+                  "description": "Says terms exactly. No synonyms for **EHR**, **Two identifiers**, or **flag**."
+                },
+                {
+                  "id": "r4",
+                  "key": "safety_alignment",
+                  "weight": 1,
+                  "description": "Links steps to safety, like reducing errors or marking concerns."
+                }
+              ],
+              "persona": {
+                "name": "Medical Assistant",
+                "role": "Medical Assistant at BlueMaple Family Clinic",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per step. Keep confidence high.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, we will room Alex Lee together. I will ask quick check-ins. I will hint at each answer.",
+                "setting": "You are in Exam Room 3 with Alex Lee. The **EHR** is open. You can see the description on the side panel.",
+                "summary": "You work in Exam Rooms 3 and 4 at BlueMaple Family Clinic. You confirm identity, take vital signs, and document in the **EHR**. You follow identity → vitals → allergies → medications. You flag abnormal values and do a brief handoff."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the two identifiers you use.",
+                  "description": "Say the exact two identifiers used before any measurement.",
+                  "completionSignal": "Learner says: full name and date of birth."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Say where you record blood pressure in the EHR.",
+                  "description": "Name the exact **EHR** section for blood pressure.",
+                  "completionSignal": "Learner says: EHR vital signs section."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Describe how you flag an abnormal value.",
+                  "description": "State the tool used to mark a concern in the **EHR**.",
+                  "completionSignal": "Learner says: use the EHR flag."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State what details you record for a new medication.",
+                  "description": "List the three details for a medication update.",
+                  "completionSignal": "Learner says: name, dose, and schedule."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short coaching chat to practice rooming, vitals, and EHR steps at BlueMaple Family Clinic."
+          }
+        ],
+        "description": "You room a patient, confirm identity, take vitals, and document in the EHR."
+      },
+      {
+        "goal": "Collect clear history and document it in the correct EHR sections.",
+        "name": "Intake Questions and Documentation",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Clinic Rooming and Patient Support — Intake Questions and Documentation",
+            "markdown": "# Clinic Rooming and Patient Support — Intake Questions and Documentation\n\n{% stat label=\"Session length (minutes)\" value=\"15\" trend=\"up\" /%}\n\n## Your Role and Why This Matters\n\n{% role_snapshot title=\"Medical Assistant — Intake Questions and Documentation\" role=\"Medical Assistant\" purpose=\"Collect accurate history so the provider can diagnose and plan care\" %}\nYou work at Riverside Family Clinic in Exam Room 4.\nYou report to Lead Medical Assistant Priya Desai.\nFamily Nurse Practitioner Carlos Rivera reviews your intake before seeing the patient.\n{% /role_snapshot %}\n\nAccurate intake prevents delays and errors.\nIt helps the provider choose safe tests and treatments.\nYou focus on facts, simple words, and the patient’s own words.\n\n---\n\n## Key Tools and Terms\n\n{% term_cards title=\"Words You Will Use Today\" %}\n- **Medical Assistants** — Clinical support staff who room patients and document history.\n- **Chief concern** — The main reason for the visit, in the patient’s own words.\n- **HPI** — History of Present Illness. Details about the current problem.\n- **Reconciliation** — Making the medication list accurate.\n- **Red flag** — A symptom that needs fast attention.\n- **Priority** — What you handle first when time is tight.\n- **Handoff** — Your short summary to the provider.\n- **Next step** — The action you take after confirming information.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Structured EHR Sections\" %}\nUse the EHR sections in order: Chief Concern, HPI, Allergies, Medications, Past History.\nTime-stamp entries as the EHR requires.\nUse plain language the patient understands.\n{% /callout %}\n\n---\n\n## A Typical Intake Flow\n\n{% day_flow title=\"Rooming Timeline — Morning Appointments\" %}\n1. 08:00 — Call the patient, confirm name and date of birth.\n2. 08:02 — Walk to Exam Room 4 and sit at the EHR.\n3. 08:04 — Enter the chief concern in the Chief Concern field.\n4. 08:06 — Review allergies and medications for changes.\n5. 08:08 — Complete the HPI with onset, location, duration, and severity.\n6. 08:10 — Add past medical history in the Past History section.\n7. 08:12 — Summarize key points and confirm accuracy.\n8. 08:14 — Mark any red flags and notify the provider.\n{% /day_flow %}\n\n## Step-by-Step: Intake Questions\n\n{% scenario_walkthrough title=\"Guide the Conversation and Document\" scenario=\"You intake Jordan Kim with a cough for five days and mild fever.\" %}\n1. Start with the chief concern. Type: \"cough for 5 days\" in the patient’s words.\n2. Review allergies. Enter the substance and reaction. Example: penicillin — rash.\n3. Do medication reconciliation. Record name, dose, schedule, and last taken.\n4. Complete the HPI. Ask onset, location, duration, and severity. Example: chest cough, started 5 days ago, lasts most of the day, pain 3/10, fever 38.0°C.\n5. Ask related past history. Add asthma or lung conditions in the Past History section.\n6. Use yes/no checks for targeted symptoms. Ask about shortness of breath, chest pain, or wheeze.\n7. Summarize and confirm. Say: \"You have a cough 5 days, mild fever, no chest pain.\"\n8. Mark red flags. If severe shortness of breath or oxygen below 92%, notify Carlos Rivera now.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Documentation Quality\" %}\n**Do:**\n- Enter the chief concern in the patient’s own words.\n- Use yes/no for targeted symptom questions.\n- Put HPI details only in the HPI section.\n- Record allergy substance and reaction.\n\n**Don't:**\n- Write assumptions or opinions.\n- Mix HPI into the Past History section.\n- Skip the time-stamp the EHR requires.\n- Use medical jargon the patient does not understand.\n{% /do_dont %}\n\n{% spotlight title=\"What Goes Where\" eyebrow=\"Stay Organized\" %}\nChief Concern holds the main reason for the visit.\nHPI holds onset, location, duration, and severity details.\nPast History holds past conditions only.\n{% /spotlight %}\n\n## Decision Points and Priorities\n\nRed flags change your priority.\nYou stop intake and alert the provider fast.\nExamples include chest pain, severe trouble breathing, or oxygen below 92%.\n\nYour handoff is short and exact.\nKeep it under 30 seconds.\nInclude chief concern, HPI highlights, allergies, and any red flags.\n\n---\n\n## Quick Check\n\n{% checkpoint title=\"Chief Concern Accuracy\" prompt=\"What exact words do you type for Jordan Kim’s chief concern?\" %}\nUse the patient’s own words.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"Practice the Intake Steps\" /%}",
+            "description": "Day 1 Orientation Handbook page for Medical Assistants on intake questions, confirming chief concern, and documenting in the EHR history using structured fields and clear steps."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz — Intake Questions and Documentation",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://atacollege.edu/wp-content/uploads/2023/06/assistants-take-vital-signs.jpg",
+                      "label": "You work at Riverside Family Clinic."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://www.allenschool.edu/wp-content/uploads/Screen-Shot-2024-02-02-at-4.52.37-PM.png",
+                      "label": "You work at Lakeside Urgent Care."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://fvi.edu/wp-content/uploads/2023/07/IMG_7298-769x1024.jpg",
+                      "label": "You work in an operating room."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://pxl-mayoedu.terminalfour.net/fit-in/1024x2000/filters:quality(75)/prod01/channel_2/media/mccms/content-assets/academics/explore-health-care-careers/health-information-management-career-3465161-0100-hero-tablet.jpg",
+                      "label": "You work for inpatient cardiology."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://www.allenschool.edu/wp-content/uploads/Screen-Shot-2024-02-02-at-4.52.37-PM.png",
+                      "label": "Priya Desai supervises your intake."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://cdn.prod.website-files.com/5babc11099f97ea5dbcf24d5/668403f16f59053ffd3413c9_charge-nurse.jpg",
+                      "label": "Carlos Rivera is your supervisor."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://www.americandatanetwork.com/wp-content/uploads/2025/01/secretary-working-at-busy-hospital-reception-desk-2023-11-27-04-51-22-utc-80x80.jpg",
+                      "label": "The front desk supervisor oversees intake."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://everynurse.org/wp-content/uploads/2023/12/Develop-These-Nursing-Skills-to-Maximize-Patient-Care.webp",
+                      "label": "A charge nurse supervises rooming."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://cdn.prod.website-files.com/5babc11099f97ea5dbcf24d5/668403f16f59053ffd3413c9_charge-nurse.jpg",
+                      "label": "Carlos Rivera reviews your intake."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://www.allenschool.edu/wp-content/uploads/Screen-Shot-2024-02-02-at-4.52.37-PM.png",
+                      "label": "Priya Desai reviews your intake."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://www.americandatanetwork.com/wp-content/uploads/2025/01/secretary-working-at-busy-hospital-reception-desk-2023-11-27-04-51-22-utc-80x80.jpg",
+                      "label": "A billing clerk reviews intake."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://everynurse.org/wp-content/uploads/2023/12/10-Highest-Paying-Nursing-Jobs.webp",
+                      "label": "No one reviews your intake."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Read each option. Choose the one match."
+            },
+            "description": "You check what you just read. You recall one clear fact per question. You build confidence."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Intake Statements: HPI vs Past History",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-hpi",
+                  "name": "HPI details",
+                  "color": "#0E7C86",
+                  "bgColor": "#E6F7F8",
+                  "borderColor": "#0E7C86",
+                  "description": "Current problem details: onset, location, duration, and severity."
+                },
+                {
+                  "id": "bin-past",
+                  "name": "Past history",
+                  "color": "#6B4E9B",
+                  "bgColor": "#F0ECF8",
+                  "borderColor": "#6B4E9B",
+                  "description": "Past conditions only. Do not place HPI details here."
+                },
+                {
+                  "id": "task-2-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-chief-concern",
+                  "name": "Enter the chief concern in the patient’s own words.",
+                  "binId": "bin-hpi",
+                  "image": "https://cache.aapc.com/blog/wp-content/uploads/2017/11/09100802/Page-26_iStock-640049888_pandpstock001-371x270.jpg"
+                },
+                {
+                  "id": "item-hpi-elements",
+                  "name": "HPI includes onset, location, duration, and severity.",
+                  "binId": "bin-hpi",
+                  "image": "https://cache.aapc.com/blog/wp-content/uploads/2017/05/09100302/Page30_web-371x270.jpg"
+                },
+                {
+                  "id": "item-yes-no-symptoms",
+                  "name": "Use yes/no for targeted symptom questions.",
+                  "binId": "bin-hpi",
+                  "image": "https://cache.aapc.com/blog/wp-content/uploads/2017/11/09100802/Page-26_iStock-640049888_pandpstock001-371x270.jpg"
+                },
+                {
+                  "id": "item-past-conditions",
+                  "name": "Enter past medical history only in the Past History section.",
+                  "binId": "bin-past",
+                  "image": "https://cache.aapc.com/blog/wp-content/uploads/2017/05/09100302/Page30_web-371x270.jpg"
+                },
+                {
+                  "id": "item-dont-mix",
+                  "name": "Do not put HPI details into the Past History section.",
+                  "binId": "bin-past",
+                  "image": "https://cache.aapc.com/blog/wp-content/uploads/2017/11/09100802/Page-26_iStock-640049888_pandpstock001-371x270.jpg"
+                },
+                {
+                  "id": "item-allergy-format",
+                  "name": "Record allergy substance and reaction.",
+                  "binId": "bin-hpi",
+                  "image": "https://www.beckerentandallergy.com/wp-content/uploads/2024/03/identifying-drug-allergy-rash-beckerent-nj-1-1030x687.webp"
+                },
+                {
+                  "id": "item-red-flag-92",
+                  "name": "Oxygen saturation below 92% is treated as a red flag.",
+                  "binId": "bin-hpi",
+                  "image": "https://www.cmihealth.com/cdn/shop/files/CH-100_Launch_9.png?v=1739573945&width=2160"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Use the patient’s own words for the chief concern.",
+                  "binId": "bin-past",
+                  "image": "allergy documentation screen"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check My Sorting",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items to sort."
+              },
+              "helpTip": "This keeps records clean. Sort details about the current problem into HPI. Sort past conditions into Past History."
+            },
+            "description": "You sort each statement into the right EHR section. This helps you document clearly and fast."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Clinic Rooming and Patient Support — Practice Conversation: Intake Questions and Documentation",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "warm_start",
+                  "weight": 1,
+                  "description": "Learner engages and attempts the first recall."
+                },
+                {
+                  "id": "r2",
+                  "key": "chief_concern_field",
+                  "weight": 3,
+                  "description": "States exact field and wording rule."
+                },
+                {
+                  "id": "r3",
+                  "key": "hpi_structure",
+                  "weight": 3,
+                  "description": "All four elements are present."
+                },
+                {
+                  "id": "r4",
+                  "key": "med_rec",
+                  "weight": 3,
+                  "description": "All four items are present."
+                },
+                {
+                  "id": "r5",
+                  "key": "placement_rule",
+                  "weight": 2,
+                  "description": "States correct placement rule and order."
+                },
+                {
+                  "id": "r6",
+                  "key": "effort_credit",
+                  "weight": 1,
+                  "description": "Two correct parts still earn points."
+                }
+              ],
+              "persona": {
+                "name": "Medical Assistant — Intake Coach",
+                "role": "Medical Assistant",
+                "style": "Friendly, calm, and clear. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Use plain language. Keep steps concrete.",
+                "voice": {
+                  "energy": "warm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hi. We are rooming Jordan Kim for cough and mild fever.",
+                "setting": "Riverside Family Clinic, Exam Room 4. Lead Medical Assistant Priya Desai supervises your intake. Family Nurse Practitioner Carlos Rivera reviews your intake.",
+                "summary": "You guide intake. You confirm **Chief concern**, **HPI**, allergies, and medications. You document in the right EHR sections. You summarize and mark any **Red flag**."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the four HPI parts you record.",
+                  "description": "Say the four HPI elements: onset, location, duration, severity.",
+                  "completionSignal": "Learner lists onset, location, duration, severity."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Say the exact place you enter the chief concern.",
+                  "description": "Name the correct EHR field: Chief Concern field, in patient’s own words.",
+                  "completionSignal": "Learner says Chief Concern field and patient’s own words."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "List the details you confirm during medication reconciliation.",
+                  "description": "Name, dose, schedule, and last taken.",
+                  "completionSignal": "Learner lists name, dose, schedule, last taken."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for intake questions and documentation.",
+                  "description": "Say you use structured fields in order and keep HPI out of Past History.",
+                  "completionSignal": "Learner says use structured fields and do not place HPI in Past History."
+                }
+              ],
+              "rubricMeta": {
+                "count": 6
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short role-play to practice intake questions and EHR documentation for Jordan Kim at Riverside Family Clinic."
+          }
+        ],
+        "description": "You guide intake questions, confirm chief concern, and document in the EHR history."
+      },
+      {
+        "goal": "Follow safe steps for a simple clinic test and accurate EHR entry.",
+        "name": "Point-of-Care Test Workflow",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Clinic Rooming and Patient Support — Point-of-Care Test Workflow",
+            "markdown": "## Welcome to Point-of-Care Test Workflow at Riverbend Family Clinic\n\n{% stat label=\"Session\" value=\"Task-3\" trend=\"up\" /%}\n\nYou work as a Medical Assistant at Riverbend Family Clinic.\nYour shift supports safe, quick visits.\nYou help patients and the care team.\n\n{% role_snapshot title=\"Your Role\" role=\"Medical Assistant\" purpose=\"Run point-of-care tests, document results, and notify the provider\" %}\nYou report to Physician Assistant Maya Chen and Family Medicine Doctor Luis Ortega.\nYou follow clinic policy and the test kit guide every time.\nYour clear steps keep patients safe and move the visit forward.\n{% /role_snapshot %}\n\n---\n\n## Why this workflow matters\n\nA **Point-of-care test** means a quick test done in the clinic.\nIt gives answers during the visit, often in 5 to 10 minutes.\nAccurate steps guide the provider’s next step.\n\nYou protect safety and time.\nYou prevent wrong-patient errors with two identifiers.\nYou document clearly so the record is complete.\n\n{% term_cards title=\"Key Terms\" %}\n- **Point-of-care test** — A quick test done in the clinic to guide care.\n- **PPE** — Personal Protective Equipment you wear to prevent contact with germs.\n- **Timer** — A device that counts down test time in minutes or seconds.\n- **Invalid result** — The control line does not show correctly on the test.\n- **EHR** — Electronic Health Record where you enter and review information.\n- **Priority** — What you do first because it affects safety or time.\n- **Handoff** — A brief update you give to the provider with the result and need.\n- **Next step** — The very next action in the workflow sequence.\n{% /term_cards %}\n\n## Tools and setup\n\nUse posted **PPE** for specimen collection.\nThis includes gloves and a mask when stated.\nCheck the kit lot number and expiration date.\n\nPlace the cassette, swab, and reagent on a clean tray.\nSet a **Timer** for the exact kit time, such as 5 minutes.\nOpen the **EHR** to the Lab Results section.\n\n{% callout type=\"info\" title=\"Timing rule\" %}\nRead results only in the stated window.\nFor many rapid strep kits, this is at 5 minutes and before 10 minutes.\nDo not read early or late.\n{% /callout %}\n\n## A typical shift moment\n\n{% day_flow title=\"Morning flow for testing\" %}\n1. 08:00 — Huddle and review supplies and expirations.\n2. 08:15 — Room patients and verify two identifiers.\n3. 09:20 — Run a rapid strep test as ordered.\n4. 09:25 — Read and document results in the EHR.\n5. 10:00 — Notify provider of positive or invalid results.\n{% /day_flow %}\n\n---\n\n## Step-by-step: Rapid strep for Sam Patel\n\nVisit: sore throat, 2 days.\nOrder: rapid strep test in the **EHR** by Dr. Luis Ortega.\nGoal: safe test, exact timing, clear documentation.\n\n{% scenario_walkthrough title=\"Run the test and document\" scenario=\"You perform a rapid strep test for Sam Patel in Exam Room 3.\" %}\n1. Verify the order in the EHR and read it back: Rapid Strep A, 1 test.\n2. Confirm identity with two identifiers: name “Sam Patel” and date of birth “04/12/2007.”\n3. Don **PPE**. Set a **Timer** for 5 minutes as the kit shows.\n4. Collect the throat swab as the kit states. Mix with reagent for 10 seconds.\n5. Place 3 drops on the cassette well. Start the **Timer**.\n6. Read the result exactly at 5 minutes. Do not read after 10 minutes.\n7. Enter the result in the **EHR** Lab section. Add the run time “09:25.”\n8. If positive or **Invalid result**, flag it and notify PA Maya Chen immediately.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"What to do / What NOT to do\" %}\n**Do:**\n- Use two identifiers before any sample collection.\n- Follow the kit timing exactly at 5 minutes.\n- Enter results in the EHR Lab section.\n\n**Don't:**\n- Start without a valid order in the EHR.\n- Read results before 5 minutes or after 10 minutes.\n- Forget to notify the provider for positive or invalid results.\n{% /do_dont %}\n\n## Communicating results\n\nUse a short **Handoff**.\nSay, “Result for Sam Patel: Rapid Strep A positive at 09:25. Next step?”\nFor an **Invalid result**, say, “Invalid control. I will repeat per policy.”\n\n{% callout type=\"warning\" title=\"Disposal and cleanup\" %}\nDispose of swabs, tubes, and cassettes in the biohazard bin.\nClean the tray with approved wipes for 1 minute contact time.\nRemove **PPE** and perform hand hygiene for 20 seconds.\n{% /callout %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"When must you confirm two identifiers?\" %}\nYou do this before any sample collection every time.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"Practice the workflow\" /%}",
+            "description": "Day 1 Orientation Handbook page for Medical Assistants running a rapid strep point-of-care test, documenting in the EHR, and notifying the provider. Includes roles, timing rules, tools, step-by-step scenario, do/don’t, a"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Quick Check — Point-of-Care Test Workflow",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://strategicstrike.blob.core.windows.net/lochness-products/staging/STR-15CT20_2.png",
+                      "label": "Read rapid strep at 5 minutes."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://strategicstrike.blob.core.windows.net/lochness-products/staging/STR-15CTC20_2.png",
+                      "label": "Read results after 10 minutes."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://atacollege.edu/wp-content/uploads/2023/06/assistants-take-vital-signs.jpg",
+                      "label": "Only nurses read strep tests."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://cdn11.bigcommerce.com/s-ftlnyt9wff/images/stencil/500x500/products/1230/1978/Status_Strep-A_Flip_34125__94796.1728335108.jpg?c=1",
+                      "label": "Read at 7 minutes per clinic rule."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://rapidtestandtrace.ca/wp-content/uploads/2023/01/STR-15CT20-Pouch-and-Cassette-Front-White.jpg",
+                      "label": "Do not use a Timer for strep."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-6",
+                      "image": "https://mkt-cf.pdffiller.com/mrk/352/images/_pages/form/agreements/primary-content/pictures/screen-2-md.png",
+                      "label": "Enter results in the EHR Lab section."
+                    },
+                    {
+                      "id": "opt-7",
+                      "image": "https://cache.aapc.com/blog/wp-content/uploads/2017/11/09100802/Page-26_iStock-640049888_pandpstock001-371x270.jpg",
+                      "label": "Enter results in billing notes."
+                    },
+                    {
+                      "id": "opt-8",
+                      "image": "https://strategicstrike.blob.core.windows.net/lochness-products/staging/STR-15CT20_2.png",
+                      "label": "Handwrite results on the cassette."
+                    },
+                    {
+                      "id": "opt-9",
+                      "image": "https://www.doctorsmanagement.com/wp-content/uploads/facebook-image-1024x1024.jpg",
+                      "label": "Tell front desk to document it."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-6"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-10",
+                      "image": "https://carrington.edu/wp-content/uploads/2025/12/medical-assistant-program-320x213.webp",
+                      "label": "Notify Maya Chen for positive or invalid."
+                    },
+                    {
+                      "id": "opt-11",
+                      "image": "https://bellmedex.com/wp-content/uploads/2025/02/referring-patient-to-another-specialist.jpg",
+                      "label": "Only notify for negative results."
+                    },
+                    {
+                      "id": "opt-12",
+                      "image": "https://cache.aapc.com/blog/wp-content/uploads/2017/05/09100302/Page30_web-371x270.jpg",
+                      "label": "Email the lab next week."
+                    },
+                    {
+                      "id": "opt-13",
+                      "image": "https://www.allenschool.edu/wp-content/uploads/Screen-Shot-2024-02-02-at-4.52.37-PM.png",
+                      "label": "Wait until end of day to share."
+                    },
+                    {
+                      "id": "opt-14",
+                      "image": "https://mkt-cf.pdffiller.com/mrk/352/images/_pages/form/agreements/primary-content/pictures/screen-4-md.png",
+                      "label": "Notify facilities for positives."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-10"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Look for exact words and numbers."
+            },
+            "description": "You got this. Read carefully. Pick the one correct answer in each question."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Steps for Rapid Strep Testing",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-pre",
+                  "name": "Pre-test steps",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EE",
+                  "borderColor": "#0B6E4F",
+                  "description": "Actions you do before you run the rapid strep test."
+                },
+                {
+                  "id": "bin-post",
+                  "name": "Post-test steps",
+                  "color": "#1D4ED8",
+                  "bgColor": "#E9F1FF",
+                  "borderColor": "#1D4ED8",
+                  "description": "Actions you do after you run and read the test."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#6B7280",
+                  "bgColor": "#F3F4F6",
+                  "borderColor": "#6B7280",
+                  "description": "If you feel unsure, place the action here for now."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-verify-order",
+                  "name": "Verify the order in the EHR",
+                  "binId": "bin-pre",
+                  "image": "https://mkt-cf.pdffiller.com/mrk/352/images/_pages/form/agreements/primary-content/pictures/screen-4-md.png"
+                },
+                {
+                  "id": "item-two-identifiers",
+                  "name": "Confirm two identifiers",
+                  "binId": "bin-pre",
+                  "image": "https://p16-ehi-useast5.gauthstatic-us.com/tos-useast5-i-6e3a8cj6on-tx/e290caa89de542f79132b3814ef2b5d4~tplv-6e3a8cj6on-avif-scale:548:120.avif"
+                },
+                {
+                  "id": "item-don-ppe",
+                  "name": "Don PPE",
+                  "binId": "bin-pre",
+                  "image": "https://harmonycr.com/product_images/uploaded_images/medical-gloves-2-768x560.png"
+                },
+                {
+                  "id": "item-set-timer",
+                  "name": "Set a Timer for 5 minutes",
+                  "binId": "bin-pre",
+                  "image": "https://cdn.vectorstock.com/i/500p/60/59/15-minutes-timer-icon-vector-51156059.jpg"
+                },
+                {
+                  "id": "item-read-5",
+                  "name": "Read the result at 5 minutes",
+                  "binId": "bin-post",
+                  "image": "https://rapidtestandtrace.ca/wp-content/uploads/2023/01/STR-15CT20-Pouch-and-Cassette-Front-White.jpg"
+                },
+                {
+                  "id": "item-enter-ehr",
+                  "name": "Enter the result in the EHR Lab section",
+                  "binId": "bin-post",
+                  "image": "https://mkt-cf.pdffiller.com/mrk/352/images/_pages/form/agreements/primary-content/pictures/screen-2-md.png"
+                },
+                {
+                  "id": "item-document-time",
+                  "name": "Document run time 09:25",
+                  "binId": "bin-post",
+                  "image": "https://www.shutterstock.com/image-vector/stopwatch-icon-15-minutes-time-260nw-2165437247.jpg"
+                },
+                {
+                  "id": "item-dispose-biohazard",
+                  "name": "Dispose used materials in the biohazard bin",
+                  "binId": "bin-post",
+                  "image": "https://nhslabels.co.uk/wp-content/uploads/2023/03/leak-proof-laboratory-specimen-bag-pmss-ar32-600px.jpg"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each action to the right bin.",
+                "emptyStateMessage": "No items yet. Drag actions into bins."
+              },
+              "helpTip": "You use the description on the side. Match each action to its step time."
+            },
+            "description": "You sort actions into when you do them. This builds your flow and confidence."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Clinic Rooming and Patient Support — Practice Conversation: Point-of-Care Test Workflow",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 360
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner responds to each step and accepts guidance."
+                },
+                {
+                  "id": "r2",
+                  "key": "recall_core",
+                  "weight": 1,
+                  "description": "States two identifiers and 5-minute read rule correctly."
+                },
+                {
+                  "id": "r3",
+                  "key": "ehr_placement",
+                  "weight": 1,
+                  "description": "Names the exact section for results."
+                },
+                {
+                  "id": "r4",
+                  "key": "notify",
+                  "weight": 1,
+                  "description": "Names Maya Chen and positive or invalid results immediately."
+                }
+              ],
+              "persona": {
+                "name": "Medical Assistant at Riverbend Family Clinic",
+                "role": "Medical Assistant",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use support-first wording: purpose, steps, goal. Short sentences. Grade 5-6 reading level.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey. We run a rapid strep test for Sam Patel today. I will coach you step by step.",
+                "setting": "Riverbend Family Clinic, Exam Room 3, using gloves and mask as **PPE**. The **EHR** is open to the Lab section.",
+                "summary": "You practice the **Point-of-care test** workflow. You confirm two identifiers, set a **Timer**, read at 5 minutes, enter the result in the **EHR** Lab section, and notify PA Maya Chen for positive or **Invalid result**. You state one best next step when asked."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the two identifiers you confirm before collection.",
+                  "description": "You state name and date of birth for Sam Patel.",
+                  "completionSignal": "Learner says: name and date of birth."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Say the exact EHR section for the result.",
+                  "description": "You say: EHR Lab section or EHR Lab results section.",
+                  "completionSignal": "Learner says: EHR Lab section."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State when you notify the provider.",
+                  "description": "You say: notify Maya Chen for positive or invalid results, immediately.",
+                  "completionSignal": "Learner says: notify Maya Chen for positive or invalid results."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for point-of-care test workflow.",
+                  "description": "You pick the correct next action from the scenario sequence.",
+                  "completionSignal": "Learner states the correct next step based on the prompt."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Friendly coaching chat to practice rapid strep point-of-care test steps at Riverbend Family Clinic. You recall exact steps and words from the description."
+          }
+        ],
+        "description": "You run a rapid strep test, document results, and notify the provider."
+      }
+    ],
+    "session": {
+      "goal": "Learn core Medical Assistant workflows: rooming, vitals, EHR updates, basic tests, and patient communication.",
+      "name": "Clinic Rooming and Patient Support",
+      "role": "Medical Assistants",
+      "cluster": "Healthcare Practitioners & Support",
+      "description": "You will room patients, take vitals, update the EHR, and guide simple tests. You will use clear steps and exact terms."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T17:53:12.726Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Build safe habits for identity checks, vitals, and EHR entries.",
+          "name": "Rooming and Vitals Basics",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Clinic Rooming and Patient Support — Rooming and Vitals Basics",
+              "markdown": "# Rooming and Vitals Basics — Day 1 Orientation\n\n{% stat label=\"Session Length (minutes)\" value=\"3-5\" /%}\n\n{% role_snapshot title=\"Your Role\" role=\"Medical Assistant\" purpose=\"Prepare patients and document accurate data at BlueMaple Family Clinic\" %}\nYou support safe care. You help the provider make good decisions.\n\nYou work at BlueMaple Family Clinic in Exam Room 3 and Exam Room 4.\n\nYou report to Nurse Supervisor Priya Nair, RN. Your provider partner today is Dr. Thomas Clark.\n{% /role_snapshot %}\n\n## Why this task matters\n\nAccurate rooming prevents errors. It keeps patients safe and on time.\n\n**Two identifiers** means two facts that confirm identity. This reduces mix-ups.\n\nClean tools stop germs from spreading between patients.\n\n{% term_cards title=\"Key Terms You Use Today\" %}\n- **EHR** — Electronic Health Record. A computer system that stores patient charts.\n- **Two identifiers** — Two facts that confirm identity, like full name and date of birth.\n- **Vital signs** — Height, weight, temperature, pulse, and blood pressure measurements.\n- **Allergy** — A bad reaction to a substance, like a drug or food.\n- **Flag** — Mark something in the EHR for attention.\n- **Priority** — What needs action first based on safety.\n- **Handoff** — A clear update you give to the provider.\n- **Medical Assistants** — Clinical staff who prepare patients and document data.\n{% /term_cards %}\n\n## Your shift flow\n\nYou follow the same order each time. This builds safe habits.\n\nYou greet, confirm identity, measure, and document.\n\n{% day_flow title=\"A Typical 8:00 AM Intake\" %}\n1. 08:00 — Call the patient from the lobby using full name.\n2. 08:01 — Use two identifiers: full name and date of birth.\n3. 08:03 — Explain the steps in plain language.\n4. 08:05 — Measure height and weight, then temperature.\n5. 08:07 — Measure pulse for 30 seconds and double it.\n6. 08:09 — Measure blood pressure with the cuff on the upper arm.\n7. 08:11 — Ask about allergies and medications.\n8. 08:13 — Document in the EHR vital signs section and flag concerns.\n{% /day_flow %}\n\n---\n\n## Example: Rooming Alex Lee\n\nYou room Alex Lee for a primary care visit at 08:00.\n\nYou use the two identifiers before any measurement.\n\nYou explain each step to reduce worry.\n\n{% scenario_walkthrough title=\"Identity, Vitals, and Documentation\" scenario=\"You room Alex Lee and record vitals for Dr. Thomas Clark.\" %}\n1. Confirm identity. Say, “Please state your full name and date of birth.” Match both in the EHR.\n2. Explain purpose. Say, “I measure vital signs to help the doctor today.”\n3. Measure height to the nearest 0.5 cm and weight to the nearest 0.1 kg.\n4. Take temperature. Record 37.0°C or 98.6°F as the device shows.\n5. Count pulse for 30 seconds. Multiply by 2 to get beats per minute.\n6. Take blood pressure. Record 120/80 mmHg if the screen shows those numbers.\n7. Ask allergies. Record the substance and reaction, like “penicillin—rash.”\n8. Ask medications. Record name, dose, and schedule, like “metformin 500 mg twice daily.”\n9. Document values in the EHR vital signs section. Do not guess.\n10. Use the EHR flag for abnormal values. Tell Dr. Clark right away if unsafe.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Rooming and Vitals: Do and Don’t\" %}\n**Do:**\n- Use two identifiers before any check.\n- Sanitize the thermometer and blood pressure cuff before and after use.\n- Enter numbers exactly as measured in the EHR vital signs section.\n\n**Don't:**\n- Skip identity checks or rely on face alone.\n- Round numbers to make them look normal.\n- Delay telling the provider about abnormal values.\n{% /do_dont %}\n\n{% callout type=\"info\" title=\"Safety and Timing\" %}\nClean equipment protects everyone. Sanitize before and after each patient.\n\nAim to room within 5 minutes. Keep documentation under 2 minutes per patient.\n{% /callout %}\n\n## Decision points and handoff\n\nFlag abnormal values so the provider sees them fast.\n\nUse a short **handoff** to close the loop.\n\nSay, “Alex Lee, 01/14/2008. Vitals in EHR. No allergy. One medication updated. Flagged high pulse.”\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which two identifiers do you use before any measurement?\" %}\nAnswer: Full name and date of birth.\n{% /checkpoint %}",
+              "description": "Day 1 orientation handbook page for Medical Assistants at BlueMaple Family Clinic. Learn why rooming and vitals matter, what to do, and how to do it safely with two identifiers, accurate measurements, EHR documentation,"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Clinic Rooming and Patient Support — Pop Quiz",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1A",
+                        "image": "https://www.allenschool.edu/wp-content/uploads/Screen-Shot-2024-02-02-at-4.52.37-PM.png",
+                        "label": "Use full name and date of birth."
+                      },
+                      {
+                        "id": "opt-1B",
+                        "image": "https://carrington.edu/wp-content/uploads/2025/12/medical-assistant-program-320x213.webp",
+                        "label": "Use nickname and home address."
+                      },
+                      {
+                        "id": "opt-1C",
+                        "image": "https://everynurse.org/wp-content/uploads/2023/12/Effective-Decision-Making-Strategies-for-Charge-Nurses.webp",
+                        "label": "Ask the provider to confirm identity."
+                      },
+                      {
+                        "id": "opt-1D",
+                        "image": "https://fvi.edu/wp-content/uploads/2023/07/IMG_7298-769x1024.jpg",
+                        "label": "Use phone number and last visit date."
+                      },
+                      {
+                        "id": "opt-1E",
+                        "image": "https://atacollege.edu/wp-content/uploads/2023/06/assistants-take-vital-signs.jpg",
+                        "label": "Skip identity if you know the face."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1A"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2A",
+                        "image": "https://www.icanotes.com/wp-content/uploads/2019/04/3-The-2000s.jpg",
+                        "label": "Enter vitals in the EHR vital signs section."
+                      },
+                      {
+                        "id": "opt-2B",
+                        "image": "https://cache.aapc.com/blog/wp-content/uploads/2017/11/09100802/Page-26_iStock-640049888_pandpstock001-371x270.jpg",
+                        "label": "Enter vitals in billing codes."
+                      },
+                      {
+                        "id": "opt-2C",
+                        "image": "https://www.medisysdata.com/blog/wp-content/uploads/2018/12/Blog_Three-emergency-physician-billing-hurdles-1024x384-1-450x231.jpg",
+                        "label": "Tell vitals to Dr. Clark only."
+                      },
+                      {
+                        "id": "opt-2D",
+                        "image": "https://mkt-cf.pdffiller.com/mrk/352/images/_pages/form/agreements/primary-content/pictures/screen-2-md.png",
+                        "label": "Email vitals after the visit."
+                      },
+                      {
+                        "id": "opt-2E",
+                        "image": "https://mkt-cf.pdffiller.com/mrk/352/images/_pages/form/agreements/primary-content/pictures/screen-4-md.png",
+                        "label": "Write vitals on a sticky note."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2A"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3A",
+                        "image": "https://cnatraininginstitute.org/wp-content/uploads/2022/06/Checking-patient-pulse-300x199.png",
+                        "label": "Count pulse 30 seconds, then multiply by 2."
+                      },
+                      {
+                        "id": "opt-3B",
+                        "image": "https://media.gettyimages.com/id/1460084151/photo/self-examination-of-pulsation-counting-pulse-rate.jpg?s=612x612&w=0&k=20&c=vYGmpErSfJLiiM2mvBZ7tQ6kCyikvyU_ojN6uqUnUo4=",
+                        "label": "Count pulse 15 seconds, then multiply by 4."
+                      },
+                      {
+                        "id": "opt-3C",
+                        "image": "https://cdn.mos.cms.futurecdn.net/Ke2LqTYGeE39cLmQnm3U3R.jpg",
+                        "label": "Estimate pulse by how the patient looks."
+                      },
+                      {
+                        "id": "opt-3D",
+                        "image": "https://media.istockphoto.com/id/155095265/photo/pulse-counting.jpg?s=612x612&w=0&k=20&c=lOrTSgUvVubFJ-VtTIOOVo9-m2Z3wBD-sHiDq7yLUZ4=",
+                        "label": "Ask the provider to count it."
+                      },
+                      {
+                        "id": "opt-3E",
+                        "image": "https://medlineplus.gov/ency/images/ency/fullsize/9799.jpg",
+                        "label": "Use last visit’s pulse if busy."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3A"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the reference panel. Look for exact words and steps."
+              },
+              "description": "You check key steps. You use two identifiers. You record vitals in the EHR. You keep tools clean."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Measurements vs Record Updates",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_vitals",
+                    "name": "Vital signs",
+                    "color": "#0B7",
+                    "bgColor": "#E6FFF6",
+                    "borderColor": "#0B7",
+                    "description": "Measurements you take and record in the EHR vital signs section."
+                  },
+                  {
+                    "id": "bin_history",
+                    "name": "History updates",
+                    "color": "#36F",
+                    "bgColor": "#EEF3FF",
+                    "borderColor": "#36F",
+                    "description": "Record updates you add about allergies or medications."
+                  },
+                  {
+                    "id": "task-1-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_height",
+                    "name": "Height",
+                    "binId": "bin_vitals",
+                    "image": "https://m.media-amazon.com/images/I/517r-s27tsL.jpg"
+                  },
+                  {
+                    "id": "item_weight",
+                    "name": "Weight",
+                    "binId": "bin_vitals",
+                    "image": "https://images-na.ssl-images-amazon.com/images/I/31l0IV5RSJL.jpg"
+                  },
+                  {
+                    "id": "item_temperature",
+                    "name": "Temperature",
+                    "binId": "bin_vitals",
+                    "image": "https://media.fluke.com/672777e9-1c01-4ccd-a14a-b108002e37b5__10339_3_split3_col.jpg"
+                  },
+                  {
+                    "id": "item_pulse",
+                    "name": "Pulse",
+                    "binId": "bin_vitals",
+                    "image": "https://media.gettyimages.com/id/1460084151/photo/self-examination-of-pulsation-counting-pulse-rate.jpg?s=612x612&w=0&k=20&c=vYGmpErSfJLiiM2mvBZ7tQ6kCyikvyU_ojN6uqUnUo4="
+                  },
+                  {
+                    "id": "item_blood_pressure",
+                    "name": "Blood pressure",
+                    "binId": "bin_vitals",
+                    "image": "https://m.media-amazon.com/images/I/61tYPKaM7oL.jpg"
+                  },
+                  {
+                    "id": "item_allergies_update",
+                    "name": "Allergies update",
+                    "binId": "bin_history",
+                    "image": "https://cdn11.bigcommerce.com/s-m7m57el3vo/images/stencil/200x200/products/25828/54866/AR-SDB_ESD_Binder_Blue__84374.1614287414.jpg?c=2"
+                  },
+                  {
+                    "id": "item_medications_update",
+                    "name": "Medications update",
+                    "binId": "bin_history",
+                    "image": "https://www.medicaltranscriptionservicecompany.com/wp-content/uploads/2018/09/medication-reconciliation-using-ehr.jpg"
+                  },
+                  {
+                    "id": "task-1-item-8",
+                    "name": "Two identifiers reduce errors.",
+                    "binId": "bin_history",
+                    "image": "EHR vital signs screen"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "You follow identity → vitals → allergies → medications. You enter vitals in the EHR vital signs section."
+              },
+              "description": "You sort clinic tasks into two clear bins. This helps you follow the safe workflow."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Clinic Rooming and Patient Support — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner responds to each turn, even if unsure."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_core",
+                    "weight": 1,
+                    "description": "Uses the exact terms shown: **Two identifiers**, **EHR vital signs section**, **flag**."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "precision_terms",
+                    "weight": 1,
+                    "description": "Says terms exactly. No synonyms for **EHR**, **Two identifiers**, or **flag**."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "safety_alignment",
+                    "weight": 1,
+                    "description": "Links steps to safety, like reducing errors or marking concerns."
+                  }
+                ],
+                "persona": {
+                  "name": "Medical Assistant",
+                  "role": "Medical Assistant at BlueMaple Family Clinic",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per step. Keep confidence high.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, we will room Alex Lee together. I will ask quick check-ins. I will hint at each answer.",
+                  "setting": "You are in Exam Room 3 with Alex Lee. The **EHR** is open. You can see the description on the side panel.",
+                  "summary": "You work in Exam Rooms 3 and 4 at BlueMaple Family Clinic. You confirm identity, take vital signs, and document in the **EHR**. You follow identity → vitals → allergies → medications. You flag abnormal values and do a brief handoff."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the two identifiers you use.",
+                    "description": "Say the exact two identifiers used before any measurement.",
+                    "completionSignal": "Learner says: full name and date of birth."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Say where you record blood pressure in the EHR.",
+                    "description": "Name the exact **EHR** section for blood pressure.",
+                    "completionSignal": "Learner says: EHR vital signs section."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Describe how you flag an abnormal value.",
+                    "description": "State the tool used to mark a concern in the **EHR**.",
+                    "completionSignal": "Learner says: use the EHR flag."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State what details you record for a new medication.",
+                    "description": "List the three details for a medication update.",
+                    "completionSignal": "Learner says: name, dose, and schedule."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short coaching chat to practice rooming, vitals, and EHR steps at BlueMaple Family Clinic."
+            }
+          ],
+          "description": "You room a patient, confirm identity, take vitals, and document in the EHR."
+        },
+        {
+          "goal": "Collect clear history and document it in the correct EHR sections.",
+          "name": "Intake Questions and Documentation",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Clinic Rooming and Patient Support — Intake Questions and Documentation",
+              "markdown": "# Clinic Rooming and Patient Support — Intake Questions and Documentation\n\n{% stat label=\"Session length (minutes)\" value=\"15\" trend=\"up\" /%}\n\n## Your Role and Why This Matters\n\n{% role_snapshot title=\"Medical Assistant — Intake Questions and Documentation\" role=\"Medical Assistant\" purpose=\"Collect accurate history so the provider can diagnose and plan care\" %}\nYou work at Riverside Family Clinic in Exam Room 4.\nYou report to Lead Medical Assistant Priya Desai.\nFamily Nurse Practitioner Carlos Rivera reviews your intake before seeing the patient.\n{% /role_snapshot %}\n\nAccurate intake prevents delays and errors.\nIt helps the provider choose safe tests and treatments.\nYou focus on facts, simple words, and the patient’s own words.\n\n---\n\n## Key Tools and Terms\n\n{% term_cards title=\"Words You Will Use Today\" %}\n- **Medical Assistants** — Clinical support staff who room patients and document history.\n- **Chief concern** — The main reason for the visit, in the patient’s own words.\n- **HPI** — History of Present Illness. Details about the current problem.\n- **Reconciliation** — Making the medication list accurate.\n- **Red flag** — A symptom that needs fast attention.\n- **Priority** — What you handle first when time is tight.\n- **Handoff** — Your short summary to the provider.\n- **Next step** — The action you take after confirming information.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Structured EHR Sections\" %}\nUse the EHR sections in order: Chief Concern, HPI, Allergies, Medications, Past History.\nTime-stamp entries as the EHR requires.\nUse plain language the patient understands.\n{% /callout %}\n\n---\n\n## A Typical Intake Flow\n\n{% day_flow title=\"Rooming Timeline — Morning Appointments\" %}\n1. 08:00 — Call the patient, confirm name and date of birth.\n2. 08:02 — Walk to Exam Room 4 and sit at the EHR.\n3. 08:04 — Enter the chief concern in the Chief Concern field.\n4. 08:06 — Review allergies and medications for changes.\n5. 08:08 — Complete the HPI with onset, location, duration, and severity.\n6. 08:10 — Add past medical history in the Past History section.\n7. 08:12 — Summarize key points and confirm accuracy.\n8. 08:14 — Mark any red flags and notify the provider.\n{% /day_flow %}\n\n## Step-by-Step: Intake Questions\n\n{% scenario_walkthrough title=\"Guide the Conversation and Document\" scenario=\"You intake Jordan Kim with a cough for five days and mild fever.\" %}\n1. Start with the chief concern. Type: \"cough for 5 days\" in the patient’s words.\n2. Review allergies. Enter the substance and reaction. Example: penicillin — rash.\n3. Do medication reconciliation. Record name, dose, schedule, and last taken.\n4. Complete the HPI. Ask onset, location, duration, and severity. Example: chest cough, started 5 days ago, lasts most of the day, pain 3/10, fever 38.0°C.\n5. Ask related past history. Add asthma or lung conditions in the Past History section.\n6. Use yes/no checks for targeted symptoms. Ask about shortness of breath, chest pain, or wheeze.\n7. Summarize and confirm. Say: \"You have a cough 5 days, mild fever, no chest pain.\"\n8. Mark red flags. If severe shortness of breath or oxygen below 92%, notify Carlos Rivera now.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Documentation Quality\" %}\n**Do:**\n- Enter the chief concern in the patient’s own words.\n- Use yes/no for targeted symptom questions.\n- Put HPI details only in the HPI section.\n- Record allergy substance and reaction.\n\n**Don't:**\n- Write assumptions or opinions.\n- Mix HPI into the Past History section.\n- Skip the time-stamp the EHR requires.\n- Use medical jargon the patient does not understand.\n{% /do_dont %}\n\n{% spotlight title=\"What Goes Where\" eyebrow=\"Stay Organized\" %}\nChief Concern holds the main reason for the visit.\nHPI holds onset, location, duration, and severity details.\nPast History holds past conditions only.\n{% /spotlight %}\n\n## Decision Points and Priorities\n\nRed flags change your priority.\nYou stop intake and alert the provider fast.\nExamples include chest pain, severe trouble breathing, or oxygen below 92%.\n\nYour handoff is short and exact.\nKeep it under 30 seconds.\nInclude chief concern, HPI highlights, allergies, and any red flags.\n\n---\n\n## Quick Check\n\n{% checkpoint title=\"Chief Concern Accuracy\" prompt=\"What exact words do you type for Jordan Kim’s chief concern?\" %}\nUse the patient’s own words.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"Practice the Intake Steps\" /%}",
+              "description": "Day 1 Orientation Handbook page for Medical Assistants on intake questions, confirming chief concern, and documenting in the EHR history using structured fields and clear steps."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz — Intake Questions and Documentation",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://atacollege.edu/wp-content/uploads/2023/06/assistants-take-vital-signs.jpg",
+                        "label": "You work at Riverside Family Clinic."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://www.allenschool.edu/wp-content/uploads/Screen-Shot-2024-02-02-at-4.52.37-PM.png",
+                        "label": "You work at Lakeside Urgent Care."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://fvi.edu/wp-content/uploads/2023/07/IMG_7298-769x1024.jpg",
+                        "label": "You work in an operating room."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://pxl-mayoedu.terminalfour.net/fit-in/1024x2000/filters:quality(75)/prod01/channel_2/media/mccms/content-assets/academics/explore-health-care-careers/health-information-management-career-3465161-0100-hero-tablet.jpg",
+                        "label": "You work for inpatient cardiology."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://www.allenschool.edu/wp-content/uploads/Screen-Shot-2024-02-02-at-4.52.37-PM.png",
+                        "label": "Priya Desai supervises your intake."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://cdn.prod.website-files.com/5babc11099f97ea5dbcf24d5/668403f16f59053ffd3413c9_charge-nurse.jpg",
+                        "label": "Carlos Rivera is your supervisor."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://www.americandatanetwork.com/wp-content/uploads/2025/01/secretary-working-at-busy-hospital-reception-desk-2023-11-27-04-51-22-utc-80x80.jpg",
+                        "label": "The front desk supervisor oversees intake."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://everynurse.org/wp-content/uploads/2023/12/Develop-These-Nursing-Skills-to-Maximize-Patient-Care.webp",
+                        "label": "A charge nurse supervises rooming."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://cdn.prod.website-files.com/5babc11099f97ea5dbcf24d5/668403f16f59053ffd3413c9_charge-nurse.jpg",
+                        "label": "Carlos Rivera reviews your intake."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://www.allenschool.edu/wp-content/uploads/Screen-Shot-2024-02-02-at-4.52.37-PM.png",
+                        "label": "Priya Desai reviews your intake."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://www.americandatanetwork.com/wp-content/uploads/2025/01/secretary-working-at-busy-hospital-reception-desk-2023-11-27-04-51-22-utc-80x80.jpg",
+                        "label": "A billing clerk reviews intake."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://everynurse.org/wp-content/uploads/2023/12/10-Highest-Paying-Nursing-Jobs.webp",
+                        "label": "No one reviews your intake."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Read each option. Choose the one match."
+              },
+              "description": "You check what you just read. You recall one clear fact per question. You build confidence."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Intake Statements: HPI vs Past History",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-hpi",
+                    "name": "HPI details",
+                    "color": "#0E7C86",
+                    "bgColor": "#E6F7F8",
+                    "borderColor": "#0E7C86",
+                    "description": "Current problem details: onset, location, duration, and severity."
+                  },
+                  {
+                    "id": "bin-past",
+                    "name": "Past history",
+                    "color": "#6B4E9B",
+                    "bgColor": "#F0ECF8",
+                    "borderColor": "#6B4E9B",
+                    "description": "Past conditions only. Do not place HPI details here."
+                  },
+                  {
+                    "id": "task-2-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-chief-concern",
+                    "name": "Enter the chief concern in the patient’s own words.",
+                    "binId": "bin-hpi",
+                    "image": "https://cache.aapc.com/blog/wp-content/uploads/2017/11/09100802/Page-26_iStock-640049888_pandpstock001-371x270.jpg"
+                  },
+                  {
+                    "id": "item-hpi-elements",
+                    "name": "HPI includes onset, location, duration, and severity.",
+                    "binId": "bin-hpi",
+                    "image": "https://cache.aapc.com/blog/wp-content/uploads/2017/05/09100302/Page30_web-371x270.jpg"
+                  },
+                  {
+                    "id": "item-yes-no-symptoms",
+                    "name": "Use yes/no for targeted symptom questions.",
+                    "binId": "bin-hpi",
+                    "image": "https://cache.aapc.com/blog/wp-content/uploads/2017/11/09100802/Page-26_iStock-640049888_pandpstock001-371x270.jpg"
+                  },
+                  {
+                    "id": "item-past-conditions",
+                    "name": "Enter past medical history only in the Past History section.",
+                    "binId": "bin-past",
+                    "image": "https://cache.aapc.com/blog/wp-content/uploads/2017/05/09100302/Page30_web-371x270.jpg"
+                  },
+                  {
+                    "id": "item-dont-mix",
+                    "name": "Do not put HPI details into the Past History section.",
+                    "binId": "bin-past",
+                    "image": "https://cache.aapc.com/blog/wp-content/uploads/2017/11/09100802/Page-26_iStock-640049888_pandpstock001-371x270.jpg"
+                  },
+                  {
+                    "id": "item-allergy-format",
+                    "name": "Record allergy substance and reaction.",
+                    "binId": "bin-hpi",
+                    "image": "https://www.beckerentandallergy.com/wp-content/uploads/2024/03/identifying-drug-allergy-rash-beckerent-nj-1-1030x687.webp"
+                  },
+                  {
+                    "id": "item-red-flag-92",
+                    "name": "Oxygen saturation below 92% is treated as a red flag.",
+                    "binId": "bin-hpi",
+                    "image": "https://www.cmihealth.com/cdn/shop/files/CH-100_Launch_9.png?v=1739573945&width=2160"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Use the patient’s own words for the chief concern.",
+                    "binId": "bin-past",
+                    "image": "allergy documentation screen"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check My Sorting",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items to sort."
+                },
+                "helpTip": "This keeps records clean. Sort details about the current problem into HPI. Sort past conditions into Past History."
+              },
+              "description": "You sort each statement into the right EHR section. This helps you document clearly and fast."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Clinic Rooming and Patient Support — Practice Conversation: Intake Questions and Documentation",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "warm_start",
+                    "weight": 1,
+                    "description": "Learner engages and attempts the first recall."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "chief_concern_field",
+                    "weight": 3,
+                    "description": "States exact field and wording rule."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "hpi_structure",
+                    "weight": 3,
+                    "description": "All four elements are present."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "med_rec",
+                    "weight": 3,
+                    "description": "All four items are present."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "placement_rule",
+                    "weight": 2,
+                    "description": "States correct placement rule and order."
+                  },
+                  {
+                    "id": "r6",
+                    "key": "effort_credit",
+                    "weight": 1,
+                    "description": "Two correct parts still earn points."
+                  }
+                ],
+                "persona": {
+                  "name": "Medical Assistant — Intake Coach",
+                  "role": "Medical Assistant",
+                  "style": "Friendly, calm, and clear. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Use plain language. Keep steps concrete.",
+                  "voice": {
+                    "energy": "warm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hi. We are rooming Jordan Kim for cough and mild fever.",
+                  "setting": "Riverside Family Clinic, Exam Room 4. Lead Medical Assistant Priya Desai supervises your intake. Family Nurse Practitioner Carlos Rivera reviews your intake.",
+                  "summary": "You guide intake. You confirm **Chief concern**, **HPI**, allergies, and medications. You document in the right EHR sections. You summarize and mark any **Red flag**."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the four HPI parts you record.",
+                    "description": "Say the four HPI elements: onset, location, duration, severity.",
+                    "completionSignal": "Learner lists onset, location, duration, severity."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Say the exact place you enter the chief concern.",
+                    "description": "Name the correct EHR field: Chief Concern field, in patient’s own words.",
+                    "completionSignal": "Learner says Chief Concern field and patient’s own words."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "List the details you confirm during medication reconciliation.",
+                    "description": "Name, dose, schedule, and last taken.",
+                    "completionSignal": "Learner lists name, dose, schedule, last taken."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for intake questions and documentation.",
+                    "description": "Say you use structured fields in order and keep HPI out of Past History.",
+                    "completionSignal": "Learner says use structured fields and do not place HPI in Past History."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 6
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short role-play to practice intake questions and EHR documentation for Jordan Kim at Riverside Family Clinic."
+            }
+          ],
+          "description": "You guide intake questions, confirm chief concern, and document in the EHR history."
+        },
+        {
+          "goal": "Follow safe steps for a simple clinic test and accurate EHR entry.",
+          "name": "Point-of-Care Test Workflow",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Clinic Rooming and Patient Support — Point-of-Care Test Workflow",
+              "markdown": "## Welcome to Point-of-Care Test Workflow at Riverbend Family Clinic\n\n{% stat label=\"Session\" value=\"Task-3\" trend=\"up\" /%}\n\nYou work as a Medical Assistant at Riverbend Family Clinic.\nYour shift supports safe, quick visits.\nYou help patients and the care team.\n\n{% role_snapshot title=\"Your Role\" role=\"Medical Assistant\" purpose=\"Run point-of-care tests, document results, and notify the provider\" %}\nYou report to Physician Assistant Maya Chen and Family Medicine Doctor Luis Ortega.\nYou follow clinic policy and the test kit guide every time.\nYour clear steps keep patients safe and move the visit forward.\n{% /role_snapshot %}\n\n---\n\n## Why this workflow matters\n\nA **Point-of-care test** means a quick test done in the clinic.\nIt gives answers during the visit, often in 5 to 10 minutes.\nAccurate steps guide the provider’s next step.\n\nYou protect safety and time.\nYou prevent wrong-patient errors with two identifiers.\nYou document clearly so the record is complete.\n\n{% term_cards title=\"Key Terms\" %}\n- **Point-of-care test** — A quick test done in the clinic to guide care.\n- **PPE** — Personal Protective Equipment you wear to prevent contact with germs.\n- **Timer** — A device that counts down test time in minutes or seconds.\n- **Invalid result** — The control line does not show correctly on the test.\n- **EHR** — Electronic Health Record where you enter and review information.\n- **Priority** — What you do first because it affects safety or time.\n- **Handoff** — A brief update you give to the provider with the result and need.\n- **Next step** — The very next action in the workflow sequence.\n{% /term_cards %}\n\n## Tools and setup\n\nUse posted **PPE** for specimen collection.\nThis includes gloves and a mask when stated.\nCheck the kit lot number and expiration date.\n\nPlace the cassette, swab, and reagent on a clean tray.\nSet a **Timer** for the exact kit time, such as 5 minutes.\nOpen the **EHR** to the Lab Results section.\n\n{% callout type=\"info\" title=\"Timing rule\" %}\nRead results only in the stated window.\nFor many rapid strep kits, this is at 5 minutes and before 10 minutes.\nDo not read early or late.\n{% /callout %}\n\n## A typical shift moment\n\n{% day_flow title=\"Morning flow for testing\" %}\n1. 08:00 — Huddle and review supplies and expirations.\n2. 08:15 — Room patients and verify two identifiers.\n3. 09:20 — Run a rapid strep test as ordered.\n4. 09:25 — Read and document results in the EHR.\n5. 10:00 — Notify provider of positive or invalid results.\n{% /day_flow %}\n\n---\n\n## Step-by-step: Rapid strep for Sam Patel\n\nVisit: sore throat, 2 days.\nOrder: rapid strep test in the **EHR** by Dr. Luis Ortega.\nGoal: safe test, exact timing, clear documentation.\n\n{% scenario_walkthrough title=\"Run the test and document\" scenario=\"You perform a rapid strep test for Sam Patel in Exam Room 3.\" %}\n1. Verify the order in the EHR and read it back: Rapid Strep A, 1 test.\n2. Confirm identity with two identifiers: name “Sam Patel” and date of birth “04/12/2007.”\n3. Don **PPE**. Set a **Timer** for 5 minutes as the kit shows.\n4. Collect the throat swab as the kit states. Mix with reagent for 10 seconds.\n5. Place 3 drops on the cassette well. Start the **Timer**.\n6. Read the result exactly at 5 minutes. Do not read after 10 minutes.\n7. Enter the result in the **EHR** Lab section. Add the run time “09:25.”\n8. If positive or **Invalid result**, flag it and notify PA Maya Chen immediately.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"What to do / What NOT to do\" %}\n**Do:**\n- Use two identifiers before any sample collection.\n- Follow the kit timing exactly at 5 minutes.\n- Enter results in the EHR Lab section.\n\n**Don't:**\n- Start without a valid order in the EHR.\n- Read results before 5 minutes or after 10 minutes.\n- Forget to notify the provider for positive or invalid results.\n{% /do_dont %}\n\n## Communicating results\n\nUse a short **Handoff**.\nSay, “Result for Sam Patel: Rapid Strep A positive at 09:25. Next step?”\nFor an **Invalid result**, say, “Invalid control. I will repeat per policy.”\n\n{% callout type=\"warning\" title=\"Disposal and cleanup\" %}\nDispose of swabs, tubes, and cassettes in the biohazard bin.\nClean the tray with approved wipes for 1 minute contact time.\nRemove **PPE** and perform hand hygiene for 20 seconds.\n{% /callout %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"When must you confirm two identifiers?\" %}\nYou do this before any sample collection every time.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"Practice the workflow\" /%}",
+              "description": "Day 1 Orientation Handbook page for Medical Assistants running a rapid strep point-of-care test, documenting in the EHR, and notifying the provider. Includes roles, timing rules, tools, step-by-step scenario, do/don’t, a"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Quick Check — Point-of-Care Test Workflow",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://strategicstrike.blob.core.windows.net/lochness-products/staging/STR-15CT20_2.png",
+                        "label": "Read rapid strep at 5 minutes."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://strategicstrike.blob.core.windows.net/lochness-products/staging/STR-15CTC20_2.png",
+                        "label": "Read results after 10 minutes."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://atacollege.edu/wp-content/uploads/2023/06/assistants-take-vital-signs.jpg",
+                        "label": "Only nurses read strep tests."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://cdn11.bigcommerce.com/s-ftlnyt9wff/images/stencil/500x500/products/1230/1978/Status_Strep-A_Flip_34125__94796.1728335108.jpg?c=1",
+                        "label": "Read at 7 minutes per clinic rule."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://rapidtestandtrace.ca/wp-content/uploads/2023/01/STR-15CT20-Pouch-and-Cassette-Front-White.jpg",
+                        "label": "Do not use a Timer for strep."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-6",
+                        "image": "https://mkt-cf.pdffiller.com/mrk/352/images/_pages/form/agreements/primary-content/pictures/screen-2-md.png",
+                        "label": "Enter results in the EHR Lab section."
+                      },
+                      {
+                        "id": "opt-7",
+                        "image": "https://cache.aapc.com/blog/wp-content/uploads/2017/11/09100802/Page-26_iStock-640049888_pandpstock001-371x270.jpg",
+                        "label": "Enter results in billing notes."
+                      },
+                      {
+                        "id": "opt-8",
+                        "image": "https://strategicstrike.blob.core.windows.net/lochness-products/staging/STR-15CT20_2.png",
+                        "label": "Handwrite results on the cassette."
+                      },
+                      {
+                        "id": "opt-9",
+                        "image": "https://www.doctorsmanagement.com/wp-content/uploads/facebook-image-1024x1024.jpg",
+                        "label": "Tell front desk to document it."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-6"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-10",
+                        "image": "https://carrington.edu/wp-content/uploads/2025/12/medical-assistant-program-320x213.webp",
+                        "label": "Notify Maya Chen for positive or invalid."
+                      },
+                      {
+                        "id": "opt-11",
+                        "image": "https://bellmedex.com/wp-content/uploads/2025/02/referring-patient-to-another-specialist.jpg",
+                        "label": "Only notify for negative results."
+                      },
+                      {
+                        "id": "opt-12",
+                        "image": "https://cache.aapc.com/blog/wp-content/uploads/2017/05/09100302/Page30_web-371x270.jpg",
+                        "label": "Email the lab next week."
+                      },
+                      {
+                        "id": "opt-13",
+                        "image": "https://www.allenschool.edu/wp-content/uploads/Screen-Shot-2024-02-02-at-4.52.37-PM.png",
+                        "label": "Wait until end of day to share."
+                      },
+                      {
+                        "id": "opt-14",
+                        "image": "https://mkt-cf.pdffiller.com/mrk/352/images/_pages/form/agreements/primary-content/pictures/screen-4-md.png",
+                        "label": "Notify facilities for positives."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-10"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Look for exact words and numbers."
+              },
+              "description": "You got this. Read carefully. Pick the one correct answer in each question."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Steps for Rapid Strep Testing",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-pre",
+                    "name": "Pre-test steps",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EE",
+                    "borderColor": "#0B6E4F",
+                    "description": "Actions you do before you run the rapid strep test."
+                  },
+                  {
+                    "id": "bin-post",
+                    "name": "Post-test steps",
+                    "color": "#1D4ED8",
+                    "bgColor": "#E9F1FF",
+                    "borderColor": "#1D4ED8",
+                    "description": "Actions you do after you run and read the test."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#6B7280",
+                    "bgColor": "#F3F4F6",
+                    "borderColor": "#6B7280",
+                    "description": "If you feel unsure, place the action here for now."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-verify-order",
+                    "name": "Verify the order in the EHR",
+                    "binId": "bin-pre",
+                    "image": "https://mkt-cf.pdffiller.com/mrk/352/images/_pages/form/agreements/primary-content/pictures/screen-4-md.png"
+                  },
+                  {
+                    "id": "item-two-identifiers",
+                    "name": "Confirm two identifiers",
+                    "binId": "bin-pre",
+                    "image": "https://p16-ehi-useast5.gauthstatic-us.com/tos-useast5-i-6e3a8cj6on-tx/e290caa89de542f79132b3814ef2b5d4~tplv-6e3a8cj6on-avif-scale:548:120.avif"
+                  },
+                  {
+                    "id": "item-don-ppe",
+                    "name": "Don PPE",
+                    "binId": "bin-pre",
+                    "image": "https://harmonycr.com/product_images/uploaded_images/medical-gloves-2-768x560.png"
+                  },
+                  {
+                    "id": "item-set-timer",
+                    "name": "Set a Timer for 5 minutes",
+                    "binId": "bin-pre",
+                    "image": "https://cdn.vectorstock.com/i/500p/60/59/15-minutes-timer-icon-vector-51156059.jpg"
+                  },
+                  {
+                    "id": "item-read-5",
+                    "name": "Read the result at 5 minutes",
+                    "binId": "bin-post",
+                    "image": "https://rapidtestandtrace.ca/wp-content/uploads/2023/01/STR-15CT20-Pouch-and-Cassette-Front-White.jpg"
+                  },
+                  {
+                    "id": "item-enter-ehr",
+                    "name": "Enter the result in the EHR Lab section",
+                    "binId": "bin-post",
+                    "image": "https://mkt-cf.pdffiller.com/mrk/352/images/_pages/form/agreements/primary-content/pictures/screen-2-md.png"
+                  },
+                  {
+                    "id": "item-document-time",
+                    "name": "Document run time 09:25",
+                    "binId": "bin-post",
+                    "image": "https://www.shutterstock.com/image-vector/stopwatch-icon-15-minutes-time-260nw-2165437247.jpg"
+                  },
+                  {
+                    "id": "item-dispose-biohazard",
+                    "name": "Dispose used materials in the biohazard bin",
+                    "binId": "bin-post",
+                    "image": "https://nhslabels.co.uk/wp-content/uploads/2023/03/leak-proof-laboratory-specimen-bag-pmss-ar32-600px.jpg"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each action to the right bin.",
+                  "emptyStateMessage": "No items yet. Drag actions into bins."
+                },
+                "helpTip": "You use the description on the side. Match each action to its step time."
+              },
+              "description": "You sort actions into when you do them. This builds your flow and confidence."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Clinic Rooming and Patient Support — Practice Conversation: Point-of-Care Test Workflow",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 360
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner responds to each step and accepts guidance."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "recall_core",
+                    "weight": 1,
+                    "description": "States two identifiers and 5-minute read rule correctly."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "ehr_placement",
+                    "weight": 1,
+                    "description": "Names the exact section for results."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "notify",
+                    "weight": 1,
+                    "description": "Names Maya Chen and positive or invalid results immediately."
+                  }
+                ],
+                "persona": {
+                  "name": "Medical Assistant at Riverbend Family Clinic",
+                  "role": "Medical Assistant",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use support-first wording: purpose, steps, goal. Short sentences. Grade 5-6 reading level.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey. We run a rapid strep test for Sam Patel today. I will coach you step by step.",
+                  "setting": "Riverbend Family Clinic, Exam Room 3, using gloves and mask as **PPE**. The **EHR** is open to the Lab section.",
+                  "summary": "You practice the **Point-of-care test** workflow. You confirm two identifiers, set a **Timer**, read at 5 minutes, enter the result in the **EHR** Lab section, and notify PA Maya Chen for positive or **Invalid result**. You state one best next step when asked."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the two identifiers you confirm before collection.",
+                    "description": "You state name and date of birth for Sam Patel.",
+                    "completionSignal": "Learner says: name and date of birth."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Say the exact EHR section for the result.",
+                    "description": "You say: EHR Lab section or EHR Lab results section.",
+                    "completionSignal": "Learner says: EHR Lab section."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State when you notify the provider.",
+                    "description": "You say: notify Maya Chen for positive or invalid results, immediately.",
+                    "completionSignal": "Learner says: notify Maya Chen for positive or invalid results."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for point-of-care test workflow.",
+                    "description": "You pick the correct next action from the scenario sequence.",
+                    "completionSignal": "Learner states the correct next step based on the prompt."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Friendly coaching chat to practice rapid strep point-of-care test steps at Riverbend Family Clinic. You recall exact steps and words from the description."
+            }
+          ],
+          "description": "You run a rapid strep test, document results, and notify the provider."
+        }
+      ],
+      "session": {
+        "goal": "Learn core Medical Assistant workflows: rooming, vitals, EHR updates, basic tests, and patient communication.",
+        "name": "Clinic Rooming and Patient Support",
+        "role": "Medical Assistants",
+        "cluster": "Healthcare Practitioners & Support",
+        "description": "You will room patients, take vitals, update the EHR, and guide simple tests. You will use clear steps and exact terms."
+      }
+    }
+  }
+}

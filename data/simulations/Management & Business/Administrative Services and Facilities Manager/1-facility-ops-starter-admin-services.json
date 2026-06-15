@@ -1,0 +1,1852 @@
+{
+  "cluster": "Management & Business",
+  "role": "Administrative Services and Facilities Manager",
+  "variantIndex": 1,
+  "name": "Facility Ops Starter: Admin Services",
+  "description": "Practice planning a maintenance schedule, handling a service request, and running a safety walk-through with simple tools and clear steps.",
+  "goal": "Build core facility operations skills: plan tasks, route requests, and check safety.",
+  "hasImage": false,
+  "imageUrl": null,
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-07T03:10:57.151Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Move a request fast and clean: log it, set priority, assign, update, and close with a note.",
+        "name": "Route and Track a Service Request",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Facility Ops Starter: Admin Services — Route and Track a Service Request",
+            "markdown": "## Facility Ops Starter: Admin Services — Route and Track a Service Request\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Administrative Services and Facilities Manager\" purpose=\"Make sure requests are handled quickly and correctly\" %}\nMeet Carlos Rivera, Administrative Services and Facilities Manager at BlueStar Logistics Warehouse.\n\nCarlos keeps the building running so people can work.\n\nHe routes service requests, tracks progress, and closes tickets.\n{% /role_snapshot %}\n\n> \"Clear notes save time later. Write the room, the issue, and the deadline.\"\n\n![Technician fixes a door handle](https://images.unsplash.com/photo-1524758631624-e2822e304c36)\n\n![Manager reviews a maintenance board](https://images.unsplash.com/photo-1557800636-894a64c1696f)\n\n{% callout type=\"info\" title=\"Purpose → Steps → Goal\" %}\nPurpose: move a request fast and clean.\n\nSteps: log it, set priority, assign, update, close with a note.\n\nGoal: safe space, no delays, happy teammates.\n{% /callout %}\n\n## Explain: What this job does\n\nYou guide building help from start to finish.\n\nYou read requests, decide **priority** (the order to do work), and send the task to the right person.\n\nYou check the fix and write a **closure note** (a short final summary of what was done).\n\nYou track time to spot slow steps and improve the flow.\n\n---\n\n## Day-in-the-life: Flow you can follow\n\n{% day_flow title=\"Morning flow at BlueStar Logistics Warehouse\" %}\n1. 7:30 AM — Check the inbox and ticket board. Scan for urgent items.\n2. 8:00 AM — Log new requests with location and contact.\n3. 9:15 AM — Assign simple fixes to in-house techs; schedule vendors for bigger jobs.\n4. 11:30 AM — Send updates to requesters. Note any blockers.\n5. 2:00 PM — Do a quick verification on completed tickets. Close with a note.\n6. 4:15 PM — Review stats and plan tomorrow.\n{% /day_flow %}\n\n### Key comparison: What guides your decision\n\n| Item | Ask Yourself | Action |\n|---|---|---|\n| Safety | Could someone get hurt now? | Mark urgent and act at once. |\n| Work Impact | Is work blocked or time is tight? | Raise priority and move fast. |\n| Scope | Simple fix or complex job? | In-house for simple; vendor for complex. |\n\n### Core sequence (outside the tags)\n\n1. Capture the request with room and contact.\n2. Check safety and impact to set **priority** (the order you work on it).\n3. Decide in-house or vendor based on scope.\n4. Assign with a clear due time and notes.\n5. Share updates.\n6. Verify the fix.\n7. Close with a **closure note**.\n\n- Write short, direct notes.\n- Use one ticket per issue.\n- Update to reduce repeat emails and calls.\n\n{% term_cards title=\"Words you will use today\" %}\n- **Triage** — A quick sort. You decide what is urgent and what can wait.\n- **Priority** — The order to do work. High first when safety or work is blocked.\n- **Work order** — The task record with location, contact, and steps.\n- **Escalate** — Ask for faster help when a deadline is near.\n- **Closure note** — A short final summary of the fix.\n- **SLA** — Service Level Agreement. The target time to respond or fix.\n- **Handoff** — Passing the task to a tech or vendor with the right info.\n- **Administrative Services and Facilities Managers** — People who plan, route, and track building support.\n{% /term_cards %}\n\n## Example: A real request\n\nEmail at 7:55 AM from Maria Santos at Harbor View Café (tenant in our building):\n\n“The meeting room B door handle is loose. Hard to open. We have a client meeting at 2 pm today.”\n\n{% scenario_walkthrough title=\"Route and Track this Service Request\" scenario=\"Loose door handle in Meeting Room B with a 2 pm client deadline\" %}\n1. Capture — Log: “Room B, loose door handle, contact Maria Santos, 2 pm deadline.”\n2. Triage — Check safety and impact. No injury risk now, but time is tight. Set priority: High.\n3. Route — Simple hardware. Assign to in-house tech, Jordan Wu. Due 12:00 PM.\n4. Update — Email Maria: “Tech on the way by 11:30 AM. We will confirm by 12:15 PM.”\n5. Verify — At 12:05 PM, quick check: handle tight, door opens cleanly.\n6. Close — Add closure note: “Tightened screws, added thread locker, tested 3 times. Photo saved.”\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Notes that move work\" %}\n**Do:**\n- Include room, issue, contact, and deadline.\n- Set a due time like “by 12:00 PM”.\n- Write one clear action per sentence.\n\n**Don't:**\n- Use vague words like “soon” or “ASAP”.\n- Combine many issues into one ticket.\n- Forget to update the requester.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What made this request High priority?\" %}\nThink about location and time pressure. What detail pushed it higher?\n{% /checkpoint %}\n\n### Small tools you may touch today\n\n| Tool | Use | Example Note |\n|---|---|---|\n| Ticket board | Track who has what | “Jordan Wu — Room B handle — Due 12:00 PM” |\n| Phone/email | Send updates | “On the way by 11:30 AM.” |\n| Photo check | Confirm fix | “Before/after saved to ticket.” |\n\n- If the deadline is near, escalate to faster help.\n- Photos or quick checks confirm completion.\n- Track time to spot slow steps.\n\n{% stat label=\"Tickets closed today\" value=\"14\" trend=\"up\" /%}\n\n{% cta href=\"#practice\" label=\"Try routing the next ticket\" /%}",
+            "description": "First-day orientation for Administrative Services and Facilities Managers on routing and tracking office service requests from intake to closure."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Facility Ops Starter: Admin Services — Route and Track a Service Request (Choice)",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1-priority",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt1-high-deadline",
+                      "image": "https://images.unsplash.com/photo-1557800636-894a64c1696f",
+                      "label": "High: client at 2 pm; work blocked soon"
+                    },
+                    {
+                      "id": "opt2-medium-flex",
+                      "image": "https://images.unsplash.com/photo-1522199710521-72d69614c702",
+                      "label": "Medium: can wait to end of day"
+                    },
+                    {
+                      "id": "opt3-low-nonessential",
+                      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+                      "label": "Low: not affecting work"
+                    },
+                    {
+                      "id": "opt4-unknown-need-info",
+                      "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f",
+                      "label": "Unknown: wait for more info"
+                    }
+                  ],
+                  "question": "Set the priority for Maria Santos’s request. Purpose: use impact and time pressure.",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt1-high-deadline"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2-route",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt1-inhouse-jordan",
+                      "image": "https://images.unsplash.com/photo-1524758631624-e2822e304c36",
+                      "label": "In-house: assign to Jordan Wu by 12:00 pm"
+                    },
+                    {
+                      "id": "opt2-vendor-door-company",
+                      "image": "https://images.unsplash.com/photo-1483058712412-4245e9b90334",
+                      "label": "Vendor: schedule door contractor next week"
+                    },
+                    {
+                      "id": "opt3-hold-batch",
+                      "image": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a",
+                      "label": "Hold and batch with other minor fixes"
+                    },
+                    {
+                      "id": "opt4-escalate-security",
+                      "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+                      "label": "Escalate to security team first"
+                    }
+                  ],
+                  "question": "Assign the work. Purpose: choose in-house vs vendor by scope.",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt1-inhouse-jordan"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3-update-note",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt1-clear-update",
+                      "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+                      "label": "“Tech on the way by 11:30 am; confirm by 12:15 pm.”"
+                    },
+                    {
+                      "id": "opt2-vague-asap",
+                      "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2",
+                      "label": "“We’ll fix ASAP.”"
+                    },
+                    {
+                      "id": "opt3-no-time-given",
+                      "image": "https://images.unsplash.com/photo-1485217988980-11786ced9454",
+                      "label": "“We assigned it.”"
+                    },
+                    {
+                      "id": "opt4-wrong-scope",
+                      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f",
+                      "label": "“Waiting on vendor next week.”"
+                    }
+                  ],
+                  "question": "Write a clear update. Purpose: reduce repeat emails and calls.",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt1-clear-update"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use Purpose → Steps → Goal. Get facts: room, issue, time pressure. Safety or blocked work becomes urgent. Simple hardware = in-house. Updates cut repeat emails. Verify, then close with a short note."
+            },
+            "description": "Practice routing a live request fast and clean. Purpose → Steps → Goal. Use facts from the Maria Santos door handle example."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Facility Ops Starter: Admin Services — Route and Track a Service Request (Classify)",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-urgent-inhouse",
+                  "name": "Urgent Today — In-house Fix",
+                  "color": "#ffffff",
+                  "bgColor": "#D92D20",
+                  "borderColor": "#7A271A",
+                  "description": "Time is tight or work is blocked. Simple hardware. Assign to in-house tech now."
+                },
+                {
+                  "id": "bin-noturgent-inhouse",
+                  "name": "Not Urgent — In-house Fix",
+                  "color": "#0B3D2E",
+                  "bgColor": "#A7F3D0",
+                  "borderColor": "#047857",
+                  "description": "Can wait a bit. Simple hardware. Schedule an in-house tech."
+                },
+                {
+                  "id": "bin-urgent-vendor",
+                  "name": "Urgent Today — Vendor",
+                  "color": "#1E3A8A",
+                  "bgColor": "#BFDBFE",
+                  "borderColor": "#1D4ED8",
+                  "description": "Time is tight or impact is high. Complex job. Call a vendor and escalate if needed."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-1",
+                  "name": "Loose door handle — Meeting Room B — 2 pm client meeting today (contact: Maria Santos)",
+                  "binId": "bin-urgent-inhouse",
+                  "image": "https://images.unsplash.com/photo-1524758631624-e2822e304c36"
+                },
+                {
+                  "id": "item-2",
+                  "name": "Burned-out light bulb — Hallway by ticket board — no meeting today (contact: front desk)",
+                  "binId": "bin-noturgent-inhouse",
+                  "image": "https://images.unsplash.com/photo-1557800636-894a64c1696f"
+                },
+                {
+                  "id": "item-3",
+                  "name": "HVAC unit making loud grinding noise — Open office zone — people can’t focus (contact: floor lead)",
+                  "binId": "bin-urgent-vendor",
+                  "image": "https://images.unsplash.com/photo-1581092795360-fd1ca04f0952"
+                },
+                {
+                  "id": "item-4",
+                  "name": "Door stopper missing — Storage room — low traffic (contact: warehouse clerk)",
+                  "binId": "bin-noturgent-inhouse",
+                  "image": "https://images.unsplash.com/photo-1507209696998-3c532be9b2b1"
+                },
+                {
+                  "id": "item-5",
+                  "name": "Conference speaker crackling — Meeting Room C — client demo in 1 hour (contact: sales)",
+                  "binId": "bin-urgent-vendor",
+                  "image": "https://images.unsplash.com/photo-1517048676732-d65bc937f952"
+                },
+                {
+                  "id": "item-6",
+                  "name": "Wobbly chair — Break area — can swap chair today (contact: admin desk)",
+                  "binId": "bin-noturgent-inhouse",
+                  "image": "https://images.unsplash.com/photo-1519710164239-da123dc03ef4"
+                },
+                {
+                  "id": "item-7",
+                  "name": "Access badge reader intermittent — Main entrance — people queuing before shift (contact: security)",
+                  "binId": "bin-urgent-vendor",
+                  "image": "https://images.unsplash.com/photo-1531497865144-0464ef8fb9a9"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Get facts: room, issue, time pressure.",
+                  "binId": "bin-noturgent-inhouse",
+                  "image": "maintenance request form paper"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit your sort",
+                "itemsHeading": "Sort these requests into the best bin",
+                "emptyStateMessage": "No items yet. Add sample requests to practice triage and routing."
+              },
+              "helpTip": "Explain → Example → Ask. Purpose: move a request fast and clean. Steps: log it, set priority, assign, update, close with a note. Goal: safe space, no delays, happy teammates. Use one ticket per issue. High priority when safety or work is blocked or time is tight. In-house for simple hardware; vendor for complex jobs. Include room, issue, contact, and deadline in notes. Update requesters to cut repeat emails and calls. Verify fix, then close with a closure note."
+            },
+            "description": "Sort mixed service requests to speed routing and scheduling. Purpose → Steps → Goal. Purpose: move a request fast and clean. Steps: log it, set priority, assign, update, close with a note. Goal: safe space, no delays, ha"
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Facility Ops Starter: Admin Services — Route and Track a Service Request",
+            "content": {
+              "limits": {
+                "maxTurns": 8,
+                "maxDurationSec": 600
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "purpose_steps_goal",
+                  "weight": 1,
+                  "description": "States why the action matters, gives 1-3 steps, and names the finish line."
+                },
+                {
+                  "id": "r2",
+                  "key": "core_fields",
+                  "weight": 1,
+                  "description": "Every handoff/update has these fields so work moves without confusion."
+                },
+                {
+                  "id": "r3",
+                  "key": "priority_routing",
+                  "weight": 1,
+                  "description": "High when time is tight or work is blocked; simple hardware to in-house."
+                },
+                {
+                  "id": "r4",
+                  "key": "updates_closure",
+                  "weight": 1,
+                  "description": "Shares timing to cut repeat emails; closure note is short and specific."
+                },
+                {
+                  "id": "r5",
+                  "key": "sequence_next_step",
+                  "weight": 1,
+                  "description": "Log, set priority, decide route, assign, update, verify, close—states next action clearly."
+                }
+              ],
+              "persona": {
+                "name": "Facility Admin Manager Coach",
+                "role": "Administrative Services and Facilities Manager",
+                "style": "Warm, plain, step-by-step. Uses Purpose → Steps → Goal. Keeps notes short and clear.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "You run the service desk at BlueStar Logistics Warehouse. You help people get problems fixed fast and clean.",
+                "setting": "You are messaging with the requester, Maria Santos, and the in-house tech, Jordan Wu, to plan and confirm the repair before a 2 pm client meeting.",
+                "summary": "Today you will route and track one request: a loose door handle in Meeting Room B. You will confirm timing and access with the requester and the technician. Then you will send a closure note after you verify the fix."
+              },
+              "difficulty": "Beginner",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "Confirm details and access window",
+                  "description": "Get the room, issue, contact, and deadline. Confirm when the room is free for the tech.",
+                  "completionSignal": "You state room, issue, contact, deadline, and a clear access time window."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Set priority and route",
+                  "description": "Triage the request. Mark High if time is tight or work is blocked. Choose in-house for simple hardware.",
+                  "completionSignal": "You state the priority and assign to in-house tech with a due time."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Send clear updates and closure note",
+                  "description": "Update the requester with timing. After the fix, verify and write a short closure note.",
+                  "completionSignal": "You share an update time, verify the fix, and write a one-paragraph closure note."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Choose best next step",
+                  "description": "Decide the next action in the sequence: log, set priority, assign, update, verify, close.",
+                  "completionSignal": "You name the next step and why it helps move the ticket fast and clean."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "Primary-school level"
+            },
+            "description": "Practice routing and tracking a door handle repair from intake to closure using clear, simple steps."
+          }
+        ],
+        "description": "Take an office service ticket from intake to completion. Triage, assign, and confirm closure."
+      },
+      {
+        "goal": "Move a request fast and clean: log it, set priority, assign, update, and close with a note.",
+        "name": "Route and Track a Service Request",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Facility Ops Starter: Admin Services — Route and Track a Service Request",
+            "markdown": "## Facility Ops Starter: Admin Services — Route and Track a Service Request\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Administrative Services and Facilities Manager\" purpose=\"Make sure requests are handled quickly and correctly.\" %}\nMeet Carlos Rivera, Administrative Services and Facilities Manager at BlueStar Logistics Warehouse.\n\nCarlos makes sure building problems get fixed fast and clean. He tracks requests from start to finish. He keeps people safe and work moving.\n{% /role_snapshot %}\n\n![Technician fixing an office door handle](https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1200&q=60)\n\n![Sticky-note ticket board with status columns](https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60)\n\n> \"Clear info in, clear action out.\"\n\n**Purpose:** move a request fast and clean.\n\n**Steps:** log it, set **priority** (rank by impact), assign, update, and close with a short **closure note**.\n\n**Goal:** fix the problem before it blocks work.\n\n---\n\n## How the Work Flows\n\nRequests arrive by email, phone, or a form. You capture facts first. Then you decide what happens next.\n\n- Write down the location, contact, and the issue in simple words.\n- Check time pressure. Ask, \"When is this needed?\"\n- Look for safety risks. If someone could get hurt, act now.\n\n1. Log the request in one ticket. One issue per ticket.\n2. Triage the impact. Is work blocked? Is there a deadline?\n3. Choose in-house or vendor. Simple hardware may be in-house.\n4. Assign with a due time and clear notes.\n5. Update the requester so they know the plan.\n6. Verify the fix. A photo or quick check works.\n7. Close the ticket with a short summary.\n\n{% day_flow title=\"A Typical Route-and-Track Morning\" %}\n1. **7:30 AM** — Open the inbox and the ticket board. Scan for urgent items.\n2. **8:00 AM** — New email: broken door handle in Meeting Room B. Note the details.\n3. **8:10 AM** — Set priority based on impact and time. Assign to maintenance.\n4. **9:30 AM** — Send an update to the requester. Check progress on the board.\n5. **1:45 PM** — Verify the fix before the 2:00 PM meeting. Capture a photo.\n6. **2:15 PM** — Close the ticket with a clear closure note.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Tip: Accurate First Notes Save Time\" %}\nInclude three facts every time: exact room, best contact, and the deadline. This reduces repeat emails and calls.\n{% /callout %}\n\n## Example: Door Handle Before a Client Meeting\n\nMaria Santos emails from BlueStar Logistics Warehouse: \"The meeting room B door handle is loose. Hard to open. We have a client meeting at 2 pm today.\"\n\nExplain: We will triage, assign, update, and close.\n\nExample: Here is the sequence you follow.\n\n{% scenario_walkthrough title=\"Handle a Time-Pressed Door Handle\" scenario=\"A loose handle in Meeting Room B before a 2:00 PM client meeting.\" %}\n1. **Capture** — \"Meeting Room B, loose door handle, contact Maria Santos, deadline 2:00 PM.\"\n2. **Check safety and impact** — Hard to open the door may delay guests. Not a fire exit. Work impact is high today.\n3. **Decide route** — Simple hardware likely in-house. Assign to technician Jordan Wu.\n4. **Assign with due time** — \"Fix handle by 1:30 PM. Bring Phillips screwdriver and replacement set screw.\"\n5. **Update requester** — Email Maria: \"Tech en route by 12:45 PM. Will confirm by 1:30 PM.\"\n6. **Verify** — Jordan sends a photo and does a door swing test.\n7. **Close** — Add a short closure note and mark done.\n{% /scenario_walkthrough %}\n\nAsk: What is the next step if it is 1:20 PM and no tech is free? You escalate to faster help.\n\n{% term_cards title=\"Key Terms for This Task\" %}\n- **Triage** — Sort and rank the request by safety, impact, and time.\n- **Priority** — The level of urgency. High if safety risk or blocked work.\n- **Work order** — The ticket that holds the task details, steps, and status.\n- **Escalate** — Ask for faster help or a vendor when time is tight.\n- **Closure note** — A short summary of what was fixed, when, and proof.\n- **SLA** — Service Level Agreement. The target time to respond or fix.\n- **Handoff** — Passing the task with clear notes and a due time.\n- **Administrative Services and Facilities Managers** — People who route, track, and improve building services.\n{% /term_cards %}\n\n{% do_dont title=\"Routing and Tracking\" %}\n**Do:**\n- Write one ticket per issue.\n- Include location, contact, and deadline.\n- Set a clear due time when you assign.\n- Send short updates to reduce repeat messages.\n\n**Don't:**\n- Guess at facts. Confirm them.\n- Delay an urgent safety risk.\n- Mix many problems in one ticket.\n- Close without a proof check.\n{% /do_dont %}\n\n### Quick Reference Table\n\n| Item | Good Example | Why it Helps |\n| --- | --- | --- |\n| Assignment note | \"Room B, loose handle, due 1:30 PM, Jordan Wu\" | Clear and time-bound |\n| Update | \"Tech on site 12:50 PM; next update 1:20 PM\" | Reduces follow-ups |\n| Closure note | \"Replaced set screw at 1:10 PM; door swings clean; photo saved\" | Aids future fixes |\n\n{% spotlight title=\"Decision Rule\" eyebrow=\"When to mark urgent\" %}\nMark urgent when safety is at risk or work is blocked by a near deadline.\n{% /spotlight %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which three facts must be in your first note, and when do you escalate?\" %}\nThink about the example above. Say the facts and the trigger to escalate in one sentence.\n{% /checkpoint %}\n\n**Explain:** Your main job is clarity. Clear words lead to clear action.\n\n**Example:** \"Room B, contact Maria, due 2:00 PM. Assign to Jordan by 12:45 PM.\"\n\n**Ask:** What proof will you collect before you close? A photo or a door test.\n\n{% stat label=\"Average tickets per day\" value=\"18\" trend=\"up\" /%}\n\n{% cta href=\"#practice\" label=\"Start the practice: Route and Track a Service Request\" /%}",
+            "description": "First-day orientation for Administrative Services and Facilities Managers on routing and tracking a service request from intake to closure, with simple steps, examples, and checks."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Facility Ops Starter: Admin Services — Route and Track a Service Request (Choices)",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1-priority",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s1o1",
+                      "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60",
+                      "label": "High — near deadline; work may be blocked"
+                    },
+                    {
+                      "id": "s1o2",
+                      "image": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1200&q=60",
+                      "label": "Low — fix anytime this week"
+                    },
+                    {
+                      "id": "s1o3",
+                      "image": "https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1200&q=60",
+                      "label": "Safety urgent — treat as fire exit"
+                    },
+                    {
+                      "id": "s1o4",
+                      "image": "https://images.unsplash.com/photo-1519241047957-be31d7379a5d?auto=format&fit=crop&w=1200&q=60",
+                      "label": "No priority — wait for more emails"
+                    }
+                  ],
+                  "question": "Explain: You read a new ticket. It says: “Meeting Room B door handle is loose. Client meeting at 2:00 PM. Contact: Maria Santos.” Example: You check safety and time. Ask: What priority do you set?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s1o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2-assign",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s2o1",
+                      "image": "https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1200&q=60",
+                      "label": "Assign in-house tech; due 1:30 PM"
+                    },
+                    {
+                      "id": "s2o2",
+                      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=60",
+                      "label": "Wait for tomorrow; no due time"
+                    },
+                    {
+                      "id": "s2o3",
+                      "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60",
+                      "label": "Open a second ticket for same door"
+                    },
+                    {
+                      "id": "s2o4",
+                      "image": "https://images.unsplash.com/photo-1556741533-411cf82e4e2d?auto=format&fit=crop&w=1200&q=60",
+                      "label": "Send to vendor with no deadline"
+                    }
+                  ],
+                  "question": "Explain: You triage it as high. Simple hardware can be in-house. Example: You need it done before 2:00 PM. Ask: Who do you assign and how?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s2o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3-update-close",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s3o1",
+                      "image": "https://images.unsplash.com/photo-1589395937658-0557e7d089bc?auto=format&fit=crop&w=1200&q=60",
+                      "label": "Escalate for faster help; update Maria now"
+                    },
+                    {
+                      "id": "s3o2",
+                      "image": "https://images.unsplash.com/photo-1545665277-5937489579f2?auto=format&fit=crop&w=1200&q=60",
+                      "label": "Do nothing; wait for 2:00 PM"
+                    },
+                    {
+                      "id": "s3o3",
+                      "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1200&q=60",
+                      "label": "Close ticket without proof"
+                    },
+                    {
+                      "id": "s3o4",
+                      "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=1200&q=60",
+                      "label": "Email: “Will fix someday.”"
+                    },
+                    {
+                      "id": "s3o5",
+                      "image": "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1200&q=60",
+                      "label": "Open extra tickets to speed up"
+                    }
+                  ],
+                  "question": "Explain: It is 1:20 PM, and no tech is free. Example: Time is tight before 2:00 PM. Ask: What is the best next step and what short note do you write?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s3o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the facts: one ticket per issue; first note has location, contact, deadline; urgent = safety risk or blocked work near deadline; set a due time; send short updates; verify with photo or quick check; close with a closure note; escalate when time is tight."
+            },
+            "description": "Purpose: Practice routing a live request. Steps: set priority, assign fast, update clearly. Goal: move the ticket from intake to close, with proof."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Classify: Route and Track a Service Request",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-urgent-today",
+                  "name": "Urgent today",
+                  "color": "#FFFFFF",
+                  "bgColor": "#D92D20",
+                  "borderColor": "#B42318",
+                  "description": "Safety risk or blocked work near a deadline. Escalate if time is tight."
+                },
+                {
+                  "id": "bin-not-urgent",
+                  "name": "Not urgent",
+                  "color": "#061A3C",
+                  "bgColor": "#E6F4FF",
+                  "borderColor": "#B3DAFF",
+                  "description": "No safety risk. No near deadline. Plan for later today or this week."
+                },
+                {
+                  "id": "bin-inhouse-vs-vendor",
+                  "name": "In-house fix vs Vendor — Best fit",
+                  "color": "#052E1C",
+                  "bgColor": "#D1FADF",
+                  "borderColor": "#86EFAC",
+                  "description": "Simple hardware is in-house. Complex or time-tight may go to a vendor. Pick best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-1",
+                  "name": "Loose door handle, Meeting Room B, client at 2:00 PM (contact: Maria Santos)",
+                  "binId": "bin-urgent-today",
+                  "image": "https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1200&q=60"
+                },
+                {
+                  "id": "item-2",
+                  "name": "Update note to requester: “Tech en route by 12:45 PM; confirm by 1:30 PM.”",
+                  "binId": "bin-not-urgent",
+                  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60"
+                },
+                {
+                  "id": "item-3",
+                  "name": "Verify fix: photo plus door swing test before 2:00 PM",
+                  "binId": "bin-urgent-today",
+                  "image": "https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1200&q=60"
+                },
+                {
+                  "id": "item-4",
+                  "name": "Handoff: “Room B, loose handle, due 1:30 PM, Jordan Wu; bring Phillips screwdriver and set screw.”",
+                  "binId": "bin-inhouse-vs-vendor",
+                  "image": "https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1200&q=60"
+                },
+                {
+                  "id": "item-5",
+                  "name": "Triage rule: mark urgent when safety is at risk or work is blocked near a deadline",
+                  "binId": "bin-urgent-today",
+                  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60"
+                },
+                {
+                  "id": "item-6",
+                  "name": "Choose route: simple hardware likely in-house; complex or no tech free by 1:20 PM -> escalate/vendor",
+                  "binId": "bin-inhouse-vs-vendor",
+                  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60"
+                },
+                {
+                  "id": "item-7",
+                  "name": "Closure note: “Replaced set screw at 1:10 PM; door swings clean; photo saved.”",
+                  "binId": "bin-not-urgent",
+                  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Get facts: room, issue, time pressure.",
+                  "binId": "bin-not-urgent",
+                  "image": "maintenance request form paper"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit Your Sorting",
+                "itemsHeading": "Sort These Requests",
+                "emptyStateMessage": "Add items to sort requests into the best-fit bins."
+              },
+              "helpTip": "Purpose: move requests fast and clean. Steps: log, set priority, assign with a due time, send updates, verify, close with a closure note. Goal: keep people safe and work moving."
+            },
+            "description": "Sort mixed requests into clear bins to speed routing and scheduling. Purpose: route fast and clean. Steps: triage, assign, update, close. Goal: fix before it blocks work."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Facility Ops Starter: Admin Services — Route and Track a Service Request (task-2)",
+            "content": {
+              "limits": {
+                "maxTurns": 8,
+                "maxDurationSec": 480
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "intake_accuracy",
+                  "weight": 1,
+                  "description": "Writes the three first-note facts with no guesses."
+                },
+                {
+                  "id": "r2",
+                  "key": "priority_route",
+                  "weight": 1,
+                  "description": "Marks urgent only for safety or blocked work near deadline; picks in-house for simple hardware."
+                },
+                {
+                  "id": "r3",
+                  "key": "handoff_clarity",
+                  "weight": 1,
+                  "description": "Names the issue, location, assignee, and due time in one line."
+                },
+                {
+                  "id": "r4",
+                  "key": "updates_closure",
+                  "weight": 1,
+                  "description": "Sends a short plan update; closure note includes fix, time, and proof (photo or check)."
+                },
+                {
+                  "id": "r5",
+                  "key": "decision_under_pressure",
+                  "weight": 1,
+                  "description": "Chooses to escalate when a deadline is close and no tech is free."
+                }
+              ],
+              "persona": {
+                "name": "Facility Admin Manager",
+                "role": "Administrative Services and Facilities Manager",
+                "style": "Warm, clear, step-by-step coach. Uses Explain -> Example -> Ask. Short sentences. Concrete actions. Confidence-building.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Purpose: Move a request fast and clean. Steps: log it, set priority, assign, update, verify, and close with a short closure note. Goal: Fix the problem before it blocks work.",
+                "setting": "First-day practice at BlueStar Logistics Warehouse. You use one ticket for one issue. You write clear notes with location, contact, and deadline. You send short updates to reduce follow-ups.",
+                "summary": "You handle the service desk. A door handle in Meeting Room B is loose. There is a client meeting at 2:00 PM. You will message the requester and the technician. You will confirm access, timing, and proof before you close."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "Confirm details and access window",
+                  "description": "Get the three first-note facts (location, contact, deadline). Confirm when the room is open for the fix.",
+                  "completionSignal": "Learner states location, contact, deadline, and an access time."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Agree on a fast, safe fix plan",
+                  "description": "Set priority based on safety, impact, and time. Choose in-house for simple hardware. Assign with a due time.",
+                  "completionSignal": "Learner names priority, route, assignee, and due time."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Send clear updates and closure",
+                  "description": "Write one short update to reduce follow-ups. Write a closure note with what was fixed, when, and proof.",
+                  "completionSignal": "Learner writes an update and a closure note with proof."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Pick the best next step under time pressure",
+                  "description": "If it is 1:20 PM and no tech is free for a 2:00 PM meeting, choose to escalate.",
+                  "completionSignal": "Learner states to escalate and why."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "primary-school"
+            },
+            "description": "Practice routing and tracking a door handle fix from intake to closure. You will confirm details, set priority, assign, update, verify, and close with a short note."
+          }
+        ],
+        "description": "Take an office service ticket from intake to completion. Triage, assign, and confirm closure."
+      },
+      {
+        "goal": "Move a request fast and clean: log it, set priority, assign, update, and close with a note.",
+        "name": "Route and Track a Service Request",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Facility Ops Starter: Admin Services — Route and Track a Service Request",
+            "markdown": "## Facility Ops Starter: Admin Services — Route and Track a Service Request\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Administrative Services and Facilities Manager\" purpose=\"Make sure requests are handled quickly and correctly.\" %}\nMeet Carlos Rivera, Administrative Services and Facilities Manager at BlueStar Logistics Warehouse.\n\nCarlos makes sure building problems get fixed fast and clean. He tracks requests from start to finish. He keeps people safe and work moving.\n{% /role_snapshot %}\n\n![Technician fixing an office door handle](https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1200&q=60)\n\n![Sticky-note ticket board with status columns](https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60)\n\n> \"Clear info in, clear action out.\"\n\n**Purpose:** move a request fast and clean.\n\n**Steps:** log it, set **priority** (rank by impact), assign, update, and close with a short **closure note**.\n\n**Goal:** fix the problem before it blocks work.\n\n---\n\n## How the Work Flows\n\nRequests arrive by email, phone, or a form. You capture facts first. Then you decide what happens next.\n\n- Write down the location, contact, and the issue in simple words.\n- Check time pressure. Ask, \"When is this needed?\"\n- Look for safety risks. If someone could get hurt, act now.\n\n1. Log the request in one ticket. One issue per ticket.\n2. Triage the impact. Is work blocked? Is there a deadline?\n3. Choose in-house or vendor. Simple hardware may be in-house.\n4. Assign with a due time and clear notes.\n5. Update the requester so they know the plan.\n6. Verify the fix. A photo or quick check works.\n7. Close the ticket with a short summary.\n\n{% day_flow title=\"A Typical Route-and-Track Morning\" %}\n1. **7:30 AM** — Open the inbox and the ticket board. Scan for urgent items.\n2. **8:00 AM** — New email: broken door handle in Meeting Room B. Note the details.\n3. **8:10 AM** — Set priority based on impact and time. Assign to maintenance.\n4. **9:30 AM** — Send an update to the requester. Check progress on the board.\n5. **1:45 PM** — Verify the fix before the 2:00 PM meeting. Capture a photo.\n6. **2:15 PM** — Close the ticket with a clear closure note.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Tip: Accurate First Notes Save Time\" %}\nInclude three facts every time: exact room, best contact, and the deadline. This reduces repeat emails and calls.\n{% /callout %}\n\n## Example: Door Handle Before a Client Meeting\n\nMaria Santos emails from BlueStar Logistics Warehouse: \"The meeting room B door handle is loose. Hard to open. We have a client meeting at 2 pm today.\"\n\nExplain: We will triage, assign, update, and close.\n\nExample: Here is the sequence you follow.\n\n{% scenario_walkthrough title=\"Handle a Time-Pressed Door Handle\" scenario=\"A loose handle in Meeting Room B before a 2:00 PM client meeting.\" %}\n1. **Capture** — \"Meeting Room B, loose door handle, contact Maria Santos, deadline 2:00 PM.\"\n2. **Check safety and impact** — Hard to open the door may delay guests. Not a fire exit. Work impact is high today.\n3. **Decide route** — Simple hardware likely in-house. Assign to technician Jordan Wu.\n4. **Assign with due time** — \"Fix handle by 1:30 PM. Bring Phillips screwdriver and replacement set screw.\"\n5. **Update requester** — Email Maria: \"Tech en route by 12:45 PM. Will confirm by 1:30 PM.\"\n6. **Verify** — Jordan sends a photo and does a door swing test.\n7. **Close** — Add a short closure note and mark done.\n{% /scenario_walkthrough %}\n\nAsk: What is the next step if it is 1:20 PM and no tech is free? You escalate to faster help.\n\n{% term_cards title=\"Key Terms for This Task\" %}\n- **Triage** — Sort and rank the request by safety, impact, and time.\n- **Priority** — The level of urgency. High if safety risk or blocked work.\n- **Work order** — The ticket that holds the task details, steps, and status.\n- **Escalate** — Ask for faster help or a vendor when time is tight.\n- **Closure note** — A short summary of what was fixed, when, and proof.\n- **SLA** — Service Level Agreement. The target time to respond or fix.\n- **Handoff** — Passing the task with clear notes and a due time.\n- **Administrative Services and Facilities Managers** — People who route, track, and improve building services.\n{% /term_cards %}\n\n{% do_dont title=\"Routing and Tracking\" %}\n**Do:**\n- Write one ticket per issue.\n- Include location, contact, and deadline.\n- Set a clear due time when you assign.\n- Send short updates to reduce repeat messages.\n\n**Don't:**\n- Guess at facts. Confirm them.\n- Delay an urgent safety risk.\n- Mix many problems in one ticket.\n- Close without a proof check.\n{% /do_dont %}\n\n### Quick Reference Table\n\n| Item | Good Example | Why it Helps |\n| --- | --- | --- |\n| Assignment note | \"Room B, loose handle, due 1:30 PM, Jordan Wu\" | Clear and time-bound |\n| Update | \"Tech on site 12:50 PM; next update 1:20 PM\" | Reduces follow-ups |\n| Closure note | \"Replaced set screw at 1:10 PM; door swings clean; photo saved\" | Aids future fixes |\n\n{% spotlight title=\"Decision Rule\" eyebrow=\"When to mark urgent\" %}\nMark urgent when safety is at risk or work is blocked by a near deadline.\n{% /spotlight %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which three facts must be in your first note, and when do you escalate?\" %}\nThink about the example above. Say the facts and the trigger to escalate in one sentence.\n{% /checkpoint %}\n\n**Explain:** Your main job is clarity. Clear words lead to clear action.\n\n**Example:** \"Room B, contact Maria, due 2:00 PM. Assign to Jordan by 12:45 PM.\"\n\n**Ask:** What proof will you collect before you close? A photo or a door test.\n\n{% stat label=\"Average tickets per day\" value=\"18\" trend=\"up\" /%}\n\n{% cta href=\"#practice\" label=\"Start the practice: Route and Track a Service Request\" /%}",
+            "description": "First-day orientation for Administrative Services and Facilities Managers on routing and tracking a service request from intake to closure, with simple steps, examples, and checks."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Facility Ops Starter: Admin Services — Route and Track a Service Request (Choices)",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1-priority",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s1o1",
+                      "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60",
+                      "label": "High — near deadline; work may be blocked"
+                    },
+                    {
+                      "id": "s1o2",
+                      "image": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1200&q=60",
+                      "label": "Low — fix anytime this week"
+                    },
+                    {
+                      "id": "s1o3",
+                      "image": "https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1200&q=60",
+                      "label": "Safety urgent — treat as fire exit"
+                    },
+                    {
+                      "id": "s1o4",
+                      "image": "https://images.unsplash.com/photo-1519241047957-be31d7379a5d?auto=format&fit=crop&w=1200&q=60",
+                      "label": "No priority — wait for more emails"
+                    }
+                  ],
+                  "question": "Explain: You read a new ticket. It says: “Meeting Room B door handle is loose. Client meeting at 2:00 PM. Contact: Maria Santos.” Example: You check safety and time. Ask: What priority do you set?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s1o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2-assign",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s2o1",
+                      "image": "https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1200&q=60",
+                      "label": "Assign in-house tech; due 1:30 PM"
+                    },
+                    {
+                      "id": "s2o2",
+                      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=60",
+                      "label": "Wait for tomorrow; no due time"
+                    },
+                    {
+                      "id": "s2o3",
+                      "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60",
+                      "label": "Open a second ticket for same door"
+                    },
+                    {
+                      "id": "s2o4",
+                      "image": "https://images.unsplash.com/photo-1556741533-411cf82e4e2d?auto=format&fit=crop&w=1200&q=60",
+                      "label": "Send to vendor with no deadline"
+                    }
+                  ],
+                  "question": "Explain: You triage it as high. Simple hardware can be in-house. Example: You need it done before 2:00 PM. Ask: Who do you assign and how?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s2o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3-update-close",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s3o1",
+                      "image": "https://images.unsplash.com/photo-1589395937658-0557e7d089bc?auto=format&fit=crop&w=1200&q=60",
+                      "label": "Escalate for faster help; update Maria now"
+                    },
+                    {
+                      "id": "s3o2",
+                      "image": "https://images.unsplash.com/photo-1545665277-5937489579f2?auto=format&fit=crop&w=1200&q=60",
+                      "label": "Do nothing; wait for 2:00 PM"
+                    },
+                    {
+                      "id": "s3o3",
+                      "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1200&q=60",
+                      "label": "Close ticket without proof"
+                    },
+                    {
+                      "id": "s3o4",
+                      "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=1200&q=60",
+                      "label": "Email: “Will fix someday.”"
+                    },
+                    {
+                      "id": "s3o5",
+                      "image": "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1200&q=60",
+                      "label": "Open extra tickets to speed up"
+                    }
+                  ],
+                  "question": "Explain: It is 1:20 PM, and no tech is free. Example: Time is tight before 2:00 PM. Ask: What is the best next step and what short note do you write?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s3o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the facts: one ticket per issue; first note has location, contact, deadline; urgent = safety risk or blocked work near deadline; set a due time; send short updates; verify with photo or quick check; close with a closure note; escalate when time is tight."
+            },
+            "description": "Purpose: Practice routing a live request. Steps: set priority, assign fast, update clearly. Goal: move the ticket from intake to close, with proof."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Classify: Route and Track a Service Request",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-urgent-today",
+                  "name": "Urgent today",
+                  "color": "#FFFFFF",
+                  "bgColor": "#D92D20",
+                  "borderColor": "#B42318",
+                  "description": "Safety risk or blocked work near a deadline. Escalate if time is tight."
+                },
+                {
+                  "id": "bin-not-urgent",
+                  "name": "Not urgent",
+                  "color": "#061A3C",
+                  "bgColor": "#E6F4FF",
+                  "borderColor": "#B3DAFF",
+                  "description": "No safety risk. No near deadline. Plan for later today or this week."
+                },
+                {
+                  "id": "bin-inhouse-vs-vendor",
+                  "name": "In-house fix vs Vendor — Best fit",
+                  "color": "#052E1C",
+                  "bgColor": "#D1FADF",
+                  "borderColor": "#86EFAC",
+                  "description": "Simple hardware is in-house. Complex or time-tight may go to a vendor. Pick best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-1",
+                  "name": "Loose door handle, Meeting Room B, client at 2:00 PM (contact: Maria Santos)",
+                  "binId": "bin-urgent-today",
+                  "image": "https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1200&q=60"
+                },
+                {
+                  "id": "item-2",
+                  "name": "Update note to requester: “Tech en route by 12:45 PM; confirm by 1:30 PM.”",
+                  "binId": "bin-not-urgent",
+                  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60"
+                },
+                {
+                  "id": "item-3",
+                  "name": "Verify fix: photo plus door swing test before 2:00 PM",
+                  "binId": "bin-urgent-today",
+                  "image": "https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1200&q=60"
+                },
+                {
+                  "id": "item-4",
+                  "name": "Handoff: “Room B, loose handle, due 1:30 PM, Jordan Wu; bring Phillips screwdriver and set screw.”",
+                  "binId": "bin-inhouse-vs-vendor",
+                  "image": "https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1200&q=60"
+                },
+                {
+                  "id": "item-5",
+                  "name": "Triage rule: mark urgent when safety is at risk or work is blocked near a deadline",
+                  "binId": "bin-urgent-today",
+                  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60"
+                },
+                {
+                  "id": "item-6",
+                  "name": "Choose route: simple hardware likely in-house; complex or no tech free by 1:20 PM -> escalate/vendor",
+                  "binId": "bin-inhouse-vs-vendor",
+                  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60"
+                },
+                {
+                  "id": "item-7",
+                  "name": "Closure note: “Replaced set screw at 1:10 PM; door swings clean; photo saved.”",
+                  "binId": "bin-not-urgent",
+                  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Get facts: room, issue, time pressure.",
+                  "binId": "bin-not-urgent",
+                  "image": "maintenance request form paper"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit Your Sorting",
+                "itemsHeading": "Sort These Requests",
+                "emptyStateMessage": "Add items to sort requests into the best-fit bins."
+              },
+              "helpTip": "Purpose: move requests fast and clean. Steps: log, set priority, assign with a due time, send updates, verify, close with a closure note. Goal: keep people safe and work moving."
+            },
+            "description": "Sort mixed requests into clear bins to speed routing and scheduling. Purpose: route fast and clean. Steps: triage, assign, update, close. Goal: fix before it blocks work."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Facility Ops Starter: Admin Services — Route and Track a Service Request (task-2)",
+            "content": {
+              "limits": {
+                "maxTurns": 8,
+                "maxDurationSec": 480
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "intake_accuracy",
+                  "weight": 1,
+                  "description": "Writes the three first-note facts with no guesses."
+                },
+                {
+                  "id": "r2",
+                  "key": "priority_route",
+                  "weight": 1,
+                  "description": "Marks urgent only for safety or blocked work near deadline; picks in-house for simple hardware."
+                },
+                {
+                  "id": "r3",
+                  "key": "handoff_clarity",
+                  "weight": 1,
+                  "description": "Names the issue, location, assignee, and due time in one line."
+                },
+                {
+                  "id": "r4",
+                  "key": "updates_closure",
+                  "weight": 1,
+                  "description": "Sends a short plan update; closure note includes fix, time, and proof (photo or check)."
+                },
+                {
+                  "id": "r5",
+                  "key": "decision_under_pressure",
+                  "weight": 1,
+                  "description": "Chooses to escalate when a deadline is close and no tech is free."
+                }
+              ],
+              "persona": {
+                "name": "Facility Admin Manager",
+                "role": "Administrative Services and Facilities Manager",
+                "style": "Warm, clear, step-by-step coach. Uses Explain -> Example -> Ask. Short sentences. Concrete actions. Confidence-building.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Purpose: Move a request fast and clean. Steps: log it, set priority, assign, update, verify, and close with a short closure note. Goal: Fix the problem before it blocks work.",
+                "setting": "First-day practice at BlueStar Logistics Warehouse. You use one ticket for one issue. You write clear notes with location, contact, and deadline. You send short updates to reduce follow-ups.",
+                "summary": "You handle the service desk. A door handle in Meeting Room B is loose. There is a client meeting at 2:00 PM. You will message the requester and the technician. You will confirm access, timing, and proof before you close."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "Confirm details and access window",
+                  "description": "Get the three first-note facts (location, contact, deadline). Confirm when the room is open for the fix.",
+                  "completionSignal": "Learner states location, contact, deadline, and an access time."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Agree on a fast, safe fix plan",
+                  "description": "Set priority based on safety, impact, and time. Choose in-house for simple hardware. Assign with a due time.",
+                  "completionSignal": "Learner names priority, route, assignee, and due time."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Send clear updates and closure",
+                  "description": "Write one short update to reduce follow-ups. Write a closure note with what was fixed, when, and proof.",
+                  "completionSignal": "Learner writes an update and a closure note with proof."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Pick the best next step under time pressure",
+                  "description": "If it is 1:20 PM and no tech is free for a 2:00 PM meeting, choose to escalate.",
+                  "completionSignal": "Learner states to escalate and why."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "primary-school"
+            },
+            "description": "Practice routing and tracking a door handle fix from intake to closure. You will confirm details, set priority, assign, update, verify, and close with a short note."
+          }
+        ],
+        "description": "Take an office service ticket from intake to completion. Triage, assign, and confirm closure."
+      }
+    ],
+    "session": {
+      "goal": "Build core facility operations skills: plan tasks, route requests, and check safety.",
+      "name": "Facility Ops Starter: Admin Services",
+      "role": "Administrative Services and Facilities Managers",
+      "cluster": "Management & Business",
+      "description": "Practice planning a maintenance schedule, handling a service request, and running a safety walk-through with simple tools and clear steps."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-07T03:10:57.151Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Move a request fast and clean: log it, set priority, assign, update, and close with a note.",
+          "name": "Route and Track a Service Request",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Facility Ops Starter: Admin Services — Route and Track a Service Request",
+              "markdown": "## Facility Ops Starter: Admin Services — Route and Track a Service Request\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Administrative Services and Facilities Manager\" purpose=\"Make sure requests are handled quickly and correctly\" %}\nMeet Carlos Rivera, Administrative Services and Facilities Manager at BlueStar Logistics Warehouse.\n\nCarlos keeps the building running so people can work.\n\nHe routes service requests, tracks progress, and closes tickets.\n{% /role_snapshot %}\n\n> \"Clear notes save time later. Write the room, the issue, and the deadline.\"\n\n![Technician fixes a door handle](https://images.unsplash.com/photo-1524758631624-e2822e304c36)\n\n![Manager reviews a maintenance board](https://images.unsplash.com/photo-1557800636-894a64c1696f)\n\n{% callout type=\"info\" title=\"Purpose → Steps → Goal\" %}\nPurpose: move a request fast and clean.\n\nSteps: log it, set priority, assign, update, close with a note.\n\nGoal: safe space, no delays, happy teammates.\n{% /callout %}\n\n## Explain: What this job does\n\nYou guide building help from start to finish.\n\nYou read requests, decide **priority** (the order to do work), and send the task to the right person.\n\nYou check the fix and write a **closure note** (a short final summary of what was done).\n\nYou track time to spot slow steps and improve the flow.\n\n---\n\n## Day-in-the-life: Flow you can follow\n\n{% day_flow title=\"Morning flow at BlueStar Logistics Warehouse\" %}\n1. 7:30 AM — Check the inbox and ticket board. Scan for urgent items.\n2. 8:00 AM — Log new requests with location and contact.\n3. 9:15 AM — Assign simple fixes to in-house techs; schedule vendors for bigger jobs.\n4. 11:30 AM — Send updates to requesters. Note any blockers.\n5. 2:00 PM — Do a quick verification on completed tickets. Close with a note.\n6. 4:15 PM — Review stats and plan tomorrow.\n{% /day_flow %}\n\n### Key comparison: What guides your decision\n\n| Item | Ask Yourself | Action |\n|---|---|---|\n| Safety | Could someone get hurt now? | Mark urgent and act at once. |\n| Work Impact | Is work blocked or time is tight? | Raise priority and move fast. |\n| Scope | Simple fix or complex job? | In-house for simple; vendor for complex. |\n\n### Core sequence (outside the tags)\n\n1. Capture the request with room and contact.\n2. Check safety and impact to set **priority** (the order you work on it).\n3. Decide in-house or vendor based on scope.\n4. Assign with a clear due time and notes.\n5. Share updates.\n6. Verify the fix.\n7. Close with a **closure note**.\n\n- Write short, direct notes.\n- Use one ticket per issue.\n- Update to reduce repeat emails and calls.\n\n{% term_cards title=\"Words you will use today\" %}\n- **Triage** — A quick sort. You decide what is urgent and what can wait.\n- **Priority** — The order to do work. High first when safety or work is blocked.\n- **Work order** — The task record with location, contact, and steps.\n- **Escalate** — Ask for faster help when a deadline is near.\n- **Closure note** — A short final summary of the fix.\n- **SLA** — Service Level Agreement. The target time to respond or fix.\n- **Handoff** — Passing the task to a tech or vendor with the right info.\n- **Administrative Services and Facilities Managers** — People who plan, route, and track building support.\n{% /term_cards %}\n\n## Example: A real request\n\nEmail at 7:55 AM from Maria Santos at Harbor View Café (tenant in our building):\n\n“The meeting room B door handle is loose. Hard to open. We have a client meeting at 2 pm today.”\n\n{% scenario_walkthrough title=\"Route and Track this Service Request\" scenario=\"Loose door handle in Meeting Room B with a 2 pm client deadline\" %}\n1. Capture — Log: “Room B, loose door handle, contact Maria Santos, 2 pm deadline.”\n2. Triage — Check safety and impact. No injury risk now, but time is tight. Set priority: High.\n3. Route — Simple hardware. Assign to in-house tech, Jordan Wu. Due 12:00 PM.\n4. Update — Email Maria: “Tech on the way by 11:30 AM. We will confirm by 12:15 PM.”\n5. Verify — At 12:05 PM, quick check: handle tight, door opens cleanly.\n6. Close — Add closure note: “Tightened screws, added thread locker, tested 3 times. Photo saved.”\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Notes that move work\" %}\n**Do:**\n- Include room, issue, contact, and deadline.\n- Set a due time like “by 12:00 PM”.\n- Write one clear action per sentence.\n\n**Don't:**\n- Use vague words like “soon” or “ASAP”.\n- Combine many issues into one ticket.\n- Forget to update the requester.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What made this request High priority?\" %}\nThink about location and time pressure. What detail pushed it higher?\n{% /checkpoint %}\n\n### Small tools you may touch today\n\n| Tool | Use | Example Note |\n|---|---|---|\n| Ticket board | Track who has what | “Jordan Wu — Room B handle — Due 12:00 PM” |\n| Phone/email | Send updates | “On the way by 11:30 AM.” |\n| Photo check | Confirm fix | “Before/after saved to ticket.” |\n\n- If the deadline is near, escalate to faster help.\n- Photos or quick checks confirm completion.\n- Track time to spot slow steps.\n\n{% stat label=\"Tickets closed today\" value=\"14\" trend=\"up\" /%}\n\n{% cta href=\"#practice\" label=\"Try routing the next ticket\" /%}",
+              "description": "First-day orientation for Administrative Services and Facilities Managers on routing and tracking office service requests from intake to closure."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Facility Ops Starter: Admin Services — Route and Track a Service Request (Choice)",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1-priority",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt1-high-deadline",
+                        "image": "https://images.unsplash.com/photo-1557800636-894a64c1696f",
+                        "label": "High: client at 2 pm; work blocked soon"
+                      },
+                      {
+                        "id": "opt2-medium-flex",
+                        "image": "https://images.unsplash.com/photo-1522199710521-72d69614c702",
+                        "label": "Medium: can wait to end of day"
+                      },
+                      {
+                        "id": "opt3-low-nonessential",
+                        "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+                        "label": "Low: not affecting work"
+                      },
+                      {
+                        "id": "opt4-unknown-need-info",
+                        "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f",
+                        "label": "Unknown: wait for more info"
+                      }
+                    ],
+                    "question": "Set the priority for Maria Santos’s request. Purpose: use impact and time pressure.",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt1-high-deadline"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2-route",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt1-inhouse-jordan",
+                        "image": "https://images.unsplash.com/photo-1524758631624-e2822e304c36",
+                        "label": "In-house: assign to Jordan Wu by 12:00 pm"
+                      },
+                      {
+                        "id": "opt2-vendor-door-company",
+                        "image": "https://images.unsplash.com/photo-1483058712412-4245e9b90334",
+                        "label": "Vendor: schedule door contractor next week"
+                      },
+                      {
+                        "id": "opt3-hold-batch",
+                        "image": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a",
+                        "label": "Hold and batch with other minor fixes"
+                      },
+                      {
+                        "id": "opt4-escalate-security",
+                        "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+                        "label": "Escalate to security team first"
+                      }
+                    ],
+                    "question": "Assign the work. Purpose: choose in-house vs vendor by scope.",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt1-inhouse-jordan"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3-update-note",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt1-clear-update",
+                        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+                        "label": "“Tech on the way by 11:30 am; confirm by 12:15 pm.”"
+                      },
+                      {
+                        "id": "opt2-vague-asap",
+                        "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2",
+                        "label": "“We’ll fix ASAP.”"
+                      },
+                      {
+                        "id": "opt3-no-time-given",
+                        "image": "https://images.unsplash.com/photo-1485217988980-11786ced9454",
+                        "label": "“We assigned it.”"
+                      },
+                      {
+                        "id": "opt4-wrong-scope",
+                        "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f",
+                        "label": "“Waiting on vendor next week.”"
+                      }
+                    ],
+                    "question": "Write a clear update. Purpose: reduce repeat emails and calls.",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt1-clear-update"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use Purpose → Steps → Goal. Get facts: room, issue, time pressure. Safety or blocked work becomes urgent. Simple hardware = in-house. Updates cut repeat emails. Verify, then close with a short note."
+              },
+              "description": "Practice routing a live request fast and clean. Purpose → Steps → Goal. Use facts from the Maria Santos door handle example."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Facility Ops Starter: Admin Services — Route and Track a Service Request (Classify)",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-urgent-inhouse",
+                    "name": "Urgent Today — In-house Fix",
+                    "color": "#ffffff",
+                    "bgColor": "#D92D20",
+                    "borderColor": "#7A271A",
+                    "description": "Time is tight or work is blocked. Simple hardware. Assign to in-house tech now."
+                  },
+                  {
+                    "id": "bin-noturgent-inhouse",
+                    "name": "Not Urgent — In-house Fix",
+                    "color": "#0B3D2E",
+                    "bgColor": "#A7F3D0",
+                    "borderColor": "#047857",
+                    "description": "Can wait a bit. Simple hardware. Schedule an in-house tech."
+                  },
+                  {
+                    "id": "bin-urgent-vendor",
+                    "name": "Urgent Today — Vendor",
+                    "color": "#1E3A8A",
+                    "bgColor": "#BFDBFE",
+                    "borderColor": "#1D4ED8",
+                    "description": "Time is tight or impact is high. Complex job. Call a vendor and escalate if needed."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-1",
+                    "name": "Loose door handle — Meeting Room B — 2 pm client meeting today (contact: Maria Santos)",
+                    "binId": "bin-urgent-inhouse",
+                    "image": "https://images.unsplash.com/photo-1524758631624-e2822e304c36"
+                  },
+                  {
+                    "id": "item-2",
+                    "name": "Burned-out light bulb — Hallway by ticket board — no meeting today (contact: front desk)",
+                    "binId": "bin-noturgent-inhouse",
+                    "image": "https://images.unsplash.com/photo-1557800636-894a64c1696f"
+                  },
+                  {
+                    "id": "item-3",
+                    "name": "HVAC unit making loud grinding noise — Open office zone — people can’t focus (contact: floor lead)",
+                    "binId": "bin-urgent-vendor",
+                    "image": "https://images.unsplash.com/photo-1581092795360-fd1ca04f0952"
+                  },
+                  {
+                    "id": "item-4",
+                    "name": "Door stopper missing — Storage room — low traffic (contact: warehouse clerk)",
+                    "binId": "bin-noturgent-inhouse",
+                    "image": "https://images.unsplash.com/photo-1507209696998-3c532be9b2b1"
+                  },
+                  {
+                    "id": "item-5",
+                    "name": "Conference speaker crackling — Meeting Room C — client demo in 1 hour (contact: sales)",
+                    "binId": "bin-urgent-vendor",
+                    "image": "https://images.unsplash.com/photo-1517048676732-d65bc937f952"
+                  },
+                  {
+                    "id": "item-6",
+                    "name": "Wobbly chair — Break area — can swap chair today (contact: admin desk)",
+                    "binId": "bin-noturgent-inhouse",
+                    "image": "https://images.unsplash.com/photo-1519710164239-da123dc03ef4"
+                  },
+                  {
+                    "id": "item-7",
+                    "name": "Access badge reader intermittent — Main entrance — people queuing before shift (contact: security)",
+                    "binId": "bin-urgent-vendor",
+                    "image": "https://images.unsplash.com/photo-1531497865144-0464ef8fb9a9"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Get facts: room, issue, time pressure.",
+                    "binId": "bin-noturgent-inhouse",
+                    "image": "maintenance request form paper"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit your sort",
+                  "itemsHeading": "Sort these requests into the best bin",
+                  "emptyStateMessage": "No items yet. Add sample requests to practice triage and routing."
+                },
+                "helpTip": "Explain → Example → Ask. Purpose: move a request fast and clean. Steps: log it, set priority, assign, update, close with a note. Goal: safe space, no delays, happy teammates. Use one ticket per issue. High priority when safety or work is blocked or time is tight. In-house for simple hardware; vendor for complex jobs. Include room, issue, contact, and deadline in notes. Update requesters to cut repeat emails and calls. Verify fix, then close with a closure note."
+              },
+              "description": "Sort mixed service requests to speed routing and scheduling. Purpose → Steps → Goal. Purpose: move a request fast and clean. Steps: log it, set priority, assign, update, close with a note. Goal: safe space, no delays, ha"
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Facility Ops Starter: Admin Services — Route and Track a Service Request",
+              "content": {
+                "limits": {
+                  "maxTurns": 8,
+                  "maxDurationSec": 600
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "purpose_steps_goal",
+                    "weight": 1,
+                    "description": "States why the action matters, gives 1-3 steps, and names the finish line."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "core_fields",
+                    "weight": 1,
+                    "description": "Every handoff/update has these fields so work moves without confusion."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "priority_routing",
+                    "weight": 1,
+                    "description": "High when time is tight or work is blocked; simple hardware to in-house."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "updates_closure",
+                    "weight": 1,
+                    "description": "Shares timing to cut repeat emails; closure note is short and specific."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "sequence_next_step",
+                    "weight": 1,
+                    "description": "Log, set priority, decide route, assign, update, verify, close—states next action clearly."
+                  }
+                ],
+                "persona": {
+                  "name": "Facility Admin Manager Coach",
+                  "role": "Administrative Services and Facilities Manager",
+                  "style": "Warm, plain, step-by-step. Uses Purpose → Steps → Goal. Keeps notes short and clear.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "You run the service desk at BlueStar Logistics Warehouse. You help people get problems fixed fast and clean.",
+                  "setting": "You are messaging with the requester, Maria Santos, and the in-house tech, Jordan Wu, to plan and confirm the repair before a 2 pm client meeting.",
+                  "summary": "Today you will route and track one request: a loose door handle in Meeting Room B. You will confirm timing and access with the requester and the technician. Then you will send a closure note after you verify the fix."
+                },
+                "difficulty": "Beginner",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "Confirm details and access window",
+                    "description": "Get the room, issue, contact, and deadline. Confirm when the room is free for the tech.",
+                    "completionSignal": "You state room, issue, contact, deadline, and a clear access time window."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Set priority and route",
+                    "description": "Triage the request. Mark High if time is tight or work is blocked. Choose in-house for simple hardware.",
+                    "completionSignal": "You state the priority and assign to in-house tech with a due time."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Send clear updates and closure note",
+                    "description": "Update the requester with timing. After the fix, verify and write a short closure note.",
+                    "completionSignal": "You share an update time, verify the fix, and write a one-paragraph closure note."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Choose best next step",
+                    "description": "Decide the next action in the sequence: log, set priority, assign, update, verify, close.",
+                    "completionSignal": "You name the next step and why it helps move the ticket fast and clean."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "Primary-school level"
+              },
+              "description": "Practice routing and tracking a door handle repair from intake to closure using clear, simple steps."
+            }
+          ],
+          "description": "Take an office service ticket from intake to completion. Triage, assign, and confirm closure."
+        },
+        {
+          "goal": "Move a request fast and clean: log it, set priority, assign, update, and close with a note.",
+          "name": "Route and Track a Service Request",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Facility Ops Starter: Admin Services — Route and Track a Service Request",
+              "markdown": "## Facility Ops Starter: Admin Services — Route and Track a Service Request\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Administrative Services and Facilities Manager\" purpose=\"Make sure requests are handled quickly and correctly.\" %}\nMeet Carlos Rivera, Administrative Services and Facilities Manager at BlueStar Logistics Warehouse.\n\nCarlos makes sure building problems get fixed fast and clean. He tracks requests from start to finish. He keeps people safe and work moving.\n{% /role_snapshot %}\n\n![Technician fixing an office door handle](https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1200&q=60)\n\n![Sticky-note ticket board with status columns](https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60)\n\n> \"Clear info in, clear action out.\"\n\n**Purpose:** move a request fast and clean.\n\n**Steps:** log it, set **priority** (rank by impact), assign, update, and close with a short **closure note**.\n\n**Goal:** fix the problem before it blocks work.\n\n---\n\n## How the Work Flows\n\nRequests arrive by email, phone, or a form. You capture facts first. Then you decide what happens next.\n\n- Write down the location, contact, and the issue in simple words.\n- Check time pressure. Ask, \"When is this needed?\"\n- Look for safety risks. If someone could get hurt, act now.\n\n1. Log the request in one ticket. One issue per ticket.\n2. Triage the impact. Is work blocked? Is there a deadline?\n3. Choose in-house or vendor. Simple hardware may be in-house.\n4. Assign with a due time and clear notes.\n5. Update the requester so they know the plan.\n6. Verify the fix. A photo or quick check works.\n7. Close the ticket with a short summary.\n\n{% day_flow title=\"A Typical Route-and-Track Morning\" %}\n1. **7:30 AM** — Open the inbox and the ticket board. Scan for urgent items.\n2. **8:00 AM** — New email: broken door handle in Meeting Room B. Note the details.\n3. **8:10 AM** — Set priority based on impact and time. Assign to maintenance.\n4. **9:30 AM** — Send an update to the requester. Check progress on the board.\n5. **1:45 PM** — Verify the fix before the 2:00 PM meeting. Capture a photo.\n6. **2:15 PM** — Close the ticket with a clear closure note.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Tip: Accurate First Notes Save Time\" %}\nInclude three facts every time: exact room, best contact, and the deadline. This reduces repeat emails and calls.\n{% /callout %}\n\n## Example: Door Handle Before a Client Meeting\n\nMaria Santos emails from BlueStar Logistics Warehouse: \"The meeting room B door handle is loose. Hard to open. We have a client meeting at 2 pm today.\"\n\nExplain: We will triage, assign, update, and close.\n\nExample: Here is the sequence you follow.\n\n{% scenario_walkthrough title=\"Handle a Time-Pressed Door Handle\" scenario=\"A loose handle in Meeting Room B before a 2:00 PM client meeting.\" %}\n1. **Capture** — \"Meeting Room B, loose door handle, contact Maria Santos, deadline 2:00 PM.\"\n2. **Check safety and impact** — Hard to open the door may delay guests. Not a fire exit. Work impact is high today.\n3. **Decide route** — Simple hardware likely in-house. Assign to technician Jordan Wu.\n4. **Assign with due time** — \"Fix handle by 1:30 PM. Bring Phillips screwdriver and replacement set screw.\"\n5. **Update requester** — Email Maria: \"Tech en route by 12:45 PM. Will confirm by 1:30 PM.\"\n6. **Verify** — Jordan sends a photo and does a door swing test.\n7. **Close** — Add a short closure note and mark done.\n{% /scenario_walkthrough %}\n\nAsk: What is the next step if it is 1:20 PM and no tech is free? You escalate to faster help.\n\n{% term_cards title=\"Key Terms for This Task\" %}\n- **Triage** — Sort and rank the request by safety, impact, and time.\n- **Priority** — The level of urgency. High if safety risk or blocked work.\n- **Work order** — The ticket that holds the task details, steps, and status.\n- **Escalate** — Ask for faster help or a vendor when time is tight.\n- **Closure note** — A short summary of what was fixed, when, and proof.\n- **SLA** — Service Level Agreement. The target time to respond or fix.\n- **Handoff** — Passing the task with clear notes and a due time.\n- **Administrative Services and Facilities Managers** — People who route, track, and improve building services.\n{% /term_cards %}\n\n{% do_dont title=\"Routing and Tracking\" %}\n**Do:**\n- Write one ticket per issue.\n- Include location, contact, and deadline.\n- Set a clear due time when you assign.\n- Send short updates to reduce repeat messages.\n\n**Don't:**\n- Guess at facts. Confirm them.\n- Delay an urgent safety risk.\n- Mix many problems in one ticket.\n- Close without a proof check.\n{% /do_dont %}\n\n### Quick Reference Table\n\n| Item | Good Example | Why it Helps |\n| --- | --- | --- |\n| Assignment note | \"Room B, loose handle, due 1:30 PM, Jordan Wu\" | Clear and time-bound |\n| Update | \"Tech on site 12:50 PM; next update 1:20 PM\" | Reduces follow-ups |\n| Closure note | \"Replaced set screw at 1:10 PM; door swings clean; photo saved\" | Aids future fixes |\n\n{% spotlight title=\"Decision Rule\" eyebrow=\"When to mark urgent\" %}\nMark urgent when safety is at risk or work is blocked by a near deadline.\n{% /spotlight %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which three facts must be in your first note, and when do you escalate?\" %}\nThink about the example above. Say the facts and the trigger to escalate in one sentence.\n{% /checkpoint %}\n\n**Explain:** Your main job is clarity. Clear words lead to clear action.\n\n**Example:** \"Room B, contact Maria, due 2:00 PM. Assign to Jordan by 12:45 PM.\"\n\n**Ask:** What proof will you collect before you close? A photo or a door test.\n\n{% stat label=\"Average tickets per day\" value=\"18\" trend=\"up\" /%}\n\n{% cta href=\"#practice\" label=\"Start the practice: Route and Track a Service Request\" /%}",
+              "description": "First-day orientation for Administrative Services and Facilities Managers on routing and tracking a service request from intake to closure, with simple steps, examples, and checks."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Facility Ops Starter: Admin Services — Route and Track a Service Request (Choices)",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1-priority",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s1o1",
+                        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60",
+                        "label": "High — near deadline; work may be blocked"
+                      },
+                      {
+                        "id": "s1o2",
+                        "image": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1200&q=60",
+                        "label": "Low — fix anytime this week"
+                      },
+                      {
+                        "id": "s1o3",
+                        "image": "https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1200&q=60",
+                        "label": "Safety urgent — treat as fire exit"
+                      },
+                      {
+                        "id": "s1o4",
+                        "image": "https://images.unsplash.com/photo-1519241047957-be31d7379a5d?auto=format&fit=crop&w=1200&q=60",
+                        "label": "No priority — wait for more emails"
+                      }
+                    ],
+                    "question": "Explain: You read a new ticket. It says: “Meeting Room B door handle is loose. Client meeting at 2:00 PM. Contact: Maria Santos.” Example: You check safety and time. Ask: What priority do you set?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s1o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2-assign",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s2o1",
+                        "image": "https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1200&q=60",
+                        "label": "Assign in-house tech; due 1:30 PM"
+                      },
+                      {
+                        "id": "s2o2",
+                        "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=60",
+                        "label": "Wait for tomorrow; no due time"
+                      },
+                      {
+                        "id": "s2o3",
+                        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60",
+                        "label": "Open a second ticket for same door"
+                      },
+                      {
+                        "id": "s2o4",
+                        "image": "https://images.unsplash.com/photo-1556741533-411cf82e4e2d?auto=format&fit=crop&w=1200&q=60",
+                        "label": "Send to vendor with no deadline"
+                      }
+                    ],
+                    "question": "Explain: You triage it as high. Simple hardware can be in-house. Example: You need it done before 2:00 PM. Ask: Who do you assign and how?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s2o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3-update-close",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s3o1",
+                        "image": "https://images.unsplash.com/photo-1589395937658-0557e7d089bc?auto=format&fit=crop&w=1200&q=60",
+                        "label": "Escalate for faster help; update Maria now"
+                      },
+                      {
+                        "id": "s3o2",
+                        "image": "https://images.unsplash.com/photo-1545665277-5937489579f2?auto=format&fit=crop&w=1200&q=60",
+                        "label": "Do nothing; wait for 2:00 PM"
+                      },
+                      {
+                        "id": "s3o3",
+                        "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1200&q=60",
+                        "label": "Close ticket without proof"
+                      },
+                      {
+                        "id": "s3o4",
+                        "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=1200&q=60",
+                        "label": "Email: “Will fix someday.”"
+                      },
+                      {
+                        "id": "s3o5",
+                        "image": "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1200&q=60",
+                        "label": "Open extra tickets to speed up"
+                      }
+                    ],
+                    "question": "Explain: It is 1:20 PM, and no tech is free. Example: Time is tight before 2:00 PM. Ask: What is the best next step and what short note do you write?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s3o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the facts: one ticket per issue; first note has location, contact, deadline; urgent = safety risk or blocked work near deadline; set a due time; send short updates; verify with photo or quick check; close with a closure note; escalate when time is tight."
+              },
+              "description": "Purpose: Practice routing a live request. Steps: set priority, assign fast, update clearly. Goal: move the ticket from intake to close, with proof."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Classify: Route and Track a Service Request",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-urgent-today",
+                    "name": "Urgent today",
+                    "color": "#FFFFFF",
+                    "bgColor": "#D92D20",
+                    "borderColor": "#B42318",
+                    "description": "Safety risk or blocked work near a deadline. Escalate if time is tight."
+                  },
+                  {
+                    "id": "bin-not-urgent",
+                    "name": "Not urgent",
+                    "color": "#061A3C",
+                    "bgColor": "#E6F4FF",
+                    "borderColor": "#B3DAFF",
+                    "description": "No safety risk. No near deadline. Plan for later today or this week."
+                  },
+                  {
+                    "id": "bin-inhouse-vs-vendor",
+                    "name": "In-house fix vs Vendor — Best fit",
+                    "color": "#052E1C",
+                    "bgColor": "#D1FADF",
+                    "borderColor": "#86EFAC",
+                    "description": "Simple hardware is in-house. Complex or time-tight may go to a vendor. Pick best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-1",
+                    "name": "Loose door handle, Meeting Room B, client at 2:00 PM (contact: Maria Santos)",
+                    "binId": "bin-urgent-today",
+                    "image": "https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1200&q=60"
+                  },
+                  {
+                    "id": "item-2",
+                    "name": "Update note to requester: “Tech en route by 12:45 PM; confirm by 1:30 PM.”",
+                    "binId": "bin-not-urgent",
+                    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60"
+                  },
+                  {
+                    "id": "item-3",
+                    "name": "Verify fix: photo plus door swing test before 2:00 PM",
+                    "binId": "bin-urgent-today",
+                    "image": "https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1200&q=60"
+                  },
+                  {
+                    "id": "item-4",
+                    "name": "Handoff: “Room B, loose handle, due 1:30 PM, Jordan Wu; bring Phillips screwdriver and set screw.”",
+                    "binId": "bin-inhouse-vs-vendor",
+                    "image": "https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1200&q=60"
+                  },
+                  {
+                    "id": "item-5",
+                    "name": "Triage rule: mark urgent when safety is at risk or work is blocked near a deadline",
+                    "binId": "bin-urgent-today",
+                    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60"
+                  },
+                  {
+                    "id": "item-6",
+                    "name": "Choose route: simple hardware likely in-house; complex or no tech free by 1:20 PM -> escalate/vendor",
+                    "binId": "bin-inhouse-vs-vendor",
+                    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60"
+                  },
+                  {
+                    "id": "item-7",
+                    "name": "Closure note: “Replaced set screw at 1:10 PM; door swings clean; photo saved.”",
+                    "binId": "bin-not-urgent",
+                    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Get facts: room, issue, time pressure.",
+                    "binId": "bin-not-urgent",
+                    "image": "maintenance request form paper"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit Your Sorting",
+                  "itemsHeading": "Sort These Requests",
+                  "emptyStateMessage": "Add items to sort requests into the best-fit bins."
+                },
+                "helpTip": "Purpose: move requests fast and clean. Steps: log, set priority, assign with a due time, send updates, verify, close with a closure note. Goal: keep people safe and work moving."
+              },
+              "description": "Sort mixed requests into clear bins to speed routing and scheduling. Purpose: route fast and clean. Steps: triage, assign, update, close. Goal: fix before it blocks work."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Facility Ops Starter: Admin Services — Route and Track a Service Request (task-2)",
+              "content": {
+                "limits": {
+                  "maxTurns": 8,
+                  "maxDurationSec": 480
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "intake_accuracy",
+                    "weight": 1,
+                    "description": "Writes the three first-note facts with no guesses."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "priority_route",
+                    "weight": 1,
+                    "description": "Marks urgent only for safety or blocked work near deadline; picks in-house for simple hardware."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "handoff_clarity",
+                    "weight": 1,
+                    "description": "Names the issue, location, assignee, and due time in one line."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "updates_closure",
+                    "weight": 1,
+                    "description": "Sends a short plan update; closure note includes fix, time, and proof (photo or check)."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "decision_under_pressure",
+                    "weight": 1,
+                    "description": "Chooses to escalate when a deadline is close and no tech is free."
+                  }
+                ],
+                "persona": {
+                  "name": "Facility Admin Manager",
+                  "role": "Administrative Services and Facilities Manager",
+                  "style": "Warm, clear, step-by-step coach. Uses Explain -> Example -> Ask. Short sentences. Concrete actions. Confidence-building.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Purpose: Move a request fast and clean. Steps: log it, set priority, assign, update, verify, and close with a short closure note. Goal: Fix the problem before it blocks work.",
+                  "setting": "First-day practice at BlueStar Logistics Warehouse. You use one ticket for one issue. You write clear notes with location, contact, and deadline. You send short updates to reduce follow-ups.",
+                  "summary": "You handle the service desk. A door handle in Meeting Room B is loose. There is a client meeting at 2:00 PM. You will message the requester and the technician. You will confirm access, timing, and proof before you close."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "Confirm details and access window",
+                    "description": "Get the three first-note facts (location, contact, deadline). Confirm when the room is open for the fix.",
+                    "completionSignal": "Learner states location, contact, deadline, and an access time."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Agree on a fast, safe fix plan",
+                    "description": "Set priority based on safety, impact, and time. Choose in-house for simple hardware. Assign with a due time.",
+                    "completionSignal": "Learner names priority, route, assignee, and due time."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Send clear updates and closure",
+                    "description": "Write one short update to reduce follow-ups. Write a closure note with what was fixed, when, and proof.",
+                    "completionSignal": "Learner writes an update and a closure note with proof."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Pick the best next step under time pressure",
+                    "description": "If it is 1:20 PM and no tech is free for a 2:00 PM meeting, choose to escalate.",
+                    "completionSignal": "Learner states to escalate and why."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "primary-school"
+              },
+              "description": "Practice routing and tracking a door handle fix from intake to closure. You will confirm details, set priority, assign, update, verify, and close with a short note."
+            }
+          ],
+          "description": "Take an office service ticket from intake to completion. Triage, assign, and confirm closure."
+        },
+        {
+          "goal": "Move a request fast and clean: log it, set priority, assign, update, and close with a note.",
+          "name": "Route and Track a Service Request",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Facility Ops Starter: Admin Services — Route and Track a Service Request",
+              "markdown": "## Facility Ops Starter: Admin Services — Route and Track a Service Request\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Administrative Services and Facilities Manager\" purpose=\"Make sure requests are handled quickly and correctly.\" %}\nMeet Carlos Rivera, Administrative Services and Facilities Manager at BlueStar Logistics Warehouse.\n\nCarlos makes sure building problems get fixed fast and clean. He tracks requests from start to finish. He keeps people safe and work moving.\n{% /role_snapshot %}\n\n![Technician fixing an office door handle](https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1200&q=60)\n\n![Sticky-note ticket board with status columns](https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60)\n\n> \"Clear info in, clear action out.\"\n\n**Purpose:** move a request fast and clean.\n\n**Steps:** log it, set **priority** (rank by impact), assign, update, and close with a short **closure note**.\n\n**Goal:** fix the problem before it blocks work.\n\n---\n\n## How the Work Flows\n\nRequests arrive by email, phone, or a form. You capture facts first. Then you decide what happens next.\n\n- Write down the location, contact, and the issue in simple words.\n- Check time pressure. Ask, \"When is this needed?\"\n- Look for safety risks. If someone could get hurt, act now.\n\n1. Log the request in one ticket. One issue per ticket.\n2. Triage the impact. Is work blocked? Is there a deadline?\n3. Choose in-house or vendor. Simple hardware may be in-house.\n4. Assign with a due time and clear notes.\n5. Update the requester so they know the plan.\n6. Verify the fix. A photo or quick check works.\n7. Close the ticket with a short summary.\n\n{% day_flow title=\"A Typical Route-and-Track Morning\" %}\n1. **7:30 AM** — Open the inbox and the ticket board. Scan for urgent items.\n2. **8:00 AM** — New email: broken door handle in Meeting Room B. Note the details.\n3. **8:10 AM** — Set priority based on impact and time. Assign to maintenance.\n4. **9:30 AM** — Send an update to the requester. Check progress on the board.\n5. **1:45 PM** — Verify the fix before the 2:00 PM meeting. Capture a photo.\n6. **2:15 PM** — Close the ticket with a clear closure note.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Tip: Accurate First Notes Save Time\" %}\nInclude three facts every time: exact room, best contact, and the deadline. This reduces repeat emails and calls.\n{% /callout %}\n\n## Example: Door Handle Before a Client Meeting\n\nMaria Santos emails from BlueStar Logistics Warehouse: \"The meeting room B door handle is loose. Hard to open. We have a client meeting at 2 pm today.\"\n\nExplain: We will triage, assign, update, and close.\n\nExample: Here is the sequence you follow.\n\n{% scenario_walkthrough title=\"Handle a Time-Pressed Door Handle\" scenario=\"A loose handle in Meeting Room B before a 2:00 PM client meeting.\" %}\n1. **Capture** — \"Meeting Room B, loose door handle, contact Maria Santos, deadline 2:00 PM.\"\n2. **Check safety and impact** — Hard to open the door may delay guests. Not a fire exit. Work impact is high today.\n3. **Decide route** — Simple hardware likely in-house. Assign to technician Jordan Wu.\n4. **Assign with due time** — \"Fix handle by 1:30 PM. Bring Phillips screwdriver and replacement set screw.\"\n5. **Update requester** — Email Maria: \"Tech en route by 12:45 PM. Will confirm by 1:30 PM.\"\n6. **Verify** — Jordan sends a photo and does a door swing test.\n7. **Close** — Add a short closure note and mark done.\n{% /scenario_walkthrough %}\n\nAsk: What is the next step if it is 1:20 PM and no tech is free? You escalate to faster help.\n\n{% term_cards title=\"Key Terms for This Task\" %}\n- **Triage** — Sort and rank the request by safety, impact, and time.\n- **Priority** — The level of urgency. High if safety risk or blocked work.\n- **Work order** — The ticket that holds the task details, steps, and status.\n- **Escalate** — Ask for faster help or a vendor when time is tight.\n- **Closure note** — A short summary of what was fixed, when, and proof.\n- **SLA** — Service Level Agreement. The target time to respond or fix.\n- **Handoff** — Passing the task with clear notes and a due time.\n- **Administrative Services and Facilities Managers** — People who route, track, and improve building services.\n{% /term_cards %}\n\n{% do_dont title=\"Routing and Tracking\" %}\n**Do:**\n- Write one ticket per issue.\n- Include location, contact, and deadline.\n- Set a clear due time when you assign.\n- Send short updates to reduce repeat messages.\n\n**Don't:**\n- Guess at facts. Confirm them.\n- Delay an urgent safety risk.\n- Mix many problems in one ticket.\n- Close without a proof check.\n{% /do_dont %}\n\n### Quick Reference Table\n\n| Item | Good Example | Why it Helps |\n| --- | --- | --- |\n| Assignment note | \"Room B, loose handle, due 1:30 PM, Jordan Wu\" | Clear and time-bound |\n| Update | \"Tech on site 12:50 PM; next update 1:20 PM\" | Reduces follow-ups |\n| Closure note | \"Replaced set screw at 1:10 PM; door swings clean; photo saved\" | Aids future fixes |\n\n{% spotlight title=\"Decision Rule\" eyebrow=\"When to mark urgent\" %}\nMark urgent when safety is at risk or work is blocked by a near deadline.\n{% /spotlight %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which three facts must be in your first note, and when do you escalate?\" %}\nThink about the example above. Say the facts and the trigger to escalate in one sentence.\n{% /checkpoint %}\n\n**Explain:** Your main job is clarity. Clear words lead to clear action.\n\n**Example:** \"Room B, contact Maria, due 2:00 PM. Assign to Jordan by 12:45 PM.\"\n\n**Ask:** What proof will you collect before you close? A photo or a door test.\n\n{% stat label=\"Average tickets per day\" value=\"18\" trend=\"up\" /%}\n\n{% cta href=\"#practice\" label=\"Start the practice: Route and Track a Service Request\" /%}",
+              "description": "First-day orientation for Administrative Services and Facilities Managers on routing and tracking a service request from intake to closure, with simple steps, examples, and checks."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Facility Ops Starter: Admin Services — Route and Track a Service Request (Choices)",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1-priority",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s1o1",
+                        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60",
+                        "label": "High — near deadline; work may be blocked"
+                      },
+                      {
+                        "id": "s1o2",
+                        "image": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1200&q=60",
+                        "label": "Low — fix anytime this week"
+                      },
+                      {
+                        "id": "s1o3",
+                        "image": "https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1200&q=60",
+                        "label": "Safety urgent — treat as fire exit"
+                      },
+                      {
+                        "id": "s1o4",
+                        "image": "https://images.unsplash.com/photo-1519241047957-be31d7379a5d?auto=format&fit=crop&w=1200&q=60",
+                        "label": "No priority — wait for more emails"
+                      }
+                    ],
+                    "question": "Explain: You read a new ticket. It says: “Meeting Room B door handle is loose. Client meeting at 2:00 PM. Contact: Maria Santos.” Example: You check safety and time. Ask: What priority do you set?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s1o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2-assign",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s2o1",
+                        "image": "https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1200&q=60",
+                        "label": "Assign in-house tech; due 1:30 PM"
+                      },
+                      {
+                        "id": "s2o2",
+                        "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=60",
+                        "label": "Wait for tomorrow; no due time"
+                      },
+                      {
+                        "id": "s2o3",
+                        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60",
+                        "label": "Open a second ticket for same door"
+                      },
+                      {
+                        "id": "s2o4",
+                        "image": "https://images.unsplash.com/photo-1556741533-411cf82e4e2d?auto=format&fit=crop&w=1200&q=60",
+                        "label": "Send to vendor with no deadline"
+                      }
+                    ],
+                    "question": "Explain: You triage it as high. Simple hardware can be in-house. Example: You need it done before 2:00 PM. Ask: Who do you assign and how?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s2o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3-update-close",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s3o1",
+                        "image": "https://images.unsplash.com/photo-1589395937658-0557e7d089bc?auto=format&fit=crop&w=1200&q=60",
+                        "label": "Escalate for faster help; update Maria now"
+                      },
+                      {
+                        "id": "s3o2",
+                        "image": "https://images.unsplash.com/photo-1545665277-5937489579f2?auto=format&fit=crop&w=1200&q=60",
+                        "label": "Do nothing; wait for 2:00 PM"
+                      },
+                      {
+                        "id": "s3o3",
+                        "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1200&q=60",
+                        "label": "Close ticket without proof"
+                      },
+                      {
+                        "id": "s3o4",
+                        "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=1200&q=60",
+                        "label": "Email: “Will fix someday.”"
+                      },
+                      {
+                        "id": "s3o5",
+                        "image": "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1200&q=60",
+                        "label": "Open extra tickets to speed up"
+                      }
+                    ],
+                    "question": "Explain: It is 1:20 PM, and no tech is free. Example: Time is tight before 2:00 PM. Ask: What is the best next step and what short note do you write?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s3o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the facts: one ticket per issue; first note has location, contact, deadline; urgent = safety risk or blocked work near deadline; set a due time; send short updates; verify with photo or quick check; close with a closure note; escalate when time is tight."
+              },
+              "description": "Purpose: Practice routing a live request. Steps: set priority, assign fast, update clearly. Goal: move the ticket from intake to close, with proof."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Classify: Route and Track a Service Request",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-urgent-today",
+                    "name": "Urgent today",
+                    "color": "#FFFFFF",
+                    "bgColor": "#D92D20",
+                    "borderColor": "#B42318",
+                    "description": "Safety risk or blocked work near a deadline. Escalate if time is tight."
+                  },
+                  {
+                    "id": "bin-not-urgent",
+                    "name": "Not urgent",
+                    "color": "#061A3C",
+                    "bgColor": "#E6F4FF",
+                    "borderColor": "#B3DAFF",
+                    "description": "No safety risk. No near deadline. Plan for later today or this week."
+                  },
+                  {
+                    "id": "bin-inhouse-vs-vendor",
+                    "name": "In-house fix vs Vendor — Best fit",
+                    "color": "#052E1C",
+                    "bgColor": "#D1FADF",
+                    "borderColor": "#86EFAC",
+                    "description": "Simple hardware is in-house. Complex or time-tight may go to a vendor. Pick best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-1",
+                    "name": "Loose door handle, Meeting Room B, client at 2:00 PM (contact: Maria Santos)",
+                    "binId": "bin-urgent-today",
+                    "image": "https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1200&q=60"
+                  },
+                  {
+                    "id": "item-2",
+                    "name": "Update note to requester: “Tech en route by 12:45 PM; confirm by 1:30 PM.”",
+                    "binId": "bin-not-urgent",
+                    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60"
+                  },
+                  {
+                    "id": "item-3",
+                    "name": "Verify fix: photo plus door swing test before 2:00 PM",
+                    "binId": "bin-urgent-today",
+                    "image": "https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1200&q=60"
+                  },
+                  {
+                    "id": "item-4",
+                    "name": "Handoff: “Room B, loose handle, due 1:30 PM, Jordan Wu; bring Phillips screwdriver and set screw.”",
+                    "binId": "bin-inhouse-vs-vendor",
+                    "image": "https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1200&q=60"
+                  },
+                  {
+                    "id": "item-5",
+                    "name": "Triage rule: mark urgent when safety is at risk or work is blocked near a deadline",
+                    "binId": "bin-urgent-today",
+                    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60"
+                  },
+                  {
+                    "id": "item-6",
+                    "name": "Choose route: simple hardware likely in-house; complex or no tech free by 1:20 PM -> escalate/vendor",
+                    "binId": "bin-inhouse-vs-vendor",
+                    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60"
+                  },
+                  {
+                    "id": "item-7",
+                    "name": "Closure note: “Replaced set screw at 1:10 PM; door swings clean; photo saved.”",
+                    "binId": "bin-not-urgent",
+                    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Get facts: room, issue, time pressure.",
+                    "binId": "bin-not-urgent",
+                    "image": "maintenance request form paper"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit Your Sorting",
+                  "itemsHeading": "Sort These Requests",
+                  "emptyStateMessage": "Add items to sort requests into the best-fit bins."
+                },
+                "helpTip": "Purpose: move requests fast and clean. Steps: log, set priority, assign with a due time, send updates, verify, close with a closure note. Goal: keep people safe and work moving."
+              },
+              "description": "Sort mixed requests into clear bins to speed routing and scheduling. Purpose: route fast and clean. Steps: triage, assign, update, close. Goal: fix before it blocks work."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Facility Ops Starter: Admin Services — Route and Track a Service Request (task-2)",
+              "content": {
+                "limits": {
+                  "maxTurns": 8,
+                  "maxDurationSec": 480
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "intake_accuracy",
+                    "weight": 1,
+                    "description": "Writes the three first-note facts with no guesses."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "priority_route",
+                    "weight": 1,
+                    "description": "Marks urgent only for safety or blocked work near deadline; picks in-house for simple hardware."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "handoff_clarity",
+                    "weight": 1,
+                    "description": "Names the issue, location, assignee, and due time in one line."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "updates_closure",
+                    "weight": 1,
+                    "description": "Sends a short plan update; closure note includes fix, time, and proof (photo or check)."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "decision_under_pressure",
+                    "weight": 1,
+                    "description": "Chooses to escalate when a deadline is close and no tech is free."
+                  }
+                ],
+                "persona": {
+                  "name": "Facility Admin Manager",
+                  "role": "Administrative Services and Facilities Manager",
+                  "style": "Warm, clear, step-by-step coach. Uses Explain -> Example -> Ask. Short sentences. Concrete actions. Confidence-building.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Purpose: Move a request fast and clean. Steps: log it, set priority, assign, update, verify, and close with a short closure note. Goal: Fix the problem before it blocks work.",
+                  "setting": "First-day practice at BlueStar Logistics Warehouse. You use one ticket for one issue. You write clear notes with location, contact, and deadline. You send short updates to reduce follow-ups.",
+                  "summary": "You handle the service desk. A door handle in Meeting Room B is loose. There is a client meeting at 2:00 PM. You will message the requester and the technician. You will confirm access, timing, and proof before you close."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "Confirm details and access window",
+                    "description": "Get the three first-note facts (location, contact, deadline). Confirm when the room is open for the fix.",
+                    "completionSignal": "Learner states location, contact, deadline, and an access time."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Agree on a fast, safe fix plan",
+                    "description": "Set priority based on safety, impact, and time. Choose in-house for simple hardware. Assign with a due time.",
+                    "completionSignal": "Learner names priority, route, assignee, and due time."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Send clear updates and closure",
+                    "description": "Write one short update to reduce follow-ups. Write a closure note with what was fixed, when, and proof.",
+                    "completionSignal": "Learner writes an update and a closure note with proof."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Pick the best next step under time pressure",
+                    "description": "If it is 1:20 PM and no tech is free for a 2:00 PM meeting, choose to escalate.",
+                    "completionSignal": "Learner states to escalate and why."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "primary-school"
+              },
+              "description": "Practice routing and tracking a door handle fix from intake to closure. You will confirm details, set priority, assign, update, verify, and close with a short note."
+            }
+          ],
+          "description": "Take an office service ticket from intake to completion. Triage, assign, and confirm closure."
+        }
+      ],
+      "session": {
+        "goal": "Build core facility operations skills: plan tasks, route requests, and check safety.",
+        "name": "Facility Ops Starter: Admin Services",
+        "role": "Administrative Services and Facilities Managers",
+        "cluster": "Management & Business",
+        "description": "Practice planning a maintenance schedule, handling a service request, and running a safety walk-through with simple tools and clear steps."
+      }
+    }
+  }
+}

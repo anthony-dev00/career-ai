@@ -1,0 +1,1902 @@
+{
+  "cluster": "Healthcare Practitioners & Support",
+  "role": "Medical Records Specialist",
+  "variantIndex": 1,
+  "name": "Medical Records: Daily Workflows",
+  "description": "You will practice EHR indexing, ROI checks, and basic coding steps with privacy rules.",
+  "goal": "Build confidence doing core medical records tasks with accuracy and privacy.",
+  "hasImage": true,
+  "imageUrl": "https://media.istockphoto.com/id/1406956145/photo/focus-on-healthcare-workers-hands-typing-on-computer-keyboard.jpg?s=612x612&w=0&k=20&c=DJEgIM9KX2r1B94vBlPJixufgcojIDj9NPNCku86oI0=",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T17:55:32.561Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Index documents correctly and keep data clean.",
+        "name": "Index External Documents in the EHR",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Medical Records: Daily Workflows — Index External Documents in the EHR",
+            "markdown": "## Medical Records: Daily Workflows — Index External Documents in the EHR\n\n{% stat label=\"Session length (minutes)\" value=\"20\" trend=\"up\" /%}\n\nYou work at Riverbend Family Clinic. You help keep records accurate.\n\nYour role is Medical Records Specialists. You support safe care and billing.\n\nWhy this matters: clean data helps clinicians treat patients fast and safely.\n\n{% role_snapshot title=\"Your Role\" role=\"Medical Records Specialists\" purpose=\"Keep patient records complete and accurate by indexing documents.\" %}\nYou index external documents into the **EHR** means Electronic Health Record.\n\nYou verify identity, select a document type, and link the right **encounter** means a single visit or stay.\n\nYou follow clear steps. You never guess a patient match.\n{% /role_snapshot %}\n\n---\n\n## People and tools you use\n\nYou report to Team Lead Jordan Wu. You escalate unclear items to him.\n\nYou partner with Privacy Officer Amina Patel. You ask her about identity or access issues.\n\nYou use the **EHR** to view the patient banner. You use the scanner index screen.\n\n{% term_cards title=\"Key Terms\" %}\n- **EHR** — Electronic Health Record. The system where patient charts live.\n- **MRN** — Medical Record Number. The unique number in the patient banner.\n- **Encounter** — A single visit or stay with a date of service.\n- **Indexing** — Filing a document in the right patient and encounter.\n- **Priority** — The order you work items based on due time or risk.\n- **Handoff** — A short status message to the next person.\n- **Next step** — The very next action you take in the workflow.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Two identifiers rule\" %}\nYou verify two identifiers before indexing. Use full name and date of birth.\n{% /callout %}\n\n{% spotlight title=\"Your goal\" eyebrow=\"Stay accuracy-first\" %}\nIndex documents correctly and keep data clean on the first pass.\n{% /spotlight %}\n\n---\n\n## A typical morning flow\n\n{% day_flow title=\"Morning Indexing Rhythm\" %}\n1. 08:00 - Log in and open the indexing work queue.\n2. 08:05 - Sort by oldest first. Aim for 15 items this hour.\n3. 09:00 - Take a 10-minute break. Lock your screen.\n4. 09:10 - Resume. Recheck the two identifiers rule before each item.\n{% /day_flow %}\n\nYou keep the original scan image unchanged. You correct mistakes by reassigning, not deleting.\n\nYou do not create a new encounter for old documents. You link to the correct past date.\n\n---\n\n## Step-by-step: Index one external document\n\n{% scenario_walkthrough title=\"Faxed Lab Report for Maria Lopez\" scenario=\"A faxed lab report belongs to Maria Lopez, DOB 03/12/1980. The visit date is 02/10/2026.\" %}\n1. Open the indexing work queue. Select one scan batch item.\n2. Verify two identifiers: full name and date of birth match the document.\n3. Check the **MRN** in the patient banner. Confirm it matches the chart.\n4. Choose one document type that best fits, such as Lab Report.\n5. Link the document to the **encounter** date 02/10/2026.\n6. Add a brief note if pages are missing or unclear, like \"page 2 missing.\"\n7. Finish and move to the next item. Do not guess any match.\n{% /scenario_walkthrough %}\n\nExample: The name reads Maria Lopez. The DOB shows 03/12/1980.\n\nYou see the patient banner **MRN** is 4457832. The lab report shows the same **MRN**.\n\nYou select document type \"Lab Report.\" You link to the 02/10/2026 encounter.\n\n---\n\n## Decisions you make\n\nYou select one clear document type. You do not select multiple types.\n\nYou match the encounter by the stated date of service. You do not add new visits.\n\nYou stop and escalate if identity is unclear. You message Jordan Wu with details.\n\n{% do_dont title=\"Identity and quality checks\" %}\n**Do:**\n- Use two identifiers: full name and date of birth.\n- Confirm **MRN** in the patient banner.\n- Add a note if pages are missing.\n\n**Don't:**\n- Guess a patient match.\n- Create a new encounter for old documents.\n- Delete an original scan image.\n{% /do_dont %}\n\n---\n\n## Quick check\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which two identifiers do you verify before indexing?\" %}\nAnswer using the rule taught above.\n{% /checkpoint %}\n\nNext, you handoff the item as Completed. You include the document type and date.\n\nIf identity does not match, you stop. You escalate to Jordan Wu at once.",
+            "description": "Day 1 orientation for Medical Records Specialists indexing external documents in the EHR. Covers two identifiers check, MRN confirmation, document type selection, encounter linking, notes for missing pages, and when to e"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz — Index External Documents in the EHR",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "o1",
+                      "image": "https://p16-ehi-useast5.gauthstatic-us.com/tos-useast5-i-6e3a8cj6on-tx/e290caa89de542f79132b3814ef2b5d4~tplv-6e3a8cj6on-avif-scale:548:120.avif",
+                      "label": "Two identifiers are full name and date of birth."
+                    },
+                    {
+                      "id": "o2",
+                      "image": "https://codewp-media.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/03/02153304/barcode_patient_id_header___responsive_1200_500-1080x542.webp",
+                      "label": "Two identifiers are age and gender."
+                    },
+                    {
+                      "id": "o3",
+                      "image": "https://media.istockphoto.com/id/1299616187/vector/electronic-health-record-concept.jpg?s=612x612&w=0&k=20&c=VnlRwfOmWFp_g6oF3TOIGyQdrRLoCbs-t_XFK1aze2c=",
+                      "label": "Nurses verify identifiers. You skip this step."
+                    },
+                    {
+                      "id": "o4",
+                      "image": "https://media.istockphoto.com/id/2227022024/vector/electronic-health-record-displayed-on-laptop-screen.jpg?s=612x612&w=0&k=20&c=l3V965yeP34agSW2KS61bpBlqeUAZs2sB5VEn0lgoHs=",
+                      "label": "Use room number as the second identifier."
+                    },
+                    {
+                      "id": "o5",
+                      "image": "https://www.pyramidsglobal.com/wp-content/uploads/2023/05/Medical-Record-Indexing-Impacting-Patient-Data-Management.webp",
+                      "label": "Identifiers change if the scan is from a fax."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "o1",
+                      "image": "https://files.blueprism.com/uploads/thumbnails/resources-440x303.png",
+                      "label": "Confirm the MRN in the patient banner."
+                    },
+                    {
+                      "id": "o2",
+                      "image": "https://www.pyramidsglobal.com/wp-content/uploads/2023/05/Medical-Record-Indexing-Impacting-Patient-Data-Management-2.webp",
+                      "label": "Confirm the MRN in the scan filename."
+                    },
+                    {
+                      "id": "o3",
+                      "image": "https://healthit.gov/data/wp-content/uploads/sites/2/2024/05/data-brief-71-figure-4.png?w=1024",
+                      "label": "Skip MRN if name and DOB match."
+                    },
+                    {
+                      "id": "o4",
+                      "image": "https://www.rightpatient.com/wp-content/uploads/2021/09/Electronic-Medical-Record-Errors-reventable-with-Positive-Patient-Identification.jpg",
+                      "label": "Ask billing to confirm the MRN."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "o1",
+                      "image": "https://www.pyramidsglobal.com/wp-content/uploads/2023/05/Medical-Record-Indexing-Impacting-Patient-Data-Management-Blog-Ad-1024x536.webp",
+                      "label": "Add a note if pages are missing."
+                    },
+                    {
+                      "id": "o2",
+                      "image": "https://www.rightpatient.com/wp-content/uploads/2021/06/RightPatient-prevents-medical-record-errors.jpg",
+                      "label": "Delete the scan if a page is missing."
+                    },
+                    {
+                      "id": "o3",
+                      "image": "https://media.istockphoto.com/id/1299616187/vector/electronic-health-record-concept.jpg?s=612x612&w=0&k=20&c=VnlRwfOmWFp_g6oF3TOIGyQdrRLoCbs-t_XFK1aze2c=",
+                      "label": "Create a new encounter for missing pages."
+                    },
+                    {
+                      "id": "o4",
+                      "image": "https://files.blueprism.com/uploads/thumbnails/resources-440x303.png",
+                      "label": "Guess the content of the missing page."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Read each option. Pick the one that matches the description text."
+            },
+            "description": "You check one fact per question. Use the side panel if needed. You got this."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sorting: Index External Documents — Safe to Index, Stop, or Best Fit",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-safe",
+                  "name": "Safe to Index Now",
+                  "color": "#0B8457",
+                  "bgColor": "#E6F4EE",
+                  "borderColor": "#0B8457",
+                  "description": "These statements show identity is clear and steps are complete."
+                },
+                {
+                  "id": "bin-stop",
+                  "name": "Stop and Escalate",
+                  "color": "#C81E1E",
+                  "bgColor": "#FDECEC",
+                  "borderColor": "#C81E1E",
+                  "description": "These statements show identity is unclear or mismatched."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#1F4ED8",
+                  "bgColor": "#ECF2FF",
+                  "borderColor": "#1F4ED8",
+                  "description": "These statements tell you how to choose the one right document type."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-1",
+                  "name": "Two identifiers are full name and date of birth.",
+                  "binId": "bin-safe",
+                  "image": "https://p16-ehi-useast5.gauthstatic-us.com/tos-useast5-i-6e3a8cj6on-tx/e290caa89de542f79132b3814ef2b5d4~tplv-6e3a8cj6on-avif-scale:548:120.avif"
+                },
+                {
+                  "id": "item-2",
+                  "name": "Use MRN in the patient banner to confirm identity.",
+                  "binId": "bin-safe",
+                  "image": "https://media.istockphoto.com/id/2227022024/vector/electronic-health-record-displayed-on-laptop-screen.jpg?s=612x612&w=0&k=20&c=l3V965yeP34agSW2KS61bpBlqeUAZs2sB5VEn0lgoHs="
+                },
+                {
+                  "id": "item-3",
+                  "name": "Stop and escalate if identity is unclear.",
+                  "binId": "bin-stop",
+                  "image": "https://www.eviview.com/wp-content/uploads/2024/04/ui-shift-handover-dashboard-2.png"
+                },
+                {
+                  "id": "item-4",
+                  "name": "Never guess a patient match.",
+                  "binId": "bin-stop",
+                  "image": "https://www.rightpatient.com/wp-content/uploads/2021/09/Electronic-Medical-Record-Errors-reventable-with-Positive-Patient-Identification.jpg"
+                },
+                {
+                  "id": "item-5",
+                  "name": "Select one document type that best matches content.",
+                  "binId": "bin-bestfit",
+                  "image": "https://www.updox.com/wp-content/uploads/Medical-Billing-Ipad-1024x539.jpg"
+                },
+                {
+                  "id": "item-6",
+                  "name": "Link to the matching encounter date of service.",
+                  "binId": "bin-safe",
+                  "image": "https://www.updox.com/wp-content/uploads/WOMAN-LOOKING-AT-MONITOR.jpg"
+                },
+                {
+                  "id": "item-7",
+                  "name": "Add a note if pages are missing or unclear.",
+                  "binId": "bin-safe",
+                  "image": "https://mkt-cf.pdffiller.com/mrk/352/images/_pages/form/agreements/primary-content/pictures/screen-4-md.png"
+                },
+                {
+                  "id": "task-1-item-8",
+                  "name": "Two identifiers check before any action.",
+                  "binId": "bin-stop",
+                  "image": "scan and index screen"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items left. Nice work!"
+              },
+              "helpTip": "Use the side panel. Match each short statement to the best bin."
+            },
+            "description": "You practice quick decisions. You sort clear statements into the right bin. This builds safe, accurate indexing habits."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice Conversation — Index External Documents in the EHR",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "rub-1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner attempts each item, even if unsure."
+                },
+                {
+                  "id": "rub-2",
+                  "key": "accuracy_two_ids",
+                  "weight": 1,
+                  "description": "Learner says: full name and date of birth."
+                },
+                {
+                  "id": "rub-3",
+                  "key": "accuracy_escalate",
+                  "weight": 1,
+                  "description": "Learner says to stop and escalate if identity is unclear or does not match."
+                },
+                {
+                  "id": "rub-4",
+                  "key": "accuracy_encounter_link",
+                  "weight": 1,
+                  "description": "Learner says to link to the matching encounter date of service."
+                },
+                {
+                  "id": "rub-5",
+                  "key": "next_step",
+                  "weight": 1,
+                  "description": "Learner says to move item to Completed after checks pass, or stop and escalate if unclear."
+                }
+              ],
+              "persona": {
+                "name": "Coding Lead",
+                "role": "Coding Lead at Riverbend Family Clinic",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Use support-first ordering: purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, quick check on that lab report you paused. I want to know why you stopped, and what you do next.",
+                "setting": "You are at your desk. The **EHR** means Electronic Health Record. is open. The indexing queue is on screen.",
+                "summary": "You are a Medical Records Specialist. You index external documents into the patient chart. You verify two identifiers, confirm **MRN** means Medical Record Number., choose one document type, link the right **encounter** means a single visit or stay., and add notes if needed. You stop and escalate if identity is unclear."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the two identifiers you must match.",
+                  "description": "Say the two identifiers: full name and date of birth.",
+                  "completionSignal": "Learner says: full name and date of birth."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Explain when you stop and escalate identity issues.",
+                  "description": "Say you stop and escalate if identity is unclear or does not match.",
+                  "completionSignal": "Learner says: stop and escalate if identity is unclear or does not match."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Confirm how you link by encounter date.",
+                  "description": "Say you link the document to the matching encounter date of service.",
+                  "completionSignal": "Learner says: link to the matching encounter date of service."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for index external documents in the ehr.",
+                  "description": "Say the next step after checks pass: move item to Completed. Or, if unclear, stop and escalate.",
+                  "completionSignal": "Learner says: move to Completed after checks pass, or stop and escalate if unclear."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "You will practice key steps for safe and accurate EHR indexing."
+          }
+        ],
+        "description": "You will index scanned documents to the right patient and encounter."
+      },
+      {
+        "goal": "Approve valid ROI or deny and escalate unsafe requests.",
+        "name": "Check an ROI Request for Privacy",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Medical Records: Daily Workflows — Check an ROI Request for Privacy",
+            "markdown": "## Welcome to BlueRiver Health: Check an ROI Request for Privacy\n\n{% role_snapshot title=\"Your Role\" role=\"Medical Records Specialists\" purpose=\"You protect privacy by releasing records only with valid authorization.\" %}\nYou work at BlueRiver Health in the Health Information office.\nYou report to Privacy Officer Carla Mendes and Team Lead Jordan Wu.\nYou keep records safe and accurate every day.\n{% /role_snapshot %}\n\n{% spotlight title=\"Why this task matters\" eyebrow=\"Purpose First\" %}\nYou guard patient privacy.\nYou share the minimum necessary information.\nYou follow a clear sequence to approve or deny requests.\n{% /spotlight %}\n\n---\n\n## Key Terms for This Task\n\n{% term_cards title=\"Words You Will Use Today\" %}\n- **ROI** — Release of Information. Permission process to share patient records.\n- **Authorization** — Signed permission to share records to a named person or group.\n- **Disclosure log** — The list that shows what you released, when, and to whom.\n- **Priority** — The order you work items in the queue, based on time or risk.\n- **Handoff** — A short update to the next person about what is done and what is next.\n- **Next step** — The single action you take after you confirm the last check.\n{% /term_cards %}\n\n## What You Do in a Typical ROI Moment\n\nYou open the ROI work queue at 8:00 AM.\nYou aim to finish each request within 24 hours.\nYou move items by priority and safety.\n\n{% day_flow title=\"A Short Timeline\" %}\n1. 8:00 AM — Open the ROI queue and sort by priority.\n2. 8:10 AM — Pick the oldest ROI item first.\n3. 8:15 AM — Verify two identifiers in the EHR.\n4. 8:20 AM — Check authorization date and signature.\n5. 8:25 AM — Confirm the scope by dates and document types.\n6. 8:30 AM — Decide release, redact, deny, or escalate.\n7. 8:35 AM — Log the disclosure with date and items.\n{% /day_flow %}\n\n{% stat label=\"Identifiers to match\" value=\"2\" trend=\"up\" /%}\n\n---\n\n## Explain → Example → Ask\n\nYou follow a strict order to keep data safe.\nYou do not skip steps.\nYou document each decision.\n\n{% scenario_walkthrough title=\"Check an ROI Request for Privacy\" scenario=\"Law office requests records for James Kim, DOB 07/22/1975, from 01/01/2025 to 12/31/2025.\" %}\n1. Open the ROI work queue and select the James Kim item.\n2. Verify two identifiers match the EHR: full name and date of birth.\n3. Check the authorization is signed and dated within the last 365 days.\n4. Confirm the scope matches: dates 01/01/2025 to 12/31/2025 and visit notes.\n5. Confirm the requester’s right to access: the named law office matches the form.\n6. Redact sensitive items per policy if flagged, like psychotherapy notes.\n7. Release only items allowed by the authorization scope.\n8. Log the disclosure with date, items, pages, and recipient.\n{% /scenario_walkthrough %}\n\n{% callout type=\"warning\" title=\"Important Validity Rules\" %}\n- Two identifiers must match before any release.\n- The authorization must be signed and dated to be valid.\n- The authorization must list what to release by date or type.\n- You deny or escalate if any required element is missing.\n{% /callout %}\n\n### How to Match Two Identifiers (3 Steps)\n\n1. Compare the name on the request to the EHR name.\n2. Compare the date of birth on the request to the EHR date of birth.\n3. If either does not match, stop and escalate to Privacy Officer Carla Mendes.\n\n### Decide and Act\n\nYou choose the next step based on checks.\nYou release within scope, or you deny and escalate.\nYou always log the disclosure after release.\n\n{% do_dont title=\"Release Decisions\" %}\n**Do:**\n- Match two identifiers before release.\n- Confirm scope by dates and document types.\n- Redact sensitive items when policy requires.\n- Log date, items, pages, and recipient.\n\n**Don't:**\n- Release if identifiers do not match.\n- Ignore a missing signature or date.\n- Send items outside the authorized range.\n- Skip the disclosure log.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What two identifiers do you match before release in the example?\" %}\nAnswer: Full name and date of birth.\n{% /checkpoint %}\n\n## Communication and Handoff\n\nYou write a brief handoff in 30 words or less.\nYou include status, blockers, and the next step.\nYou use neutral, clear language.\n\nExample handoff: \"James Kim ROI: identifiers match; signed 03/01/2025; scope 01/01–12/31/2025 visit notes; redaction complete; release sent 10:30; disclosure log updated.\"\n\n---\n\n## Final Reminders\n\nYou keep copies of the request and what you sent for 6 years.\nYou escalate unclear items to Team Lead Jordan Wu within 15 minutes.\nYou protect privacy on every ROI request.",
+            "description": "Day 1 Orientation Handbook page for Medical Records Specialists at BlueRiver Health. Focus: checking a Release of Information (ROI) request for privacy and completeness, with clear steps, terms, decisions, and logging."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Check an ROI Request for Privacy",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://pxl-mayoedu.terminalfour.net/fit-in/1024x2000/filters:quality(75)/prod01/channel_2/media/mccms/content-assets/academics/explore-health-care-careers/health-information-management-career-3465161-0100-hero-tablet.jpg",
+                      "label": "You open the ROI queue at 8:00 AM."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://media.istockphoto.com/id/1406956145/photo/focus-on-healthcare-workers-hands-typing-on-computer-keyboard.jpg?s=612x612&w=0&k=20&c=DJEgIM9KX2r1B94vBlPJixufgcojIDj9NPNCku86oI0=",
+                      "label": "You open the ROI queue at 9:00 AM."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://uop.scene7.com/is/image/phoenixedu/healthcare-manager-speaking-to-doctor-704x421.webp?fmt=webp-alpha&qlt=70&fit=constrain,1&wid=704",
+                      "label": "Nurses open the ROI queue for you."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://fremont.edu/wp-content/uploads/2018/03/medical-office-receptionist.jpg",
+                      "label": "You open the ROI queue after lunch."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://media.istockphoto.com/id/2187121111/photo/close-up-to-healthcare-worker-with-blue-scrubs-hands-using-digital-tablet.jpg?s=612x612&w=0&k=20&c=mHZyTPFarqXvwX7vMGP-6msCs3DGEn4qI49QDLTH_S4=",
+                      "label": "You open only urgent ROI items weekly."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://p16-ehi-useast5.gauthstatic-us.com/tos-useast5-i-6e3a8cj6on-tx/e290caa89de542f79132b3814ef2b5d4~tplv-6e3a8cj6on-avif-scale:548:120.avif",
+                      "label": "Two identifiers must match before release."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://www.rightpatient.com/wp-content/uploads/2021/09/Electronic-Medical-Record-Errors-reventable-with-Positive-Patient-Identification.jpg",
+                      "label": "One identifier match is enough to release."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://uop.scene7.com/is/image/phoenixedu/healthcare-leader-talking-to-nurses-704x421.webp?fmt=webp-alpha&qlt=70&fit=constrain,1&wid=704",
+                      "label": "Billing staff confirm identifiers, not you."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://www.rightpatient.com/wp-content/uploads/2022/04/RightPatient-combats-denials-in-healthcare-facilities.jpg",
+                      "label": "Match name and insurance number only."
+                    },
+                    {
+                      "id": "opt-2e",
+                      "image": "https://codewp-media.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/03/02153304/barcode_patient_id_header___responsive_1200_500-1080x542.webp",
+                      "label": "Skip matching if the law office requests."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://www.digisigner.com/wp-content/uploads/2019/09/digisigner-esignatures-for-finance-departments-2.jpg",
+                      "label": "An authorization must be signed and dated."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://support.procore.com/@api/deki/files/283609/submittals-submittal-workflow-respond-as-approver.png?revision=1",
+                      "label": "An authorization works without a date."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://uop.scene7.com/is/image/phoenixedu/healthcare-manager-speaking-to-doctor-704x421.webp?fmt=webp-alpha&qlt=70&fit=constrain,1&wid=704",
+                      "label": "Clinical staff sign authorizations for patients."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://support.procore.com/@api/deki/files/283617/submittals-respond-as-approver-respond-window.png?revision=1",
+                      "label": "Only a verbal okay is required."
+                    },
+                    {
+                      "id": "opt-3e",
+                      "image": "https://support.procore.com/@api/deki/files/283618/submittals-respond-as-approver-preview-and-respond.png?revision=1",
+                      "label": "Unsigned authorizations are fine within 24 hours."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Read each option. Pick the one that matches the description exactly."
+            },
+            "description": "You check privacy and completeness. Answer by recalling one clear fact. You can view the description. Aim: quick wins and confidence."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Requested Records by Authorized Scope",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-within",
+                  "name": "Within Authorized Scope",
+                  "color": "#116e56",
+                  "bgColor": "#e6f4f1",
+                  "borderColor": "#0b4d3d",
+                  "description": "These items are clearly allowed by the authorization scope dates and types."
+                },
+                {
+                  "id": "bin-out",
+                  "name": "Out of Scope",
+                  "color": "#8a1f1f",
+                  "bgColor": "#fdecea",
+                  "borderColor": "#7a1717",
+                  "description": "These items are outside the authorization dates or types and are not allowed."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best Fit: Escalate or Redact",
+                  "color": "#6b5b95",
+                  "bgColor": "#f0ecf9",
+                  "borderColor": "#5a4a80",
+                  "description": "These items need escalation or redaction per policy before release."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-1",
+                  "name": "Visit notes 01/01/2025–12/31/2025",
+                  "binId": "bin-within",
+                  "image": "https://cdn.sanity.io/images/fq1n4a7f/production/03fcbae8838e7386048f5aef8f392284912550ec-1600x900.jpg"
+                },
+                {
+                  "id": "item-2",
+                  "name": "Visit notes 2024",
+                  "binId": "bin-out",
+                  "image": "https://ilchiro.org/wp-content/uploads/sites/2/2019/06/medical-professional-with-medical-records_SF1-E8mCBo-1280x640.jpg"
+                },
+                {
+                  "id": "item-3",
+                  "name": "Psychotherapy notes",
+                  "binId": "bin-bestfit",
+                  "image": "https://www.icanotes.com/wp-content/uploads/2021/08/01-How-Much-Time-Are-You-Spending-Writing-Mental-Health-Notes.png"
+                },
+                {
+                  "id": "item-4",
+                  "name": "Authorization signed and dated",
+                  "binId": "bin-within",
+                  "image": "https://assets.visme.co/templates/banners/thumbnails/i_Employee-Consent-Form_full.jpg"
+                },
+                {
+                  "id": "item-5",
+                  "name": "Items outside 01/01/2025–12/31/2025",
+                  "binId": "bin-out",
+                  "image": "https://talos360.co.uk/wp-content/uploads/2023/10/Talos360-HR-Calendar-for-2026-1024x576.png"
+                },
+                {
+                  "id": "item-6",
+                  "name": "Disclosure log: date, items, pages, recipient",
+                  "binId": "bin-within",
+                  "image": "https://www.chartrequest.com/wp-content/uploads/Orthopedic-Audit-Trails-for-Medical-Records-Release-1024x542.webp"
+                },
+                {
+                  "id": "item-7",
+                  "name": "Law office named on authorization",
+                  "binId": "bin-within",
+                  "image": "https://uop.scene7.com/is/image/phoenixedu/healthcare-manager-speaking-to-doctor-704x421.webp?fmt=webp-alpha&qlt=70&fit=constrain,1&wid=704"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Two identifiers match before any release.",
+                  "binId": "bin-out",
+                  "image": "authorization sections signed"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item to the right bin",
+                "emptyStateMessage": "All set. You sorted every item."
+              },
+              "helpTip": "Why: You release only within scope. What: Sort each request item. How: Drag each item into the correct bin."
+            },
+            "description": "You practice scope sorting. You keep privacy strong. You sort items by scope."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Medical Records: Daily Workflows — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Responds to each turn with a good-faith attempt."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_core",
+                  "weight": 1,
+                  "description": "States that release happens only within the authorized scope."
+                },
+                {
+                  "id": "r3",
+                  "key": "accuracy_auth",
+                  "weight": 1,
+                  "description": "States that the authorization must be signed and dated."
+                },
+                {
+                  "id": "r4",
+                  "key": "accuracy_log",
+                  "weight": 1,
+                  "description": "Names all disclosure log elements from the description."
+                },
+                {
+                  "id": "r5",
+                  "key": "accuracy_next",
+                  "weight": 1,
+                  "description": "States that two identifiers must match before any release."
+                }
+              ],
+              "persona": {
+                "name": "Medical Records Specialist",
+                "role": "Medical Records Specialists at BlueRiver Health",
+                "style": "Friendly coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Use the Explain → Example → Ask pattern.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hi. A paralegal is asking why mental health notes are missing.",
+                "setting": "BlueRiver Health. Phone call with a paralegal from the named law office. You have the ROI description open.",
+                "summary": "You protect privacy. You release within scope only. You check two identifiers. You confirm the authorization. You log the disclosure. You escalate if needed."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State scope-only release",
+                  "description": "Tell the paralegal that you release only items within the authorized scope.",
+                  "completionSignal": "Learner says they release only items within the authorized scope."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Authorization validity",
+                  "description": "Explain that an authorization must be signed and dated to be valid.",
+                  "completionSignal": "Learner says the authorization must be signed and dated."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Disclosure log details",
+                  "description": "Describe the disclosure log entry with date, items, pages, and recipient.",
+                  "completionSignal": "Learner lists date, items, pages, and recipient."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for ROI privacy check",
+                  "description": "State the best next step: match two identifiers before any release.",
+                  "completionSignal": "Learner says to match two identifiers before release."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "You practice how to handle a paralegal’s question about missing mental health notes in an ROI. You use privacy rules, scope, authorization, and logging steps from BlueRiver Health."
+          }
+        ],
+        "description": "You will check a Release of Information request for privacy and completeness."
+      },
+      {
+        "goal": "Approve valid ROI or deny and escalate unsafe requests.",
+        "name": "Check an ROI Request for Privacy",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Medical Records: Daily Workflows — Check an ROI Request for Privacy",
+            "markdown": "## Welcome to BlueRiver Health: Check an ROI Request for Privacy\n\n{% role_snapshot title=\"Your Role\" role=\"Medical Records Specialists\" purpose=\"You protect privacy by releasing records only with valid authorization.\" %}\nYou work at BlueRiver Health in the Health Information office.\nYou report to Privacy Officer Carla Mendes and Team Lead Jordan Wu.\nYou keep records safe and accurate every day.\n{% /role_snapshot %}\n\n{% spotlight title=\"Why this task matters\" eyebrow=\"Purpose First\" %}\nYou guard patient privacy.\nYou share the minimum necessary information.\nYou follow a clear sequence to approve or deny requests.\n{% /spotlight %}\n\n---\n\n## Key Terms for This Task\n\n{% term_cards title=\"Words You Will Use Today\" %}\n- **ROI** — Release of Information. Permission process to share patient records.\n- **Authorization** — Signed permission to share records to a named person or group.\n- **Disclosure log** — The list that shows what you released, when, and to whom.\n- **Priority** — The order you work items in the queue, based on time or risk.\n- **Handoff** — A short update to the next person about what is done and what is next.\n- **Next step** — The single action you take after you confirm the last check.\n{% /term_cards %}\n\n## What You Do in a Typical ROI Moment\n\nYou open the ROI work queue at 8:00 AM.\nYou aim to finish each request within 24 hours.\nYou move items by priority and safety.\n\n{% day_flow title=\"A Short Timeline\" %}\n1. 8:00 AM — Open the ROI queue and sort by priority.\n2. 8:10 AM — Pick the oldest ROI item first.\n3. 8:15 AM — Verify two identifiers in the EHR.\n4. 8:20 AM — Check authorization date and signature.\n5. 8:25 AM — Confirm the scope by dates and document types.\n6. 8:30 AM — Decide release, redact, deny, or escalate.\n7. 8:35 AM — Log the disclosure with date and items.\n{% /day_flow %}\n\n{% stat label=\"Identifiers to match\" value=\"2\" trend=\"up\" /%}\n\n---\n\n## Explain → Example → Ask\n\nYou follow a strict order to keep data safe.\nYou do not skip steps.\nYou document each decision.\n\n{% scenario_walkthrough title=\"Check an ROI Request for Privacy\" scenario=\"Law office requests records for James Kim, DOB 07/22/1975, from 01/01/2025 to 12/31/2025.\" %}\n1. Open the ROI work queue and select the James Kim item.\n2. Verify two identifiers match the EHR: full name and date of birth.\n3. Check the authorization is signed and dated within the last 365 days.\n4. Confirm the scope matches: dates 01/01/2025 to 12/31/2025 and visit notes.\n5. Confirm the requester’s right to access: the named law office matches the form.\n6. Redact sensitive items per policy if flagged, like psychotherapy notes.\n7. Release only items allowed by the authorization scope.\n8. Log the disclosure with date, items, pages, and recipient.\n{% /scenario_walkthrough %}\n\n{% callout type=\"warning\" title=\"Important Validity Rules\" %}\n- Two identifiers must match before any release.\n- The authorization must be signed and dated to be valid.\n- The authorization must list what to release by date or type.\n- You deny or escalate if any required element is missing.\n{% /callout %}\n\n### How to Match Two Identifiers (3 Steps)\n\n1. Compare the name on the request to the EHR name.\n2. Compare the date of birth on the request to the EHR date of birth.\n3. If either does not match, stop and escalate to Privacy Officer Carla Mendes.\n\n### Decide and Act\n\nYou choose the next step based on checks.\nYou release within scope, or you deny and escalate.\nYou always log the disclosure after release.\n\n{% do_dont title=\"Release Decisions\" %}\n**Do:**\n- Match two identifiers before release.\n- Confirm scope by dates and document types.\n- Redact sensitive items when policy requires.\n- Log date, items, pages, and recipient.\n\n**Don't:**\n- Release if identifiers do not match.\n- Ignore a missing signature or date.\n- Send items outside the authorized range.\n- Skip the disclosure log.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What two identifiers do you match before release in the example?\" %}\nAnswer: Full name and date of birth.\n{% /checkpoint %}\n\n## Communication and Handoff\n\nYou write a brief handoff in 30 words or less.\nYou include status, blockers, and the next step.\nYou use neutral, clear language.\n\nExample handoff: \"James Kim ROI: identifiers match; signed 03/01/2025; scope 01/01–12/31/2025 visit notes; redaction complete; release sent 10:30; disclosure log updated.\"\n\n---\n\n## Final Reminders\n\nYou keep copies of the request and what you sent for 6 years.\nYou escalate unclear items to Team Lead Jordan Wu within 15 minutes.\nYou protect privacy on every ROI request.",
+            "description": "Day 1 Orientation Handbook page for Medical Records Specialists at BlueRiver Health. Focus: checking a Release of Information (ROI) request for privacy and completeness, with clear steps, terms, decisions, and logging."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Check an ROI Request for Privacy",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://pxl-mayoedu.terminalfour.net/fit-in/1024x2000/filters:quality(75)/prod01/channel_2/media/mccms/content-assets/academics/explore-health-care-careers/health-information-management-career-3465161-0100-hero-tablet.jpg",
+                      "label": "You open the ROI queue at 8:00 AM."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://media.istockphoto.com/id/1406956145/photo/focus-on-healthcare-workers-hands-typing-on-computer-keyboard.jpg?s=612x612&w=0&k=20&c=DJEgIM9KX2r1B94vBlPJixufgcojIDj9NPNCku86oI0=",
+                      "label": "You open the ROI queue at 9:00 AM."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://uop.scene7.com/is/image/phoenixedu/healthcare-manager-speaking-to-doctor-704x421.webp?fmt=webp-alpha&qlt=70&fit=constrain,1&wid=704",
+                      "label": "Nurses open the ROI queue for you."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://fremont.edu/wp-content/uploads/2018/03/medical-office-receptionist.jpg",
+                      "label": "You open the ROI queue after lunch."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://media.istockphoto.com/id/2187121111/photo/close-up-to-healthcare-worker-with-blue-scrubs-hands-using-digital-tablet.jpg?s=612x612&w=0&k=20&c=mHZyTPFarqXvwX7vMGP-6msCs3DGEn4qI49QDLTH_S4=",
+                      "label": "You open only urgent ROI items weekly."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://p16-ehi-useast5.gauthstatic-us.com/tos-useast5-i-6e3a8cj6on-tx/e290caa89de542f79132b3814ef2b5d4~tplv-6e3a8cj6on-avif-scale:548:120.avif",
+                      "label": "Two identifiers must match before release."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://www.rightpatient.com/wp-content/uploads/2021/09/Electronic-Medical-Record-Errors-reventable-with-Positive-Patient-Identification.jpg",
+                      "label": "One identifier match is enough to release."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://uop.scene7.com/is/image/phoenixedu/healthcare-leader-talking-to-nurses-704x421.webp?fmt=webp-alpha&qlt=70&fit=constrain,1&wid=704",
+                      "label": "Billing staff confirm identifiers, not you."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://www.rightpatient.com/wp-content/uploads/2022/04/RightPatient-combats-denials-in-healthcare-facilities.jpg",
+                      "label": "Match name and insurance number only."
+                    },
+                    {
+                      "id": "opt-2e",
+                      "image": "https://codewp-media.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/03/02153304/barcode_patient_id_header___responsive_1200_500-1080x542.webp",
+                      "label": "Skip matching if the law office requests."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://www.digisigner.com/wp-content/uploads/2019/09/digisigner-esignatures-for-finance-departments-2.jpg",
+                      "label": "An authorization must be signed and dated."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://support.procore.com/@api/deki/files/283609/submittals-submittal-workflow-respond-as-approver.png?revision=1",
+                      "label": "An authorization works without a date."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://uop.scene7.com/is/image/phoenixedu/healthcare-manager-speaking-to-doctor-704x421.webp?fmt=webp-alpha&qlt=70&fit=constrain,1&wid=704",
+                      "label": "Clinical staff sign authorizations for patients."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://support.procore.com/@api/deki/files/283617/submittals-respond-as-approver-respond-window.png?revision=1",
+                      "label": "Only a verbal okay is required."
+                    },
+                    {
+                      "id": "opt-3e",
+                      "image": "https://support.procore.com/@api/deki/files/283618/submittals-respond-as-approver-preview-and-respond.png?revision=1",
+                      "label": "Unsigned authorizations are fine within 24 hours."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Read each option. Pick the one that matches the description exactly."
+            },
+            "description": "You check privacy and completeness. Answer by recalling one clear fact. You can view the description. Aim: quick wins and confidence."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Requested Records by Authorized Scope",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-within",
+                  "name": "Within Authorized Scope",
+                  "color": "#116e56",
+                  "bgColor": "#e6f4f1",
+                  "borderColor": "#0b4d3d",
+                  "description": "These items are clearly allowed by the authorization scope dates and types."
+                },
+                {
+                  "id": "bin-out",
+                  "name": "Out of Scope",
+                  "color": "#8a1f1f",
+                  "bgColor": "#fdecea",
+                  "borderColor": "#7a1717",
+                  "description": "These items are outside the authorization dates or types and are not allowed."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best Fit: Escalate or Redact",
+                  "color": "#6b5b95",
+                  "bgColor": "#f0ecf9",
+                  "borderColor": "#5a4a80",
+                  "description": "These items need escalation or redaction per policy before release."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-1",
+                  "name": "Visit notes 01/01/2025–12/31/2025",
+                  "binId": "bin-within",
+                  "image": "https://cdn.sanity.io/images/fq1n4a7f/production/03fcbae8838e7386048f5aef8f392284912550ec-1600x900.jpg"
+                },
+                {
+                  "id": "item-2",
+                  "name": "Visit notes 2024",
+                  "binId": "bin-out",
+                  "image": "https://ilchiro.org/wp-content/uploads/sites/2/2019/06/medical-professional-with-medical-records_SF1-E8mCBo-1280x640.jpg"
+                },
+                {
+                  "id": "item-3",
+                  "name": "Psychotherapy notes",
+                  "binId": "bin-bestfit",
+                  "image": "https://www.icanotes.com/wp-content/uploads/2021/08/01-How-Much-Time-Are-You-Spending-Writing-Mental-Health-Notes.png"
+                },
+                {
+                  "id": "item-4",
+                  "name": "Authorization signed and dated",
+                  "binId": "bin-within",
+                  "image": "https://assets.visme.co/templates/banners/thumbnails/i_Employee-Consent-Form_full.jpg"
+                },
+                {
+                  "id": "item-5",
+                  "name": "Items outside 01/01/2025–12/31/2025",
+                  "binId": "bin-out",
+                  "image": "https://talos360.co.uk/wp-content/uploads/2023/10/Talos360-HR-Calendar-for-2026-1024x576.png"
+                },
+                {
+                  "id": "item-6",
+                  "name": "Disclosure log: date, items, pages, recipient",
+                  "binId": "bin-within",
+                  "image": "https://www.chartrequest.com/wp-content/uploads/Orthopedic-Audit-Trails-for-Medical-Records-Release-1024x542.webp"
+                },
+                {
+                  "id": "item-7",
+                  "name": "Law office named on authorization",
+                  "binId": "bin-within",
+                  "image": "https://uop.scene7.com/is/image/phoenixedu/healthcare-manager-speaking-to-doctor-704x421.webp?fmt=webp-alpha&qlt=70&fit=constrain,1&wid=704"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Two identifiers match before any release.",
+                  "binId": "bin-out",
+                  "image": "authorization sections signed"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item to the right bin",
+                "emptyStateMessage": "All set. You sorted every item."
+              },
+              "helpTip": "Why: You release only within scope. What: Sort each request item. How: Drag each item into the correct bin."
+            },
+            "description": "You practice scope sorting. You keep privacy strong. You sort items by scope."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Medical Records: Daily Workflows — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Responds to each turn with a good-faith attempt."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_core",
+                  "weight": 1,
+                  "description": "States that release happens only within the authorized scope."
+                },
+                {
+                  "id": "r3",
+                  "key": "accuracy_auth",
+                  "weight": 1,
+                  "description": "States that the authorization must be signed and dated."
+                },
+                {
+                  "id": "r4",
+                  "key": "accuracy_log",
+                  "weight": 1,
+                  "description": "Names all disclosure log elements from the description."
+                },
+                {
+                  "id": "r5",
+                  "key": "accuracy_next",
+                  "weight": 1,
+                  "description": "States that two identifiers must match before any release."
+                }
+              ],
+              "persona": {
+                "name": "Medical Records Specialist",
+                "role": "Medical Records Specialists at BlueRiver Health",
+                "style": "Friendly coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Use the Explain → Example → Ask pattern.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hi. A paralegal is asking why mental health notes are missing.",
+                "setting": "BlueRiver Health. Phone call with a paralegal from the named law office. You have the ROI description open.",
+                "summary": "You protect privacy. You release within scope only. You check two identifiers. You confirm the authorization. You log the disclosure. You escalate if needed."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State scope-only release",
+                  "description": "Tell the paralegal that you release only items within the authorized scope.",
+                  "completionSignal": "Learner says they release only items within the authorized scope."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Authorization validity",
+                  "description": "Explain that an authorization must be signed and dated to be valid.",
+                  "completionSignal": "Learner says the authorization must be signed and dated."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Disclosure log details",
+                  "description": "Describe the disclosure log entry with date, items, pages, and recipient.",
+                  "completionSignal": "Learner lists date, items, pages, and recipient."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for ROI privacy check",
+                  "description": "State the best next step: match two identifiers before any release.",
+                  "completionSignal": "Learner says to match two identifiers before release."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "You practice how to handle a paralegal’s question about missing mental health notes in an ROI. You use privacy rules, scope, authorization, and logging steps from BlueRiver Health."
+          }
+        ],
+        "description": "You will check a Release of Information request for privacy and completeness."
+      }
+    ],
+    "session": {
+      "goal": "Build confidence doing core medical records tasks with accuracy and privacy.",
+      "name": "Medical Records: Daily Workflows",
+      "role": "Medical Records Specialists",
+      "cluster": "Healthcare Practitioners & Support",
+      "description": "You will practice EHR indexing, ROI checks, and basic coding steps with privacy rules."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T17:55:32.561Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Index documents correctly and keep data clean.",
+          "name": "Index External Documents in the EHR",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Medical Records: Daily Workflows — Index External Documents in the EHR",
+              "markdown": "## Medical Records: Daily Workflows — Index External Documents in the EHR\n\n{% stat label=\"Session length (minutes)\" value=\"20\" trend=\"up\" /%}\n\nYou work at Riverbend Family Clinic. You help keep records accurate.\n\nYour role is Medical Records Specialists. You support safe care and billing.\n\nWhy this matters: clean data helps clinicians treat patients fast and safely.\n\n{% role_snapshot title=\"Your Role\" role=\"Medical Records Specialists\" purpose=\"Keep patient records complete and accurate by indexing documents.\" %}\nYou index external documents into the **EHR** means Electronic Health Record.\n\nYou verify identity, select a document type, and link the right **encounter** means a single visit or stay.\n\nYou follow clear steps. You never guess a patient match.\n{% /role_snapshot %}\n\n---\n\n## People and tools you use\n\nYou report to Team Lead Jordan Wu. You escalate unclear items to him.\n\nYou partner with Privacy Officer Amina Patel. You ask her about identity or access issues.\n\nYou use the **EHR** to view the patient banner. You use the scanner index screen.\n\n{% term_cards title=\"Key Terms\" %}\n- **EHR** — Electronic Health Record. The system where patient charts live.\n- **MRN** — Medical Record Number. The unique number in the patient banner.\n- **Encounter** — A single visit or stay with a date of service.\n- **Indexing** — Filing a document in the right patient and encounter.\n- **Priority** — The order you work items based on due time or risk.\n- **Handoff** — A short status message to the next person.\n- **Next step** — The very next action you take in the workflow.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Two identifiers rule\" %}\nYou verify two identifiers before indexing. Use full name and date of birth.\n{% /callout %}\n\n{% spotlight title=\"Your goal\" eyebrow=\"Stay accuracy-first\" %}\nIndex documents correctly and keep data clean on the first pass.\n{% /spotlight %}\n\n---\n\n## A typical morning flow\n\n{% day_flow title=\"Morning Indexing Rhythm\" %}\n1. 08:00 - Log in and open the indexing work queue.\n2. 08:05 - Sort by oldest first. Aim for 15 items this hour.\n3. 09:00 - Take a 10-minute break. Lock your screen.\n4. 09:10 - Resume. Recheck the two identifiers rule before each item.\n{% /day_flow %}\n\nYou keep the original scan image unchanged. You correct mistakes by reassigning, not deleting.\n\nYou do not create a new encounter for old documents. You link to the correct past date.\n\n---\n\n## Step-by-step: Index one external document\n\n{% scenario_walkthrough title=\"Faxed Lab Report for Maria Lopez\" scenario=\"A faxed lab report belongs to Maria Lopez, DOB 03/12/1980. The visit date is 02/10/2026.\" %}\n1. Open the indexing work queue. Select one scan batch item.\n2. Verify two identifiers: full name and date of birth match the document.\n3. Check the **MRN** in the patient banner. Confirm it matches the chart.\n4. Choose one document type that best fits, such as Lab Report.\n5. Link the document to the **encounter** date 02/10/2026.\n6. Add a brief note if pages are missing or unclear, like \"page 2 missing.\"\n7. Finish and move to the next item. Do not guess any match.\n{% /scenario_walkthrough %}\n\nExample: The name reads Maria Lopez. The DOB shows 03/12/1980.\n\nYou see the patient banner **MRN** is 4457832. The lab report shows the same **MRN**.\n\nYou select document type \"Lab Report.\" You link to the 02/10/2026 encounter.\n\n---\n\n## Decisions you make\n\nYou select one clear document type. You do not select multiple types.\n\nYou match the encounter by the stated date of service. You do not add new visits.\n\nYou stop and escalate if identity is unclear. You message Jordan Wu with details.\n\n{% do_dont title=\"Identity and quality checks\" %}\n**Do:**\n- Use two identifiers: full name and date of birth.\n- Confirm **MRN** in the patient banner.\n- Add a note if pages are missing.\n\n**Don't:**\n- Guess a patient match.\n- Create a new encounter for old documents.\n- Delete an original scan image.\n{% /do_dont %}\n\n---\n\n## Quick check\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which two identifiers do you verify before indexing?\" %}\nAnswer using the rule taught above.\n{% /checkpoint %}\n\nNext, you handoff the item as Completed. You include the document type and date.\n\nIf identity does not match, you stop. You escalate to Jordan Wu at once.",
+              "description": "Day 1 orientation for Medical Records Specialists indexing external documents in the EHR. Covers two identifiers check, MRN confirmation, document type selection, encounter linking, notes for missing pages, and when to e"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz — Index External Documents in the EHR",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "o1",
+                        "image": "https://p16-ehi-useast5.gauthstatic-us.com/tos-useast5-i-6e3a8cj6on-tx/e290caa89de542f79132b3814ef2b5d4~tplv-6e3a8cj6on-avif-scale:548:120.avif",
+                        "label": "Two identifiers are full name and date of birth."
+                      },
+                      {
+                        "id": "o2",
+                        "image": "https://codewp-media.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/03/02153304/barcode_patient_id_header___responsive_1200_500-1080x542.webp",
+                        "label": "Two identifiers are age and gender."
+                      },
+                      {
+                        "id": "o3",
+                        "image": "https://media.istockphoto.com/id/1299616187/vector/electronic-health-record-concept.jpg?s=612x612&w=0&k=20&c=VnlRwfOmWFp_g6oF3TOIGyQdrRLoCbs-t_XFK1aze2c=",
+                        "label": "Nurses verify identifiers. You skip this step."
+                      },
+                      {
+                        "id": "o4",
+                        "image": "https://media.istockphoto.com/id/2227022024/vector/electronic-health-record-displayed-on-laptop-screen.jpg?s=612x612&w=0&k=20&c=l3V965yeP34agSW2KS61bpBlqeUAZs2sB5VEn0lgoHs=",
+                        "label": "Use room number as the second identifier."
+                      },
+                      {
+                        "id": "o5",
+                        "image": "https://www.pyramidsglobal.com/wp-content/uploads/2023/05/Medical-Record-Indexing-Impacting-Patient-Data-Management.webp",
+                        "label": "Identifiers change if the scan is from a fax."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "o1",
+                        "image": "https://files.blueprism.com/uploads/thumbnails/resources-440x303.png",
+                        "label": "Confirm the MRN in the patient banner."
+                      },
+                      {
+                        "id": "o2",
+                        "image": "https://www.pyramidsglobal.com/wp-content/uploads/2023/05/Medical-Record-Indexing-Impacting-Patient-Data-Management-2.webp",
+                        "label": "Confirm the MRN in the scan filename."
+                      },
+                      {
+                        "id": "o3",
+                        "image": "https://healthit.gov/data/wp-content/uploads/sites/2/2024/05/data-brief-71-figure-4.png?w=1024",
+                        "label": "Skip MRN if name and DOB match."
+                      },
+                      {
+                        "id": "o4",
+                        "image": "https://www.rightpatient.com/wp-content/uploads/2021/09/Electronic-Medical-Record-Errors-reventable-with-Positive-Patient-Identification.jpg",
+                        "label": "Ask billing to confirm the MRN."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "o1",
+                        "image": "https://www.pyramidsglobal.com/wp-content/uploads/2023/05/Medical-Record-Indexing-Impacting-Patient-Data-Management-Blog-Ad-1024x536.webp",
+                        "label": "Add a note if pages are missing."
+                      },
+                      {
+                        "id": "o2",
+                        "image": "https://www.rightpatient.com/wp-content/uploads/2021/06/RightPatient-prevents-medical-record-errors.jpg",
+                        "label": "Delete the scan if a page is missing."
+                      },
+                      {
+                        "id": "o3",
+                        "image": "https://media.istockphoto.com/id/1299616187/vector/electronic-health-record-concept.jpg?s=612x612&w=0&k=20&c=VnlRwfOmWFp_g6oF3TOIGyQdrRLoCbs-t_XFK1aze2c=",
+                        "label": "Create a new encounter for missing pages."
+                      },
+                      {
+                        "id": "o4",
+                        "image": "https://files.blueprism.com/uploads/thumbnails/resources-440x303.png",
+                        "label": "Guess the content of the missing page."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Read each option. Pick the one that matches the description text."
+              },
+              "description": "You check one fact per question. Use the side panel if needed. You got this."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sorting: Index External Documents — Safe to Index, Stop, or Best Fit",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-safe",
+                    "name": "Safe to Index Now",
+                    "color": "#0B8457",
+                    "bgColor": "#E6F4EE",
+                    "borderColor": "#0B8457",
+                    "description": "These statements show identity is clear and steps are complete."
+                  },
+                  {
+                    "id": "bin-stop",
+                    "name": "Stop and Escalate",
+                    "color": "#C81E1E",
+                    "bgColor": "#FDECEC",
+                    "borderColor": "#C81E1E",
+                    "description": "These statements show identity is unclear or mismatched."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#1F4ED8",
+                    "bgColor": "#ECF2FF",
+                    "borderColor": "#1F4ED8",
+                    "description": "These statements tell you how to choose the one right document type."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-1",
+                    "name": "Two identifiers are full name and date of birth.",
+                    "binId": "bin-safe",
+                    "image": "https://p16-ehi-useast5.gauthstatic-us.com/tos-useast5-i-6e3a8cj6on-tx/e290caa89de542f79132b3814ef2b5d4~tplv-6e3a8cj6on-avif-scale:548:120.avif"
+                  },
+                  {
+                    "id": "item-2",
+                    "name": "Use MRN in the patient banner to confirm identity.",
+                    "binId": "bin-safe",
+                    "image": "https://media.istockphoto.com/id/2227022024/vector/electronic-health-record-displayed-on-laptop-screen.jpg?s=612x612&w=0&k=20&c=l3V965yeP34agSW2KS61bpBlqeUAZs2sB5VEn0lgoHs="
+                  },
+                  {
+                    "id": "item-3",
+                    "name": "Stop and escalate if identity is unclear.",
+                    "binId": "bin-stop",
+                    "image": "https://www.eviview.com/wp-content/uploads/2024/04/ui-shift-handover-dashboard-2.png"
+                  },
+                  {
+                    "id": "item-4",
+                    "name": "Never guess a patient match.",
+                    "binId": "bin-stop",
+                    "image": "https://www.rightpatient.com/wp-content/uploads/2021/09/Electronic-Medical-Record-Errors-reventable-with-Positive-Patient-Identification.jpg"
+                  },
+                  {
+                    "id": "item-5",
+                    "name": "Select one document type that best matches content.",
+                    "binId": "bin-bestfit",
+                    "image": "https://www.updox.com/wp-content/uploads/Medical-Billing-Ipad-1024x539.jpg"
+                  },
+                  {
+                    "id": "item-6",
+                    "name": "Link to the matching encounter date of service.",
+                    "binId": "bin-safe",
+                    "image": "https://www.updox.com/wp-content/uploads/WOMAN-LOOKING-AT-MONITOR.jpg"
+                  },
+                  {
+                    "id": "item-7",
+                    "name": "Add a note if pages are missing or unclear.",
+                    "binId": "bin-safe",
+                    "image": "https://mkt-cf.pdffiller.com/mrk/352/images/_pages/form/agreements/primary-content/pictures/screen-4-md.png"
+                  },
+                  {
+                    "id": "task-1-item-8",
+                    "name": "Two identifiers check before any action.",
+                    "binId": "bin-stop",
+                    "image": "scan and index screen"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items left. Nice work!"
+                },
+                "helpTip": "Use the side panel. Match each short statement to the best bin."
+              },
+              "description": "You practice quick decisions. You sort clear statements into the right bin. This builds safe, accurate indexing habits."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice Conversation — Index External Documents in the EHR",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "rub-1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner attempts each item, even if unsure."
+                  },
+                  {
+                    "id": "rub-2",
+                    "key": "accuracy_two_ids",
+                    "weight": 1,
+                    "description": "Learner says: full name and date of birth."
+                  },
+                  {
+                    "id": "rub-3",
+                    "key": "accuracy_escalate",
+                    "weight": 1,
+                    "description": "Learner says to stop and escalate if identity is unclear or does not match."
+                  },
+                  {
+                    "id": "rub-4",
+                    "key": "accuracy_encounter_link",
+                    "weight": 1,
+                    "description": "Learner says to link to the matching encounter date of service."
+                  },
+                  {
+                    "id": "rub-5",
+                    "key": "next_step",
+                    "weight": 1,
+                    "description": "Learner says to move item to Completed after checks pass, or stop and escalate if unclear."
+                  }
+                ],
+                "persona": {
+                  "name": "Coding Lead",
+                  "role": "Coding Lead at Riverbend Family Clinic",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Use support-first ordering: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, quick check on that lab report you paused. I want to know why you stopped, and what you do next.",
+                  "setting": "You are at your desk. The **EHR** means Electronic Health Record. is open. The indexing queue is on screen.",
+                  "summary": "You are a Medical Records Specialist. You index external documents into the patient chart. You verify two identifiers, confirm **MRN** means Medical Record Number., choose one document type, link the right **encounter** means a single visit or stay., and add notes if needed. You stop and escalate if identity is unclear."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the two identifiers you must match.",
+                    "description": "Say the two identifiers: full name and date of birth.",
+                    "completionSignal": "Learner says: full name and date of birth."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Explain when you stop and escalate identity issues.",
+                    "description": "Say you stop and escalate if identity is unclear or does not match.",
+                    "completionSignal": "Learner says: stop and escalate if identity is unclear or does not match."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Confirm how you link by encounter date.",
+                    "description": "Say you link the document to the matching encounter date of service.",
+                    "completionSignal": "Learner says: link to the matching encounter date of service."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for index external documents in the ehr.",
+                    "description": "Say the next step after checks pass: move item to Completed. Or, if unclear, stop and escalate.",
+                    "completionSignal": "Learner says: move to Completed after checks pass, or stop and escalate if unclear."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "You will practice key steps for safe and accurate EHR indexing."
+            }
+          ],
+          "description": "You will index scanned documents to the right patient and encounter."
+        },
+        {
+          "goal": "Approve valid ROI or deny and escalate unsafe requests.",
+          "name": "Check an ROI Request for Privacy",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Medical Records: Daily Workflows — Check an ROI Request for Privacy",
+              "markdown": "## Welcome to BlueRiver Health: Check an ROI Request for Privacy\n\n{% role_snapshot title=\"Your Role\" role=\"Medical Records Specialists\" purpose=\"You protect privacy by releasing records only with valid authorization.\" %}\nYou work at BlueRiver Health in the Health Information office.\nYou report to Privacy Officer Carla Mendes and Team Lead Jordan Wu.\nYou keep records safe and accurate every day.\n{% /role_snapshot %}\n\n{% spotlight title=\"Why this task matters\" eyebrow=\"Purpose First\" %}\nYou guard patient privacy.\nYou share the minimum necessary information.\nYou follow a clear sequence to approve or deny requests.\n{% /spotlight %}\n\n---\n\n## Key Terms for This Task\n\n{% term_cards title=\"Words You Will Use Today\" %}\n- **ROI** — Release of Information. Permission process to share patient records.\n- **Authorization** — Signed permission to share records to a named person or group.\n- **Disclosure log** — The list that shows what you released, when, and to whom.\n- **Priority** — The order you work items in the queue, based on time or risk.\n- **Handoff** — A short update to the next person about what is done and what is next.\n- **Next step** — The single action you take after you confirm the last check.\n{% /term_cards %}\n\n## What You Do in a Typical ROI Moment\n\nYou open the ROI work queue at 8:00 AM.\nYou aim to finish each request within 24 hours.\nYou move items by priority and safety.\n\n{% day_flow title=\"A Short Timeline\" %}\n1. 8:00 AM — Open the ROI queue and sort by priority.\n2. 8:10 AM — Pick the oldest ROI item first.\n3. 8:15 AM — Verify two identifiers in the EHR.\n4. 8:20 AM — Check authorization date and signature.\n5. 8:25 AM — Confirm the scope by dates and document types.\n6. 8:30 AM — Decide release, redact, deny, or escalate.\n7. 8:35 AM — Log the disclosure with date and items.\n{% /day_flow %}\n\n{% stat label=\"Identifiers to match\" value=\"2\" trend=\"up\" /%}\n\n---\n\n## Explain → Example → Ask\n\nYou follow a strict order to keep data safe.\nYou do not skip steps.\nYou document each decision.\n\n{% scenario_walkthrough title=\"Check an ROI Request for Privacy\" scenario=\"Law office requests records for James Kim, DOB 07/22/1975, from 01/01/2025 to 12/31/2025.\" %}\n1. Open the ROI work queue and select the James Kim item.\n2. Verify two identifiers match the EHR: full name and date of birth.\n3. Check the authorization is signed and dated within the last 365 days.\n4. Confirm the scope matches: dates 01/01/2025 to 12/31/2025 and visit notes.\n5. Confirm the requester’s right to access: the named law office matches the form.\n6. Redact sensitive items per policy if flagged, like psychotherapy notes.\n7. Release only items allowed by the authorization scope.\n8. Log the disclosure with date, items, pages, and recipient.\n{% /scenario_walkthrough %}\n\n{% callout type=\"warning\" title=\"Important Validity Rules\" %}\n- Two identifiers must match before any release.\n- The authorization must be signed and dated to be valid.\n- The authorization must list what to release by date or type.\n- You deny or escalate if any required element is missing.\n{% /callout %}\n\n### How to Match Two Identifiers (3 Steps)\n\n1. Compare the name on the request to the EHR name.\n2. Compare the date of birth on the request to the EHR date of birth.\n3. If either does not match, stop and escalate to Privacy Officer Carla Mendes.\n\n### Decide and Act\n\nYou choose the next step based on checks.\nYou release within scope, or you deny and escalate.\nYou always log the disclosure after release.\n\n{% do_dont title=\"Release Decisions\" %}\n**Do:**\n- Match two identifiers before release.\n- Confirm scope by dates and document types.\n- Redact sensitive items when policy requires.\n- Log date, items, pages, and recipient.\n\n**Don't:**\n- Release if identifiers do not match.\n- Ignore a missing signature or date.\n- Send items outside the authorized range.\n- Skip the disclosure log.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What two identifiers do you match before release in the example?\" %}\nAnswer: Full name and date of birth.\n{% /checkpoint %}\n\n## Communication and Handoff\n\nYou write a brief handoff in 30 words or less.\nYou include status, blockers, and the next step.\nYou use neutral, clear language.\n\nExample handoff: \"James Kim ROI: identifiers match; signed 03/01/2025; scope 01/01–12/31/2025 visit notes; redaction complete; release sent 10:30; disclosure log updated.\"\n\n---\n\n## Final Reminders\n\nYou keep copies of the request and what you sent for 6 years.\nYou escalate unclear items to Team Lead Jordan Wu within 15 minutes.\nYou protect privacy on every ROI request.",
+              "description": "Day 1 Orientation Handbook page for Medical Records Specialists at BlueRiver Health. Focus: checking a Release of Information (ROI) request for privacy and completeness, with clear steps, terms, decisions, and logging."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Check an ROI Request for Privacy",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://pxl-mayoedu.terminalfour.net/fit-in/1024x2000/filters:quality(75)/prod01/channel_2/media/mccms/content-assets/academics/explore-health-care-careers/health-information-management-career-3465161-0100-hero-tablet.jpg",
+                        "label": "You open the ROI queue at 8:00 AM."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://media.istockphoto.com/id/1406956145/photo/focus-on-healthcare-workers-hands-typing-on-computer-keyboard.jpg?s=612x612&w=0&k=20&c=DJEgIM9KX2r1B94vBlPJixufgcojIDj9NPNCku86oI0=",
+                        "label": "You open the ROI queue at 9:00 AM."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://uop.scene7.com/is/image/phoenixedu/healthcare-manager-speaking-to-doctor-704x421.webp?fmt=webp-alpha&qlt=70&fit=constrain,1&wid=704",
+                        "label": "Nurses open the ROI queue for you."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://fremont.edu/wp-content/uploads/2018/03/medical-office-receptionist.jpg",
+                        "label": "You open the ROI queue after lunch."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://media.istockphoto.com/id/2187121111/photo/close-up-to-healthcare-worker-with-blue-scrubs-hands-using-digital-tablet.jpg?s=612x612&w=0&k=20&c=mHZyTPFarqXvwX7vMGP-6msCs3DGEn4qI49QDLTH_S4=",
+                        "label": "You open only urgent ROI items weekly."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://p16-ehi-useast5.gauthstatic-us.com/tos-useast5-i-6e3a8cj6on-tx/e290caa89de542f79132b3814ef2b5d4~tplv-6e3a8cj6on-avif-scale:548:120.avif",
+                        "label": "Two identifiers must match before release."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://www.rightpatient.com/wp-content/uploads/2021/09/Electronic-Medical-Record-Errors-reventable-with-Positive-Patient-Identification.jpg",
+                        "label": "One identifier match is enough to release."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://uop.scene7.com/is/image/phoenixedu/healthcare-leader-talking-to-nurses-704x421.webp?fmt=webp-alpha&qlt=70&fit=constrain,1&wid=704",
+                        "label": "Billing staff confirm identifiers, not you."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://www.rightpatient.com/wp-content/uploads/2022/04/RightPatient-combats-denials-in-healthcare-facilities.jpg",
+                        "label": "Match name and insurance number only."
+                      },
+                      {
+                        "id": "opt-2e",
+                        "image": "https://codewp-media.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/03/02153304/barcode_patient_id_header___responsive_1200_500-1080x542.webp",
+                        "label": "Skip matching if the law office requests."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://www.digisigner.com/wp-content/uploads/2019/09/digisigner-esignatures-for-finance-departments-2.jpg",
+                        "label": "An authorization must be signed and dated."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://support.procore.com/@api/deki/files/283609/submittals-submittal-workflow-respond-as-approver.png?revision=1",
+                        "label": "An authorization works without a date."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://uop.scene7.com/is/image/phoenixedu/healthcare-manager-speaking-to-doctor-704x421.webp?fmt=webp-alpha&qlt=70&fit=constrain,1&wid=704",
+                        "label": "Clinical staff sign authorizations for patients."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://support.procore.com/@api/deki/files/283617/submittals-respond-as-approver-respond-window.png?revision=1",
+                        "label": "Only a verbal okay is required."
+                      },
+                      {
+                        "id": "opt-3e",
+                        "image": "https://support.procore.com/@api/deki/files/283618/submittals-respond-as-approver-preview-and-respond.png?revision=1",
+                        "label": "Unsigned authorizations are fine within 24 hours."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Read each option. Pick the one that matches the description exactly."
+              },
+              "description": "You check privacy and completeness. Answer by recalling one clear fact. You can view the description. Aim: quick wins and confidence."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Requested Records by Authorized Scope",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-within",
+                    "name": "Within Authorized Scope",
+                    "color": "#116e56",
+                    "bgColor": "#e6f4f1",
+                    "borderColor": "#0b4d3d",
+                    "description": "These items are clearly allowed by the authorization scope dates and types."
+                  },
+                  {
+                    "id": "bin-out",
+                    "name": "Out of Scope",
+                    "color": "#8a1f1f",
+                    "bgColor": "#fdecea",
+                    "borderColor": "#7a1717",
+                    "description": "These items are outside the authorization dates or types and are not allowed."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best Fit: Escalate or Redact",
+                    "color": "#6b5b95",
+                    "bgColor": "#f0ecf9",
+                    "borderColor": "#5a4a80",
+                    "description": "These items need escalation or redaction per policy before release."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-1",
+                    "name": "Visit notes 01/01/2025–12/31/2025",
+                    "binId": "bin-within",
+                    "image": "https://cdn.sanity.io/images/fq1n4a7f/production/03fcbae8838e7386048f5aef8f392284912550ec-1600x900.jpg"
+                  },
+                  {
+                    "id": "item-2",
+                    "name": "Visit notes 2024",
+                    "binId": "bin-out",
+                    "image": "https://ilchiro.org/wp-content/uploads/sites/2/2019/06/medical-professional-with-medical-records_SF1-E8mCBo-1280x640.jpg"
+                  },
+                  {
+                    "id": "item-3",
+                    "name": "Psychotherapy notes",
+                    "binId": "bin-bestfit",
+                    "image": "https://www.icanotes.com/wp-content/uploads/2021/08/01-How-Much-Time-Are-You-Spending-Writing-Mental-Health-Notes.png"
+                  },
+                  {
+                    "id": "item-4",
+                    "name": "Authorization signed and dated",
+                    "binId": "bin-within",
+                    "image": "https://assets.visme.co/templates/banners/thumbnails/i_Employee-Consent-Form_full.jpg"
+                  },
+                  {
+                    "id": "item-5",
+                    "name": "Items outside 01/01/2025–12/31/2025",
+                    "binId": "bin-out",
+                    "image": "https://talos360.co.uk/wp-content/uploads/2023/10/Talos360-HR-Calendar-for-2026-1024x576.png"
+                  },
+                  {
+                    "id": "item-6",
+                    "name": "Disclosure log: date, items, pages, recipient",
+                    "binId": "bin-within",
+                    "image": "https://www.chartrequest.com/wp-content/uploads/Orthopedic-Audit-Trails-for-Medical-Records-Release-1024x542.webp"
+                  },
+                  {
+                    "id": "item-7",
+                    "name": "Law office named on authorization",
+                    "binId": "bin-within",
+                    "image": "https://uop.scene7.com/is/image/phoenixedu/healthcare-manager-speaking-to-doctor-704x421.webp?fmt=webp-alpha&qlt=70&fit=constrain,1&wid=704"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Two identifiers match before any release.",
+                    "binId": "bin-out",
+                    "image": "authorization sections signed"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item to the right bin",
+                  "emptyStateMessage": "All set. You sorted every item."
+                },
+                "helpTip": "Why: You release only within scope. What: Sort each request item. How: Drag each item into the correct bin."
+              },
+              "description": "You practice scope sorting. You keep privacy strong. You sort items by scope."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Medical Records: Daily Workflows — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Responds to each turn with a good-faith attempt."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_core",
+                    "weight": 1,
+                    "description": "States that release happens only within the authorized scope."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "accuracy_auth",
+                    "weight": 1,
+                    "description": "States that the authorization must be signed and dated."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "accuracy_log",
+                    "weight": 1,
+                    "description": "Names all disclosure log elements from the description."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "accuracy_next",
+                    "weight": 1,
+                    "description": "States that two identifiers must match before any release."
+                  }
+                ],
+                "persona": {
+                  "name": "Medical Records Specialist",
+                  "role": "Medical Records Specialists at BlueRiver Health",
+                  "style": "Friendly coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Use the Explain → Example → Ask pattern.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hi. A paralegal is asking why mental health notes are missing.",
+                  "setting": "BlueRiver Health. Phone call with a paralegal from the named law office. You have the ROI description open.",
+                  "summary": "You protect privacy. You release within scope only. You check two identifiers. You confirm the authorization. You log the disclosure. You escalate if needed."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State scope-only release",
+                    "description": "Tell the paralegal that you release only items within the authorized scope.",
+                    "completionSignal": "Learner says they release only items within the authorized scope."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Authorization validity",
+                    "description": "Explain that an authorization must be signed and dated to be valid.",
+                    "completionSignal": "Learner says the authorization must be signed and dated."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Disclosure log details",
+                    "description": "Describe the disclosure log entry with date, items, pages, and recipient.",
+                    "completionSignal": "Learner lists date, items, pages, and recipient."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for ROI privacy check",
+                    "description": "State the best next step: match two identifiers before any release.",
+                    "completionSignal": "Learner says to match two identifiers before release."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "You practice how to handle a paralegal’s question about missing mental health notes in an ROI. You use privacy rules, scope, authorization, and logging steps from BlueRiver Health."
+            }
+          ],
+          "description": "You will check a Release of Information request for privacy and completeness."
+        },
+        {
+          "goal": "Approve valid ROI or deny and escalate unsafe requests.",
+          "name": "Check an ROI Request for Privacy",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Medical Records: Daily Workflows — Check an ROI Request for Privacy",
+              "markdown": "## Welcome to BlueRiver Health: Check an ROI Request for Privacy\n\n{% role_snapshot title=\"Your Role\" role=\"Medical Records Specialists\" purpose=\"You protect privacy by releasing records only with valid authorization.\" %}\nYou work at BlueRiver Health in the Health Information office.\nYou report to Privacy Officer Carla Mendes and Team Lead Jordan Wu.\nYou keep records safe and accurate every day.\n{% /role_snapshot %}\n\n{% spotlight title=\"Why this task matters\" eyebrow=\"Purpose First\" %}\nYou guard patient privacy.\nYou share the minimum necessary information.\nYou follow a clear sequence to approve or deny requests.\n{% /spotlight %}\n\n---\n\n## Key Terms for This Task\n\n{% term_cards title=\"Words You Will Use Today\" %}\n- **ROI** — Release of Information. Permission process to share patient records.\n- **Authorization** — Signed permission to share records to a named person or group.\n- **Disclosure log** — The list that shows what you released, when, and to whom.\n- **Priority** — The order you work items in the queue, based on time or risk.\n- **Handoff** — A short update to the next person about what is done and what is next.\n- **Next step** — The single action you take after you confirm the last check.\n{% /term_cards %}\n\n## What You Do in a Typical ROI Moment\n\nYou open the ROI work queue at 8:00 AM.\nYou aim to finish each request within 24 hours.\nYou move items by priority and safety.\n\n{% day_flow title=\"A Short Timeline\" %}\n1. 8:00 AM — Open the ROI queue and sort by priority.\n2. 8:10 AM — Pick the oldest ROI item first.\n3. 8:15 AM — Verify two identifiers in the EHR.\n4. 8:20 AM — Check authorization date and signature.\n5. 8:25 AM — Confirm the scope by dates and document types.\n6. 8:30 AM — Decide release, redact, deny, or escalate.\n7. 8:35 AM — Log the disclosure with date and items.\n{% /day_flow %}\n\n{% stat label=\"Identifiers to match\" value=\"2\" trend=\"up\" /%}\n\n---\n\n## Explain → Example → Ask\n\nYou follow a strict order to keep data safe.\nYou do not skip steps.\nYou document each decision.\n\n{% scenario_walkthrough title=\"Check an ROI Request for Privacy\" scenario=\"Law office requests records for James Kim, DOB 07/22/1975, from 01/01/2025 to 12/31/2025.\" %}\n1. Open the ROI work queue and select the James Kim item.\n2. Verify two identifiers match the EHR: full name and date of birth.\n3. Check the authorization is signed and dated within the last 365 days.\n4. Confirm the scope matches: dates 01/01/2025 to 12/31/2025 and visit notes.\n5. Confirm the requester’s right to access: the named law office matches the form.\n6. Redact sensitive items per policy if flagged, like psychotherapy notes.\n7. Release only items allowed by the authorization scope.\n8. Log the disclosure with date, items, pages, and recipient.\n{% /scenario_walkthrough %}\n\n{% callout type=\"warning\" title=\"Important Validity Rules\" %}\n- Two identifiers must match before any release.\n- The authorization must be signed and dated to be valid.\n- The authorization must list what to release by date or type.\n- You deny or escalate if any required element is missing.\n{% /callout %}\n\n### How to Match Two Identifiers (3 Steps)\n\n1. Compare the name on the request to the EHR name.\n2. Compare the date of birth on the request to the EHR date of birth.\n3. If either does not match, stop and escalate to Privacy Officer Carla Mendes.\n\n### Decide and Act\n\nYou choose the next step based on checks.\nYou release within scope, or you deny and escalate.\nYou always log the disclosure after release.\n\n{% do_dont title=\"Release Decisions\" %}\n**Do:**\n- Match two identifiers before release.\n- Confirm scope by dates and document types.\n- Redact sensitive items when policy requires.\n- Log date, items, pages, and recipient.\n\n**Don't:**\n- Release if identifiers do not match.\n- Ignore a missing signature or date.\n- Send items outside the authorized range.\n- Skip the disclosure log.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What two identifiers do you match before release in the example?\" %}\nAnswer: Full name and date of birth.\n{% /checkpoint %}\n\n## Communication and Handoff\n\nYou write a brief handoff in 30 words or less.\nYou include status, blockers, and the next step.\nYou use neutral, clear language.\n\nExample handoff: \"James Kim ROI: identifiers match; signed 03/01/2025; scope 01/01–12/31/2025 visit notes; redaction complete; release sent 10:30; disclosure log updated.\"\n\n---\n\n## Final Reminders\n\nYou keep copies of the request and what you sent for 6 years.\nYou escalate unclear items to Team Lead Jordan Wu within 15 minutes.\nYou protect privacy on every ROI request.",
+              "description": "Day 1 Orientation Handbook page for Medical Records Specialists at BlueRiver Health. Focus: checking a Release of Information (ROI) request for privacy and completeness, with clear steps, terms, decisions, and logging."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Check an ROI Request for Privacy",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://pxl-mayoedu.terminalfour.net/fit-in/1024x2000/filters:quality(75)/prod01/channel_2/media/mccms/content-assets/academics/explore-health-care-careers/health-information-management-career-3465161-0100-hero-tablet.jpg",
+                        "label": "You open the ROI queue at 8:00 AM."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://media.istockphoto.com/id/1406956145/photo/focus-on-healthcare-workers-hands-typing-on-computer-keyboard.jpg?s=612x612&w=0&k=20&c=DJEgIM9KX2r1B94vBlPJixufgcojIDj9NPNCku86oI0=",
+                        "label": "You open the ROI queue at 9:00 AM."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://uop.scene7.com/is/image/phoenixedu/healthcare-manager-speaking-to-doctor-704x421.webp?fmt=webp-alpha&qlt=70&fit=constrain,1&wid=704",
+                        "label": "Nurses open the ROI queue for you."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://fremont.edu/wp-content/uploads/2018/03/medical-office-receptionist.jpg",
+                        "label": "You open the ROI queue after lunch."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://media.istockphoto.com/id/2187121111/photo/close-up-to-healthcare-worker-with-blue-scrubs-hands-using-digital-tablet.jpg?s=612x612&w=0&k=20&c=mHZyTPFarqXvwX7vMGP-6msCs3DGEn4qI49QDLTH_S4=",
+                        "label": "You open only urgent ROI items weekly."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://p16-ehi-useast5.gauthstatic-us.com/tos-useast5-i-6e3a8cj6on-tx/e290caa89de542f79132b3814ef2b5d4~tplv-6e3a8cj6on-avif-scale:548:120.avif",
+                        "label": "Two identifiers must match before release."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://www.rightpatient.com/wp-content/uploads/2021/09/Electronic-Medical-Record-Errors-reventable-with-Positive-Patient-Identification.jpg",
+                        "label": "One identifier match is enough to release."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://uop.scene7.com/is/image/phoenixedu/healthcare-leader-talking-to-nurses-704x421.webp?fmt=webp-alpha&qlt=70&fit=constrain,1&wid=704",
+                        "label": "Billing staff confirm identifiers, not you."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://www.rightpatient.com/wp-content/uploads/2022/04/RightPatient-combats-denials-in-healthcare-facilities.jpg",
+                        "label": "Match name and insurance number only."
+                      },
+                      {
+                        "id": "opt-2e",
+                        "image": "https://codewp-media.s3.us-west-2.amazonaws.com/wp-content/uploads/2025/03/02153304/barcode_patient_id_header___responsive_1200_500-1080x542.webp",
+                        "label": "Skip matching if the law office requests."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://www.digisigner.com/wp-content/uploads/2019/09/digisigner-esignatures-for-finance-departments-2.jpg",
+                        "label": "An authorization must be signed and dated."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://support.procore.com/@api/deki/files/283609/submittals-submittal-workflow-respond-as-approver.png?revision=1",
+                        "label": "An authorization works without a date."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://uop.scene7.com/is/image/phoenixedu/healthcare-manager-speaking-to-doctor-704x421.webp?fmt=webp-alpha&qlt=70&fit=constrain,1&wid=704",
+                        "label": "Clinical staff sign authorizations for patients."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://support.procore.com/@api/deki/files/283617/submittals-respond-as-approver-respond-window.png?revision=1",
+                        "label": "Only a verbal okay is required."
+                      },
+                      {
+                        "id": "opt-3e",
+                        "image": "https://support.procore.com/@api/deki/files/283618/submittals-respond-as-approver-preview-and-respond.png?revision=1",
+                        "label": "Unsigned authorizations are fine within 24 hours."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Read each option. Pick the one that matches the description exactly."
+              },
+              "description": "You check privacy and completeness. Answer by recalling one clear fact. You can view the description. Aim: quick wins and confidence."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Requested Records by Authorized Scope",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-within",
+                    "name": "Within Authorized Scope",
+                    "color": "#116e56",
+                    "bgColor": "#e6f4f1",
+                    "borderColor": "#0b4d3d",
+                    "description": "These items are clearly allowed by the authorization scope dates and types."
+                  },
+                  {
+                    "id": "bin-out",
+                    "name": "Out of Scope",
+                    "color": "#8a1f1f",
+                    "bgColor": "#fdecea",
+                    "borderColor": "#7a1717",
+                    "description": "These items are outside the authorization dates or types and are not allowed."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best Fit: Escalate or Redact",
+                    "color": "#6b5b95",
+                    "bgColor": "#f0ecf9",
+                    "borderColor": "#5a4a80",
+                    "description": "These items need escalation or redaction per policy before release."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-1",
+                    "name": "Visit notes 01/01/2025–12/31/2025",
+                    "binId": "bin-within",
+                    "image": "https://cdn.sanity.io/images/fq1n4a7f/production/03fcbae8838e7386048f5aef8f392284912550ec-1600x900.jpg"
+                  },
+                  {
+                    "id": "item-2",
+                    "name": "Visit notes 2024",
+                    "binId": "bin-out",
+                    "image": "https://ilchiro.org/wp-content/uploads/sites/2/2019/06/medical-professional-with-medical-records_SF1-E8mCBo-1280x640.jpg"
+                  },
+                  {
+                    "id": "item-3",
+                    "name": "Psychotherapy notes",
+                    "binId": "bin-bestfit",
+                    "image": "https://www.icanotes.com/wp-content/uploads/2021/08/01-How-Much-Time-Are-You-Spending-Writing-Mental-Health-Notes.png"
+                  },
+                  {
+                    "id": "item-4",
+                    "name": "Authorization signed and dated",
+                    "binId": "bin-within",
+                    "image": "https://assets.visme.co/templates/banners/thumbnails/i_Employee-Consent-Form_full.jpg"
+                  },
+                  {
+                    "id": "item-5",
+                    "name": "Items outside 01/01/2025–12/31/2025",
+                    "binId": "bin-out",
+                    "image": "https://talos360.co.uk/wp-content/uploads/2023/10/Talos360-HR-Calendar-for-2026-1024x576.png"
+                  },
+                  {
+                    "id": "item-6",
+                    "name": "Disclosure log: date, items, pages, recipient",
+                    "binId": "bin-within",
+                    "image": "https://www.chartrequest.com/wp-content/uploads/Orthopedic-Audit-Trails-for-Medical-Records-Release-1024x542.webp"
+                  },
+                  {
+                    "id": "item-7",
+                    "name": "Law office named on authorization",
+                    "binId": "bin-within",
+                    "image": "https://uop.scene7.com/is/image/phoenixedu/healthcare-manager-speaking-to-doctor-704x421.webp?fmt=webp-alpha&qlt=70&fit=constrain,1&wid=704"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Two identifiers match before any release.",
+                    "binId": "bin-out",
+                    "image": "authorization sections signed"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item to the right bin",
+                  "emptyStateMessage": "All set. You sorted every item."
+                },
+                "helpTip": "Why: You release only within scope. What: Sort each request item. How: Drag each item into the correct bin."
+              },
+              "description": "You practice scope sorting. You keep privacy strong. You sort items by scope."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Medical Records: Daily Workflows — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Responds to each turn with a good-faith attempt."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_core",
+                    "weight": 1,
+                    "description": "States that release happens only within the authorized scope."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "accuracy_auth",
+                    "weight": 1,
+                    "description": "States that the authorization must be signed and dated."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "accuracy_log",
+                    "weight": 1,
+                    "description": "Names all disclosure log elements from the description."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "accuracy_next",
+                    "weight": 1,
+                    "description": "States that two identifiers must match before any release."
+                  }
+                ],
+                "persona": {
+                  "name": "Medical Records Specialist",
+                  "role": "Medical Records Specialists at BlueRiver Health",
+                  "style": "Friendly coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Use the Explain → Example → Ask pattern.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hi. A paralegal is asking why mental health notes are missing.",
+                  "setting": "BlueRiver Health. Phone call with a paralegal from the named law office. You have the ROI description open.",
+                  "summary": "You protect privacy. You release within scope only. You check two identifiers. You confirm the authorization. You log the disclosure. You escalate if needed."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State scope-only release",
+                    "description": "Tell the paralegal that you release only items within the authorized scope.",
+                    "completionSignal": "Learner says they release only items within the authorized scope."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Authorization validity",
+                    "description": "Explain that an authorization must be signed and dated to be valid.",
+                    "completionSignal": "Learner says the authorization must be signed and dated."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Disclosure log details",
+                    "description": "Describe the disclosure log entry with date, items, pages, and recipient.",
+                    "completionSignal": "Learner lists date, items, pages, and recipient."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for ROI privacy check",
+                    "description": "State the best next step: match two identifiers before any release.",
+                    "completionSignal": "Learner says to match two identifiers before release."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "You practice how to handle a paralegal’s question about missing mental health notes in an ROI. You use privacy rules, scope, authorization, and logging steps from BlueRiver Health."
+            }
+          ],
+          "description": "You will check a Release of Information request for privacy and completeness."
+        }
+      ],
+      "session": {
+        "goal": "Build confidence doing core medical records tasks with accuracy and privacy.",
+        "name": "Medical Records: Daily Workflows",
+        "role": "Medical Records Specialists",
+        "cluster": "Healthcare Practitioners & Support",
+        "description": "You will practice EHR indexing, ROI checks, and basic coding steps with privacy rules."
+      }
+    }
+  }
+}

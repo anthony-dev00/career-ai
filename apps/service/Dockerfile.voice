@@ -1,0 +1,81 @@
+ARG PYTHON_VERSION=3.12.12
+FROM python:${PYTHON_VERSION}-slim-bookworm
+
+# uv: 10-100x faster than pip for resolution + installation.
+COPY --from=ghcr.io/astral-sh/uv:0.11.8 /uv /usr/local/bin/uv
+
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    LOG_LEVEL=INFO
+
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends \
+    bash coreutils curl gnupg ca-certificates tini \
+    pkg-config gcc g++ make cmake \
+    ffmpeg sox \
+    libsndfile1 libsndfile1-dev \
+    libfftw3-dev \
+    libopenblas-dev \
+    portaudio19-dev \
+    praat \
+    postgresql-client libpq-dev \
+ && curl -1sLf 'https://artifacts-cli.infisical.com/setup.deb.sh' | bash \
+ && apt-get install -y infisical \
+ && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /opt/worker
+
+COPY .python-version ./.python-version
+COPY requirements.txt ./requirements.txt
+
+# praat-parselmouth's bundled pybind11 needs this on CMake ≥ 4.0 when
+# building from source (no aarch64 wheel available on PyPI).
+ENV CMAKE_POLICY_VERSION_MINIMUM=3.5
+
+# uv cache mount: persists downloaded/compiled wheels across builds.
+# Even when requirements.txt changes, cached wheels are reused — only
+# new/changed packages are fetched.
+RUN --mount=type=cache,id=uv-voice,target=/root/.cache/uv \
+    uv pip install --system -r requirements.txt
+
+COPY . .
+
+RUN mkdir -p /opt/worker/bins \
+ && if [ -f "/opt/worker/bins/opensmile-linux/SMILExtract" ]; then chmod +x /opt/worker/bins/opensmile-linux/SMILExtract; fi
+
+# Create an unprivileged runtime user BEFORE the LiveKit model download so
+# the plugin assets (silero, turn detector, …) land under the appuser's HOME
+# cache. If we downloaded as root first, those files would sit in
+# ``/root/.cache`` where the runtime user cannot read them, forcing a
+# re-download on every worker start and defeating the point of baking them
+# into the image.
+#
+# ``--create-home`` + bash shell so Python / huggingface_hub can resolve
+# ``$HOME`` for the XDG cache path.
+RUN groupadd --system --gid 1001 appgroup \
+ && useradd --system --uid 1001 --gid appgroup --create-home --shell /bin/bash appuser \
+ && chown -R appuser:appgroup /opt/worker
+
+USER appuser
+
+# LiveKit plugin assets (e.g. silero, turn detector) are downloaded at build time so
+# the worker can start quickly and avoid first-request latency. Runs as
+# appuser so the cache lands in the runtime user's HOME.
+ARG LIVEKIT_DOWNLOAD_FILES=1
+RUN if [ "${LIVEKIT_DOWNLOAD_FILES}" = "1" ]; then \
+      SERVICE_DATABASE_URL="postgresql://build:build@localhost/build" \
+      python -m lib.voice.work_simulations.interaction_scene.livekit.worker_entrypoint download-files; \
+    fi
+
+# LiveKit agent server health endpoint is typically exposed on :8081 for custom deployments.
+EXPOSE 8081
+
+ENTRYPOINT ["tini", "--"]
+CMD ["sh", "-c", "\
+  INFISICAL_TOKEN=$(infisical login --method=universal-auth \
+    --client-id=\"$INFISICAL_CLIENT_ID\" --client-secret=\"$INFISICAL_CLIENT_SECRET\" \
+    --domain=\"$INFISICAL_API_URL\" --plain --silent) \
+  && export INFISICAL_TOKEN \
+  && exec infisical run --token \"$INFISICAL_TOKEN\" \
+    --projectId=\"$INFISICAL_PROJECT_ID\" --env=\"$INFISICAL_ENV\" \
+    --path=/apps/voice -- python -m lib.voice.work_simulations.interaction_scene.livekit.worker_entrypoint start"]

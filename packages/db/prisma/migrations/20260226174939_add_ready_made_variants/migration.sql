@@ -1,0 +1,2 @@
+-- RenameIndex
+ALTER INDEX "ready_made_work_simulations_cluster_role_status_variant_index_i" RENAME TO "ready_made_work_simulations_cluster_role_status_variant_ind_idx";

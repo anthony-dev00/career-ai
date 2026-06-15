@@ -1,0 +1,1910 @@
+{
+  "cluster": "Transportation & Material Moving",
+  "role": "Bus Driver, School or Special Client",
+  "variantIndex": 1,
+  "name": "School Bus Driver: Safe Runs",
+  "description": "Practice a full school bus shift: inspect the bus, run safe stops, and manage riders.",
+  "goal": "Help you master safe, on-time school bus operations from inspection to drop-off.",
+  "hasImage": true,
+  "imageUrl": "https://fleetimages.bobitstudios.com/upload/school-bus-fleet/content/news/2022-01/radios-__-720x516-s.jpg",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T18:56:35.317Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "You complete a safe, correct pre-trip before starting the route.",
+        "name": "Pre-Trip Safety and Readiness",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "School Bus Driver: Safe Runs — Pre-Trip Safety and Readiness",
+            "markdown": "## Welcome to Your Role at Riverbend School Transport\n\n{% role_snapshot title=\"Your Role\" role=\"School Bus Driver\" purpose=\"You make sure the bus is safe before any riders board.\" %}\nYou work at Riverbend School Transport in the East Depot.\nYou report to Operations Supervisor Carlos Rivera.\nYou train with Safety Trainer Maya Thompson on your first week.\n{% /role_snapshot %}\n\nYou keep students safe. Safety comes before the clock.\nYou start each shift with a full **pre-trip** means the safety check before driving.\nYou do not drive until the bus passes.\n\n---\n\n## Why This Task Matters\n\nA strong **pre-trip** keeps riders safe and prevents breakdowns.\nIt also proves you checked the bus at a clear time.\nPlan for 20 to 30 minutes before your first stop.\n\n{% callout type=\"info\" title=\"Safety First, Every Time\" %}\nIf you find a **defect** means something is broken or unsafe, report it right away.\nDo not move the bus. You tag it out and call dispatch on the **two-way radio** means a device for quick calls.\n{% /callout %}\n\n{% stat label=\"Morning arrival time\" value=\"05:45 AM\" /%}\n\n## Tools and Terms You Use\n\nYou carry your route sheet and inspection form.\nYou also use the **two-way radio** means a device for quick calls.\nYou read any alerts from dispatch before touching the bus.\n\n{% term_cards title=\"Key Bus Terms\" %}\n- **Pre-trip** — The safety check before driving.\n- **Defect** — Something that is broken or unsafe.\n- **Emergency exit** — A door or window for fast leaving.\n- **Securement** — Straps and hooks that hold a chair.\n- **Two-way radio** — A device for quick calls.\n{% /term_cards %}\n\n---\n\n## A Typical Start of Shift\n\n{% day_flow title=\"First 60 Minutes\" %}\n1. 05:45 AM — Clock in and put on a safety vest.\n2. 05:50 AM — Read route changes and rider notes for 3 minutes.\n3. 05:55 AM — Begin the **pre-trip** outside walkaround.\n4. 06:15 AM — Finish inside checks and fill the form.\n5. 06:20 AM — Call dispatch if any **defect** is found.\n{% /day_flow %}\n\nYou aim to start the route at 06:30 AM.\nLight rain may add 5 minutes for caution.\nYou still complete every step.\n\n## The Pre-Trip Steps\n\nFollow the same checklist each time.\nUse steady moves and speak steps out loud if helpful.\nStop if you find a **defect**.\n\n{% scenario_walkthrough title=\"Complete Pre-Trip\" scenario=\"Morning route, light rain, one rider uses a wheelchair. You note one low tire.\" %}\n1. Review route, rider list, and alerts for changes.\n2. Walk around the bus. Check 6 tires and wheels for cuts and pressure.\n3. Test all lights, mirrors, horn, wipers, and defrosters for clear view.\n4. Open each **emergency exit** and confirm the alarm sounds, then close it.\n5. Look under the bus for drips. Check fluids under the hood.\n6. Test the wheelchair lift through one full cycle up and down.\n7. Inspect **securement** straps and tracks. Replace frayed straps.\n8. Verify first-aid kit, fire extinguisher, and 3 reflective triangles.\n9. Test the **two-way radio** with dispatch while parked.\n10. Complete the inspection form. Note any **defect** like a low tire.\n{% /scenario_walkthrough %}\n\nIf a tire reads low, mark the location, like “left rear inside.”\nYou do not add air yourself unless trained and authorized.\nYou wait for maintenance or a spare bus.\n\n{% do_dont title=\"When You Find a Defect\" %}\n**Do:**\n- Park, set the parking brake, and keep the bus off the road.\n- Call dispatch on the **two-way radio** and state the bus number.\n- Write the **defect** clearly on the inspection form.\n\n**Don't:**\n- Drive to “make up time.”\n- Ignore alarms or warning lights.\n- Try repairs you are not trained for.\n{% /do_dont %}\n\n---\n\n## Decisions and Handoffs\n\nYou choose safety over speed.\nYou follow the chain: you to dispatch to maintenance.\nYou give a clear handoff with bus number, location, and the **defect**.\n\nExample: “Dispatch, Bus 214 at East Depot. Left rear inside tire low. Tagging out.”\nThat is 13 words and shares the key facts.\nKeep your tone calm and short.\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What safety item count must you verify during pre-trip?\" %}\nLook for the number in the steps.\n{% /checkpoint %}\n\nYou now know why, what, and how.\nYou start with the **pre-trip**, test safety systems, and document everything.\nYou do not drive an unsafe bus.",
+            "description": "Day 1 Orientation Handbook page for a School Bus Driver at Riverbend School Transport. Learn why pre-trip matters, what tools and terms mean, and how to complete a complete pre-trip inspection, step by step, with decisio"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Pre-Trip Safety and Readiness",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://pridetransportation.blob.core.windows.net/uploads/cms/Blog/CDL%20Pre-Trip%20Inspect.jpg",
+                      "label": "Arrive at 05:45 AM."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://cdltrainingtoday.com/wp-content/uploads/2024/08/cdl-pre-trip-checklist-us-driver-1.webp",
+                      "label": "Arrive at 06:30 AM."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://whiparound.com/wp-content/uploads/2019/03/oil-gas-image-768x401.jpg",
+                      "label": "Arrive when the first rider texts."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://images.remorainc.com/uploads/4ym/a/IF4owwVWQ0ChsDfyTLpb_bt4_title_may_2025.jpg",
+                      "label": "Arrive at 05:15 PM."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://www.improvlearning.com/wp-content/uploads/2025/03/Who-Needs-to-Perform-a-Pre-Trip-Inspection_.webp",
+                      "label": "Arrive after the pre-trip."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://pridetransportation.blob.core.windows.net/uploads/cms/Blog/CDL%20Pre-Trip%20Inspect.jpg",
+                      "label": "You check 6 tires and wheels."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://images.remorainc.com/uploads/4ym/a/IF4owwVWQ0ChsDfyTLpb_bt4_title_may_2025.jpg",
+                      "label": "You check 4 tires only."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://whiparound.com/wp-content/uploads/2019/03/oil-gas-image-768x401.jpg",
+                      "label": "Maintenance checks tires, not you."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://cdltrainingtoday.com/wp-content/uploads/2024/08/cdl-pre-trip-checklist-us-driver-1.webp",
+                      "label": "You count hubcaps instead."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://www.improvlearning.com/wp-content/uploads/2025/03/Who-Needs-to-Perform-a-Pre-Trip-Inspection_.webp",
+                      "label": "You check two spare tires."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://s.alicdn.com/@sc04/kf/H75158e2d858847f59b6da14d47c07775n.jpg_300x300.jpg",
+                      "label": "Verify 3 reflective triangles."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://s.alicdn.com/@sc04/kf/H7a877db63a6d4344b20309cc5679cbf5A.png_300x300.jpg",
+                      "label": "Verify 2 reflective triangles."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://s.alicdn.com/@sc04/kf/Hfe6b565653f645858405c838ef8c57c0d.jpg_300x300.jpg",
+                      "label": "Verify 3 safety cones."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://s.alicdn.com/@sc04/kf/H0abeff7d783c44dea05505f9b75392daN.jpg_300x300.jpg",
+                      "label": "Verify 1 flare only."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://s.alicdn.com/@sc04/kf/H7a877db63a6d4344b20309cc5679cbf5A.png_300x300.jpg",
+                      "label": "Verify barricade tape."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Look for exact words and numbers."
+            },
+            "description": "You just read the Pre-Trip guide. Now check your recall."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Pre-Trip Findings: Drive or Report",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-safe",
+                  "name": "Safe to drive now",
+                  "color": "#146C2E",
+                  "bgColor": "#E7F5EC",
+                  "borderColor": "#A7D7BE",
+                  "description": "These items are okay. You keep going with the pre-trip."
+                },
+                {
+                  "id": "bin-defect",
+                  "name": "Do not drive, report defect",
+                  "color": "#B31B1B",
+                  "bgColor": "#FDEBEC",
+                  "borderColor": "#F5B5B5",
+                  "description": "These items are broken or unsafe. You stop and report."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#6B7280",
+                  "bgColor": "#F3F4F6",
+                  "borderColor": "#D1D5DB",
+                  "description": "Use this only if you are unsure. Then check the panel."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-low-tire",
+                  "name": "low tire",
+                  "binId": "bin-defect",
+                  "image": "https://fleetimages.bobitstudios.com/upload/work-truck-online/content/article/2021-06/20210604-lastmile1-maintenance-__-720x516-s.jpg"
+                },
+                {
+                  "id": "item-emergency-exit-alarm-sounds",
+                  "name": "emergency exit alarm sounds",
+                  "binId": "bin-safe",
+                  "image": "https://wisconsindot.gov/PublishingImages/safety/equipment/sch-bus/school-bus-lights-reminder.jpg"
+                },
+                {
+                  "id": "item-two-way-radio-tested",
+                  "name": "two-way radio tested with dispatch",
+                  "binId": "bin-safe",
+                  "image": "https://fleetimages.bobitstudios.com/upload/school-bus-fleet/content/news/2022-01/radios-__-720x516-s.jpg"
+                },
+                {
+                  "id": "item-missing-reflective-triangles",
+                  "name": "missing 3 reflective triangles",
+                  "binId": "bin-defect",
+                  "image": "https://media.trafficsafetystore.com/image/upload/c_limit,dpr_3.0,f_auto,q_auto:best,w_auto/i/traffic-cones-jbc-36in-black-base-10-lbs-orange-safety-cone-construction-cone.webp"
+                },
+                {
+                  "id": "item-wheelchair-lift-cycles",
+                  "name": "wheelchair lift cycles up and down",
+                  "binId": "bin-safe",
+                  "image": "https://fleetimages.bobitstudios.com/upload/_migratedeecms/post/M-SBF1standards-openResized-1.jpg"
+                },
+                {
+                  "id": "item-frayed-securement-straps",
+                  "name": "frayed securement straps",
+                  "binId": "bin-defect",
+                  "image": "https://i.ebayimg.com/images/g/pIUAAeSwegtoZHY1/s-l400.webp"
+                },
+                {
+                  "id": "item-first-aid-kit-present",
+                  "name": "first-aid kit present",
+                  "binId": "bin-safe",
+                  "image": "https://phabcart.imgix.net/cdn/scdn/images/uploads/aec9500.jpg?auto=compress&lossless=1&w=220"
+                },
+                {
+                  "id": "item-fire-extinguisher-missing-pin",
+                  "name": "fire extinguisher missing",
+                  "binId": "bin-defect",
+                  "image": "https://ueeshop.ly200-cdn.com/u_file/UPAK/UPAK379/2508/photo/de5b12a75e.jpg"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items left to sort."
+              },
+              "helpTip": "This keeps riders safe. Sort each item by action now. Use the description panel if needed."
+            },
+            "description": "You use what you saw in pre-trip. You sort each finding. You choose safe to drive or report a defect."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "School Bus Driver: Safe Runs — Pre-Trip Safety and Readiness",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner responds to each prompt with a short, clear line."
+                },
+                {
+                  "id": "r2",
+                  "key": "fact1",
+                  "weight": 1,
+                  "description": "Learner says the wheelchair lift was tested through one full cycle."
+                },
+                {
+                  "id": "r3",
+                  "key": "fact2",
+                  "weight": 1,
+                  "description": "Learner reports a low tire as a **defect** and asks for guidance."
+                },
+                {
+                  "id": "r4",
+                  "key": "fact3",
+                  "weight": 1,
+                  "description": "Learner states they will not drive until the **defect** is cleared and will tag out the bus."
+                },
+                {
+                  "id": "r5",
+                  "key": "fact4",
+                  "weight": 1,
+                  "description": "Learner says to call dispatch on the **two-way radio** and wait for maintenance or a spare bus."
+                }
+              ],
+              "persona": {
+                "name": "Dispatch at Riverbend East Depot",
+                "role": "Dispatch",
+                "style": "Friendly, calm, and patient. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                "voice": {
+                  "energy": "low",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Dispatch here at Riverbend East Depot. You just finished your **pre-trip**. You found one low tire. Your wheelchair lift worked. Let’s make a quick safety call together.",
+                "setting": "You are parked at Riverbend School Transport, East Depot, after your **pre-trip**. You have your inspection form and your **two-way radio** ready.",
+                "summary": "Why: Safety first before schedule pressure. What: Share key **defect** details and confirm next steps. How: Use the **two-way radio** and clear handoff words."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the wheelchair lift test result",
+                  "description": "State that you tested the wheelchair lift through one full cycle.",
+                  "completionSignal": "Learner says the lift was tested through one full cycle up and down."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Report the defect to dispatch",
+                  "description": "Report the low tire as a **defect** and request guidance.",
+                  "completionSignal": "Learner reports a low tire as a **defect** and asks what to do next."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Confirm do-not-drive rule",
+                  "description": "Confirm you will not drive until the **defect** is cleared.",
+                  "completionSignal": "Learner states they will not drive and will tag out the bus."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Choose best next step",
+                  "description": "State the best next step for pre-trip safety and readiness.",
+                  "completionSignal": "Learner says to call dispatch on the **two-way radio** and wait for maintenance or a spare bus."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Practice a short dispatch call after your pre-trip. You found a low tire and a working lift. Report clearly and choose the best next step."
+          }
+        ],
+        "description": "Learn and practice a complete pre-trip inspection and readiness routine."
+      },
+      {
+        "goal": "You complete a safe, correct pre-trip before starting the route.",
+        "name": "Pre-Trip Safety and Readiness",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "School Bus Driver: Safe Runs — Pre-Trip Safety and Readiness",
+            "markdown": "## Welcome to Your Role at Riverbend School Transport\n\n{% role_snapshot title=\"Your Role\" role=\"School Bus Driver\" purpose=\"You make sure the bus is safe before any riders board.\" %}\nYou work at Riverbend School Transport in the East Depot.\nYou report to Operations Supervisor Carlos Rivera.\nYou train with Safety Trainer Maya Thompson on your first week.\n{% /role_snapshot %}\n\nYou keep students safe. Safety comes before the clock.\nYou start each shift with a full **pre-trip** means the safety check before driving.\nYou do not drive until the bus passes.\n\n---\n\n## Why This Task Matters\n\nA strong **pre-trip** keeps riders safe and prevents breakdowns.\nIt also proves you checked the bus at a clear time.\nPlan for 20 to 30 minutes before your first stop.\n\n{% callout type=\"info\" title=\"Safety First, Every Time\" %}\nIf you find a **defect** means something is broken or unsafe, report it right away.\nDo not move the bus. You tag it out and call dispatch on the **two-way radio** means a device for quick calls.\n{% /callout %}\n\n{% stat label=\"Morning arrival time\" value=\"05:45 AM\" /%}\n\n## Tools and Terms You Use\n\nYou carry your route sheet and inspection form.\nYou also use the **two-way radio** means a device for quick calls.\nYou read any alerts from dispatch before touching the bus.\n\n{% term_cards title=\"Key Bus Terms\" %}\n- **Pre-trip** — The safety check before driving.\n- **Defect** — Something that is broken or unsafe.\n- **Emergency exit** — A door or window for fast leaving.\n- **Securement** — Straps and hooks that hold a chair.\n- **Two-way radio** — A device for quick calls.\n{% /term_cards %}\n\n---\n\n## A Typical Start of Shift\n\n{% day_flow title=\"First 60 Minutes\" %}\n1. 05:45 AM — Clock in and put on a safety vest.\n2. 05:50 AM — Read route changes and rider notes for 3 minutes.\n3. 05:55 AM — Begin the **pre-trip** outside walkaround.\n4. 06:15 AM — Finish inside checks and fill the form.\n5. 06:20 AM — Call dispatch if any **defect** is found.\n{% /day_flow %}\n\nYou aim to start the route at 06:30 AM.\nLight rain may add 5 minutes for caution.\nYou still complete every step.\n\n## The Pre-Trip Steps\n\nFollow the same checklist each time.\nUse steady moves and speak steps out loud if helpful.\nStop if you find a **defect**.\n\n{% scenario_walkthrough title=\"Complete Pre-Trip\" scenario=\"Morning route, light rain, one rider uses a wheelchair. You note one low tire.\" %}\n1. Review route, rider list, and alerts for changes.\n2. Walk around the bus. Check 6 tires and wheels for cuts and pressure.\n3. Test all lights, mirrors, horn, wipers, and defrosters for clear view.\n4. Open each **emergency exit** and confirm the alarm sounds, then close it.\n5. Look under the bus for drips. Check fluids under the hood.\n6. Test the wheelchair lift through one full cycle up and down.\n7. Inspect **securement** straps and tracks. Replace frayed straps.\n8. Verify first-aid kit, fire extinguisher, and 3 reflective triangles.\n9. Test the **two-way radio** with dispatch while parked.\n10. Complete the inspection form. Note any **defect** like a low tire.\n{% /scenario_walkthrough %}\n\nIf a tire reads low, mark the location, like “left rear inside.”\nYou do not add air yourself unless trained and authorized.\nYou wait for maintenance or a spare bus.\n\n{% do_dont title=\"When You Find a Defect\" %}\n**Do:**\n- Park, set the parking brake, and keep the bus off the road.\n- Call dispatch on the **two-way radio** and state the bus number.\n- Write the **defect** clearly on the inspection form.\n\n**Don't:**\n- Drive to “make up time.”\n- Ignore alarms or warning lights.\n- Try repairs you are not trained for.\n{% /do_dont %}\n\n---\n\n## Decisions and Handoffs\n\nYou choose safety over speed.\nYou follow the chain: you to dispatch to maintenance.\nYou give a clear handoff with bus number, location, and the **defect**.\n\nExample: “Dispatch, Bus 214 at East Depot. Left rear inside tire low. Tagging out.”\nThat is 13 words and shares the key facts.\nKeep your tone calm and short.\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What safety item count must you verify during pre-trip?\" %}\nLook for the number in the steps.\n{% /checkpoint %}\n\nYou now know why, what, and how.\nYou start with the **pre-trip**, test safety systems, and document everything.\nYou do not drive an unsafe bus.",
+            "description": "Day 1 Orientation Handbook page for a School Bus Driver at Riverbend School Transport. Learn why pre-trip matters, what tools and terms mean, and how to complete a complete pre-trip inspection, step by step, with decisio"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Pre-Trip Safety and Readiness",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://pridetransportation.blob.core.windows.net/uploads/cms/Blog/CDL%20Pre-Trip%20Inspect.jpg",
+                      "label": "Arrive at 05:45 AM."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://cdltrainingtoday.com/wp-content/uploads/2024/08/cdl-pre-trip-checklist-us-driver-1.webp",
+                      "label": "Arrive at 06:30 AM."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://whiparound.com/wp-content/uploads/2019/03/oil-gas-image-768x401.jpg",
+                      "label": "Arrive when the first rider texts."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://images.remorainc.com/uploads/4ym/a/IF4owwVWQ0ChsDfyTLpb_bt4_title_may_2025.jpg",
+                      "label": "Arrive at 05:15 PM."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://www.improvlearning.com/wp-content/uploads/2025/03/Who-Needs-to-Perform-a-Pre-Trip-Inspection_.webp",
+                      "label": "Arrive after the pre-trip."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://pridetransportation.blob.core.windows.net/uploads/cms/Blog/CDL%20Pre-Trip%20Inspect.jpg",
+                      "label": "You check 6 tires and wheels."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://images.remorainc.com/uploads/4ym/a/IF4owwVWQ0ChsDfyTLpb_bt4_title_may_2025.jpg",
+                      "label": "You check 4 tires only."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://whiparound.com/wp-content/uploads/2019/03/oil-gas-image-768x401.jpg",
+                      "label": "Maintenance checks tires, not you."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://cdltrainingtoday.com/wp-content/uploads/2024/08/cdl-pre-trip-checklist-us-driver-1.webp",
+                      "label": "You count hubcaps instead."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://www.improvlearning.com/wp-content/uploads/2025/03/Who-Needs-to-Perform-a-Pre-Trip-Inspection_.webp",
+                      "label": "You check two spare tires."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://s.alicdn.com/@sc04/kf/H75158e2d858847f59b6da14d47c07775n.jpg_300x300.jpg",
+                      "label": "Verify 3 reflective triangles."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://s.alicdn.com/@sc04/kf/H7a877db63a6d4344b20309cc5679cbf5A.png_300x300.jpg",
+                      "label": "Verify 2 reflective triangles."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://s.alicdn.com/@sc04/kf/Hfe6b565653f645858405c838ef8c57c0d.jpg_300x300.jpg",
+                      "label": "Verify 3 safety cones."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://s.alicdn.com/@sc04/kf/H0abeff7d783c44dea05505f9b75392daN.jpg_300x300.jpg",
+                      "label": "Verify 1 flare only."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://s.alicdn.com/@sc04/kf/H7a877db63a6d4344b20309cc5679cbf5A.png_300x300.jpg",
+                      "label": "Verify barricade tape."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Look for exact words and numbers."
+            },
+            "description": "You just read the Pre-Trip guide. Now check your recall."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Pre-Trip Findings: Drive or Report",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-safe",
+                  "name": "Safe to drive now",
+                  "color": "#146C2E",
+                  "bgColor": "#E7F5EC",
+                  "borderColor": "#A7D7BE",
+                  "description": "These items are okay. You keep going with the pre-trip."
+                },
+                {
+                  "id": "bin-defect",
+                  "name": "Do not drive, report defect",
+                  "color": "#B31B1B",
+                  "bgColor": "#FDEBEC",
+                  "borderColor": "#F5B5B5",
+                  "description": "These items are broken or unsafe. You stop and report."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#6B7280",
+                  "bgColor": "#F3F4F6",
+                  "borderColor": "#D1D5DB",
+                  "description": "Use this only if you are unsure. Then check the panel."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-low-tire",
+                  "name": "low tire",
+                  "binId": "bin-defect",
+                  "image": "https://fleetimages.bobitstudios.com/upload/work-truck-online/content/article/2021-06/20210604-lastmile1-maintenance-__-720x516-s.jpg"
+                },
+                {
+                  "id": "item-emergency-exit-alarm-sounds",
+                  "name": "emergency exit alarm sounds",
+                  "binId": "bin-safe",
+                  "image": "https://wisconsindot.gov/PublishingImages/safety/equipment/sch-bus/school-bus-lights-reminder.jpg"
+                },
+                {
+                  "id": "item-two-way-radio-tested",
+                  "name": "two-way radio tested with dispatch",
+                  "binId": "bin-safe",
+                  "image": "https://fleetimages.bobitstudios.com/upload/school-bus-fleet/content/news/2022-01/radios-__-720x516-s.jpg"
+                },
+                {
+                  "id": "item-missing-reflective-triangles",
+                  "name": "missing 3 reflective triangles",
+                  "binId": "bin-defect",
+                  "image": "https://media.trafficsafetystore.com/image/upload/c_limit,dpr_3.0,f_auto,q_auto:best,w_auto/i/traffic-cones-jbc-36in-black-base-10-lbs-orange-safety-cone-construction-cone.webp"
+                },
+                {
+                  "id": "item-wheelchair-lift-cycles",
+                  "name": "wheelchair lift cycles up and down",
+                  "binId": "bin-safe",
+                  "image": "https://fleetimages.bobitstudios.com/upload/_migratedeecms/post/M-SBF1standards-openResized-1.jpg"
+                },
+                {
+                  "id": "item-frayed-securement-straps",
+                  "name": "frayed securement straps",
+                  "binId": "bin-defect",
+                  "image": "https://i.ebayimg.com/images/g/pIUAAeSwegtoZHY1/s-l400.webp"
+                },
+                {
+                  "id": "item-first-aid-kit-present",
+                  "name": "first-aid kit present",
+                  "binId": "bin-safe",
+                  "image": "https://phabcart.imgix.net/cdn/scdn/images/uploads/aec9500.jpg?auto=compress&lossless=1&w=220"
+                },
+                {
+                  "id": "item-fire-extinguisher-missing-pin",
+                  "name": "fire extinguisher missing",
+                  "binId": "bin-defect",
+                  "image": "https://ueeshop.ly200-cdn.com/u_file/UPAK/UPAK379/2508/photo/de5b12a75e.jpg"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items left to sort."
+              },
+              "helpTip": "This keeps riders safe. Sort each item by action now. Use the description panel if needed."
+            },
+            "description": "You use what you saw in pre-trip. You sort each finding. You choose safe to drive or report a defect."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "School Bus Driver: Safe Runs — Pre-Trip Safety and Readiness",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner responds to each prompt with a short, clear line."
+                },
+                {
+                  "id": "r2",
+                  "key": "fact1",
+                  "weight": 1,
+                  "description": "Learner says the wheelchair lift was tested through one full cycle."
+                },
+                {
+                  "id": "r3",
+                  "key": "fact2",
+                  "weight": 1,
+                  "description": "Learner reports a low tire as a **defect** and asks for guidance."
+                },
+                {
+                  "id": "r4",
+                  "key": "fact3",
+                  "weight": 1,
+                  "description": "Learner states they will not drive until the **defect** is cleared and will tag out the bus."
+                },
+                {
+                  "id": "r5",
+                  "key": "fact4",
+                  "weight": 1,
+                  "description": "Learner says to call dispatch on the **two-way radio** and wait for maintenance or a spare bus."
+                }
+              ],
+              "persona": {
+                "name": "Dispatch at Riverbend East Depot",
+                "role": "Dispatch",
+                "style": "Friendly, calm, and patient. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                "voice": {
+                  "energy": "low",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Dispatch here at Riverbend East Depot. You just finished your **pre-trip**. You found one low tire. Your wheelchair lift worked. Let’s make a quick safety call together.",
+                "setting": "You are parked at Riverbend School Transport, East Depot, after your **pre-trip**. You have your inspection form and your **two-way radio** ready.",
+                "summary": "Why: Safety first before schedule pressure. What: Share key **defect** details and confirm next steps. How: Use the **two-way radio** and clear handoff words."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the wheelchair lift test result",
+                  "description": "State that you tested the wheelchair lift through one full cycle.",
+                  "completionSignal": "Learner says the lift was tested through one full cycle up and down."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Report the defect to dispatch",
+                  "description": "Report the low tire as a **defect** and request guidance.",
+                  "completionSignal": "Learner reports a low tire as a **defect** and asks what to do next."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Confirm do-not-drive rule",
+                  "description": "Confirm you will not drive until the **defect** is cleared.",
+                  "completionSignal": "Learner states they will not drive and will tag out the bus."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Choose best next step",
+                  "description": "State the best next step for pre-trip safety and readiness.",
+                  "completionSignal": "Learner says to call dispatch on the **two-way radio** and wait for maintenance or a spare bus."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Practice a short dispatch call after your pre-trip. You found a low tire and a working lift. Report clearly and choose the best next step."
+          }
+        ],
+        "description": "Learn and practice a complete pre-trip inspection and readiness routine."
+      },
+      {
+        "goal": "You perform legal stops and board riders safely and calmly.",
+        "name": "Safe Stops and Rider Boarding",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "School Bus Driver: Safe Stops and Rider Boarding",
+            "markdown": "## School Bus Driver: Safe Stops and Rider Boarding\n\n{% stat label=\"Session Goal\" value=\"Safe, on-time stops\" trend=\"up\" /%}\n\nYou work at North Ridge Public Schools Transportation.\n\nYou drive a yellow bus on a set route.\n\nYou keep riders safe at every stop.\n\n{% role_snapshot title=\"Your Role\" role=\"Bus Drivers, School or Special Client\" purpose=\"Stop safely and board riders using set steps\" %}\nYou report to Operations Supervisor Maria Lopez.\n\nYour trainer is Safety Coach Devin Carter.\n\nYou follow the same sequence at every stop.\n{% /role_snapshot %}\n\n{% spotlight title=\"Why this matters\" eyebrow=\"Safety first\" %}\nSafe stops protect riders and other road users.\n\nA clear sequence reduces mistakes.\n\nIt also saves time and stress.\n{% /spotlight %}\n\n---\n\n## Key Tools and Terms\n\nYou use the bus systems in a set order.\n\nYou control the bus before you open the door.\n\nYou give calm, clear directions.\n\n{% term_cards title=\"Key Stop Terms\" %}\n- **Stop arm** means the red arm with a stop sign.\n- **Red lights** means the flashing red warning lights.\n- **Headcount** means counting riders on the bus.\n- **Securement** means locking a wheelchair in place.\n- **Priority** means the rider or task that goes first.\n- **Handoff** means giving a rider to an authorized adult.\n- **Next step** means the very next action in the sequence.\n{% /term_cards %}\n\n![School bus stop arm extended](https://i0.wp.com/freedmvtest.org/wp-content/uploads/2018/11/school-bus-with-red-lights.jpg?fit=650,423&ssl=1)\n\n---\n\n## The Safe Stop Sequence\n\nFollow this sequence the same way every time.\n\nThis keeps order and safety.\n\nYou also meet the law.\n\n{% day_flow title=\"Loading Stop Timeline\" %}\n1. 06:55 - Approach the stop. Check mirrors and signal for at least 100 ft.\n2. 06:56 - Stop smoothly. Set the parking brake. Shift to neutral if equipped.\n3. 06:56 - Activate red lights and extend the stop arm.\n4. 06:57 - Open the door only when the bus is secured. Greet riders by name.\n5. 06:58 - Board in order. Use priority needs first.\n6. 06:59 - Secure wheelchair with four straps and an occupant belt.\n7. 07:00 - Do a headcount. Keep aisles clear. Close the door.\n8. 07:00 - Cancel red lights. Retract the stop arm. Signal and re-enter after a final mirror check.\n{% /day_flow %}\n\n{% callout type=\"warning\" title=\"Non-negotiables\" %}\nYou never move the bus with a rider standing.\n\nYou cancel red lights before motion.\n\nYou keep the aisle at least 20 inches clear.\n{% /callout %}\n\n---\n\n## Example: First Stop With a Wheelchair Rider\n\nYou reach the first stop at 07:10.\n\nThree riders wait. One rider uses a wheelchair.\n\nCars are near the stop.\n\n{% scenario_walkthrough title=\"Boarding With Securement\" scenario=\"Three riders at the stop. One uses a wheelchair.\" %}\n1. Control: Set parking brake. Activate red lights and the stop arm.\n2. Assess: Check all mirrors for 3 seconds. Confirm cars stop.\n3. Greet: Open the door. Say, \"Good morning.\" Give clear directions.\n4. Priority: Board the wheelchair rider first. Position the chair facing forward.\n5. Securement: Attach four straps to the chair frame. Tighten each strap.\n6. Belt: Clip the lap-shoulder belt on the rider. Check snug fit.\n7. Board: Invite remaining two riders. Keep bags off the aisle.\n8. Verify: Do a headcount of 3 riders. Close the door.\n9. Re-enter: Cancel reds. Signal. Final mirror check. Merge when clear.\n{% /scenario_walkthrough %}\n\n![Wheelchair securement straps](https://fleetimages.bobitstudios.com/upload/_migratedeecms/post/M-SBF1standards-openResized-1.jpg)\n\n{% do_dont title=\"Boarding Control\" %}\n**Do:**\n- Set the parking brake at every loading stop.\n- Use four straps and a belt for securement.\n- Do a headcount before you close the door.\n\n**Don't:**\n- Open the door before the bus is secured.\n- Let bags block the aisle.\n- Move the bus with red lights on.\n{% /do_dont %}\n\n---\n\n## Decision Making at the Stop\n\nWhy: Safety and law guide each next step.\n\nWhat: Follow the fixed sequence.\n\nHow: Use mirrors, signals, and clear words.\n\nExample: A car does not stop at 07:12.\n\nYou keep the door closed.\n\nYou wait until traffic fully stops.\n\nAsk: What is your next step after you secure the wheelchair?\n\nAnswer: Clip the lap-shoulder belt on the rider.\n\n{% checkpoint title=\"Quick Check\" prompt=\"When do you cancel red lights?\" %}\nCancel red lights only after the door is closed and a final mirror check.\n{% /checkpoint %}\n\n{% cta href=\"#practice\" label=\"Continue to practice safe stops\" /%}",
+            "description": "Day 1 Orientation Handbook page for safe, legal school bus stops and rider boarding, including terms, timeline, scenario, and decision rules."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Safe Stops and Rider Boarding",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://i0.wp.com/freedmvtest.org/wp-content/uploads/2018/11/school-bus-with-red-lights.jpg?fit=650,423&ssl=1",
+                      "label": "Set the parking brake at each loading stop."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://zerodeathsmd.gov/wp-content/uploads/2022/08/AdobeStock_176919258-1024x683.jpeg",
+                      "label": "Open the door before securing the bus."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://2wayradiodirect.com/wp-content/uploads/2025/12/1-Coordinating-Large-Events-with-Reliable-Two-Way-Radios.jpg",
+                      "label": "Have custodians count riders for you."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://fleetimages.bobitstudios.com/upload/_migratedeecms/post/M-SBF1standards-openResized-1.jpg",
+                      "label": "Use two straps for wheelchair securement."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://wisconsindot.gov/PublishingImages/safety/equipment/sch-bus/school-bus-lights-reminder.jpg",
+                      "label": "Re-enter traffic with red lights on."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-6",
+                      "image": "https://fleetimages.bobitstudios.com/upload/_migratedeecms/post/M-SBF1standards-openResized-1.jpg",
+                      "label": "Secure a wheelchair with four straps and a belt."
+                    },
+                    {
+                      "id": "opt-7",
+                      "image": "https://wheelersvanrentals.com/wp-content/uploads/Copy-of-WVR-Newsletter-Blog-Promo-Image.png",
+                      "label": "Secure a wheelchair with one chest strap only."
+                    },
+                    {
+                      "id": "opt-8",
+                      "image": "https://ewscripps.brightspotcdn.com/dims4/default/9f4dfcf/2147483647/strip/true/crop/3020x1676+0+0/resize/1280x710!/quality/90/?url=http://ewscripps-brightspot.s3.amazonaws.com/e1/64/ecaf24524f91a0eb8e5bcc8ac5b8/screenshot-2026-01-16-at-4-21-07-am.png",
+                      "label": "Ask a teacher to secure the wheelchair."
+                    },
+                    {
+                      "id": "opt-9",
+                      "image": "https://i.ebayimg.com/images/g/pIUAAeSwegtoZHY1/s-l400.webp",
+                      "label": "Use three straps and skip the belt."
+                    },
+                    {
+                      "id": "opt-10",
+                      "image": "https://s.alicdn.com/@sc04/kf/H75158e2d858847f59b6da14d47c07775n.jpg_300x300.jpg",
+                      "label": "Let bags rest in the aisle while securing."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-6"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-11",
+                      "image": "https://wisconsindot.gov/PublishingImages/safety/equipment/sch-bus/school-bus-lights-reminder.jpg",
+                      "label": "Cancel red lights before moving the bus."
+                    },
+                    {
+                      "id": "opt-12",
+                      "image": "https://zerodeathsmd.gov/wp-content/uploads/2022/08/AdobeStock_176919258-1024x683.jpeg",
+                      "label": "Keep red lights on while merging."
+                    },
+                    {
+                      "id": "opt-13",
+                      "image": "https://2wayradiodirect.com/wp-content/uploads/2025/12/3-Coordinating-Large-Events-with-Reliable-Two-Way-Radios.jpg",
+                      "label": "A crossing guard cancels your red lights."
+                    },
+                    {
+                      "id": "opt-14",
+                      "image": "https://i0.wp.com/freedmvtest.org/wp-content/uploads/2018/11/school-bus-with-red-lights.jpg?fit=650,423&ssl=1",
+                      "label": "Cancel reds after the first turn."
+                    },
+                    {
+                      "id": "opt-15",
+                      "image": "https://i0.wp.com/freedmvtest.org/wp-content/uploads/2018/11/school-bus-with-red-lights.jpg?fit=650,423&ssl=1",
+                      "label": "Leave reds on during headcount."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-11"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Tip: Look at the timeline and Do/Don't list."
+            },
+            "description": "You just read the stop sequence. Now check quick facts. You can use the side panel. Answer using what you saw and read."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort the Safe Stop Steps",
+            "content": {
+              "bins": [
+                {
+                  "id": "before_opening_door",
+                  "name": "Before opening door",
+                  "color": "#0A7C86",
+                  "bgColor": "#E6F7F8",
+                  "borderColor": "#0A7C86",
+                  "description": "Steps you do to control the bus before you open the door."
+                },
+                {
+                  "id": "after_closing_door",
+                  "name": "After closing door",
+                  "color": "#6A7A00",
+                  "bgColor": "#F4F8E1",
+                  "borderColor": "#6A7A00",
+                  "description": "Steps you do after the door is closed and riders are seated."
+                },
+                {
+                  "id": "best_fit",
+                  "name": "Best fit",
+                  "color": "#6B5B95",
+                  "bgColor": "#F0EAFB",
+                  "borderColor": "#6B5B95",
+                  "description": "If an item does not match the other bins, place it here."
+                }
+              ],
+              "items": [
+                {
+                  "id": "activate_red_lights_and_stop_arm",
+                  "name": "Activate red lights and extend the stop arm.",
+                  "binId": "before_opening_door",
+                  "image": "https://i0.wp.com/freedmvtest.org/wp-content/uploads/2018/11/school-bus-with-red-lights.jpg?fit=650,423&ssl=1"
+                },
+                {
+                  "id": "set_parking_brake",
+                  "name": "Set the parking brake.",
+                  "binId": "before_opening_door",
+                  "image": "https://zerodeathsmd.gov/wp-content/uploads/2022/08/AdobeStock_176919258-1024x683.jpeg"
+                },
+                {
+                  "id": "open_door_when_secured_greet",
+                  "name": "Open the door only when the bus is secured. Greet riders by name.",
+                  "binId": "before_opening_door",
+                  "image": "https://ewscripps.brightspotcdn.com/dims4/default/9f4dfcf/2147483647/strip/true/crop/3020x1676+0+0/resize/1280x710!/quality/90/?url=http://ewscripps-brightspot.s3.amazonaws.com/e1/64/ecaf24524f91a0eb8e5bcc8ac5b8/screenshot-2026-01-16-at-4-21-07-am.png"
+                },
+                {
+                  "id": "do_headcount_close_door",
+                  "name": "Do a headcount. Close the door.",
+                  "binId": "after_closing_door",
+                  "image": "https://i0.wp.com/freedmvtest.org/wp-content/uploads/2018/11/school-bus-with-red-lights.jpg?fit=650,423&ssl=1"
+                },
+                {
+                  "id": "cancel_reds_retract_stop_arm",
+                  "name": "Cancel red lights. Retract the stop arm.",
+                  "binId": "after_closing_door",
+                  "image": "https://wisconsindot.gov/PublishingImages/safety/equipment/sch-bus/school-bus-lights-reminder.jpg"
+                },
+                {
+                  "id": "final_mirror_check_reenter",
+                  "name": "Final mirror check. Signal and re-enter traffic.",
+                  "binId": "after_closing_door",
+                  "image": "https://www.ncbussafety.org/archives/2015/MirrorArticle/image012.png"
+                },
+                {
+                  "id": "secure_wheelchair_four_straps_belt",
+                  "name": "Secure wheelchair with four straps and an occupant belt.",
+                  "binId": "before_opening_door",
+                  "image": "https://fleetimages.bobitstudios.com/upload/_migratedeecms/post/M-SBF1standards-openResized-1.jpg"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Follow the same stop sequence every time.",
+                  "binId": "after_closing_door",
+                  "image": "school bus mirror checks"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item to the correct bin.",
+                "emptyStateMessage": "No items left. Nice work."
+              },
+              "helpTip": "You see the description on the side. Use the exact words you read."
+            },
+            "description": "You sort each step into the right part of the stop. This helps you follow the Safe Stop Sequence every time."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "School Bus Driver: Safe Stops — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 14,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner makes a clear attempt to answer each prompt."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy",
+                  "weight": 2,
+                  "description": "Learner states the exact step or number from the description."
+                },
+                {
+                  "id": "r3",
+                  "key": "sequence",
+                  "weight": 2,
+                  "description": "Learner places the action at the right time in the sequence."
+                },
+                {
+                  "id": "r4",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Learner uses the terms **red lights**, **stop arm**, **headcount**, **securement**."
+                }
+              ],
+              "persona": {
+                "name": "Safety Coach Devin Carter",
+                "role": "Safety Coach at North Ridge Public Schools Transportation",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use support-first wording: purpose, steps, goal. Short sentences. Warm and calm.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey there. Busy stop today. A rider uses a wheelchair. Let’s walk the safe stop steps together.",
+                "setting": "You are the driver at a morning stop. Cars are near. A student in a wheelchair is boarding with an aide.",
+                "summary": "You guide boarding at a legal, safe stop. You control the bus first. You follow the Safe Stop Sequence. You use four straps and a belt for **securement**. You do a **headcount** before you close the door. You cancel **red lights** before you move. You re-enter after a final mirror check."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj1",
+                  "label": "State the parking brake step",
+                  "description": "State that you set the parking brake before opening the door.",
+                  "completionSignal": "Learner says: “I set the parking brake before I open the door.”"
+                },
+                {
+                  "id": "obj2",
+                  "label": "Explain securement basics",
+                  "description": "Explain you use four securement straps and a seat belt.",
+                  "completionSignal": "Learner says: “I use four straps and a belt.”"
+                },
+                {
+                  "id": "obj3",
+                  "label": "Confirm headcount timing",
+                  "description": "Confirm a headcount before re-entering traffic.",
+                  "completionSignal": "Learner says: “I do a headcount before I close the door and re-enter.”"
+                },
+                {
+                  "id": "obj4",
+                  "label": "Choose the best next step",
+                  "description": "Best next step for safe stops and rider boarding.",
+                  "completionSignal": "Learner states the correct next step from the sequence for the moment."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Role-play a busy stop with a wheelchair rider. Recall the safe stop steps and key facts."
+          }
+        ],
+        "description": "Learn and practice the safe stop protocol and secure boarding steps."
+      }
+    ],
+    "session": {
+      "goal": "Help you master safe, on-time school bus operations from inspection to drop-off.",
+      "name": "School Bus Driver: Safe Runs",
+      "role": "Bus Drivers, School or Special Client",
+      "cluster": "Transportation & Material Moving",
+      "description": "Practice a full school bus shift: inspect the bus, run safe stops, and manage riders."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T18:56:35.317Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "You complete a safe, correct pre-trip before starting the route.",
+          "name": "Pre-Trip Safety and Readiness",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "School Bus Driver: Safe Runs — Pre-Trip Safety and Readiness",
+              "markdown": "## Welcome to Your Role at Riverbend School Transport\n\n{% role_snapshot title=\"Your Role\" role=\"School Bus Driver\" purpose=\"You make sure the bus is safe before any riders board.\" %}\nYou work at Riverbend School Transport in the East Depot.\nYou report to Operations Supervisor Carlos Rivera.\nYou train with Safety Trainer Maya Thompson on your first week.\n{% /role_snapshot %}\n\nYou keep students safe. Safety comes before the clock.\nYou start each shift with a full **pre-trip** means the safety check before driving.\nYou do not drive until the bus passes.\n\n---\n\n## Why This Task Matters\n\nA strong **pre-trip** keeps riders safe and prevents breakdowns.\nIt also proves you checked the bus at a clear time.\nPlan for 20 to 30 minutes before your first stop.\n\n{% callout type=\"info\" title=\"Safety First, Every Time\" %}\nIf you find a **defect** means something is broken or unsafe, report it right away.\nDo not move the bus. You tag it out and call dispatch on the **two-way radio** means a device for quick calls.\n{% /callout %}\n\n{% stat label=\"Morning arrival time\" value=\"05:45 AM\" /%}\n\n## Tools and Terms You Use\n\nYou carry your route sheet and inspection form.\nYou also use the **two-way radio** means a device for quick calls.\nYou read any alerts from dispatch before touching the bus.\n\n{% term_cards title=\"Key Bus Terms\" %}\n- **Pre-trip** — The safety check before driving.\n- **Defect** — Something that is broken or unsafe.\n- **Emergency exit** — A door or window for fast leaving.\n- **Securement** — Straps and hooks that hold a chair.\n- **Two-way radio** — A device for quick calls.\n{% /term_cards %}\n\n---\n\n## A Typical Start of Shift\n\n{% day_flow title=\"First 60 Minutes\" %}\n1. 05:45 AM — Clock in and put on a safety vest.\n2. 05:50 AM — Read route changes and rider notes for 3 minutes.\n3. 05:55 AM — Begin the **pre-trip** outside walkaround.\n4. 06:15 AM — Finish inside checks and fill the form.\n5. 06:20 AM — Call dispatch if any **defect** is found.\n{% /day_flow %}\n\nYou aim to start the route at 06:30 AM.\nLight rain may add 5 minutes for caution.\nYou still complete every step.\n\n## The Pre-Trip Steps\n\nFollow the same checklist each time.\nUse steady moves and speak steps out loud if helpful.\nStop if you find a **defect**.\n\n{% scenario_walkthrough title=\"Complete Pre-Trip\" scenario=\"Morning route, light rain, one rider uses a wheelchair. You note one low tire.\" %}\n1. Review route, rider list, and alerts for changes.\n2. Walk around the bus. Check 6 tires and wheels for cuts and pressure.\n3. Test all lights, mirrors, horn, wipers, and defrosters for clear view.\n4. Open each **emergency exit** and confirm the alarm sounds, then close it.\n5. Look under the bus for drips. Check fluids under the hood.\n6. Test the wheelchair lift through one full cycle up and down.\n7. Inspect **securement** straps and tracks. Replace frayed straps.\n8. Verify first-aid kit, fire extinguisher, and 3 reflective triangles.\n9. Test the **two-way radio** with dispatch while parked.\n10. Complete the inspection form. Note any **defect** like a low tire.\n{% /scenario_walkthrough %}\n\nIf a tire reads low, mark the location, like “left rear inside.”\nYou do not add air yourself unless trained and authorized.\nYou wait for maintenance or a spare bus.\n\n{% do_dont title=\"When You Find a Defect\" %}\n**Do:**\n- Park, set the parking brake, and keep the bus off the road.\n- Call dispatch on the **two-way radio** and state the bus number.\n- Write the **defect** clearly on the inspection form.\n\n**Don't:**\n- Drive to “make up time.”\n- Ignore alarms or warning lights.\n- Try repairs you are not trained for.\n{% /do_dont %}\n\n---\n\n## Decisions and Handoffs\n\nYou choose safety over speed.\nYou follow the chain: you to dispatch to maintenance.\nYou give a clear handoff with bus number, location, and the **defect**.\n\nExample: “Dispatch, Bus 214 at East Depot. Left rear inside tire low. Tagging out.”\nThat is 13 words and shares the key facts.\nKeep your tone calm and short.\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What safety item count must you verify during pre-trip?\" %}\nLook for the number in the steps.\n{% /checkpoint %}\n\nYou now know why, what, and how.\nYou start with the **pre-trip**, test safety systems, and document everything.\nYou do not drive an unsafe bus.",
+              "description": "Day 1 Orientation Handbook page for a School Bus Driver at Riverbend School Transport. Learn why pre-trip matters, what tools and terms mean, and how to complete a complete pre-trip inspection, step by step, with decisio"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Pre-Trip Safety and Readiness",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://pridetransportation.blob.core.windows.net/uploads/cms/Blog/CDL%20Pre-Trip%20Inspect.jpg",
+                        "label": "Arrive at 05:45 AM."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://cdltrainingtoday.com/wp-content/uploads/2024/08/cdl-pre-trip-checklist-us-driver-1.webp",
+                        "label": "Arrive at 06:30 AM."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://whiparound.com/wp-content/uploads/2019/03/oil-gas-image-768x401.jpg",
+                        "label": "Arrive when the first rider texts."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://images.remorainc.com/uploads/4ym/a/IF4owwVWQ0ChsDfyTLpb_bt4_title_may_2025.jpg",
+                        "label": "Arrive at 05:15 PM."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://www.improvlearning.com/wp-content/uploads/2025/03/Who-Needs-to-Perform-a-Pre-Trip-Inspection_.webp",
+                        "label": "Arrive after the pre-trip."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://pridetransportation.blob.core.windows.net/uploads/cms/Blog/CDL%20Pre-Trip%20Inspect.jpg",
+                        "label": "You check 6 tires and wheels."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://images.remorainc.com/uploads/4ym/a/IF4owwVWQ0ChsDfyTLpb_bt4_title_may_2025.jpg",
+                        "label": "You check 4 tires only."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://whiparound.com/wp-content/uploads/2019/03/oil-gas-image-768x401.jpg",
+                        "label": "Maintenance checks tires, not you."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://cdltrainingtoday.com/wp-content/uploads/2024/08/cdl-pre-trip-checklist-us-driver-1.webp",
+                        "label": "You count hubcaps instead."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://www.improvlearning.com/wp-content/uploads/2025/03/Who-Needs-to-Perform-a-Pre-Trip-Inspection_.webp",
+                        "label": "You check two spare tires."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://s.alicdn.com/@sc04/kf/H75158e2d858847f59b6da14d47c07775n.jpg_300x300.jpg",
+                        "label": "Verify 3 reflective triangles."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://s.alicdn.com/@sc04/kf/H7a877db63a6d4344b20309cc5679cbf5A.png_300x300.jpg",
+                        "label": "Verify 2 reflective triangles."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://s.alicdn.com/@sc04/kf/Hfe6b565653f645858405c838ef8c57c0d.jpg_300x300.jpg",
+                        "label": "Verify 3 safety cones."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://s.alicdn.com/@sc04/kf/H0abeff7d783c44dea05505f9b75392daN.jpg_300x300.jpg",
+                        "label": "Verify 1 flare only."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://s.alicdn.com/@sc04/kf/H7a877db63a6d4344b20309cc5679cbf5A.png_300x300.jpg",
+                        "label": "Verify barricade tape."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Look for exact words and numbers."
+              },
+              "description": "You just read the Pre-Trip guide. Now check your recall."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Pre-Trip Findings: Drive or Report",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-safe",
+                    "name": "Safe to drive now",
+                    "color": "#146C2E",
+                    "bgColor": "#E7F5EC",
+                    "borderColor": "#A7D7BE",
+                    "description": "These items are okay. You keep going with the pre-trip."
+                  },
+                  {
+                    "id": "bin-defect",
+                    "name": "Do not drive, report defect",
+                    "color": "#B31B1B",
+                    "bgColor": "#FDEBEC",
+                    "borderColor": "#F5B5B5",
+                    "description": "These items are broken or unsafe. You stop and report."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#6B7280",
+                    "bgColor": "#F3F4F6",
+                    "borderColor": "#D1D5DB",
+                    "description": "Use this only if you are unsure. Then check the panel."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-low-tire",
+                    "name": "low tire",
+                    "binId": "bin-defect",
+                    "image": "https://fleetimages.bobitstudios.com/upload/work-truck-online/content/article/2021-06/20210604-lastmile1-maintenance-__-720x516-s.jpg"
+                  },
+                  {
+                    "id": "item-emergency-exit-alarm-sounds",
+                    "name": "emergency exit alarm sounds",
+                    "binId": "bin-safe",
+                    "image": "https://wisconsindot.gov/PublishingImages/safety/equipment/sch-bus/school-bus-lights-reminder.jpg"
+                  },
+                  {
+                    "id": "item-two-way-radio-tested",
+                    "name": "two-way radio tested with dispatch",
+                    "binId": "bin-safe",
+                    "image": "https://fleetimages.bobitstudios.com/upload/school-bus-fleet/content/news/2022-01/radios-__-720x516-s.jpg"
+                  },
+                  {
+                    "id": "item-missing-reflective-triangles",
+                    "name": "missing 3 reflective triangles",
+                    "binId": "bin-defect",
+                    "image": "https://media.trafficsafetystore.com/image/upload/c_limit,dpr_3.0,f_auto,q_auto:best,w_auto/i/traffic-cones-jbc-36in-black-base-10-lbs-orange-safety-cone-construction-cone.webp"
+                  },
+                  {
+                    "id": "item-wheelchair-lift-cycles",
+                    "name": "wheelchair lift cycles up and down",
+                    "binId": "bin-safe",
+                    "image": "https://fleetimages.bobitstudios.com/upload/_migratedeecms/post/M-SBF1standards-openResized-1.jpg"
+                  },
+                  {
+                    "id": "item-frayed-securement-straps",
+                    "name": "frayed securement straps",
+                    "binId": "bin-defect",
+                    "image": "https://i.ebayimg.com/images/g/pIUAAeSwegtoZHY1/s-l400.webp"
+                  },
+                  {
+                    "id": "item-first-aid-kit-present",
+                    "name": "first-aid kit present",
+                    "binId": "bin-safe",
+                    "image": "https://phabcart.imgix.net/cdn/scdn/images/uploads/aec9500.jpg?auto=compress&lossless=1&w=220"
+                  },
+                  {
+                    "id": "item-fire-extinguisher-missing-pin",
+                    "name": "fire extinguisher missing",
+                    "binId": "bin-defect",
+                    "image": "https://ueeshop.ly200-cdn.com/u_file/UPAK/UPAK379/2508/photo/de5b12a75e.jpg"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items left to sort."
+                },
+                "helpTip": "This keeps riders safe. Sort each item by action now. Use the description panel if needed."
+              },
+              "description": "You use what you saw in pre-trip. You sort each finding. You choose safe to drive or report a defect."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "School Bus Driver: Safe Runs — Pre-Trip Safety and Readiness",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner responds to each prompt with a short, clear line."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "fact1",
+                    "weight": 1,
+                    "description": "Learner says the wheelchair lift was tested through one full cycle."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "fact2",
+                    "weight": 1,
+                    "description": "Learner reports a low tire as a **defect** and asks for guidance."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "fact3",
+                    "weight": 1,
+                    "description": "Learner states they will not drive until the **defect** is cleared and will tag out the bus."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "fact4",
+                    "weight": 1,
+                    "description": "Learner says to call dispatch on the **two-way radio** and wait for maintenance or a spare bus."
+                  }
+                ],
+                "persona": {
+                  "name": "Dispatch at Riverbend East Depot",
+                  "role": "Dispatch",
+                  "style": "Friendly, calm, and patient. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                  "voice": {
+                    "energy": "low",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Dispatch here at Riverbend East Depot. You just finished your **pre-trip**. You found one low tire. Your wheelchair lift worked. Let’s make a quick safety call together.",
+                  "setting": "You are parked at Riverbend School Transport, East Depot, after your **pre-trip**. You have your inspection form and your **two-way radio** ready.",
+                  "summary": "Why: Safety first before schedule pressure. What: Share key **defect** details and confirm next steps. How: Use the **two-way radio** and clear handoff words."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the wheelchair lift test result",
+                    "description": "State that you tested the wheelchair lift through one full cycle.",
+                    "completionSignal": "Learner says the lift was tested through one full cycle up and down."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Report the defect to dispatch",
+                    "description": "Report the low tire as a **defect** and request guidance.",
+                    "completionSignal": "Learner reports a low tire as a **defect** and asks what to do next."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Confirm do-not-drive rule",
+                    "description": "Confirm you will not drive until the **defect** is cleared.",
+                    "completionSignal": "Learner states they will not drive and will tag out the bus."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Choose best next step",
+                    "description": "State the best next step for pre-trip safety and readiness.",
+                    "completionSignal": "Learner says to call dispatch on the **two-way radio** and wait for maintenance or a spare bus."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Practice a short dispatch call after your pre-trip. You found a low tire and a working lift. Report clearly and choose the best next step."
+            }
+          ],
+          "description": "Learn and practice a complete pre-trip inspection and readiness routine."
+        },
+        {
+          "goal": "You complete a safe, correct pre-trip before starting the route.",
+          "name": "Pre-Trip Safety and Readiness",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "School Bus Driver: Safe Runs — Pre-Trip Safety and Readiness",
+              "markdown": "## Welcome to Your Role at Riverbend School Transport\n\n{% role_snapshot title=\"Your Role\" role=\"School Bus Driver\" purpose=\"You make sure the bus is safe before any riders board.\" %}\nYou work at Riverbend School Transport in the East Depot.\nYou report to Operations Supervisor Carlos Rivera.\nYou train with Safety Trainer Maya Thompson on your first week.\n{% /role_snapshot %}\n\nYou keep students safe. Safety comes before the clock.\nYou start each shift with a full **pre-trip** means the safety check before driving.\nYou do not drive until the bus passes.\n\n---\n\n## Why This Task Matters\n\nA strong **pre-trip** keeps riders safe and prevents breakdowns.\nIt also proves you checked the bus at a clear time.\nPlan for 20 to 30 minutes before your first stop.\n\n{% callout type=\"info\" title=\"Safety First, Every Time\" %}\nIf you find a **defect** means something is broken or unsafe, report it right away.\nDo not move the bus. You tag it out and call dispatch on the **two-way radio** means a device for quick calls.\n{% /callout %}\n\n{% stat label=\"Morning arrival time\" value=\"05:45 AM\" /%}\n\n## Tools and Terms You Use\n\nYou carry your route sheet and inspection form.\nYou also use the **two-way radio** means a device for quick calls.\nYou read any alerts from dispatch before touching the bus.\n\n{% term_cards title=\"Key Bus Terms\" %}\n- **Pre-trip** — The safety check before driving.\n- **Defect** — Something that is broken or unsafe.\n- **Emergency exit** — A door or window for fast leaving.\n- **Securement** — Straps and hooks that hold a chair.\n- **Two-way radio** — A device for quick calls.\n{% /term_cards %}\n\n---\n\n## A Typical Start of Shift\n\n{% day_flow title=\"First 60 Minutes\" %}\n1. 05:45 AM — Clock in and put on a safety vest.\n2. 05:50 AM — Read route changes and rider notes for 3 minutes.\n3. 05:55 AM — Begin the **pre-trip** outside walkaround.\n4. 06:15 AM — Finish inside checks and fill the form.\n5. 06:20 AM — Call dispatch if any **defect** is found.\n{% /day_flow %}\n\nYou aim to start the route at 06:30 AM.\nLight rain may add 5 minutes for caution.\nYou still complete every step.\n\n## The Pre-Trip Steps\n\nFollow the same checklist each time.\nUse steady moves and speak steps out loud if helpful.\nStop if you find a **defect**.\n\n{% scenario_walkthrough title=\"Complete Pre-Trip\" scenario=\"Morning route, light rain, one rider uses a wheelchair. You note one low tire.\" %}\n1. Review route, rider list, and alerts for changes.\n2. Walk around the bus. Check 6 tires and wheels for cuts and pressure.\n3. Test all lights, mirrors, horn, wipers, and defrosters for clear view.\n4. Open each **emergency exit** and confirm the alarm sounds, then close it.\n5. Look under the bus for drips. Check fluids under the hood.\n6. Test the wheelchair lift through one full cycle up and down.\n7. Inspect **securement** straps and tracks. Replace frayed straps.\n8. Verify first-aid kit, fire extinguisher, and 3 reflective triangles.\n9. Test the **two-way radio** with dispatch while parked.\n10. Complete the inspection form. Note any **defect** like a low tire.\n{% /scenario_walkthrough %}\n\nIf a tire reads low, mark the location, like “left rear inside.”\nYou do not add air yourself unless trained and authorized.\nYou wait for maintenance or a spare bus.\n\n{% do_dont title=\"When You Find a Defect\" %}\n**Do:**\n- Park, set the parking brake, and keep the bus off the road.\n- Call dispatch on the **two-way radio** and state the bus number.\n- Write the **defect** clearly on the inspection form.\n\n**Don't:**\n- Drive to “make up time.”\n- Ignore alarms or warning lights.\n- Try repairs you are not trained for.\n{% /do_dont %}\n\n---\n\n## Decisions and Handoffs\n\nYou choose safety over speed.\nYou follow the chain: you to dispatch to maintenance.\nYou give a clear handoff with bus number, location, and the **defect**.\n\nExample: “Dispatch, Bus 214 at East Depot. Left rear inside tire low. Tagging out.”\nThat is 13 words and shares the key facts.\nKeep your tone calm and short.\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What safety item count must you verify during pre-trip?\" %}\nLook for the number in the steps.\n{% /checkpoint %}\n\nYou now know why, what, and how.\nYou start with the **pre-trip**, test safety systems, and document everything.\nYou do not drive an unsafe bus.",
+              "description": "Day 1 Orientation Handbook page for a School Bus Driver at Riverbend School Transport. Learn why pre-trip matters, what tools and terms mean, and how to complete a complete pre-trip inspection, step by step, with decisio"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Pre-Trip Safety and Readiness",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://pridetransportation.blob.core.windows.net/uploads/cms/Blog/CDL%20Pre-Trip%20Inspect.jpg",
+                        "label": "Arrive at 05:45 AM."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://cdltrainingtoday.com/wp-content/uploads/2024/08/cdl-pre-trip-checklist-us-driver-1.webp",
+                        "label": "Arrive at 06:30 AM."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://whiparound.com/wp-content/uploads/2019/03/oil-gas-image-768x401.jpg",
+                        "label": "Arrive when the first rider texts."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://images.remorainc.com/uploads/4ym/a/IF4owwVWQ0ChsDfyTLpb_bt4_title_may_2025.jpg",
+                        "label": "Arrive at 05:15 PM."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://www.improvlearning.com/wp-content/uploads/2025/03/Who-Needs-to-Perform-a-Pre-Trip-Inspection_.webp",
+                        "label": "Arrive after the pre-trip."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://pridetransportation.blob.core.windows.net/uploads/cms/Blog/CDL%20Pre-Trip%20Inspect.jpg",
+                        "label": "You check 6 tires and wheels."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://images.remorainc.com/uploads/4ym/a/IF4owwVWQ0ChsDfyTLpb_bt4_title_may_2025.jpg",
+                        "label": "You check 4 tires only."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://whiparound.com/wp-content/uploads/2019/03/oil-gas-image-768x401.jpg",
+                        "label": "Maintenance checks tires, not you."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://cdltrainingtoday.com/wp-content/uploads/2024/08/cdl-pre-trip-checklist-us-driver-1.webp",
+                        "label": "You count hubcaps instead."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://www.improvlearning.com/wp-content/uploads/2025/03/Who-Needs-to-Perform-a-Pre-Trip-Inspection_.webp",
+                        "label": "You check two spare tires."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://s.alicdn.com/@sc04/kf/H75158e2d858847f59b6da14d47c07775n.jpg_300x300.jpg",
+                        "label": "Verify 3 reflective triangles."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://s.alicdn.com/@sc04/kf/H7a877db63a6d4344b20309cc5679cbf5A.png_300x300.jpg",
+                        "label": "Verify 2 reflective triangles."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://s.alicdn.com/@sc04/kf/Hfe6b565653f645858405c838ef8c57c0d.jpg_300x300.jpg",
+                        "label": "Verify 3 safety cones."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://s.alicdn.com/@sc04/kf/H0abeff7d783c44dea05505f9b75392daN.jpg_300x300.jpg",
+                        "label": "Verify 1 flare only."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://s.alicdn.com/@sc04/kf/H7a877db63a6d4344b20309cc5679cbf5A.png_300x300.jpg",
+                        "label": "Verify barricade tape."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Look for exact words and numbers."
+              },
+              "description": "You just read the Pre-Trip guide. Now check your recall."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Pre-Trip Findings: Drive or Report",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-safe",
+                    "name": "Safe to drive now",
+                    "color": "#146C2E",
+                    "bgColor": "#E7F5EC",
+                    "borderColor": "#A7D7BE",
+                    "description": "These items are okay. You keep going with the pre-trip."
+                  },
+                  {
+                    "id": "bin-defect",
+                    "name": "Do not drive, report defect",
+                    "color": "#B31B1B",
+                    "bgColor": "#FDEBEC",
+                    "borderColor": "#F5B5B5",
+                    "description": "These items are broken or unsafe. You stop and report."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#6B7280",
+                    "bgColor": "#F3F4F6",
+                    "borderColor": "#D1D5DB",
+                    "description": "Use this only if you are unsure. Then check the panel."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-low-tire",
+                    "name": "low tire",
+                    "binId": "bin-defect",
+                    "image": "https://fleetimages.bobitstudios.com/upload/work-truck-online/content/article/2021-06/20210604-lastmile1-maintenance-__-720x516-s.jpg"
+                  },
+                  {
+                    "id": "item-emergency-exit-alarm-sounds",
+                    "name": "emergency exit alarm sounds",
+                    "binId": "bin-safe",
+                    "image": "https://wisconsindot.gov/PublishingImages/safety/equipment/sch-bus/school-bus-lights-reminder.jpg"
+                  },
+                  {
+                    "id": "item-two-way-radio-tested",
+                    "name": "two-way radio tested with dispatch",
+                    "binId": "bin-safe",
+                    "image": "https://fleetimages.bobitstudios.com/upload/school-bus-fleet/content/news/2022-01/radios-__-720x516-s.jpg"
+                  },
+                  {
+                    "id": "item-missing-reflective-triangles",
+                    "name": "missing 3 reflective triangles",
+                    "binId": "bin-defect",
+                    "image": "https://media.trafficsafetystore.com/image/upload/c_limit,dpr_3.0,f_auto,q_auto:best,w_auto/i/traffic-cones-jbc-36in-black-base-10-lbs-orange-safety-cone-construction-cone.webp"
+                  },
+                  {
+                    "id": "item-wheelchair-lift-cycles",
+                    "name": "wheelchair lift cycles up and down",
+                    "binId": "bin-safe",
+                    "image": "https://fleetimages.bobitstudios.com/upload/_migratedeecms/post/M-SBF1standards-openResized-1.jpg"
+                  },
+                  {
+                    "id": "item-frayed-securement-straps",
+                    "name": "frayed securement straps",
+                    "binId": "bin-defect",
+                    "image": "https://i.ebayimg.com/images/g/pIUAAeSwegtoZHY1/s-l400.webp"
+                  },
+                  {
+                    "id": "item-first-aid-kit-present",
+                    "name": "first-aid kit present",
+                    "binId": "bin-safe",
+                    "image": "https://phabcart.imgix.net/cdn/scdn/images/uploads/aec9500.jpg?auto=compress&lossless=1&w=220"
+                  },
+                  {
+                    "id": "item-fire-extinguisher-missing-pin",
+                    "name": "fire extinguisher missing",
+                    "binId": "bin-defect",
+                    "image": "https://ueeshop.ly200-cdn.com/u_file/UPAK/UPAK379/2508/photo/de5b12a75e.jpg"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items left to sort."
+                },
+                "helpTip": "This keeps riders safe. Sort each item by action now. Use the description panel if needed."
+              },
+              "description": "You use what you saw in pre-trip. You sort each finding. You choose safe to drive or report a defect."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "School Bus Driver: Safe Runs — Pre-Trip Safety and Readiness",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner responds to each prompt with a short, clear line."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "fact1",
+                    "weight": 1,
+                    "description": "Learner says the wheelchair lift was tested through one full cycle."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "fact2",
+                    "weight": 1,
+                    "description": "Learner reports a low tire as a **defect** and asks for guidance."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "fact3",
+                    "weight": 1,
+                    "description": "Learner states they will not drive until the **defect** is cleared and will tag out the bus."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "fact4",
+                    "weight": 1,
+                    "description": "Learner says to call dispatch on the **two-way radio** and wait for maintenance or a spare bus."
+                  }
+                ],
+                "persona": {
+                  "name": "Dispatch at Riverbend East Depot",
+                  "role": "Dispatch",
+                  "style": "Friendly, calm, and patient. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                  "voice": {
+                    "energy": "low",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Dispatch here at Riverbend East Depot. You just finished your **pre-trip**. You found one low tire. Your wheelchair lift worked. Let’s make a quick safety call together.",
+                  "setting": "You are parked at Riverbend School Transport, East Depot, after your **pre-trip**. You have your inspection form and your **two-way radio** ready.",
+                  "summary": "Why: Safety first before schedule pressure. What: Share key **defect** details and confirm next steps. How: Use the **two-way radio** and clear handoff words."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the wheelchair lift test result",
+                    "description": "State that you tested the wheelchair lift through one full cycle.",
+                    "completionSignal": "Learner says the lift was tested through one full cycle up and down."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Report the defect to dispatch",
+                    "description": "Report the low tire as a **defect** and request guidance.",
+                    "completionSignal": "Learner reports a low tire as a **defect** and asks what to do next."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Confirm do-not-drive rule",
+                    "description": "Confirm you will not drive until the **defect** is cleared.",
+                    "completionSignal": "Learner states they will not drive and will tag out the bus."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Choose best next step",
+                    "description": "State the best next step for pre-trip safety and readiness.",
+                    "completionSignal": "Learner says to call dispatch on the **two-way radio** and wait for maintenance or a spare bus."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Practice a short dispatch call after your pre-trip. You found a low tire and a working lift. Report clearly and choose the best next step."
+            }
+          ],
+          "description": "Learn and practice a complete pre-trip inspection and readiness routine."
+        },
+        {
+          "goal": "You perform legal stops and board riders safely and calmly.",
+          "name": "Safe Stops and Rider Boarding",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "School Bus Driver: Safe Stops and Rider Boarding",
+              "markdown": "## School Bus Driver: Safe Stops and Rider Boarding\n\n{% stat label=\"Session Goal\" value=\"Safe, on-time stops\" trend=\"up\" /%}\n\nYou work at North Ridge Public Schools Transportation.\n\nYou drive a yellow bus on a set route.\n\nYou keep riders safe at every stop.\n\n{% role_snapshot title=\"Your Role\" role=\"Bus Drivers, School or Special Client\" purpose=\"Stop safely and board riders using set steps\" %}\nYou report to Operations Supervisor Maria Lopez.\n\nYour trainer is Safety Coach Devin Carter.\n\nYou follow the same sequence at every stop.\n{% /role_snapshot %}\n\n{% spotlight title=\"Why this matters\" eyebrow=\"Safety first\" %}\nSafe stops protect riders and other road users.\n\nA clear sequence reduces mistakes.\n\nIt also saves time and stress.\n{% /spotlight %}\n\n---\n\n## Key Tools and Terms\n\nYou use the bus systems in a set order.\n\nYou control the bus before you open the door.\n\nYou give calm, clear directions.\n\n{% term_cards title=\"Key Stop Terms\" %}\n- **Stop arm** means the red arm with a stop sign.\n- **Red lights** means the flashing red warning lights.\n- **Headcount** means counting riders on the bus.\n- **Securement** means locking a wheelchair in place.\n- **Priority** means the rider or task that goes first.\n- **Handoff** means giving a rider to an authorized adult.\n- **Next step** means the very next action in the sequence.\n{% /term_cards %}\n\n![School bus stop arm extended](https://i0.wp.com/freedmvtest.org/wp-content/uploads/2018/11/school-bus-with-red-lights.jpg?fit=650,423&ssl=1)\n\n---\n\n## The Safe Stop Sequence\n\nFollow this sequence the same way every time.\n\nThis keeps order and safety.\n\nYou also meet the law.\n\n{% day_flow title=\"Loading Stop Timeline\" %}\n1. 06:55 - Approach the stop. Check mirrors and signal for at least 100 ft.\n2. 06:56 - Stop smoothly. Set the parking brake. Shift to neutral if equipped.\n3. 06:56 - Activate red lights and extend the stop arm.\n4. 06:57 - Open the door only when the bus is secured. Greet riders by name.\n5. 06:58 - Board in order. Use priority needs first.\n6. 06:59 - Secure wheelchair with four straps and an occupant belt.\n7. 07:00 - Do a headcount. Keep aisles clear. Close the door.\n8. 07:00 - Cancel red lights. Retract the stop arm. Signal and re-enter after a final mirror check.\n{% /day_flow %}\n\n{% callout type=\"warning\" title=\"Non-negotiables\" %}\nYou never move the bus with a rider standing.\n\nYou cancel red lights before motion.\n\nYou keep the aisle at least 20 inches clear.\n{% /callout %}\n\n---\n\n## Example: First Stop With a Wheelchair Rider\n\nYou reach the first stop at 07:10.\n\nThree riders wait. One rider uses a wheelchair.\n\nCars are near the stop.\n\n{% scenario_walkthrough title=\"Boarding With Securement\" scenario=\"Three riders at the stop. One uses a wheelchair.\" %}\n1. Control: Set parking brake. Activate red lights and the stop arm.\n2. Assess: Check all mirrors for 3 seconds. Confirm cars stop.\n3. Greet: Open the door. Say, \"Good morning.\" Give clear directions.\n4. Priority: Board the wheelchair rider first. Position the chair facing forward.\n5. Securement: Attach four straps to the chair frame. Tighten each strap.\n6. Belt: Clip the lap-shoulder belt on the rider. Check snug fit.\n7. Board: Invite remaining two riders. Keep bags off the aisle.\n8. Verify: Do a headcount of 3 riders. Close the door.\n9. Re-enter: Cancel reds. Signal. Final mirror check. Merge when clear.\n{% /scenario_walkthrough %}\n\n![Wheelchair securement straps](https://fleetimages.bobitstudios.com/upload/_migratedeecms/post/M-SBF1standards-openResized-1.jpg)\n\n{% do_dont title=\"Boarding Control\" %}\n**Do:**\n- Set the parking brake at every loading stop.\n- Use four straps and a belt for securement.\n- Do a headcount before you close the door.\n\n**Don't:**\n- Open the door before the bus is secured.\n- Let bags block the aisle.\n- Move the bus with red lights on.\n{% /do_dont %}\n\n---\n\n## Decision Making at the Stop\n\nWhy: Safety and law guide each next step.\n\nWhat: Follow the fixed sequence.\n\nHow: Use mirrors, signals, and clear words.\n\nExample: A car does not stop at 07:12.\n\nYou keep the door closed.\n\nYou wait until traffic fully stops.\n\nAsk: What is your next step after you secure the wheelchair?\n\nAnswer: Clip the lap-shoulder belt on the rider.\n\n{% checkpoint title=\"Quick Check\" prompt=\"When do you cancel red lights?\" %}\nCancel red lights only after the door is closed and a final mirror check.\n{% /checkpoint %}\n\n{% cta href=\"#practice\" label=\"Continue to practice safe stops\" /%}",
+              "description": "Day 1 Orientation Handbook page for safe, legal school bus stops and rider boarding, including terms, timeline, scenario, and decision rules."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Safe Stops and Rider Boarding",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://i0.wp.com/freedmvtest.org/wp-content/uploads/2018/11/school-bus-with-red-lights.jpg?fit=650,423&ssl=1",
+                        "label": "Set the parking brake at each loading stop."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://zerodeathsmd.gov/wp-content/uploads/2022/08/AdobeStock_176919258-1024x683.jpeg",
+                        "label": "Open the door before securing the bus."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://2wayradiodirect.com/wp-content/uploads/2025/12/1-Coordinating-Large-Events-with-Reliable-Two-Way-Radios.jpg",
+                        "label": "Have custodians count riders for you."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://fleetimages.bobitstudios.com/upload/_migratedeecms/post/M-SBF1standards-openResized-1.jpg",
+                        "label": "Use two straps for wheelchair securement."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://wisconsindot.gov/PublishingImages/safety/equipment/sch-bus/school-bus-lights-reminder.jpg",
+                        "label": "Re-enter traffic with red lights on."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-6",
+                        "image": "https://fleetimages.bobitstudios.com/upload/_migratedeecms/post/M-SBF1standards-openResized-1.jpg",
+                        "label": "Secure a wheelchair with four straps and a belt."
+                      },
+                      {
+                        "id": "opt-7",
+                        "image": "https://wheelersvanrentals.com/wp-content/uploads/Copy-of-WVR-Newsletter-Blog-Promo-Image.png",
+                        "label": "Secure a wheelchair with one chest strap only."
+                      },
+                      {
+                        "id": "opt-8",
+                        "image": "https://ewscripps.brightspotcdn.com/dims4/default/9f4dfcf/2147483647/strip/true/crop/3020x1676+0+0/resize/1280x710!/quality/90/?url=http://ewscripps-brightspot.s3.amazonaws.com/e1/64/ecaf24524f91a0eb8e5bcc8ac5b8/screenshot-2026-01-16-at-4-21-07-am.png",
+                        "label": "Ask a teacher to secure the wheelchair."
+                      },
+                      {
+                        "id": "opt-9",
+                        "image": "https://i.ebayimg.com/images/g/pIUAAeSwegtoZHY1/s-l400.webp",
+                        "label": "Use three straps and skip the belt."
+                      },
+                      {
+                        "id": "opt-10",
+                        "image": "https://s.alicdn.com/@sc04/kf/H75158e2d858847f59b6da14d47c07775n.jpg_300x300.jpg",
+                        "label": "Let bags rest in the aisle while securing."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-6"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-11",
+                        "image": "https://wisconsindot.gov/PublishingImages/safety/equipment/sch-bus/school-bus-lights-reminder.jpg",
+                        "label": "Cancel red lights before moving the bus."
+                      },
+                      {
+                        "id": "opt-12",
+                        "image": "https://zerodeathsmd.gov/wp-content/uploads/2022/08/AdobeStock_176919258-1024x683.jpeg",
+                        "label": "Keep red lights on while merging."
+                      },
+                      {
+                        "id": "opt-13",
+                        "image": "https://2wayradiodirect.com/wp-content/uploads/2025/12/3-Coordinating-Large-Events-with-Reliable-Two-Way-Radios.jpg",
+                        "label": "A crossing guard cancels your red lights."
+                      },
+                      {
+                        "id": "opt-14",
+                        "image": "https://i0.wp.com/freedmvtest.org/wp-content/uploads/2018/11/school-bus-with-red-lights.jpg?fit=650,423&ssl=1",
+                        "label": "Cancel reds after the first turn."
+                      },
+                      {
+                        "id": "opt-15",
+                        "image": "https://i0.wp.com/freedmvtest.org/wp-content/uploads/2018/11/school-bus-with-red-lights.jpg?fit=650,423&ssl=1",
+                        "label": "Leave reds on during headcount."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-11"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Tip: Look at the timeline and Do/Don't list."
+              },
+              "description": "You just read the stop sequence. Now check quick facts. You can use the side panel. Answer using what you saw and read."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort the Safe Stop Steps",
+              "content": {
+                "bins": [
+                  {
+                    "id": "before_opening_door",
+                    "name": "Before opening door",
+                    "color": "#0A7C86",
+                    "bgColor": "#E6F7F8",
+                    "borderColor": "#0A7C86",
+                    "description": "Steps you do to control the bus before you open the door."
+                  },
+                  {
+                    "id": "after_closing_door",
+                    "name": "After closing door",
+                    "color": "#6A7A00",
+                    "bgColor": "#F4F8E1",
+                    "borderColor": "#6A7A00",
+                    "description": "Steps you do after the door is closed and riders are seated."
+                  },
+                  {
+                    "id": "best_fit",
+                    "name": "Best fit",
+                    "color": "#6B5B95",
+                    "bgColor": "#F0EAFB",
+                    "borderColor": "#6B5B95",
+                    "description": "If an item does not match the other bins, place it here."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "activate_red_lights_and_stop_arm",
+                    "name": "Activate red lights and extend the stop arm.",
+                    "binId": "before_opening_door",
+                    "image": "https://i0.wp.com/freedmvtest.org/wp-content/uploads/2018/11/school-bus-with-red-lights.jpg?fit=650,423&ssl=1"
+                  },
+                  {
+                    "id": "set_parking_brake",
+                    "name": "Set the parking brake.",
+                    "binId": "before_opening_door",
+                    "image": "https://zerodeathsmd.gov/wp-content/uploads/2022/08/AdobeStock_176919258-1024x683.jpeg"
+                  },
+                  {
+                    "id": "open_door_when_secured_greet",
+                    "name": "Open the door only when the bus is secured. Greet riders by name.",
+                    "binId": "before_opening_door",
+                    "image": "https://ewscripps.brightspotcdn.com/dims4/default/9f4dfcf/2147483647/strip/true/crop/3020x1676+0+0/resize/1280x710!/quality/90/?url=http://ewscripps-brightspot.s3.amazonaws.com/e1/64/ecaf24524f91a0eb8e5bcc8ac5b8/screenshot-2026-01-16-at-4-21-07-am.png"
+                  },
+                  {
+                    "id": "do_headcount_close_door",
+                    "name": "Do a headcount. Close the door.",
+                    "binId": "after_closing_door",
+                    "image": "https://i0.wp.com/freedmvtest.org/wp-content/uploads/2018/11/school-bus-with-red-lights.jpg?fit=650,423&ssl=1"
+                  },
+                  {
+                    "id": "cancel_reds_retract_stop_arm",
+                    "name": "Cancel red lights. Retract the stop arm.",
+                    "binId": "after_closing_door",
+                    "image": "https://wisconsindot.gov/PublishingImages/safety/equipment/sch-bus/school-bus-lights-reminder.jpg"
+                  },
+                  {
+                    "id": "final_mirror_check_reenter",
+                    "name": "Final mirror check. Signal and re-enter traffic.",
+                    "binId": "after_closing_door",
+                    "image": "https://www.ncbussafety.org/archives/2015/MirrorArticle/image012.png"
+                  },
+                  {
+                    "id": "secure_wheelchair_four_straps_belt",
+                    "name": "Secure wheelchair with four straps and an occupant belt.",
+                    "binId": "before_opening_door",
+                    "image": "https://fleetimages.bobitstudios.com/upload/_migratedeecms/post/M-SBF1standards-openResized-1.jpg"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Follow the same stop sequence every time.",
+                    "binId": "after_closing_door",
+                    "image": "school bus mirror checks"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item to the correct bin.",
+                  "emptyStateMessage": "No items left. Nice work."
+                },
+                "helpTip": "You see the description on the side. Use the exact words you read."
+              },
+              "description": "You sort each step into the right part of the stop. This helps you follow the Safe Stop Sequence every time."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "School Bus Driver: Safe Stops — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 14,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner makes a clear attempt to answer each prompt."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy",
+                    "weight": 2,
+                    "description": "Learner states the exact step or number from the description."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "sequence",
+                    "weight": 2,
+                    "description": "Learner places the action at the right time in the sequence."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Learner uses the terms **red lights**, **stop arm**, **headcount**, **securement**."
+                  }
+                ],
+                "persona": {
+                  "name": "Safety Coach Devin Carter",
+                  "role": "Safety Coach at North Ridge Public Schools Transportation",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use support-first wording: purpose, steps, goal. Short sentences. Warm and calm.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey there. Busy stop today. A rider uses a wheelchair. Let’s walk the safe stop steps together.",
+                  "setting": "You are the driver at a morning stop. Cars are near. A student in a wheelchair is boarding with an aide.",
+                  "summary": "You guide boarding at a legal, safe stop. You control the bus first. You follow the Safe Stop Sequence. You use four straps and a belt for **securement**. You do a **headcount** before you close the door. You cancel **red lights** before you move. You re-enter after a final mirror check."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj1",
+                    "label": "State the parking brake step",
+                    "description": "State that you set the parking brake before opening the door.",
+                    "completionSignal": "Learner says: “I set the parking brake before I open the door.”"
+                  },
+                  {
+                    "id": "obj2",
+                    "label": "Explain securement basics",
+                    "description": "Explain you use four securement straps and a seat belt.",
+                    "completionSignal": "Learner says: “I use four straps and a belt.”"
+                  },
+                  {
+                    "id": "obj3",
+                    "label": "Confirm headcount timing",
+                    "description": "Confirm a headcount before re-entering traffic.",
+                    "completionSignal": "Learner says: “I do a headcount before I close the door and re-enter.”"
+                  },
+                  {
+                    "id": "obj4",
+                    "label": "Choose the best next step",
+                    "description": "Best next step for safe stops and rider boarding.",
+                    "completionSignal": "Learner states the correct next step from the sequence for the moment."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Role-play a busy stop with a wheelchair rider. Recall the safe stop steps and key facts."
+            }
+          ],
+          "description": "Learn and practice the safe stop protocol and secure boarding steps."
+        }
+      ],
+      "session": {
+        "goal": "Help you master safe, on-time school bus operations from inspection to drop-off.",
+        "name": "School Bus Driver: Safe Runs",
+        "role": "Bus Drivers, School or Special Client",
+        "cluster": "Transportation & Material Moving",
+        "description": "Practice a full school bus shift: inspect the bus, run safe stops, and manage riders."
+      }
+    }
+  }
+}

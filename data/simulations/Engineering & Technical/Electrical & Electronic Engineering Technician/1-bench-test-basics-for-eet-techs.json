@@ -1,0 +1,1898 @@
+{
+  "cluster": "Engineering & Technical",
+  "role": "Electrical & Electronic Engineering Technician",
+  "variantIndex": 1,
+  "name": "Bench Test Basics for EET Techs",
+  "description": "Practice safe power-on, multimeter use, oscilloscope setup, and pass/fail reporting in a lab flow.",
+  "goal": "Learn and practice core bench testing steps and talk through results clearly.",
+  "hasImage": true,
+  "imageUrl": "https://www.timeelectronics.com/ate-bench-calibrators-multimeters/image/s/5065-65-digit-multimeter/5065-digital-multimeter_front.webp",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T18:01:24.560Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Power on safely after checks. Use ESD correctly. Record status.",
+        "name": "Safe Power-On and ESD Setup",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Bench Test Basics for EET Techs — Safe Power-On and ESD Setup",
+            "markdown": "# Bench Test Basics for EET Techs\n\n{% stat label=\"Session Goal\" value=\"Safe Power-On & ESD Setup\" trend=\"up\" /%}\n\n## Who You Are and Where You Work\n\n{% role_snapshot title=\"Your Role\" role=\"Electrical & Electronic Engineering Technician\" purpose=\"Support engineers by building, checking, and powering units safely\" %}\nYou work at North Ridge Electronics Lab.\n\nYou prepare test benches and follow procedures.\n\nYou keep people and hardware safe.\n{% /role_snapshot %}\n\nYou report to Lead Technician Carlos Rivera.\n\nYou partner with Test Engineer Mia Patel.\n\nYou both follow the same lab procedure.\n\n## Why This Task Matters\n\nStatic can damage parts in under 1 second.\n\nWrong polarity can destroy a unit in 0.5 seconds.\n\nA clear checklist prevents mistakes.\n\n**ESD** means Electrostatic Discharge.\n\nIt is the tiny shock that can harm parts.\n\nYou control it with straps, mats, and ground.\n\n---\n\n## Key Tools and Terms\n\n{% term_cards title=\"Lab Terms You Use Today\" %}\n- **ESD** — Electrostatic Discharge. Tiny static electricity that can damage parts.\n- **DMM** — Digital Multimeter. A handheld meter for voltage, resistance, and continuity.\n- **Polarity** — Plus and minus direction. It shows which side is positive.\n- **Current limit** — The max current allowed. It protects the unit from overload.\n- **Traveler** — The build record. It holds unit ID, steps, dates, and results.\n- **Go/No-Go** — A safety choice. Go means proceed. No-Go means stop and report.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Calibration Matters\" %}\nCheck the calibration sticker on the power supply.\n\nIf the date is older than 12 months, stop and report.\n\nWrite the date you see in the traveler.\n{% /callout %}\n\n## A Typical Short Shift Moment\n\n{% day_flow title=\"First Power-On Flow (about 20 minutes)\" %}\n1. 00:00 — Read the released procedure and the traveler.\n2. 02:00 — Put on the ESD strap and check the ESD mat ground.\n3. 05:00 — Inspect the unit and connectors.\n4. 08:00 — Use the DMM to verify polarity and continuity.\n5. 12:00 — Set supply voltage and current limit.\n6. 15:00 — Stand clear and power on.\n7. 18:00 — Watch current and voltage. Decide Go/No-Go.\n8. 20:00 — Record results and notes.\n{% /day_flow %}\n\n{% spotlight title=\"Safety Numbers to Remember\" eyebrow=\"Quick facts\" %}\nSet voltage to the exact test plan value, like 12.0 V.\n\nStart current limit low, like 0.50 A, then adjust if allowed.\n\nPower off before you move any wire.\n{% /spotlight %}\n\n## Step-by-Step: Safe Power-On and ESD Setup\n\n{% scenario_walkthrough title=\"Unit A12 First Power-On\" scenario=\"You receive Unit A12 with a test plan from Mia Patel.\" %}\n1. Review the latest released procedure for Unit A12 and sign the traveler.\n2. Connect your ESD strap to the common ground point and test continuity.\n3. Verify the ESD mat is grounded, then place Unit A12 on the mat.\n4. Inspect cables and boards for damage or loose parts for 60 seconds.\n5. Use the DMM to confirm polarity at the input connector.\n6. Set the power supply to 12.0 V and set current limit to 0.50 A.\n7. Stand clear of exposed conductors by at least 10 cm and power on.\n8. Watch the current reading for 10 seconds. If it spikes, power off.\n9. If anything is wrong, power off and report to Carlos Rivera.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Go/No-Go Rules\" %}\n**Do:**\n\n- Select Go only when all checks pass.\n\n- Select No-Go if polarity is unknown.\n\n- Stop and report if calibration is expired.\n\n**Don't:**\n\n- Don't energize with unknown polarity.\n\n- Don't change wiring while power is on.\n\n- Don't skip writing unit ID and date in the traveler.\n{% /do_dont %}\n\n## How to Record Results Clearly\n\nWrite the unit ID, like A12, and today’s date, like 05/10.\n\nRecord voltage 12.0 V and current 0.32 A if stable.\n\nAdd one line of notes in the traveler.\n\nIf you choose Go, write Pass.\n\nIf you choose No-Go, write Hold or Fail with a short reason.\n\nHand off to Mia Patel with the traveler.\n\n---\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"Where do you connect your ESD strap before handling Unit A12?\" %}\nThink about the ESD steps.\n\nAnswer with the exact point you use.\n{% /checkpoint %}",
+            "description": "Day 1 orientation page for Electrical & Electronic Engineering Technicians practicing safe first power-on and ESD setup in a lab flow."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz — Safe Power-On and ESD Setup",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-12v",
+                      "image": "https://c1.neweggimages.com/productimage/nb300/VARYD2203110R28OFA4.jpg",
+                      "label": "Set 12.0 V before power-on."
+                    },
+                    {
+                      "id": "opt-5v",
+                      "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699F1-247x247.jpg",
+                      "label": "Set 5.0 V before power-on."
+                    },
+                    {
+                      "id": "opt-mia",
+                      "image": "https://engagedly.com/wp-content/uploads/2019/01/One-on-one-performance-review-questions.jpg",
+                      "label": "Report issues to Mia Patel."
+                    },
+                    {
+                      "id": "opt-raise",
+                      "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699-247x247.jpg",
+                      "label": "Raise current limit to 2.0 A first."
+                    },
+                    {
+                      "id": "opt-jumper",
+                      "image": "https://cdn.sparkfun.com/r/600-600/assets/parts/9/9/0/7/12966-01.jpg",
+                      "label": "Use a jumper to guess polarity."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-12v"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-050a",
+                      "image": "https://m.media-amazon.com/images/I/61iMHrf69LL.jpg",
+                      "label": "Set current limit to 0.50 A."
+                    },
+                    {
+                      "id": "opt-200a",
+                      "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699-247x247.jpg",
+                      "label": "Set current limit to 2.00 A."
+                    },
+                    {
+                      "id": "opt-ground-strap",
+                      "image": "https://elimstat.com/wp-content/uploads/2015/09/Common-Point-Ground-for-ESD-Wrist-Strap.jpg",
+                      "label": "Connect ESD strap to common ground point."
+                    },
+                    {
+                      "id": "opt-stand-1cm",
+                      "image": "https://electricityforum.com/uploads/articles/electrical-safety-work_1465456117.webp",
+                      "label": "Stand 1 cm from conductors."
+                    },
+                    {
+                      "id": "opt-skip-dmm",
+                      "image": "https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/4/2/8/01_Multimeter_Tutorial-02.jpg",
+                      "label": "Skip DMM polarity check."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-050a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-10sec",
+                      "image": "https://c1.neweggimages.com/productimage/nb300/VARYD2203110R28OFA4.jpg",
+                      "label": "Watch current for 10 seconds."
+                    },
+                    {
+                      "id": "opt-30sec",
+                      "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699F1-247x247.jpg",
+                      "label": "Watch current for 30 seconds."
+                    },
+                    {
+                      "id": "opt-10cm",
+                      "image": "https://electricityforum.com/uploads/articles/electrical-safety-work_1465456117.webp",
+                      "label": "Stand clear by 10 cm."
+                    },
+                    {
+                      "id": "opt-report-carlos",
+                      "image": "https://engagedly.com/wp-content/uploads/2019/01/One-on-one-performance-review-questions.jpg",
+                      "label": "Report issues to Carlos Rivera."
+                    },
+                    {
+                      "id": "opt-traveler",
+                      "image": "https://images.template.net/417446/Change-Log-Template-edit-online.png",
+                      "label": "Record ID and date in traveler."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-10sec"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Read. Then choose the exact taught fact."
+            },
+            "description": "You check key steps for safe first power-on. You recall one clear fact per question. You aim for quick wins and confidence."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Actions: ESD vs Power-On",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_esd",
+                  "name": "ESD Controls",
+                  "color": "#0B7A75",
+                  "bgColor": "#E6F4F1",
+                  "borderColor": "#0B7A75",
+                  "description": "Steps that control static using straps, mats, and ground."
+                },
+                {
+                  "id": "bin_power",
+                  "name": "Power-On Checks",
+                  "color": "#1F4AA8",
+                  "bgColor": "#E8F0FE",
+                  "borderColor": "#1F4AA8",
+                  "description": "Steps you do before and during first power-on."
+                },
+                {
+                  "id": "bin_bestfit",
+                  "name": "Best fit",
+                  "color": "#6B7280",
+                  "bgColor": "#F3F4F6",
+                  "borderColor": "#6B7280",
+                  "description": "Use this only if an item does not match the other bins."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_esd_strap",
+                  "name": "Connect ESD strap to the common ground point",
+                  "binId": "bin_esd",
+                  "image": "https://elimstat.com/wp-content/uploads/2015/10/4720-Series-Bench-Mounted-Common-Point-Ground-for-ESD-Elimstat.jpg"
+                },
+                {
+                  "id": "item_esd_mat",
+                  "name": "Verify the ESD mat is grounded",
+                  "binId": "bin_esd",
+                  "image": "https://elimstat.com/wp-content/uploads/2017/12/Grounding-Nylon-ESD-Wrist-Straps.jpg"
+                },
+                {
+                  "id": "item_dmm_polarity",
+                  "name": "Use the DMM to confirm polarity before power-on",
+                  "binId": "bin_power",
+                  "image": "https://itp.nyu.edu/physcomp/wp-content/uploads/check_powersupply-300x225.jpg"
+                },
+                {
+                  "id": "item_set_voltage",
+                  "name": "Set the power supply to 12.0 V",
+                  "binId": "bin_power",
+                  "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699-247x247.jpg"
+                },
+                {
+                  "id": "item_set_current",
+                  "name": "Set the current limit to 0.50 A",
+                  "binId": "bin_power",
+                  "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699F1-247x247.jpg"
+                },
+                {
+                  "id": "item_stand_clear",
+                  "name": "Stand at least 10 cm from exposed conductors when powering on",
+                  "binId": "bin_power",
+                  "image": "https://www.uscompliance.com/wp-content/uploads/2018/01/image009.jpg"
+                },
+                {
+                  "id": "item_watch_current",
+                  "name": "Watch current for 10 seconds after power-on",
+                  "binId": "bin_power",
+                  "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699-247x247.jpg"
+                },
+                {
+                  "id": "item_power_off_wires",
+                  "name": "Power off before changing any wiring",
+                  "binId": "bin_power",
+                  "image": "https://easy-peasy.ai/cdn-cgi/image/quality=70,format=auto,width=500/https://media.easy-peasy.ai/27feb2bb-aeb4-4a83-9fb6-8f3f2a15885e/5df248b7-06fb-465e-b6b4-2585c449818c.png"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sort",
+                "itemsHeading": "Drag each action into a bin",
+                "emptyStateMessage": "No items yet. Start sorting actions."
+              },
+              "helpTip": "Why: This keeps parts and people safe. What: Sort each action. How: Drag each item into the correct bin."
+            },
+            "description": "You sort each action into the right bin. This builds safe habits."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Bench Test Basics for EET Techs — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner attempts each short turn, even if unsure."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_esd",
+                  "weight": 1,
+                  "description": "Mentions both ESD mat grounded and ESD strap to common ground point."
+                },
+                {
+                  "id": "r3",
+                  "key": "accuracy_dmm",
+                  "weight": 1,
+                  "description": "States they used the DMM to confirm polarity before power-on."
+                },
+                {
+                  "id": "r4",
+                  "key": "accuracy_supply",
+                  "weight": 1,
+                  "description": "States exact voltage and current limit values."
+                },
+                {
+                  "id": "r5",
+                  "key": "decision_rule",
+                  "weight": 1,
+                  "description": "Gives a clear Go/No-Go with a short reason from the checks."
+                }
+              ],
+              "persona": {
+                "name": "Mia Patel",
+                "role": "Test Engineer at North Ridge Electronics Lab",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Reinforce key terms. Stay patient and calm.",
+                "voice": {
+                  "energy": "low-warm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, I am ready to hear your Unit A12 prep. I will ask about a few key steps. You can look at the description panel if needed.",
+                "setting": "North Ridge Electronics Lab bench. Unit A12 is on the grounded ESD mat. You finished checks and are about to decide Go/No-Go.",
+                "summary": "You are the Electrical & Electronic Engineering Technician. You report your first power-on prep to the Test Engineer. You used the checklist for Safe Power-On and ESD Setup."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State ESD grounding steps",
+                  "description": "State that you grounded the **ESD** mat and strap.",
+                  "completionSignal": "Learner says both: ESD mat grounded AND ESD strap to common ground point."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State polarity check tool",
+                  "description": "State that you confirmed polarity with the **DMM**.",
+                  "completionSignal": "Learner says they used the DMM to confirm polarity."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State voltage and current limit",
+                  "description": "State the set voltage and **current limit** values.",
+                  "completionSignal": "Learner states 12.0 V and 0.50 A current limit."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State Go/No-Go and why",
+                  "description": "State Go or No-Go and why based on checks.",
+                  "completionSignal": "Learner says Go only if all checks pass, or No-Go if any check fails, with one brief reason from checks."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short coaching chat to report first power-on prep for Unit A12."
+          }
+        ],
+        "description": "You prepare a unit for first power-on using a checklist and ESD steps."
+      },
+      {
+        "goal": "Take clean readings and compare them to pass limits.",
+        "name": "DMM Measurements and Limits Log",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Bench Test Basics for EET Techs — DMM Measurements and Limits Log",
+            "markdown": "# Bench Test Basics for EET Techs — DMM Measurements and Limits Log\n\n{% stat label=\"Session length (minutes)\" value=\"20\" trend=\"up\" /%}\n\n## Where You Work and Why This Task Matters\n\nYou work at BrightLine Electronics Lab.\n\nYou support **Electrical & Electronic Engineering Technicians**. This role builds and tests hardware.\n\nYour purpose is accuracy. You collect numbers engineers trust for decisions.\n\nTwo teammates guide you today. Lab Supervisor Priya Shah and Test Engineer Marco Alvarez.\n\n## Your Role Snapshot\n\n{% role_snapshot title=\"Your Role\" role=\"Electrical & Electronic Engineering Technician\" purpose=\"Collect accurate DMM readings and compare them to limits\" %}\nYou measure voltage and resistance with a DMM.\n\nYou follow the test step, compare to the **limit**, and log results.\n\nYou stop and open an **issue ticket** when a reading fails.\n{% /role_snapshot %}\n\n---\n\n## Key Terms You Use\n\n{% term_cards title=\"Bench Test Vocabulary\" %}\n- **DC V** — direct current volts mode. You use this to measure voltage rails.\n- **Ω** — resistance in ohms. You use this to measure how much a part resists current.\n- **Limit** — the allowed range. You mark pass inside the range and fail outside it.\n- **Test point** — the exact spot you touch with the red lead to measure.\n- **Issue ticket** — a report of a problem. It includes data and stops the build.\n- **Priority** — the order of work. You do urgent units first.\n- **Handoff** — your clear summary to the next person after testing.\n{% /term_cards %}\n\n## Tools and Setup\n\nYou use a digital multimeter, or DMM.\n\nYou use the **DC V** mode for voltage rails.\n\nYou use the **Ω** mode for resistance.\n\n{% callout type=\"info\" title=\"Safety and Care\" %}\nYou do not measure resistance on a powered circuit.\n\nYou keep one hand free and steady the leads for 3 seconds.\n\nYou avoid shorting pins. Keep metal tips apart by at least 2 mm.\n{% /callout %}\n\n## A Typical Morning Flow\n\n{% day_flow title=\"08:00–10:00 Shift Moments\" %}\n1. 08:00 — Clock in and check the priority queue.\n2. 08:05 — Pick Unit ID and limits sheet. Example: B07 rails 5.0 V ±0.2 V.\n3. 08:10 — Set DMM to **DC V** and check leads: black to COM, red to VΩ.\n4. 08:20 — Measure rails and log values with units and decimals.\n5. 09:00 — Power down. Switch to **Ω**. Measure sensor resistance.\n6. 09:30 — Compare to each **limit** and mark pass or fail.\n7. 09:40 — If any fail, stop. Open an **issue ticket** with data.\n8. 10:00 — Write handoff to Marco Alvarez.\n{% /day_flow %}\n\n## Step-by-Step: DMM Measurements and Limits Log\n\n{% scenario_walkthrough title=\"Test Unit B07\" scenario=\"Rails 5.0 V ±0.2 V and sensor 10 kΩ ±10%\" %}\n1. Read the test step and the **limit** range on the sheet.\n2. Select **DC V** mode. Place black lead on ground and red on the **test point**.\n3. Hold contact steady for 3 seconds. Read and write the number with units, like 4.98 V.\n4. Power off the unit. Select **Ω** mode. Isolate the sensor leads.\n5. Measure resistance. Read and write the number with units, like 9.8 kΩ.\n6. Compare each reading to the **limit**. Mark pass or fail only by the limits.\n7. If any step fails, stop. Open an **issue ticket** and notify Priya Shah.\n{% /scenario_walkthrough %}\n\n{% spotlight title=\"Example Limits\" eyebrow=\"Decide with numbers\" %}\nFor 5.0 V ±0.2 V, pass is 4.8 V to 5.2 V.\n\nFor 10 kΩ ±10%, pass is 9.0 kΩ to 11.0 kΩ.\n\nWrite exact numbers. Do not round to whole numbers.\n{% /spotlight %}\n\n## What to Do and What Not to Do\n\n{% do_dont title=\"Voltage and Resistance Testing\" %}\n**Do:**\n- Use **DC V** for voltage. Use **Ω** for resistance.\n- Place black lead on ground for DC rail tests.\n- Record unit ID, date, time, and your initials.\n\n**Don't:**\n- Measure resistance with power on.\n- Guess or round. Write exact numbers and units.\n- Keep testing after a fail. Stop and escalate.\n{% /do_dont %}\n\n## Logging That Engineers Trust\n\nUse the DMM Measurements and Limits Log.\n\nInclude Unit ID, date, time, your initials, and readings with units.\n\nExample entry: B07, 09:12, 4.98 V, pass; 9.8 kΩ, pass; JA.\n\n{% callout type=\"success\" title=\"Clear Handoff\" %}\nWrite a short handoff at the end.\n\nExample: \"B07 rails 4.98 V pass; sensor 9.8 kΩ pass. No issues.\"\n\nSend this handoff to Marco Alvarez by 10:15.\n{% /callout %}\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which mode measures resistance: DC V or Ω?\" %}\nAnswer from the terms above.\n{% /checkpoint %}\n\n{% cta href=\"#practice\" label=\"Continue to practice steps\" /%}",
+            "description": "Day 1 orientation page for Electrical & Electronic Engineering Technicians learning safe DMM voltage and resistance measurements, comparing to limits, and logging clean results with clear pass/fail decisions and handoff."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz — DMM Measurements and Limits Log",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://www.hioki.com/themes/hioki/images/global/learning/methods/resistance-measurement-methods-img-01.jpg",
+                      "label": "Ω mode measures resistance."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://toolsweek.com/storage/2023/12/image-43-13.jpg",
+                      "label": "DC V mode measures resistance."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://cdn.create.vista.com/api/media/small/152094736/stock-photo-doctors-working-at-testing-laboratory",
+                      "label": "Ask Facilities to measure resistance."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://img.wonderhowto.com/img/42/25/63475274995749/0/measure-electrical-resistance-with-multimeter.1280x600.jpg",
+                      "label": "mA mode measures resistance."
+                    },
+                    {
+                      "id": "opt-e",
+                      "image": "https://www.wikihow.com/images/thumb/3/37/Use-a-Multimeter-Step-7-Version-5.jpg/v4-460px-Use-a-Multimeter-Step-7-Version-5.jpg",
+                      "label": "Hz mode measures resistance."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://itp.nyu.edu/physcomp/wp-content/uploads/check_powersupply-300x225.jpg",
+                      "label": "Place black lead on ground."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://toolsweek.com/storage/2023/12/image-43-12.jpg",
+                      "label": "Place black lead on 5 V rail."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://userback.io/wp-content/uploads/2024/12/Bug-tracking-contextual-reports.png",
+                      "label": "Ask Software to place the leads."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://images.cdn-krs.com/cdn-cgi/image/fit=scale-down,width=316,height=316/upload/2024/08/15/20240815093237-0d97aa42.jpg",
+                      "label": "Clip black lead to any pin you see."
+                    },
+                    {
+                      "id": "opt-e",
+                      "image": "https://images.cdn-krs.com/cdn-cgi/image/fit=scale-down,width=316,height=316/galleries/Keysight_Models/N2801A_US54094716/DSC06044-edited.JPG",
+                      "label": "Hold only the red lead. Let black float."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://toolsweek.com/storage/2023/12/image-43-11.jpg",
+                      "label": "5.0 V ±0.2 V passes at 4.8–5.2 V."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://toolsweek.com/storage/2023/12/image-43-9.jpg",
+                      "label": "5.0 V ±0.2 V passes at 4.7–5.3 V."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://www.zippia.com/_next/image/?url=https://media.zippia.com/resume-examples-webp/corporate-finance-analyst-resume-5.webp&w=828&q=75",
+                      "label": "Ask HR for the pass range."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://www.valispace.com/wp-content/uploads/2023/01/The-founders-guide-to-MBSE-8-300x157.jpg",
+                      "label": "Use nearest whole number for pass."
+                    },
+                    {
+                      "id": "opt-e",
+                      "image": "https://cdn.prod.website-files.com/5c932c8d4bd22c7d96b8ac28/66239a990210e3a584e3d9a0_screen%20recording%20issue%20reporting%20tool.webp",
+                      "label": "Any value is fine if stable."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can look at the description panel any time."
+            },
+            "description": "You check one fact per question. Read the prompt. Pick the correct statement."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort the Test Steps: Voltage or Resistance",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_voltage",
+                  "name": "Voltage Test Steps",
+                  "color": "#0B6EEF",
+                  "bgColor": "#E6F0FF",
+                  "borderColor": "#0B6EEF",
+                  "description": "Steps you do in **DC V** mode to measure voltage rails."
+                },
+                {
+                  "id": "bin_resistance",
+                  "name": "Resistance Test Steps",
+                  "color": "#1B8A5A",
+                  "bgColor": "#E9F7EF",
+                  "borderColor": "#1B8A5A",
+                  "description": "Steps you do in **Ω** mode with power off to measure resistance."
+                },
+                {
+                  "id": "bin_best",
+                  "name": "Best fit",
+                  "color": "#7A4DBB",
+                  "bgColor": "#F1ECF8",
+                  "borderColor": "#7A4DBB",
+                  "description": "Important log, limit, and handoff actions that apply to both tests."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_dcv_mode",
+                  "name": "Select **DC V** mode",
+                  "binId": "bin_voltage",
+                  "image": "https://toolsweek.com/storage/2023/12/image-43-13.jpg"
+                },
+                {
+                  "id": "item_black_ground",
+                  "name": "Place black lead on ground",
+                  "binId": "bin_voltage",
+                  "image": "https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/4/2/8/01_Multimeter_Tutorial-02.jpg"
+                },
+                {
+                  "id": "item_ohm_mode_poweroff",
+                  "name": "Power off the unit. Select **Ω** mode",
+                  "binId": "bin_resistance",
+                  "image": "https://www.hioki.com/themes/hioki/images/global/learning/methods/resistance-measurement-methods-img-01.jpg"
+                },
+                {
+                  "id": "item_no_resistance_powered",
+                  "name": "Do not measure resistance on a powered circuit",
+                  "binId": "bin_resistance",
+                  "image": "https://img.wonderhowto.com/img/42/25/63475274995749/0/measure-electrical-resistance-with-multimeter.1280x600.jpg"
+                },
+                {
+                  "id": "item_test_point_red",
+                  "name": "Touch the **test point** with the red lead",
+                  "binId": "bin_voltage",
+                  "image": "https://www.911eda.com/wp-content/uploads/2022/10/pcb-test-point-explained-1.webp"
+                },
+                {
+                  "id": "item_compare_limits",
+                  "name": "Compare the reading to the **limit** range",
+                  "binId": "bin_best",
+                  "image": "https://www.valispace.com/wp-content/uploads/2023/01/The-founders-guide-to-MBSE-8-300x157.jpg"
+                },
+                {
+                  "id": "item_record_log",
+                  "name": "Record unit ID, date, time, initials, and units",
+                  "binId": "bin_best",
+                  "image": "https://www.valispace.com/wp-content/uploads/2023/01/The-founders-guide-to-MBSE-8-300x157.jpg"
+                },
+                {
+                  "id": "item_handoff_marco",
+                  "name": "Send the handoff to Marco Alvarez by 10:15",
+                  "binId": "bin_best",
+                  "image": "https://www.valispace.com/wp-content/uploads/2023/01/The-founders-guide-to-MBSE-8-300x157.jpg"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items yet. Start dragging items here."
+              },
+              "helpTip": "This keeps tests safe and clear. Sort each step by the mode used. Then place anything not about mode steps into Best fit."
+            },
+            "description": "You sort steps for clean DMM testing. You build confidence with clear choices."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Bench Test Basics for EET Techs — Practice Chat: DMM Measurements and Limits Log",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r-1",
+                  "key": "accuracy_basic",
+                  "weight": 1,
+                  "description": "Uses V or Ω. Uses 4.8–5.2 V and 9.0–11.0 kΩ for pass."
+                },
+                {
+                  "id": "r-2",
+                  "key": "effort_clarity",
+                  "weight": 1,
+                  "description": "Answers even if unsure. Accepts gentle hints. Keeps it short."
+                },
+                {
+                  "id": "r-3",
+                  "key": "process_safety",
+                  "weight": 1,
+                  "description": "Says to stop after fail and open an **issue ticket**."
+                },
+                {
+                  "id": "r-4",
+                  "key": "handoff",
+                  "weight": 1,
+                  "description": "Says handoff goes to Marco Alvarez by 10:15."
+                }
+              ],
+              "persona": {
+                "name": "Marco Alvarez",
+                "role": "Test Engineer",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per sentence. Support-first wording: purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey. Quick check on Unit B07. You measured rails and sensor today. Tell me the numbers and the **limit** results.",
+                "setting": "Phone-style chat at the bench. The description is open in a side panel.",
+                "summary": "You are the technician at BrightLine Electronics Lab. You used a DMM to measure DC rails and a sensor on Unit B07. You logged exact numbers with units. You compared to the **limit** ranges. You stopped and opened an **issue ticket** on any fail. You send a handoff to Marco Alvarez by 10:15."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State DC rail value and **limit** comparison",
+                  "description": "Say the DC rail reading for B07 and if it is pass or fail by the **limit**.",
+                  "completionSignal": "Learner states a number in V and says pass or fail by the range 4.8 V to 5.2 V."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State sensor **Ω** value and pass/fail",
+                  "description": "Say the sensor resistance for B07 and if it is pass or fail by the **limit**.",
+                  "completionSignal": "Learner states a number in kΩ and says pass or fail by the range 9.0 kΩ to 11.0 kΩ."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State pause and **issue ticket** on fail",
+                  "description": "Confirm that you stop after a fail and open an **issue ticket**.",
+                  "completionSignal": "Learner says they stop testing and open an **issue ticket**."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for DMM Measurements and Limits Log",
+                  "description": "State the next action after logging and comparisons.",
+                  "completionSignal": "Learner says to send the handoff to Marco Alvarez by 10:15."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short guided conversation to recall and report DMM readings and limits for Unit B07."
+          }
+        ],
+        "description": "You measure voltage and resistance with a DMM and log results to limits."
+      },
+      {
+        "goal": "Configure channels, capture data, and explain results clearly.",
+        "name": "Oscilloscope Setup and Pass/Fail Report",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Bench Test Basics for EET Techs — Oscilloscope Setup and Pass/Fail Report",
+            "markdown": "# Bench Test Basics for EET Techs\n\n{% stat label=\"Session Length\" value=\"30 minutes\" trend=\"up\" /%}\n\n## Welcome to BlueStar Electronics Lab\n\n{% role_snapshot title=\"Your Role\" role=\"Electrical & Electronic Engineering Technician\" purpose=\"Verify signals match the test plan and share clear evidence\" %}\nYou work at BlueStar Electronics Lab.\nYou support Senior Engineer Priya Shah.\nTeam Lead Jordan Wu reviews your reports.\nYou test devices on a bench and record results.\n{% /role_snapshot %}\n\nThis page prepares you for Oscilloscope Setup and Pass/Fail Report.\nYou see how the work flows from start to finish.\nYou learn safe steps and clear decisions.\n\n---\n\n## Key Tools and Words\n\n{% term_cards title=\"Core Bench Terms\" %}\n- **Probe** — the oscilloscope input lead. It touches the circuit.\n- **Volts/div** — vertical scale per division. It sets signal height.\n- **Time/div** — horizontal scale per division. It sets time width.\n- **Trigger** — what starts the sweep. It locks the trace.\n- **Bandwidth limit** — a filter to reduce noise. Often 20 MHz.\n- **Test point** — where you connect the probe. It is labeled.\n{% /term_cards %}\n\nYou use a 10x **probe** for most tests.\nYou check probe compensation before testing.\nYou clip the ground lead close to the **test point**.\n\n{% callout type=\"info\" title=\"Why these steps matter\" %}\nGood setup prevents bad data.\nGood data makes clear decisions.\nYou mark pass when numbers meet the limits.\n{% /callout %}\n\n---\n\n## A Typical Short Shift Moment\n\n{% day_flow title=\"Oscilloscope Setup Flow\" %}\n1. 08:30 — Read the test plan step and limits.\n2. 08:32 — Connect 10x probe and ground near the test point.\n3. 08:34 — Set Volts/div and Time/div for a clear view.\n4. 08:36 — Set edge Trigger and level mid-signal.\n5. 08:38 — Turn on 20 MHz limit if the plan requires it.\n6. 08:40 — Save a screenshot with unit ID and step number.\n7. 08:42 — Compare amplitude and frequency to limits and report.\n{% /day_flow %}\n\n---\n\n## Example: 1 kHz Square Wave on CH1\n\nYou test a 1 kHz square wave at 5 V ±0.5 V on CH1.\nYou also confirm frequency is 1 kHz ±50 Hz.\nYou follow the steps to capture and judge it.\n\n{% scenario_walkthrough title=\"Set Up, Capture, and Decide\" scenario=\"Measure 1 kHz, 5 V ±0.5 V square wave on CH1\" %}\n1. Read the plan. Note 5.0 V target and 4.5–5.5 V limits.\n2. Use a 10x probe. Verify compensation using the scope 1 kHz reference.\n3. Clip the ground lead within 2 cm of the test point.\n4. Set Volts/div so the peak fits with 1–2 divisions of headroom.\n5. Set Time/div to show 2–4 cycles. For 1 kHz, try 200–500 µs/div.\n6. Set edge Trigger on CH1. Set level near half the amplitude.\n7. Turn on 20 MHz Bandwidth limit only if the plan says to.\n8. Save a screenshot with unit ID, \"CH1\", and step number.\n{% /scenario_walkthrough %}\n\nYou expect about 5.0 V high level.\nYou expect frequency near 1,000 Hz.\nYou compare your measured numbers to the limits.\n\n{% do_dont title=\"Pass/Fail Decisions\" %}\n**Do:**\n- Measure amplitude and frequency before deciding.\n- Compare to both limits: 4.5–5.5 V and 950–1050 Hz.\n- Save evidence before moving the probe.\n\n**Don't:**\n- Change limits without the test plan.\n- Forget the ground clip near the test point.\n- Report pass with a blurry or drifting trace.\n{% /do_dont %}\n\n---\n\n## Reporting Your Result\n\nYou write a short note.\nYou include date 08:45, unit ID ABC-102, and step 3.\nYou include the screenshot file name and numbers.\n\nExample note: \"CH1 = 5.02 Vpk, 1.000 kHz. Within limits. Pass.\"\nIf any value is outside limits, you stop and tell Jordan Wu.\nYou attach the screenshot and mark Fail in the form.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Where do you set the trigger level for this test?\" %}\nAnswer: Near half the signal amplitude on CH1.\n{% /checkpoint %}\n\n{% spotlight title=\"Stay Focused\" eyebrow=\"Main Goal\" %}\nYou verify signals match the test plan and share clear evidence.\nSet up well, capture cleanly, and decide using the limits.\nSave your proof every time.\n{% /spotlight %}",
+            "description": "Day 1 orientation handbook page for Electrical & Electronic Engineering Technicians on setting up an oscilloscope, capturing a waveform, and reporting pass/fail using a clear lab flow."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Oscilloscope Setup and Pass/Fail",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://www.timeelectronics.com/calibration-benches/modules/multimeters-and-electrical-testing-modules/image/s/5075b-digital-multimeter-module/5075b-digital-multimeter-module.webp",
+                      "label": "You work at BlueStar Electronics Lab."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://i.ebayimg.com/images/g/rNMAAeSwRg9o1ozY/s-l225.jpg",
+                      "label": "You work at RiverStone Factory."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://www.timeelectronics.com/multifunction-calibrators/image/s/5051-multifunction-calibration-system/5051plus-multifunction-calibrator_front.webp",
+                      "label": "You are a warehouse packer."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://images.cdn-krs.com/cdn-cgi/image/fit=scale-down,width=316,height=316/upload/2024/08/15/20240815093237-0d97aa42.jpg",
+                      "label": "You test at a home office bench."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://images.cdn-krs.com/cdn-cgi/image/fit=scale-down,width=316,height=316/galleries/Keysight_Models/N2801A_US54094716/DSC06044-edited.JPG",
+                      "label": "You work for Priya Shah’s private lab."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-6",
+                      "image": "https://images.cdn-krs.com/cdn-cgi/image/fit=scale-down,width=316,height=316/galleries/Keysight_Models/N2801A_US54094716/DSC06044-edited.JPG",
+                      "label": "Use a 10x probe and check compensation."
+                    },
+                    {
+                      "id": "opt-7",
+                      "image": "https://images.cdn-krs.com/cdn-cgi/image/fit=scale-down,width=316,height=316/upload/2025/04/18/20250418111253-d6cc5f66.jpg",
+                      "label": "Use a 1x probe for most tests."
+                    },
+                    {
+                      "id": "opt-8",
+                      "image": "https://www.timeelectronics.com/calibration-benches/modules/multimeters-and-electrical-testing-modules/image/s/5075b-digital-multimeter-module/5075b-digital-multimeter-module.webp",
+                      "label": "Ask facilities to set the probe."
+                    },
+                    {
+                      "id": "opt-9",
+                      "image": "https://raw.githubusercontent.com/analogdevicesinc/scopy/doc_resources/resources/m2k/oscilloscope/osc-general-settings.png",
+                      "label": "Skip compensation to save time."
+                    },
+                    {
+                      "id": "opt-10",
+                      "image": "https://i.ebayimg.com/images/g/rNMAAeSwRg9o1ozY/s-l225.jpg",
+                      "label": "Tape the probe to the desk."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-6"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-11",
+                      "image": "https://raw.githubusercontent.com/analogdevicesinc/scopy/doc_resources/resources/m2k/oscilloscope/osc-trigger.png",
+                      "label": "Set trigger near half the CH1 amplitude."
+                    },
+                    {
+                      "id": "opt-12",
+                      "image": "https://digilent.com/blog/wp-content/uploads/2018/08/WF-Osc-Trigger-Adv-Settings-Drop-Down.png",
+                      "label": "Set trigger at the very top of the signal."
+                    },
+                    {
+                      "id": "opt-13",
+                      "image": "https://www.tek.com/-/media/images/blog/how-to-get-the-most-out-of-your-oscilloscope/oscilloscope-vertical-settings-menu.png?h=227&w=400",
+                      "label": "Let software auto-trigger for RF tests."
+                    },
+                    {
+                      "id": "opt-14",
+                      "image": "https://raw.githubusercontent.com/analogdevicesinc/scopy/doc_resources/resources/m2k/oscilloscope/osc-trigger.png",
+                      "label": "Use CH2 trigger for CH1 signals."
+                    },
+                    {
+                      "id": "opt-15",
+                      "image": "https://digilent.com/blog/wp-content/uploads/2018/08/WF-Osc-Trigger-Adv-Settings-Drop-Down.png",
+                      "label": "Turn off trigger for a drifting trace."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-11"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Read the page. Pick the one true statement in each question."
+            },
+            "description": "Quick check on what you just read. Answer from the page on the side."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Setup vs Reporting Steps",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-setup",
+                  "name": "Setup Actions",
+                  "color": "#0B6BF2",
+                  "bgColor": "#E8F1FF",
+                  "borderColor": "#0B6BF2",
+                  "description": "Steps you do on the oscilloscope before you capture evidence."
+                },
+                {
+                  "id": "bin-report",
+                  "name": "Evidence and Reporting",
+                  "color": "#0E8A16",
+                  "bgColor": "#E9F7EF",
+                  "borderColor": "#0E8A16",
+                  "description": "Steps you do to save proof and decide Pass or Fail."
+                },
+                {
+                  "id": "task-3-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-probe-10x",
+                  "name": "10x probe and compensation",
+                  "binId": "bin-setup",
+                  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgVe4luICCzpv3B1RNldTyUAIGKIoq-7Cm-bGPmGgwxKo_UjQ9JnYSwyZaQ0X1XNyGjhvT-wEGcb-l8wKNo4ZX465z-g10RNM5W_QoRxPne4ApKCyQ50Z4Q9zu8mT0zwUsBAoBQQWKuNtU/w400-h213/SAOuterLimits+Fig3.png"
+                },
+                {
+                  "id": "item-ground-clip",
+                  "name": "Ground clip within 2 cm",
+                  "binId": "bin-setup",
+                  "image": "https://images.cdn-krs.com/cdn-cgi/image/fit=scale-down,width=316,height=316/galleries/Keysight_Models/N2801A_US54094716/DSC06044-edited.JPG"
+                },
+                {
+                  "id": "item-volts-div",
+                  "name": "Volts/div and Time/div choices",
+                  "binId": "bin-setup",
+                  "image": "https://raw.githubusercontent.com/analogdevicesinc/scopy/doc_resources/resources/m2k/oscilloscope/osc-general-settings.png"
+                },
+                {
+                  "id": "item-trigger",
+                  "name": "Edge trigger mid-level on CH1",
+                  "binId": "bin-setup",
+                  "image": "https://raw.githubusercontent.com/analogdevicesinc/scopy/doc_resources/resources/m2k/oscilloscope/osc-trigger.png"
+                },
+                {
+                  "id": "item-bandwidth",
+                  "name": "20 MHz bandwidth limit per plan",
+                  "binId": "bin-setup",
+                  "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-ayN4da-VsNSzB7WJcp02qhXZIjFbFv_9MyKx-EBqeefTGMeoQptWy2QyJ6pFP5SYnCCjqD1l-JprypjGi1nAgXE6Oc17d4BkBqbbeiYRs9qHccGf9AbYYPk1SiGIu5FF-KHU5gkZOrag/w400-h213/SAOuterLimits+Fig1.png"
+                },
+                {
+                  "id": "item-save-screenshot",
+                  "name": "Save screenshot with unit ID and step",
+                  "binId": "bin-report",
+                  "image": "https://d3t0tbmlie281e.cloudfront.net/igi/bucknellmakers/PhvjVE4sc2hSeJjU.medium"
+                },
+                {
+                  "id": "item-compare-limits",
+                  "name": "Pass when both amplitude and frequency are in limits",
+                  "binId": "bin-report",
+                  "image": "https://www.qualitymag.com/ext/resources/Issues/2022/April/Measurement/Calibration/QM0422-FEAT-Measurement-p1FT-calibration.webp?height=200&t=1649284789&width=200"
+                },
+                {
+                  "id": "task-3-item-8",
+                  "name": "Probe setup and safe grounding.",
+                  "binId": "bin-report",
+                  "image": "Probe on test point with ground clip"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items yet. Start dragging."
+              },
+              "helpTip": "You use facts from the page. You place each item once."
+            },
+            "description": "You sort clear actions into two bins. This builds your test flow confidence."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Bench Test Basics for EET Techs — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner responds to each cue. Partial credit if close."
+                },
+                {
+                  "id": "r2",
+                  "key": "settingsrecall",
+                  "weight": 1,
+                  "description": "Mentions **Volts/div**, **Time/div**, and edge **Trigger** on CH1 with mid-level."
+                },
+                {
+                  "id": "r3",
+                  "key": "limitsrecall",
+                  "weight": 1,
+                  "description": "Uses 4.5–5.5 V and 950–1050 Hz limits. Marks Pass only if both inside."
+                },
+                {
+                  "id": "r4",
+                  "key": "evidence",
+                  "weight": 1,
+                  "description": "Says screenshot saved with unit ID and step number before moving on."
+                }
+              ],
+              "persona": {
+                "name": "Senior Engineer Priya Shah",
+                "role": "Senior Engineer",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line. Support-first: purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hi. I see your 1 kHz square wave check on CH1. Tell me your setup and result so I can log it.",
+                "setting": "BlueStar Electronics Lab bench. You tested the example 1 kHz, 5 V square wave on CH1.",
+                "summary": "You are the technician. You brief Priya Shah on your scope setup and pass/fail. You recall exact choices and numbers from the description. I will guide you with gentle hints."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj1",
+                  "label": "State Volts/div and Time/div choices",
+                  "description": "You state your **Volts/div** and **Time/div** settings for the 1 kHz check.",
+                  "completionSignal": "Learner states both Volts/div and Time/div choices."
+                },
+                {
+                  "id": "obj2",
+                  "label": "State trigger setup",
+                  "description": "You state the **Trigger** type and level on CH1.",
+                  "completionSignal": "Learner states edge trigger on CH1 and level near half amplitude."
+                },
+                {
+                  "id": "obj3",
+                  "label": "State amplitude, frequency, and pass/fail decision",
+                  "description": "You state measured amplitude and frequency. You state Pass only if both are inside limits.",
+                  "completionSignal": "Learner states both values and a correct Pass/Fail."
+                },
+                {
+                  "id": "obj4",
+                  "label": "State saved evidence details",
+                  "description": "You state that you saved a screenshot with unit ID and step number.",
+                  "completionSignal": "Learner says screenshot saved with unit ID and step."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short, supportive role-play to report a 1 kHz square wave test to a design engineer. You recall settings and results from the description scene."
+          }
+        ],
+        "description": "You set an oscilloscope, capture a waveform, and report pass or fail."
+      }
+    ],
+    "session": {
+      "goal": "Learn and practice core bench testing steps and talk through results clearly.",
+      "name": "Bench Test Basics for EET Techs",
+      "role": "Electrical & Electronic Engineering Technicians",
+      "cluster": "Engineering & Technical",
+      "description": "Practice safe power-on, multimeter use, oscilloscope setup, and pass/fail reporting in a lab flow."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T18:01:24.560Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Power on safely after checks. Use ESD correctly. Record status.",
+          "name": "Safe Power-On and ESD Setup",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Bench Test Basics for EET Techs — Safe Power-On and ESD Setup",
+              "markdown": "# Bench Test Basics for EET Techs\n\n{% stat label=\"Session Goal\" value=\"Safe Power-On & ESD Setup\" trend=\"up\" /%}\n\n## Who You Are and Where You Work\n\n{% role_snapshot title=\"Your Role\" role=\"Electrical & Electronic Engineering Technician\" purpose=\"Support engineers by building, checking, and powering units safely\" %}\nYou work at North Ridge Electronics Lab.\n\nYou prepare test benches and follow procedures.\n\nYou keep people and hardware safe.\n{% /role_snapshot %}\n\nYou report to Lead Technician Carlos Rivera.\n\nYou partner with Test Engineer Mia Patel.\n\nYou both follow the same lab procedure.\n\n## Why This Task Matters\n\nStatic can damage parts in under 1 second.\n\nWrong polarity can destroy a unit in 0.5 seconds.\n\nA clear checklist prevents mistakes.\n\n**ESD** means Electrostatic Discharge.\n\nIt is the tiny shock that can harm parts.\n\nYou control it with straps, mats, and ground.\n\n---\n\n## Key Tools and Terms\n\n{% term_cards title=\"Lab Terms You Use Today\" %}\n- **ESD** — Electrostatic Discharge. Tiny static electricity that can damage parts.\n- **DMM** — Digital Multimeter. A handheld meter for voltage, resistance, and continuity.\n- **Polarity** — Plus and minus direction. It shows which side is positive.\n- **Current limit** — The max current allowed. It protects the unit from overload.\n- **Traveler** — The build record. It holds unit ID, steps, dates, and results.\n- **Go/No-Go** — A safety choice. Go means proceed. No-Go means stop and report.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Calibration Matters\" %}\nCheck the calibration sticker on the power supply.\n\nIf the date is older than 12 months, stop and report.\n\nWrite the date you see in the traveler.\n{% /callout %}\n\n## A Typical Short Shift Moment\n\n{% day_flow title=\"First Power-On Flow (about 20 minutes)\" %}\n1. 00:00 — Read the released procedure and the traveler.\n2. 02:00 — Put on the ESD strap and check the ESD mat ground.\n3. 05:00 — Inspect the unit and connectors.\n4. 08:00 — Use the DMM to verify polarity and continuity.\n5. 12:00 — Set supply voltage and current limit.\n6. 15:00 — Stand clear and power on.\n7. 18:00 — Watch current and voltage. Decide Go/No-Go.\n8. 20:00 — Record results and notes.\n{% /day_flow %}\n\n{% spotlight title=\"Safety Numbers to Remember\" eyebrow=\"Quick facts\" %}\nSet voltage to the exact test plan value, like 12.0 V.\n\nStart current limit low, like 0.50 A, then adjust if allowed.\n\nPower off before you move any wire.\n{% /spotlight %}\n\n## Step-by-Step: Safe Power-On and ESD Setup\n\n{% scenario_walkthrough title=\"Unit A12 First Power-On\" scenario=\"You receive Unit A12 with a test plan from Mia Patel.\" %}\n1. Review the latest released procedure for Unit A12 and sign the traveler.\n2. Connect your ESD strap to the common ground point and test continuity.\n3. Verify the ESD mat is grounded, then place Unit A12 on the mat.\n4. Inspect cables and boards for damage or loose parts for 60 seconds.\n5. Use the DMM to confirm polarity at the input connector.\n6. Set the power supply to 12.0 V and set current limit to 0.50 A.\n7. Stand clear of exposed conductors by at least 10 cm and power on.\n8. Watch the current reading for 10 seconds. If it spikes, power off.\n9. If anything is wrong, power off and report to Carlos Rivera.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Go/No-Go Rules\" %}\n**Do:**\n\n- Select Go only when all checks pass.\n\n- Select No-Go if polarity is unknown.\n\n- Stop and report if calibration is expired.\n\n**Don't:**\n\n- Don't energize with unknown polarity.\n\n- Don't change wiring while power is on.\n\n- Don't skip writing unit ID and date in the traveler.\n{% /do_dont %}\n\n## How to Record Results Clearly\n\nWrite the unit ID, like A12, and today’s date, like 05/10.\n\nRecord voltage 12.0 V and current 0.32 A if stable.\n\nAdd one line of notes in the traveler.\n\nIf you choose Go, write Pass.\n\nIf you choose No-Go, write Hold or Fail with a short reason.\n\nHand off to Mia Patel with the traveler.\n\n---\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"Where do you connect your ESD strap before handling Unit A12?\" %}\nThink about the ESD steps.\n\nAnswer with the exact point you use.\n{% /checkpoint %}",
+              "description": "Day 1 orientation page for Electrical & Electronic Engineering Technicians practicing safe first power-on and ESD setup in a lab flow."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz — Safe Power-On and ESD Setup",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-12v",
+                        "image": "https://c1.neweggimages.com/productimage/nb300/VARYD2203110R28OFA4.jpg",
+                        "label": "Set 12.0 V before power-on."
+                      },
+                      {
+                        "id": "opt-5v",
+                        "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699F1-247x247.jpg",
+                        "label": "Set 5.0 V before power-on."
+                      },
+                      {
+                        "id": "opt-mia",
+                        "image": "https://engagedly.com/wp-content/uploads/2019/01/One-on-one-performance-review-questions.jpg",
+                        "label": "Report issues to Mia Patel."
+                      },
+                      {
+                        "id": "opt-raise",
+                        "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699-247x247.jpg",
+                        "label": "Raise current limit to 2.0 A first."
+                      },
+                      {
+                        "id": "opt-jumper",
+                        "image": "https://cdn.sparkfun.com/r/600-600/assets/parts/9/9/0/7/12966-01.jpg",
+                        "label": "Use a jumper to guess polarity."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-12v"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-050a",
+                        "image": "https://m.media-amazon.com/images/I/61iMHrf69LL.jpg",
+                        "label": "Set current limit to 0.50 A."
+                      },
+                      {
+                        "id": "opt-200a",
+                        "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699-247x247.jpg",
+                        "label": "Set current limit to 2.00 A."
+                      },
+                      {
+                        "id": "opt-ground-strap",
+                        "image": "https://elimstat.com/wp-content/uploads/2015/09/Common-Point-Ground-for-ESD-Wrist-Strap.jpg",
+                        "label": "Connect ESD strap to common ground point."
+                      },
+                      {
+                        "id": "opt-stand-1cm",
+                        "image": "https://electricityforum.com/uploads/articles/electrical-safety-work_1465456117.webp",
+                        "label": "Stand 1 cm from conductors."
+                      },
+                      {
+                        "id": "opt-skip-dmm",
+                        "image": "https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/4/2/8/01_Multimeter_Tutorial-02.jpg",
+                        "label": "Skip DMM polarity check."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-050a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-10sec",
+                        "image": "https://c1.neweggimages.com/productimage/nb300/VARYD2203110R28OFA4.jpg",
+                        "label": "Watch current for 10 seconds."
+                      },
+                      {
+                        "id": "opt-30sec",
+                        "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699F1-247x247.jpg",
+                        "label": "Watch current for 30 seconds."
+                      },
+                      {
+                        "id": "opt-10cm",
+                        "image": "https://electricityforum.com/uploads/articles/electrical-safety-work_1465456117.webp",
+                        "label": "Stand clear by 10 cm."
+                      },
+                      {
+                        "id": "opt-report-carlos",
+                        "image": "https://engagedly.com/wp-content/uploads/2019/01/One-on-one-performance-review-questions.jpg",
+                        "label": "Report issues to Carlos Rivera."
+                      },
+                      {
+                        "id": "opt-traveler",
+                        "image": "https://images.template.net/417446/Change-Log-Template-edit-online.png",
+                        "label": "Record ID and date in traveler."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-10sec"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Read. Then choose the exact taught fact."
+              },
+              "description": "You check key steps for safe first power-on. You recall one clear fact per question. You aim for quick wins and confidence."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Actions: ESD vs Power-On",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_esd",
+                    "name": "ESD Controls",
+                    "color": "#0B7A75",
+                    "bgColor": "#E6F4F1",
+                    "borderColor": "#0B7A75",
+                    "description": "Steps that control static using straps, mats, and ground."
+                  },
+                  {
+                    "id": "bin_power",
+                    "name": "Power-On Checks",
+                    "color": "#1F4AA8",
+                    "bgColor": "#E8F0FE",
+                    "borderColor": "#1F4AA8",
+                    "description": "Steps you do before and during first power-on."
+                  },
+                  {
+                    "id": "bin_bestfit",
+                    "name": "Best fit",
+                    "color": "#6B7280",
+                    "bgColor": "#F3F4F6",
+                    "borderColor": "#6B7280",
+                    "description": "Use this only if an item does not match the other bins."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_esd_strap",
+                    "name": "Connect ESD strap to the common ground point",
+                    "binId": "bin_esd",
+                    "image": "https://elimstat.com/wp-content/uploads/2015/10/4720-Series-Bench-Mounted-Common-Point-Ground-for-ESD-Elimstat.jpg"
+                  },
+                  {
+                    "id": "item_esd_mat",
+                    "name": "Verify the ESD mat is grounded",
+                    "binId": "bin_esd",
+                    "image": "https://elimstat.com/wp-content/uploads/2017/12/Grounding-Nylon-ESD-Wrist-Straps.jpg"
+                  },
+                  {
+                    "id": "item_dmm_polarity",
+                    "name": "Use the DMM to confirm polarity before power-on",
+                    "binId": "bin_power",
+                    "image": "https://itp.nyu.edu/physcomp/wp-content/uploads/check_powersupply-300x225.jpg"
+                  },
+                  {
+                    "id": "item_set_voltage",
+                    "name": "Set the power supply to 12.0 V",
+                    "binId": "bin_power",
+                    "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699-247x247.jpg"
+                  },
+                  {
+                    "id": "item_set_current",
+                    "name": "Set the current limit to 0.50 A",
+                    "binId": "bin_power",
+                    "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699F1-247x247.jpg"
+                  },
+                  {
+                    "id": "item_stand_clear",
+                    "name": "Stand at least 10 cm from exposed conductors when powering on",
+                    "binId": "bin_power",
+                    "image": "https://www.uscompliance.com/wp-content/uploads/2018/01/image009.jpg"
+                  },
+                  {
+                    "id": "item_watch_current",
+                    "name": "Watch current for 10 seconds after power-on",
+                    "binId": "bin_power",
+                    "image": "https://variabledcpowersupply.com/wp-content/uploads/2023/12/DSC04699-247x247.jpg"
+                  },
+                  {
+                    "id": "item_power_off_wires",
+                    "name": "Power off before changing any wiring",
+                    "binId": "bin_power",
+                    "image": "https://easy-peasy.ai/cdn-cgi/image/quality=70,format=auto,width=500/https://media.easy-peasy.ai/27feb2bb-aeb4-4a83-9fb6-8f3f2a15885e/5df248b7-06fb-465e-b6b4-2585c449818c.png"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sort",
+                  "itemsHeading": "Drag each action into a bin",
+                  "emptyStateMessage": "No items yet. Start sorting actions."
+                },
+                "helpTip": "Why: This keeps parts and people safe. What: Sort each action. How: Drag each item into the correct bin."
+              },
+              "description": "You sort each action into the right bin. This builds safe habits."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Bench Test Basics for EET Techs — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner attempts each short turn, even if unsure."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_esd",
+                    "weight": 1,
+                    "description": "Mentions both ESD mat grounded and ESD strap to common ground point."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "accuracy_dmm",
+                    "weight": 1,
+                    "description": "States they used the DMM to confirm polarity before power-on."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "accuracy_supply",
+                    "weight": 1,
+                    "description": "States exact voltage and current limit values."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "decision_rule",
+                    "weight": 1,
+                    "description": "Gives a clear Go/No-Go with a short reason from the checks."
+                  }
+                ],
+                "persona": {
+                  "name": "Mia Patel",
+                  "role": "Test Engineer at North Ridge Electronics Lab",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Reinforce key terms. Stay patient and calm.",
+                  "voice": {
+                    "energy": "low-warm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, I am ready to hear your Unit A12 prep. I will ask about a few key steps. You can look at the description panel if needed.",
+                  "setting": "North Ridge Electronics Lab bench. Unit A12 is on the grounded ESD mat. You finished checks and are about to decide Go/No-Go.",
+                  "summary": "You are the Electrical & Electronic Engineering Technician. You report your first power-on prep to the Test Engineer. You used the checklist for Safe Power-On and ESD Setup."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State ESD grounding steps",
+                    "description": "State that you grounded the **ESD** mat and strap.",
+                    "completionSignal": "Learner says both: ESD mat grounded AND ESD strap to common ground point."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State polarity check tool",
+                    "description": "State that you confirmed polarity with the **DMM**.",
+                    "completionSignal": "Learner says they used the DMM to confirm polarity."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State voltage and current limit",
+                    "description": "State the set voltage and **current limit** values.",
+                    "completionSignal": "Learner states 12.0 V and 0.50 A current limit."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State Go/No-Go and why",
+                    "description": "State Go or No-Go and why based on checks.",
+                    "completionSignal": "Learner says Go only if all checks pass, or No-Go if any check fails, with one brief reason from checks."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short coaching chat to report first power-on prep for Unit A12."
+            }
+          ],
+          "description": "You prepare a unit for first power-on using a checklist and ESD steps."
+        },
+        {
+          "goal": "Take clean readings and compare them to pass limits.",
+          "name": "DMM Measurements and Limits Log",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Bench Test Basics for EET Techs — DMM Measurements and Limits Log",
+              "markdown": "# Bench Test Basics for EET Techs — DMM Measurements and Limits Log\n\n{% stat label=\"Session length (minutes)\" value=\"20\" trend=\"up\" /%}\n\n## Where You Work and Why This Task Matters\n\nYou work at BrightLine Electronics Lab.\n\nYou support **Electrical & Electronic Engineering Technicians**. This role builds and tests hardware.\n\nYour purpose is accuracy. You collect numbers engineers trust for decisions.\n\nTwo teammates guide you today. Lab Supervisor Priya Shah and Test Engineer Marco Alvarez.\n\n## Your Role Snapshot\n\n{% role_snapshot title=\"Your Role\" role=\"Electrical & Electronic Engineering Technician\" purpose=\"Collect accurate DMM readings and compare them to limits\" %}\nYou measure voltage and resistance with a DMM.\n\nYou follow the test step, compare to the **limit**, and log results.\n\nYou stop and open an **issue ticket** when a reading fails.\n{% /role_snapshot %}\n\n---\n\n## Key Terms You Use\n\n{% term_cards title=\"Bench Test Vocabulary\" %}\n- **DC V** — direct current volts mode. You use this to measure voltage rails.\n- **Ω** — resistance in ohms. You use this to measure how much a part resists current.\n- **Limit** — the allowed range. You mark pass inside the range and fail outside it.\n- **Test point** — the exact spot you touch with the red lead to measure.\n- **Issue ticket** — a report of a problem. It includes data and stops the build.\n- **Priority** — the order of work. You do urgent units first.\n- **Handoff** — your clear summary to the next person after testing.\n{% /term_cards %}\n\n## Tools and Setup\n\nYou use a digital multimeter, or DMM.\n\nYou use the **DC V** mode for voltage rails.\n\nYou use the **Ω** mode for resistance.\n\n{% callout type=\"info\" title=\"Safety and Care\" %}\nYou do not measure resistance on a powered circuit.\n\nYou keep one hand free and steady the leads for 3 seconds.\n\nYou avoid shorting pins. Keep metal tips apart by at least 2 mm.\n{% /callout %}\n\n## A Typical Morning Flow\n\n{% day_flow title=\"08:00–10:00 Shift Moments\" %}\n1. 08:00 — Clock in and check the priority queue.\n2. 08:05 — Pick Unit ID and limits sheet. Example: B07 rails 5.0 V ±0.2 V.\n3. 08:10 — Set DMM to **DC V** and check leads: black to COM, red to VΩ.\n4. 08:20 — Measure rails and log values with units and decimals.\n5. 09:00 — Power down. Switch to **Ω**. Measure sensor resistance.\n6. 09:30 — Compare to each **limit** and mark pass or fail.\n7. 09:40 — If any fail, stop. Open an **issue ticket** with data.\n8. 10:00 — Write handoff to Marco Alvarez.\n{% /day_flow %}\n\n## Step-by-Step: DMM Measurements and Limits Log\n\n{% scenario_walkthrough title=\"Test Unit B07\" scenario=\"Rails 5.0 V ±0.2 V and sensor 10 kΩ ±10%\" %}\n1. Read the test step and the **limit** range on the sheet.\n2. Select **DC V** mode. Place black lead on ground and red on the **test point**.\n3. Hold contact steady for 3 seconds. Read and write the number with units, like 4.98 V.\n4. Power off the unit. Select **Ω** mode. Isolate the sensor leads.\n5. Measure resistance. Read and write the number with units, like 9.8 kΩ.\n6. Compare each reading to the **limit**. Mark pass or fail only by the limits.\n7. If any step fails, stop. Open an **issue ticket** and notify Priya Shah.\n{% /scenario_walkthrough %}\n\n{% spotlight title=\"Example Limits\" eyebrow=\"Decide with numbers\" %}\nFor 5.0 V ±0.2 V, pass is 4.8 V to 5.2 V.\n\nFor 10 kΩ ±10%, pass is 9.0 kΩ to 11.0 kΩ.\n\nWrite exact numbers. Do not round to whole numbers.\n{% /spotlight %}\n\n## What to Do and What Not to Do\n\n{% do_dont title=\"Voltage and Resistance Testing\" %}\n**Do:**\n- Use **DC V** for voltage. Use **Ω** for resistance.\n- Place black lead on ground for DC rail tests.\n- Record unit ID, date, time, and your initials.\n\n**Don't:**\n- Measure resistance with power on.\n- Guess or round. Write exact numbers and units.\n- Keep testing after a fail. Stop and escalate.\n{% /do_dont %}\n\n## Logging That Engineers Trust\n\nUse the DMM Measurements and Limits Log.\n\nInclude Unit ID, date, time, your initials, and readings with units.\n\nExample entry: B07, 09:12, 4.98 V, pass; 9.8 kΩ, pass; JA.\n\n{% callout type=\"success\" title=\"Clear Handoff\" %}\nWrite a short handoff at the end.\n\nExample: \"B07 rails 4.98 V pass; sensor 9.8 kΩ pass. No issues.\"\n\nSend this handoff to Marco Alvarez by 10:15.\n{% /callout %}\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which mode measures resistance: DC V or Ω?\" %}\nAnswer from the terms above.\n{% /checkpoint %}\n\n{% cta href=\"#practice\" label=\"Continue to practice steps\" /%}",
+              "description": "Day 1 orientation page for Electrical & Electronic Engineering Technicians learning safe DMM voltage and resistance measurements, comparing to limits, and logging clean results with clear pass/fail decisions and handoff."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz — DMM Measurements and Limits Log",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://www.hioki.com/themes/hioki/images/global/learning/methods/resistance-measurement-methods-img-01.jpg",
+                        "label": "Ω mode measures resistance."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://toolsweek.com/storage/2023/12/image-43-13.jpg",
+                        "label": "DC V mode measures resistance."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://cdn.create.vista.com/api/media/small/152094736/stock-photo-doctors-working-at-testing-laboratory",
+                        "label": "Ask Facilities to measure resistance."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://img.wonderhowto.com/img/42/25/63475274995749/0/measure-electrical-resistance-with-multimeter.1280x600.jpg",
+                        "label": "mA mode measures resistance."
+                      },
+                      {
+                        "id": "opt-e",
+                        "image": "https://www.wikihow.com/images/thumb/3/37/Use-a-Multimeter-Step-7-Version-5.jpg/v4-460px-Use-a-Multimeter-Step-7-Version-5.jpg",
+                        "label": "Hz mode measures resistance."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://itp.nyu.edu/physcomp/wp-content/uploads/check_powersupply-300x225.jpg",
+                        "label": "Place black lead on ground."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://toolsweek.com/storage/2023/12/image-43-12.jpg",
+                        "label": "Place black lead on 5 V rail."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://userback.io/wp-content/uploads/2024/12/Bug-tracking-contextual-reports.png",
+                        "label": "Ask Software to place the leads."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://images.cdn-krs.com/cdn-cgi/image/fit=scale-down,width=316,height=316/upload/2024/08/15/20240815093237-0d97aa42.jpg",
+                        "label": "Clip black lead to any pin you see."
+                      },
+                      {
+                        "id": "opt-e",
+                        "image": "https://images.cdn-krs.com/cdn-cgi/image/fit=scale-down,width=316,height=316/galleries/Keysight_Models/N2801A_US54094716/DSC06044-edited.JPG",
+                        "label": "Hold only the red lead. Let black float."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://toolsweek.com/storage/2023/12/image-43-11.jpg",
+                        "label": "5.0 V ±0.2 V passes at 4.8–5.2 V."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://toolsweek.com/storage/2023/12/image-43-9.jpg",
+                        "label": "5.0 V ±0.2 V passes at 4.7–5.3 V."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://www.zippia.com/_next/image/?url=https://media.zippia.com/resume-examples-webp/corporate-finance-analyst-resume-5.webp&w=828&q=75",
+                        "label": "Ask HR for the pass range."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://www.valispace.com/wp-content/uploads/2023/01/The-founders-guide-to-MBSE-8-300x157.jpg",
+                        "label": "Use nearest whole number for pass."
+                      },
+                      {
+                        "id": "opt-e",
+                        "image": "https://cdn.prod.website-files.com/5c932c8d4bd22c7d96b8ac28/66239a990210e3a584e3d9a0_screen%20recording%20issue%20reporting%20tool.webp",
+                        "label": "Any value is fine if stable."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can look at the description panel any time."
+              },
+              "description": "You check one fact per question. Read the prompt. Pick the correct statement."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort the Test Steps: Voltage or Resistance",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_voltage",
+                    "name": "Voltage Test Steps",
+                    "color": "#0B6EEF",
+                    "bgColor": "#E6F0FF",
+                    "borderColor": "#0B6EEF",
+                    "description": "Steps you do in **DC V** mode to measure voltage rails."
+                  },
+                  {
+                    "id": "bin_resistance",
+                    "name": "Resistance Test Steps",
+                    "color": "#1B8A5A",
+                    "bgColor": "#E9F7EF",
+                    "borderColor": "#1B8A5A",
+                    "description": "Steps you do in **Ω** mode with power off to measure resistance."
+                  },
+                  {
+                    "id": "bin_best",
+                    "name": "Best fit",
+                    "color": "#7A4DBB",
+                    "bgColor": "#F1ECF8",
+                    "borderColor": "#7A4DBB",
+                    "description": "Important log, limit, and handoff actions that apply to both tests."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_dcv_mode",
+                    "name": "Select **DC V** mode",
+                    "binId": "bin_voltage",
+                    "image": "https://toolsweek.com/storage/2023/12/image-43-13.jpg"
+                  },
+                  {
+                    "id": "item_black_ground",
+                    "name": "Place black lead on ground",
+                    "binId": "bin_voltage",
+                    "image": "https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/4/2/8/01_Multimeter_Tutorial-02.jpg"
+                  },
+                  {
+                    "id": "item_ohm_mode_poweroff",
+                    "name": "Power off the unit. Select **Ω** mode",
+                    "binId": "bin_resistance",
+                    "image": "https://www.hioki.com/themes/hioki/images/global/learning/methods/resistance-measurement-methods-img-01.jpg"
+                  },
+                  {
+                    "id": "item_no_resistance_powered",
+                    "name": "Do not measure resistance on a powered circuit",
+                    "binId": "bin_resistance",
+                    "image": "https://img.wonderhowto.com/img/42/25/63475274995749/0/measure-electrical-resistance-with-multimeter.1280x600.jpg"
+                  },
+                  {
+                    "id": "item_test_point_red",
+                    "name": "Touch the **test point** with the red lead",
+                    "binId": "bin_voltage",
+                    "image": "https://www.911eda.com/wp-content/uploads/2022/10/pcb-test-point-explained-1.webp"
+                  },
+                  {
+                    "id": "item_compare_limits",
+                    "name": "Compare the reading to the **limit** range",
+                    "binId": "bin_best",
+                    "image": "https://www.valispace.com/wp-content/uploads/2023/01/The-founders-guide-to-MBSE-8-300x157.jpg"
+                  },
+                  {
+                    "id": "item_record_log",
+                    "name": "Record unit ID, date, time, initials, and units",
+                    "binId": "bin_best",
+                    "image": "https://www.valispace.com/wp-content/uploads/2023/01/The-founders-guide-to-MBSE-8-300x157.jpg"
+                  },
+                  {
+                    "id": "item_handoff_marco",
+                    "name": "Send the handoff to Marco Alvarez by 10:15",
+                    "binId": "bin_best",
+                    "image": "https://www.valispace.com/wp-content/uploads/2023/01/The-founders-guide-to-MBSE-8-300x157.jpg"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items yet. Start dragging items here."
+                },
+                "helpTip": "This keeps tests safe and clear. Sort each step by the mode used. Then place anything not about mode steps into Best fit."
+              },
+              "description": "You sort steps for clean DMM testing. You build confidence with clear choices."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Bench Test Basics for EET Techs — Practice Chat: DMM Measurements and Limits Log",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r-1",
+                    "key": "accuracy_basic",
+                    "weight": 1,
+                    "description": "Uses V or Ω. Uses 4.8–5.2 V and 9.0–11.0 kΩ for pass."
+                  },
+                  {
+                    "id": "r-2",
+                    "key": "effort_clarity",
+                    "weight": 1,
+                    "description": "Answers even if unsure. Accepts gentle hints. Keeps it short."
+                  },
+                  {
+                    "id": "r-3",
+                    "key": "process_safety",
+                    "weight": 1,
+                    "description": "Says to stop after fail and open an **issue ticket**."
+                  },
+                  {
+                    "id": "r-4",
+                    "key": "handoff",
+                    "weight": 1,
+                    "description": "Says handoff goes to Marco Alvarez by 10:15."
+                  }
+                ],
+                "persona": {
+                  "name": "Marco Alvarez",
+                  "role": "Test Engineer",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per sentence. Support-first wording: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey. Quick check on Unit B07. You measured rails and sensor today. Tell me the numbers and the **limit** results.",
+                  "setting": "Phone-style chat at the bench. The description is open in a side panel.",
+                  "summary": "You are the technician at BrightLine Electronics Lab. You used a DMM to measure DC rails and a sensor on Unit B07. You logged exact numbers with units. You compared to the **limit** ranges. You stopped and opened an **issue ticket** on any fail. You send a handoff to Marco Alvarez by 10:15."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State DC rail value and **limit** comparison",
+                    "description": "Say the DC rail reading for B07 and if it is pass or fail by the **limit**.",
+                    "completionSignal": "Learner states a number in V and says pass or fail by the range 4.8 V to 5.2 V."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State sensor **Ω** value and pass/fail",
+                    "description": "Say the sensor resistance for B07 and if it is pass or fail by the **limit**.",
+                    "completionSignal": "Learner states a number in kΩ and says pass or fail by the range 9.0 kΩ to 11.0 kΩ."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State pause and **issue ticket** on fail",
+                    "description": "Confirm that you stop after a fail and open an **issue ticket**.",
+                    "completionSignal": "Learner says they stop testing and open an **issue ticket**."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for DMM Measurements and Limits Log",
+                    "description": "State the next action after logging and comparisons.",
+                    "completionSignal": "Learner says to send the handoff to Marco Alvarez by 10:15."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short guided conversation to recall and report DMM readings and limits for Unit B07."
+            }
+          ],
+          "description": "You measure voltage and resistance with a DMM and log results to limits."
+        },
+        {
+          "goal": "Configure channels, capture data, and explain results clearly.",
+          "name": "Oscilloscope Setup and Pass/Fail Report",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Bench Test Basics for EET Techs — Oscilloscope Setup and Pass/Fail Report",
+              "markdown": "# Bench Test Basics for EET Techs\n\n{% stat label=\"Session Length\" value=\"30 minutes\" trend=\"up\" /%}\n\n## Welcome to BlueStar Electronics Lab\n\n{% role_snapshot title=\"Your Role\" role=\"Electrical & Electronic Engineering Technician\" purpose=\"Verify signals match the test plan and share clear evidence\" %}\nYou work at BlueStar Electronics Lab.\nYou support Senior Engineer Priya Shah.\nTeam Lead Jordan Wu reviews your reports.\nYou test devices on a bench and record results.\n{% /role_snapshot %}\n\nThis page prepares you for Oscilloscope Setup and Pass/Fail Report.\nYou see how the work flows from start to finish.\nYou learn safe steps and clear decisions.\n\n---\n\n## Key Tools and Words\n\n{% term_cards title=\"Core Bench Terms\" %}\n- **Probe** — the oscilloscope input lead. It touches the circuit.\n- **Volts/div** — vertical scale per division. It sets signal height.\n- **Time/div** — horizontal scale per division. It sets time width.\n- **Trigger** — what starts the sweep. It locks the trace.\n- **Bandwidth limit** — a filter to reduce noise. Often 20 MHz.\n- **Test point** — where you connect the probe. It is labeled.\n{% /term_cards %}\n\nYou use a 10x **probe** for most tests.\nYou check probe compensation before testing.\nYou clip the ground lead close to the **test point**.\n\n{% callout type=\"info\" title=\"Why these steps matter\" %}\nGood setup prevents bad data.\nGood data makes clear decisions.\nYou mark pass when numbers meet the limits.\n{% /callout %}\n\n---\n\n## A Typical Short Shift Moment\n\n{% day_flow title=\"Oscilloscope Setup Flow\" %}\n1. 08:30 — Read the test plan step and limits.\n2. 08:32 — Connect 10x probe and ground near the test point.\n3. 08:34 — Set Volts/div and Time/div for a clear view.\n4. 08:36 — Set edge Trigger and level mid-signal.\n5. 08:38 — Turn on 20 MHz limit if the plan requires it.\n6. 08:40 — Save a screenshot with unit ID and step number.\n7. 08:42 — Compare amplitude and frequency to limits and report.\n{% /day_flow %}\n\n---\n\n## Example: 1 kHz Square Wave on CH1\n\nYou test a 1 kHz square wave at 5 V ±0.5 V on CH1.\nYou also confirm frequency is 1 kHz ±50 Hz.\nYou follow the steps to capture and judge it.\n\n{% scenario_walkthrough title=\"Set Up, Capture, and Decide\" scenario=\"Measure 1 kHz, 5 V ±0.5 V square wave on CH1\" %}\n1. Read the plan. Note 5.0 V target and 4.5–5.5 V limits.\n2. Use a 10x probe. Verify compensation using the scope 1 kHz reference.\n3. Clip the ground lead within 2 cm of the test point.\n4. Set Volts/div so the peak fits with 1–2 divisions of headroom.\n5. Set Time/div to show 2–4 cycles. For 1 kHz, try 200–500 µs/div.\n6. Set edge Trigger on CH1. Set level near half the amplitude.\n7. Turn on 20 MHz Bandwidth limit only if the plan says to.\n8. Save a screenshot with unit ID, \"CH1\", and step number.\n{% /scenario_walkthrough %}\n\nYou expect about 5.0 V high level.\nYou expect frequency near 1,000 Hz.\nYou compare your measured numbers to the limits.\n\n{% do_dont title=\"Pass/Fail Decisions\" %}\n**Do:**\n- Measure amplitude and frequency before deciding.\n- Compare to both limits: 4.5–5.5 V and 950–1050 Hz.\n- Save evidence before moving the probe.\n\n**Don't:**\n- Change limits without the test plan.\n- Forget the ground clip near the test point.\n- Report pass with a blurry or drifting trace.\n{% /do_dont %}\n\n---\n\n## Reporting Your Result\n\nYou write a short note.\nYou include date 08:45, unit ID ABC-102, and step 3.\nYou include the screenshot file name and numbers.\n\nExample note: \"CH1 = 5.02 Vpk, 1.000 kHz. Within limits. Pass.\"\nIf any value is outside limits, you stop and tell Jordan Wu.\nYou attach the screenshot and mark Fail in the form.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Where do you set the trigger level for this test?\" %}\nAnswer: Near half the signal amplitude on CH1.\n{% /checkpoint %}\n\n{% spotlight title=\"Stay Focused\" eyebrow=\"Main Goal\" %}\nYou verify signals match the test plan and share clear evidence.\nSet up well, capture cleanly, and decide using the limits.\nSave your proof every time.\n{% /spotlight %}",
+              "description": "Day 1 orientation handbook page for Electrical & Electronic Engineering Technicians on setting up an oscilloscope, capturing a waveform, and reporting pass/fail using a clear lab flow."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Oscilloscope Setup and Pass/Fail",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://www.timeelectronics.com/calibration-benches/modules/multimeters-and-electrical-testing-modules/image/s/5075b-digital-multimeter-module/5075b-digital-multimeter-module.webp",
+                        "label": "You work at BlueStar Electronics Lab."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://i.ebayimg.com/images/g/rNMAAeSwRg9o1ozY/s-l225.jpg",
+                        "label": "You work at RiverStone Factory."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://www.timeelectronics.com/multifunction-calibrators/image/s/5051-multifunction-calibration-system/5051plus-multifunction-calibrator_front.webp",
+                        "label": "You are a warehouse packer."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://images.cdn-krs.com/cdn-cgi/image/fit=scale-down,width=316,height=316/upload/2024/08/15/20240815093237-0d97aa42.jpg",
+                        "label": "You test at a home office bench."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://images.cdn-krs.com/cdn-cgi/image/fit=scale-down,width=316,height=316/galleries/Keysight_Models/N2801A_US54094716/DSC06044-edited.JPG",
+                        "label": "You work for Priya Shah’s private lab."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-6",
+                        "image": "https://images.cdn-krs.com/cdn-cgi/image/fit=scale-down,width=316,height=316/galleries/Keysight_Models/N2801A_US54094716/DSC06044-edited.JPG",
+                        "label": "Use a 10x probe and check compensation."
+                      },
+                      {
+                        "id": "opt-7",
+                        "image": "https://images.cdn-krs.com/cdn-cgi/image/fit=scale-down,width=316,height=316/upload/2025/04/18/20250418111253-d6cc5f66.jpg",
+                        "label": "Use a 1x probe for most tests."
+                      },
+                      {
+                        "id": "opt-8",
+                        "image": "https://www.timeelectronics.com/calibration-benches/modules/multimeters-and-electrical-testing-modules/image/s/5075b-digital-multimeter-module/5075b-digital-multimeter-module.webp",
+                        "label": "Ask facilities to set the probe."
+                      },
+                      {
+                        "id": "opt-9",
+                        "image": "https://raw.githubusercontent.com/analogdevicesinc/scopy/doc_resources/resources/m2k/oscilloscope/osc-general-settings.png",
+                        "label": "Skip compensation to save time."
+                      },
+                      {
+                        "id": "opt-10",
+                        "image": "https://i.ebayimg.com/images/g/rNMAAeSwRg9o1ozY/s-l225.jpg",
+                        "label": "Tape the probe to the desk."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-6"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-11",
+                        "image": "https://raw.githubusercontent.com/analogdevicesinc/scopy/doc_resources/resources/m2k/oscilloscope/osc-trigger.png",
+                        "label": "Set trigger near half the CH1 amplitude."
+                      },
+                      {
+                        "id": "opt-12",
+                        "image": "https://digilent.com/blog/wp-content/uploads/2018/08/WF-Osc-Trigger-Adv-Settings-Drop-Down.png",
+                        "label": "Set trigger at the very top of the signal."
+                      },
+                      {
+                        "id": "opt-13",
+                        "image": "https://www.tek.com/-/media/images/blog/how-to-get-the-most-out-of-your-oscilloscope/oscilloscope-vertical-settings-menu.png?h=227&w=400",
+                        "label": "Let software auto-trigger for RF tests."
+                      },
+                      {
+                        "id": "opt-14",
+                        "image": "https://raw.githubusercontent.com/analogdevicesinc/scopy/doc_resources/resources/m2k/oscilloscope/osc-trigger.png",
+                        "label": "Use CH2 trigger for CH1 signals."
+                      },
+                      {
+                        "id": "opt-15",
+                        "image": "https://digilent.com/blog/wp-content/uploads/2018/08/WF-Osc-Trigger-Adv-Settings-Drop-Down.png",
+                        "label": "Turn off trigger for a drifting trace."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-11"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Read the page. Pick the one true statement in each question."
+              },
+              "description": "Quick check on what you just read. Answer from the page on the side."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Setup vs Reporting Steps",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-setup",
+                    "name": "Setup Actions",
+                    "color": "#0B6BF2",
+                    "bgColor": "#E8F1FF",
+                    "borderColor": "#0B6BF2",
+                    "description": "Steps you do on the oscilloscope before you capture evidence."
+                  },
+                  {
+                    "id": "bin-report",
+                    "name": "Evidence and Reporting",
+                    "color": "#0E8A16",
+                    "bgColor": "#E9F7EF",
+                    "borderColor": "#0E8A16",
+                    "description": "Steps you do to save proof and decide Pass or Fail."
+                  },
+                  {
+                    "id": "task-3-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-probe-10x",
+                    "name": "10x probe and compensation",
+                    "binId": "bin-setup",
+                    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgVe4luICCzpv3B1RNldTyUAIGKIoq-7Cm-bGPmGgwxKo_UjQ9JnYSwyZaQ0X1XNyGjhvT-wEGcb-l8wKNo4ZX465z-g10RNM5W_QoRxPne4ApKCyQ50Z4Q9zu8mT0zwUsBAoBQQWKuNtU/w400-h213/SAOuterLimits+Fig3.png"
+                  },
+                  {
+                    "id": "item-ground-clip",
+                    "name": "Ground clip within 2 cm",
+                    "binId": "bin-setup",
+                    "image": "https://images.cdn-krs.com/cdn-cgi/image/fit=scale-down,width=316,height=316/galleries/Keysight_Models/N2801A_US54094716/DSC06044-edited.JPG"
+                  },
+                  {
+                    "id": "item-volts-div",
+                    "name": "Volts/div and Time/div choices",
+                    "binId": "bin-setup",
+                    "image": "https://raw.githubusercontent.com/analogdevicesinc/scopy/doc_resources/resources/m2k/oscilloscope/osc-general-settings.png"
+                  },
+                  {
+                    "id": "item-trigger",
+                    "name": "Edge trigger mid-level on CH1",
+                    "binId": "bin-setup",
+                    "image": "https://raw.githubusercontent.com/analogdevicesinc/scopy/doc_resources/resources/m2k/oscilloscope/osc-trigger.png"
+                  },
+                  {
+                    "id": "item-bandwidth",
+                    "name": "20 MHz bandwidth limit per plan",
+                    "binId": "bin-setup",
+                    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-ayN4da-VsNSzB7WJcp02qhXZIjFbFv_9MyKx-EBqeefTGMeoQptWy2QyJ6pFP5SYnCCjqD1l-JprypjGi1nAgXE6Oc17d4BkBqbbeiYRs9qHccGf9AbYYPk1SiGIu5FF-KHU5gkZOrag/w400-h213/SAOuterLimits+Fig1.png"
+                  },
+                  {
+                    "id": "item-save-screenshot",
+                    "name": "Save screenshot with unit ID and step",
+                    "binId": "bin-report",
+                    "image": "https://d3t0tbmlie281e.cloudfront.net/igi/bucknellmakers/PhvjVE4sc2hSeJjU.medium"
+                  },
+                  {
+                    "id": "item-compare-limits",
+                    "name": "Pass when both amplitude and frequency are in limits",
+                    "binId": "bin-report",
+                    "image": "https://www.qualitymag.com/ext/resources/Issues/2022/April/Measurement/Calibration/QM0422-FEAT-Measurement-p1FT-calibration.webp?height=200&t=1649284789&width=200"
+                  },
+                  {
+                    "id": "task-3-item-8",
+                    "name": "Probe setup and safe grounding.",
+                    "binId": "bin-report",
+                    "image": "Probe on test point with ground clip"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items yet. Start dragging."
+                },
+                "helpTip": "You use facts from the page. You place each item once."
+              },
+              "description": "You sort clear actions into two bins. This builds your test flow confidence."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Bench Test Basics for EET Techs — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner responds to each cue. Partial credit if close."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "settingsrecall",
+                    "weight": 1,
+                    "description": "Mentions **Volts/div**, **Time/div**, and edge **Trigger** on CH1 with mid-level."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "limitsrecall",
+                    "weight": 1,
+                    "description": "Uses 4.5–5.5 V and 950–1050 Hz limits. Marks Pass only if both inside."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "evidence",
+                    "weight": 1,
+                    "description": "Says screenshot saved with unit ID and step number before moving on."
+                  }
+                ],
+                "persona": {
+                  "name": "Senior Engineer Priya Shah",
+                  "role": "Senior Engineer",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line. Support-first: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hi. I see your 1 kHz square wave check on CH1. Tell me your setup and result so I can log it.",
+                  "setting": "BlueStar Electronics Lab bench. You tested the example 1 kHz, 5 V square wave on CH1.",
+                  "summary": "You are the technician. You brief Priya Shah on your scope setup and pass/fail. You recall exact choices and numbers from the description. I will guide you with gentle hints."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj1",
+                    "label": "State Volts/div and Time/div choices",
+                    "description": "You state your **Volts/div** and **Time/div** settings for the 1 kHz check.",
+                    "completionSignal": "Learner states both Volts/div and Time/div choices."
+                  },
+                  {
+                    "id": "obj2",
+                    "label": "State trigger setup",
+                    "description": "You state the **Trigger** type and level on CH1.",
+                    "completionSignal": "Learner states edge trigger on CH1 and level near half amplitude."
+                  },
+                  {
+                    "id": "obj3",
+                    "label": "State amplitude, frequency, and pass/fail decision",
+                    "description": "You state measured amplitude and frequency. You state Pass only if both are inside limits.",
+                    "completionSignal": "Learner states both values and a correct Pass/Fail."
+                  },
+                  {
+                    "id": "obj4",
+                    "label": "State saved evidence details",
+                    "description": "You state that you saved a screenshot with unit ID and step number.",
+                    "completionSignal": "Learner says screenshot saved with unit ID and step."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short, supportive role-play to report a 1 kHz square wave test to a design engineer. You recall settings and results from the description scene."
+            }
+          ],
+          "description": "You set an oscilloscope, capture a waveform, and report pass or fail."
+        }
+      ],
+      "session": {
+        "goal": "Learn and practice core bench testing steps and talk through results clearly.",
+        "name": "Bench Test Basics for EET Techs",
+        "role": "Electrical & Electronic Engineering Technicians",
+        "cluster": "Engineering & Technical",
+        "description": "Practice safe power-on, multimeter use, oscilloscope setup, and pass/fail reporting in a lab flow."
+      }
+    }
+  }
+}

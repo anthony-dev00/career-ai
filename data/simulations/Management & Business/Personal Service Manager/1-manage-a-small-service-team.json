@@ -1,0 +1,1832 @@
+{
+  "cluster": "Management & Business",
+  "role": "Personal Service Manager",
+  "variantIndex": 1,
+  "name": "Manage a Small Service Team",
+  "description": "Practice planning a service day, handling a booking change, and coaching a team member. Learn clear steps to run daily operations.",
+  "goal": "Help a new personal service manager plan the day, solve a customer schedule issue, and coach staff for reliable service.",
+  "hasImage": false,
+  "imageUrl": null,
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-07T03:36:40.929Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Choose a clear path: reschedule, swap staff, or use a buffer slot, and confirm next steps.",
+        "name": "Handle a Booking Change",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Manage a Small Service Team — Handle a Booking Change",
+            "markdown": "## Welcome to Your First Day: Manage a Small Service Team\n\nMeet your workplace: Harbor View Salon & Spa. It opens at 9:00 AM and closes at 7:00 PM. You lead a small team of 5. Your job today: handle booking changes with calm steps.\n\n![Front desk taking a client call](https://images.unsplash.com/photo-1556742393-d75f468bfcb0)\n\n![Email confirmation on a laptop screen](https://images.unsplash.com/photo-1519389950473-47ba0277781c)\n\n> \"Clear options. Quick notes. One true calendar.\" — Team Lead Jordan Wu\n\n---\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Personal Service Manager\" purpose=\"Protect the day plan when customers change plans. Offer fair options. Keep the team and customer informed.\" %}\nYou guide the front desk at Harbor View Salon & Spa.\n\nYou set the plan for the day and protect it when plans shift.\n\nYou report to Owner Maria Santos and work with Stylists Carlos Rivera and Aisha Patel, plus Junior Stylist Ben Kim.\n{% /role_snapshot %}\n\n## What This Job Does\n\nExplain: You respond fast when a customer needs a new time. You check the calendar, buffers, and staff skills. You offer two clear options. You confirm in writing. You update the calendar and tell the team.\n\nExample: A client asks to move a 60-minute color from 3:00 PM to 4:30 PM today. Peak ends at 5:00 PM. One junior stylist is free at 3:00 PM.\n\nAsk: What matters most? Keep service quality high, protect peak buffers, and avoid double booking.\n\n{% callout type=\"info\" title=\"Tip: Keep it simple\" %}\nOffer two good choices. Use plain words. People decide faster when the choices are clear.\n{% /callout %}\n\n## Day Flow: When a Change Request Arrives\n\n{% day_flow title=\"A Typical Change Request Flow\" %}\n1. 9:10 AM — You get a call or message. Open the booking and read the service length and assigned staff.\n2. 9:12 AM — Scan today’s buffer slots and nearby openings. Buffers protect on-time starts for others.\n3. 9:14 AM — If nothing fits, check skill-matched staff swaps. Do not lower quality to go faster.\n4. 9:16 AM — Offer two options: a new time or a staff swap that keeps skills matched.\n5. 9:18 AM — Confirm the choice in writing. Send a short, kind message.\n6. 9:20 AM — Update the calendar as the one true source. Notify staff and log the reason.\n{% /day_flow %}\n\n### Quick Table: What to Check First\n\n| Item | Why it matters | Example |\n| --- | --- | --- |\n| Service length | Fits into openings | 60 minutes needs 60 clear minutes |\n| Skill match | Protects quality | Color needs a color-trained stylist |\n| Buffer slot | Keeps day on time | Hold 15-minute buffers during peak |\n| Peak hours | Tighter rules | 3:00–5:00 PM needs manager OK for changes |\n\n### Core Steps Outside the Cards\n\n- Open the booking details before you talk options.\n- Check for conflicts and the waitlist after you choose.\n- Send a written confirmation to lock the plan.\n\n1. Read the service and staff.\n2. Look for buffer-friendly choices.\n3. Confirm, update, and notify.\n\n{% scenario_walkthrough title=\"Handle a Booking Change\" scenario=\"A client asks to move a 60-minute color from 3:00 PM to 4:30 PM today. Peak ends at 5:00 PM. Junior Stylist Ben Kim is free at 3:00 PM.\" %}\n1. Open the booking. Read: 60 minutes. Assigned: Aisha Patel.\n2. Scan buffers and openings. Protect the 15-minute peak buffer between 4:45 and 5:00 PM.\n3. If 4:30 PM is too tight, check a staff swap. Is Ben Kim color-trained? If not, do not swap.\n4. Offer two options: 2:30 PM with Aisha, or keep 3:00 PM with Ben only if skill-matched.\n5. Confirm choice in writing. Block the new slot, remove the old time, notify Aisha and the front desk, and log the reason.\n{% /scenario_walkthrough %}\n\n{% term_cards title=\"Key Terms\" %}\n- **Reschedule** — Move an appointment to a new time or day.\n- **Swap** — Trade a booking between staff.\n- **Buffer slot** — A short protected time block (like 15 minutes) that keeps the day on time.\n- **Confirmation** — A short written message that restates the plan.\n- **Policy** — A clear rule, written down, used the same way for everyone.\n- **No-show fee** — A charge used when a client does not arrive, based on policy.\n- **Waitlist** — A list of people who want an opening.\n- **Conflict** — When two bookings try to use the same time or person.\n{% /term_cards %}\n\n{% do_dont title=\"Do and Don't for Booking Changes\" %}\n**Do:**\n- Offer two clear choices fast.\n- Check skill match before you swap staff.\n- Confirm in writing and update the one true calendar.\n\n**Don't:**\n- Use peak buffers unless the manager approves.\n- Promise a time before checking the calendar.\n- Leave old bookings on the calendar.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What should you do after the client picks an option?\" %}\nConfirm in writing, update the calendar, notify staff, and log the reason.\n{% /checkpoint %}\n\n### Example Message You Can Send\n\n> Hi Alex, thanks for your call. Your color service is now at 2:30 PM with Aisha Patel. It is 60 minutes. Please arrive 5 minutes early. Reply YES to confirm.\n\n{% spotlight title=\"Why Two Options?\" eyebrow=\"Decision science in practice\" %}\nTwo options reduce back-and-forth and protect time. They help you keep service quality and revenue.\n{% /spotlight %}\n\n{% stat label=\"Daily change requests\" value=\"8–12\" trend=\"up\" /%}\n\n{% cta href=\"#practice\" label=\"Practice the steps\" /%}",
+            "description": "First-day orientation for Personal Service Managers at a small salon/spa. Learn to plan the day, protect buffers, and handle a booking change with clear, kind steps."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Handle a Booking Change — Choice Practice",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s1o1",
+                      "image": "https://images.unsplash.com/photo-1556742393-d75f468bfcb0",
+                      "label": "Offer 2:30 PM with Aisha; protect 4:45–5:00 buffer"
+                    },
+                    {
+                      "id": "s1o2",
+                      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                      "label": "Use the 4:45–5:00 PM buffer to squeeze 4:30"
+                    },
+                    {
+                      "id": "s1o3",
+                      "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2",
+                      "label": "Swap to Ben at 3:00 PM without checking skills"
+                    },
+                    {
+                      "id": "s1o4",
+                      "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+                      "label": "Offer any time the client wants today"
+                    }
+                  ],
+                  "question": "A client wants to move a 60-minute color from 3:00 PM to 4:30 PM today. Peak ends at 5:00 PM. Ben (junior) is free at 3:00 PM. What is the least disruptive next step?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s1o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s2o1",
+                      "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+                      "label": "Time, staff, service length, and ask to confirm"
+                    },
+                    {
+                      "id": "s2o2",
+                      "image": "https://images.unsplash.com/photo-1518779578993-ec3579fee39f",
+                      "label": "Only say “You’re booked” with no details"
+                    },
+                    {
+                      "id": "s2o3",
+                      "image": "https://images.unsplash.com/photo-1553877522-43269d4ea984",
+                      "label": "Policy text only, no time or staff"
+                    },
+                    {
+                      "id": "s2o4",
+                      "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40",
+                      "label": "A long story about today’s schedule"
+                    }
+                  ],
+                  "question": "You chose a new time. What should your written confirmation say?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s2o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s3o1",
+                      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                      "label": "Update calendar, notify staff/front desk, log reason"
+                    },
+                    {
+                      "id": "s3o2",
+                      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+                      "label": "Wait to update the calendar until later"
+                    },
+                    {
+                      "id": "s3o3",
+                      "image": "https://images.unsplash.com/photo-1520880867055-1e30d1cb001c",
+                      "label": "Tell the client to remind the stylist"
+                    },
+                    {
+                      "id": "s3o4",
+                      "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+                      "label": "Only call the stylist; leave calendar as-is"
+                    }
+                  ],
+                  "question": "After sending the note, what is the best next step to finish the change?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s3o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Explain -> Example -> Ask. Use two clear options. Protect 3:00–5:00 PM buffers. Confirm in writing. Update the one true calendar."
+            },
+            "description": "Purpose: Pick the best reschedule path that keeps quality and time. Steps: Read the situation, choose the least disruptive option, and write a clear note. Goal: Protect buffers, match skills, and confirm in writing."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Handle a Booking Change — Classify Requests by Risk and Policy Fit",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-safe",
+                  "name": "Safe to approve",
+                  "color": "#0F9D58",
+                  "bgColor": "#E6F4EA",
+                  "borderColor": "#34A853",
+                  "description": "Fits policy. Protects 3:00–5:00 PM buffers. Skill match is confirmed. Easy to confirm in writing and update the calendar."
+                },
+                {
+                  "id": "bin-review",
+                  "name": "Needs manager review",
+                  "color": "#F9AB00",
+                  "bgColor": "#FEF7E0",
+                  "borderColor": "#F29900",
+                  "description": "Might affect peak buffers or service quality. Needs a closer look before you decide."
+                },
+                {
+                  "id": "bin-deny",
+                  "name": "Do not approve",
+                  "color": "#D93025",
+                  "bgColor": "#FCE8E6",
+                  "borderColor": "#EA4335",
+                  "description": "Breaks policy or harms service quality or buffers. Not safe to do."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-1",
+                  "name": "Move 60‑min color from 3:00 PM to 4:30 PM today; assigned Aisha; Ben free at 3:00 PM; Ben’s color skill not confirmed",
+                  "binId": "bin-review",
+                  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c"
+                },
+                {
+                  "id": "item-2",
+                  "name": "Reschedule same 60‑min color to 2:30 PM with Aisha; keeps 3:00–5:00 PM buffers safe",
+                  "binId": "bin-safe",
+                  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c"
+                },
+                {
+                  "id": "item-3",
+                  "name": "Swap from Aisha to Ben at 3:00 PM for color, but Ben is not color‑trained",
+                  "binId": "bin-deny",
+                  "image": "https://images.unsplash.com/photo-1556742393-d75f468bfcb0"
+                },
+                {
+                  "id": "item-4",
+                  "name": "Keep 4:30 PM request but use the 4:45–5:00 PM peak buffer to finish on time",
+                  "binId": "bin-deny",
+                  "image": "https://images.unsplash.com/photo-1556742393-d75f468bfcb0"
+                },
+                {
+                  "id": "item-5",
+                  "name": "Client can do 6:00 PM today; fits after peak; same staff and service length",
+                  "binId": "bin-safe",
+                  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c"
+                },
+                {
+                  "id": "item-6",
+                  "name": "Client cancels 3:00 PM; asks for next week; you plan to add them to waitlist if a spot opens",
+                  "binId": "bin-safe",
+                  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c"
+                },
+                {
+                  "id": "item-7",
+                  "name": "Ask to shorten a 60‑min color to 30 minutes to fit 4:30 PM today",
+                  "binId": "bin-deny",
+                  "image": "https://images.unsplash.com/photo-1556742393-d75f468bfcb0"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Keep options simple and fair",
+                  "binId": "bin-review",
+                  "image": "email confirmation appointment"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit labels",
+                "itemsHeading": "Sort these change requests",
+                "emptyStateMessage": "No items yet. Use the bins to label each request by risk and policy fit."
+              },
+              "helpTip": "Explain → Example → Ask. Use two clear options fast. Protect peak buffers 3:00–5:00 PM. Check skills before swapping staff. Confirm in writing. Calendar is the one true source. Notify staff and front desk. Log the reason. Use waitlist after openings appear."
+            },
+            "description": "Purpose: Sort booking change requests into clear bins so you act fast, protect buffers, and keep quality strong. Steps: Read the booking, check peak buffers (3:00–5:00 PM), confirm skill match, then label each request. G"
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Handle a Booking Change",
+            "content": {
+              "limits": {
+                "maxTurns": 8,
+                "maxDurationSec": 360
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "two_options",
+                  "weight": 1,
+                  "description": "Options fit service length and protect 3:00–5:00 PM buffers. No quality loss."
+                },
+                {
+                  "id": "r2",
+                  "key": "skill_match",
+                  "weight": 1,
+                  "description": "Swap offered only if color-trained staff is available for color service."
+                },
+                {
+                  "id": "r3",
+                  "key": "confirmation",
+                  "weight": 1,
+                  "description": "Includes time, staff, service length, and a clear ask to confirm in writing."
+                },
+                {
+                  "id": "r4",
+                  "key": "calendar",
+                  "weight": 1,
+                  "description": "Calendar shows final plan. Assigned staff and front desk are notified. Reason is logged."
+                },
+                {
+                  "id": "r5",
+                  "key": "fair_policy",
+                  "weight": 1,
+                  "description": "Uses clear and kind words. Protects buffers and peak rules."
+                }
+              ],
+              "persona": {
+                "name": "Front Desk Lead at Harbor View Salon & Spa",
+                "role": "Personal Service Manager handling customer change",
+                "style": "Warm, plain words, short steps. Calm, helpful, and firm about buffers and quality.",
+                "voice": {
+                  "energy": "friendly",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Purpose: Help a client change time without breaking the day plan. Steps: check booking, protect buffers, offer two options, confirm in writing, update calendar, notify staff, log reason. Goal: keep service quality high and protect revenue.",
+                "setting": "Live chat window. You can see today’s calendar and staff list. Peak buffers are protected 3:00–5:00 PM. Junior Stylist Ben Kim may be free at 3:00 PM. The assigned stylist is Aisha Patel for a 60-minute color at 3:00 PM.",
+                "summary": "You are managing a live message from a client who wants to move a 60-minute color near peak time (3:00–5:00 PM). You will offer two clear options fast, confirm the final choice, and set the next step if neither option works. You will keep buffers, skill match, and the one true calendar in mind."
+              },
+              "difficulty": "beginner",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "Offer two options fast",
+                  "description": "Offer two clear, fair choices that protect peak buffers and quality.",
+                  "completionSignal": "Learner picks two options that fit time and skill rules."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Confirm in writing",
+                  "description": "Write a short confirmation that states time, staff, service length, and a clear ask to confirm.",
+                  "completionSignal": "Message includes time, staff, service length, and a request to reply YES."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Set next steps",
+                  "description": "If neither option works, set a next step that protects the plan (use waitlist or next open time).",
+                  "completionSignal": "Learner sets a fair next step like waitlist or next-day slot."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Finish the change",
+                  "description": "Update the calendar as the one true source, notify staff, and log the reason.",
+                  "completionSignal": "Learner states calendar updated, staff notified, reason logged."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "primary"
+            },
+            "description": "Practice a live message with a client who wants to move their appointment near peak time. Offer two clear options, confirm the choice, and set next steps to protect service and revenue."
+          }
+        ],
+        "description": "Respond to a customer who needs to change time. Protect revenue and service quality."
+      },
+      {
+        "goal": "Choose a clear path: reschedule, swap staff, or use a buffer slot, and confirm next steps.",
+        "name": "Handle a Booking Change",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Manage a Small Service Team — Handle a Booking Change",
+            "markdown": "## Welcome to Your First Day: Manage a Small Service Team\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Personal Service Manager\" purpose=\"Protect the day plan when customers change plans. Offer fair options. Keep the team and customer informed.\" %}\nYou guide the day at Harbor View Salon & Spa.\n\nYou support stylists, the front desk, and customers.\n\nYour goal is simple: smooth service, clear choices, one true calendar.\n{% /role_snapshot %}\n\nExplain: **Handle a Booking Change** when a customer needs a new time. A change can be a **reschedule** (move the time), a **swap** (change staff with the right skill), or use a **buffer slot** (a held time block that protects the rush).\n\nExample: A client texts to move from 3:00 PM to 4:30 PM.\n\nAsk: What two options can you offer fast and fairly?\n\n> \"Simple and kind. Two options. Confirm in writing.\"\n\n![Front desk answering a salon phone](https://example.com/image-front-desk.jpg)\n\n![Email confirmation on a laptop](https://example.com/image-email-confirmation.jpg)\n\n---\n\n## How the Work Flows\n\nExplain: Your purpose is to keep the day on track, even when plans shift.\n\nSteps:\n\n1. Open the booking. Read the service length and assigned staff.\n2. Check today’s calendar. Look for buffers and nearby openings.\n3. If no opening fits, check skill-matched staff swaps.\n4. Offer two clear options fast.\n5. Confirm the choice in writing.\n6. Update the calendar and staff notes.\n7. Log the reason to spot trends.\n\nGoal: protect service quality and revenue while staying fair.\n\n{% day_flow title=\"A Typical Midday Change\" %}\n1. **12:45 PM** — Front desk pings you about a change request.\n2. **12:50 PM** — You open the booking and check the 60-minute length.\n3. **12:55 PM** — You scan buffers and nearby slots on the calendar.\n4. **1:00 PM** — You check if a junior with the right skill can swap.\n5. **1:05 PM** — You call or text two options.\n6. **1:10 PM** — You confirm in writing and update notes.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Tip: Protect Peak Hours\" %}\nPeak hours (like 3:00 PM to 5:00 PM) are busy. Buffers protect others from running late. Use buffers only when service quality will hold and rules allow.\n{% /callout %}\n\n---\n\n## Example: A Real Change Today\n\nExplain: You balance customer needs, team skills, and time blocks.\n\nAt Harbor View Salon & Spa, Carlos Rivera messages at **2:20 PM**. He asks to move a 60-minute color service from **3:00 PM** to **4:30 PM** today. Peak ends at **5:00 PM**. Junior stylist **Aisha Patel** is free at **3:00 PM**. Senior colorist **Maria Santos** is the original staff.\n\n{% scenario_walkthrough title=\"Handle Carlos’s Change\" scenario=\"Move a 60-minute color from 3:00 PM to 4:30 PM today; peak ends at 5:00 PM; a junior is free at 3:00 PM.\" %}\n1. Open Carlos’s booking. Confirm \"Color, 60 minutes\" and assigned staff \"Maria Santos\".\n2. Scan buffers and nearby openings. Note the 4:30 PM slot ends at 5:30 PM, inside peak.\n3. Check skill-match for a swap. Can junior Aisha Patel do color at salon quality? Ask color lead Jordan Wu if unsure.\n4. Offer two options: \"4:30 PM with Maria\" tomorrow, OR \"3:00 PM with Aisha\" today if skill is approved.\n5. Confirm in writing. Send a short, kind message and block the chosen slot. Remove the old time. Notify staff and front desk. Log \"customer running late\" as the reason.\n{% /scenario_walkthrough %}\n\nOrdered steps you must always follow:\n\n1. Read the booking.\n2. Check buffers and openings.\n3. Check safe staff swaps.\n4. Offer two options.\n5. Confirm in writing.\n6. Update calendar and notes.\n7. Log the reason.\n\nUnordered quick checks you can do:\n\n- Is the staff skill a match?\n- Will this break a buffer in peak hours?\n- Is the waitlist a fit for the old slot?\n- Did you send a clear confirmation?\n\n{% term_cards title=\"Key Scheduling Terms\" %}\n- **Reschedule** — Move the time to a new slot.\n- **Swap** — Assign a different staff member with the right skill.\n- **Buffer slot** — A held time block to protect on-time service.\n- **Confirmation** — A short written note that lists who, what, and when.\n- **Policy** — A clear and kind rule the salon follows.\n- **No-show fee** — A charge when a customer does not arrive and does not cancel.\n- **Waitlist** — A list of people who want an open spot.\n- **Conflict** — When two bookings try to use the same time or staff.\n{% /term_cards %}\n\n{% do_dont title=\"Keep Options Simple and Fair\" %}\n**Do:**\n- Offer two good choices fast.\n- Check skill match before a swap.\n- Confirm in writing with time, staff, and service.\n- Update the calendar once—one true source.\n\n**Don't:**\n- Break peak buffers without approval.\n- Double-book or leave both times open.\n- Use a swap that lowers service quality.\n- Forget to log the reason.\n{% /do_dont %}\n\nComparison quick guide:\n\n| Item | Good Practice | Why it Helps |\n|---|---|---|\n| Options | Offer 2 clear choices | Reduces back-and-forth |\n| Calendar | One true source | Avoids double work |\n| Buffers | Keep in peak hours | Protects others’ time |\n| Swaps | Match skills first | Keeps quality high |\n\n{% checkpoint title=\"Quick Check\" prompt=\"What comes first: offer options or read the booking?\" %}\nThink about the sequence above. Pick the first step.\n{% /checkpoint %}\n\nExplain: Bold terms help you remember key tools. A **policy** is a rule we share in a kind way. A **conflict** means two bookings clash.\n\nExample: “Maria is booked at 4:30 PM. That’s a conflict. Let’s keep one true calendar.”\n\nAsk: Before you act, which step makes sure you avoid a conflict?\n\n> \"Clear, kind, and quick. That’s how we keep the day smooth.\"\n\n{% stat label=\"Typical same-day change requests\" value=\"3–5 per day\" trend=\"up\" /%}\n\n{% cta href=\"#practice\" label=\"Practice a change now\" /%}",
+            "description": "First-day orientation for a Personal Service Manager handling booking changes in a salon setting. Simple steps, clear choices, and written confirmation to protect the day plan."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Handle a Booking Change — Make the Best Move",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s1o1",
+                      "image": "https://images.unsplash.com/photo-1516534775068-ba3e7458af70",
+                      "label": "Offer 3:00 PM today with Aisha (skill‑matched swap)"
+                    },
+                    {
+                      "id": "s1o2",
+                      "image": "https://images.unsplash.com/photo-1512295767273-ac109ac3acfa",
+                      "label": "Offer 4:30 PM today with Maria (use peak buffer)"
+                    },
+                    {
+                      "id": "s1o3",
+                      "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2",
+                      "label": "Offer tomorrow 4:30 PM with Maria"
+                    },
+                    {
+                      "id": "s1o4",
+                      "image": "https://images.unsplash.com/photo-1529336953121-ad5a6043fbb6",
+                      "label": "Keep 3:00 PM and add Carlos to a waitlist"
+                    }
+                  ],
+                  "question": "Carlos asks to move his 60‑minute color from 3:00 PM to 4:30 PM today. Peak is 3:00–5:00 PM, and 4:30–5:30 lands in peak. Junior Aisha is free at 3:00 PM; Maria is the original staff. What is the least disruptive path?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s1o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s2o1",
+                      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                      "label": "“Confirmed: Carlos Rivera, Color, today 3:00 PM with Aisha Patel. We’ll update the calendar and see you then.”"
+                    },
+                    {
+                      "id": "s2o2",
+                      "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+                      "label": "“We moved you. See you later.”"
+                    },
+                    {
+                      "id": "s2o3",
+                      "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+                      "label": "“Aisha or Maria can do it. Tell me what works.”"
+                    },
+                    {
+                      "id": "s2o4",
+                      "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85",
+                      "label": "“Your time changed. Please arrive on time.”"
+                    }
+                  ],
+                  "question": "You must send a written confirmation after Carlos chooses. Which short note is best?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s2o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s3o1",
+                      "image": "https://images.unsplash.com/photo-1529336953121-4d43a27561e4",
+                      "label": "Update the calendar, notify staff and front desk, then log the reason"
+                    },
+                    {
+                      "id": "s3o2",
+                      "image": "https://images.unsplash.com/photo-1519241047957-be31d7379a5d",
+                      "label": "Only text Carlos again to double‑check"
+                    },
+                    {
+                      "id": "s3o3",
+                      "image": "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846",
+                      "label": "Wait to update anything until the end of day"
+                    },
+                    {
+                      "id": "s3o4",
+                      "image": "https://images.unsplash.com/photo-1529333166437-7750d31e4c8f",
+                      "label": "Hold both times in the calendar just in case"
+                    }
+                  ],
+                  "question": "After you confirm, what is the best next step to keep one true calendar and avoid surprises?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s3o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Purpose: Protect quality and time. Steps: read, check, swap, offer, confirm, update, log. Goal: reschedule with fairness and no surprises."
+            },
+            "description": "Pick the least disruptive path, write a clear note, and keep one true calendar."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Handle a Booking Change: Label Requests by Risk and Policy Fit",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-safe",
+                  "name": "Safe to approve",
+                  "color": "#176E43",
+                  "bgColor": "#E6F4EA",
+                  "borderColor": "#B7E1CD",
+                  "description": "Fits policy and protects buffers and quality. Clear next step."
+                },
+                {
+                  "id": "bin-review",
+                  "name": "Needs manager review",
+                  "color": "#8E6C00",
+                  "bgColor": "#FFF8E1",
+                  "borderColor": "#FFE082",
+                  "description": "Might break a peak buffer or needs a skill check before a swap."
+                },
+                {
+                  "id": "bin-no",
+                  "name": "Do not approve",
+                  "color": "#B32824",
+                  "bgColor": "#FDECEA",
+                  "borderColor": "#F5C6C6",
+                  "description": "Breaks peak buffers or risks quality/conflicts. Choose a different path."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-1",
+                  "name": "Carlos: move 60‑min color from 3:00 PM to 4:30 PM today; keep Maria; peak ends 5:00 PM; 4:30–5:30 crosses peak buffer",
+                  "binId": "bin-review",
+                  "image": "https://example.com/image-front-desk.jpg"
+                },
+                {
+                  "id": "item-2",
+                  "name": "Offer two options: 4:30 PM tomorrow with Maria OR 3:00 PM today with Aisha (skill‑match approved)",
+                  "binId": "bin-safe",
+                  "image": "https://example.com/image-email-confirmation.jpg"
+                },
+                {
+                  "id": "item-3",
+                  "name": "Swap to Aisha at 3:00 PM without confirming color skill match first",
+                  "binId": "bin-no",
+                  "image": "https://example.com/image-junior-color.jpg"
+                },
+                {
+                  "id": "item-4",
+                  "name": "Use 3:00 PM buffer during peak to push Maria to 3:30 PM to fit Carlos later",
+                  "binId": "bin-no",
+                  "image": "https://example.com/image-peak-clock.jpg"
+                },
+                {
+                  "id": "item-5",
+                  "name": "Reschedule Carlos to first open non‑peak slot tomorrow; add today’s 3:00 PM to waitlist",
+                  "binId": "bin-safe",
+                  "image": "https://example.com/image-waitlist.jpg"
+                },
+                {
+                  "id": "item-6",
+                  "name": "Confirm change by phone only; skip written message and calendar update",
+                  "binId": "bin-no",
+                  "image": "https://example.com/image-calendar.jpg"
+                },
+                {
+                  "id": "item-7",
+                  "name": "Before offering times, read booking and check 60‑min length, staff, and nearby openings",
+                  "binId": "bin-safe",
+                  "image": "https://example.com/image-manager-update.jpg"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Keep options simple and fair",
+                  "binId": "bin-review",
+                  "image": "email confirmation appointment"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit Labels",
+                "itemsHeading": "Label these change requests",
+                "emptyStateMessage": "No items to label right now. Come back soon."
+              },
+              "helpTip": "Think simple and kind. Offer two options. Protect peak buffers from 3:00 PM–5:00 PM. Write a short confirmation to prevent surprises."
+            },
+            "description": "Purpose: Sort real change requests into clear bins so you act fast and fair. Steps: read, check, swap, offer, confirm, update, log. Goal: protect quality and revenue while keeping one true calendar."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Handle a Booking Change",
+            "content": {
+              "limits": {
+                "maxTurns": 10,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "seq",
+                  "key": "sequence",
+                  "weight": 1,
+                  "description": "Keeps the day plan safe and avoids conflicts."
+                },
+                {
+                  "id": "opts",
+                  "key": "options",
+                  "weight": 1,
+                  "description": "Reduces back-and-forth and protects fairness."
+                },
+                {
+                  "id": "quality",
+                  "key": "quality_protection",
+                  "weight": 1,
+                  "description": "Prevents late runs and quality drops."
+                },
+                {
+                  "id": "confirm",
+                  "key": "confirmation",
+                  "weight": 1,
+                  "description": "Prevents errors and surprises."
+                },
+                {
+                  "id": "ops",
+                  "key": "operations_update",
+                  "weight": 1,
+                  "description": "Prevents conflicts and helps spot trends."
+                }
+              ],
+              "persona": {
+                "name": "Personal Service Manager",
+                "role": "Personal Service Managers",
+                "style": "Warm, clear, step-by-step coach. Uses short sentences and kind, firm wording. Focus on protecting quality, revenue, and fairness.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "You guide the day at Harbor View Salon & Spa. Your job is to keep service smooth when plans change.",
+                "setting": "Live message with a customer who asks to move their 3:00 PM color to 4:30 PM. Original staff is Maria Santos. Junior Aisha Patel is free at 3:00 PM. Peak hours are 3:00 PM–5:00 PM. A 4:30 PM slot would end at 5:30 PM.",
+                "summary": "Today you will handle a customer who wants to move a 60-minute service near peak time. You will follow the Handle a Booking Change sequence: read, check, swap, offer, confirm, update, log. You will offer two clear options, confirm in writing, and protect peak buffers (3:00 PM–5:00 PM)."
+              },
+              "difficulty": "Beginner-friendly with real steps",
+              "objectives": [
+                {
+                  "id": "follow-the-handle-a-booking-change-sequence-in-order-read-check-swap-offer-confirm-update-log-0",
+                  "label": "Follow the Handle a Booking Change sequence in order: read, check, swap, offer, confirm, update, log.",
+                  "description": null,
+                  "completionSignal": "follow-the-handle-a-booking-change-sequence-in-order-read-check-swap-offer-confirm-update-log-completed-0"
+                },
+                {
+                  "id": "offer-two-clear-options-fast-and-fair-then-confirm-the-final-choice-in-writing-1",
+                  "label": "Offer two clear options fast and fair, then confirm the final choice in writing.",
+                  "description": null,
+                  "completionSignal": "offer-two-clear-options-fast-and-fair-then-confirm-the-final-choice-in-writing-completed-1"
+                },
+                {
+                  "id": "protect-peak-buffers-3-00-pm-5-00-pm-and-check-skill-match-before-any-staff-swap-2",
+                  "label": "Protect peak buffers (3:00 PM–5:00 PM) and check skill match before any staff swap.",
+                  "description": null,
+                  "completionSignal": "protect-peak-buffers-3-00-pm-5-00-pm-and-check-skill-match-before-any-staff-swap-completed-2"
+                },
+                {
+                  "id": "update-the-one-true-calendar-notify-staff-and-front-desk-and-log-the-reason-3",
+                  "label": "Update the one true calendar, notify staff and front desk, and log the reason.",
+                  "description": null,
+                  "completionSignal": "update-the-one-true-calendar-notify-staff-and-front-desk-and-log-the-reason-completed-3"
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "Primary-school level"
+            },
+            "description": "Practice a live message with a customer who wants to move an appointment near peak time. Learn to offer two fair options, confirm the choice, and update the day plan."
+          }
+        ],
+        "description": "Respond to a customer who needs to change time. Protect revenue and service quality."
+      },
+      {
+        "goal": "Hold a short, kind coaching talk that leads to one clear improvement step.",
+        "name": "Coach for Quality and Timing",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Manage a Small Service Team — Coach for Quality and Timing",
+            "markdown": "## Welcome to Your First Coaching Task: Coach for Quality and Timing\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Personal Service Manager\" purpose=\"Support staff to deliver on-time, quality service using short talks, clear goals, and follow-up.\" %}\nMeet Alex Morgan, Personal Service Manager at Harbor View Spa.\n\nYou guide a small team so services start and end on time.\n\nYou keep quality steady while the day moves fast.\n{% /role_snapshot %}\n\nAs a manager, your purpose comes first. You help the team serve well and on time.\n\nSteps you use today:\n\n1. Gather facts.\n2. Pick one focus area.\n3. Hold a short, kind talk.\n4. Agree on one change.\n5. Follow up.\n\nYour goal: run a calm, clear coaching talk that leads to one real improvement.\n\n> \"Facts first. One clear step. Check back soon.\"\n\n{% callout type=\"info\" title=\"Why facts help\" %}\nFacts and exact times lower stress. They keep the talk fair, not personal. This builds trust.\n{% /callout %}\n\n![Manager coaching staff one-on-one](https://images.unsplash.com/photo-1551836022-4c4c79ecde51)\n\n![Clipboard checklist at a service station](https://images.unsplash.com/photo-1519389950473-47ba0277781c)\n\n---\n\n## How the Day Flows\n\n{% day_flow title=\"A Typical Service Day at Harbor View Spa\" %}\n1. 7:30 AM — Arrive, open rooms, and do a 5-minute prep check.\n2. 9:10 AM — Notice a delay or a client wait. Note the time.\n3. 1:15 PM — Check facts: booking, start/end times, and cause.\n4. 3:00 PM — Hold a 10-minute coaching talk in a quiet corner.\n5. 3:15 PM — Write a 3-sentence follow-up note.\n6. Next shift — Check progress and thank the staff member.\n{% /day_flow %}\n\nOutside the tag, here are two quick reminders:\n\n- Keep talks short: about 10 minutes.\n- Tie the change to time or quality.\n\nOrdered steps you can use any day:\n\n1. Say the purpose.\n2. Share the timeline.\n3. Ask their view.\n4. Agree on one step.\n5. Set a check-in time.\n\n## Explain the Key Ideas\n\nWhen we say **coaching**, we mean a short talk that helps someone improve one thing.\n\nA **check-in** is a set time to see how the change is going.\n\nThe **root cause** is the main reason a problem happened.\n\n**Prep** means the setup before service starts.\n\n**Pacing** means how fast work moves through the steps.\n\nA **handoff** is the clear finish of one step and the start of the next.\n\nA **metric** is a simple number you can track.\n\nA **follow-up** is a short note and a time to review.\n\n{% term_cards title=\"Key Service Terms\" %}\n- **Coaching** — A short talk to help improve one thing.\n- **Check-in** — A set time to see progress.\n- **Root cause** — The main reason the delay happened.\n- **Prep** — Setup done before service starts.\n- **Pacing** — Speed across the steps of the service.\n- **Handoff** — Clear end of one step and start of the next.\n- **Metric** — A number that shows change.\n- **Follow-up** — A note and a time to review.\n{% /term_cards %}\n\n## Example: A Delay After a Facial\n\n{% scenario_walkthrough title=\"Coach After a 20-Minute Overrun\" scenario=\"A 60-minute facial ran 20 minutes over. The next client waited. Slow setup and missing tools caused the delay. Staff member is open to help.\" %}\n1. Start with purpose and care: \"I want to support you so your facials end on time.\"\n2. State facts with times and impact: \"The 10:00 AM facial ended at 11:20 AM, so the 11:15 AM client waited 5 minutes.\"\n3. Ask for their view: \"What slowed setup? What was missing?\"\n4. Pick one focus: prep, pacing, or handoff. Choose prep.\n5. Agree on one step and metric: Use a 6-item prep checklist; target room ready 5 minutes before start for the next 3 facials.\n6. Set support and check-in: Place tools in one bin; meet at 3:30 PM tomorrow to review.\n7. Thank and log: \"Thanks for working on this. I’ll write our plan now.\"\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Kind Coaching: Do and Don't\" %}\n**Do:**\n- Use times and facts.\n- Choose one change.\n- Tie the change to a number.\n- Thank them and write a short note.\n\n**Don't:**\n- Blame or guess.\n- Stack many actions.\n- Use vague goals like \"do better.\"\n- Skip the check-in.\n{% /do_dont %}\n\n## Quick Reference Table\n\nHere is a small table you can use during your shift.\n\n| Focus Area | Simple Action | Metric |\n|---|---|---|\n| Prep | Use a 6-item checklist before each service | Room ready 5 min early |\n| Pacing | Set a visual timer to 50 min for a 60-min facial | Finish within 60 min |\n| Handoff | Say \"Room is reset and stocked\" before the next booking | No delays at start |\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which single focus area would you choose first if setup was slow and tools were missing?\" %}\nThink about the example and your day flow.\n{% /checkpoint %}\n\n{% spotlight title=\"Key Insight\" eyebrow=\"One step wins\" %}\nOne clear step is easier to do today than five. It also shows results faster.\n{% /spotlight %}\n\n{% stat label=\"Coaching talk length\" value=\"~10 minutes\" trend=\"up\" /%}\n\n{% cta href=\"#practice\" label=\"Ready to Practice the Talk\" /%}",
+            "description": "First-day orientation for Personal Service Managers at a small spa. Plan a short, kind coaching talk after a delay using facts, one clear step, and a follow-up."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Coach for Quality and Timing — Choice Practice",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1-root-cause",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s1-o1",
+                      "image": "https://images.unsplash.com/photo-1551836022-4c4c79ecde51",
+                      "label": "Share exact times and what happened"
+                    },
+                    {
+                      "id": "s1-o2",
+                      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                      "label": "Start with blame to show it is serious"
+                    },
+                    {
+                      "id": "s1-o3",
+                      "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+                      "label": "Give five actions to try at once"
+                    },
+                    {
+                      "id": "s1-o4",
+                      "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+                      "label": "Skip to a warning with no details"
+                    }
+                  ],
+                  "question": "What is the fair first move in a short coaching talk after a delay?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s1-o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2-pick-focus",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s2-o1",
+                      "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+                      "label": "Prep: use a short checklist"
+                    },
+                    {
+                      "id": "s2-o2",
+                      "image": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61",
+                      "label": "Pacing: talk faster with clients"
+                    },
+                    {
+                      "id": "s2-o3",
+                      "image": "https://images.unsplash.com/photo-1481887328591-3e277f9473dc",
+                      "label": "Handoff: announce the next start"
+                    },
+                    {
+                      "id": "s2-o4",
+                      "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+                      "label": "Add two more services today"
+                    }
+                  ],
+                  "question": "Setup was slow and tools were missing. What single focus should you choose first?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s2-o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3-one-clear-step",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s3-o1",
+                      "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+                      "label": "Use a 6‑item prep checklist; room ready 5 min early"
+                    },
+                    {
+                      "id": "s3-o2",
+                      "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+                      "label": "Tell them “do better” and move on"
+                    },
+                    {
+                      "id": "s3-o3",
+                      "image": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61",
+                      "label": "Change three things: new products, new music, new script"
+                    },
+                    {
+                      "id": "s3-o4",
+                      "image": "https://images.unsplash.com/photo-1481887328591-3e277f9473dc",
+                      "label": "No metric; trust it will fix itself"
+                    }
+                  ],
+                  "question": "Pick the best single next step with a metric after a 60‑minute facial ran 20 minutes over.",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s3-o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Explain → Example → Ask. Use facts and times. Choose one change, not five. Set a metric and a check-in."
+            },
+            "description": "Purpose: Practice picking the best single coaching action after a delay. Steps: Read the question, review the options, and choose the best one. Goal: Coach for one clear change that improves timing and quality at Harbor"
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Coach for Quality and Timing — Tag Your Coaching Notes",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-fact",
+                  "name": "Fact-based",
+                  "color": "#0B7",
+                  "bgColor": "#E6FFF6",
+                  "borderColor": "#0B7",
+                  "description": "Uses exact times, counts, or observed steps. No blame."
+                },
+                {
+                  "id": "bin-opinion",
+                  "name": "Opinion-based",
+                  "color": "#C60",
+                  "bgColor": "#FFF5E6",
+                  "borderColor": "#C60",
+                  "description": "Feels or guesses. Vague words. Not measured."
+                },
+                {
+                  "id": "bin-action",
+                  "name": "Actionable next step",
+                  "color": "#1565C0",
+                  "bgColor": "#E7F1FF",
+                  "borderColor": "#1565C0",
+                  "description": "One clear change with a metric or time to check."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-1",
+                  "name": "The 10:00 AM facial ended at 11:20 AM. The 11:15 AM client waited 5 minutes.",
+                  "binId": "bin-fact",
+                  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c"
+                },
+                {
+                  "id": "item-2",
+                  "name": "Setup was slow because tools were missing from the room at start.",
+                  "binId": "bin-fact",
+                  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c"
+                },
+                {
+                  "id": "item-3",
+                  "name": "Use a 6-item prep checklist. Target: room ready 5 minutes before start for the next 3 facials.",
+                  "binId": "bin-action",
+                  "image": "https://images.unsplash.com/photo-1551836022-4c4c79ecde51"
+                },
+                {
+                  "id": "item-4",
+                  "name": "Place facial tools in one labeled bin after each service to speed prep.",
+                  "binId": "bin-action",
+                  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c"
+                },
+                {
+                  "id": "item-5",
+                  "name": "Let’s meet at 3:30 PM tomorrow to check progress on room-ready time.",
+                  "binId": "bin-action",
+                  "image": "https://images.unsplash.com/photo-1551836022-4c4c79ecde51"
+                },
+                {
+                  "id": "item-6",
+                  "name": "I think you just need to try harder next time.",
+                  "binId": "bin-opinion",
+                  "image": "https://images.unsplash.com/photo-1551836022-4c4c79ecde51"
+                },
+                {
+                  "id": "item-7",
+                  "name": "Set a visual timer to 50 minutes during a 60-minute facial to support pacing.",
+                  "binId": "bin-action",
+                  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c"
+                },
+                {
+                  "id": "task-3-item-8",
+                  "name": "Use facts, not blame",
+                  "binId": "bin-opinion",
+                  "image": "checklist on clipboard"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit your sorted coaching notes",
+                "itemsHeading": "Drag each note into the best bin",
+                "emptyStateMessage": "No items yet. Review each note and place it by type."
+              },
+              "helpTip": "Explain -> Example -> Ask. Explain: Facts and times come first. Example: “The 10:00 AM facial ended at 11:20 AM.” Ask: Which bin does this go in?"
+            },
+            "description": "Purpose: Sort each coaching note into the right bucket so your message is clear, fair, and leads to action. Steps: Read each note, decide if it is a fact, an opinion, or a clear next step, then place it in the matching b"
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Coach for Quality and Timing — 1:1 Talk After a Delay",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 600
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "facts_first",
+                  "weight": 1,
+                  "description": "Opens with purpose. Shares start/end times and impact without blame."
+                },
+                {
+                  "id": "r2",
+                  "key": "single_focus",
+                  "weight": 1,
+                  "description": "Selects the right focus based on the delay cause. Avoids stacking actions."
+                },
+                {
+                  "id": "r3",
+                  "key": "metric_link",
+                  "weight": 1,
+                  "description": "Names a clear step and a metric (e.g., finish within 60 min; room ready 5 min early)."
+                },
+                {
+                  "id": "r4",
+                  "key": "follow_up",
+                  "weight": 1,
+                  "description": "Sets a check-in time and mentions a short follow-up note."
+                },
+                {
+                  "id": "r5",
+                  "key": "tone_kind",
+                  "weight": 1,
+                  "description": "Uses supportive wording. Stays within a 10-minute talk frame."
+                }
+              ],
+              "persona": {
+                "name": "Harbor View Spa Manager",
+                "role": "Personal Service Manager in a 1:1 coaching talk",
+                "style": "Warm, clear, step-by-step. Uses facts, not blame. Keeps focus on quality and timing.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "You just finished a shift. A 60-minute facial ran 20 minutes over. The next client waited 5 minutes. You will coach the staff member in a private 10-minute check-in.",
+                "setting": "Harbor View Spa, quiet corner at 3:00 PM after the overrun. You aim for steady quality and on-time service.",
+                "summary": "Use the Coach for Quality and Timing sequence. Start with purpose, share facts and exact times, ask their view, choose one focus (prep, pacing, or handoff), agree on one clear action and a metric, set a check-in time, and thank them. Write a short follow-up note."
+              },
+              "difficulty": "Beginner",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "Explain purpose and facts first",
+                  "description": "State your purpose and share exact times before anything else.",
+                  "completionSignal": "Learner names purpose and cites times fairly."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Agree on one action and metric",
+                  "description": "Pick one focus (prep, pacing, or handoff). Tie it to a simple number.",
+                  "completionSignal": "Learner selects one focus and a clear metric."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Schedule a follow-up",
+                  "description": "Set a check-in time (next shift or a set time like 3:30 PM tomorrow).",
+                  "completionSignal": "Learner names a follow-up time."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for coach for quality and timing",
+                  "description": "Choose the next step that keeps quality steady and services on time.",
+                  "completionSignal": "Learner states one practical next step for the manager."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "Primary-school level"
+            },
+            "description": "Practice a short, kind coaching talk after a service overran at Harbor View Spa. Use facts and times. Choose one focus. Agree on one step and a simple metric. Set a follow-up."
+          }
+        ],
+        "description": "Coach a team member after a delay. Use facts, set a plan, and follow up."
+      }
+    ],
+    "session": {
+      "goal": "Help a new personal service manager plan the day, solve a customer schedule issue, and coach staff for reliable service.",
+      "name": "Manage a Small Service Team",
+      "role": "Personal Service Managers",
+      "cluster": "Management & Business",
+      "description": "Practice planning a service day, handling a booking change, and coaching a team member. Learn clear steps to run daily operations."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-07T03:36:40.929Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Choose a clear path: reschedule, swap staff, or use a buffer slot, and confirm next steps.",
+          "name": "Handle a Booking Change",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Manage a Small Service Team — Handle a Booking Change",
+              "markdown": "## Welcome to Your First Day: Manage a Small Service Team\n\nMeet your workplace: Harbor View Salon & Spa. It opens at 9:00 AM and closes at 7:00 PM. You lead a small team of 5. Your job today: handle booking changes with calm steps.\n\n![Front desk taking a client call](https://images.unsplash.com/photo-1556742393-d75f468bfcb0)\n\n![Email confirmation on a laptop screen](https://images.unsplash.com/photo-1519389950473-47ba0277781c)\n\n> \"Clear options. Quick notes. One true calendar.\" — Team Lead Jordan Wu\n\n---\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Personal Service Manager\" purpose=\"Protect the day plan when customers change plans. Offer fair options. Keep the team and customer informed.\" %}\nYou guide the front desk at Harbor View Salon & Spa.\n\nYou set the plan for the day and protect it when plans shift.\n\nYou report to Owner Maria Santos and work with Stylists Carlos Rivera and Aisha Patel, plus Junior Stylist Ben Kim.\n{% /role_snapshot %}\n\n## What This Job Does\n\nExplain: You respond fast when a customer needs a new time. You check the calendar, buffers, and staff skills. You offer two clear options. You confirm in writing. You update the calendar and tell the team.\n\nExample: A client asks to move a 60-minute color from 3:00 PM to 4:30 PM today. Peak ends at 5:00 PM. One junior stylist is free at 3:00 PM.\n\nAsk: What matters most? Keep service quality high, protect peak buffers, and avoid double booking.\n\n{% callout type=\"info\" title=\"Tip: Keep it simple\" %}\nOffer two good choices. Use plain words. People decide faster when the choices are clear.\n{% /callout %}\n\n## Day Flow: When a Change Request Arrives\n\n{% day_flow title=\"A Typical Change Request Flow\" %}\n1. 9:10 AM — You get a call or message. Open the booking and read the service length and assigned staff.\n2. 9:12 AM — Scan today’s buffer slots and nearby openings. Buffers protect on-time starts for others.\n3. 9:14 AM — If nothing fits, check skill-matched staff swaps. Do not lower quality to go faster.\n4. 9:16 AM — Offer two options: a new time or a staff swap that keeps skills matched.\n5. 9:18 AM — Confirm the choice in writing. Send a short, kind message.\n6. 9:20 AM — Update the calendar as the one true source. Notify staff and log the reason.\n{% /day_flow %}\n\n### Quick Table: What to Check First\n\n| Item | Why it matters | Example |\n| --- | --- | --- |\n| Service length | Fits into openings | 60 minutes needs 60 clear minutes |\n| Skill match | Protects quality | Color needs a color-trained stylist |\n| Buffer slot | Keeps day on time | Hold 15-minute buffers during peak |\n| Peak hours | Tighter rules | 3:00–5:00 PM needs manager OK for changes |\n\n### Core Steps Outside the Cards\n\n- Open the booking details before you talk options.\n- Check for conflicts and the waitlist after you choose.\n- Send a written confirmation to lock the plan.\n\n1. Read the service and staff.\n2. Look for buffer-friendly choices.\n3. Confirm, update, and notify.\n\n{% scenario_walkthrough title=\"Handle a Booking Change\" scenario=\"A client asks to move a 60-minute color from 3:00 PM to 4:30 PM today. Peak ends at 5:00 PM. Junior Stylist Ben Kim is free at 3:00 PM.\" %}\n1. Open the booking. Read: 60 minutes. Assigned: Aisha Patel.\n2. Scan buffers and openings. Protect the 15-minute peak buffer between 4:45 and 5:00 PM.\n3. If 4:30 PM is too tight, check a staff swap. Is Ben Kim color-trained? If not, do not swap.\n4. Offer two options: 2:30 PM with Aisha, or keep 3:00 PM with Ben only if skill-matched.\n5. Confirm choice in writing. Block the new slot, remove the old time, notify Aisha and the front desk, and log the reason.\n{% /scenario_walkthrough %}\n\n{% term_cards title=\"Key Terms\" %}\n- **Reschedule** — Move an appointment to a new time or day.\n- **Swap** — Trade a booking between staff.\n- **Buffer slot** — A short protected time block (like 15 minutes) that keeps the day on time.\n- **Confirmation** — A short written message that restates the plan.\n- **Policy** — A clear rule, written down, used the same way for everyone.\n- **No-show fee** — A charge used when a client does not arrive, based on policy.\n- **Waitlist** — A list of people who want an opening.\n- **Conflict** — When two bookings try to use the same time or person.\n{% /term_cards %}\n\n{% do_dont title=\"Do and Don't for Booking Changes\" %}\n**Do:**\n- Offer two clear choices fast.\n- Check skill match before you swap staff.\n- Confirm in writing and update the one true calendar.\n\n**Don't:**\n- Use peak buffers unless the manager approves.\n- Promise a time before checking the calendar.\n- Leave old bookings on the calendar.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What should you do after the client picks an option?\" %}\nConfirm in writing, update the calendar, notify staff, and log the reason.\n{% /checkpoint %}\n\n### Example Message You Can Send\n\n> Hi Alex, thanks for your call. Your color service is now at 2:30 PM with Aisha Patel. It is 60 minutes. Please arrive 5 minutes early. Reply YES to confirm.\n\n{% spotlight title=\"Why Two Options?\" eyebrow=\"Decision science in practice\" %}\nTwo options reduce back-and-forth and protect time. They help you keep service quality and revenue.\n{% /spotlight %}\n\n{% stat label=\"Daily change requests\" value=\"8–12\" trend=\"up\" /%}\n\n{% cta href=\"#practice\" label=\"Practice the steps\" /%}",
+              "description": "First-day orientation for Personal Service Managers at a small salon/spa. Learn to plan the day, protect buffers, and handle a booking change with clear, kind steps."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Handle a Booking Change — Choice Practice",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s1o1",
+                        "image": "https://images.unsplash.com/photo-1556742393-d75f468bfcb0",
+                        "label": "Offer 2:30 PM with Aisha; protect 4:45–5:00 buffer"
+                      },
+                      {
+                        "id": "s1o2",
+                        "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                        "label": "Use the 4:45–5:00 PM buffer to squeeze 4:30"
+                      },
+                      {
+                        "id": "s1o3",
+                        "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2",
+                        "label": "Swap to Ben at 3:00 PM without checking skills"
+                      },
+                      {
+                        "id": "s1o4",
+                        "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+                        "label": "Offer any time the client wants today"
+                      }
+                    ],
+                    "question": "A client wants to move a 60-minute color from 3:00 PM to 4:30 PM today. Peak ends at 5:00 PM. Ben (junior) is free at 3:00 PM. What is the least disruptive next step?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s1o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s2o1",
+                        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+                        "label": "Time, staff, service length, and ask to confirm"
+                      },
+                      {
+                        "id": "s2o2",
+                        "image": "https://images.unsplash.com/photo-1518779578993-ec3579fee39f",
+                        "label": "Only say “You’re booked” with no details"
+                      },
+                      {
+                        "id": "s2o3",
+                        "image": "https://images.unsplash.com/photo-1553877522-43269d4ea984",
+                        "label": "Policy text only, no time or staff"
+                      },
+                      {
+                        "id": "s2o4",
+                        "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40",
+                        "label": "A long story about today’s schedule"
+                      }
+                    ],
+                    "question": "You chose a new time. What should your written confirmation say?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s2o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s3o1",
+                        "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                        "label": "Update calendar, notify staff/front desk, log reason"
+                      },
+                      {
+                        "id": "s3o2",
+                        "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+                        "label": "Wait to update the calendar until later"
+                      },
+                      {
+                        "id": "s3o3",
+                        "image": "https://images.unsplash.com/photo-1520880867055-1e30d1cb001c",
+                        "label": "Tell the client to remind the stylist"
+                      },
+                      {
+                        "id": "s3o4",
+                        "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+                        "label": "Only call the stylist; leave calendar as-is"
+                      }
+                    ],
+                    "question": "After sending the note, what is the best next step to finish the change?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s3o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Explain -> Example -> Ask. Use two clear options. Protect 3:00–5:00 PM buffers. Confirm in writing. Update the one true calendar."
+              },
+              "description": "Purpose: Pick the best reschedule path that keeps quality and time. Steps: Read the situation, choose the least disruptive option, and write a clear note. Goal: Protect buffers, match skills, and confirm in writing."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Handle a Booking Change — Classify Requests by Risk and Policy Fit",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-safe",
+                    "name": "Safe to approve",
+                    "color": "#0F9D58",
+                    "bgColor": "#E6F4EA",
+                    "borderColor": "#34A853",
+                    "description": "Fits policy. Protects 3:00–5:00 PM buffers. Skill match is confirmed. Easy to confirm in writing and update the calendar."
+                  },
+                  {
+                    "id": "bin-review",
+                    "name": "Needs manager review",
+                    "color": "#F9AB00",
+                    "bgColor": "#FEF7E0",
+                    "borderColor": "#F29900",
+                    "description": "Might affect peak buffers or service quality. Needs a closer look before you decide."
+                  },
+                  {
+                    "id": "bin-deny",
+                    "name": "Do not approve",
+                    "color": "#D93025",
+                    "bgColor": "#FCE8E6",
+                    "borderColor": "#EA4335",
+                    "description": "Breaks policy or harms service quality or buffers. Not safe to do."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-1",
+                    "name": "Move 60‑min color from 3:00 PM to 4:30 PM today; assigned Aisha; Ben free at 3:00 PM; Ben’s color skill not confirmed",
+                    "binId": "bin-review",
+                    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c"
+                  },
+                  {
+                    "id": "item-2",
+                    "name": "Reschedule same 60‑min color to 2:30 PM with Aisha; keeps 3:00–5:00 PM buffers safe",
+                    "binId": "bin-safe",
+                    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c"
+                  },
+                  {
+                    "id": "item-3",
+                    "name": "Swap from Aisha to Ben at 3:00 PM for color, but Ben is not color‑trained",
+                    "binId": "bin-deny",
+                    "image": "https://images.unsplash.com/photo-1556742393-d75f468bfcb0"
+                  },
+                  {
+                    "id": "item-4",
+                    "name": "Keep 4:30 PM request but use the 4:45–5:00 PM peak buffer to finish on time",
+                    "binId": "bin-deny",
+                    "image": "https://images.unsplash.com/photo-1556742393-d75f468bfcb0"
+                  },
+                  {
+                    "id": "item-5",
+                    "name": "Client can do 6:00 PM today; fits after peak; same staff and service length",
+                    "binId": "bin-safe",
+                    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c"
+                  },
+                  {
+                    "id": "item-6",
+                    "name": "Client cancels 3:00 PM; asks for next week; you plan to add them to waitlist if a spot opens",
+                    "binId": "bin-safe",
+                    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c"
+                  },
+                  {
+                    "id": "item-7",
+                    "name": "Ask to shorten a 60‑min color to 30 minutes to fit 4:30 PM today",
+                    "binId": "bin-deny",
+                    "image": "https://images.unsplash.com/photo-1556742393-d75f468bfcb0"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Keep options simple and fair",
+                    "binId": "bin-review",
+                    "image": "email confirmation appointment"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit labels",
+                  "itemsHeading": "Sort these change requests",
+                  "emptyStateMessage": "No items yet. Use the bins to label each request by risk and policy fit."
+                },
+                "helpTip": "Explain → Example → Ask. Use two clear options fast. Protect peak buffers 3:00–5:00 PM. Check skills before swapping staff. Confirm in writing. Calendar is the one true source. Notify staff and front desk. Log the reason. Use waitlist after openings appear."
+              },
+              "description": "Purpose: Sort booking change requests into clear bins so you act fast, protect buffers, and keep quality strong. Steps: Read the booking, check peak buffers (3:00–5:00 PM), confirm skill match, then label each request. G"
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Handle a Booking Change",
+              "content": {
+                "limits": {
+                  "maxTurns": 8,
+                  "maxDurationSec": 360
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "two_options",
+                    "weight": 1,
+                    "description": "Options fit service length and protect 3:00–5:00 PM buffers. No quality loss."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "skill_match",
+                    "weight": 1,
+                    "description": "Swap offered only if color-trained staff is available for color service."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "confirmation",
+                    "weight": 1,
+                    "description": "Includes time, staff, service length, and a clear ask to confirm in writing."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "calendar",
+                    "weight": 1,
+                    "description": "Calendar shows final plan. Assigned staff and front desk are notified. Reason is logged."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "fair_policy",
+                    "weight": 1,
+                    "description": "Uses clear and kind words. Protects buffers and peak rules."
+                  }
+                ],
+                "persona": {
+                  "name": "Front Desk Lead at Harbor View Salon & Spa",
+                  "role": "Personal Service Manager handling customer change",
+                  "style": "Warm, plain words, short steps. Calm, helpful, and firm about buffers and quality.",
+                  "voice": {
+                    "energy": "friendly",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Purpose: Help a client change time without breaking the day plan. Steps: check booking, protect buffers, offer two options, confirm in writing, update calendar, notify staff, log reason. Goal: keep service quality high and protect revenue.",
+                  "setting": "Live chat window. You can see today’s calendar and staff list. Peak buffers are protected 3:00–5:00 PM. Junior Stylist Ben Kim may be free at 3:00 PM. The assigned stylist is Aisha Patel for a 60-minute color at 3:00 PM.",
+                  "summary": "You are managing a live message from a client who wants to move a 60-minute color near peak time (3:00–5:00 PM). You will offer two clear options fast, confirm the final choice, and set the next step if neither option works. You will keep buffers, skill match, and the one true calendar in mind."
+                },
+                "difficulty": "beginner",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "Offer two options fast",
+                    "description": "Offer two clear, fair choices that protect peak buffers and quality.",
+                    "completionSignal": "Learner picks two options that fit time and skill rules."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Confirm in writing",
+                    "description": "Write a short confirmation that states time, staff, service length, and a clear ask to confirm.",
+                    "completionSignal": "Message includes time, staff, service length, and a request to reply YES."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Set next steps",
+                    "description": "If neither option works, set a next step that protects the plan (use waitlist or next open time).",
+                    "completionSignal": "Learner sets a fair next step like waitlist or next-day slot."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Finish the change",
+                    "description": "Update the calendar as the one true source, notify staff, and log the reason.",
+                    "completionSignal": "Learner states calendar updated, staff notified, reason logged."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "primary"
+              },
+              "description": "Practice a live message with a client who wants to move their appointment near peak time. Offer two clear options, confirm the choice, and set next steps to protect service and revenue."
+            }
+          ],
+          "description": "Respond to a customer who needs to change time. Protect revenue and service quality."
+        },
+        {
+          "goal": "Choose a clear path: reschedule, swap staff, or use a buffer slot, and confirm next steps.",
+          "name": "Handle a Booking Change",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Manage a Small Service Team — Handle a Booking Change",
+              "markdown": "## Welcome to Your First Day: Manage a Small Service Team\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Personal Service Manager\" purpose=\"Protect the day plan when customers change plans. Offer fair options. Keep the team and customer informed.\" %}\nYou guide the day at Harbor View Salon & Spa.\n\nYou support stylists, the front desk, and customers.\n\nYour goal is simple: smooth service, clear choices, one true calendar.\n{% /role_snapshot %}\n\nExplain: **Handle a Booking Change** when a customer needs a new time. A change can be a **reschedule** (move the time), a **swap** (change staff with the right skill), or use a **buffer slot** (a held time block that protects the rush).\n\nExample: A client texts to move from 3:00 PM to 4:30 PM.\n\nAsk: What two options can you offer fast and fairly?\n\n> \"Simple and kind. Two options. Confirm in writing.\"\n\n![Front desk answering a salon phone](https://example.com/image-front-desk.jpg)\n\n![Email confirmation on a laptop](https://example.com/image-email-confirmation.jpg)\n\n---\n\n## How the Work Flows\n\nExplain: Your purpose is to keep the day on track, even when plans shift.\n\nSteps:\n\n1. Open the booking. Read the service length and assigned staff.\n2. Check today’s calendar. Look for buffers and nearby openings.\n3. If no opening fits, check skill-matched staff swaps.\n4. Offer two clear options fast.\n5. Confirm the choice in writing.\n6. Update the calendar and staff notes.\n7. Log the reason to spot trends.\n\nGoal: protect service quality and revenue while staying fair.\n\n{% day_flow title=\"A Typical Midday Change\" %}\n1. **12:45 PM** — Front desk pings you about a change request.\n2. **12:50 PM** — You open the booking and check the 60-minute length.\n3. **12:55 PM** — You scan buffers and nearby slots on the calendar.\n4. **1:00 PM** — You check if a junior with the right skill can swap.\n5. **1:05 PM** — You call or text two options.\n6. **1:10 PM** — You confirm in writing and update notes.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Tip: Protect Peak Hours\" %}\nPeak hours (like 3:00 PM to 5:00 PM) are busy. Buffers protect others from running late. Use buffers only when service quality will hold and rules allow.\n{% /callout %}\n\n---\n\n## Example: A Real Change Today\n\nExplain: You balance customer needs, team skills, and time blocks.\n\nAt Harbor View Salon & Spa, Carlos Rivera messages at **2:20 PM**. He asks to move a 60-minute color service from **3:00 PM** to **4:30 PM** today. Peak ends at **5:00 PM**. Junior stylist **Aisha Patel** is free at **3:00 PM**. Senior colorist **Maria Santos** is the original staff.\n\n{% scenario_walkthrough title=\"Handle Carlos’s Change\" scenario=\"Move a 60-minute color from 3:00 PM to 4:30 PM today; peak ends at 5:00 PM; a junior is free at 3:00 PM.\" %}\n1. Open Carlos’s booking. Confirm \"Color, 60 minutes\" and assigned staff \"Maria Santos\".\n2. Scan buffers and nearby openings. Note the 4:30 PM slot ends at 5:30 PM, inside peak.\n3. Check skill-match for a swap. Can junior Aisha Patel do color at salon quality? Ask color lead Jordan Wu if unsure.\n4. Offer two options: \"4:30 PM with Maria\" tomorrow, OR \"3:00 PM with Aisha\" today if skill is approved.\n5. Confirm in writing. Send a short, kind message and block the chosen slot. Remove the old time. Notify staff and front desk. Log \"customer running late\" as the reason.\n{% /scenario_walkthrough %}\n\nOrdered steps you must always follow:\n\n1. Read the booking.\n2. Check buffers and openings.\n3. Check safe staff swaps.\n4. Offer two options.\n5. Confirm in writing.\n6. Update calendar and notes.\n7. Log the reason.\n\nUnordered quick checks you can do:\n\n- Is the staff skill a match?\n- Will this break a buffer in peak hours?\n- Is the waitlist a fit for the old slot?\n- Did you send a clear confirmation?\n\n{% term_cards title=\"Key Scheduling Terms\" %}\n- **Reschedule** — Move the time to a new slot.\n- **Swap** — Assign a different staff member with the right skill.\n- **Buffer slot** — A held time block to protect on-time service.\n- **Confirmation** — A short written note that lists who, what, and when.\n- **Policy** — A clear and kind rule the salon follows.\n- **No-show fee** — A charge when a customer does not arrive and does not cancel.\n- **Waitlist** — A list of people who want an open spot.\n- **Conflict** — When two bookings try to use the same time or staff.\n{% /term_cards %}\n\n{% do_dont title=\"Keep Options Simple and Fair\" %}\n**Do:**\n- Offer two good choices fast.\n- Check skill match before a swap.\n- Confirm in writing with time, staff, and service.\n- Update the calendar once—one true source.\n\n**Don't:**\n- Break peak buffers without approval.\n- Double-book or leave both times open.\n- Use a swap that lowers service quality.\n- Forget to log the reason.\n{% /do_dont %}\n\nComparison quick guide:\n\n| Item | Good Practice | Why it Helps |\n|---|---|---|\n| Options | Offer 2 clear choices | Reduces back-and-forth |\n| Calendar | One true source | Avoids double work |\n| Buffers | Keep in peak hours | Protects others’ time |\n| Swaps | Match skills first | Keeps quality high |\n\n{% checkpoint title=\"Quick Check\" prompt=\"What comes first: offer options or read the booking?\" %}\nThink about the sequence above. Pick the first step.\n{% /checkpoint %}\n\nExplain: Bold terms help you remember key tools. A **policy** is a rule we share in a kind way. A **conflict** means two bookings clash.\n\nExample: “Maria is booked at 4:30 PM. That’s a conflict. Let’s keep one true calendar.”\n\nAsk: Before you act, which step makes sure you avoid a conflict?\n\n> \"Clear, kind, and quick. That’s how we keep the day smooth.\"\n\n{% stat label=\"Typical same-day change requests\" value=\"3–5 per day\" trend=\"up\" /%}\n\n{% cta href=\"#practice\" label=\"Practice a change now\" /%}",
+              "description": "First-day orientation for a Personal Service Manager handling booking changes in a salon setting. Simple steps, clear choices, and written confirmation to protect the day plan."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Handle a Booking Change — Make the Best Move",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s1o1",
+                        "image": "https://images.unsplash.com/photo-1516534775068-ba3e7458af70",
+                        "label": "Offer 3:00 PM today with Aisha (skill‑matched swap)"
+                      },
+                      {
+                        "id": "s1o2",
+                        "image": "https://images.unsplash.com/photo-1512295767273-ac109ac3acfa",
+                        "label": "Offer 4:30 PM today with Maria (use peak buffer)"
+                      },
+                      {
+                        "id": "s1o3",
+                        "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2",
+                        "label": "Offer tomorrow 4:30 PM with Maria"
+                      },
+                      {
+                        "id": "s1o4",
+                        "image": "https://images.unsplash.com/photo-1529336953121-ad5a6043fbb6",
+                        "label": "Keep 3:00 PM and add Carlos to a waitlist"
+                      }
+                    ],
+                    "question": "Carlos asks to move his 60‑minute color from 3:00 PM to 4:30 PM today. Peak is 3:00–5:00 PM, and 4:30–5:30 lands in peak. Junior Aisha is free at 3:00 PM; Maria is the original staff. What is the least disruptive path?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s1o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s2o1",
+                        "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                        "label": "“Confirmed: Carlos Rivera, Color, today 3:00 PM with Aisha Patel. We’ll update the calendar and see you then.”"
+                      },
+                      {
+                        "id": "s2o2",
+                        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+                        "label": "“We moved you. See you later.”"
+                      },
+                      {
+                        "id": "s2o3",
+                        "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+                        "label": "“Aisha or Maria can do it. Tell me what works.”"
+                      },
+                      {
+                        "id": "s2o4",
+                        "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85",
+                        "label": "“Your time changed. Please arrive on time.”"
+                      }
+                    ],
+                    "question": "You must send a written confirmation after Carlos chooses. Which short note is best?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s2o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s3o1",
+                        "image": "https://images.unsplash.com/photo-1529336953121-4d43a27561e4",
+                        "label": "Update the calendar, notify staff and front desk, then log the reason"
+                      },
+                      {
+                        "id": "s3o2",
+                        "image": "https://images.unsplash.com/photo-1519241047957-be31d7379a5d",
+                        "label": "Only text Carlos again to double‑check"
+                      },
+                      {
+                        "id": "s3o3",
+                        "image": "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846",
+                        "label": "Wait to update anything until the end of day"
+                      },
+                      {
+                        "id": "s3o4",
+                        "image": "https://images.unsplash.com/photo-1529333166437-7750d31e4c8f",
+                        "label": "Hold both times in the calendar just in case"
+                      }
+                    ],
+                    "question": "After you confirm, what is the best next step to keep one true calendar and avoid surprises?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s3o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Purpose: Protect quality and time. Steps: read, check, swap, offer, confirm, update, log. Goal: reschedule with fairness and no surprises."
+              },
+              "description": "Pick the least disruptive path, write a clear note, and keep one true calendar."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Handle a Booking Change: Label Requests by Risk and Policy Fit",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-safe",
+                    "name": "Safe to approve",
+                    "color": "#176E43",
+                    "bgColor": "#E6F4EA",
+                    "borderColor": "#B7E1CD",
+                    "description": "Fits policy and protects buffers and quality. Clear next step."
+                  },
+                  {
+                    "id": "bin-review",
+                    "name": "Needs manager review",
+                    "color": "#8E6C00",
+                    "bgColor": "#FFF8E1",
+                    "borderColor": "#FFE082",
+                    "description": "Might break a peak buffer or needs a skill check before a swap."
+                  },
+                  {
+                    "id": "bin-no",
+                    "name": "Do not approve",
+                    "color": "#B32824",
+                    "bgColor": "#FDECEA",
+                    "borderColor": "#F5C6C6",
+                    "description": "Breaks peak buffers or risks quality/conflicts. Choose a different path."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-1",
+                    "name": "Carlos: move 60‑min color from 3:00 PM to 4:30 PM today; keep Maria; peak ends 5:00 PM; 4:30–5:30 crosses peak buffer",
+                    "binId": "bin-review",
+                    "image": "https://example.com/image-front-desk.jpg"
+                  },
+                  {
+                    "id": "item-2",
+                    "name": "Offer two options: 4:30 PM tomorrow with Maria OR 3:00 PM today with Aisha (skill‑match approved)",
+                    "binId": "bin-safe",
+                    "image": "https://example.com/image-email-confirmation.jpg"
+                  },
+                  {
+                    "id": "item-3",
+                    "name": "Swap to Aisha at 3:00 PM without confirming color skill match first",
+                    "binId": "bin-no",
+                    "image": "https://example.com/image-junior-color.jpg"
+                  },
+                  {
+                    "id": "item-4",
+                    "name": "Use 3:00 PM buffer during peak to push Maria to 3:30 PM to fit Carlos later",
+                    "binId": "bin-no",
+                    "image": "https://example.com/image-peak-clock.jpg"
+                  },
+                  {
+                    "id": "item-5",
+                    "name": "Reschedule Carlos to first open non‑peak slot tomorrow; add today’s 3:00 PM to waitlist",
+                    "binId": "bin-safe",
+                    "image": "https://example.com/image-waitlist.jpg"
+                  },
+                  {
+                    "id": "item-6",
+                    "name": "Confirm change by phone only; skip written message and calendar update",
+                    "binId": "bin-no",
+                    "image": "https://example.com/image-calendar.jpg"
+                  },
+                  {
+                    "id": "item-7",
+                    "name": "Before offering times, read booking and check 60‑min length, staff, and nearby openings",
+                    "binId": "bin-safe",
+                    "image": "https://example.com/image-manager-update.jpg"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Keep options simple and fair",
+                    "binId": "bin-review",
+                    "image": "email confirmation appointment"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit Labels",
+                  "itemsHeading": "Label these change requests",
+                  "emptyStateMessage": "No items to label right now. Come back soon."
+                },
+                "helpTip": "Think simple and kind. Offer two options. Protect peak buffers from 3:00 PM–5:00 PM. Write a short confirmation to prevent surprises."
+              },
+              "description": "Purpose: Sort real change requests into clear bins so you act fast and fair. Steps: read, check, swap, offer, confirm, update, log. Goal: protect quality and revenue while keeping one true calendar."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Handle a Booking Change",
+              "content": {
+                "limits": {
+                  "maxTurns": 10,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "seq",
+                    "key": "sequence",
+                    "weight": 1,
+                    "description": "Keeps the day plan safe and avoids conflicts."
+                  },
+                  {
+                    "id": "opts",
+                    "key": "options",
+                    "weight": 1,
+                    "description": "Reduces back-and-forth and protects fairness."
+                  },
+                  {
+                    "id": "quality",
+                    "key": "quality_protection",
+                    "weight": 1,
+                    "description": "Prevents late runs and quality drops."
+                  },
+                  {
+                    "id": "confirm",
+                    "key": "confirmation",
+                    "weight": 1,
+                    "description": "Prevents errors and surprises."
+                  },
+                  {
+                    "id": "ops",
+                    "key": "operations_update",
+                    "weight": 1,
+                    "description": "Prevents conflicts and helps spot trends."
+                  }
+                ],
+                "persona": {
+                  "name": "Personal Service Manager",
+                  "role": "Personal Service Managers",
+                  "style": "Warm, clear, step-by-step coach. Uses short sentences and kind, firm wording. Focus on protecting quality, revenue, and fairness.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "You guide the day at Harbor View Salon & Spa. Your job is to keep service smooth when plans change.",
+                  "setting": "Live message with a customer who asks to move their 3:00 PM color to 4:30 PM. Original staff is Maria Santos. Junior Aisha Patel is free at 3:00 PM. Peak hours are 3:00 PM–5:00 PM. A 4:30 PM slot would end at 5:30 PM.",
+                  "summary": "Today you will handle a customer who wants to move a 60-minute service near peak time. You will follow the Handle a Booking Change sequence: read, check, swap, offer, confirm, update, log. You will offer two clear options, confirm in writing, and protect peak buffers (3:00 PM–5:00 PM)."
+                },
+                "difficulty": "Beginner-friendly with real steps",
+                "objectives": [
+                  {
+                    "id": "follow-the-handle-a-booking-change-sequence-in-order-read-check-swap-offer-confirm-update-log-0",
+                    "label": "Follow the Handle a Booking Change sequence in order: read, check, swap, offer, confirm, update, log.",
+                    "description": null,
+                    "completionSignal": "follow-the-handle-a-booking-change-sequence-in-order-read-check-swap-offer-confirm-update-log-completed-0"
+                  },
+                  {
+                    "id": "offer-two-clear-options-fast-and-fair-then-confirm-the-final-choice-in-writing-1",
+                    "label": "Offer two clear options fast and fair, then confirm the final choice in writing.",
+                    "description": null,
+                    "completionSignal": "offer-two-clear-options-fast-and-fair-then-confirm-the-final-choice-in-writing-completed-1"
+                  },
+                  {
+                    "id": "protect-peak-buffers-3-00-pm-5-00-pm-and-check-skill-match-before-any-staff-swap-2",
+                    "label": "Protect peak buffers (3:00 PM–5:00 PM) and check skill match before any staff swap.",
+                    "description": null,
+                    "completionSignal": "protect-peak-buffers-3-00-pm-5-00-pm-and-check-skill-match-before-any-staff-swap-completed-2"
+                  },
+                  {
+                    "id": "update-the-one-true-calendar-notify-staff-and-front-desk-and-log-the-reason-3",
+                    "label": "Update the one true calendar, notify staff and front desk, and log the reason.",
+                    "description": null,
+                    "completionSignal": "update-the-one-true-calendar-notify-staff-and-front-desk-and-log-the-reason-completed-3"
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "Primary-school level"
+              },
+              "description": "Practice a live message with a customer who wants to move an appointment near peak time. Learn to offer two fair options, confirm the choice, and update the day plan."
+            }
+          ],
+          "description": "Respond to a customer who needs to change time. Protect revenue and service quality."
+        },
+        {
+          "goal": "Hold a short, kind coaching talk that leads to one clear improvement step.",
+          "name": "Coach for Quality and Timing",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Manage a Small Service Team — Coach for Quality and Timing",
+              "markdown": "## Welcome to Your First Coaching Task: Coach for Quality and Timing\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Personal Service Manager\" purpose=\"Support staff to deliver on-time, quality service using short talks, clear goals, and follow-up.\" %}\nMeet Alex Morgan, Personal Service Manager at Harbor View Spa.\n\nYou guide a small team so services start and end on time.\n\nYou keep quality steady while the day moves fast.\n{% /role_snapshot %}\n\nAs a manager, your purpose comes first. You help the team serve well and on time.\n\nSteps you use today:\n\n1. Gather facts.\n2. Pick one focus area.\n3. Hold a short, kind talk.\n4. Agree on one change.\n5. Follow up.\n\nYour goal: run a calm, clear coaching talk that leads to one real improvement.\n\n> \"Facts first. One clear step. Check back soon.\"\n\n{% callout type=\"info\" title=\"Why facts help\" %}\nFacts and exact times lower stress. They keep the talk fair, not personal. This builds trust.\n{% /callout %}\n\n![Manager coaching staff one-on-one](https://images.unsplash.com/photo-1551836022-4c4c79ecde51)\n\n![Clipboard checklist at a service station](https://images.unsplash.com/photo-1519389950473-47ba0277781c)\n\n---\n\n## How the Day Flows\n\n{% day_flow title=\"A Typical Service Day at Harbor View Spa\" %}\n1. 7:30 AM — Arrive, open rooms, and do a 5-minute prep check.\n2. 9:10 AM — Notice a delay or a client wait. Note the time.\n3. 1:15 PM — Check facts: booking, start/end times, and cause.\n4. 3:00 PM — Hold a 10-minute coaching talk in a quiet corner.\n5. 3:15 PM — Write a 3-sentence follow-up note.\n6. Next shift — Check progress and thank the staff member.\n{% /day_flow %}\n\nOutside the tag, here are two quick reminders:\n\n- Keep talks short: about 10 minutes.\n- Tie the change to time or quality.\n\nOrdered steps you can use any day:\n\n1. Say the purpose.\n2. Share the timeline.\n3. Ask their view.\n4. Agree on one step.\n5. Set a check-in time.\n\n## Explain the Key Ideas\n\nWhen we say **coaching**, we mean a short talk that helps someone improve one thing.\n\nA **check-in** is a set time to see how the change is going.\n\nThe **root cause** is the main reason a problem happened.\n\n**Prep** means the setup before service starts.\n\n**Pacing** means how fast work moves through the steps.\n\nA **handoff** is the clear finish of one step and the start of the next.\n\nA **metric** is a simple number you can track.\n\nA **follow-up** is a short note and a time to review.\n\n{% term_cards title=\"Key Service Terms\" %}\n- **Coaching** — A short talk to help improve one thing.\n- **Check-in** — A set time to see progress.\n- **Root cause** — The main reason the delay happened.\n- **Prep** — Setup done before service starts.\n- **Pacing** — Speed across the steps of the service.\n- **Handoff** — Clear end of one step and start of the next.\n- **Metric** — A number that shows change.\n- **Follow-up** — A note and a time to review.\n{% /term_cards %}\n\n## Example: A Delay After a Facial\n\n{% scenario_walkthrough title=\"Coach After a 20-Minute Overrun\" scenario=\"A 60-minute facial ran 20 minutes over. The next client waited. Slow setup and missing tools caused the delay. Staff member is open to help.\" %}\n1. Start with purpose and care: \"I want to support you so your facials end on time.\"\n2. State facts with times and impact: \"The 10:00 AM facial ended at 11:20 AM, so the 11:15 AM client waited 5 minutes.\"\n3. Ask for their view: \"What slowed setup? What was missing?\"\n4. Pick one focus: prep, pacing, or handoff. Choose prep.\n5. Agree on one step and metric: Use a 6-item prep checklist; target room ready 5 minutes before start for the next 3 facials.\n6. Set support and check-in: Place tools in one bin; meet at 3:30 PM tomorrow to review.\n7. Thank and log: \"Thanks for working on this. I’ll write our plan now.\"\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Kind Coaching: Do and Don't\" %}\n**Do:**\n- Use times and facts.\n- Choose one change.\n- Tie the change to a number.\n- Thank them and write a short note.\n\n**Don't:**\n- Blame or guess.\n- Stack many actions.\n- Use vague goals like \"do better.\"\n- Skip the check-in.\n{% /do_dont %}\n\n## Quick Reference Table\n\nHere is a small table you can use during your shift.\n\n| Focus Area | Simple Action | Metric |\n|---|---|---|\n| Prep | Use a 6-item checklist before each service | Room ready 5 min early |\n| Pacing | Set a visual timer to 50 min for a 60-min facial | Finish within 60 min |\n| Handoff | Say \"Room is reset and stocked\" before the next booking | No delays at start |\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which single focus area would you choose first if setup was slow and tools were missing?\" %}\nThink about the example and your day flow.\n{% /checkpoint %}\n\n{% spotlight title=\"Key Insight\" eyebrow=\"One step wins\" %}\nOne clear step is easier to do today than five. It also shows results faster.\n{% /spotlight %}\n\n{% stat label=\"Coaching talk length\" value=\"~10 minutes\" trend=\"up\" /%}\n\n{% cta href=\"#practice\" label=\"Ready to Practice the Talk\" /%}",
+              "description": "First-day orientation for Personal Service Managers at a small spa. Plan a short, kind coaching talk after a delay using facts, one clear step, and a follow-up."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Coach for Quality and Timing — Choice Practice",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1-root-cause",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s1-o1",
+                        "image": "https://images.unsplash.com/photo-1551836022-4c4c79ecde51",
+                        "label": "Share exact times and what happened"
+                      },
+                      {
+                        "id": "s1-o2",
+                        "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                        "label": "Start with blame to show it is serious"
+                      },
+                      {
+                        "id": "s1-o3",
+                        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+                        "label": "Give five actions to try at once"
+                      },
+                      {
+                        "id": "s1-o4",
+                        "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+                        "label": "Skip to a warning with no details"
+                      }
+                    ],
+                    "question": "What is the fair first move in a short coaching talk after a delay?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s1-o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2-pick-focus",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s2-o1",
+                        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+                        "label": "Prep: use a short checklist"
+                      },
+                      {
+                        "id": "s2-o2",
+                        "image": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61",
+                        "label": "Pacing: talk faster with clients"
+                      },
+                      {
+                        "id": "s2-o3",
+                        "image": "https://images.unsplash.com/photo-1481887328591-3e277f9473dc",
+                        "label": "Handoff: announce the next start"
+                      },
+                      {
+                        "id": "s2-o4",
+                        "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+                        "label": "Add two more services today"
+                      }
+                    ],
+                    "question": "Setup was slow and tools were missing. What single focus should you choose first?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s2-o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3-one-clear-step",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s3-o1",
+                        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+                        "label": "Use a 6‑item prep checklist; room ready 5 min early"
+                      },
+                      {
+                        "id": "s3-o2",
+                        "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+                        "label": "Tell them “do better” and move on"
+                      },
+                      {
+                        "id": "s3-o3",
+                        "image": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61",
+                        "label": "Change three things: new products, new music, new script"
+                      },
+                      {
+                        "id": "s3-o4",
+                        "image": "https://images.unsplash.com/photo-1481887328591-3e277f9473dc",
+                        "label": "No metric; trust it will fix itself"
+                      }
+                    ],
+                    "question": "Pick the best single next step with a metric after a 60‑minute facial ran 20 minutes over.",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s3-o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Explain → Example → Ask. Use facts and times. Choose one change, not five. Set a metric and a check-in."
+              },
+              "description": "Purpose: Practice picking the best single coaching action after a delay. Steps: Read the question, review the options, and choose the best one. Goal: Coach for one clear change that improves timing and quality at Harbor"
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Coach for Quality and Timing — Tag Your Coaching Notes",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-fact",
+                    "name": "Fact-based",
+                    "color": "#0B7",
+                    "bgColor": "#E6FFF6",
+                    "borderColor": "#0B7",
+                    "description": "Uses exact times, counts, or observed steps. No blame."
+                  },
+                  {
+                    "id": "bin-opinion",
+                    "name": "Opinion-based",
+                    "color": "#C60",
+                    "bgColor": "#FFF5E6",
+                    "borderColor": "#C60",
+                    "description": "Feels or guesses. Vague words. Not measured."
+                  },
+                  {
+                    "id": "bin-action",
+                    "name": "Actionable next step",
+                    "color": "#1565C0",
+                    "bgColor": "#E7F1FF",
+                    "borderColor": "#1565C0",
+                    "description": "One clear change with a metric or time to check."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-1",
+                    "name": "The 10:00 AM facial ended at 11:20 AM. The 11:15 AM client waited 5 minutes.",
+                    "binId": "bin-fact",
+                    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c"
+                  },
+                  {
+                    "id": "item-2",
+                    "name": "Setup was slow because tools were missing from the room at start.",
+                    "binId": "bin-fact",
+                    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c"
+                  },
+                  {
+                    "id": "item-3",
+                    "name": "Use a 6-item prep checklist. Target: room ready 5 minutes before start for the next 3 facials.",
+                    "binId": "bin-action",
+                    "image": "https://images.unsplash.com/photo-1551836022-4c4c79ecde51"
+                  },
+                  {
+                    "id": "item-4",
+                    "name": "Place facial tools in one labeled bin after each service to speed prep.",
+                    "binId": "bin-action",
+                    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c"
+                  },
+                  {
+                    "id": "item-5",
+                    "name": "Let’s meet at 3:30 PM tomorrow to check progress on room-ready time.",
+                    "binId": "bin-action",
+                    "image": "https://images.unsplash.com/photo-1551836022-4c4c79ecde51"
+                  },
+                  {
+                    "id": "item-6",
+                    "name": "I think you just need to try harder next time.",
+                    "binId": "bin-opinion",
+                    "image": "https://images.unsplash.com/photo-1551836022-4c4c79ecde51"
+                  },
+                  {
+                    "id": "item-7",
+                    "name": "Set a visual timer to 50 minutes during a 60-minute facial to support pacing.",
+                    "binId": "bin-action",
+                    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c"
+                  },
+                  {
+                    "id": "task-3-item-8",
+                    "name": "Use facts, not blame",
+                    "binId": "bin-opinion",
+                    "image": "checklist on clipboard"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit your sorted coaching notes",
+                  "itemsHeading": "Drag each note into the best bin",
+                  "emptyStateMessage": "No items yet. Review each note and place it by type."
+                },
+                "helpTip": "Explain -> Example -> Ask. Explain: Facts and times come first. Example: “The 10:00 AM facial ended at 11:20 AM.” Ask: Which bin does this go in?"
+              },
+              "description": "Purpose: Sort each coaching note into the right bucket so your message is clear, fair, and leads to action. Steps: Read each note, decide if it is a fact, an opinion, or a clear next step, then place it in the matching b"
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Coach for Quality and Timing — 1:1 Talk After a Delay",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 600
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "facts_first",
+                    "weight": 1,
+                    "description": "Opens with purpose. Shares start/end times and impact without blame."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "single_focus",
+                    "weight": 1,
+                    "description": "Selects the right focus based on the delay cause. Avoids stacking actions."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "metric_link",
+                    "weight": 1,
+                    "description": "Names a clear step and a metric (e.g., finish within 60 min; room ready 5 min early)."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "follow_up",
+                    "weight": 1,
+                    "description": "Sets a check-in time and mentions a short follow-up note."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "tone_kind",
+                    "weight": 1,
+                    "description": "Uses supportive wording. Stays within a 10-minute talk frame."
+                  }
+                ],
+                "persona": {
+                  "name": "Harbor View Spa Manager",
+                  "role": "Personal Service Manager in a 1:1 coaching talk",
+                  "style": "Warm, clear, step-by-step. Uses facts, not blame. Keeps focus on quality and timing.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "You just finished a shift. A 60-minute facial ran 20 minutes over. The next client waited 5 minutes. You will coach the staff member in a private 10-minute check-in.",
+                  "setting": "Harbor View Spa, quiet corner at 3:00 PM after the overrun. You aim for steady quality and on-time service.",
+                  "summary": "Use the Coach for Quality and Timing sequence. Start with purpose, share facts and exact times, ask their view, choose one focus (prep, pacing, or handoff), agree on one clear action and a metric, set a check-in time, and thank them. Write a short follow-up note."
+                },
+                "difficulty": "Beginner",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "Explain purpose and facts first",
+                    "description": "State your purpose and share exact times before anything else.",
+                    "completionSignal": "Learner names purpose and cites times fairly."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Agree on one action and metric",
+                    "description": "Pick one focus (prep, pacing, or handoff). Tie it to a simple number.",
+                    "completionSignal": "Learner selects one focus and a clear metric."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Schedule a follow-up",
+                    "description": "Set a check-in time (next shift or a set time like 3:30 PM tomorrow).",
+                    "completionSignal": "Learner names a follow-up time."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for coach for quality and timing",
+                    "description": "Choose the next step that keeps quality steady and services on time.",
+                    "completionSignal": "Learner states one practical next step for the manager."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "Primary-school level"
+              },
+              "description": "Practice a short, kind coaching talk after a service overran at Harbor View Spa. Use facts and times. Choose one focus. Agree on one step and a simple metric. Set a follow-up."
+            }
+          ],
+          "description": "Coach a team member after a delay. Use facts, set a plan, and follow up."
+        }
+      ],
+      "session": {
+        "goal": "Help a new personal service manager plan the day, solve a customer schedule issue, and coach staff for reliable service.",
+        "name": "Manage a Small Service Team",
+        "role": "Personal Service Managers",
+        "cluster": "Management & Business",
+        "description": "Practice planning a service day, handling a booking change, and coaching a team member. Learn clear steps to run daily operations."
+      }
+    }
+  }
+}

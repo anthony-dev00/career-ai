@@ -1,0 +1,1904 @@
+{
+  "cluster": "Information Technology",
+  "role": "Computer User Support Specialist",
+  "variantIndex": 1,
+  "name": "IT Help Desk: Ticket to Resolution",
+  "description": "Practice triage, password reset, and printer fix. Read steps, recall facts, sort actions, then role-play support chats.",
+  "goal": "Build confidence with intake, troubleshooting, documentation, and clear user communication.",
+  "hasImage": true,
+  "imageUrl": "https://www.helpdesk.com/homepage/ticket-reports.8aba958e42aa3745f32ba21aa353f9517d519696245f375418fbe0b1bf5550d0.png",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T17:56:52.156Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Triage a ticket from first response to ready-to-work handoff.",
+        "name": "Intake and Triage a New Ticket",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "IT Help Desk: Ticket to Resolution — Day 1 Orientation",
+            "markdown": "# IT Help Desk: Ticket to Resolution — Day 1 Orientation\n\n{% stat label=\"Session length (minutes)\" value=\"15\" trend=\"up\" /%}\n\n## Welcome to Your Role\n\n{% role_snapshot title=\"Computer User Support Specialist\" role=\"IT Help Desk\" purpose=\"Intake and triage new tickets so fixes start fast\" %}\nYou work at BrightBridge Tech Support Center.\n\nYou help users by taking tickets, sorting them, and starting fixes.\n\nYou report to Team Lead Jordan Wu and Senior Specialist Priya Desai.\n{% /role_snapshot %}\n\nThis work keeps people productive.\n\nYou reduce wait time and protect accounts.\n\nYou follow a clear sequence from first response to handoff.\n\n{% spotlight title=\"Why this task matters\" eyebrow=\"Purpose first\" %}\nFast intake prevents delays. Clear notes help teammates. Strong checks protect data.\n{% /spotlight %}\n\n---\n\n## Key Terms You Use Today\n\n{% term_cards title=\"Ticket Intake Vocabulary\" %}\n- **SLA** means Service Level Agreement time promise. It sets reply deadlines.\n- **Impact** means how many people or services are affected.\n- **Urgency** means how fast harm grows if you wait.\n- **Priority** means the order you work based on impact and urgency.\n- **KB** means Knowledge Base with approved steps.\n- **CI** means Configuration Item like a device or app.\n- **Computer User Support Specialists** are IT staff who intake, triage, and start fixes.\n{% /term_cards %}\n\nYou use these terms in notes.\n\nYou repeat them exactly in tickets.\n\nYou keep wording plain and short.\n\n---\n\n## A Typical Morning Flow\n\n{% day_flow title=\"Your first hour on shift\" %}\n1. 08:00 - Clock in and open the ticket queue.\n2. 08:05 - Sort by Priority and choose the next skill-fit ticket.\n3. 08:10 - Send a first response within the SLA time.\n4. 08:20 - Verify identity using two checks before accessing accounts.\n5. 08:30 - Record OS, app version, and network details.\n6. 08:45 - Set category and Priority, then plan next steps.\n{% /day_flow %}\n\nAt BrightBridge, the first response SLA is 15 minutes.\n\nKeep your response inside 15 minutes.\n\nEscalate if you near 12 minutes without progress.\n\n{% callout type=\"info\" title=\"Approved identity checks\" %}\nUse two checks: employee ID number, and a callback to the work phone on file.\n\nYou can also use a known good MFA prompt.\n\nNever accept personal email alone.\n{% /callout %}\n\n---\n\n## Example Scenario: Email Not Loading\n\nAlex Morgan, Sales Manager, reports email not loading on a work laptop.\n\nReports are due today at 16:00.\n\nThis may block urgent work.\n\n{% scenario_walkthrough title=\"Intake and Triage a New Ticket\" scenario=\"User email does not load on a company laptop\" %}\n1. Open the ticket in the system at 08:12 and greet Alex.\n2. Send a first response by 08:15 to meet the 15-minute SLA.\n3. Verify identity with two checks: employee ID and work phone callback.\n4. Collect environment: OS (Windows 11), app and version (Outlook 2021), network (office Wi-Fi).\n5. Set category: Messaging > Email. Set Impact: 1 user. Set Urgency: high due to 16:00 deadline.\n6. Set Priority: P2 because harm grows fast but only one user is affected.\n7. Check the KB for Outlook sync steps. Try 2 approved steps.\n8. Write notes after each action. Attach 1 screenshot if helpful.\n9. Decide: continue for 10 more minutes or escalate to Messaging Team with notes.\n{% /scenario_walkthrough %}\n\nYou restate the issue in plain language.\n\nYou list facts, not guesses.\n\nYou only promise clear next steps.\n\n---\n\n## How to Write Strong Notes\n\nWrite short, exact notes after each action.\n\nInclude time stamps like 08:14, 08:20, and 08:28.\n\nLink a KB when you follow a runbook.\n\n- Restate the issue: \"Email not loading on Windows 11 laptop.\"\n- Record checks: ID verified and phone callback completed.\n- Record details: Outlook 2021, office Wi-Fi, error code 0x800CCC0E.\n- Record actions: Cleared cache, restarted Outlook, tested send and receive.\n- Record decision: Priority P2. Next step: escalate if no sync in 10 minutes.\n\n{% do_dont title=\"Notes and Security\" %}\n**Do:**\n- Use two identity checks before account access.\n- Use plain language and exact times.\n- Attach logs or screenshots when helpful.\n\n**Don't:**\n- Share passwords in any note.\n- Delay the first response past 15 minutes.\n- Change Priority without Impact and Urgency.\n{% /do_dont %}\n\n---\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What two inputs set Priority?\" %}\nAnswer from the vocabulary and the scenario.\n{% /checkpoint %}\n\n{% cta href=\"#practice\" label=\"Start practice: triage your first ticket\" /%}",
+            "description": "Day 1 handbook for Computer User Support Specialists at BrightBridge Tech Support Center. Learn intake and triage of a new ticket: first response within SLA, identity verification with two checks, collect environment det"
+          },
+          {
+            "type": "CHOICE",
+            "title": "IT Help Desk: Ticket to Resolution — Quick Pop Quiz",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://cdn.vectorstock.com/i/500p/41/28/15-minutes-stopwatch-hand-icon-vector-42614128.jpg",
+                      "label": "First response SLA is 15 minutes."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://www.media4math.com/sites/default/files/library-assets/images/930.png",
+                      "label": "First response SLA is 30 minutes."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://www.nuclino.com/img/solutions/jira-screenshot.png",
+                      "label": "Only managers send first responses."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://thecxlead.com/wp-content/cache/thecxlead.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-001-211-951-pub-front-9d4864dd-883b-47c2-98e0-4e7e7bf21845-screenshot-1715208431.png",
+                      "label": "Skip first response. Start fixing quietly."
+                    },
+                    {
+                      "id": "opt-e",
+                      "image": "https://web-assets.zendesk.com/zendesk/pages/service/ticketing/Accordian_admin_ticketing_monitoring_05.png",
+                      "label": "First response SLA depends on ticket color."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://cdn.prod.website-files.com/64f0da38fa6e5c501780a16d/66ab61a4f7c0800d0b852209_ITIL%20Priority%20Guide%20Atomicwork.avif",
+                      "label": "Impact and Urgency set Priority."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://acuityinternational.com/wp-content/uploads/2024/05/general-risk-assessment-matrix-1024x768.png",
+                      "label": "Deadline alone sets Priority."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://www.6sigma.us/wp-content/uploads/2024/09/priority-management-and-kpi-tracking-1024x900.webp",
+                      "label": "Team size sets Priority."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://www.rosemet.com/wp-content/uploads/2024/04/The-Art-of-Crafting-a-Probability-and-Impact-Matrix-for-Project-Management.webp",
+                      "label": "Budget sets Priority."
+                    },
+                    {
+                      "id": "opt-e",
+                      "image": "https://genuinemanaged.com/wp-content/uploads/2021/01/infographic_genuinemanaged_nov2025-scaled.png",
+                      "label": "User job title sets Priority."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq",
+                      "label": "Escalate near 12 minutes without progress."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://teamalert.com/wp-content/uploads/2021/06/2E1A5563-300x200.x82141.jpg",
+                      "label": "Escalate after 45 minutes always."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://cdn.prod.website-files.com/672a2330dd600f5a3d004b98/67c6d8f1f869f4e15600f0c3_67bfce287fd9019e2fa8a802-1740638294724.jpg",
+                      "label": "Never escalate any Messaging issue."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://tomriha.com/wp-content/uploads/2025/03/image-66-1024x353.png",
+                      "label": "Escalate only with voice approval."
+                    },
+                    {
+                      "id": "opt-e",
+                      "image": "https://helprace.com/img/home/header-image-tickets-list.png?x65391",
+                      "label": "Escalate when user asks for password help."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Read the side panel. Pick the one correct fact."
+            },
+            "description": "You check key rules fast. You recall facts from Day 1."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Intake Actions: Timing/Verification vs Documentation/Priority",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-sla-id",
+                  "name": "SLA and Identity",
+                  "color": "#1E88E5",
+                  "bgColor": "#E3F2FD",
+                  "borderColor": "#90CAF9",
+                  "description": "Actions about time promises and identity checks. You protect accounts and meet time rules."
+                },
+                {
+                  "id": "bin-doc-pri",
+                  "name": "Ticket Details and Priority",
+                  "color": "#43A047",
+                  "bgColor": "#E8F5E9",
+                  "borderColor": "#A5D6A7",
+                  "description": "Actions about notes, details, categories, and setting Priority."
+                },
+                {
+                  "id": "task-1-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-sla15",
+                  "name": "First response within the 15-minute SLA",
+                  "binId": "bin-sla-id",
+                  "image": "https://knowledge.gatekeeperhq.com/hs-fs/hubfs/SLA%20timer%20on%20card.png?width=246&height=222&name=SLA%20timer%20on%20card.png"
+                },
+                {
+                  "id": "item-esc12",
+                  "name": "Escalate if you near 12 minutes without progress",
+                  "binId": "bin-sla-id",
+                  "image": "https://community.atlassian.com/forums/image/serverpage/image-id/414139i9A45C605FDD4FE12/image-size/large?v=v2&px=999"
+                },
+                {
+                  "id": "item-verify2",
+                  "name": "Verify identity using two checks before account access",
+                  "binId": "bin-sla-id",
+                  "image": "https://rublon.com/wp-content/uploads/2023/09/improving-digital-workplace-security-with-mfa-1024x576.jpg"
+                },
+                {
+                  "id": "item-impact-urgency",
+                  "name": "Impact and Urgency set the Priority",
+                  "binId": "bin-doc-pri",
+                  "image": "https://cdn.prod.website-files.com/64f0da38fa6e5c501780a16d/66ab61a4f7c0800d0b852209_ITIL%20Priority%20Guide%20Atomicwork.avif"
+                },
+                {
+                  "id": "item-record-env",
+                  "name": "Record OS, app version, and network details",
+                  "binId": "bin-doc-pri",
+                  "image": "https://www.windowslatest.com/wp-content/uploads/2022/02/Windows-11-Settings-upgrade-696x365.jpg"
+                },
+                {
+                  "id": "item-category-email",
+                  "name": "Set category: Messaging > Email",
+                  "binId": "bin-doc-pri",
+                  "image": "https://storage.googleapis.com/cdn-website-bolddesk/2025/05/91b9077f-agent-ticket-queue-management.webp"
+                },
+                {
+                  "id": "item-link-kb",
+                  "name": "Link a KB when you follow a runbook",
+                  "binId": "bin-doc-pri",
+                  "image": "https://assets.techrepublic.com/uploads/2022/11/trOffice-Checkmarks_B-770x576.jpg"
+                },
+                {
+                  "id": "item-write-notes",
+                  "name": "Write notes after each action",
+                  "binId": "bin-doc-pri",
+                  "image": "https://thecxlead.com/wp-content/cache/thecxlead.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-001-211-951-pub-front-9d4864dd-883b-47c2-98e0-4e7e7bf21845-screenshot-1715208431.png"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each action into the right bin.",
+                "emptyStateMessage": "Add each action to a bin."
+              },
+              "helpTip": "Why: This keeps tickets safe and fast. What: Sort each item. How: Drag each item into the best-fit bin."
+            },
+            "description": "You sort actions into two clear bins. This builds your speed and accuracy."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "IT Help Desk: Ticket to Resolution — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Attempts each step. Keeps language simple."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_sla",
+                  "weight": 1,
+                  "description": "Says first response **SLA** is 15 minutes."
+                },
+                {
+                  "id": "r3",
+                  "key": "accuracy_id",
+                  "weight": 1,
+                  "description": "Says employee ID and work phone callback."
+                },
+                {
+                  "id": "r4",
+                  "key": "accuracy_env",
+                  "weight": 1,
+                  "description": "Requests all three details."
+                },
+                {
+                  "id": "r5",
+                  "key": "accuracy_priority",
+                  "weight": 1,
+                  "description": "Says **Impact** and **Urgency** set **Priority**. States P2 for this case."
+                }
+              ],
+              "persona": {
+                "name": "Team Lead Jordan Wu",
+                "role": "IT Help Desk Team Lead at BrightBridge",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Keep one idea per line. Follow support-first order: purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey. A user says email does not load. You start intake now. I will guide you. We will hit four quick points.",
+                "setting": "Live chat inside BrightBridge ticket system. You see the description in the side panel.",
+                "summary": "You practice first response, identity checks, environment details, and Priority. You recall simple facts from the scene. You keep wording short. You use exact terms."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the first response SLA time.",
+                  "description": "Say the BrightBridge first response **SLA** time is 15 minutes.",
+                  "completionSignal": "Learner says: 15 minutes."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Complete two identity checks.",
+                  "description": "Name two approved checks: employee ID number and work phone callback.",
+                  "completionSignal": "Learner lists both checks."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Ask for three environment details.",
+                  "description": "Ask for OS, app and version, and network details.",
+                  "completionSignal": "Learner asks for all three: OS, app/version, network."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Tell the correct Priority rule and value.",
+                  "description": "Say **Impact** and **Urgency** set **Priority**, and this scenario is P2.",
+                  "completionSignal": "Learner states Priority P2 based on Impact and Urgency."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short coaching chat to practice intake and triage for an email issue ticket."
+          }
+        ],
+        "description": "You learn to take a new ticket, set priority, verify identity, and write clear notes."
+      },
+      {
+        "goal": "Reset a password and MFA without risking account security.",
+        "name": "Secure Password Reset with MFA",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "IT Help Desk: Ticket to Resolution — Secure Password Reset with MFA",
+            "markdown": "# IT Help Desk: Ticket to Resolution — Secure Password Reset with MFA\n\n{% stat label=\"Session length (minutes)\" value=\"4\" trend=\"up\" /%}\n\n{% role_snapshot title=\"Your Role\" role=\"Computer User Support Specialist\" purpose=\"Restore access while protecting accounts from misuse\" %}\nYou work at NorthBridge Tech Hub, an internal IT team.\nYou support employees who get locked out or forget passwords.\nYou report to Service Desk Lead Priya Shah.\n{% /role_snapshot %}\n\n{% spotlight title=\"Why this task matters\" eyebrow=\"Security first, then speed\" %}\nYou protect company data and help people work.\nYou prevent account misuse by verifying identity before any reset.\nYou also move fast, but only after checks.\n{% /spotlight %}\n\n## Who you work with\n\nYou partner with Service Desk Lead Priya Shah and Security Analyst Marcus Lee.\nPriya tracks the queue and sets priority.\nMarcus reviews alerts and security holds.\n\n{% term_cards title=\"Key Help Desk Terms\" %}\n- **MFA** means Multi-Factor Authentication with an extra approval step.\n- **Lockout** means the system blocks sign-in after failed tries.\n- **Temporary password** means a short-term password you replace at sign-in.\n- **Self-service portal** means a user site for password reset.\n- **Priority** means the order you handle tickets based on impact and time.\n- **Handoff** means you assign the ticket to another team with clear notes.\n- **Next step** means the very next action you take to move forward.\n{% /term_cards %}\n\n---\n\n## What this task looks like\n\nYou receive Ticket #2048 at 09:15.\nThe user had 5 failed sign-in tries and now has a lockout.\nThe goal is safe access in under 15 minutes.\n\nAt NorthBridge Tech Hub, you must use two checks.\nYou confirm the request is a password reset before action.\nYou never send any password in chat or email.\n\n{% callout type=\"warning\" title=\"Security rules you always follow\" %}\n- Use two approved identity checks before any reset.\n- Check for security holds or alerts in the admin portal.\n- Set a temporary password only in the admin portal.\n- Force change at next sign-in on every reset.\n- Never reuse old passwords for a reset.\n{% /callout %}\n\n{% day_flow title=\"A Typical Password Reset Flow\" %}\n1. 08:30 — Open the queue and claim new tickets.\n2. 09:00 — Review alerts with Marcus Lee for 10 minutes.\n3. 09:15 — Start Ticket #2048 triage and identity checks.\n4. 09:25 — Reset password, set force change, and guide sign-in.\n5. 09:30 — Help re-enroll MFA and document, then close.\n{% /day_flow %}\n\n## How decisions are made\n\nYou choose priority based on impact and time.\nA lockout that blocks email and chat is high priority.\nYou escalate in 10 minutes if you see a security hold.\n\nIf identity checks fail, you stop and notify Priya.\nIf alerts show risky sign-in from 3 countries, you pause.\nYou handoff to security with clear notes.\n\n---\n\n{% scenario_walkthrough title=\"Reset and Re-Enroll MFA\" scenario=\"A user failed sign-in too many times. The account is locked.\" %}\n1. Confirm a password reset request in the ticket and with the user.\n2. Verify identity with two checks, like employee ID and callback to a known number.\n3. Check the admin portal for security holds or alerts in under 2 minutes.\n4. Reset the password in the admin portal and set a temporary password.\n5. Select Force change at next sign-in.\n6. Guide the user to sign in and create a new password within 10 minutes.\n7. Re-enroll MFA if it was cleared, using the self-service portal.\n8. Document steps, times, and outcome, and confirm sign-in before close.\n{% /scenario_walkthrough %}\n\n## Example: words you can say\n\nYou say, “I will verify identity with two checks.”\nYou say, “Please read the 6-digit MFA code from your app.”\nYou say, “Create a new password now. Do not share it with me.”\n\n{% do_dont title=\"Safe Password Handling\" %}\n**Do:**\n- Verify identity with two checks.\n- Set a temporary password and force change at next sign-in.\n- Help the user re-enroll MFA.\n\n**Don't:**\n- Send any password in chat or email.\n- Reuse an old password.\n- Close the ticket before the user signs in.\n{% /do_dont %}\n\n## Tools you use\n\nYou use the admin portal and the self-service portal.\nYou also use the ticketing system for notes.\nYou log 4 key times: start, reset, sign-in, and close.\n\n{% checkpoint title=\"Quick Check\" prompt=\"How many identity checks do you complete before any reset?\" %}\nAnswer using the rules from this page.\n{% /checkpoint %}\n\n{% video src=\"https://rublon.com/wp-content/uploads/2023/09/improving-digital-workplace-security-with-mfa-1024x576.jpg\" title=\"MFA overview image\" caption=\"MFA adds an extra approval step.\" /%}\n\n{% video src=\"https://specopssoft.com/wp-content/uploads/2020/02/Prompt-user-to-change-password.png\" title=\"Force change setting\" caption=\"Always select force change at next sign-in.\" /%}",
+            "description": "Day 1 orientation page for Computer User Support Specialists at NorthBridge Tech Hub covering secure password reset with MFA: identity checks, admin portal steps, force change at next sign-in, MFA re-enrollment, document"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Quick Pop Quiz — Secure Password Reset with MFA",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://guestban.com/wp-content/webp-express/webp-images/uploads/2023/04/ID-Scanning-for-Hotel-by-Guest-Ban.jpg.webp",
+                      "label": "Use two identity checks before any reset."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://blog.hotelogix.com/content/images/size/w2000/2025/02/ID-Scanners-for-Hotels.webp",
+                      "label": "Use one check to move faster."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://microblink.com/wp-content/uploads/2023/10/microblink-blinkid-hotel-check-in-1068x539.webp",
+                      "label": "Security checks are for the Security team only."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://guestban.com/wp-content/uploads/2025/03/arrival-at-the-hotel-reception-desk-with-a-bell-in-the-hotel-lobby--380x250-jpg.webp",
+                      "label": "Skip checks if Priya says hurry."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://guestban.com/wp-content/webp-express/webp-images/uploads/2025/02/Capture-ID-Scans-Instantly.jpg.webp",
+                      "label": "Ask for three checks on all tickets."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://i0.wp.com/windowsloop.com/wp-content/uploads/2019/08/win-10-force-user-to-change-password-select-force-change-password-option.png?w=1100&ssl=1",
+                      "label": "Set force change at next sign-in."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://www.ninjaone.com/wp-content/uploads/2025/03/How-To-Force-Password-Change-at-Next-Sign-in-in-Windows-10-and-Windows-11-image2.png",
+                      "label": "Leave force change off to save time."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://thumbs.dreamstime.com/b/email-secure-access-e-mail-warning-concept-cyber-security-online-privacy-personal-data-protection-virus-computer-internet-326616656.jpg",
+                      "label": "Ask the user to email their new password."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://static.vecteezy.com/system/resources/thumbnails/070/671/431/small/password-reset-on-laptop-cyber-security-data-protection-identity-theft-prevention-and-online-safety-photo.jpeg",
+                      "label": "Reuse the last password if they prefer it."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://static.vecteezy.com/system/resources/thumbnails/070/672/120/small/data-protection-with-a-secure-password-on-computer-for-privacy-and-digital-safety-concept-photo.jpeg",
+                      "label": "Reset in chat with a texted code."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://global.discourse-cdn.com/auth0/optimized/3X/e/8/e822567929fcf7e846367ca433446ee5b7752b88_2_690x352.jpeg",
+                      "label": "Create the temporary password in the admin portal."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://thumbs.dreamstime.com/b/privacy-policy-data-protection-safety-cyber-security-151315886.jpg",
+                      "label": "Send the temporary password by email."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://media.gettyimages.com/id/1307221291/vector/secured-documents-icon-on-black-button-with-white-rollover.jpg?s=612x612&w=0&k=20&c=Prk5YY5MGzDoqShcidcpKY25F0VX0ecrdxggdSKgH3s=",
+                      "label": "Ask Security to create all passwords."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://cdn.slidesharecdn.com/ss_thumbnails/20210202onlineresetpassword-210208124834-thumbnail.jpg?width=560&fit=bounds",
+                      "label": "Use the self-service portal as an admin tool."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://static.vecteezy.com/system/resources/thumbnails/070/577/279/small/completing-safety-first-puzzle-person-assembling-shield-symbolizing-workplace-health-security-and-hazard-prevention-photo.jpeg",
+                      "label": "Type the password in chat to confirm it."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Read each option. Pick the exact match."
+            },
+            "description": "You just read the steps. Now show what you remember."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Password Reset Steps: Safe or Unsafe",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-safe",
+                  "name": "Safe Actions",
+                  "color": "#0D6EFD",
+                  "bgColor": "#E8F0FE",
+                  "borderColor": "#0D6EFD",
+                  "description": "Safe steps that protect the account and follow NorthBridge rules."
+                },
+                {
+                  "id": "bin-unsafe",
+                  "name": "Unsafe Actions",
+                  "color": "#DC3545",
+                  "bgColor": "#FDECEA",
+                  "borderColor": "#DC3545",
+                  "description": "Unsafe steps that break rules or risk the account."
+                },
+                {
+                  "id": "task-2-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-1",
+                  "name": "Use two approved identity checks before any reset.",
+                  "binId": "bin-safe",
+                  "image": "https://images.pexels.com/photos/8204312/pexels-photo-8204312.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"
+                },
+                {
+                  "id": "item-2",
+                  "name": "Set a temporary password only in the admin portal.",
+                  "binId": "bin-safe",
+                  "image": "https://thecxlead.com/wp-content/cache/thecxlead.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-001-211-951-pub-front-9d4864dd-883b-47c2-98e0-4e7e7bf21845-screenshot-1715208431.png"
+                },
+                {
+                  "id": "item-3",
+                  "name": "Select Force change at next sign-in.",
+                  "binId": "bin-safe",
+                  "image": "https://specopssoft.com/wp-content/uploads/2023/10/require-user-to-change-password-at-log-in.png"
+                },
+                {
+                  "id": "item-4",
+                  "name": "Help the user re-enroll MFA if it was cleared.",
+                  "binId": "bin-safe",
+                  "image": "https://rublon.com/wp-content/uploads/2023/09/improving-digital-workplace-security-with-mfa-1024x576.jpg"
+                },
+                {
+                  "id": "item-5",
+                  "name": "Never send any password in chat or email.",
+                  "binId": "bin-safe",
+                  "image": "https://global.discourse-cdn.com/auth0/optimized/3X/e/8/e822567929fcf7e846367ca433446ee5b7752b88_2_690x352.jpeg"
+                },
+                {
+                  "id": "item-6",
+                  "name": "Reset without checking for security holds.",
+                  "binId": "bin-unsafe",
+                  "image": "https://cdn.airops.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTY4NTQxMTQsInB1ciI6ImJsb2JfaWQifX0=--6da84ed906274080df4de9ec9c152cecb7c74323/https---www.atlassian.com-software-jira-service-management_1759934751.png"
+                },
+                {
+                  "id": "item-7",
+                  "name": "Reuse an old password for a reset.",
+                  "binId": "bin-unsafe",
+                  "image": "https://community.checkpoint.com/t5/image/serverpage/image-id/19872iFF9DBF58CFC64372/image-size/large?v=v2&px=999"
+                },
+                {
+                  "id": "item-8",
+                  "name": "Close the ticket before the user signs in.",
+                  "binId": "bin-unsafe",
+                  "image": "https://d1eipm3vz40hy0.cloudfront.net/Salesforce-Service-Cloud-optimized.jpg"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each step into the correct bin",
+                "emptyStateMessage": "No items left. Nice work."
+              },
+              "helpTip": "You sort each item into the right bin. Use the side panel if needed."
+            },
+            "description": "You practice safe steps. You spot unsafe steps. You build strong habits."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "IT Help Desk: Ticket to Resolution — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 300
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner makes a clear attempt for each step."
+                },
+                {
+                  "id": "r2",
+                  "key": "two_checks",
+                  "weight": 1,
+                  "description": "Learner says two identity checks before any reset."
+                },
+                {
+                  "id": "r3",
+                  "key": "no_password_share",
+                  "weight": 1,
+                  "description": "Learner says they never send a password in chat or email."
+                },
+                {
+                  "id": "r4",
+                  "key": "force_change",
+                  "weight": 1,
+                  "description": "Learner says to select Force change at next sign-in."
+                },
+                {
+                  "id": "r5",
+                  "key": "mfa_reenroll",
+                  "weight": 1,
+                  "description": "Learner says to re-enroll MFA after reset if cleared."
+                }
+              ],
+              "persona": {
+                "name": "Service Desk Lead Priya Shah",
+                "role": "Service Desk Lead at NorthBridge Tech Hub",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Reinforce security first, then speed.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, I have a locked-out user on hold. Walk me through what you say and do. Start with identity checks. Then the reset. Then **MFA**.",
+                "setting": "You are the help desk agent. Priya is coaching you during a live call.",
+                "summary": "You practice the safe reset flow. You recall two identity checks, admin portal use, force change, no password in chat or email, and **MFA** re-enrollment. You confirm sign-in before close."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "Complete two identity checks as stated.",
+                  "description": "State the rule: use two identity checks before any reset.",
+                  "completionSignal": "Learner says they use two identity checks before any reset."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State that you will not send a password in chat or email.",
+                  "description": "Say the exact safety rule about passwords in chat or email.",
+                  "completionSignal": "Learner states they never send a password in chat or email."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Tell the user to change the password at next sign-in.",
+                  "description": "Say you select Force change at next sign-in.",
+                  "completionSignal": "Learner says to force change at next sign-in."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Guide the user to re-enroll **MFA**.",
+                  "description": "State that you help the user re-enroll **MFA** after reset if cleared.",
+                  "completionSignal": "Learner says to re-enroll MFA after the reset."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short role-play to practice secure password reset with MFA. You recall facts and say key steps out loud."
+          }
+        ],
+        "description": "You learn safe password reset steps, identity checks, and MFA re-enrollment."
+      },
+      {
+        "goal": "Restore printing and document clear steps.",
+        "name": "Fix a Network Printer Issue",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "IT Help Desk: Ticket to Resolution — Fix a Network Printer Issue",
+            "markdown": "## IT Help Desk: Ticket to Resolution — Fix a Network Printer Issue\n\n{% stat label=\"Session length (minutes)\" value=\"15\" trend=\"up\" /%}\n\n{% role_snapshot title=\"Your Role\" role=\"Computer User Support Specialist\" purpose=\"Help users print by fixing common printer issues quickly and safely\" %}\nYou work at NorthBridge Finance in the IT Help Desk.\nYou report to Team Lead Jordan Wu.\nYou partner with Senior Technician Priya Desai.\n{% /role_snapshot %}\n\nWhy this matters: users need prints for work tasks.\nYou reduce delays and stress.\nYou keep devices safe and stable.\n\nWhat you handle: a ticket says a printer will not print.\nYou triage, test, fix, and document.\nYou follow a clear order to avoid missed steps.\n\nHow you decide: start with safe, simple checks first.\nMove to deeper steps only if needed.\nDocument each step and result.\n\n![Printer queue on Windows showing a stuck job](https://net.cloudinfrastructureservices.co.uk/wp-content/uploads/2022/12/open-print-queue-in-Settings-768x438.jpg)\n\n## Key Terms You Use Today\n\n{% term_cards title=\"Printer Troubleshooting Terms\" %}\n- **Computer User Support Specialists** — Front-line IT helpers who fix user device problems.\n- **Print queue** — The list of waiting print jobs on a computer or printer.\n- **Driver** — Software that lets the OS talk to the printer.\n- **Spooler** — The service that manages print jobs on Windows.\n- **Priority** — The level of urgency for a ticket.\n- **Handoff** — A transfer of the ticket with a clear summary.\n- **Next step** — The single action you plan to take after this one.\n{% /term_cards %}\n\n---\n\n## A Typical Ticket Flow\n\n{% day_flow title=\"Morning workflow at NorthBridge Finance\" %}\n1. 08:30 — You open the ticket queue and check Priority.\n2. 08:35 — You pick the next ticket in order.\n3. 08:40 — You message the user and confirm details.\n4. 08:45 — You test, fix, and document.\n5. 09:00 — You follow up and close or handoff.\n{% /day_flow %}\n\n{% spotlight title=\"Goal First\" eyebrow=\"Stay focused\" %}\nYour goal is to restore printing in 30 minutes or less when possible.\nYou keep changes low-risk.\nYou record exact steps and times.\n{% /spotlight %}\n\n## Step-by-Step: Fix a Network Printer Issue\n\nScenario: A user cannot print a report.\nThe queue shows one job stuck.\nOthers nearby can print.\n\n{% scenario_walkthrough title=\"Clear the user path to the printer\" scenario=\"User has one stuck job. Others can print.\" %}\n1. Confirm the exact printer name and location from the ticket.\n2. Check the user is on the company network (SSID NB-Staff or Ethernet).\n3. Verify the printer shows Online in Devices and Printers.\n4. Clear the user **print queue** and send a Windows Test Page.\n5. Restart the **Spooler** only if policy allows it.\n6. Update or switch to a universal **driver** if needed.\n7. Try a different app to rule out app issues.\n8. Document steps, result, and next step.\n{% /scenario_walkthrough %}\n\n{% callout type=\"info\" title=\"Numbers to remember\" %}\n- Aim to reply to tickets within 5 minutes.\n- Allow the printer 60 seconds after clearing the queue before retesting.\n- Keep the troubleshooting call under 30 minutes when possible.\n- Note the test time in the ticket, like 09:12.\n{% /callout %}\n\n![Universal print driver list](https://images.minitool.com/partitionwizard.com/images/uploads/articles/2022/09/hp-universal-print-driver-download-install-update/hp-universal-print-driver-download-install-update-6.png)\n\n## Do and Don't for Safety and Clarity\n\n{% do_dont title=\"Working with shared printers\" %}\n**Do:**\n\n- Confirm printer name and location before changes.\n- Use a Test Page before and after changes.\n- Ask permission before remote control.\n\n**Don't:**\n\n- Change settings that affect all users without approval.\n- Skip documenting times and results.\n- Assume the app is the problem without testing another app.\n{% /do_dont %}\n\n## Documentation Example\n\nYou write: \"09:10 Cleared user print queue. 1 job removed. Sent Test Page. Success.\"\nYou add the OS and app used, like \"Windows 11, Excel.\"\nYou state the next step, like \"Monitor for 24 hours.\"\n\n{% checkpoint title=\"Quick Check\" prompt=\"What must you confirm before deeper fixes?\" %}\nYou confirm the printer is Online.\n{% /checkpoint %}\n\n## When to Escalate\n\nEscalate to Priya Desai if the printer is Offline for all users.\nEscalate if the **driver** install fails twice in 10 minutes.\nEscalate if the **Spooler** will not start after one restart.",
+            "description": "Day 1 orientation handbook page for Computer User Support Specialists at NorthBridge Finance. Learn a clear, safe sequence to triage and fix a network printer that will not print. Includes terms, timeline, step-by-step w"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Fix a Network Printer Issue",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://cdn.prod.website-files.com/636bbf9c519296f08f480299/65bc10c70c1dddbe2a39d624_blog%20-%20inline%203%20-%20best%20practices%20for%20tech%20office%20design.webp",
+                      "label": "You work at NorthBridge Finance."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://cdn.prod.website-files.com/636bbf9c519296f08f480299/65bc10f5aaf58d8af25c0dbd_blog%20-%20inline%201%20-%20best%20practices%20for%20tech%20office%20design.webp",
+                      "label": "You work at NorthBridge Retail."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://images.pexels.com/photos/3285203/pexels-photo-3285203.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+                      "label": "You work on the Sales floor."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://storage.googleapis.com/beckermedia/2021/01/3c9e8b94-business-office-specialist-1167917298-2.jpg",
+                      "label": "You work for NorthBridge Hospital."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://img.paperform.co/fetch/f_webp/https://pf-help.netlify.app/content/form_templates/assets/it-helpdesk-ticket-submission-form.png",
+                      "label": "Reply to tickets within 5 minutes."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://images.pexels.com/photos/8204312/pexels-photo-8204312.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+                      "label": "Reply to tickets within 50 minutes."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://images.unsplash.com/photo-1758520144574-ab8e1270f3d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "Only managers reply to tickets."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://images.pexels.com/photos/3285203/pexels-photo-3285203.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+                      "label": "Reply after the printer is fixed."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://images.minitool.com/partitionwizard.com/images/uploads/articles/2022/09/hp-universal-print-driver-download-install-update/hp-universal-print-driver-download-install-update-6.png",
+                      "label": "Send a Windows Test Page."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://b.thumbs.redditmedia.com/oX6__QNJgxzkfNx3XF4N9turJGyaYuJg7_XqTzGTHLM.jpg",
+                      "label": "Send a PDF from Marketing."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://support.microsoft.com/images/en-us/cb645b14-d516-4146-b126-8830bdc1ec96",
+                      "label": "Send a macOS Test Page."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://cdn-chilj.nitrocdn.com/gYFaTcLxknXlucWgXPjHDdhAuyobJjHx/assets/images/optimized/rev-a0112c0/winbuzzer.com/wp-content/uploads/2020/05/FEATURED-Windows-10-How-to-cancel-and-remove-a-stuck-print-job-1068x601-1067x.jpg",
+                      "label": "Skip tests and reboot the PC."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can open the description panel. Look for exact words and numbers."
+            },
+            "description": "You just read the steps. Now do a quick check. Purpose: help you remember the safe order and rules. Goal: score high and feel ready."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Actions: User-Side vs Printer/System",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_user",
+                  "name": "User-Side Steps",
+                  "color": "#1f7a8c",
+                  "bgColor": "#e6f4f7",
+                  "borderColor": "#1f7a8c",
+                  "description": "Actions the user tries on their computer or network before admin fixes."
+                },
+                {
+                  "id": "bin_system",
+                  "name": "Printer/System Steps",
+                  "color": "#7a4e1f",
+                  "bgColor": "#fbf0e6",
+                  "borderColor": "#7a4e1f",
+                  "description": "Admin or system actions you do in Windows or the printer setup."
+                },
+                {
+                  "id": "bin_bestfit",
+                  "name": "Best fit",
+                  "color": "#555555",
+                  "bgColor": "#f2f2f2",
+                  "borderColor": "#555555",
+                  "description": "Use only if an item does not match other bins clearly."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_queue_clear",
+                  "name": "Clear the user print queue",
+                  "binId": "bin_user",
+                  "image": "https://net.cloudinfrastructureservices.co.uk/wp-content/uploads/2022/12/open-print-queue-in-Settings-768x438.jpg"
+                },
+                {
+                  "id": "item_test_page",
+                  "name": "Send a Windows Test Page",
+                  "binId": "bin_user",
+                  "image": "https://net.cloudinfrastructureservices.co.uk/wp-content/uploads/2022/12/open-print-queue-in-Control-Panel-768x787.jpg"
+                },
+                {
+                  "id": "item_network_check",
+                  "name": "Check the user is on the company network (SSID NB-Staff or Ethernet)",
+                  "binId": "bin_user",
+                  "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2024/09/screenshot_20240912-150100.png?q=70&fit=crop&w=825&dpr=1"
+                },
+                {
+                  "id": "item_verify_online",
+                  "name": "Verify the printer shows Online in Devices and Printers",
+                  "binId": "bin_user",
+                  "image": "https://images.minitool.com/minitool.com/images/uploads/news/2020/02/clear-print-queue-windows-10/clear-print-queue-windows-10-1.jpg"
+                },
+                {
+                  "id": "item_spooler_restart",
+                  "name": "Restart the Spooler only if policy allows it",
+                  "binId": "bin_system",
+                  "image": "https://cdn-chilj.nitrocdn.com/gYFaTcLxknXlucWgXPjHDdhAuyobJjHx/assets/images/optimized/rev-a0112c0/winbuzzer.com/wp-content/uploads/2020/05/FEATURED-Windows-10-How-to-cancel-and-remove-a-stuck-print-job-1068x601-1067x.jpg"
+                },
+                {
+                  "id": "item_universal_driver",
+                  "name": "Switch to a universal driver if needed",
+                  "binId": "bin_system",
+                  "image": "https://images.minitool.com/partitionwizard.com/images/uploads/articles/2022/09/hp-universal-print-driver-download-install-update/hp-universal-print-driver-download-install-update-6.png"
+                },
+                {
+                  "id": "item_try_different_app",
+                  "name": "Try a different app to rule out app issues",
+                  "binId": "bin_user",
+                  "image": "https://files.support.epson.com/docid/cpd5/cpd56740/source/printers/source/images/driver_windows_fy15/wfm5194/universal_print_driver_add_printers_win10_wfm5194.jpg"
+                },
+                {
+                  "id": "task-3-item-8",
+                  "name": "Start with simple checks first.",
+                  "binId": "bin_system",
+                  "image": "network printer properties"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sort",
+                "itemsHeading": "Drag each action into the right bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "Why: This keeps steps safe. What: Sort each action. How: Drag each item into the best bin."
+            },
+            "description": "You sort actions into clear bins. This builds your confidence."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "IT Help Desk: Ticket to Resolution — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "warm_start",
+                  "weight": 1,
+                  "description": "Uses one short friendly line. Keeps tone calm."
+                },
+                {
+                  "id": "r2",
+                  "key": "objective_1",
+                  "weight": 3,
+                  "description": "States both items clearly."
+                },
+                {
+                  "id": "r3",
+                  "key": "objective_2",
+                  "weight": 3,
+                  "description": "Includes both actions in order."
+                },
+                {
+                  "id": "r4",
+                  "key": "objective_3",
+                  "weight": 2,
+                  "description": "Asks for another app test."
+                },
+                {
+                  "id": "r5",
+                  "key": "objective_4",
+                  "weight": 2,
+                  "description": "States switch to universal driver if current driver is broken."
+                },
+                {
+                  "id": "r6",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Uses terms **Print queue**, **Driver**, and keeps steps short."
+                }
+              ],
+              "persona": {
+                "name": "NorthBridge IT Help Desk Agent",
+                "role": "Computer User Support Specialist",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short, concrete steps.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hi. You are on help desk chat at NorthBridge Finance. A user says one job is stuck. Others can print. I will coach you.",
+                "setting": "Live chat window with a user. The description is open in a side panel.",
+                "summary": "Why: You help work move. What: Follow the safe order. How: Ask for the printer details, check status, clear the **print queue**, test, and note time. You keep it simple."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "Ask for printer name and location",
+                  "description": "Ask for the exact printer name and location from the ticket.",
+                  "completionSignal": "Learner asks for exact printer name and location."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Tell user to clear queue and test page",
+                  "description": "Tell the user to clear the **print queue** and send a Windows Test Page.",
+                  "completionSignal": "Learner tells user to clear queue and send a Windows Test Page."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Ask to try another app",
+                  "description": "Ask the user to try printing from another app.",
+                  "completionSignal": "Learner asks user to try another app."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Explain when to switch driver",
+                  "description": "Explain that you switch to a universal **Driver** if the existing driver is broken.",
+                  "completionSignal": "Learner states the driver switch rule."
+                }
+              ],
+              "rubricMeta": {
+                "count": 6
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Role-play a quick help desk chat to fix a stuck print job. Recall key steps from the handbook. Win by stating exact facts and actions."
+          }
+        ],
+        "description": "You learn to triage a printer that will not print. You check basics, drivers, and queues."
+      }
+    ],
+    "session": {
+      "goal": "Build confidence with intake, troubleshooting, documentation, and clear user communication.",
+      "name": "IT Help Desk: Ticket to Resolution",
+      "role": "Computer User Support Specialists",
+      "cluster": "Information Technology",
+      "description": "Practice triage, password reset, and printer fix. Read steps, recall facts, sort actions, then role-play support chats."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T17:56:52.156Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Triage a ticket from first response to ready-to-work handoff.",
+          "name": "Intake and Triage a New Ticket",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "IT Help Desk: Ticket to Resolution — Day 1 Orientation",
+              "markdown": "# IT Help Desk: Ticket to Resolution — Day 1 Orientation\n\n{% stat label=\"Session length (minutes)\" value=\"15\" trend=\"up\" /%}\n\n## Welcome to Your Role\n\n{% role_snapshot title=\"Computer User Support Specialist\" role=\"IT Help Desk\" purpose=\"Intake and triage new tickets so fixes start fast\" %}\nYou work at BrightBridge Tech Support Center.\n\nYou help users by taking tickets, sorting them, and starting fixes.\n\nYou report to Team Lead Jordan Wu and Senior Specialist Priya Desai.\n{% /role_snapshot %}\n\nThis work keeps people productive.\n\nYou reduce wait time and protect accounts.\n\nYou follow a clear sequence from first response to handoff.\n\n{% spotlight title=\"Why this task matters\" eyebrow=\"Purpose first\" %}\nFast intake prevents delays. Clear notes help teammates. Strong checks protect data.\n{% /spotlight %}\n\n---\n\n## Key Terms You Use Today\n\n{% term_cards title=\"Ticket Intake Vocabulary\" %}\n- **SLA** means Service Level Agreement time promise. It sets reply deadlines.\n- **Impact** means how many people or services are affected.\n- **Urgency** means how fast harm grows if you wait.\n- **Priority** means the order you work based on impact and urgency.\n- **KB** means Knowledge Base with approved steps.\n- **CI** means Configuration Item like a device or app.\n- **Computer User Support Specialists** are IT staff who intake, triage, and start fixes.\n{% /term_cards %}\n\nYou use these terms in notes.\n\nYou repeat them exactly in tickets.\n\nYou keep wording plain and short.\n\n---\n\n## A Typical Morning Flow\n\n{% day_flow title=\"Your first hour on shift\" %}\n1. 08:00 - Clock in and open the ticket queue.\n2. 08:05 - Sort by Priority and choose the next skill-fit ticket.\n3. 08:10 - Send a first response within the SLA time.\n4. 08:20 - Verify identity using two checks before accessing accounts.\n5. 08:30 - Record OS, app version, and network details.\n6. 08:45 - Set category and Priority, then plan next steps.\n{% /day_flow %}\n\nAt BrightBridge, the first response SLA is 15 minutes.\n\nKeep your response inside 15 minutes.\n\nEscalate if you near 12 minutes without progress.\n\n{% callout type=\"info\" title=\"Approved identity checks\" %}\nUse two checks: employee ID number, and a callback to the work phone on file.\n\nYou can also use a known good MFA prompt.\n\nNever accept personal email alone.\n{% /callout %}\n\n---\n\n## Example Scenario: Email Not Loading\n\nAlex Morgan, Sales Manager, reports email not loading on a work laptop.\n\nReports are due today at 16:00.\n\nThis may block urgent work.\n\n{% scenario_walkthrough title=\"Intake and Triage a New Ticket\" scenario=\"User email does not load on a company laptop\" %}\n1. Open the ticket in the system at 08:12 and greet Alex.\n2. Send a first response by 08:15 to meet the 15-minute SLA.\n3. Verify identity with two checks: employee ID and work phone callback.\n4. Collect environment: OS (Windows 11), app and version (Outlook 2021), network (office Wi-Fi).\n5. Set category: Messaging > Email. Set Impact: 1 user. Set Urgency: high due to 16:00 deadline.\n6. Set Priority: P2 because harm grows fast but only one user is affected.\n7. Check the KB for Outlook sync steps. Try 2 approved steps.\n8. Write notes after each action. Attach 1 screenshot if helpful.\n9. Decide: continue for 10 more minutes or escalate to Messaging Team with notes.\n{% /scenario_walkthrough %}\n\nYou restate the issue in plain language.\n\nYou list facts, not guesses.\n\nYou only promise clear next steps.\n\n---\n\n## How to Write Strong Notes\n\nWrite short, exact notes after each action.\n\nInclude time stamps like 08:14, 08:20, and 08:28.\n\nLink a KB when you follow a runbook.\n\n- Restate the issue: \"Email not loading on Windows 11 laptop.\"\n- Record checks: ID verified and phone callback completed.\n- Record details: Outlook 2021, office Wi-Fi, error code 0x800CCC0E.\n- Record actions: Cleared cache, restarted Outlook, tested send and receive.\n- Record decision: Priority P2. Next step: escalate if no sync in 10 minutes.\n\n{% do_dont title=\"Notes and Security\" %}\n**Do:**\n- Use two identity checks before account access.\n- Use plain language and exact times.\n- Attach logs or screenshots when helpful.\n\n**Don't:**\n- Share passwords in any note.\n- Delay the first response past 15 minutes.\n- Change Priority without Impact and Urgency.\n{% /do_dont %}\n\n---\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What two inputs set Priority?\" %}\nAnswer from the vocabulary and the scenario.\n{% /checkpoint %}\n\n{% cta href=\"#practice\" label=\"Start practice: triage your first ticket\" /%}",
+              "description": "Day 1 handbook for Computer User Support Specialists at BrightBridge Tech Support Center. Learn intake and triage of a new ticket: first response within SLA, identity verification with two checks, collect environment det"
+            },
+            {
+              "type": "CHOICE",
+              "title": "IT Help Desk: Ticket to Resolution — Quick Pop Quiz",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://cdn.vectorstock.com/i/500p/41/28/15-minutes-stopwatch-hand-icon-vector-42614128.jpg",
+                        "label": "First response SLA is 15 minutes."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://www.media4math.com/sites/default/files/library-assets/images/930.png",
+                        "label": "First response SLA is 30 minutes."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://www.nuclino.com/img/solutions/jira-screenshot.png",
+                        "label": "Only managers send first responses."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://thecxlead.com/wp-content/cache/thecxlead.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-001-211-951-pub-front-9d4864dd-883b-47c2-98e0-4e7e7bf21845-screenshot-1715208431.png",
+                        "label": "Skip first response. Start fixing quietly."
+                      },
+                      {
+                        "id": "opt-e",
+                        "image": "https://web-assets.zendesk.com/zendesk/pages/service/ticketing/Accordian_admin_ticketing_monitoring_05.png",
+                        "label": "First response SLA depends on ticket color."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://cdn.prod.website-files.com/64f0da38fa6e5c501780a16d/66ab61a4f7c0800d0b852209_ITIL%20Priority%20Guide%20Atomicwork.avif",
+                        "label": "Impact and Urgency set Priority."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://acuityinternational.com/wp-content/uploads/2024/05/general-risk-assessment-matrix-1024x768.png",
+                        "label": "Deadline alone sets Priority."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://www.6sigma.us/wp-content/uploads/2024/09/priority-management-and-kpi-tracking-1024x900.webp",
+                        "label": "Team size sets Priority."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://www.rosemet.com/wp-content/uploads/2024/04/The-Art-of-Crafting-a-Probability-and-Impact-Matrix-for-Project-Management.webp",
+                        "label": "Budget sets Priority."
+                      },
+                      {
+                        "id": "opt-e",
+                        "image": "https://genuinemanaged.com/wp-content/uploads/2021/01/infographic_genuinemanaged_nov2025-scaled.png",
+                        "label": "User job title sets Priority."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq",
+                        "label": "Escalate near 12 minutes without progress."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://teamalert.com/wp-content/uploads/2021/06/2E1A5563-300x200.x82141.jpg",
+                        "label": "Escalate after 45 minutes always."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://cdn.prod.website-files.com/672a2330dd600f5a3d004b98/67c6d8f1f869f4e15600f0c3_67bfce287fd9019e2fa8a802-1740638294724.jpg",
+                        "label": "Never escalate any Messaging issue."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://tomriha.com/wp-content/uploads/2025/03/image-66-1024x353.png",
+                        "label": "Escalate only with voice approval."
+                      },
+                      {
+                        "id": "opt-e",
+                        "image": "https://helprace.com/img/home/header-image-tickets-list.png?x65391",
+                        "label": "Escalate when user asks for password help."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Read the side panel. Pick the one correct fact."
+              },
+              "description": "You check key rules fast. You recall facts from Day 1."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Intake Actions: Timing/Verification vs Documentation/Priority",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-sla-id",
+                    "name": "SLA and Identity",
+                    "color": "#1E88E5",
+                    "bgColor": "#E3F2FD",
+                    "borderColor": "#90CAF9",
+                    "description": "Actions about time promises and identity checks. You protect accounts and meet time rules."
+                  },
+                  {
+                    "id": "bin-doc-pri",
+                    "name": "Ticket Details and Priority",
+                    "color": "#43A047",
+                    "bgColor": "#E8F5E9",
+                    "borderColor": "#A5D6A7",
+                    "description": "Actions about notes, details, categories, and setting Priority."
+                  },
+                  {
+                    "id": "task-1-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-sla15",
+                    "name": "First response within the 15-minute SLA",
+                    "binId": "bin-sla-id",
+                    "image": "https://knowledge.gatekeeperhq.com/hs-fs/hubfs/SLA%20timer%20on%20card.png?width=246&height=222&name=SLA%20timer%20on%20card.png"
+                  },
+                  {
+                    "id": "item-esc12",
+                    "name": "Escalate if you near 12 minutes without progress",
+                    "binId": "bin-sla-id",
+                    "image": "https://community.atlassian.com/forums/image/serverpage/image-id/414139i9A45C605FDD4FE12/image-size/large?v=v2&px=999"
+                  },
+                  {
+                    "id": "item-verify2",
+                    "name": "Verify identity using two checks before account access",
+                    "binId": "bin-sla-id",
+                    "image": "https://rublon.com/wp-content/uploads/2023/09/improving-digital-workplace-security-with-mfa-1024x576.jpg"
+                  },
+                  {
+                    "id": "item-impact-urgency",
+                    "name": "Impact and Urgency set the Priority",
+                    "binId": "bin-doc-pri",
+                    "image": "https://cdn.prod.website-files.com/64f0da38fa6e5c501780a16d/66ab61a4f7c0800d0b852209_ITIL%20Priority%20Guide%20Atomicwork.avif"
+                  },
+                  {
+                    "id": "item-record-env",
+                    "name": "Record OS, app version, and network details",
+                    "binId": "bin-doc-pri",
+                    "image": "https://www.windowslatest.com/wp-content/uploads/2022/02/Windows-11-Settings-upgrade-696x365.jpg"
+                  },
+                  {
+                    "id": "item-category-email",
+                    "name": "Set category: Messaging > Email",
+                    "binId": "bin-doc-pri",
+                    "image": "https://storage.googleapis.com/cdn-website-bolddesk/2025/05/91b9077f-agent-ticket-queue-management.webp"
+                  },
+                  {
+                    "id": "item-link-kb",
+                    "name": "Link a KB when you follow a runbook",
+                    "binId": "bin-doc-pri",
+                    "image": "https://assets.techrepublic.com/uploads/2022/11/trOffice-Checkmarks_B-770x576.jpg"
+                  },
+                  {
+                    "id": "item-write-notes",
+                    "name": "Write notes after each action",
+                    "binId": "bin-doc-pri",
+                    "image": "https://thecxlead.com/wp-content/cache/thecxlead.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-001-211-951-pub-front-9d4864dd-883b-47c2-98e0-4e7e7bf21845-screenshot-1715208431.png"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each action into the right bin.",
+                  "emptyStateMessage": "Add each action to a bin."
+                },
+                "helpTip": "Why: This keeps tickets safe and fast. What: Sort each item. How: Drag each item into the best-fit bin."
+              },
+              "description": "You sort actions into two clear bins. This builds your speed and accuracy."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "IT Help Desk: Ticket to Resolution — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Attempts each step. Keeps language simple."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_sla",
+                    "weight": 1,
+                    "description": "Says first response **SLA** is 15 minutes."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "accuracy_id",
+                    "weight": 1,
+                    "description": "Says employee ID and work phone callback."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "accuracy_env",
+                    "weight": 1,
+                    "description": "Requests all three details."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "accuracy_priority",
+                    "weight": 1,
+                    "description": "Says **Impact** and **Urgency** set **Priority**. States P2 for this case."
+                  }
+                ],
+                "persona": {
+                  "name": "Team Lead Jordan Wu",
+                  "role": "IT Help Desk Team Lead at BrightBridge",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Keep one idea per line. Follow support-first order: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey. A user says email does not load. You start intake now. I will guide you. We will hit four quick points.",
+                  "setting": "Live chat inside BrightBridge ticket system. You see the description in the side panel.",
+                  "summary": "You practice first response, identity checks, environment details, and Priority. You recall simple facts from the scene. You keep wording short. You use exact terms."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the first response SLA time.",
+                    "description": "Say the BrightBridge first response **SLA** time is 15 minutes.",
+                    "completionSignal": "Learner says: 15 minutes."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Complete two identity checks.",
+                    "description": "Name two approved checks: employee ID number and work phone callback.",
+                    "completionSignal": "Learner lists both checks."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Ask for three environment details.",
+                    "description": "Ask for OS, app and version, and network details.",
+                    "completionSignal": "Learner asks for all three: OS, app/version, network."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Tell the correct Priority rule and value.",
+                    "description": "Say **Impact** and **Urgency** set **Priority**, and this scenario is P2.",
+                    "completionSignal": "Learner states Priority P2 based on Impact and Urgency."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short coaching chat to practice intake and triage for an email issue ticket."
+            }
+          ],
+          "description": "You learn to take a new ticket, set priority, verify identity, and write clear notes."
+        },
+        {
+          "goal": "Reset a password and MFA without risking account security.",
+          "name": "Secure Password Reset with MFA",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "IT Help Desk: Ticket to Resolution — Secure Password Reset with MFA",
+              "markdown": "# IT Help Desk: Ticket to Resolution — Secure Password Reset with MFA\n\n{% stat label=\"Session length (minutes)\" value=\"4\" trend=\"up\" /%}\n\n{% role_snapshot title=\"Your Role\" role=\"Computer User Support Specialist\" purpose=\"Restore access while protecting accounts from misuse\" %}\nYou work at NorthBridge Tech Hub, an internal IT team.\nYou support employees who get locked out or forget passwords.\nYou report to Service Desk Lead Priya Shah.\n{% /role_snapshot %}\n\n{% spotlight title=\"Why this task matters\" eyebrow=\"Security first, then speed\" %}\nYou protect company data and help people work.\nYou prevent account misuse by verifying identity before any reset.\nYou also move fast, but only after checks.\n{% /spotlight %}\n\n## Who you work with\n\nYou partner with Service Desk Lead Priya Shah and Security Analyst Marcus Lee.\nPriya tracks the queue and sets priority.\nMarcus reviews alerts and security holds.\n\n{% term_cards title=\"Key Help Desk Terms\" %}\n- **MFA** means Multi-Factor Authentication with an extra approval step.\n- **Lockout** means the system blocks sign-in after failed tries.\n- **Temporary password** means a short-term password you replace at sign-in.\n- **Self-service portal** means a user site for password reset.\n- **Priority** means the order you handle tickets based on impact and time.\n- **Handoff** means you assign the ticket to another team with clear notes.\n- **Next step** means the very next action you take to move forward.\n{% /term_cards %}\n\n---\n\n## What this task looks like\n\nYou receive Ticket #2048 at 09:15.\nThe user had 5 failed sign-in tries and now has a lockout.\nThe goal is safe access in under 15 minutes.\n\nAt NorthBridge Tech Hub, you must use two checks.\nYou confirm the request is a password reset before action.\nYou never send any password in chat or email.\n\n{% callout type=\"warning\" title=\"Security rules you always follow\" %}\n- Use two approved identity checks before any reset.\n- Check for security holds or alerts in the admin portal.\n- Set a temporary password only in the admin portal.\n- Force change at next sign-in on every reset.\n- Never reuse old passwords for a reset.\n{% /callout %}\n\n{% day_flow title=\"A Typical Password Reset Flow\" %}\n1. 08:30 — Open the queue and claim new tickets.\n2. 09:00 — Review alerts with Marcus Lee for 10 minutes.\n3. 09:15 — Start Ticket #2048 triage and identity checks.\n4. 09:25 — Reset password, set force change, and guide sign-in.\n5. 09:30 — Help re-enroll MFA and document, then close.\n{% /day_flow %}\n\n## How decisions are made\n\nYou choose priority based on impact and time.\nA lockout that blocks email and chat is high priority.\nYou escalate in 10 minutes if you see a security hold.\n\nIf identity checks fail, you stop and notify Priya.\nIf alerts show risky sign-in from 3 countries, you pause.\nYou handoff to security with clear notes.\n\n---\n\n{% scenario_walkthrough title=\"Reset and Re-Enroll MFA\" scenario=\"A user failed sign-in too many times. The account is locked.\" %}\n1. Confirm a password reset request in the ticket and with the user.\n2. Verify identity with two checks, like employee ID and callback to a known number.\n3. Check the admin portal for security holds or alerts in under 2 minutes.\n4. Reset the password in the admin portal and set a temporary password.\n5. Select Force change at next sign-in.\n6. Guide the user to sign in and create a new password within 10 minutes.\n7. Re-enroll MFA if it was cleared, using the self-service portal.\n8. Document steps, times, and outcome, and confirm sign-in before close.\n{% /scenario_walkthrough %}\n\n## Example: words you can say\n\nYou say, “I will verify identity with two checks.”\nYou say, “Please read the 6-digit MFA code from your app.”\nYou say, “Create a new password now. Do not share it with me.”\n\n{% do_dont title=\"Safe Password Handling\" %}\n**Do:**\n- Verify identity with two checks.\n- Set a temporary password and force change at next sign-in.\n- Help the user re-enroll MFA.\n\n**Don't:**\n- Send any password in chat or email.\n- Reuse an old password.\n- Close the ticket before the user signs in.\n{% /do_dont %}\n\n## Tools you use\n\nYou use the admin portal and the self-service portal.\nYou also use the ticketing system for notes.\nYou log 4 key times: start, reset, sign-in, and close.\n\n{% checkpoint title=\"Quick Check\" prompt=\"How many identity checks do you complete before any reset?\" %}\nAnswer using the rules from this page.\n{% /checkpoint %}\n\n{% video src=\"https://rublon.com/wp-content/uploads/2023/09/improving-digital-workplace-security-with-mfa-1024x576.jpg\" title=\"MFA overview image\" caption=\"MFA adds an extra approval step.\" /%}\n\n{% video src=\"https://specopssoft.com/wp-content/uploads/2020/02/Prompt-user-to-change-password.png\" title=\"Force change setting\" caption=\"Always select force change at next sign-in.\" /%}",
+              "description": "Day 1 orientation page for Computer User Support Specialists at NorthBridge Tech Hub covering secure password reset with MFA: identity checks, admin portal steps, force change at next sign-in, MFA re-enrollment, document"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Quick Pop Quiz — Secure Password Reset with MFA",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://guestban.com/wp-content/webp-express/webp-images/uploads/2023/04/ID-Scanning-for-Hotel-by-Guest-Ban.jpg.webp",
+                        "label": "Use two identity checks before any reset."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://blog.hotelogix.com/content/images/size/w2000/2025/02/ID-Scanners-for-Hotels.webp",
+                        "label": "Use one check to move faster."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://microblink.com/wp-content/uploads/2023/10/microblink-blinkid-hotel-check-in-1068x539.webp",
+                        "label": "Security checks are for the Security team only."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://guestban.com/wp-content/uploads/2025/03/arrival-at-the-hotel-reception-desk-with-a-bell-in-the-hotel-lobby--380x250-jpg.webp",
+                        "label": "Skip checks if Priya says hurry."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://guestban.com/wp-content/webp-express/webp-images/uploads/2025/02/Capture-ID-Scans-Instantly.jpg.webp",
+                        "label": "Ask for three checks on all tickets."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://i0.wp.com/windowsloop.com/wp-content/uploads/2019/08/win-10-force-user-to-change-password-select-force-change-password-option.png?w=1100&ssl=1",
+                        "label": "Set force change at next sign-in."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://www.ninjaone.com/wp-content/uploads/2025/03/How-To-Force-Password-Change-at-Next-Sign-in-in-Windows-10-and-Windows-11-image2.png",
+                        "label": "Leave force change off to save time."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://thumbs.dreamstime.com/b/email-secure-access-e-mail-warning-concept-cyber-security-online-privacy-personal-data-protection-virus-computer-internet-326616656.jpg",
+                        "label": "Ask the user to email their new password."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://static.vecteezy.com/system/resources/thumbnails/070/671/431/small/password-reset-on-laptop-cyber-security-data-protection-identity-theft-prevention-and-online-safety-photo.jpeg",
+                        "label": "Reuse the last password if they prefer it."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://static.vecteezy.com/system/resources/thumbnails/070/672/120/small/data-protection-with-a-secure-password-on-computer-for-privacy-and-digital-safety-concept-photo.jpeg",
+                        "label": "Reset in chat with a texted code."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://global.discourse-cdn.com/auth0/optimized/3X/e/8/e822567929fcf7e846367ca433446ee5b7752b88_2_690x352.jpeg",
+                        "label": "Create the temporary password in the admin portal."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://thumbs.dreamstime.com/b/privacy-policy-data-protection-safety-cyber-security-151315886.jpg",
+                        "label": "Send the temporary password by email."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://media.gettyimages.com/id/1307221291/vector/secured-documents-icon-on-black-button-with-white-rollover.jpg?s=612x612&w=0&k=20&c=Prk5YY5MGzDoqShcidcpKY25F0VX0ecrdxggdSKgH3s=",
+                        "label": "Ask Security to create all passwords."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://cdn.slidesharecdn.com/ss_thumbnails/20210202onlineresetpassword-210208124834-thumbnail.jpg?width=560&fit=bounds",
+                        "label": "Use the self-service portal as an admin tool."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://static.vecteezy.com/system/resources/thumbnails/070/577/279/small/completing-safety-first-puzzle-person-assembling-shield-symbolizing-workplace-health-security-and-hazard-prevention-photo.jpeg",
+                        "label": "Type the password in chat to confirm it."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Read each option. Pick the exact match."
+              },
+              "description": "You just read the steps. Now show what you remember."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Password Reset Steps: Safe or Unsafe",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-safe",
+                    "name": "Safe Actions",
+                    "color": "#0D6EFD",
+                    "bgColor": "#E8F0FE",
+                    "borderColor": "#0D6EFD",
+                    "description": "Safe steps that protect the account and follow NorthBridge rules."
+                  },
+                  {
+                    "id": "bin-unsafe",
+                    "name": "Unsafe Actions",
+                    "color": "#DC3545",
+                    "bgColor": "#FDECEA",
+                    "borderColor": "#DC3545",
+                    "description": "Unsafe steps that break rules or risk the account."
+                  },
+                  {
+                    "id": "task-2-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-1",
+                    "name": "Use two approved identity checks before any reset.",
+                    "binId": "bin-safe",
+                    "image": "https://images.pexels.com/photos/8204312/pexels-photo-8204312.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"
+                  },
+                  {
+                    "id": "item-2",
+                    "name": "Set a temporary password only in the admin portal.",
+                    "binId": "bin-safe",
+                    "image": "https://thecxlead.com/wp-content/cache/thecxlead.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-001-211-951-pub-front-9d4864dd-883b-47c2-98e0-4e7e7bf21845-screenshot-1715208431.png"
+                  },
+                  {
+                    "id": "item-3",
+                    "name": "Select Force change at next sign-in.",
+                    "binId": "bin-safe",
+                    "image": "https://specopssoft.com/wp-content/uploads/2023/10/require-user-to-change-password-at-log-in.png"
+                  },
+                  {
+                    "id": "item-4",
+                    "name": "Help the user re-enroll MFA if it was cleared.",
+                    "binId": "bin-safe",
+                    "image": "https://rublon.com/wp-content/uploads/2023/09/improving-digital-workplace-security-with-mfa-1024x576.jpg"
+                  },
+                  {
+                    "id": "item-5",
+                    "name": "Never send any password in chat or email.",
+                    "binId": "bin-safe",
+                    "image": "https://global.discourse-cdn.com/auth0/optimized/3X/e/8/e822567929fcf7e846367ca433446ee5b7752b88_2_690x352.jpeg"
+                  },
+                  {
+                    "id": "item-6",
+                    "name": "Reset without checking for security holds.",
+                    "binId": "bin-unsafe",
+                    "image": "https://cdn.airops.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTY4NTQxMTQsInB1ciI6ImJsb2JfaWQifX0=--6da84ed906274080df4de9ec9c152cecb7c74323/https---www.atlassian.com-software-jira-service-management_1759934751.png"
+                  },
+                  {
+                    "id": "item-7",
+                    "name": "Reuse an old password for a reset.",
+                    "binId": "bin-unsafe",
+                    "image": "https://community.checkpoint.com/t5/image/serverpage/image-id/19872iFF9DBF58CFC64372/image-size/large?v=v2&px=999"
+                  },
+                  {
+                    "id": "item-8",
+                    "name": "Close the ticket before the user signs in.",
+                    "binId": "bin-unsafe",
+                    "image": "https://d1eipm3vz40hy0.cloudfront.net/Salesforce-Service-Cloud-optimized.jpg"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each step into the correct bin",
+                  "emptyStateMessage": "No items left. Nice work."
+                },
+                "helpTip": "You sort each item into the right bin. Use the side panel if needed."
+              },
+              "description": "You practice safe steps. You spot unsafe steps. You build strong habits."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "IT Help Desk: Ticket to Resolution — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 300
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner makes a clear attempt for each step."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "two_checks",
+                    "weight": 1,
+                    "description": "Learner says two identity checks before any reset."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "no_password_share",
+                    "weight": 1,
+                    "description": "Learner says they never send a password in chat or email."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "force_change",
+                    "weight": 1,
+                    "description": "Learner says to select Force change at next sign-in."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "mfa_reenroll",
+                    "weight": 1,
+                    "description": "Learner says to re-enroll MFA after reset if cleared."
+                  }
+                ],
+                "persona": {
+                  "name": "Service Desk Lead Priya Shah",
+                  "role": "Service Desk Lead at NorthBridge Tech Hub",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Reinforce security first, then speed.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, I have a locked-out user on hold. Walk me through what you say and do. Start with identity checks. Then the reset. Then **MFA**.",
+                  "setting": "You are the help desk agent. Priya is coaching you during a live call.",
+                  "summary": "You practice the safe reset flow. You recall two identity checks, admin portal use, force change, no password in chat or email, and **MFA** re-enrollment. You confirm sign-in before close."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "Complete two identity checks as stated.",
+                    "description": "State the rule: use two identity checks before any reset.",
+                    "completionSignal": "Learner says they use two identity checks before any reset."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State that you will not send a password in chat or email.",
+                    "description": "Say the exact safety rule about passwords in chat or email.",
+                    "completionSignal": "Learner states they never send a password in chat or email."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Tell the user to change the password at next sign-in.",
+                    "description": "Say you select Force change at next sign-in.",
+                    "completionSignal": "Learner says to force change at next sign-in."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Guide the user to re-enroll **MFA**.",
+                    "description": "State that you help the user re-enroll **MFA** after reset if cleared.",
+                    "completionSignal": "Learner says to re-enroll MFA after the reset."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short role-play to practice secure password reset with MFA. You recall facts and say key steps out loud."
+            }
+          ],
+          "description": "You learn safe password reset steps, identity checks, and MFA re-enrollment."
+        },
+        {
+          "goal": "Restore printing and document clear steps.",
+          "name": "Fix a Network Printer Issue",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "IT Help Desk: Ticket to Resolution — Fix a Network Printer Issue",
+              "markdown": "## IT Help Desk: Ticket to Resolution — Fix a Network Printer Issue\n\n{% stat label=\"Session length (minutes)\" value=\"15\" trend=\"up\" /%}\n\n{% role_snapshot title=\"Your Role\" role=\"Computer User Support Specialist\" purpose=\"Help users print by fixing common printer issues quickly and safely\" %}\nYou work at NorthBridge Finance in the IT Help Desk.\nYou report to Team Lead Jordan Wu.\nYou partner with Senior Technician Priya Desai.\n{% /role_snapshot %}\n\nWhy this matters: users need prints for work tasks.\nYou reduce delays and stress.\nYou keep devices safe and stable.\n\nWhat you handle: a ticket says a printer will not print.\nYou triage, test, fix, and document.\nYou follow a clear order to avoid missed steps.\n\nHow you decide: start with safe, simple checks first.\nMove to deeper steps only if needed.\nDocument each step and result.\n\n![Printer queue on Windows showing a stuck job](https://net.cloudinfrastructureservices.co.uk/wp-content/uploads/2022/12/open-print-queue-in-Settings-768x438.jpg)\n\n## Key Terms You Use Today\n\n{% term_cards title=\"Printer Troubleshooting Terms\" %}\n- **Computer User Support Specialists** — Front-line IT helpers who fix user device problems.\n- **Print queue** — The list of waiting print jobs on a computer or printer.\n- **Driver** — Software that lets the OS talk to the printer.\n- **Spooler** — The service that manages print jobs on Windows.\n- **Priority** — The level of urgency for a ticket.\n- **Handoff** — A transfer of the ticket with a clear summary.\n- **Next step** — The single action you plan to take after this one.\n{% /term_cards %}\n\n---\n\n## A Typical Ticket Flow\n\n{% day_flow title=\"Morning workflow at NorthBridge Finance\" %}\n1. 08:30 — You open the ticket queue and check Priority.\n2. 08:35 — You pick the next ticket in order.\n3. 08:40 — You message the user and confirm details.\n4. 08:45 — You test, fix, and document.\n5. 09:00 — You follow up and close or handoff.\n{% /day_flow %}\n\n{% spotlight title=\"Goal First\" eyebrow=\"Stay focused\" %}\nYour goal is to restore printing in 30 minutes or less when possible.\nYou keep changes low-risk.\nYou record exact steps and times.\n{% /spotlight %}\n\n## Step-by-Step: Fix a Network Printer Issue\n\nScenario: A user cannot print a report.\nThe queue shows one job stuck.\nOthers nearby can print.\n\n{% scenario_walkthrough title=\"Clear the user path to the printer\" scenario=\"User has one stuck job. Others can print.\" %}\n1. Confirm the exact printer name and location from the ticket.\n2. Check the user is on the company network (SSID NB-Staff or Ethernet).\n3. Verify the printer shows Online in Devices and Printers.\n4. Clear the user **print queue** and send a Windows Test Page.\n5. Restart the **Spooler** only if policy allows it.\n6. Update or switch to a universal **driver** if needed.\n7. Try a different app to rule out app issues.\n8. Document steps, result, and next step.\n{% /scenario_walkthrough %}\n\n{% callout type=\"info\" title=\"Numbers to remember\" %}\n- Aim to reply to tickets within 5 minutes.\n- Allow the printer 60 seconds after clearing the queue before retesting.\n- Keep the troubleshooting call under 30 minutes when possible.\n- Note the test time in the ticket, like 09:12.\n{% /callout %}\n\n![Universal print driver list](https://images.minitool.com/partitionwizard.com/images/uploads/articles/2022/09/hp-universal-print-driver-download-install-update/hp-universal-print-driver-download-install-update-6.png)\n\n## Do and Don't for Safety and Clarity\n\n{% do_dont title=\"Working with shared printers\" %}\n**Do:**\n\n- Confirm printer name and location before changes.\n- Use a Test Page before and after changes.\n- Ask permission before remote control.\n\n**Don't:**\n\n- Change settings that affect all users without approval.\n- Skip documenting times and results.\n- Assume the app is the problem without testing another app.\n{% /do_dont %}\n\n## Documentation Example\n\nYou write: \"09:10 Cleared user print queue. 1 job removed. Sent Test Page. Success.\"\nYou add the OS and app used, like \"Windows 11, Excel.\"\nYou state the next step, like \"Monitor for 24 hours.\"\n\n{% checkpoint title=\"Quick Check\" prompt=\"What must you confirm before deeper fixes?\" %}\nYou confirm the printer is Online.\n{% /checkpoint %}\n\n## When to Escalate\n\nEscalate to Priya Desai if the printer is Offline for all users.\nEscalate if the **driver** install fails twice in 10 minutes.\nEscalate if the **Spooler** will not start after one restart.",
+              "description": "Day 1 orientation handbook page for Computer User Support Specialists at NorthBridge Finance. Learn a clear, safe sequence to triage and fix a network printer that will not print. Includes terms, timeline, step-by-step w"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Fix a Network Printer Issue",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://cdn.prod.website-files.com/636bbf9c519296f08f480299/65bc10c70c1dddbe2a39d624_blog%20-%20inline%203%20-%20best%20practices%20for%20tech%20office%20design.webp",
+                        "label": "You work at NorthBridge Finance."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://cdn.prod.website-files.com/636bbf9c519296f08f480299/65bc10f5aaf58d8af25c0dbd_blog%20-%20inline%201%20-%20best%20practices%20for%20tech%20office%20design.webp",
+                        "label": "You work at NorthBridge Retail."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://images.pexels.com/photos/3285203/pexels-photo-3285203.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+                        "label": "You work on the Sales floor."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://storage.googleapis.com/beckermedia/2021/01/3c9e8b94-business-office-specialist-1167917298-2.jpg",
+                        "label": "You work for NorthBridge Hospital."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://img.paperform.co/fetch/f_webp/https://pf-help.netlify.app/content/form_templates/assets/it-helpdesk-ticket-submission-form.png",
+                        "label": "Reply to tickets within 5 minutes."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://images.pexels.com/photos/8204312/pexels-photo-8204312.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+                        "label": "Reply to tickets within 50 minutes."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://images.unsplash.com/photo-1758520144574-ab8e1270f3d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "Only managers reply to tickets."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://images.pexels.com/photos/3285203/pexels-photo-3285203.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+                        "label": "Reply after the printer is fixed."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://images.minitool.com/partitionwizard.com/images/uploads/articles/2022/09/hp-universal-print-driver-download-install-update/hp-universal-print-driver-download-install-update-6.png",
+                        "label": "Send a Windows Test Page."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://b.thumbs.redditmedia.com/oX6__QNJgxzkfNx3XF4N9turJGyaYuJg7_XqTzGTHLM.jpg",
+                        "label": "Send a PDF from Marketing."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://support.microsoft.com/images/en-us/cb645b14-d516-4146-b126-8830bdc1ec96",
+                        "label": "Send a macOS Test Page."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://cdn-chilj.nitrocdn.com/gYFaTcLxknXlucWgXPjHDdhAuyobJjHx/assets/images/optimized/rev-a0112c0/winbuzzer.com/wp-content/uploads/2020/05/FEATURED-Windows-10-How-to-cancel-and-remove-a-stuck-print-job-1068x601-1067x.jpg",
+                        "label": "Skip tests and reboot the PC."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can open the description panel. Look for exact words and numbers."
+              },
+              "description": "You just read the steps. Now do a quick check. Purpose: help you remember the safe order and rules. Goal: score high and feel ready."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Actions: User-Side vs Printer/System",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_user",
+                    "name": "User-Side Steps",
+                    "color": "#1f7a8c",
+                    "bgColor": "#e6f4f7",
+                    "borderColor": "#1f7a8c",
+                    "description": "Actions the user tries on their computer or network before admin fixes."
+                  },
+                  {
+                    "id": "bin_system",
+                    "name": "Printer/System Steps",
+                    "color": "#7a4e1f",
+                    "bgColor": "#fbf0e6",
+                    "borderColor": "#7a4e1f",
+                    "description": "Admin or system actions you do in Windows or the printer setup."
+                  },
+                  {
+                    "id": "bin_bestfit",
+                    "name": "Best fit",
+                    "color": "#555555",
+                    "bgColor": "#f2f2f2",
+                    "borderColor": "#555555",
+                    "description": "Use only if an item does not match other bins clearly."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_queue_clear",
+                    "name": "Clear the user print queue",
+                    "binId": "bin_user",
+                    "image": "https://net.cloudinfrastructureservices.co.uk/wp-content/uploads/2022/12/open-print-queue-in-Settings-768x438.jpg"
+                  },
+                  {
+                    "id": "item_test_page",
+                    "name": "Send a Windows Test Page",
+                    "binId": "bin_user",
+                    "image": "https://net.cloudinfrastructureservices.co.uk/wp-content/uploads/2022/12/open-print-queue-in-Control-Panel-768x787.jpg"
+                  },
+                  {
+                    "id": "item_network_check",
+                    "name": "Check the user is on the company network (SSID NB-Staff or Ethernet)",
+                    "binId": "bin_user",
+                    "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2024/09/screenshot_20240912-150100.png?q=70&fit=crop&w=825&dpr=1"
+                  },
+                  {
+                    "id": "item_verify_online",
+                    "name": "Verify the printer shows Online in Devices and Printers",
+                    "binId": "bin_user",
+                    "image": "https://images.minitool.com/minitool.com/images/uploads/news/2020/02/clear-print-queue-windows-10/clear-print-queue-windows-10-1.jpg"
+                  },
+                  {
+                    "id": "item_spooler_restart",
+                    "name": "Restart the Spooler only if policy allows it",
+                    "binId": "bin_system",
+                    "image": "https://cdn-chilj.nitrocdn.com/gYFaTcLxknXlucWgXPjHDdhAuyobJjHx/assets/images/optimized/rev-a0112c0/winbuzzer.com/wp-content/uploads/2020/05/FEATURED-Windows-10-How-to-cancel-and-remove-a-stuck-print-job-1068x601-1067x.jpg"
+                  },
+                  {
+                    "id": "item_universal_driver",
+                    "name": "Switch to a universal driver if needed",
+                    "binId": "bin_system",
+                    "image": "https://images.minitool.com/partitionwizard.com/images/uploads/articles/2022/09/hp-universal-print-driver-download-install-update/hp-universal-print-driver-download-install-update-6.png"
+                  },
+                  {
+                    "id": "item_try_different_app",
+                    "name": "Try a different app to rule out app issues",
+                    "binId": "bin_user",
+                    "image": "https://files.support.epson.com/docid/cpd5/cpd56740/source/printers/source/images/driver_windows_fy15/wfm5194/universal_print_driver_add_printers_win10_wfm5194.jpg"
+                  },
+                  {
+                    "id": "task-3-item-8",
+                    "name": "Start with simple checks first.",
+                    "binId": "bin_system",
+                    "image": "network printer properties"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sort",
+                  "itemsHeading": "Drag each action into the right bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "Why: This keeps steps safe. What: Sort each action. How: Drag each item into the best bin."
+              },
+              "description": "You sort actions into clear bins. This builds your confidence."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "IT Help Desk: Ticket to Resolution — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "warm_start",
+                    "weight": 1,
+                    "description": "Uses one short friendly line. Keeps tone calm."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "objective_1",
+                    "weight": 3,
+                    "description": "States both items clearly."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "objective_2",
+                    "weight": 3,
+                    "description": "Includes both actions in order."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "objective_3",
+                    "weight": 2,
+                    "description": "Asks for another app test."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "objective_4",
+                    "weight": 2,
+                    "description": "States switch to universal driver if current driver is broken."
+                  },
+                  {
+                    "id": "r6",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Uses terms **Print queue**, **Driver**, and keeps steps short."
+                  }
+                ],
+                "persona": {
+                  "name": "NorthBridge IT Help Desk Agent",
+                  "role": "Computer User Support Specialist",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short, concrete steps.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hi. You are on help desk chat at NorthBridge Finance. A user says one job is stuck. Others can print. I will coach you.",
+                  "setting": "Live chat window with a user. The description is open in a side panel.",
+                  "summary": "Why: You help work move. What: Follow the safe order. How: Ask for the printer details, check status, clear the **print queue**, test, and note time. You keep it simple."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "Ask for printer name and location",
+                    "description": "Ask for the exact printer name and location from the ticket.",
+                    "completionSignal": "Learner asks for exact printer name and location."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Tell user to clear queue and test page",
+                    "description": "Tell the user to clear the **print queue** and send a Windows Test Page.",
+                    "completionSignal": "Learner tells user to clear queue and send a Windows Test Page."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Ask to try another app",
+                    "description": "Ask the user to try printing from another app.",
+                    "completionSignal": "Learner asks user to try another app."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Explain when to switch driver",
+                    "description": "Explain that you switch to a universal **Driver** if the existing driver is broken.",
+                    "completionSignal": "Learner states the driver switch rule."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 6
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Role-play a quick help desk chat to fix a stuck print job. Recall key steps from the handbook. Win by stating exact facts and actions."
+            }
+          ],
+          "description": "You learn to triage a printer that will not print. You check basics, drivers, and queues."
+        }
+      ],
+      "session": {
+        "goal": "Build confidence with intake, troubleshooting, documentation, and clear user communication.",
+        "name": "IT Help Desk: Ticket to Resolution",
+        "role": "Computer User Support Specialists",
+        "cluster": "Information Technology",
+        "description": "Practice triage, password reset, and printer fix. Read steps, recall facts, sort actions, then role-play support chats."
+      }
+    }
+  }
+}

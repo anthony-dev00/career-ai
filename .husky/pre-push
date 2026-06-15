@@ -1,0 +1,40 @@
+BRANCH=$(git rev-parse --abbrev-ref HEAD)
+
+# Allow: name/type/description OR name/THO-123/description
+if echo "$BRANCH" | grep -Eq '^[a-z]+/(feat|fix|refactor|docs|test|chore|THO-[0-9]+)/[a-z0-9-]+$'; then
+  echo "✓ Branch name '$BRANCH' is valid."
+else
+  echo "✗ Invalid branch name: '$BRANCH'"
+  echo ""
+  echo "Expected format:"
+  echo "  <name>/<type>/<short-description>"
+  echo "  <name>/THO-<number>/<short-description>"
+  echo ""
+  echo "Examples:"
+  echo "  neil/feat/add-pathway-scoring"
+  echo "  neil/THO-23/add-pr-template"
+  echo ""
+  echo "To skip this check (not recommended): git push --no-verify"
+  exit 1
+fi
+
+# ── Lint (skip if no lintable files changed) ──────────────────────────────────
+CHANGED=$(git diff --name-only origin/staging...HEAD 2>/dev/null)
+if [ -z "$CHANGED" ]; then
+  # origin/staging unavailable — run checks unconditionally to stay safe
+  CHANGED="apps/fallback"
+fi
+if echo "$CHANGED" | grep -Eq '^(apps/|packages/)'; then
+  echo ""
+  echo "Running lint..."
+  pnpm lint || { echo "✗ Lint failed. Fix errors before pushing."; exit 1; }
+  echo "✓ Lint passed."
+
+  echo ""
+  echo "Running type check..."
+  NODE_OPTIONS="--max-old-space-size=8192" pnpm check-types || { echo "✗ Type check failed. Fix errors before pushing."; exit 1; }
+  echo "✓ Type check passed."
+else
+  echo "✓ Lint skipped (no apps/packages files changed)."
+  echo "✓ Type check skipped (no apps/packages files changed)."
+fi

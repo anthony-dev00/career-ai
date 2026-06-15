@@ -1,0 +1,1856 @@
+{
+  "cluster": "Information Technology",
+  "role": "Operations Research Analyst",
+  "variantIndex": 1,
+  "name": "Optimize IT Operations with OR",
+  "description": "You practice OR basics in IT: frame problems, model queues, and plan capacity. You learn, quiz, sort, and role-play.",
+  "goal": "Build confidence using OR methods to guide IT operations choices.",
+  "hasImage": true,
+  "imageUrl": "https://m.media-amazon.com/images/I/31C64fvDQXS.jpg",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T17:57:53.324Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "You build a simple M/M/1 style view and report KPIs.",
+        "name": "Queue Model for Incident Flow",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Queue Model for Incident Flow — Day 1 at NorthBridge Tech",
+            "markdown": "## Queue Model for Incident Flow at NorthBridge Tech\n\n{% role_snapshot title=\"Your Role\" role=\"Operations Research Analyst\" purpose=\"Model incident flow to guide staffing and thresholds\" %}\nYou work at **NorthBridge Tech**, an IT services company.\nYou support Team Lead **Jordan Wu**, Site Reliability Engineer.\nYou also coordinate with **Priya Shah**, Service Desk Manager.\n{% /role_snapshot %}\n\nYou plan staffing to keep waits low.\nYou use simple math to see trends fast.\nYou share numbers so leaders decide with confidence.\n\n---\n\n## Key Terms You Use Today\n\n{% term_cards title=\"Incident Queue Terms\" %}\n- **Arrival rate** — items per time entering. Here, incidents per hour reaching the team.\n- **Service rate** — items per time handled. Here, incidents closed per agent per hour.\n- **Utilization** — load divided by capacity. Arrival rate ÷ total service capacity.\n- **Queue length** — items waiting. This is the average number in line.\n- **Wait time** — time before service. Average delay before an agent starts work.\n- **Priority** — the rule to decide order. Higher priority goes first.\n- **Handoff** — moving work to another team. You record when and why.\n- **Operations Research Analysts** — specialists who use math to guide operations.\n{% /term_cards %}\n\n{% stat label=\"Example arrival rate\" value=\"18 incidents/hour\" /%}\n\n{% stat label=\"Agents on duty\" value=\"3\" /%}\n\n{% stat label=\"Service rate per agent\" value=\"6 incidents/hour\" /%}\n\n---\n\n## What Happens In a Typical Hour\n\nYou first set the **boundary**. You include incidents the service desk can solve.\nYou exclude incidents sent to networking. This keeps your numbers clean.\n\nYou pull 7 days of data at 09:00.\nYou count arrivals per hour and closes per agent.\nYou confirm the timezone is UTC.\n\n{% day_flow title=\"A Short Morning Flow\" %}\n1. **09:00** — Pull arrivals and closes for the last 7 days.\n2. **09:10** — Compute arrival rate per hour from counts.\n3. **09:15** — Compute service rate per agent per hour.\n4. **09:20** — Compute utilization and quick queue KPIs.\n5. **09:30** — Compare with yesterday and last week.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Model scope\" %}\nYou define the boundary before measuring rates.\nYou write one assumption and one limit in your notes.\nKeep units like incidents/hour consistent.\n{% /callout %}\n\n## Example: Build an M/M/1 Style View\n\nYou use the example data.\nIncidents arrive at 18 per hour.\nEach agent closes 6 per hour. Three agents work.\n\nTotal capacity equals agents times service rate.\nThat is 3 × 6 = 18 incidents per hour.\n**Utilization** equals arrival rate divided by total service capacity.\n\n{% spotlight title=\"Compute Utilization\" eyebrow=\"Step\" %}\nArrival rate = 18/hour. Capacity = 18/hour. Utilization = 18 ÷ 18 = 1.00.\nWhen utilization is above 1, backlog grows.\nWhen utilization nears 1, queue length and wait time rise fast.\n{% /spotlight %}\n\n{% scenario_walkthrough title=\"Queue Model for Incident Flow\" scenario=\"Define, measure, compute, check, and share\" %}\n1. Define the system boundary.\n2. Measure arrival rate per hour.\n3. Measure service rate per agent per hour.\n4. Compute utilization as arrival ÷ capacity.\n5. Estimate average queue length and wait time trend.\n6. Check results against recent observed data.\n7. Write a short summary with limits and one assumption.\n8. Save your notebook and inputs with version notes.\n{% /scenario_walkthrough %}\n\n## Decisions and Handoffs\n\nYou decide if staffing meets demand.\nIf utilization is 1 or higher, you alert **Jordan Wu** at 09:35.\nYou also share the summary with SRE **Jordan Wu** and Manager **Priya Shah**.\n\n{% do_dont title=\"Before Sharing Results\" %}\n**Do:**\n- State the arrival rate, service rate, and utilization.\n- Say one assumption, like \"arrivals are Poisson.\"\n- Compare with the last 24 hours.\n\n**Don't:**\n- Change the **boundary** mid-report.\n- Mix incidents/hour with tickets/day.\n- Skip the data check step.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Limits\" %}\nThis simple view treats service times as exponential.\nThis ignores priority changes or batched work.\nWrite these limits in your summary.\n{% /callout %}\n\n## How You Share and Store\n\nYou write a 4-sentence summary.\nYou include rates, utilization, one assumption, and one limit.\nYou save code and data with a date and version like v1.2.\n\n---\n\n{% checkpoint title=\"Quick Check\" prompt=\"What is total service capacity with 3 agents at 6 incidents/hour each?\" %}\nAnswer in incidents per hour.\n{% /checkpoint %}",
+            "description": "A Day 1 orientation handbook page for Operations Research Analysts learning to model incident queues in IT operations. It introduces the workplace, key people, terms, workflow, an example with concrete numbers, a step-by"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Quick Pop Quiz: Queue Model for Incident Flow",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://assets.qlik.com/image/upload/w_1720/q_auto/qlik/glossary/kpi/seo-kpi-xamples-and-templates-project-management-kpis_ysyp35.webp",
+                      "label": "Utilization = arrival rate ÷ total capacity"
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://rossetti.github.io/RossettiArenaBook/figures2/AppQueueing/fig6QTSSpreadsheet.png",
+                      "label": "Utilization = total capacity ÷ arrival rate"
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://content.verticaliq.com/cover_images/computer-facilities-management-services.jpg",
+                      "label": "Utilization is set by HR policy"
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://www.projectmanager.com/wp-content/uploads/2024/04/assign-people-resource-allocation-light-mode-gantt-chart-workload-assignments-1600x786.png",
+                      "label": "Utilization ignores arrival rate"
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://www.brightpattern.com/wp-content/uploads/2025/03/What-Is-The-Formula-For-WFM-Scheduling.png.webp",
+                      "label": "Utilization = arrivals × service rate"
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-6",
+                      "image": "https://textbook.simio.com/SASMAA7/images/queueing/u_m_1_numerical.png",
+                      "label": "Backlog grows when utilization is above 1"
+                    },
+                    {
+                      "id": "opt-7",
+                      "image": "https://rossetti.github.io/RossettiArenaBook/figures2/AppQueueing/fig8SqrtStaffingRule.png",
+                      "label": "Backlog shrinks when utilization is above 1"
+                    },
+                    {
+                      "id": "opt-8",
+                      "image": "https://45706147.fs1.hubspotusercontent-na1.net/hubfs/45706147/A%20Complete%20Guide%20to%20Integrated%20Workplace%20Management%20Systems.jpg",
+                      "label": "Backlog rules are set by Finance"
+                    },
+                    {
+                      "id": "opt-9",
+                      "image": "https://blog-cdn.everhour.com/blog/wp-content/uploads/2024/11/shifts-schedule-1.jpg",
+                      "label": "Backlog grows only on weekends"
+                    },
+                    {
+                      "id": "opt-10",
+                      "image": "https://assets.qlik.com/image/upload/w_1408/q_auto/qlik/glossary/kpi/seo-hero-kpi-examples-and-templates_jm19py.jpg",
+                      "label": "Backlog grows when priority is low"
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-6"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-11",
+                      "image": "https://cdnwebsite.databox.com/wp-content/uploads/2023/11/30094738/HS-for-CS-1000x554.png",
+                      "label": "You pull 7 days of data at 09:00"
+                    },
+                    {
+                      "id": "opt-12",
+                      "image": "https://connecteam.com/wp-content/uploads/2023/10/2181-Time-management-solution-page_Hero_Desktop.jpg",
+                      "label": "You pull data at 11:00"
+                    },
+                    {
+                      "id": "opt-13",
+                      "image": "https://content.verticaliq.com/charts/computer-facilities-management-services_how_firms_operate_revenue.png",
+                      "label": "Priya pulls data for you"
+                    },
+                    {
+                      "id": "opt-14",
+                      "image": "https://images.examples.com/wp-content/uploads/2018/08/How-to-Write-a-Data-Analysis-Report.png",
+                      "label": "You pull 30 days of data"
+                    },
+                    {
+                      "id": "opt-15",
+                      "image": "https://getsling.com/wp-content/uploads/2024/12/employee-work-scheduling_6.png",
+                      "label": "You pull data after lunch"
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-11"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can open the reference panel if needed."
+            },
+            "description": "You check key facts from the page. You apply one fact per question. You build confidence with quick wins."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Queue Model Terms: Rates vs Outcomes vs Best Fit",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-rates",
+                  "name": "Rates",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EE",
+                  "borderColor": "#0B6E4F",
+                  "description": "Numbers about flow per time or capacity. These describe speed or load."
+                },
+                {
+                  "id": "bin-outcomes",
+                  "name": "Outcomes",
+                  "color": "#1D4ED8",
+                  "bgColor": "#EAF1FE",
+                  "borderColor": "#1D4ED8",
+                  "description": "Results from the model. These include waits or items in line."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#92400E",
+                  "bgColor": "#FFF4E5",
+                  "borderColor": "#92400E",
+                  "description": "Workflow or rules that do not measure rates or outcomes."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-arrival-rate",
+                  "name": "Arrival rate",
+                  "binId": "bin-rates",
+                  "image": "https://cdn.vectorstock.com/i/500p/41/28/15-minutes-stopwatch-hand-icon-vector-42614128.jpg"
+                },
+                {
+                  "id": "item-service-rate",
+                  "name": "Service rate",
+                  "binId": "bin-rates",
+                  "image": "https://www.shutterstock.com/image-vector/stopwatch-icon-15-minutes-time-260nw-2165437247.jpg"
+                },
+                {
+                  "id": "item-utilization",
+                  "name": "Utilization",
+                  "binId": "bin-rates",
+                  "image": "https://www.projectmanager.com/wp-content/uploads/2024/04/assign-people-resource-allocation-light-mode-gantt-chart-workload-assignments-1600x786.png"
+                },
+                {
+                  "id": "item-queue-length",
+                  "name": "Queue length",
+                  "binId": "bin-outcomes",
+                  "image": "https://icon-library.com/images/overtime-icon/overtime-icon-19.jpg"
+                },
+                {
+                  "id": "item-wait-time",
+                  "name": "Wait time",
+                  "binId": "bin-outcomes",
+                  "image": "https://cdn.vectorstock.com/i/500p/60/59/15-minutes-timer-icon-vector-51156059.jpg"
+                },
+                {
+                  "id": "item-boundary",
+                  "name": "Boundary",
+                  "binId": "bin-bestfit",
+                  "image": "https://sparxsystems.com/enterprise_architect_user_guide/17.1/images/d-boundarybox.png"
+                },
+                {
+                  "id": "item-priority",
+                  "name": "Priority",
+                  "binId": "bin-bestfit",
+                  "image": "https://i.ytimg.com/vi_webp/zXgLyawkTrY/hqdefault.webp"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Why queueing helps plan staffing.",
+                  "binId": "bin-outcomes",
+                  "image": "Arrival and service rate diagram"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sort",
+                "itemsHeading": "Drag each item to the correct bin.",
+                "emptyStateMessage": "Drag terms into bins to begin."
+              },
+              "helpTip": "This builds your fluency. You spot **Rates**, **Outcomes**, and **Best fit** fast."
+            },
+            "description": "You practice clear sorting. You use exact terms from your page. You match each term to the right bin."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Queue Model for Incident Flow — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r-1",
+                  "key": "correct_facts",
+                  "weight": 1,
+                  "description": "States 18/hour arrival, 3 agents × 6/hour = 18/hour capacity, utilization 1.00."
+                },
+                {
+                  "id": "r-2",
+                  "key": "backlog_rule",
+                  "weight": 1,
+                  "description": "States backlog grows when utilization is 1 or higher. Mentions queues rise near 1 helps but not required."
+                },
+                {
+                  "id": "r-3",
+                  "key": "assumption_limit",
+                  "weight": 1,
+                  "description": "Says one assumption and one limit from the description. Simple phrasing is fine."
+                },
+                {
+                  "id": "r-4",
+                  "key": "staffing_tip",
+                  "weight": 1,
+                  "description": "Gives a clear suggestion to add capacity so utilization falls below 1. Any concrete phrasing earns credit."
+                }
+              ],
+              "persona": {
+                "name": "Jordan Wu",
+                "role": "Site Reliability Engineer",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use plain words. Short steps. Encourage and confirm.",
+                "voice": {
+                  "energy": "warm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, thanks for joining. I want a quick read on our incident queue. You just built the simple view. I will ask for a few key facts.",
+                "setting": "A short sync between you and Jordan Wu. You have the handbook page open in a side panel.",
+                "summary": "You are the Operations Research Analyst at NorthBridge Tech. You present incident queue findings to SRE Jordan Wu. You use the example numbers in the description."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State arrival, capacity, utilization",
+                  "description": "Say the arrival rate, total service capacity, and utilization from the example.",
+                  "completionSignal": "Learner states 18 incidents/hour arrival, 18 incidents/hour capacity, utilization 1.00."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Backlog grows or shrinks",
+                  "description": "Say if backlog grows or shrinks at utilization 1 or higher.",
+                  "completionSignal": "Learner says backlog grows when utilization is 1 or above."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "One assumption and one limit",
+                  "description": "State one model assumption and one model limit used in the summary.",
+                  "completionSignal": "Learner names an assumption like arrivals are Poisson, and a limit like exponential service times or ignoring priority changes/batches."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Clear staffing suggestion",
+                  "description": "Give one staffing suggestion based on the example numbers.",
+                  "completionSignal": "Learner suggests adding capacity, like add one agent to raise total capacity above 18/hour."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "A short, friendly coaching conversation. You recall key facts from the Queue Model for Incident Flow description at NorthBridge Tech."
+          }
+        ],
+        "description": "You learn basic queue terms and steps to model incident flow and predict wait time."
+      },
+      {
+        "goal": "You build a simple M/M/1 style view and report KPIs.",
+        "name": "Queue Model for Incident Flow",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Queue Model for Incident Flow — Day 1 at NorthBridge Tech",
+            "markdown": "## Queue Model for Incident Flow at NorthBridge Tech\n\n{% role_snapshot title=\"Your Role\" role=\"Operations Research Analyst\" purpose=\"Model incident flow to guide staffing and thresholds\" %}\nYou work at **NorthBridge Tech**, an IT services company.\nYou support Team Lead **Jordan Wu**, Site Reliability Engineer.\nYou also coordinate with **Priya Shah**, Service Desk Manager.\n{% /role_snapshot %}\n\nYou plan staffing to keep waits low.\nYou use simple math to see trends fast.\nYou share numbers so leaders decide with confidence.\n\n---\n\n## Key Terms You Use Today\n\n{% term_cards title=\"Incident Queue Terms\" %}\n- **Arrival rate** — items per time entering. Here, incidents per hour reaching the team.\n- **Service rate** — items per time handled. Here, incidents closed per agent per hour.\n- **Utilization** — load divided by capacity. Arrival rate ÷ total service capacity.\n- **Queue length** — items waiting. This is the average number in line.\n- **Wait time** — time before service. Average delay before an agent starts work.\n- **Priority** — the rule to decide order. Higher priority goes first.\n- **Handoff** — moving work to another team. You record when and why.\n- **Operations Research Analysts** — specialists who use math to guide operations.\n{% /term_cards %}\n\n{% stat label=\"Example arrival rate\" value=\"18 incidents/hour\" /%}\n\n{% stat label=\"Agents on duty\" value=\"3\" /%}\n\n{% stat label=\"Service rate per agent\" value=\"6 incidents/hour\" /%}\n\n---\n\n## What Happens In a Typical Hour\n\nYou first set the **boundary**. You include incidents the service desk can solve.\nYou exclude incidents sent to networking. This keeps your numbers clean.\n\nYou pull 7 days of data at 09:00.\nYou count arrivals per hour and closes per agent.\nYou confirm the timezone is UTC.\n\n{% day_flow title=\"A Short Morning Flow\" %}\n1. **09:00** — Pull arrivals and closes for the last 7 days.\n2. **09:10** — Compute arrival rate per hour from counts.\n3. **09:15** — Compute service rate per agent per hour.\n4. **09:20** — Compute utilization and quick queue KPIs.\n5. **09:30** — Compare with yesterday and last week.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Model scope\" %}\nYou define the boundary before measuring rates.\nYou write one assumption and one limit in your notes.\nKeep units like incidents/hour consistent.\n{% /callout %}\n\n## Example: Build an M/M/1 Style View\n\nYou use the example data.\nIncidents arrive at 18 per hour.\nEach agent closes 6 per hour. Three agents work.\n\nTotal capacity equals agents times service rate.\nThat is 3 × 6 = 18 incidents per hour.\n**Utilization** equals arrival rate divided by total service capacity.\n\n{% spotlight title=\"Compute Utilization\" eyebrow=\"Step\" %}\nArrival rate = 18/hour. Capacity = 18/hour. Utilization = 18 ÷ 18 = 1.00.\nWhen utilization is above 1, backlog grows.\nWhen utilization nears 1, queue length and wait time rise fast.\n{% /spotlight %}\n\n{% scenario_walkthrough title=\"Queue Model for Incident Flow\" scenario=\"Define, measure, compute, check, and share\" %}\n1. Define the system boundary.\n2. Measure arrival rate per hour.\n3. Measure service rate per agent per hour.\n4. Compute utilization as arrival ÷ capacity.\n5. Estimate average queue length and wait time trend.\n6. Check results against recent observed data.\n7. Write a short summary with limits and one assumption.\n8. Save your notebook and inputs with version notes.\n{% /scenario_walkthrough %}\n\n## Decisions and Handoffs\n\nYou decide if staffing meets demand.\nIf utilization is 1 or higher, you alert **Jordan Wu** at 09:35.\nYou also share the summary with SRE **Jordan Wu** and Manager **Priya Shah**.\n\n{% do_dont title=\"Before Sharing Results\" %}\n**Do:**\n- State the arrival rate, service rate, and utilization.\n- Say one assumption, like \"arrivals are Poisson.\"\n- Compare with the last 24 hours.\n\n**Don't:**\n- Change the **boundary** mid-report.\n- Mix incidents/hour with tickets/day.\n- Skip the data check step.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Limits\" %}\nThis simple view treats service times as exponential.\nThis ignores priority changes or batched work.\nWrite these limits in your summary.\n{% /callout %}\n\n## How You Share and Store\n\nYou write a 4-sentence summary.\nYou include rates, utilization, one assumption, and one limit.\nYou save code and data with a date and version like v1.2.\n\n---\n\n{% checkpoint title=\"Quick Check\" prompt=\"What is total service capacity with 3 agents at 6 incidents/hour each?\" %}\nAnswer in incidents per hour.\n{% /checkpoint %}",
+            "description": "A Day 1 orientation handbook page for Operations Research Analysts learning to model incident queues in IT operations. It introduces the workplace, key people, terms, workflow, an example with concrete numbers, a step-by"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Quick Pop Quiz: Queue Model for Incident Flow",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://assets.qlik.com/image/upload/w_1720/q_auto/qlik/glossary/kpi/seo-kpi-xamples-and-templates-project-management-kpis_ysyp35.webp",
+                      "label": "Utilization = arrival rate ÷ total capacity"
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://rossetti.github.io/RossettiArenaBook/figures2/AppQueueing/fig6QTSSpreadsheet.png",
+                      "label": "Utilization = total capacity ÷ arrival rate"
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://content.verticaliq.com/cover_images/computer-facilities-management-services.jpg",
+                      "label": "Utilization is set by HR policy"
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://www.projectmanager.com/wp-content/uploads/2024/04/assign-people-resource-allocation-light-mode-gantt-chart-workload-assignments-1600x786.png",
+                      "label": "Utilization ignores arrival rate"
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://www.brightpattern.com/wp-content/uploads/2025/03/What-Is-The-Formula-For-WFM-Scheduling.png.webp",
+                      "label": "Utilization = arrivals × service rate"
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-6",
+                      "image": "https://textbook.simio.com/SASMAA7/images/queueing/u_m_1_numerical.png",
+                      "label": "Backlog grows when utilization is above 1"
+                    },
+                    {
+                      "id": "opt-7",
+                      "image": "https://rossetti.github.io/RossettiArenaBook/figures2/AppQueueing/fig8SqrtStaffingRule.png",
+                      "label": "Backlog shrinks when utilization is above 1"
+                    },
+                    {
+                      "id": "opt-8",
+                      "image": "https://45706147.fs1.hubspotusercontent-na1.net/hubfs/45706147/A%20Complete%20Guide%20to%20Integrated%20Workplace%20Management%20Systems.jpg",
+                      "label": "Backlog rules are set by Finance"
+                    },
+                    {
+                      "id": "opt-9",
+                      "image": "https://blog-cdn.everhour.com/blog/wp-content/uploads/2024/11/shifts-schedule-1.jpg",
+                      "label": "Backlog grows only on weekends"
+                    },
+                    {
+                      "id": "opt-10",
+                      "image": "https://assets.qlik.com/image/upload/w_1408/q_auto/qlik/glossary/kpi/seo-hero-kpi-examples-and-templates_jm19py.jpg",
+                      "label": "Backlog grows when priority is low"
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-6"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-11",
+                      "image": "https://cdnwebsite.databox.com/wp-content/uploads/2023/11/30094738/HS-for-CS-1000x554.png",
+                      "label": "You pull 7 days of data at 09:00"
+                    },
+                    {
+                      "id": "opt-12",
+                      "image": "https://connecteam.com/wp-content/uploads/2023/10/2181-Time-management-solution-page_Hero_Desktop.jpg",
+                      "label": "You pull data at 11:00"
+                    },
+                    {
+                      "id": "opt-13",
+                      "image": "https://content.verticaliq.com/charts/computer-facilities-management-services_how_firms_operate_revenue.png",
+                      "label": "Priya pulls data for you"
+                    },
+                    {
+                      "id": "opt-14",
+                      "image": "https://images.examples.com/wp-content/uploads/2018/08/How-to-Write-a-Data-Analysis-Report.png",
+                      "label": "You pull 30 days of data"
+                    },
+                    {
+                      "id": "opt-15",
+                      "image": "https://getsling.com/wp-content/uploads/2024/12/employee-work-scheduling_6.png",
+                      "label": "You pull data after lunch"
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-11"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can open the reference panel if needed."
+            },
+            "description": "You check key facts from the page. You apply one fact per question. You build confidence with quick wins."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Queue Model Terms: Rates vs Outcomes vs Best Fit",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-rates",
+                  "name": "Rates",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EE",
+                  "borderColor": "#0B6E4F",
+                  "description": "Numbers about flow per time or capacity. These describe speed or load."
+                },
+                {
+                  "id": "bin-outcomes",
+                  "name": "Outcomes",
+                  "color": "#1D4ED8",
+                  "bgColor": "#EAF1FE",
+                  "borderColor": "#1D4ED8",
+                  "description": "Results from the model. These include waits or items in line."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#92400E",
+                  "bgColor": "#FFF4E5",
+                  "borderColor": "#92400E",
+                  "description": "Workflow or rules that do not measure rates or outcomes."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-arrival-rate",
+                  "name": "Arrival rate",
+                  "binId": "bin-rates",
+                  "image": "https://cdn.vectorstock.com/i/500p/41/28/15-minutes-stopwatch-hand-icon-vector-42614128.jpg"
+                },
+                {
+                  "id": "item-service-rate",
+                  "name": "Service rate",
+                  "binId": "bin-rates",
+                  "image": "https://www.shutterstock.com/image-vector/stopwatch-icon-15-minutes-time-260nw-2165437247.jpg"
+                },
+                {
+                  "id": "item-utilization",
+                  "name": "Utilization",
+                  "binId": "bin-rates",
+                  "image": "https://www.projectmanager.com/wp-content/uploads/2024/04/assign-people-resource-allocation-light-mode-gantt-chart-workload-assignments-1600x786.png"
+                },
+                {
+                  "id": "item-queue-length",
+                  "name": "Queue length",
+                  "binId": "bin-outcomes",
+                  "image": "https://icon-library.com/images/overtime-icon/overtime-icon-19.jpg"
+                },
+                {
+                  "id": "item-wait-time",
+                  "name": "Wait time",
+                  "binId": "bin-outcomes",
+                  "image": "https://cdn.vectorstock.com/i/500p/60/59/15-minutes-timer-icon-vector-51156059.jpg"
+                },
+                {
+                  "id": "item-boundary",
+                  "name": "Boundary",
+                  "binId": "bin-bestfit",
+                  "image": "https://sparxsystems.com/enterprise_architect_user_guide/17.1/images/d-boundarybox.png"
+                },
+                {
+                  "id": "item-priority",
+                  "name": "Priority",
+                  "binId": "bin-bestfit",
+                  "image": "https://i.ytimg.com/vi_webp/zXgLyawkTrY/hqdefault.webp"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Why queueing helps plan staffing.",
+                  "binId": "bin-outcomes",
+                  "image": "Arrival and service rate diagram"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sort",
+                "itemsHeading": "Drag each item to the correct bin.",
+                "emptyStateMessage": "Drag terms into bins to begin."
+              },
+              "helpTip": "This builds your fluency. You spot **Rates**, **Outcomes**, and **Best fit** fast."
+            },
+            "description": "You practice clear sorting. You use exact terms from your page. You match each term to the right bin."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Queue Model for Incident Flow — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r-1",
+                  "key": "correct_facts",
+                  "weight": 1,
+                  "description": "States 18/hour arrival, 3 agents × 6/hour = 18/hour capacity, utilization 1.00."
+                },
+                {
+                  "id": "r-2",
+                  "key": "backlog_rule",
+                  "weight": 1,
+                  "description": "States backlog grows when utilization is 1 or higher. Mentions queues rise near 1 helps but not required."
+                },
+                {
+                  "id": "r-3",
+                  "key": "assumption_limit",
+                  "weight": 1,
+                  "description": "Says one assumption and one limit from the description. Simple phrasing is fine."
+                },
+                {
+                  "id": "r-4",
+                  "key": "staffing_tip",
+                  "weight": 1,
+                  "description": "Gives a clear suggestion to add capacity so utilization falls below 1. Any concrete phrasing earns credit."
+                }
+              ],
+              "persona": {
+                "name": "Jordan Wu",
+                "role": "Site Reliability Engineer",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use plain words. Short steps. Encourage and confirm.",
+                "voice": {
+                  "energy": "warm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, thanks for joining. I want a quick read on our incident queue. You just built the simple view. I will ask for a few key facts.",
+                "setting": "A short sync between you and Jordan Wu. You have the handbook page open in a side panel.",
+                "summary": "You are the Operations Research Analyst at NorthBridge Tech. You present incident queue findings to SRE Jordan Wu. You use the example numbers in the description."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State arrival, capacity, utilization",
+                  "description": "Say the arrival rate, total service capacity, and utilization from the example.",
+                  "completionSignal": "Learner states 18 incidents/hour arrival, 18 incidents/hour capacity, utilization 1.00."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Backlog grows or shrinks",
+                  "description": "Say if backlog grows or shrinks at utilization 1 or higher.",
+                  "completionSignal": "Learner says backlog grows when utilization is 1 or above."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "One assumption and one limit",
+                  "description": "State one model assumption and one model limit used in the summary.",
+                  "completionSignal": "Learner names an assumption like arrivals are Poisson, and a limit like exponential service times or ignoring priority changes/batches."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Clear staffing suggestion",
+                  "description": "Give one staffing suggestion based on the example numbers.",
+                  "completionSignal": "Learner suggests adding capacity, like add one agent to raise total capacity above 18/hour."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "A short, friendly coaching conversation. You recall key facts from the Queue Model for Incident Flow description at NorthBridge Tech."
+          }
+        ],
+        "description": "You learn basic queue terms and steps to model incident flow and predict wait time."
+      },
+      {
+        "goal": "You create a simple forecast, apply limits, and state a clear recommendation.",
+        "name": "Plan Capacity for Cloud Spend",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Optimize IT Operations with OR — Day 1 Orientation",
+            "markdown": "## Welcome to BlueStar Logistics IT — Day 1: Plan Capacity for Cloud Spend\n\n{% stat label=\"Session Goal\" value=\"Use OR to guide IT choices\" trend=\"up\" /%}\n\nYou work at BlueStar Logistics IT. You support the shipping apps.\n\nYou are an Operations Research Analysts on the Cloud Cost team.\n\nTeam Lead Carlos Rivera guides your work.\n\nFinance Partner Maya Patel reviews costs.\n\n---\n\n## Why this task matters\n\nYou protect reliability and cost. You meet the target and avoid waste.\n\n**SLO** means service level objective. It is the uptime target.\n\nYour SLO today is 99.9%. That equals about 43 minutes of downtime per month.\n\n**Budget** means allowed spend for a period. Your budget is $50,000 for next month.\n\n**Capacity** means how much service you can handle. Too little causes errors.\n\n**Forecast** means a best guess of future demand. Your forecast guides the plan.\n\n---\n\n{% role_snapshot title=\"Your Role\" role=\"Operations Research Analyst\" purpose=\"Plan capacity to meet SLO and control cloud cost\" %}\nAs an Operations Research Analysts on the Cloud Cost team, you frame the problem, test options, and recommend a clear plan.\n\nYou share your plan with Carlos Rivera and Maya Patel for sign-off.\n{% /role_snapshot %}\n\n## What you do on a typical shift\n\nYou check the demand history first. You look at the last 4 weeks.\n\nYou make a simple **forecast** next. You average the last four periods.\n\nYou set constraints after the forecast. You use the **budget** and instance limits.\n\nYou test low and high demand. You check if the plan meets 99.9% **SLO**.\n\nYou pick the lowest cost plan that meets the **SLO** and **budget**.\n\nYou document risks and a review date. You set a 30-day review.\n\n{% day_flow title=\"A Typical Morning Flow\" %}\n1. 09:00 — Open the cloud cost dashboard and export 30 days of demand.\n2. 09:15 — Compute the 4-period average **forecast** in a spreadsheet.\n3. 09:30 — List constraints: $50,000 **budget** and 120 instance limit.\n4. 10:00 — Model options at base, -10%, and +20% demand.\n5. 10:30 — Select the lowest cost plan meeting 99.9% **SLO**.\n6. 11:00 — Send the plan to Carlos Rivera and Maya Patel.\n{% /day_flow %}\n\n{% spotlight title=\"Key Insight\" eyebrow=\"Start simple\" %}\nYou define the **SLO** and scope first.\n\nThen you choose a one-sentence **forecast**.\n\nYou add constraints and test scenarios before you recommend.\n{% /spotlight %}\n\n## Example numbers for today\n\nYou expect traffic may rise 20% next month. You plan for that case.\n\nOne instance handles 1,000 requests per minute at 60% CPU.\n\nEach instance costs $350 per month. You can run up to 120 instances.\n\nLast month used 80 instances at peak. The 4-period average is 82.\n\n---\n\n{% term_cards title=\"Key Terms\" %}\n- **SLO** — Service level objective. The uptime target you must meet.\n- **Budget** — Allowed spend for a period. The cap you cannot pass.\n- **Capacity** — How much service you can handle. Tied to instances.\n- **Forecast** — A best guess of future demand. Often a simple average.\n- **Priority** — The order you do work. SLO tasks come first.\n- **Handoff** — A transfer of work with needed context. You email Carlos and Maya.\n- **Next step** — The very next action. It follows the current result.\n{% /term_cards %}\n\n{% scenario_walkthrough title=\"Plan Capacity for Cloud Spend\" scenario=\"Traffic may rise 20%. Budget is $50,000. SLO is 99.9%.\" %}\n1. Define SLO and scope — 99.9% for the shipping API this month.\n2. Collect demand — Export 30 days. Peak was 80 instances.\n3. Choose a simple forecast — Use the average of the last four periods.\n4. List constraints — $50,000 budget and 120 instance limit.\n5. Compute options — 82, 96, and 104 instances for base, +10%, and +20%.\n6. Check cost — 96 instances cost $33,600. 104 cost $36,400.\n7. Test SLO — 96 meets 99.9% at +10%. 104 meets 99.9% at +20%.\n8. Recommend — Pick 104. It meets SLO and stays under budget.\n9. Document — Risk: demand may spike 40%. Mitigation: add burst pool of 8.\n10. Review — Set a 14:00, day-30 review on the calendar.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Decisions and Communication\" %}\n**Do:**\n- State the **SLO**, **forecast**, and constraints in one short paragraph.\n- Pick the lowest cost option that meets **SLO** and **budget**.\n- Record the risk, mitigation, and review date.\n\n**Don't:**\n- Change the **SLO** to fit the cost.\n- Ignore the high-demand test at +20%.\n- Send a plan without a clear **handoff**.\n{% /do_dont %}\n\n{% callout type=\"info\" title=\"Accuracy First\" %}\nYou check your math before action.\n\nRecalculate totals and unit costs.\n\nConfirm numbers with a second pass.\n{% /callout %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What instance count meets 99.9% SLO at +20% demand while staying under $50,000?\" %}\nThink back to the example numbers.\n{% /checkpoint %}\n\n{% cta href=\"#submit-plan\" label=\"Create and Share Your Plan\" /%}",
+            "description": "Day 1 handbook page for Operations Research Analysts planning cloud capacity and cost."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Quick Pop Quiz — Plan Capacity for Cloud Spend",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-slo-999",
+                      "image": "https://stackify.com/wp-content/uploads/2018/03/monitoring-error-rates-1.png",
+                      "label": "SLO target is 99.9% uptime."
+                    },
+                    {
+                      "id": "opt-slo-995",
+                      "image": "https://trackjs.com/assets/images/blog/2023/frontend-error-monitoring-tools/sentry.png",
+                      "label": "SLO target is 99.5% uptime."
+                    },
+                    {
+                      "id": "opt-slo-devops",
+                      "image": "https://signoz.io/img/guides/2024/07/docker-logs-location-Untitled.webp",
+                      "label": "SRE sets SLOs for all teams."
+                    },
+                    {
+                      "id": "opt-slo-hrs",
+                      "image": "https://www.projectmanager.com/wp-content/uploads/2024/04/assign-people-resource-allocation-light-mode-gantt-chart-workload-assignments-1600x786.png",
+                      "label": "SLO is hours worked each week."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-slo-999"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-budget-50k",
+                      "image": "https://newdocer.cache.wpscdn.com/photo/20191025/14480a11f2a64c1ba7d8b351976f6b7d.jpg",
+                      "label": "Budget next month is $50,000."
+                    },
+                    {
+                      "id": "opt-budget-60k",
+                      "image": "https://assets.techrepublic.com/uploads/2024/10/marketing_budget_template_smartsheet4_10102024-min.png",
+                      "label": "Budget next month is $60,000."
+                    },
+                    {
+                      "id": "opt-budget-hourly",
+                      "image": "https://www.goreminders.com/wp-content/uploads/2021/09/business-owner-booking-appointments-300x201.jpg",
+                      "label": "Budget tracks hourly labor only."
+                    },
+                    {
+                      "id": "opt-budget-annual",
+                      "image": "https://newdocer.cache.wpscdn.com/photo/20191025/9394f659e1384b4286002253c8b94063.jpg",
+                      "label": "Budget is $50,000 per year."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-budget-50k"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-forecast-4",
+                      "image": "https://support.microsoft.com/images/en-us/1f8ebf53-95b1-43d3-a73d-c20b4d3a5aa8",
+                      "label": "Use a four-period average forecast."
+                    },
+                    {
+                      "id": "opt-forecast-6",
+                      "image": "https://www.becker.com/sites/default/files/styles/atge_no_style_lg/public/2022-06/Excel%20Forecast%20Function.jpg?itok=_kF7UedU",
+                      "label": "Use a six-period average forecast."
+                    },
+                    {
+                      "id": "opt-forecast-exec",
+                      "image": "https://www.f9finance.com/wp-content/uploads/2024/10/261-Model-Best.webp",
+                      "label": "Executives guess the forecast each time."
+                    },
+                    {
+                      "id": "opt-forecast-none",
+                      "image": "https://support.microsoft.com/images/en-us/1f8ebf53-95b1-43d3-a73d-c20b4d3a5aa8",
+                      "label": "Do not forecast. Decide later."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-forecast-4"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Read the side panel. Look for the exact words."
+            },
+            "description": "You check one fact and pick the correct answer. You just read this. You can use the side panel. You got this."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort: Capacity Planning Facts Into Clear Buckets",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-constraints",
+                  "name": "Constraints",
+                  "color": "#0B6EF0",
+                  "bgColor": "#E8F1FF",
+                  "borderColor": "#0B6EF0",
+                  "description": "Hard limits you must follow, like SLO, budget, or caps."
+                },
+                {
+                  "id": "bin-recommendations",
+                  "name": "Recommendations",
+                  "color": "#0AA776",
+                  "bgColor": "#E9FBF2",
+                  "borderColor": "#0AA776",
+                  "description": "Final choices you share for sign-off."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#8E54E9",
+                  "bgColor": "#F2E9FE",
+                  "borderColor": "#8E54E9",
+                  "description": "The lowest cost option that still meets SLO and budget."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-slo-999",
+                  "name": "SLO 99.9%",
+                  "binId": "bin-constraints",
+                  "image": "https://thumbs.dreamstime.com/b/sla-service-level-agreement-business-concept-background-197240303.jpg"
+                },
+                {
+                  "id": "item-budget-50k",
+                  "name": "Budget $50,000",
+                  "binId": "bin-constraints",
+                  "image": "https://framerusercontent.com/images/SkNF49TCo3fgv7DNZqqFHJdrEfs.png"
+                },
+                {
+                  "id": "item-limit-120",
+                  "name": "Instance limit 120",
+                  "binId": "bin-constraints",
+                  "image": "https://www.fortra.com/sites/default/files/media/capacity-planning-data-center-2.png"
+                },
+                {
+                  "id": "item-reco-104",
+                  "name": "Recommend 104 instances",
+                  "binId": "bin-recommendations",
+                  "image": "https://www.viavisolutions.com/sites/default/files/styles/d08/public/images/data_centers.png.webp?itok=Z2yTcQJD"
+                },
+                {
+                  "id": "item-review-30d-1400",
+                  "name": "Review after 30 days at 14:00",
+                  "binId": "bin-recommendations",
+                  "image": "https://printablesforlife.com/wp-content/uploads/2024/03/30-Minute-Appointment-Planner.jpg"
+                },
+                {
+                  "id": "item-bestfit-96",
+                  "name": "96 instances at +10% demand",
+                  "binId": "bin-bestfit",
+                  "image": "https://support.microsoft.com/images/en-us/1f8ebf53-95b1-43d3-a73d-c20b4d3a5aa8"
+                },
+                {
+                  "id": "item-bestfit-104",
+                  "name": "104 instances at +20% demand",
+                  "binId": "bin-bestfit",
+                  "image": "https://www.visual-planning.com/en/wp-content/uploads/2025/08/Resource-Capacity-Planning-Definition-Strategies-More.png"
+                },
+                {
+                  "id": "task-3-item-8",
+                  "name": "Why capacity planning protects SLO and cost.",
+                  "binId": "bin-recommendations",
+                  "image": "Capacity planning spreadsheet"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit your sorting",
+                "itemsHeading": "Drag each item into a bin",
+                "emptyStateMessage": "No items yet. Items will load here."
+              },
+              "helpTip": "Why: This keeps choices clear. What: Sort each line. How: Drag each item into the best bin."
+            },
+            "description": "You sort key lines into bins. This builds quick recall."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Optimize IT Operations with OR — Practice Chat: Plan Capacity for Cloud Spend",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Says SLO 99.9%, budget $50,000, limit 120, and +20% case."
+                },
+                {
+                  "id": "r2",
+                  "key": "plan",
+                  "weight": 1,
+                  "description": "Says 104 instances and $36,400 total cost."
+                },
+                {
+                  "id": "r3",
+                  "key": "justification",
+                  "weight": 1,
+                  "description": "Says it meets SLO 99.9% and is under budget."
+                },
+                {
+                  "id": "r4",
+                  "key": "risk_review",
+                  "weight": 1,
+                  "description": "Names the spike risk, burst pool of 8, and day-30 14:00 review."
+                }
+              ],
+              "persona": {
+                "name": "Carlos Rivera",
+                "role": "Team Lead, BlueStar Logistics IT",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps and plain math.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_turbo_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, I need your quick capacity summary for next month. Start with the **SLO** and budget. Then tell me the instance count you chose and why.",
+                "setting": "Budget review with Carlos Rivera and Maya Patel. You share a short plan using the facts from the handbook page.",
+                "summary": "You are the Operations Research Analysts on the Cloud Cost team. Finance Partner Maya Patel joins later to check cost. You use a simple method to forecast, apply limits, and pick the lowest cost plan that meets goals."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State SLO, forecast change, and constraints",
+                  "description": "Say the 99.9% **SLO**, the +20% forecast case, and the $50,000 budget with the 120 instance limit.",
+                  "completionSignal": "Learner states SLO 99.9%, +20% scenario, budget $50,000, and 120 limit."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Name chosen option and monthly cost",
+                  "description": "Say the chosen 104 instances and its monthly cost of $36,400.",
+                  "completionSignal": "Learner says 104 instances and $36,400."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Explain why it meets goals",
+                  "description": "Say that 104 meets the 99.9% **SLO** at +20% and stays under the **Budget**.",
+                  "completionSignal": "Learner states it meets SLO and is under budget."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Name one risk and the review date",
+                  "description": "State the risk of a 40% spike with burst pool of 8, and the day-30 review at 14:00.",
+                  "completionSignal": "Learner states risk, mitigation, and day-30 14:00 review."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Friendly practice chat where you recall key facts to share a clear capacity plan for next month."
+          }
+        ],
+        "description": "You forecast demand, set constraints, and recommend a capacity plan with cost trade-offs."
+      }
+    ],
+    "session": {
+      "goal": "Build confidence using OR methods to guide IT operations choices.",
+      "name": "Optimize IT Operations with OR",
+      "role": "Operations Research Analysts",
+      "cluster": "Information Technology",
+      "description": "You practice OR basics in IT: frame problems, model queues, and plan capacity. You learn, quiz, sort, and role-play."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T17:57:53.324Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "You build a simple M/M/1 style view and report KPIs.",
+          "name": "Queue Model for Incident Flow",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Queue Model for Incident Flow — Day 1 at NorthBridge Tech",
+              "markdown": "## Queue Model for Incident Flow at NorthBridge Tech\n\n{% role_snapshot title=\"Your Role\" role=\"Operations Research Analyst\" purpose=\"Model incident flow to guide staffing and thresholds\" %}\nYou work at **NorthBridge Tech**, an IT services company.\nYou support Team Lead **Jordan Wu**, Site Reliability Engineer.\nYou also coordinate with **Priya Shah**, Service Desk Manager.\n{% /role_snapshot %}\n\nYou plan staffing to keep waits low.\nYou use simple math to see trends fast.\nYou share numbers so leaders decide with confidence.\n\n---\n\n## Key Terms You Use Today\n\n{% term_cards title=\"Incident Queue Terms\" %}\n- **Arrival rate** — items per time entering. Here, incidents per hour reaching the team.\n- **Service rate** — items per time handled. Here, incidents closed per agent per hour.\n- **Utilization** — load divided by capacity. Arrival rate ÷ total service capacity.\n- **Queue length** — items waiting. This is the average number in line.\n- **Wait time** — time before service. Average delay before an agent starts work.\n- **Priority** — the rule to decide order. Higher priority goes first.\n- **Handoff** — moving work to another team. You record when and why.\n- **Operations Research Analysts** — specialists who use math to guide operations.\n{% /term_cards %}\n\n{% stat label=\"Example arrival rate\" value=\"18 incidents/hour\" /%}\n\n{% stat label=\"Agents on duty\" value=\"3\" /%}\n\n{% stat label=\"Service rate per agent\" value=\"6 incidents/hour\" /%}\n\n---\n\n## What Happens In a Typical Hour\n\nYou first set the **boundary**. You include incidents the service desk can solve.\nYou exclude incidents sent to networking. This keeps your numbers clean.\n\nYou pull 7 days of data at 09:00.\nYou count arrivals per hour and closes per agent.\nYou confirm the timezone is UTC.\n\n{% day_flow title=\"A Short Morning Flow\" %}\n1. **09:00** — Pull arrivals and closes for the last 7 days.\n2. **09:10** — Compute arrival rate per hour from counts.\n3. **09:15** — Compute service rate per agent per hour.\n4. **09:20** — Compute utilization and quick queue KPIs.\n5. **09:30** — Compare with yesterday and last week.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Model scope\" %}\nYou define the boundary before measuring rates.\nYou write one assumption and one limit in your notes.\nKeep units like incidents/hour consistent.\n{% /callout %}\n\n## Example: Build an M/M/1 Style View\n\nYou use the example data.\nIncidents arrive at 18 per hour.\nEach agent closes 6 per hour. Three agents work.\n\nTotal capacity equals agents times service rate.\nThat is 3 × 6 = 18 incidents per hour.\n**Utilization** equals arrival rate divided by total service capacity.\n\n{% spotlight title=\"Compute Utilization\" eyebrow=\"Step\" %}\nArrival rate = 18/hour. Capacity = 18/hour. Utilization = 18 ÷ 18 = 1.00.\nWhen utilization is above 1, backlog grows.\nWhen utilization nears 1, queue length and wait time rise fast.\n{% /spotlight %}\n\n{% scenario_walkthrough title=\"Queue Model for Incident Flow\" scenario=\"Define, measure, compute, check, and share\" %}\n1. Define the system boundary.\n2. Measure arrival rate per hour.\n3. Measure service rate per agent per hour.\n4. Compute utilization as arrival ÷ capacity.\n5. Estimate average queue length and wait time trend.\n6. Check results against recent observed data.\n7. Write a short summary with limits and one assumption.\n8. Save your notebook and inputs with version notes.\n{% /scenario_walkthrough %}\n\n## Decisions and Handoffs\n\nYou decide if staffing meets demand.\nIf utilization is 1 or higher, you alert **Jordan Wu** at 09:35.\nYou also share the summary with SRE **Jordan Wu** and Manager **Priya Shah**.\n\n{% do_dont title=\"Before Sharing Results\" %}\n**Do:**\n- State the arrival rate, service rate, and utilization.\n- Say one assumption, like \"arrivals are Poisson.\"\n- Compare with the last 24 hours.\n\n**Don't:**\n- Change the **boundary** mid-report.\n- Mix incidents/hour with tickets/day.\n- Skip the data check step.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Limits\" %}\nThis simple view treats service times as exponential.\nThis ignores priority changes or batched work.\nWrite these limits in your summary.\n{% /callout %}\n\n## How You Share and Store\n\nYou write a 4-sentence summary.\nYou include rates, utilization, one assumption, and one limit.\nYou save code and data with a date and version like v1.2.\n\n---\n\n{% checkpoint title=\"Quick Check\" prompt=\"What is total service capacity with 3 agents at 6 incidents/hour each?\" %}\nAnswer in incidents per hour.\n{% /checkpoint %}",
+              "description": "A Day 1 orientation handbook page for Operations Research Analysts learning to model incident queues in IT operations. It introduces the workplace, key people, terms, workflow, an example with concrete numbers, a step-by"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Quick Pop Quiz: Queue Model for Incident Flow",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://assets.qlik.com/image/upload/w_1720/q_auto/qlik/glossary/kpi/seo-kpi-xamples-and-templates-project-management-kpis_ysyp35.webp",
+                        "label": "Utilization = arrival rate ÷ total capacity"
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://rossetti.github.io/RossettiArenaBook/figures2/AppQueueing/fig6QTSSpreadsheet.png",
+                        "label": "Utilization = total capacity ÷ arrival rate"
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://content.verticaliq.com/cover_images/computer-facilities-management-services.jpg",
+                        "label": "Utilization is set by HR policy"
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://www.projectmanager.com/wp-content/uploads/2024/04/assign-people-resource-allocation-light-mode-gantt-chart-workload-assignments-1600x786.png",
+                        "label": "Utilization ignores arrival rate"
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://www.brightpattern.com/wp-content/uploads/2025/03/What-Is-The-Formula-For-WFM-Scheduling.png.webp",
+                        "label": "Utilization = arrivals × service rate"
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-6",
+                        "image": "https://textbook.simio.com/SASMAA7/images/queueing/u_m_1_numerical.png",
+                        "label": "Backlog grows when utilization is above 1"
+                      },
+                      {
+                        "id": "opt-7",
+                        "image": "https://rossetti.github.io/RossettiArenaBook/figures2/AppQueueing/fig8SqrtStaffingRule.png",
+                        "label": "Backlog shrinks when utilization is above 1"
+                      },
+                      {
+                        "id": "opt-8",
+                        "image": "https://45706147.fs1.hubspotusercontent-na1.net/hubfs/45706147/A%20Complete%20Guide%20to%20Integrated%20Workplace%20Management%20Systems.jpg",
+                        "label": "Backlog rules are set by Finance"
+                      },
+                      {
+                        "id": "opt-9",
+                        "image": "https://blog-cdn.everhour.com/blog/wp-content/uploads/2024/11/shifts-schedule-1.jpg",
+                        "label": "Backlog grows only on weekends"
+                      },
+                      {
+                        "id": "opt-10",
+                        "image": "https://assets.qlik.com/image/upload/w_1408/q_auto/qlik/glossary/kpi/seo-hero-kpi-examples-and-templates_jm19py.jpg",
+                        "label": "Backlog grows when priority is low"
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-6"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-11",
+                        "image": "https://cdnwebsite.databox.com/wp-content/uploads/2023/11/30094738/HS-for-CS-1000x554.png",
+                        "label": "You pull 7 days of data at 09:00"
+                      },
+                      {
+                        "id": "opt-12",
+                        "image": "https://connecteam.com/wp-content/uploads/2023/10/2181-Time-management-solution-page_Hero_Desktop.jpg",
+                        "label": "You pull data at 11:00"
+                      },
+                      {
+                        "id": "opt-13",
+                        "image": "https://content.verticaliq.com/charts/computer-facilities-management-services_how_firms_operate_revenue.png",
+                        "label": "Priya pulls data for you"
+                      },
+                      {
+                        "id": "opt-14",
+                        "image": "https://images.examples.com/wp-content/uploads/2018/08/How-to-Write-a-Data-Analysis-Report.png",
+                        "label": "You pull 30 days of data"
+                      },
+                      {
+                        "id": "opt-15",
+                        "image": "https://getsling.com/wp-content/uploads/2024/12/employee-work-scheduling_6.png",
+                        "label": "You pull data after lunch"
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-11"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can open the reference panel if needed."
+              },
+              "description": "You check key facts from the page. You apply one fact per question. You build confidence with quick wins."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Queue Model Terms: Rates vs Outcomes vs Best Fit",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-rates",
+                    "name": "Rates",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EE",
+                    "borderColor": "#0B6E4F",
+                    "description": "Numbers about flow per time or capacity. These describe speed or load."
+                  },
+                  {
+                    "id": "bin-outcomes",
+                    "name": "Outcomes",
+                    "color": "#1D4ED8",
+                    "bgColor": "#EAF1FE",
+                    "borderColor": "#1D4ED8",
+                    "description": "Results from the model. These include waits or items in line."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#92400E",
+                    "bgColor": "#FFF4E5",
+                    "borderColor": "#92400E",
+                    "description": "Workflow or rules that do not measure rates or outcomes."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-arrival-rate",
+                    "name": "Arrival rate",
+                    "binId": "bin-rates",
+                    "image": "https://cdn.vectorstock.com/i/500p/41/28/15-minutes-stopwatch-hand-icon-vector-42614128.jpg"
+                  },
+                  {
+                    "id": "item-service-rate",
+                    "name": "Service rate",
+                    "binId": "bin-rates",
+                    "image": "https://www.shutterstock.com/image-vector/stopwatch-icon-15-minutes-time-260nw-2165437247.jpg"
+                  },
+                  {
+                    "id": "item-utilization",
+                    "name": "Utilization",
+                    "binId": "bin-rates",
+                    "image": "https://www.projectmanager.com/wp-content/uploads/2024/04/assign-people-resource-allocation-light-mode-gantt-chart-workload-assignments-1600x786.png"
+                  },
+                  {
+                    "id": "item-queue-length",
+                    "name": "Queue length",
+                    "binId": "bin-outcomes",
+                    "image": "https://icon-library.com/images/overtime-icon/overtime-icon-19.jpg"
+                  },
+                  {
+                    "id": "item-wait-time",
+                    "name": "Wait time",
+                    "binId": "bin-outcomes",
+                    "image": "https://cdn.vectorstock.com/i/500p/60/59/15-minutes-timer-icon-vector-51156059.jpg"
+                  },
+                  {
+                    "id": "item-boundary",
+                    "name": "Boundary",
+                    "binId": "bin-bestfit",
+                    "image": "https://sparxsystems.com/enterprise_architect_user_guide/17.1/images/d-boundarybox.png"
+                  },
+                  {
+                    "id": "item-priority",
+                    "name": "Priority",
+                    "binId": "bin-bestfit",
+                    "image": "https://i.ytimg.com/vi_webp/zXgLyawkTrY/hqdefault.webp"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Why queueing helps plan staffing.",
+                    "binId": "bin-outcomes",
+                    "image": "Arrival and service rate diagram"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sort",
+                  "itemsHeading": "Drag each item to the correct bin.",
+                  "emptyStateMessage": "Drag terms into bins to begin."
+                },
+                "helpTip": "This builds your fluency. You spot **Rates**, **Outcomes**, and **Best fit** fast."
+              },
+              "description": "You practice clear sorting. You use exact terms from your page. You match each term to the right bin."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Queue Model for Incident Flow — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r-1",
+                    "key": "correct_facts",
+                    "weight": 1,
+                    "description": "States 18/hour arrival, 3 agents × 6/hour = 18/hour capacity, utilization 1.00."
+                  },
+                  {
+                    "id": "r-2",
+                    "key": "backlog_rule",
+                    "weight": 1,
+                    "description": "States backlog grows when utilization is 1 or higher. Mentions queues rise near 1 helps but not required."
+                  },
+                  {
+                    "id": "r-3",
+                    "key": "assumption_limit",
+                    "weight": 1,
+                    "description": "Says one assumption and one limit from the description. Simple phrasing is fine."
+                  },
+                  {
+                    "id": "r-4",
+                    "key": "staffing_tip",
+                    "weight": 1,
+                    "description": "Gives a clear suggestion to add capacity so utilization falls below 1. Any concrete phrasing earns credit."
+                  }
+                ],
+                "persona": {
+                  "name": "Jordan Wu",
+                  "role": "Site Reliability Engineer",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use plain words. Short steps. Encourage and confirm.",
+                  "voice": {
+                    "energy": "warm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, thanks for joining. I want a quick read on our incident queue. You just built the simple view. I will ask for a few key facts.",
+                  "setting": "A short sync between you and Jordan Wu. You have the handbook page open in a side panel.",
+                  "summary": "You are the Operations Research Analyst at NorthBridge Tech. You present incident queue findings to SRE Jordan Wu. You use the example numbers in the description."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State arrival, capacity, utilization",
+                    "description": "Say the arrival rate, total service capacity, and utilization from the example.",
+                    "completionSignal": "Learner states 18 incidents/hour arrival, 18 incidents/hour capacity, utilization 1.00."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Backlog grows or shrinks",
+                    "description": "Say if backlog grows or shrinks at utilization 1 or higher.",
+                    "completionSignal": "Learner says backlog grows when utilization is 1 or above."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "One assumption and one limit",
+                    "description": "State one model assumption and one model limit used in the summary.",
+                    "completionSignal": "Learner names an assumption like arrivals are Poisson, and a limit like exponential service times or ignoring priority changes/batches."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Clear staffing suggestion",
+                    "description": "Give one staffing suggestion based on the example numbers.",
+                    "completionSignal": "Learner suggests adding capacity, like add one agent to raise total capacity above 18/hour."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "A short, friendly coaching conversation. You recall key facts from the Queue Model for Incident Flow description at NorthBridge Tech."
+            }
+          ],
+          "description": "You learn basic queue terms and steps to model incident flow and predict wait time."
+        },
+        {
+          "goal": "You build a simple M/M/1 style view and report KPIs.",
+          "name": "Queue Model for Incident Flow",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Queue Model for Incident Flow — Day 1 at NorthBridge Tech",
+              "markdown": "## Queue Model for Incident Flow at NorthBridge Tech\n\n{% role_snapshot title=\"Your Role\" role=\"Operations Research Analyst\" purpose=\"Model incident flow to guide staffing and thresholds\" %}\nYou work at **NorthBridge Tech**, an IT services company.\nYou support Team Lead **Jordan Wu**, Site Reliability Engineer.\nYou also coordinate with **Priya Shah**, Service Desk Manager.\n{% /role_snapshot %}\n\nYou plan staffing to keep waits low.\nYou use simple math to see trends fast.\nYou share numbers so leaders decide with confidence.\n\n---\n\n## Key Terms You Use Today\n\n{% term_cards title=\"Incident Queue Terms\" %}\n- **Arrival rate** — items per time entering. Here, incidents per hour reaching the team.\n- **Service rate** — items per time handled. Here, incidents closed per agent per hour.\n- **Utilization** — load divided by capacity. Arrival rate ÷ total service capacity.\n- **Queue length** — items waiting. This is the average number in line.\n- **Wait time** — time before service. Average delay before an agent starts work.\n- **Priority** — the rule to decide order. Higher priority goes first.\n- **Handoff** — moving work to another team. You record when and why.\n- **Operations Research Analysts** — specialists who use math to guide operations.\n{% /term_cards %}\n\n{% stat label=\"Example arrival rate\" value=\"18 incidents/hour\" /%}\n\n{% stat label=\"Agents on duty\" value=\"3\" /%}\n\n{% stat label=\"Service rate per agent\" value=\"6 incidents/hour\" /%}\n\n---\n\n## What Happens In a Typical Hour\n\nYou first set the **boundary**. You include incidents the service desk can solve.\nYou exclude incidents sent to networking. This keeps your numbers clean.\n\nYou pull 7 days of data at 09:00.\nYou count arrivals per hour and closes per agent.\nYou confirm the timezone is UTC.\n\n{% day_flow title=\"A Short Morning Flow\" %}\n1. **09:00** — Pull arrivals and closes for the last 7 days.\n2. **09:10** — Compute arrival rate per hour from counts.\n3. **09:15** — Compute service rate per agent per hour.\n4. **09:20** — Compute utilization and quick queue KPIs.\n5. **09:30** — Compare with yesterday and last week.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Model scope\" %}\nYou define the boundary before measuring rates.\nYou write one assumption and one limit in your notes.\nKeep units like incidents/hour consistent.\n{% /callout %}\n\n## Example: Build an M/M/1 Style View\n\nYou use the example data.\nIncidents arrive at 18 per hour.\nEach agent closes 6 per hour. Three agents work.\n\nTotal capacity equals agents times service rate.\nThat is 3 × 6 = 18 incidents per hour.\n**Utilization** equals arrival rate divided by total service capacity.\n\n{% spotlight title=\"Compute Utilization\" eyebrow=\"Step\" %}\nArrival rate = 18/hour. Capacity = 18/hour. Utilization = 18 ÷ 18 = 1.00.\nWhen utilization is above 1, backlog grows.\nWhen utilization nears 1, queue length and wait time rise fast.\n{% /spotlight %}\n\n{% scenario_walkthrough title=\"Queue Model for Incident Flow\" scenario=\"Define, measure, compute, check, and share\" %}\n1. Define the system boundary.\n2. Measure arrival rate per hour.\n3. Measure service rate per agent per hour.\n4. Compute utilization as arrival ÷ capacity.\n5. Estimate average queue length and wait time trend.\n6. Check results against recent observed data.\n7. Write a short summary with limits and one assumption.\n8. Save your notebook and inputs with version notes.\n{% /scenario_walkthrough %}\n\n## Decisions and Handoffs\n\nYou decide if staffing meets demand.\nIf utilization is 1 or higher, you alert **Jordan Wu** at 09:35.\nYou also share the summary with SRE **Jordan Wu** and Manager **Priya Shah**.\n\n{% do_dont title=\"Before Sharing Results\" %}\n**Do:**\n- State the arrival rate, service rate, and utilization.\n- Say one assumption, like \"arrivals are Poisson.\"\n- Compare with the last 24 hours.\n\n**Don't:**\n- Change the **boundary** mid-report.\n- Mix incidents/hour with tickets/day.\n- Skip the data check step.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Limits\" %}\nThis simple view treats service times as exponential.\nThis ignores priority changes or batched work.\nWrite these limits in your summary.\n{% /callout %}\n\n## How You Share and Store\n\nYou write a 4-sentence summary.\nYou include rates, utilization, one assumption, and one limit.\nYou save code and data with a date and version like v1.2.\n\n---\n\n{% checkpoint title=\"Quick Check\" prompt=\"What is total service capacity with 3 agents at 6 incidents/hour each?\" %}\nAnswer in incidents per hour.\n{% /checkpoint %}",
+              "description": "A Day 1 orientation handbook page for Operations Research Analysts learning to model incident queues in IT operations. It introduces the workplace, key people, terms, workflow, an example with concrete numbers, a step-by"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Quick Pop Quiz: Queue Model for Incident Flow",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://assets.qlik.com/image/upload/w_1720/q_auto/qlik/glossary/kpi/seo-kpi-xamples-and-templates-project-management-kpis_ysyp35.webp",
+                        "label": "Utilization = arrival rate ÷ total capacity"
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://rossetti.github.io/RossettiArenaBook/figures2/AppQueueing/fig6QTSSpreadsheet.png",
+                        "label": "Utilization = total capacity ÷ arrival rate"
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://content.verticaliq.com/cover_images/computer-facilities-management-services.jpg",
+                        "label": "Utilization is set by HR policy"
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://www.projectmanager.com/wp-content/uploads/2024/04/assign-people-resource-allocation-light-mode-gantt-chart-workload-assignments-1600x786.png",
+                        "label": "Utilization ignores arrival rate"
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://www.brightpattern.com/wp-content/uploads/2025/03/What-Is-The-Formula-For-WFM-Scheduling.png.webp",
+                        "label": "Utilization = arrivals × service rate"
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-6",
+                        "image": "https://textbook.simio.com/SASMAA7/images/queueing/u_m_1_numerical.png",
+                        "label": "Backlog grows when utilization is above 1"
+                      },
+                      {
+                        "id": "opt-7",
+                        "image": "https://rossetti.github.io/RossettiArenaBook/figures2/AppQueueing/fig8SqrtStaffingRule.png",
+                        "label": "Backlog shrinks when utilization is above 1"
+                      },
+                      {
+                        "id": "opt-8",
+                        "image": "https://45706147.fs1.hubspotusercontent-na1.net/hubfs/45706147/A%20Complete%20Guide%20to%20Integrated%20Workplace%20Management%20Systems.jpg",
+                        "label": "Backlog rules are set by Finance"
+                      },
+                      {
+                        "id": "opt-9",
+                        "image": "https://blog-cdn.everhour.com/blog/wp-content/uploads/2024/11/shifts-schedule-1.jpg",
+                        "label": "Backlog grows only on weekends"
+                      },
+                      {
+                        "id": "opt-10",
+                        "image": "https://assets.qlik.com/image/upload/w_1408/q_auto/qlik/glossary/kpi/seo-hero-kpi-examples-and-templates_jm19py.jpg",
+                        "label": "Backlog grows when priority is low"
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-6"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-11",
+                        "image": "https://cdnwebsite.databox.com/wp-content/uploads/2023/11/30094738/HS-for-CS-1000x554.png",
+                        "label": "You pull 7 days of data at 09:00"
+                      },
+                      {
+                        "id": "opt-12",
+                        "image": "https://connecteam.com/wp-content/uploads/2023/10/2181-Time-management-solution-page_Hero_Desktop.jpg",
+                        "label": "You pull data at 11:00"
+                      },
+                      {
+                        "id": "opt-13",
+                        "image": "https://content.verticaliq.com/charts/computer-facilities-management-services_how_firms_operate_revenue.png",
+                        "label": "Priya pulls data for you"
+                      },
+                      {
+                        "id": "opt-14",
+                        "image": "https://images.examples.com/wp-content/uploads/2018/08/How-to-Write-a-Data-Analysis-Report.png",
+                        "label": "You pull 30 days of data"
+                      },
+                      {
+                        "id": "opt-15",
+                        "image": "https://getsling.com/wp-content/uploads/2024/12/employee-work-scheduling_6.png",
+                        "label": "You pull data after lunch"
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-11"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can open the reference panel if needed."
+              },
+              "description": "You check key facts from the page. You apply one fact per question. You build confidence with quick wins."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Queue Model Terms: Rates vs Outcomes vs Best Fit",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-rates",
+                    "name": "Rates",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EE",
+                    "borderColor": "#0B6E4F",
+                    "description": "Numbers about flow per time or capacity. These describe speed or load."
+                  },
+                  {
+                    "id": "bin-outcomes",
+                    "name": "Outcomes",
+                    "color": "#1D4ED8",
+                    "bgColor": "#EAF1FE",
+                    "borderColor": "#1D4ED8",
+                    "description": "Results from the model. These include waits or items in line."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#92400E",
+                    "bgColor": "#FFF4E5",
+                    "borderColor": "#92400E",
+                    "description": "Workflow or rules that do not measure rates or outcomes."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-arrival-rate",
+                    "name": "Arrival rate",
+                    "binId": "bin-rates",
+                    "image": "https://cdn.vectorstock.com/i/500p/41/28/15-minutes-stopwatch-hand-icon-vector-42614128.jpg"
+                  },
+                  {
+                    "id": "item-service-rate",
+                    "name": "Service rate",
+                    "binId": "bin-rates",
+                    "image": "https://www.shutterstock.com/image-vector/stopwatch-icon-15-minutes-time-260nw-2165437247.jpg"
+                  },
+                  {
+                    "id": "item-utilization",
+                    "name": "Utilization",
+                    "binId": "bin-rates",
+                    "image": "https://www.projectmanager.com/wp-content/uploads/2024/04/assign-people-resource-allocation-light-mode-gantt-chart-workload-assignments-1600x786.png"
+                  },
+                  {
+                    "id": "item-queue-length",
+                    "name": "Queue length",
+                    "binId": "bin-outcomes",
+                    "image": "https://icon-library.com/images/overtime-icon/overtime-icon-19.jpg"
+                  },
+                  {
+                    "id": "item-wait-time",
+                    "name": "Wait time",
+                    "binId": "bin-outcomes",
+                    "image": "https://cdn.vectorstock.com/i/500p/60/59/15-minutes-timer-icon-vector-51156059.jpg"
+                  },
+                  {
+                    "id": "item-boundary",
+                    "name": "Boundary",
+                    "binId": "bin-bestfit",
+                    "image": "https://sparxsystems.com/enterprise_architect_user_guide/17.1/images/d-boundarybox.png"
+                  },
+                  {
+                    "id": "item-priority",
+                    "name": "Priority",
+                    "binId": "bin-bestfit",
+                    "image": "https://i.ytimg.com/vi_webp/zXgLyawkTrY/hqdefault.webp"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Why queueing helps plan staffing.",
+                    "binId": "bin-outcomes",
+                    "image": "Arrival and service rate diagram"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sort",
+                  "itemsHeading": "Drag each item to the correct bin.",
+                  "emptyStateMessage": "Drag terms into bins to begin."
+                },
+                "helpTip": "This builds your fluency. You spot **Rates**, **Outcomes**, and **Best fit** fast."
+              },
+              "description": "You practice clear sorting. You use exact terms from your page. You match each term to the right bin."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Queue Model for Incident Flow — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r-1",
+                    "key": "correct_facts",
+                    "weight": 1,
+                    "description": "States 18/hour arrival, 3 agents × 6/hour = 18/hour capacity, utilization 1.00."
+                  },
+                  {
+                    "id": "r-2",
+                    "key": "backlog_rule",
+                    "weight": 1,
+                    "description": "States backlog grows when utilization is 1 or higher. Mentions queues rise near 1 helps but not required."
+                  },
+                  {
+                    "id": "r-3",
+                    "key": "assumption_limit",
+                    "weight": 1,
+                    "description": "Says one assumption and one limit from the description. Simple phrasing is fine."
+                  },
+                  {
+                    "id": "r-4",
+                    "key": "staffing_tip",
+                    "weight": 1,
+                    "description": "Gives a clear suggestion to add capacity so utilization falls below 1. Any concrete phrasing earns credit."
+                  }
+                ],
+                "persona": {
+                  "name": "Jordan Wu",
+                  "role": "Site Reliability Engineer",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use plain words. Short steps. Encourage and confirm.",
+                  "voice": {
+                    "energy": "warm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, thanks for joining. I want a quick read on our incident queue. You just built the simple view. I will ask for a few key facts.",
+                  "setting": "A short sync between you and Jordan Wu. You have the handbook page open in a side panel.",
+                  "summary": "You are the Operations Research Analyst at NorthBridge Tech. You present incident queue findings to SRE Jordan Wu. You use the example numbers in the description."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State arrival, capacity, utilization",
+                    "description": "Say the arrival rate, total service capacity, and utilization from the example.",
+                    "completionSignal": "Learner states 18 incidents/hour arrival, 18 incidents/hour capacity, utilization 1.00."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Backlog grows or shrinks",
+                    "description": "Say if backlog grows or shrinks at utilization 1 or higher.",
+                    "completionSignal": "Learner says backlog grows when utilization is 1 or above."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "One assumption and one limit",
+                    "description": "State one model assumption and one model limit used in the summary.",
+                    "completionSignal": "Learner names an assumption like arrivals are Poisson, and a limit like exponential service times or ignoring priority changes/batches."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Clear staffing suggestion",
+                    "description": "Give one staffing suggestion based on the example numbers.",
+                    "completionSignal": "Learner suggests adding capacity, like add one agent to raise total capacity above 18/hour."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "A short, friendly coaching conversation. You recall key facts from the Queue Model for Incident Flow description at NorthBridge Tech."
+            }
+          ],
+          "description": "You learn basic queue terms and steps to model incident flow and predict wait time."
+        },
+        {
+          "goal": "You create a simple forecast, apply limits, and state a clear recommendation.",
+          "name": "Plan Capacity for Cloud Spend",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Optimize IT Operations with OR — Day 1 Orientation",
+              "markdown": "## Welcome to BlueStar Logistics IT — Day 1: Plan Capacity for Cloud Spend\n\n{% stat label=\"Session Goal\" value=\"Use OR to guide IT choices\" trend=\"up\" /%}\n\nYou work at BlueStar Logistics IT. You support the shipping apps.\n\nYou are an Operations Research Analysts on the Cloud Cost team.\n\nTeam Lead Carlos Rivera guides your work.\n\nFinance Partner Maya Patel reviews costs.\n\n---\n\n## Why this task matters\n\nYou protect reliability and cost. You meet the target and avoid waste.\n\n**SLO** means service level objective. It is the uptime target.\n\nYour SLO today is 99.9%. That equals about 43 minutes of downtime per month.\n\n**Budget** means allowed spend for a period. Your budget is $50,000 for next month.\n\n**Capacity** means how much service you can handle. Too little causes errors.\n\n**Forecast** means a best guess of future demand. Your forecast guides the plan.\n\n---\n\n{% role_snapshot title=\"Your Role\" role=\"Operations Research Analyst\" purpose=\"Plan capacity to meet SLO and control cloud cost\" %}\nAs an Operations Research Analysts on the Cloud Cost team, you frame the problem, test options, and recommend a clear plan.\n\nYou share your plan with Carlos Rivera and Maya Patel for sign-off.\n{% /role_snapshot %}\n\n## What you do on a typical shift\n\nYou check the demand history first. You look at the last 4 weeks.\n\nYou make a simple **forecast** next. You average the last four periods.\n\nYou set constraints after the forecast. You use the **budget** and instance limits.\n\nYou test low and high demand. You check if the plan meets 99.9% **SLO**.\n\nYou pick the lowest cost plan that meets the **SLO** and **budget**.\n\nYou document risks and a review date. You set a 30-day review.\n\n{% day_flow title=\"A Typical Morning Flow\" %}\n1. 09:00 — Open the cloud cost dashboard and export 30 days of demand.\n2. 09:15 — Compute the 4-period average **forecast** in a spreadsheet.\n3. 09:30 — List constraints: $50,000 **budget** and 120 instance limit.\n4. 10:00 — Model options at base, -10%, and +20% demand.\n5. 10:30 — Select the lowest cost plan meeting 99.9% **SLO**.\n6. 11:00 — Send the plan to Carlos Rivera and Maya Patel.\n{% /day_flow %}\n\n{% spotlight title=\"Key Insight\" eyebrow=\"Start simple\" %}\nYou define the **SLO** and scope first.\n\nThen you choose a one-sentence **forecast**.\n\nYou add constraints and test scenarios before you recommend.\n{% /spotlight %}\n\n## Example numbers for today\n\nYou expect traffic may rise 20% next month. You plan for that case.\n\nOne instance handles 1,000 requests per minute at 60% CPU.\n\nEach instance costs $350 per month. You can run up to 120 instances.\n\nLast month used 80 instances at peak. The 4-period average is 82.\n\n---\n\n{% term_cards title=\"Key Terms\" %}\n- **SLO** — Service level objective. The uptime target you must meet.\n- **Budget** — Allowed spend for a period. The cap you cannot pass.\n- **Capacity** — How much service you can handle. Tied to instances.\n- **Forecast** — A best guess of future demand. Often a simple average.\n- **Priority** — The order you do work. SLO tasks come first.\n- **Handoff** — A transfer of work with needed context. You email Carlos and Maya.\n- **Next step** — The very next action. It follows the current result.\n{% /term_cards %}\n\n{% scenario_walkthrough title=\"Plan Capacity for Cloud Spend\" scenario=\"Traffic may rise 20%. Budget is $50,000. SLO is 99.9%.\" %}\n1. Define SLO and scope — 99.9% for the shipping API this month.\n2. Collect demand — Export 30 days. Peak was 80 instances.\n3. Choose a simple forecast — Use the average of the last four periods.\n4. List constraints — $50,000 budget and 120 instance limit.\n5. Compute options — 82, 96, and 104 instances for base, +10%, and +20%.\n6. Check cost — 96 instances cost $33,600. 104 cost $36,400.\n7. Test SLO — 96 meets 99.9% at +10%. 104 meets 99.9% at +20%.\n8. Recommend — Pick 104. It meets SLO and stays under budget.\n9. Document — Risk: demand may spike 40%. Mitigation: add burst pool of 8.\n10. Review — Set a 14:00, day-30 review on the calendar.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Decisions and Communication\" %}\n**Do:**\n- State the **SLO**, **forecast**, and constraints in one short paragraph.\n- Pick the lowest cost option that meets **SLO** and **budget**.\n- Record the risk, mitigation, and review date.\n\n**Don't:**\n- Change the **SLO** to fit the cost.\n- Ignore the high-demand test at +20%.\n- Send a plan without a clear **handoff**.\n{% /do_dont %}\n\n{% callout type=\"info\" title=\"Accuracy First\" %}\nYou check your math before action.\n\nRecalculate totals and unit costs.\n\nConfirm numbers with a second pass.\n{% /callout %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What instance count meets 99.9% SLO at +20% demand while staying under $50,000?\" %}\nThink back to the example numbers.\n{% /checkpoint %}\n\n{% cta href=\"#submit-plan\" label=\"Create and Share Your Plan\" /%}",
+              "description": "Day 1 handbook page for Operations Research Analysts planning cloud capacity and cost."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Quick Pop Quiz — Plan Capacity for Cloud Spend",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-slo-999",
+                        "image": "https://stackify.com/wp-content/uploads/2018/03/monitoring-error-rates-1.png",
+                        "label": "SLO target is 99.9% uptime."
+                      },
+                      {
+                        "id": "opt-slo-995",
+                        "image": "https://trackjs.com/assets/images/blog/2023/frontend-error-monitoring-tools/sentry.png",
+                        "label": "SLO target is 99.5% uptime."
+                      },
+                      {
+                        "id": "opt-slo-devops",
+                        "image": "https://signoz.io/img/guides/2024/07/docker-logs-location-Untitled.webp",
+                        "label": "SRE sets SLOs for all teams."
+                      },
+                      {
+                        "id": "opt-slo-hrs",
+                        "image": "https://www.projectmanager.com/wp-content/uploads/2024/04/assign-people-resource-allocation-light-mode-gantt-chart-workload-assignments-1600x786.png",
+                        "label": "SLO is hours worked each week."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-slo-999"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-budget-50k",
+                        "image": "https://newdocer.cache.wpscdn.com/photo/20191025/14480a11f2a64c1ba7d8b351976f6b7d.jpg",
+                        "label": "Budget next month is $50,000."
+                      },
+                      {
+                        "id": "opt-budget-60k",
+                        "image": "https://assets.techrepublic.com/uploads/2024/10/marketing_budget_template_smartsheet4_10102024-min.png",
+                        "label": "Budget next month is $60,000."
+                      },
+                      {
+                        "id": "opt-budget-hourly",
+                        "image": "https://www.goreminders.com/wp-content/uploads/2021/09/business-owner-booking-appointments-300x201.jpg",
+                        "label": "Budget tracks hourly labor only."
+                      },
+                      {
+                        "id": "opt-budget-annual",
+                        "image": "https://newdocer.cache.wpscdn.com/photo/20191025/9394f659e1384b4286002253c8b94063.jpg",
+                        "label": "Budget is $50,000 per year."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-budget-50k"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-forecast-4",
+                        "image": "https://support.microsoft.com/images/en-us/1f8ebf53-95b1-43d3-a73d-c20b4d3a5aa8",
+                        "label": "Use a four-period average forecast."
+                      },
+                      {
+                        "id": "opt-forecast-6",
+                        "image": "https://www.becker.com/sites/default/files/styles/atge_no_style_lg/public/2022-06/Excel%20Forecast%20Function.jpg?itok=_kF7UedU",
+                        "label": "Use a six-period average forecast."
+                      },
+                      {
+                        "id": "opt-forecast-exec",
+                        "image": "https://www.f9finance.com/wp-content/uploads/2024/10/261-Model-Best.webp",
+                        "label": "Executives guess the forecast each time."
+                      },
+                      {
+                        "id": "opt-forecast-none",
+                        "image": "https://support.microsoft.com/images/en-us/1f8ebf53-95b1-43d3-a73d-c20b4d3a5aa8",
+                        "label": "Do not forecast. Decide later."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-forecast-4"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Read the side panel. Look for the exact words."
+              },
+              "description": "You check one fact and pick the correct answer. You just read this. You can use the side panel. You got this."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort: Capacity Planning Facts Into Clear Buckets",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-constraints",
+                    "name": "Constraints",
+                    "color": "#0B6EF0",
+                    "bgColor": "#E8F1FF",
+                    "borderColor": "#0B6EF0",
+                    "description": "Hard limits you must follow, like SLO, budget, or caps."
+                  },
+                  {
+                    "id": "bin-recommendations",
+                    "name": "Recommendations",
+                    "color": "#0AA776",
+                    "bgColor": "#E9FBF2",
+                    "borderColor": "#0AA776",
+                    "description": "Final choices you share for sign-off."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#8E54E9",
+                    "bgColor": "#F2E9FE",
+                    "borderColor": "#8E54E9",
+                    "description": "The lowest cost option that still meets SLO and budget."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-slo-999",
+                    "name": "SLO 99.9%",
+                    "binId": "bin-constraints",
+                    "image": "https://thumbs.dreamstime.com/b/sla-service-level-agreement-business-concept-background-197240303.jpg"
+                  },
+                  {
+                    "id": "item-budget-50k",
+                    "name": "Budget $50,000",
+                    "binId": "bin-constraints",
+                    "image": "https://framerusercontent.com/images/SkNF49TCo3fgv7DNZqqFHJdrEfs.png"
+                  },
+                  {
+                    "id": "item-limit-120",
+                    "name": "Instance limit 120",
+                    "binId": "bin-constraints",
+                    "image": "https://www.fortra.com/sites/default/files/media/capacity-planning-data-center-2.png"
+                  },
+                  {
+                    "id": "item-reco-104",
+                    "name": "Recommend 104 instances",
+                    "binId": "bin-recommendations",
+                    "image": "https://www.viavisolutions.com/sites/default/files/styles/d08/public/images/data_centers.png.webp?itok=Z2yTcQJD"
+                  },
+                  {
+                    "id": "item-review-30d-1400",
+                    "name": "Review after 30 days at 14:00",
+                    "binId": "bin-recommendations",
+                    "image": "https://printablesforlife.com/wp-content/uploads/2024/03/30-Minute-Appointment-Planner.jpg"
+                  },
+                  {
+                    "id": "item-bestfit-96",
+                    "name": "96 instances at +10% demand",
+                    "binId": "bin-bestfit",
+                    "image": "https://support.microsoft.com/images/en-us/1f8ebf53-95b1-43d3-a73d-c20b4d3a5aa8"
+                  },
+                  {
+                    "id": "item-bestfit-104",
+                    "name": "104 instances at +20% demand",
+                    "binId": "bin-bestfit",
+                    "image": "https://www.visual-planning.com/en/wp-content/uploads/2025/08/Resource-Capacity-Planning-Definition-Strategies-More.png"
+                  },
+                  {
+                    "id": "task-3-item-8",
+                    "name": "Why capacity planning protects SLO and cost.",
+                    "binId": "bin-recommendations",
+                    "image": "Capacity planning spreadsheet"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit your sorting",
+                  "itemsHeading": "Drag each item into a bin",
+                  "emptyStateMessage": "No items yet. Items will load here."
+                },
+                "helpTip": "Why: This keeps choices clear. What: Sort each line. How: Drag each item into the best bin."
+              },
+              "description": "You sort key lines into bins. This builds quick recall."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Optimize IT Operations with OR — Practice Chat: Plan Capacity for Cloud Spend",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Says SLO 99.9%, budget $50,000, limit 120, and +20% case."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "plan",
+                    "weight": 1,
+                    "description": "Says 104 instances and $36,400 total cost."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "justification",
+                    "weight": 1,
+                    "description": "Says it meets SLO 99.9% and is under budget."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "risk_review",
+                    "weight": 1,
+                    "description": "Names the spike risk, burst pool of 8, and day-30 14:00 review."
+                  }
+                ],
+                "persona": {
+                  "name": "Carlos Rivera",
+                  "role": "Team Lead, BlueStar Logistics IT",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps and plain math.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_turbo_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, I need your quick capacity summary for next month. Start with the **SLO** and budget. Then tell me the instance count you chose and why.",
+                  "setting": "Budget review with Carlos Rivera and Maya Patel. You share a short plan using the facts from the handbook page.",
+                  "summary": "You are the Operations Research Analysts on the Cloud Cost team. Finance Partner Maya Patel joins later to check cost. You use a simple method to forecast, apply limits, and pick the lowest cost plan that meets goals."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State SLO, forecast change, and constraints",
+                    "description": "Say the 99.9% **SLO**, the +20% forecast case, and the $50,000 budget with the 120 instance limit.",
+                    "completionSignal": "Learner states SLO 99.9%, +20% scenario, budget $50,000, and 120 limit."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Name chosen option and monthly cost",
+                    "description": "Say the chosen 104 instances and its monthly cost of $36,400.",
+                    "completionSignal": "Learner says 104 instances and $36,400."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Explain why it meets goals",
+                    "description": "Say that 104 meets the 99.9% **SLO** at +20% and stays under the **Budget**.",
+                    "completionSignal": "Learner states it meets SLO and is under budget."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Name one risk and the review date",
+                    "description": "State the risk of a 40% spike with burst pool of 8, and the day-30 review at 14:00.",
+                    "completionSignal": "Learner states risk, mitigation, and day-30 14:00 review."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Friendly practice chat where you recall key facts to share a clear capacity plan for next month."
+            }
+          ],
+          "description": "You forecast demand, set constraints, and recommend a capacity plan with cost trade-offs."
+        }
+      ],
+      "session": {
+        "goal": "Build confidence using OR methods to guide IT operations choices.",
+        "name": "Optimize IT Operations with OR",
+        "role": "Operations Research Analysts",
+        "cluster": "Information Technology",
+        "description": "You practice OR basics in IT: frame problems, model queues, and plan capacity. You learn, quiz, sort, and role-play."
+      }
+    }
+  }
+}

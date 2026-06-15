@@ -1,0 +1,21 @@
+name: Branch Name Check
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  check-branch-name:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Validate branch name
+        run: |
+          BRANCH="${{ github.head_ref }}"
+          # Allow: staging (sync branch), name/type/description, or name/THO-123/description
+          if echo "$BRANCH" | grep -qP '^(staging|[a-z]+/(feat|fix|refactor|docs|test|chore|THO-\d+)/[a-z0-9\-]+)$'; then
+            echo "Branch name '$BRANCH' is valid."
+          else
+            echo "::error::Branch name '$BRANCH' does not follow the naming convention."
+            echo "Expected: <name>/<type>/<short-description> or <name>/THO-<number>/<short-description>"
+            exit 1
+          fi

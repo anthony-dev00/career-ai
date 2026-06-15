@@ -1,0 +1,115 @@
+{
+  "$schema": "https://turborepo.com/schema.json",
+  "remoteCache": {
+    "uploadTimeout": 240
+  },
+  "concurrency": "20",
+  "globalEnv": ["DATABASE_URL", "SHADOW_DATABASE_URL"],
+  "tasks": {
+    "dev": {
+      "dependsOn": ["^build"],
+      "persistent": true,
+      "cache": false
+    },
+    "lint": {
+      "dependsOn": ["^build"],
+      "outputs": []
+    },
+    "check-types": {
+      "dependsOn": ["^build"],
+      "outputs": []
+    },
+    "build": {
+      "dependsOn": ["^check-types", "^build"],
+      "inputs": ["$TURBO_DEFAULT$", ".env*"],
+      "outputs": [
+        ".next/**",
+        "!.next/cache/**",
+        "dist/**",
+        "build/**",
+        ".mastra/output/**"
+      ],
+      "env": [
+        "DATABASE_URL",
+        "OTEL_EXPORTER_OTLP_ENDPOINT",
+        "OTEL_EXPORTER_OTLP_LOGS_ENDPOINT",
+        "OTEL_EXPORTER_OTLP_HEADERS",
+        "OTEL_SERVICE_NAME",
+        "SENTRY_DSN",
+        "SENTRY_AUTH_TOKEN",
+        "SENTRY_ORG",
+        "SENTRY_PROJECT",
+        "NEXT_PUBLIC_SENTRY_DSN"
+      ]
+    },
+    "start": {
+      "cache": false,
+      "persistent": true
+    },
+    "db:generate": {
+      "cache": false
+    },
+    "db:migrate": {
+      "cache": false,
+      "persistent": true
+    },
+    "db:deploy": {
+      "cache": false
+    },
+    "test:unit": {
+      "dependsOn": ["^build"],
+      "inputs": [
+        "src/**",
+        "test/**/unit/**",
+        "test/unit/**",
+        "vitest.config.ts",
+        "package.json",
+        "tsconfig.json",
+        "tsconfig.check.json"
+      ],
+      "outputs": [],
+      "cache": true
+    },
+    "@thorneai/db#test:unit": {
+      "dependsOn": ["build"],
+      "inputs": [
+        "src/**",
+        "prisma/schema.prisma",
+        "test/unit/**",
+        "vitest.config.ts",
+        "package.json",
+        "tsconfig.json"
+      ],
+      "outputs": [],
+      "cache": true
+    },
+    "@thorneai/types#test:unit": {
+      "dependsOn": ["build"],
+      "inputs": [
+        "src/**",
+        "test/**",
+        "vitest.config.ts",
+        "package.json",
+        "tsconfig.json"
+      ],
+      "outputs": [],
+      "cache": true
+    },
+    "test:integration": {
+      "dependsOn": ["^build"],
+      "outputs": [],
+      "cache": false
+    },
+    "@thorneai/db#test:integration": {
+      "dependsOn": ["build"],
+      "outputs": [],
+      "cache": false
+    },
+    "test:e2e": {
+      "dependsOn": ["^build"],
+      "outputs": [],
+      "cache": false,
+      "env": ["ADMIN_E2E_BASE_URL"]
+    }
+  }
+}

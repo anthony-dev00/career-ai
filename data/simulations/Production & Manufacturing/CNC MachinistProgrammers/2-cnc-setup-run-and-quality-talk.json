@@ -1,0 +1,1856 @@
+{
+  "cluster": "Production & Manufacturing",
+  "role": "CNC Machinist/Programmers",
+  "variantIndex": 2,
+  "name": "CNC Setup, Run, and Quality Talk",
+  "description": "You practice CNC setup, first article checks, and in-process quality talk using clear steps.",
+  "goal": "Help you learn CNC setup, inspection, and safe production communication.",
+  "hasImage": true,
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0217/1112/6600/files/cta-guide-to-operating-cnc-machine-safely.jpg?v=1672921193",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T18:56:59.205Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "You complete a safe CNC setup and prepare for the first cut.",
+        "name": "CNC Pre-Flight and Setup Basics",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "CNC Setup, Run, and Quality Talk — Day 1 Orientation Handbook",
+            "markdown": "## CNC Pre-Flight and Setup Basics at NorthForge Precision\n\n{% stat label=\"Session Length (minutes)\" value=\"20\" trend=\"up\" /%}\n\nYou work as a **CNC Machinists/Programmers** at NorthForge Precision.\nYou prepare the CNC to cut parts safely and correctly.\nYour shift lead is Team Lead Jordan Wu.\n\nYour quality partner is Quality Tech Priya Desai.\nYou both keep parts safe, correct, and on time.\nThis guide helps you start strong today.\n\n---\n\n## Why this setup matters\n\nBad setup causes scrap and risk.\nGood setup makes safe, repeatable parts.\nYou follow a clear sequence from start to finish.\n\n**Traveler** means the job paper with steps.\nIt shows job number, part name, and counts.\nYou sign each step when complete.\n\n**Revision** means the current version of the drawing.\nOnly the released revision is allowed.\nYou match numbers before any machine move.\n\n**Setup sheet** means the setup instructions.\nIt lists tool numbers, holders, and notes.\nYou load tools by these tool numbers.\n\n**Work offset** means the part zero in the control.\nIt tells the machine where the part sits.\nCommon offsets are G54 to G59.\n\n**Tool offset** means saved tool size data.\nIt stores length and diameter.\nYou set these before running code.\n\n**Dry run** means a test run without cutting.\nYou keep the tool above the part.\nYou watch motion before chips.\n\n**Single-block** means one line of code at a time.\nYou control each move.\nYou keep Feed Hold ready.\n\n{% role_snapshot title=\"Your Role\" role=\"CNC Machinist/Programmer\" purpose=\"Prepare the CNC to cut parts safely and correctly\" %}\nAt NorthForge Precision, you set up Job 1542 on a Haas mill today.\nYou use the traveler, drawing, setup sheet, and the probe to prepare.\nYou stop and escalate to Jordan Wu or Priya Desai if anything mismatches.\n{% /role_snapshot %}\n\n{% day_flow title=\"A Typical Setup Flow (first 45 minutes)\" %}\n1. 00:00–05:00 — Read traveler and drawing. Confirm matching revision.\n2. 05:00–10:00 — Check coolant level and concentration.\n3. 10:00–20:00 — Inspect vise and indicate square within 0.02 mm.\n4. 20:00–30:00 — Load tools by setup sheet tool numbers.\n5. 30:00–40:00 — Set tool length and diameter offsets.\n6. 40:00–45:00 — Set work offset and run a dry run.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Numbers you track\" %}\n- Job 1542 runs on the Haas mill in Bay 3.\n- Coolant level stays above 60% of the tank sight line.\n- Coolant concentration stays at 8% to 10% on the refractometer.\n- Keep doors closed during any motion.\n{% /callout %}\n\n## Example: First article start\n\nYou read the traveler for Job 1542.\nYou see Revision B on the traveler.\nYou check the drawing and confirm Revision B.\n\nYou open the coolant tank panel.\nYou see the sight line at 70% and concentration at 9%.\nYou continue setup.\n\nYou clean the vise jaws and table.\nYou indicate the fixed jaw.\nYou adjust until the needle moves less than 0.02 mm across 100 mm.\n\nYou open the **Setup sheet** and find Tool 1 through Tool 8.\nYou load Tool 1 to Tool 8 into the machine carousel.\nYou match each holder and length callout.\n\nYou use the presetter to set **Tool offset** data.\nYou record length for each tool within 0.01 mm.\nYou set diameter where needed, like Tool 4 at 6.00 mm.\n\nYou use the probe to set the **Work offset** G54.\nYou probe the top face and X/Y corner.\nYou save G54 and check numbers on the screen.\n\nYou load Program O01542.\nYou select **Single-block** and raise Z by 5.0 mm.\nYou press Cycle Start and watch the **Dry run** above the part.\n\n{% scenario_walkthrough title=\"Stop-and-Ask Rule\" scenario=\"The program and setup sheet do not match\" %}\n1. Press Feed Hold within 1 second.\n2. Note the line number and tool number.\n3. Call Jordan Wu and show the mismatch.\n4. Do not cut until the fix is confirmed.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Dry Run Safety\" %}\n**Do:**\n- Use Single-block for every first run.\n- Keep Feed Hold under your hand.\n- Keep the guards closed during motion.\n\n**Don't:**\n- Do not cut without verified offsets.\n- Do not run at full rapid on first pass.\n- Do not ignore any alarm or probe error.\n{% /do_dont %}\n\n---\n\n## Quick check and handoff\n\nYou finish the dry run with no alarms.\nYou make the first cut at 1200 mm/min feed.\nYou call Priya Desai for a first article check.\n\nRecord any change on the **Setup sheet**.\nSign the **Traveler** step when complete.\nPass down Job 1542 status to the next shift.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What offset stores the part zero in the control?\" %}\nAnswer using the words you read above.\n{% /checkpoint %}\n\n{% cta href=\"#next-section\" label=\"I am ready to practice\" /%}",
+            "description": "Day 1 handbook for CNC Pre-Flight and Setup Basics at NorthForge Precision. Covers traveler and revision checks, coolant, workholding, tool and work offsets, and a safe single-block dry run. Includes named people, concre"
+          },
+          {
+            "type": "CHOICE",
+            "title": "CNC Pre-Flight and Setup Basics — Quick Pop Quiz",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2024/12/ODS-and-Engineering-Drawing-Setup-Sheet-Application.jpg?resize=600,300&ssl=1",
+                      "label": "Match drawing revision to the traveler first."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://www.3erp.com/wp-content/uploads/2024/06/2-min-6-300x169.jpg",
+                      "label": "Ignore revision until after the first cut."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://www.verisurf.com/wp-content/uploads/2023/09/first-article-inspection-FAI_hdr.jpg",
+                      "label": "Only Priya checks revision, not you."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://cdn.shopify.com/s/files/1/0403/8760/8730/files/machine-guards_1024x1024.webp?v=1728914625",
+                      "label": "Match coolant brand to the traveler first."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://cdn11.bigcommerce.com/s-yh2g6i/images/stencil/558x558/products/1327/24004/71107_p1__13036.1727940326.jpg?c=2",
+                      "label": "Match vise size to the traveler first."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://www.coolantconsultants.com/wp-content/uploads/2020/06/misco-palm-abbe-digital-DEF-refractometer.jpg",
+                      "label": "Coolant is 8% to 10% before cutting."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://www.mechanicaddicts.com/content/images/2023/09/Aichose-DEF-Refractometer.png",
+                      "label": "Coolant is 3% to 5% before cutting."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://cdn.bestreviews.com/images/v4desktop/image-full-page-cb/best-aichose-4-in-1-def-antifreeze-coolant-refractometer.jpg",
+                      "label": "Any mix works if level is full."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://www.misco.com/wp-content/uploads/2012/07/ureadef-247x296.jpg",
+                      "label": "Use water only for the dry run."
+                    },
+                    {
+                      "id": "opt-2e",
+                      "image": "https://www.misco.com/wp-content/uploads/2012/07/ureadef-247x296.jpg",
+                      "label": "Raise to 15% for faster cutting."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/WorkOffsetHaas.jpg",
+                      "label": "Use G54 for the work offset."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/Machine-Position.png",
+                      "label": "Use G92 for the work offset."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/Work-Offset-Page.jpg",
+                      "label": "Use G59.3 for this job."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://docs.masso.com.au/application/common/ui_assets/uploads/b3e02b6a550fc2ed8a3696441794c06d.png",
+                      "label": "Skip the work offset on dry run."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. The correct fact appears there in clear words."
+            },
+            "description": "You check key steps for a safe setup. Read the question. Pick the one correct answer."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Setup Steps: Pre-flight vs Offsets and Dry Run",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-preflight",
+                  "name": "Pre-flight checks",
+                  "color": "#1f7a8c",
+                  "bgColor": "#e6f4f7",
+                  "borderColor": "#1f7a8c",
+                  "description": "Steps you complete before any offsets or motion start."
+                },
+                {
+                  "id": "bin-offsets-dryrun",
+                  "name": "Offsets and dry run",
+                  "color": "#2b9348",
+                  "bgColor": "#eaf7ec",
+                  "borderColor": "#2b9348",
+                  "description": "Steps you complete while setting offsets and running a safe dry run."
+                },
+                {
+                  "id": "task-1-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-traveler-revision",
+                  "name": "Match Revision on traveler and drawing",
+                  "binId": "bin-preflight",
+                  "image": "https://www.workyard.com/wp-content/uploads/2024/10/as-built-drawings.jpeg"
+                },
+                {
+                  "id": "item-coolant-check",
+                  "name": "Check coolant level and 8%–10% concentration",
+                  "binId": "bin-preflight",
+                  "image": "https://www.oil-sight-glasses.com/pic/small/2022-5-22-18-52-50.jpg"
+                },
+                {
+                  "id": "item-vise-indicate",
+                  "name": "Indicate vise square within 0.02 mm across 100 mm",
+                  "binId": "bin-preflight",
+                  "image": "https://goodson.com/cdn/shop/products/MMCB-spacers_268x.jpg?v=1702566173"
+                },
+                {
+                  "id": "item-set-tool-offsets",
+                  "name": "Set Tool offset length and diameter",
+                  "binId": "bin-offsets-dryrun",
+                  "image": "https://www.heidenhain.us/wp-content/uploads/2020/03/Heid-6398-04-SEO-Content_TouchProbes_InCopy_300x200-01.jpg"
+                },
+                {
+                  "id": "item-set-g54",
+                  "name": "Set Work offset G54 for part zero",
+                  "binId": "bin-offsets-dryrun",
+                  "image": "https://www.machinistguides.com/wp-content/uploads/elementor/thumbs/Modal-Work-Offsets-pzcnfttv4trusv4v66rqrx9axd119o25bvudkheyrs.png"
+                },
+                {
+                  "id": "item-single-block-dryrun",
+                  "name": "Run Dry run in Single-block with Feed Hold ready",
+                  "binId": "bin-offsets-dryrun",
+                  "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg"
+                },
+                {
+                  "id": "item-doors-closed",
+                  "name": "Keep machine guards closed during motion",
+                  "binId": "bin-offsets-dryrun",
+                  "image": "https://cdn.shopify.com/s/files/1/0403/8760/8730/files/machine-guards_1024x1024.webp?v=1728914625"
+                },
+                {
+                  "id": "task-1-item-8",
+                  "name": "Revision control stays correct.",
+                  "binId": "bin-offsets-dryrun",
+                  "image": "Tool presetting station caliper micrometer"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each step into the right bin.",
+                "emptyStateMessage": "No items yet. Drag steps into bins."
+              },
+              "helpTip": "Tip: Use the day flow list. Sort checks first. Then sort offsets and dry run steps."
+            },
+            "description": "You sort steps into two clear bins. This builds a safe flow. You get ready to cut correctly."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "CNC Setup, Run, and Quality Talk — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "accuracy_core_facts",
+                  "weight": 1,
+                  "description": "Learner states each target fact clearly: revision match, offsets, Single-block with Feed Hold, and first article with Priya Desai."
+                },
+                {
+                  "id": "r2",
+                  "key": "safety_language",
+                  "weight": 1,
+                  "description": "Learner mentions no cutting until checks pass and guards closed during motion."
+                },
+                {
+                  "id": "r3",
+                  "key": "effort_prompting",
+                  "weight": 1,
+                  "description": "Learner makes a good-faith try. A short hint leads to the right recall."
+                },
+                {
+                  "id": "r4",
+                  "key": "terms_correct",
+                  "weight": 1,
+                  "description": "Learner uses the exact terms: Traveler, Revision, Setup sheet, Tool offset, Work offset, G54, Single-block, Dry run, Feed Hold."
+                }
+              ],
+              "persona": {
+                "name": "Team Lead Jordan Wu",
+                "role": "Lead machinist on the floor",
+                "style": "Friendly and steady coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Reinforce safety first.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "moderate",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, walk me through your setup for Job 1542 on the Haas mill.",
+                "setting": "NorthForge Precision, Bay 3. You and Jordan stand at the Haas mill with Job 1542 loaded.",
+                "summary": "You explain your pre-flight steps. I ask short check questions. You answer using the words from the guide."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "Match drawing revision to traveler",
+                  "description": "State that you match the drawing revision to the traveler before any setup move.",
+                  "completionSignal": "Learner says they match the drawing revision to the traveler."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Set tool and work offsets",
+                  "description": "State that you set tool offsets and the G54 work offset before cutting.",
+                  "completionSignal": "Learner says they set tool offsets and G54 work offset."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Run safe dry run controls",
+                  "description": "State that you ran a dry run using Single-block with Feed Hold ready.",
+                  "completionSignal": "Learner says Single-block dry run with Feed Hold ready."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step",
+                  "description": "State the best next step: call Priya Desai for a first article check after a clean dry run and first cut at the example feed.",
+                  "completionSignal": "Learner says call Priya Desai for first article after first cut at 1200 mm/min."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "You practice CNC pre-flight and setup basics by talking with your team lead. You recall steps for traveler and revision checks, offsets, and a safe dry run."
+          }
+        ],
+        "description": "You learn pre-flight checks, tool loading, offsets, and a safe dry run."
+      },
+      {
+        "goal": "You complete a safe CNC setup and prepare for the first cut.",
+        "name": "CNC Pre-Flight and Setup Basics",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "CNC Setup, Run, and Quality Talk — Day 1 Orientation Handbook",
+            "markdown": "## CNC Pre-Flight and Setup Basics at NorthForge Precision\n\n{% stat label=\"Session Length (minutes)\" value=\"20\" trend=\"up\" /%}\n\nYou work as a **CNC Machinists/Programmers** at NorthForge Precision.\nYou prepare the CNC to cut parts safely and correctly.\nYour shift lead is Team Lead Jordan Wu.\n\nYour quality partner is Quality Tech Priya Desai.\nYou both keep parts safe, correct, and on time.\nThis guide helps you start strong today.\n\n---\n\n## Why this setup matters\n\nBad setup causes scrap and risk.\nGood setup makes safe, repeatable parts.\nYou follow a clear sequence from start to finish.\n\n**Traveler** means the job paper with steps.\nIt shows job number, part name, and counts.\nYou sign each step when complete.\n\n**Revision** means the current version of the drawing.\nOnly the released revision is allowed.\nYou match numbers before any machine move.\n\n**Setup sheet** means the setup instructions.\nIt lists tool numbers, holders, and notes.\nYou load tools by these tool numbers.\n\n**Work offset** means the part zero in the control.\nIt tells the machine where the part sits.\nCommon offsets are G54 to G59.\n\n**Tool offset** means saved tool size data.\nIt stores length and diameter.\nYou set these before running code.\n\n**Dry run** means a test run without cutting.\nYou keep the tool above the part.\nYou watch motion before chips.\n\n**Single-block** means one line of code at a time.\nYou control each move.\nYou keep Feed Hold ready.\n\n{% role_snapshot title=\"Your Role\" role=\"CNC Machinist/Programmer\" purpose=\"Prepare the CNC to cut parts safely and correctly\" %}\nAt NorthForge Precision, you set up Job 1542 on a Haas mill today.\nYou use the traveler, drawing, setup sheet, and the probe to prepare.\nYou stop and escalate to Jordan Wu or Priya Desai if anything mismatches.\n{% /role_snapshot %}\n\n{% day_flow title=\"A Typical Setup Flow (first 45 minutes)\" %}\n1. 00:00–05:00 — Read traveler and drawing. Confirm matching revision.\n2. 05:00–10:00 — Check coolant level and concentration.\n3. 10:00–20:00 — Inspect vise and indicate square within 0.02 mm.\n4. 20:00–30:00 — Load tools by setup sheet tool numbers.\n5. 30:00–40:00 — Set tool length and diameter offsets.\n6. 40:00–45:00 — Set work offset and run a dry run.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Numbers you track\" %}\n- Job 1542 runs on the Haas mill in Bay 3.\n- Coolant level stays above 60% of the tank sight line.\n- Coolant concentration stays at 8% to 10% on the refractometer.\n- Keep doors closed during any motion.\n{% /callout %}\n\n## Example: First article start\n\nYou read the traveler for Job 1542.\nYou see Revision B on the traveler.\nYou check the drawing and confirm Revision B.\n\nYou open the coolant tank panel.\nYou see the sight line at 70% and concentration at 9%.\nYou continue setup.\n\nYou clean the vise jaws and table.\nYou indicate the fixed jaw.\nYou adjust until the needle moves less than 0.02 mm across 100 mm.\n\nYou open the **Setup sheet** and find Tool 1 through Tool 8.\nYou load Tool 1 to Tool 8 into the machine carousel.\nYou match each holder and length callout.\n\nYou use the presetter to set **Tool offset** data.\nYou record length for each tool within 0.01 mm.\nYou set diameter where needed, like Tool 4 at 6.00 mm.\n\nYou use the probe to set the **Work offset** G54.\nYou probe the top face and X/Y corner.\nYou save G54 and check numbers on the screen.\n\nYou load Program O01542.\nYou select **Single-block** and raise Z by 5.0 mm.\nYou press Cycle Start and watch the **Dry run** above the part.\n\n{% scenario_walkthrough title=\"Stop-and-Ask Rule\" scenario=\"The program and setup sheet do not match\" %}\n1. Press Feed Hold within 1 second.\n2. Note the line number and tool number.\n3. Call Jordan Wu and show the mismatch.\n4. Do not cut until the fix is confirmed.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Dry Run Safety\" %}\n**Do:**\n- Use Single-block for every first run.\n- Keep Feed Hold under your hand.\n- Keep the guards closed during motion.\n\n**Don't:**\n- Do not cut without verified offsets.\n- Do not run at full rapid on first pass.\n- Do not ignore any alarm or probe error.\n{% /do_dont %}\n\n---\n\n## Quick check and handoff\n\nYou finish the dry run with no alarms.\nYou make the first cut at 1200 mm/min feed.\nYou call Priya Desai for a first article check.\n\nRecord any change on the **Setup sheet**.\nSign the **Traveler** step when complete.\nPass down Job 1542 status to the next shift.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What offset stores the part zero in the control?\" %}\nAnswer using the words you read above.\n{% /checkpoint %}\n\n{% cta href=\"#next-section\" label=\"I am ready to practice\" /%}",
+            "description": "Day 1 handbook for CNC Pre-Flight and Setup Basics at NorthForge Precision. Covers traveler and revision checks, coolant, workholding, tool and work offsets, and a safe single-block dry run. Includes named people, concre"
+          },
+          {
+            "type": "CHOICE",
+            "title": "CNC Pre-Flight and Setup Basics — Quick Pop Quiz",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2024/12/ODS-and-Engineering-Drawing-Setup-Sheet-Application.jpg?resize=600,300&ssl=1",
+                      "label": "Match drawing revision to the traveler first."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://www.3erp.com/wp-content/uploads/2024/06/2-min-6-300x169.jpg",
+                      "label": "Ignore revision until after the first cut."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://www.verisurf.com/wp-content/uploads/2023/09/first-article-inspection-FAI_hdr.jpg",
+                      "label": "Only Priya checks revision, not you."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://cdn.shopify.com/s/files/1/0403/8760/8730/files/machine-guards_1024x1024.webp?v=1728914625",
+                      "label": "Match coolant brand to the traveler first."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://cdn11.bigcommerce.com/s-yh2g6i/images/stencil/558x558/products/1327/24004/71107_p1__13036.1727940326.jpg?c=2",
+                      "label": "Match vise size to the traveler first."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://www.coolantconsultants.com/wp-content/uploads/2020/06/misco-palm-abbe-digital-DEF-refractometer.jpg",
+                      "label": "Coolant is 8% to 10% before cutting."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://www.mechanicaddicts.com/content/images/2023/09/Aichose-DEF-Refractometer.png",
+                      "label": "Coolant is 3% to 5% before cutting."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://cdn.bestreviews.com/images/v4desktop/image-full-page-cb/best-aichose-4-in-1-def-antifreeze-coolant-refractometer.jpg",
+                      "label": "Any mix works if level is full."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://www.misco.com/wp-content/uploads/2012/07/ureadef-247x296.jpg",
+                      "label": "Use water only for the dry run."
+                    },
+                    {
+                      "id": "opt-2e",
+                      "image": "https://www.misco.com/wp-content/uploads/2012/07/ureadef-247x296.jpg",
+                      "label": "Raise to 15% for faster cutting."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/WorkOffsetHaas.jpg",
+                      "label": "Use G54 for the work offset."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/Machine-Position.png",
+                      "label": "Use G92 for the work offset."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/Work-Offset-Page.jpg",
+                      "label": "Use G59.3 for this job."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://docs.masso.com.au/application/common/ui_assets/uploads/b3e02b6a550fc2ed8a3696441794c06d.png",
+                      "label": "Skip the work offset on dry run."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. The correct fact appears there in clear words."
+            },
+            "description": "You check key steps for a safe setup. Read the question. Pick the one correct answer."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Setup Steps: Pre-flight vs Offsets and Dry Run",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-preflight",
+                  "name": "Pre-flight checks",
+                  "color": "#1f7a8c",
+                  "bgColor": "#e6f4f7",
+                  "borderColor": "#1f7a8c",
+                  "description": "Steps you complete before any offsets or motion start."
+                },
+                {
+                  "id": "bin-offsets-dryrun",
+                  "name": "Offsets and dry run",
+                  "color": "#2b9348",
+                  "bgColor": "#eaf7ec",
+                  "borderColor": "#2b9348",
+                  "description": "Steps you complete while setting offsets and running a safe dry run."
+                },
+                {
+                  "id": "task-1-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-traveler-revision",
+                  "name": "Match Revision on traveler and drawing",
+                  "binId": "bin-preflight",
+                  "image": "https://www.workyard.com/wp-content/uploads/2024/10/as-built-drawings.jpeg"
+                },
+                {
+                  "id": "item-coolant-check",
+                  "name": "Check coolant level and 8%–10% concentration",
+                  "binId": "bin-preflight",
+                  "image": "https://www.oil-sight-glasses.com/pic/small/2022-5-22-18-52-50.jpg"
+                },
+                {
+                  "id": "item-vise-indicate",
+                  "name": "Indicate vise square within 0.02 mm across 100 mm",
+                  "binId": "bin-preflight",
+                  "image": "https://goodson.com/cdn/shop/products/MMCB-spacers_268x.jpg?v=1702566173"
+                },
+                {
+                  "id": "item-set-tool-offsets",
+                  "name": "Set Tool offset length and diameter",
+                  "binId": "bin-offsets-dryrun",
+                  "image": "https://www.heidenhain.us/wp-content/uploads/2020/03/Heid-6398-04-SEO-Content_TouchProbes_InCopy_300x200-01.jpg"
+                },
+                {
+                  "id": "item-set-g54",
+                  "name": "Set Work offset G54 for part zero",
+                  "binId": "bin-offsets-dryrun",
+                  "image": "https://www.machinistguides.com/wp-content/uploads/elementor/thumbs/Modal-Work-Offsets-pzcnfttv4trusv4v66rqrx9axd119o25bvudkheyrs.png"
+                },
+                {
+                  "id": "item-single-block-dryrun",
+                  "name": "Run Dry run in Single-block with Feed Hold ready",
+                  "binId": "bin-offsets-dryrun",
+                  "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg"
+                },
+                {
+                  "id": "item-doors-closed",
+                  "name": "Keep machine guards closed during motion",
+                  "binId": "bin-offsets-dryrun",
+                  "image": "https://cdn.shopify.com/s/files/1/0403/8760/8730/files/machine-guards_1024x1024.webp?v=1728914625"
+                },
+                {
+                  "id": "task-1-item-8",
+                  "name": "Revision control stays correct.",
+                  "binId": "bin-offsets-dryrun",
+                  "image": "Tool presetting station caliper micrometer"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each step into the right bin.",
+                "emptyStateMessage": "No items yet. Drag steps into bins."
+              },
+              "helpTip": "Tip: Use the day flow list. Sort checks first. Then sort offsets and dry run steps."
+            },
+            "description": "You sort steps into two clear bins. This builds a safe flow. You get ready to cut correctly."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "CNC Setup, Run, and Quality Talk — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "accuracy_core_facts",
+                  "weight": 1,
+                  "description": "Learner states each target fact clearly: revision match, offsets, Single-block with Feed Hold, and first article with Priya Desai."
+                },
+                {
+                  "id": "r2",
+                  "key": "safety_language",
+                  "weight": 1,
+                  "description": "Learner mentions no cutting until checks pass and guards closed during motion."
+                },
+                {
+                  "id": "r3",
+                  "key": "effort_prompting",
+                  "weight": 1,
+                  "description": "Learner makes a good-faith try. A short hint leads to the right recall."
+                },
+                {
+                  "id": "r4",
+                  "key": "terms_correct",
+                  "weight": 1,
+                  "description": "Learner uses the exact terms: Traveler, Revision, Setup sheet, Tool offset, Work offset, G54, Single-block, Dry run, Feed Hold."
+                }
+              ],
+              "persona": {
+                "name": "Team Lead Jordan Wu",
+                "role": "Lead machinist on the floor",
+                "style": "Friendly and steady coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Reinforce safety first.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "moderate",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, walk me through your setup for Job 1542 on the Haas mill.",
+                "setting": "NorthForge Precision, Bay 3. You and Jordan stand at the Haas mill with Job 1542 loaded.",
+                "summary": "You explain your pre-flight steps. I ask short check questions. You answer using the words from the guide."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "Match drawing revision to traveler",
+                  "description": "State that you match the drawing revision to the traveler before any setup move.",
+                  "completionSignal": "Learner says they match the drawing revision to the traveler."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Set tool and work offsets",
+                  "description": "State that you set tool offsets and the G54 work offset before cutting.",
+                  "completionSignal": "Learner says they set tool offsets and G54 work offset."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Run safe dry run controls",
+                  "description": "State that you ran a dry run using Single-block with Feed Hold ready.",
+                  "completionSignal": "Learner says Single-block dry run with Feed Hold ready."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step",
+                  "description": "State the best next step: call Priya Desai for a first article check after a clean dry run and first cut at the example feed.",
+                  "completionSignal": "Learner says call Priya Desai for first article after first cut at 1200 mm/min."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "You practice CNC pre-flight and setup basics by talking with your team lead. You recall steps for traveler and revision checks, offsets, and a safe dry run."
+          }
+        ],
+        "description": "You learn pre-flight checks, tool loading, offsets, and a safe dry run."
+      },
+      {
+        "goal": "You complete a safe CNC setup and prepare for the first cut.",
+        "name": "CNC Pre-Flight and Setup Basics",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "CNC Setup, Run, and Quality Talk — Day 1 Orientation Handbook",
+            "markdown": "## CNC Pre-Flight and Setup Basics at NorthForge Precision\n\n{% stat label=\"Session Length (minutes)\" value=\"20\" trend=\"up\" /%}\n\nYou work as a **CNC Machinists/Programmers** at NorthForge Precision.\nYou prepare the CNC to cut parts safely and correctly.\nYour shift lead is Team Lead Jordan Wu.\n\nYour quality partner is Quality Tech Priya Desai.\nYou both keep parts safe, correct, and on time.\nThis guide helps you start strong today.\n\n---\n\n## Why this setup matters\n\nBad setup causes scrap and risk.\nGood setup makes safe, repeatable parts.\nYou follow a clear sequence from start to finish.\n\n**Traveler** means the job paper with steps.\nIt shows job number, part name, and counts.\nYou sign each step when complete.\n\n**Revision** means the current version of the drawing.\nOnly the released revision is allowed.\nYou match numbers before any machine move.\n\n**Setup sheet** means the setup instructions.\nIt lists tool numbers, holders, and notes.\nYou load tools by these tool numbers.\n\n**Work offset** means the part zero in the control.\nIt tells the machine where the part sits.\nCommon offsets are G54 to G59.\n\n**Tool offset** means saved tool size data.\nIt stores length and diameter.\nYou set these before running code.\n\n**Dry run** means a test run without cutting.\nYou keep the tool above the part.\nYou watch motion before chips.\n\n**Single-block** means one line of code at a time.\nYou control each move.\nYou keep Feed Hold ready.\n\n{% role_snapshot title=\"Your Role\" role=\"CNC Machinist/Programmer\" purpose=\"Prepare the CNC to cut parts safely and correctly\" %}\nAt NorthForge Precision, you set up Job 1542 on a Haas mill today.\nYou use the traveler, drawing, setup sheet, and the probe to prepare.\nYou stop and escalate to Jordan Wu or Priya Desai if anything mismatches.\n{% /role_snapshot %}\n\n{% day_flow title=\"A Typical Setup Flow (first 45 minutes)\" %}\n1. 00:00–05:00 — Read traveler and drawing. Confirm matching revision.\n2. 05:00–10:00 — Check coolant level and concentration.\n3. 10:00–20:00 — Inspect vise and indicate square within 0.02 mm.\n4. 20:00–30:00 — Load tools by setup sheet tool numbers.\n5. 30:00–40:00 — Set tool length and diameter offsets.\n6. 40:00–45:00 — Set work offset and run a dry run.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Numbers you track\" %}\n- Job 1542 runs on the Haas mill in Bay 3.\n- Coolant level stays above 60% of the tank sight line.\n- Coolant concentration stays at 8% to 10% on the refractometer.\n- Keep doors closed during any motion.\n{% /callout %}\n\n## Example: First article start\n\nYou read the traveler for Job 1542.\nYou see Revision B on the traveler.\nYou check the drawing and confirm Revision B.\n\nYou open the coolant tank panel.\nYou see the sight line at 70% and concentration at 9%.\nYou continue setup.\n\nYou clean the vise jaws and table.\nYou indicate the fixed jaw.\nYou adjust until the needle moves less than 0.02 mm across 100 mm.\n\nYou open the **Setup sheet** and find Tool 1 through Tool 8.\nYou load Tool 1 to Tool 8 into the machine carousel.\nYou match each holder and length callout.\n\nYou use the presetter to set **Tool offset** data.\nYou record length for each tool within 0.01 mm.\nYou set diameter where needed, like Tool 4 at 6.00 mm.\n\nYou use the probe to set the **Work offset** G54.\nYou probe the top face and X/Y corner.\nYou save G54 and check numbers on the screen.\n\nYou load Program O01542.\nYou select **Single-block** and raise Z by 5.0 mm.\nYou press Cycle Start and watch the **Dry run** above the part.\n\n{% scenario_walkthrough title=\"Stop-and-Ask Rule\" scenario=\"The program and setup sheet do not match\" %}\n1. Press Feed Hold within 1 second.\n2. Note the line number and tool number.\n3. Call Jordan Wu and show the mismatch.\n4. Do not cut until the fix is confirmed.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Dry Run Safety\" %}\n**Do:**\n- Use Single-block for every first run.\n- Keep Feed Hold under your hand.\n- Keep the guards closed during motion.\n\n**Don't:**\n- Do not cut without verified offsets.\n- Do not run at full rapid on first pass.\n- Do not ignore any alarm or probe error.\n{% /do_dont %}\n\n---\n\n## Quick check and handoff\n\nYou finish the dry run with no alarms.\nYou make the first cut at 1200 mm/min feed.\nYou call Priya Desai for a first article check.\n\nRecord any change on the **Setup sheet**.\nSign the **Traveler** step when complete.\nPass down Job 1542 status to the next shift.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What offset stores the part zero in the control?\" %}\nAnswer using the words you read above.\n{% /checkpoint %}\n\n{% cta href=\"#next-section\" label=\"I am ready to practice\" /%}",
+            "description": "Day 1 handbook for CNC Pre-Flight and Setup Basics at NorthForge Precision. Covers traveler and revision checks, coolant, workholding, tool and work offsets, and a safe single-block dry run. Includes named people, concre"
+          },
+          {
+            "type": "CHOICE",
+            "title": "CNC Pre-Flight and Setup Basics — Quick Pop Quiz",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2024/12/ODS-and-Engineering-Drawing-Setup-Sheet-Application.jpg?resize=600,300&ssl=1",
+                      "label": "Match drawing revision to the traveler first."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://www.3erp.com/wp-content/uploads/2024/06/2-min-6-300x169.jpg",
+                      "label": "Ignore revision until after the first cut."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://www.verisurf.com/wp-content/uploads/2023/09/first-article-inspection-FAI_hdr.jpg",
+                      "label": "Only Priya checks revision, not you."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://cdn.shopify.com/s/files/1/0403/8760/8730/files/machine-guards_1024x1024.webp?v=1728914625",
+                      "label": "Match coolant brand to the traveler first."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://cdn11.bigcommerce.com/s-yh2g6i/images/stencil/558x558/products/1327/24004/71107_p1__13036.1727940326.jpg?c=2",
+                      "label": "Match vise size to the traveler first."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://www.coolantconsultants.com/wp-content/uploads/2020/06/misco-palm-abbe-digital-DEF-refractometer.jpg",
+                      "label": "Coolant is 8% to 10% before cutting."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://www.mechanicaddicts.com/content/images/2023/09/Aichose-DEF-Refractometer.png",
+                      "label": "Coolant is 3% to 5% before cutting."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://cdn.bestreviews.com/images/v4desktop/image-full-page-cb/best-aichose-4-in-1-def-antifreeze-coolant-refractometer.jpg",
+                      "label": "Any mix works if level is full."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://www.misco.com/wp-content/uploads/2012/07/ureadef-247x296.jpg",
+                      "label": "Use water only for the dry run."
+                    },
+                    {
+                      "id": "opt-2e",
+                      "image": "https://www.misco.com/wp-content/uploads/2012/07/ureadef-247x296.jpg",
+                      "label": "Raise to 15% for faster cutting."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/WorkOffsetHaas.jpg",
+                      "label": "Use G54 for the work offset."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/Machine-Position.png",
+                      "label": "Use G92 for the work offset."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/Work-Offset-Page.jpg",
+                      "label": "Use G59.3 for this job."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://docs.masso.com.au/application/common/ui_assets/uploads/b3e02b6a550fc2ed8a3696441794c06d.png",
+                      "label": "Skip the work offset on dry run."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. The correct fact appears there in clear words."
+            },
+            "description": "You check key steps for a safe setup. Read the question. Pick the one correct answer."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Setup Steps: Pre-flight vs Offsets and Dry Run",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-preflight",
+                  "name": "Pre-flight checks",
+                  "color": "#1f7a8c",
+                  "bgColor": "#e6f4f7",
+                  "borderColor": "#1f7a8c",
+                  "description": "Steps you complete before any offsets or motion start."
+                },
+                {
+                  "id": "bin-offsets-dryrun",
+                  "name": "Offsets and dry run",
+                  "color": "#2b9348",
+                  "bgColor": "#eaf7ec",
+                  "borderColor": "#2b9348",
+                  "description": "Steps you complete while setting offsets and running a safe dry run."
+                },
+                {
+                  "id": "task-1-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-traveler-revision",
+                  "name": "Match Revision on traveler and drawing",
+                  "binId": "bin-preflight",
+                  "image": "https://www.workyard.com/wp-content/uploads/2024/10/as-built-drawings.jpeg"
+                },
+                {
+                  "id": "item-coolant-check",
+                  "name": "Check coolant level and 8%–10% concentration",
+                  "binId": "bin-preflight",
+                  "image": "https://www.oil-sight-glasses.com/pic/small/2022-5-22-18-52-50.jpg"
+                },
+                {
+                  "id": "item-vise-indicate",
+                  "name": "Indicate vise square within 0.02 mm across 100 mm",
+                  "binId": "bin-preflight",
+                  "image": "https://goodson.com/cdn/shop/products/MMCB-spacers_268x.jpg?v=1702566173"
+                },
+                {
+                  "id": "item-set-tool-offsets",
+                  "name": "Set Tool offset length and diameter",
+                  "binId": "bin-offsets-dryrun",
+                  "image": "https://www.heidenhain.us/wp-content/uploads/2020/03/Heid-6398-04-SEO-Content_TouchProbes_InCopy_300x200-01.jpg"
+                },
+                {
+                  "id": "item-set-g54",
+                  "name": "Set Work offset G54 for part zero",
+                  "binId": "bin-offsets-dryrun",
+                  "image": "https://www.machinistguides.com/wp-content/uploads/elementor/thumbs/Modal-Work-Offsets-pzcnfttv4trusv4v66rqrx9axd119o25bvudkheyrs.png"
+                },
+                {
+                  "id": "item-single-block-dryrun",
+                  "name": "Run Dry run in Single-block with Feed Hold ready",
+                  "binId": "bin-offsets-dryrun",
+                  "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg"
+                },
+                {
+                  "id": "item-doors-closed",
+                  "name": "Keep machine guards closed during motion",
+                  "binId": "bin-offsets-dryrun",
+                  "image": "https://cdn.shopify.com/s/files/1/0403/8760/8730/files/machine-guards_1024x1024.webp?v=1728914625"
+                },
+                {
+                  "id": "task-1-item-8",
+                  "name": "Revision control stays correct.",
+                  "binId": "bin-offsets-dryrun",
+                  "image": "Tool presetting station caliper micrometer"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each step into the right bin.",
+                "emptyStateMessage": "No items yet. Drag steps into bins."
+              },
+              "helpTip": "Tip: Use the day flow list. Sort checks first. Then sort offsets and dry run steps."
+            },
+            "description": "You sort steps into two clear bins. This builds a safe flow. You get ready to cut correctly."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "CNC Setup, Run, and Quality Talk — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "accuracy_core_facts",
+                  "weight": 1,
+                  "description": "Learner states each target fact clearly: revision match, offsets, Single-block with Feed Hold, and first article with Priya Desai."
+                },
+                {
+                  "id": "r2",
+                  "key": "safety_language",
+                  "weight": 1,
+                  "description": "Learner mentions no cutting until checks pass and guards closed during motion."
+                },
+                {
+                  "id": "r3",
+                  "key": "effort_prompting",
+                  "weight": 1,
+                  "description": "Learner makes a good-faith try. A short hint leads to the right recall."
+                },
+                {
+                  "id": "r4",
+                  "key": "terms_correct",
+                  "weight": 1,
+                  "description": "Learner uses the exact terms: Traveler, Revision, Setup sheet, Tool offset, Work offset, G54, Single-block, Dry run, Feed Hold."
+                }
+              ],
+              "persona": {
+                "name": "Team Lead Jordan Wu",
+                "role": "Lead machinist on the floor",
+                "style": "Friendly and steady coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Reinforce safety first.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "moderate",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, walk me through your setup for Job 1542 on the Haas mill.",
+                "setting": "NorthForge Precision, Bay 3. You and Jordan stand at the Haas mill with Job 1542 loaded.",
+                "summary": "You explain your pre-flight steps. I ask short check questions. You answer using the words from the guide."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "Match drawing revision to traveler",
+                  "description": "State that you match the drawing revision to the traveler before any setup move.",
+                  "completionSignal": "Learner says they match the drawing revision to the traveler."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Set tool and work offsets",
+                  "description": "State that you set tool offsets and the G54 work offset before cutting.",
+                  "completionSignal": "Learner says they set tool offsets and G54 work offset."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Run safe dry run controls",
+                  "description": "State that you ran a dry run using Single-block with Feed Hold ready.",
+                  "completionSignal": "Learner says Single-block dry run with Feed Hold ready."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step",
+                  "description": "State the best next step: call Priya Desai for a first article check after a clean dry run and first cut at the example feed.",
+                  "completionSignal": "Learner says call Priya Desai for first article after first cut at 1200 mm/min."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "You practice CNC pre-flight and setup basics by talking with your team lead. You recall steps for traveler and revision checks, offsets, and a safe dry run."
+          }
+        ],
+        "description": "You learn pre-flight checks, tool loading, offsets, and a safe dry run."
+      }
+    ],
+    "session": {
+      "goal": "Help you learn CNC setup, inspection, and safe production communication.",
+      "name": "CNC Setup, Run, and Quality Talk",
+      "role": "CNC Machinists/Programmers",
+      "cluster": "Production & Manufacturing",
+      "description": "You practice CNC setup, first article checks, and in-process quality talk using clear steps."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T18:56:59.205Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "You complete a safe CNC setup and prepare for the first cut.",
+          "name": "CNC Pre-Flight and Setup Basics",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "CNC Setup, Run, and Quality Talk — Day 1 Orientation Handbook",
+              "markdown": "## CNC Pre-Flight and Setup Basics at NorthForge Precision\n\n{% stat label=\"Session Length (minutes)\" value=\"20\" trend=\"up\" /%}\n\nYou work as a **CNC Machinists/Programmers** at NorthForge Precision.\nYou prepare the CNC to cut parts safely and correctly.\nYour shift lead is Team Lead Jordan Wu.\n\nYour quality partner is Quality Tech Priya Desai.\nYou both keep parts safe, correct, and on time.\nThis guide helps you start strong today.\n\n---\n\n## Why this setup matters\n\nBad setup causes scrap and risk.\nGood setup makes safe, repeatable parts.\nYou follow a clear sequence from start to finish.\n\n**Traveler** means the job paper with steps.\nIt shows job number, part name, and counts.\nYou sign each step when complete.\n\n**Revision** means the current version of the drawing.\nOnly the released revision is allowed.\nYou match numbers before any machine move.\n\n**Setup sheet** means the setup instructions.\nIt lists tool numbers, holders, and notes.\nYou load tools by these tool numbers.\n\n**Work offset** means the part zero in the control.\nIt tells the machine where the part sits.\nCommon offsets are G54 to G59.\n\n**Tool offset** means saved tool size data.\nIt stores length and diameter.\nYou set these before running code.\n\n**Dry run** means a test run without cutting.\nYou keep the tool above the part.\nYou watch motion before chips.\n\n**Single-block** means one line of code at a time.\nYou control each move.\nYou keep Feed Hold ready.\n\n{% role_snapshot title=\"Your Role\" role=\"CNC Machinist/Programmer\" purpose=\"Prepare the CNC to cut parts safely and correctly\" %}\nAt NorthForge Precision, you set up Job 1542 on a Haas mill today.\nYou use the traveler, drawing, setup sheet, and the probe to prepare.\nYou stop and escalate to Jordan Wu or Priya Desai if anything mismatches.\n{% /role_snapshot %}\n\n{% day_flow title=\"A Typical Setup Flow (first 45 minutes)\" %}\n1. 00:00–05:00 — Read traveler and drawing. Confirm matching revision.\n2. 05:00–10:00 — Check coolant level and concentration.\n3. 10:00–20:00 — Inspect vise and indicate square within 0.02 mm.\n4. 20:00–30:00 — Load tools by setup sheet tool numbers.\n5. 30:00–40:00 — Set tool length and diameter offsets.\n6. 40:00–45:00 — Set work offset and run a dry run.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Numbers you track\" %}\n- Job 1542 runs on the Haas mill in Bay 3.\n- Coolant level stays above 60% of the tank sight line.\n- Coolant concentration stays at 8% to 10% on the refractometer.\n- Keep doors closed during any motion.\n{% /callout %}\n\n## Example: First article start\n\nYou read the traveler for Job 1542.\nYou see Revision B on the traveler.\nYou check the drawing and confirm Revision B.\n\nYou open the coolant tank panel.\nYou see the sight line at 70% and concentration at 9%.\nYou continue setup.\n\nYou clean the vise jaws and table.\nYou indicate the fixed jaw.\nYou adjust until the needle moves less than 0.02 mm across 100 mm.\n\nYou open the **Setup sheet** and find Tool 1 through Tool 8.\nYou load Tool 1 to Tool 8 into the machine carousel.\nYou match each holder and length callout.\n\nYou use the presetter to set **Tool offset** data.\nYou record length for each tool within 0.01 mm.\nYou set diameter where needed, like Tool 4 at 6.00 mm.\n\nYou use the probe to set the **Work offset** G54.\nYou probe the top face and X/Y corner.\nYou save G54 and check numbers on the screen.\n\nYou load Program O01542.\nYou select **Single-block** and raise Z by 5.0 mm.\nYou press Cycle Start and watch the **Dry run** above the part.\n\n{% scenario_walkthrough title=\"Stop-and-Ask Rule\" scenario=\"The program and setup sheet do not match\" %}\n1. Press Feed Hold within 1 second.\n2. Note the line number and tool number.\n3. Call Jordan Wu and show the mismatch.\n4. Do not cut until the fix is confirmed.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Dry Run Safety\" %}\n**Do:**\n- Use Single-block for every first run.\n- Keep Feed Hold under your hand.\n- Keep the guards closed during motion.\n\n**Don't:**\n- Do not cut without verified offsets.\n- Do not run at full rapid on first pass.\n- Do not ignore any alarm or probe error.\n{% /do_dont %}\n\n---\n\n## Quick check and handoff\n\nYou finish the dry run with no alarms.\nYou make the first cut at 1200 mm/min feed.\nYou call Priya Desai for a first article check.\n\nRecord any change on the **Setup sheet**.\nSign the **Traveler** step when complete.\nPass down Job 1542 status to the next shift.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What offset stores the part zero in the control?\" %}\nAnswer using the words you read above.\n{% /checkpoint %}\n\n{% cta href=\"#next-section\" label=\"I am ready to practice\" /%}",
+              "description": "Day 1 handbook for CNC Pre-Flight and Setup Basics at NorthForge Precision. Covers traveler and revision checks, coolant, workholding, tool and work offsets, and a safe single-block dry run. Includes named people, concre"
+            },
+            {
+              "type": "CHOICE",
+              "title": "CNC Pre-Flight and Setup Basics — Quick Pop Quiz",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2024/12/ODS-and-Engineering-Drawing-Setup-Sheet-Application.jpg?resize=600,300&ssl=1",
+                        "label": "Match drawing revision to the traveler first."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://www.3erp.com/wp-content/uploads/2024/06/2-min-6-300x169.jpg",
+                        "label": "Ignore revision until after the first cut."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://www.verisurf.com/wp-content/uploads/2023/09/first-article-inspection-FAI_hdr.jpg",
+                        "label": "Only Priya checks revision, not you."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://cdn.shopify.com/s/files/1/0403/8760/8730/files/machine-guards_1024x1024.webp?v=1728914625",
+                        "label": "Match coolant brand to the traveler first."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://cdn11.bigcommerce.com/s-yh2g6i/images/stencil/558x558/products/1327/24004/71107_p1__13036.1727940326.jpg?c=2",
+                        "label": "Match vise size to the traveler first."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://www.coolantconsultants.com/wp-content/uploads/2020/06/misco-palm-abbe-digital-DEF-refractometer.jpg",
+                        "label": "Coolant is 8% to 10% before cutting."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://www.mechanicaddicts.com/content/images/2023/09/Aichose-DEF-Refractometer.png",
+                        "label": "Coolant is 3% to 5% before cutting."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://cdn.bestreviews.com/images/v4desktop/image-full-page-cb/best-aichose-4-in-1-def-antifreeze-coolant-refractometer.jpg",
+                        "label": "Any mix works if level is full."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://www.misco.com/wp-content/uploads/2012/07/ureadef-247x296.jpg",
+                        "label": "Use water only for the dry run."
+                      },
+                      {
+                        "id": "opt-2e",
+                        "image": "https://www.misco.com/wp-content/uploads/2012/07/ureadef-247x296.jpg",
+                        "label": "Raise to 15% for faster cutting."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/WorkOffsetHaas.jpg",
+                        "label": "Use G54 for the work offset."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/Machine-Position.png",
+                        "label": "Use G92 for the work offset."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/Work-Offset-Page.jpg",
+                        "label": "Use G59.3 for this job."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://docs.masso.com.au/application/common/ui_assets/uploads/b3e02b6a550fc2ed8a3696441794c06d.png",
+                        "label": "Skip the work offset on dry run."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. The correct fact appears there in clear words."
+              },
+              "description": "You check key steps for a safe setup. Read the question. Pick the one correct answer."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Setup Steps: Pre-flight vs Offsets and Dry Run",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-preflight",
+                    "name": "Pre-flight checks",
+                    "color": "#1f7a8c",
+                    "bgColor": "#e6f4f7",
+                    "borderColor": "#1f7a8c",
+                    "description": "Steps you complete before any offsets or motion start."
+                  },
+                  {
+                    "id": "bin-offsets-dryrun",
+                    "name": "Offsets and dry run",
+                    "color": "#2b9348",
+                    "bgColor": "#eaf7ec",
+                    "borderColor": "#2b9348",
+                    "description": "Steps you complete while setting offsets and running a safe dry run."
+                  },
+                  {
+                    "id": "task-1-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-traveler-revision",
+                    "name": "Match Revision on traveler and drawing",
+                    "binId": "bin-preflight",
+                    "image": "https://www.workyard.com/wp-content/uploads/2024/10/as-built-drawings.jpeg"
+                  },
+                  {
+                    "id": "item-coolant-check",
+                    "name": "Check coolant level and 8%–10% concentration",
+                    "binId": "bin-preflight",
+                    "image": "https://www.oil-sight-glasses.com/pic/small/2022-5-22-18-52-50.jpg"
+                  },
+                  {
+                    "id": "item-vise-indicate",
+                    "name": "Indicate vise square within 0.02 mm across 100 mm",
+                    "binId": "bin-preflight",
+                    "image": "https://goodson.com/cdn/shop/products/MMCB-spacers_268x.jpg?v=1702566173"
+                  },
+                  {
+                    "id": "item-set-tool-offsets",
+                    "name": "Set Tool offset length and diameter",
+                    "binId": "bin-offsets-dryrun",
+                    "image": "https://www.heidenhain.us/wp-content/uploads/2020/03/Heid-6398-04-SEO-Content_TouchProbes_InCopy_300x200-01.jpg"
+                  },
+                  {
+                    "id": "item-set-g54",
+                    "name": "Set Work offset G54 for part zero",
+                    "binId": "bin-offsets-dryrun",
+                    "image": "https://www.machinistguides.com/wp-content/uploads/elementor/thumbs/Modal-Work-Offsets-pzcnfttv4trusv4v66rqrx9axd119o25bvudkheyrs.png"
+                  },
+                  {
+                    "id": "item-single-block-dryrun",
+                    "name": "Run Dry run in Single-block with Feed Hold ready",
+                    "binId": "bin-offsets-dryrun",
+                    "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg"
+                  },
+                  {
+                    "id": "item-doors-closed",
+                    "name": "Keep machine guards closed during motion",
+                    "binId": "bin-offsets-dryrun",
+                    "image": "https://cdn.shopify.com/s/files/1/0403/8760/8730/files/machine-guards_1024x1024.webp?v=1728914625"
+                  },
+                  {
+                    "id": "task-1-item-8",
+                    "name": "Revision control stays correct.",
+                    "binId": "bin-offsets-dryrun",
+                    "image": "Tool presetting station caliper micrometer"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each step into the right bin.",
+                  "emptyStateMessage": "No items yet. Drag steps into bins."
+                },
+                "helpTip": "Tip: Use the day flow list. Sort checks first. Then sort offsets and dry run steps."
+              },
+              "description": "You sort steps into two clear bins. This builds a safe flow. You get ready to cut correctly."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "CNC Setup, Run, and Quality Talk — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "accuracy_core_facts",
+                    "weight": 1,
+                    "description": "Learner states each target fact clearly: revision match, offsets, Single-block with Feed Hold, and first article with Priya Desai."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "safety_language",
+                    "weight": 1,
+                    "description": "Learner mentions no cutting until checks pass and guards closed during motion."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "effort_prompting",
+                    "weight": 1,
+                    "description": "Learner makes a good-faith try. A short hint leads to the right recall."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "terms_correct",
+                    "weight": 1,
+                    "description": "Learner uses the exact terms: Traveler, Revision, Setup sheet, Tool offset, Work offset, G54, Single-block, Dry run, Feed Hold."
+                  }
+                ],
+                "persona": {
+                  "name": "Team Lead Jordan Wu",
+                  "role": "Lead machinist on the floor",
+                  "style": "Friendly and steady coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Reinforce safety first.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "moderate",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, walk me through your setup for Job 1542 on the Haas mill.",
+                  "setting": "NorthForge Precision, Bay 3. You and Jordan stand at the Haas mill with Job 1542 loaded.",
+                  "summary": "You explain your pre-flight steps. I ask short check questions. You answer using the words from the guide."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "Match drawing revision to traveler",
+                    "description": "State that you match the drawing revision to the traveler before any setup move.",
+                    "completionSignal": "Learner says they match the drawing revision to the traveler."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Set tool and work offsets",
+                    "description": "State that you set tool offsets and the G54 work offset before cutting.",
+                    "completionSignal": "Learner says they set tool offsets and G54 work offset."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Run safe dry run controls",
+                    "description": "State that you ran a dry run using Single-block with Feed Hold ready.",
+                    "completionSignal": "Learner says Single-block dry run with Feed Hold ready."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step",
+                    "description": "State the best next step: call Priya Desai for a first article check after a clean dry run and first cut at the example feed.",
+                    "completionSignal": "Learner says call Priya Desai for first article after first cut at 1200 mm/min."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "You practice CNC pre-flight and setup basics by talking with your team lead. You recall steps for traveler and revision checks, offsets, and a safe dry run."
+            }
+          ],
+          "description": "You learn pre-flight checks, tool loading, offsets, and a safe dry run."
+        },
+        {
+          "goal": "You complete a safe CNC setup and prepare for the first cut.",
+          "name": "CNC Pre-Flight and Setup Basics",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "CNC Setup, Run, and Quality Talk — Day 1 Orientation Handbook",
+              "markdown": "## CNC Pre-Flight and Setup Basics at NorthForge Precision\n\n{% stat label=\"Session Length (minutes)\" value=\"20\" trend=\"up\" /%}\n\nYou work as a **CNC Machinists/Programmers** at NorthForge Precision.\nYou prepare the CNC to cut parts safely and correctly.\nYour shift lead is Team Lead Jordan Wu.\n\nYour quality partner is Quality Tech Priya Desai.\nYou both keep parts safe, correct, and on time.\nThis guide helps you start strong today.\n\n---\n\n## Why this setup matters\n\nBad setup causes scrap and risk.\nGood setup makes safe, repeatable parts.\nYou follow a clear sequence from start to finish.\n\n**Traveler** means the job paper with steps.\nIt shows job number, part name, and counts.\nYou sign each step when complete.\n\n**Revision** means the current version of the drawing.\nOnly the released revision is allowed.\nYou match numbers before any machine move.\n\n**Setup sheet** means the setup instructions.\nIt lists tool numbers, holders, and notes.\nYou load tools by these tool numbers.\n\n**Work offset** means the part zero in the control.\nIt tells the machine where the part sits.\nCommon offsets are G54 to G59.\n\n**Tool offset** means saved tool size data.\nIt stores length and diameter.\nYou set these before running code.\n\n**Dry run** means a test run without cutting.\nYou keep the tool above the part.\nYou watch motion before chips.\n\n**Single-block** means one line of code at a time.\nYou control each move.\nYou keep Feed Hold ready.\n\n{% role_snapshot title=\"Your Role\" role=\"CNC Machinist/Programmer\" purpose=\"Prepare the CNC to cut parts safely and correctly\" %}\nAt NorthForge Precision, you set up Job 1542 on a Haas mill today.\nYou use the traveler, drawing, setup sheet, and the probe to prepare.\nYou stop and escalate to Jordan Wu or Priya Desai if anything mismatches.\n{% /role_snapshot %}\n\n{% day_flow title=\"A Typical Setup Flow (first 45 minutes)\" %}\n1. 00:00–05:00 — Read traveler and drawing. Confirm matching revision.\n2. 05:00–10:00 — Check coolant level and concentration.\n3. 10:00–20:00 — Inspect vise and indicate square within 0.02 mm.\n4. 20:00–30:00 — Load tools by setup sheet tool numbers.\n5. 30:00–40:00 — Set tool length and diameter offsets.\n6. 40:00–45:00 — Set work offset and run a dry run.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Numbers you track\" %}\n- Job 1542 runs on the Haas mill in Bay 3.\n- Coolant level stays above 60% of the tank sight line.\n- Coolant concentration stays at 8% to 10% on the refractometer.\n- Keep doors closed during any motion.\n{% /callout %}\n\n## Example: First article start\n\nYou read the traveler for Job 1542.\nYou see Revision B on the traveler.\nYou check the drawing and confirm Revision B.\n\nYou open the coolant tank panel.\nYou see the sight line at 70% and concentration at 9%.\nYou continue setup.\n\nYou clean the vise jaws and table.\nYou indicate the fixed jaw.\nYou adjust until the needle moves less than 0.02 mm across 100 mm.\n\nYou open the **Setup sheet** and find Tool 1 through Tool 8.\nYou load Tool 1 to Tool 8 into the machine carousel.\nYou match each holder and length callout.\n\nYou use the presetter to set **Tool offset** data.\nYou record length for each tool within 0.01 mm.\nYou set diameter where needed, like Tool 4 at 6.00 mm.\n\nYou use the probe to set the **Work offset** G54.\nYou probe the top face and X/Y corner.\nYou save G54 and check numbers on the screen.\n\nYou load Program O01542.\nYou select **Single-block** and raise Z by 5.0 mm.\nYou press Cycle Start and watch the **Dry run** above the part.\n\n{% scenario_walkthrough title=\"Stop-and-Ask Rule\" scenario=\"The program and setup sheet do not match\" %}\n1. Press Feed Hold within 1 second.\n2. Note the line number and tool number.\n3. Call Jordan Wu and show the mismatch.\n4. Do not cut until the fix is confirmed.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Dry Run Safety\" %}\n**Do:**\n- Use Single-block for every first run.\n- Keep Feed Hold under your hand.\n- Keep the guards closed during motion.\n\n**Don't:**\n- Do not cut without verified offsets.\n- Do not run at full rapid on first pass.\n- Do not ignore any alarm or probe error.\n{% /do_dont %}\n\n---\n\n## Quick check and handoff\n\nYou finish the dry run with no alarms.\nYou make the first cut at 1200 mm/min feed.\nYou call Priya Desai for a first article check.\n\nRecord any change on the **Setup sheet**.\nSign the **Traveler** step when complete.\nPass down Job 1542 status to the next shift.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What offset stores the part zero in the control?\" %}\nAnswer using the words you read above.\n{% /checkpoint %}\n\n{% cta href=\"#next-section\" label=\"I am ready to practice\" /%}",
+              "description": "Day 1 handbook for CNC Pre-Flight and Setup Basics at NorthForge Precision. Covers traveler and revision checks, coolant, workholding, tool and work offsets, and a safe single-block dry run. Includes named people, concre"
+            },
+            {
+              "type": "CHOICE",
+              "title": "CNC Pre-Flight and Setup Basics — Quick Pop Quiz",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2024/12/ODS-and-Engineering-Drawing-Setup-Sheet-Application.jpg?resize=600,300&ssl=1",
+                        "label": "Match drawing revision to the traveler first."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://www.3erp.com/wp-content/uploads/2024/06/2-min-6-300x169.jpg",
+                        "label": "Ignore revision until after the first cut."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://www.verisurf.com/wp-content/uploads/2023/09/first-article-inspection-FAI_hdr.jpg",
+                        "label": "Only Priya checks revision, not you."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://cdn.shopify.com/s/files/1/0403/8760/8730/files/machine-guards_1024x1024.webp?v=1728914625",
+                        "label": "Match coolant brand to the traveler first."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://cdn11.bigcommerce.com/s-yh2g6i/images/stencil/558x558/products/1327/24004/71107_p1__13036.1727940326.jpg?c=2",
+                        "label": "Match vise size to the traveler first."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://www.coolantconsultants.com/wp-content/uploads/2020/06/misco-palm-abbe-digital-DEF-refractometer.jpg",
+                        "label": "Coolant is 8% to 10% before cutting."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://www.mechanicaddicts.com/content/images/2023/09/Aichose-DEF-Refractometer.png",
+                        "label": "Coolant is 3% to 5% before cutting."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://cdn.bestreviews.com/images/v4desktop/image-full-page-cb/best-aichose-4-in-1-def-antifreeze-coolant-refractometer.jpg",
+                        "label": "Any mix works if level is full."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://www.misco.com/wp-content/uploads/2012/07/ureadef-247x296.jpg",
+                        "label": "Use water only for the dry run."
+                      },
+                      {
+                        "id": "opt-2e",
+                        "image": "https://www.misco.com/wp-content/uploads/2012/07/ureadef-247x296.jpg",
+                        "label": "Raise to 15% for faster cutting."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/WorkOffsetHaas.jpg",
+                        "label": "Use G54 for the work offset."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/Machine-Position.png",
+                        "label": "Use G92 for the work offset."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/Work-Offset-Page.jpg",
+                        "label": "Use G59.3 for this job."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://docs.masso.com.au/application/common/ui_assets/uploads/b3e02b6a550fc2ed8a3696441794c06d.png",
+                        "label": "Skip the work offset on dry run."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. The correct fact appears there in clear words."
+              },
+              "description": "You check key steps for a safe setup. Read the question. Pick the one correct answer."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Setup Steps: Pre-flight vs Offsets and Dry Run",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-preflight",
+                    "name": "Pre-flight checks",
+                    "color": "#1f7a8c",
+                    "bgColor": "#e6f4f7",
+                    "borderColor": "#1f7a8c",
+                    "description": "Steps you complete before any offsets or motion start."
+                  },
+                  {
+                    "id": "bin-offsets-dryrun",
+                    "name": "Offsets and dry run",
+                    "color": "#2b9348",
+                    "bgColor": "#eaf7ec",
+                    "borderColor": "#2b9348",
+                    "description": "Steps you complete while setting offsets and running a safe dry run."
+                  },
+                  {
+                    "id": "task-1-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-traveler-revision",
+                    "name": "Match Revision on traveler and drawing",
+                    "binId": "bin-preflight",
+                    "image": "https://www.workyard.com/wp-content/uploads/2024/10/as-built-drawings.jpeg"
+                  },
+                  {
+                    "id": "item-coolant-check",
+                    "name": "Check coolant level and 8%–10% concentration",
+                    "binId": "bin-preflight",
+                    "image": "https://www.oil-sight-glasses.com/pic/small/2022-5-22-18-52-50.jpg"
+                  },
+                  {
+                    "id": "item-vise-indicate",
+                    "name": "Indicate vise square within 0.02 mm across 100 mm",
+                    "binId": "bin-preflight",
+                    "image": "https://goodson.com/cdn/shop/products/MMCB-spacers_268x.jpg?v=1702566173"
+                  },
+                  {
+                    "id": "item-set-tool-offsets",
+                    "name": "Set Tool offset length and diameter",
+                    "binId": "bin-offsets-dryrun",
+                    "image": "https://www.heidenhain.us/wp-content/uploads/2020/03/Heid-6398-04-SEO-Content_TouchProbes_InCopy_300x200-01.jpg"
+                  },
+                  {
+                    "id": "item-set-g54",
+                    "name": "Set Work offset G54 for part zero",
+                    "binId": "bin-offsets-dryrun",
+                    "image": "https://www.machinistguides.com/wp-content/uploads/elementor/thumbs/Modal-Work-Offsets-pzcnfttv4trusv4v66rqrx9axd119o25bvudkheyrs.png"
+                  },
+                  {
+                    "id": "item-single-block-dryrun",
+                    "name": "Run Dry run in Single-block with Feed Hold ready",
+                    "binId": "bin-offsets-dryrun",
+                    "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg"
+                  },
+                  {
+                    "id": "item-doors-closed",
+                    "name": "Keep machine guards closed during motion",
+                    "binId": "bin-offsets-dryrun",
+                    "image": "https://cdn.shopify.com/s/files/1/0403/8760/8730/files/machine-guards_1024x1024.webp?v=1728914625"
+                  },
+                  {
+                    "id": "task-1-item-8",
+                    "name": "Revision control stays correct.",
+                    "binId": "bin-offsets-dryrun",
+                    "image": "Tool presetting station caliper micrometer"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each step into the right bin.",
+                  "emptyStateMessage": "No items yet. Drag steps into bins."
+                },
+                "helpTip": "Tip: Use the day flow list. Sort checks first. Then sort offsets and dry run steps."
+              },
+              "description": "You sort steps into two clear bins. This builds a safe flow. You get ready to cut correctly."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "CNC Setup, Run, and Quality Talk — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "accuracy_core_facts",
+                    "weight": 1,
+                    "description": "Learner states each target fact clearly: revision match, offsets, Single-block with Feed Hold, and first article with Priya Desai."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "safety_language",
+                    "weight": 1,
+                    "description": "Learner mentions no cutting until checks pass and guards closed during motion."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "effort_prompting",
+                    "weight": 1,
+                    "description": "Learner makes a good-faith try. A short hint leads to the right recall."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "terms_correct",
+                    "weight": 1,
+                    "description": "Learner uses the exact terms: Traveler, Revision, Setup sheet, Tool offset, Work offset, G54, Single-block, Dry run, Feed Hold."
+                  }
+                ],
+                "persona": {
+                  "name": "Team Lead Jordan Wu",
+                  "role": "Lead machinist on the floor",
+                  "style": "Friendly and steady coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Reinforce safety first.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "moderate",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, walk me through your setup for Job 1542 on the Haas mill.",
+                  "setting": "NorthForge Precision, Bay 3. You and Jordan stand at the Haas mill with Job 1542 loaded.",
+                  "summary": "You explain your pre-flight steps. I ask short check questions. You answer using the words from the guide."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "Match drawing revision to traveler",
+                    "description": "State that you match the drawing revision to the traveler before any setup move.",
+                    "completionSignal": "Learner says they match the drawing revision to the traveler."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Set tool and work offsets",
+                    "description": "State that you set tool offsets and the G54 work offset before cutting.",
+                    "completionSignal": "Learner says they set tool offsets and G54 work offset."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Run safe dry run controls",
+                    "description": "State that you ran a dry run using Single-block with Feed Hold ready.",
+                    "completionSignal": "Learner says Single-block dry run with Feed Hold ready."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step",
+                    "description": "State the best next step: call Priya Desai for a first article check after a clean dry run and first cut at the example feed.",
+                    "completionSignal": "Learner says call Priya Desai for first article after first cut at 1200 mm/min."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "You practice CNC pre-flight and setup basics by talking with your team lead. You recall steps for traveler and revision checks, offsets, and a safe dry run."
+            }
+          ],
+          "description": "You learn pre-flight checks, tool loading, offsets, and a safe dry run."
+        },
+        {
+          "goal": "You complete a safe CNC setup and prepare for the first cut.",
+          "name": "CNC Pre-Flight and Setup Basics",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "CNC Setup, Run, and Quality Talk — Day 1 Orientation Handbook",
+              "markdown": "## CNC Pre-Flight and Setup Basics at NorthForge Precision\n\n{% stat label=\"Session Length (minutes)\" value=\"20\" trend=\"up\" /%}\n\nYou work as a **CNC Machinists/Programmers** at NorthForge Precision.\nYou prepare the CNC to cut parts safely and correctly.\nYour shift lead is Team Lead Jordan Wu.\n\nYour quality partner is Quality Tech Priya Desai.\nYou both keep parts safe, correct, and on time.\nThis guide helps you start strong today.\n\n---\n\n## Why this setup matters\n\nBad setup causes scrap and risk.\nGood setup makes safe, repeatable parts.\nYou follow a clear sequence from start to finish.\n\n**Traveler** means the job paper with steps.\nIt shows job number, part name, and counts.\nYou sign each step when complete.\n\n**Revision** means the current version of the drawing.\nOnly the released revision is allowed.\nYou match numbers before any machine move.\n\n**Setup sheet** means the setup instructions.\nIt lists tool numbers, holders, and notes.\nYou load tools by these tool numbers.\n\n**Work offset** means the part zero in the control.\nIt tells the machine where the part sits.\nCommon offsets are G54 to G59.\n\n**Tool offset** means saved tool size data.\nIt stores length and diameter.\nYou set these before running code.\n\n**Dry run** means a test run without cutting.\nYou keep the tool above the part.\nYou watch motion before chips.\n\n**Single-block** means one line of code at a time.\nYou control each move.\nYou keep Feed Hold ready.\n\n{% role_snapshot title=\"Your Role\" role=\"CNC Machinist/Programmer\" purpose=\"Prepare the CNC to cut parts safely and correctly\" %}\nAt NorthForge Precision, you set up Job 1542 on a Haas mill today.\nYou use the traveler, drawing, setup sheet, and the probe to prepare.\nYou stop and escalate to Jordan Wu or Priya Desai if anything mismatches.\n{% /role_snapshot %}\n\n{% day_flow title=\"A Typical Setup Flow (first 45 minutes)\" %}\n1. 00:00–05:00 — Read traveler and drawing. Confirm matching revision.\n2. 05:00–10:00 — Check coolant level and concentration.\n3. 10:00–20:00 — Inspect vise and indicate square within 0.02 mm.\n4. 20:00–30:00 — Load tools by setup sheet tool numbers.\n5. 30:00–40:00 — Set tool length and diameter offsets.\n6. 40:00–45:00 — Set work offset and run a dry run.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Numbers you track\" %}\n- Job 1542 runs on the Haas mill in Bay 3.\n- Coolant level stays above 60% of the tank sight line.\n- Coolant concentration stays at 8% to 10% on the refractometer.\n- Keep doors closed during any motion.\n{% /callout %}\n\n## Example: First article start\n\nYou read the traveler for Job 1542.\nYou see Revision B on the traveler.\nYou check the drawing and confirm Revision B.\n\nYou open the coolant tank panel.\nYou see the sight line at 70% and concentration at 9%.\nYou continue setup.\n\nYou clean the vise jaws and table.\nYou indicate the fixed jaw.\nYou adjust until the needle moves less than 0.02 mm across 100 mm.\n\nYou open the **Setup sheet** and find Tool 1 through Tool 8.\nYou load Tool 1 to Tool 8 into the machine carousel.\nYou match each holder and length callout.\n\nYou use the presetter to set **Tool offset** data.\nYou record length for each tool within 0.01 mm.\nYou set diameter where needed, like Tool 4 at 6.00 mm.\n\nYou use the probe to set the **Work offset** G54.\nYou probe the top face and X/Y corner.\nYou save G54 and check numbers on the screen.\n\nYou load Program O01542.\nYou select **Single-block** and raise Z by 5.0 mm.\nYou press Cycle Start and watch the **Dry run** above the part.\n\n{% scenario_walkthrough title=\"Stop-and-Ask Rule\" scenario=\"The program and setup sheet do not match\" %}\n1. Press Feed Hold within 1 second.\n2. Note the line number and tool number.\n3. Call Jordan Wu and show the mismatch.\n4. Do not cut until the fix is confirmed.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Dry Run Safety\" %}\n**Do:**\n- Use Single-block for every first run.\n- Keep Feed Hold under your hand.\n- Keep the guards closed during motion.\n\n**Don't:**\n- Do not cut without verified offsets.\n- Do not run at full rapid on first pass.\n- Do not ignore any alarm or probe error.\n{% /do_dont %}\n\n---\n\n## Quick check and handoff\n\nYou finish the dry run with no alarms.\nYou make the first cut at 1200 mm/min feed.\nYou call Priya Desai for a first article check.\n\nRecord any change on the **Setup sheet**.\nSign the **Traveler** step when complete.\nPass down Job 1542 status to the next shift.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What offset stores the part zero in the control?\" %}\nAnswer using the words you read above.\n{% /checkpoint %}\n\n{% cta href=\"#next-section\" label=\"I am ready to practice\" /%}",
+              "description": "Day 1 handbook for CNC Pre-Flight and Setup Basics at NorthForge Precision. Covers traveler and revision checks, coolant, workholding, tool and work offsets, and a safe single-block dry run. Includes named people, concre"
+            },
+            {
+              "type": "CHOICE",
+              "title": "CNC Pre-Flight and Setup Basics — Quick Pop Quiz",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2024/12/ODS-and-Engineering-Drawing-Setup-Sheet-Application.jpg?resize=600,300&ssl=1",
+                        "label": "Match drawing revision to the traveler first."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://www.3erp.com/wp-content/uploads/2024/06/2-min-6-300x169.jpg",
+                        "label": "Ignore revision until after the first cut."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://www.verisurf.com/wp-content/uploads/2023/09/first-article-inspection-FAI_hdr.jpg",
+                        "label": "Only Priya checks revision, not you."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://cdn.shopify.com/s/files/1/0403/8760/8730/files/machine-guards_1024x1024.webp?v=1728914625",
+                        "label": "Match coolant brand to the traveler first."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://cdn11.bigcommerce.com/s-yh2g6i/images/stencil/558x558/products/1327/24004/71107_p1__13036.1727940326.jpg?c=2",
+                        "label": "Match vise size to the traveler first."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://www.coolantconsultants.com/wp-content/uploads/2020/06/misco-palm-abbe-digital-DEF-refractometer.jpg",
+                        "label": "Coolant is 8% to 10% before cutting."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://www.mechanicaddicts.com/content/images/2023/09/Aichose-DEF-Refractometer.png",
+                        "label": "Coolant is 3% to 5% before cutting."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://cdn.bestreviews.com/images/v4desktop/image-full-page-cb/best-aichose-4-in-1-def-antifreeze-coolant-refractometer.jpg",
+                        "label": "Any mix works if level is full."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://www.misco.com/wp-content/uploads/2012/07/ureadef-247x296.jpg",
+                        "label": "Use water only for the dry run."
+                      },
+                      {
+                        "id": "opt-2e",
+                        "image": "https://www.misco.com/wp-content/uploads/2012/07/ureadef-247x296.jpg",
+                        "label": "Raise to 15% for faster cutting."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/WorkOffsetHaas.jpg",
+                        "label": "Use G54 for the work offset."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/Machine-Position.png",
+                        "label": "Use G92 for the work offset."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/Work-Offset-Page.jpg",
+                        "label": "Use G59.3 for this job."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://docs.masso.com.au/application/common/ui_assets/uploads/b3e02b6a550fc2ed8a3696441794c06d.png",
+                        "label": "Skip the work offset on dry run."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. The correct fact appears there in clear words."
+              },
+              "description": "You check key steps for a safe setup. Read the question. Pick the one correct answer."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Setup Steps: Pre-flight vs Offsets and Dry Run",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-preflight",
+                    "name": "Pre-flight checks",
+                    "color": "#1f7a8c",
+                    "bgColor": "#e6f4f7",
+                    "borderColor": "#1f7a8c",
+                    "description": "Steps you complete before any offsets or motion start."
+                  },
+                  {
+                    "id": "bin-offsets-dryrun",
+                    "name": "Offsets and dry run",
+                    "color": "#2b9348",
+                    "bgColor": "#eaf7ec",
+                    "borderColor": "#2b9348",
+                    "description": "Steps you complete while setting offsets and running a safe dry run."
+                  },
+                  {
+                    "id": "task-1-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-traveler-revision",
+                    "name": "Match Revision on traveler and drawing",
+                    "binId": "bin-preflight",
+                    "image": "https://www.workyard.com/wp-content/uploads/2024/10/as-built-drawings.jpeg"
+                  },
+                  {
+                    "id": "item-coolant-check",
+                    "name": "Check coolant level and 8%–10% concentration",
+                    "binId": "bin-preflight",
+                    "image": "https://www.oil-sight-glasses.com/pic/small/2022-5-22-18-52-50.jpg"
+                  },
+                  {
+                    "id": "item-vise-indicate",
+                    "name": "Indicate vise square within 0.02 mm across 100 mm",
+                    "binId": "bin-preflight",
+                    "image": "https://goodson.com/cdn/shop/products/MMCB-spacers_268x.jpg?v=1702566173"
+                  },
+                  {
+                    "id": "item-set-tool-offsets",
+                    "name": "Set Tool offset length and diameter",
+                    "binId": "bin-offsets-dryrun",
+                    "image": "https://www.heidenhain.us/wp-content/uploads/2020/03/Heid-6398-04-SEO-Content_TouchProbes_InCopy_300x200-01.jpg"
+                  },
+                  {
+                    "id": "item-set-g54",
+                    "name": "Set Work offset G54 for part zero",
+                    "binId": "bin-offsets-dryrun",
+                    "image": "https://www.machinistguides.com/wp-content/uploads/elementor/thumbs/Modal-Work-Offsets-pzcnfttv4trusv4v66rqrx9axd119o25bvudkheyrs.png"
+                  },
+                  {
+                    "id": "item-single-block-dryrun",
+                    "name": "Run Dry run in Single-block with Feed Hold ready",
+                    "binId": "bin-offsets-dryrun",
+                    "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg"
+                  },
+                  {
+                    "id": "item-doors-closed",
+                    "name": "Keep machine guards closed during motion",
+                    "binId": "bin-offsets-dryrun",
+                    "image": "https://cdn.shopify.com/s/files/1/0403/8760/8730/files/machine-guards_1024x1024.webp?v=1728914625"
+                  },
+                  {
+                    "id": "task-1-item-8",
+                    "name": "Revision control stays correct.",
+                    "binId": "bin-offsets-dryrun",
+                    "image": "Tool presetting station caliper micrometer"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each step into the right bin.",
+                  "emptyStateMessage": "No items yet. Drag steps into bins."
+                },
+                "helpTip": "Tip: Use the day flow list. Sort checks first. Then sort offsets and dry run steps."
+              },
+              "description": "You sort steps into two clear bins. This builds a safe flow. You get ready to cut correctly."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "CNC Setup, Run, and Quality Talk — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "accuracy_core_facts",
+                    "weight": 1,
+                    "description": "Learner states each target fact clearly: revision match, offsets, Single-block with Feed Hold, and first article with Priya Desai."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "safety_language",
+                    "weight": 1,
+                    "description": "Learner mentions no cutting until checks pass and guards closed during motion."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "effort_prompting",
+                    "weight": 1,
+                    "description": "Learner makes a good-faith try. A short hint leads to the right recall."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "terms_correct",
+                    "weight": 1,
+                    "description": "Learner uses the exact terms: Traveler, Revision, Setup sheet, Tool offset, Work offset, G54, Single-block, Dry run, Feed Hold."
+                  }
+                ],
+                "persona": {
+                  "name": "Team Lead Jordan Wu",
+                  "role": "Lead machinist on the floor",
+                  "style": "Friendly and steady coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Reinforce safety first.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "moderate",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, walk me through your setup for Job 1542 on the Haas mill.",
+                  "setting": "NorthForge Precision, Bay 3. You and Jordan stand at the Haas mill with Job 1542 loaded.",
+                  "summary": "You explain your pre-flight steps. I ask short check questions. You answer using the words from the guide."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "Match drawing revision to traveler",
+                    "description": "State that you match the drawing revision to the traveler before any setup move.",
+                    "completionSignal": "Learner says they match the drawing revision to the traveler."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Set tool and work offsets",
+                    "description": "State that you set tool offsets and the G54 work offset before cutting.",
+                    "completionSignal": "Learner says they set tool offsets and G54 work offset."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Run safe dry run controls",
+                    "description": "State that you ran a dry run using Single-block with Feed Hold ready.",
+                    "completionSignal": "Learner says Single-block dry run with Feed Hold ready."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step",
+                    "description": "State the best next step: call Priya Desai for a first article check after a clean dry run and first cut at the example feed.",
+                    "completionSignal": "Learner says call Priya Desai for first article after first cut at 1200 mm/min."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "You practice CNC pre-flight and setup basics by talking with your team lead. You recall steps for traveler and revision checks, offsets, and a safe dry run."
+            }
+          ],
+          "description": "You learn pre-flight checks, tool loading, offsets, and a safe dry run."
+        }
+      ],
+      "session": {
+        "goal": "Help you learn CNC setup, inspection, and safe production communication.",
+        "name": "CNC Setup, Run, and Quality Talk",
+        "role": "CNC Machinists/Programmers",
+        "cluster": "Production & Manufacturing",
+        "description": "You practice CNC setup, first article checks, and in-process quality talk using clear steps."
+      }
+    }
+  }
+}

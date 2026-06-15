@@ -1,0 +1,2 @@
+-- RenameIndex
+ALTER INDEX "ready_made_work_simulation_org_access_ready_made_id_organizatio" RENAME TO "ready_made_work_simulation_org_access_ready_made_id_organiz_key";

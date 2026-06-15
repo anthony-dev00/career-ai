@@ -1,0 +1,1820 @@
+{
+  "cluster": "Management & Business",
+  "role": "Budget Analyst/Financial Analyst",
+  "variantIndex": 1,
+  "name": "Budget Analyst: Build and Defend a Budget",
+  "description": "Practice building a simple budget, checking numbers, and explaining choices to a manager in clear steps.",
+  "goal": "Help learners create, review, and present a small department budget with clear, confident decisions.",
+  "hasImage": false,
+  "imageUrl": null,
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-07T02:36:32.895Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Create a basic budget outline that matches goals, limits, and key needs.",
+        "name": "Scope Needs and Set a Simple Budget Plan",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Budget Analyst: Build and Defend a Budget — First-Day Orientation",
+            "markdown": "## Welcome to BlueStar Logistics Warehouse — Budget Analyst Orientation\n\n![Team budget meeting at a whiteboard](https://images.unsplash.com/photo-1552581234-26160f608093)\n\n![Spreadsheet with budget categories](https://images.unsplash.com/photo-1556157382-97eda2d62296)\n\nYou will learn how to turn team needs into numbers. Your purpose is to keep the plan clear and within limits.\n\nYou will work with real people and real choices. You will make simple categories and pick next steps.\n\n---\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Budget Analyst/Financial Analyst\" purpose=\"Turn needs and goals into numbers. Plan how money will be used. Keep the plan clear and within limits.\" %}\nMeet Maria Santos, Budget Analyst at BlueStar Logistics Warehouse. She supports the Marketing team and the Operations team.\n\nShe reviews last year’s budget, meets leads, and drafts a simple plan. She checks totals against the spending cap and flags trade-offs.\n{% /role_snapshot %}\n\n## What the Job Does\n\nYou translate team goals into a budget. A budget is a money plan.\n\nYou match items to goals before you set numbers. This keeps the plan honest and simple.\n\n> “Start with the goal. Then list must-haves. Numbers come next.” — Team Lead Jordan Wu\n\n- Purpose: make a plan that fits the cap and the work.\n- Steps: gather needs, sort costs, set estimates, and check the total.\n- Goal: share a clear draft that your manager can review.\n\n{% callout type=\"info\" title=\"Tip: Write it so others can scan\" %}\nUse short lines. Use simple categories like **operating expense (OpEx)**, which means daily running costs, and **capital expense (CapEx)**, which means long-term assets.\n{% /callout %}\n\n{% day_flow title=\"A Typical Morning (Marketing Support)\" %}\n1. 7:30 AM — Review last year’s budget notes and the event calendar.\n2. 8:00 AM — Meet Dr. Marcus Lee, Marketing Lead, to list needs under the spending cap.\n3. 9:00 AM — Sort items: fixed costs, variable costs, OpEx vs CapEx.\n4. 10:00 AM — Draft the first budget pass with a small buffer if policy allows.\n5. 10:30 AM — Check the total against the cap. Mark trade-offs.\n6. 11:00 AM — Send a short summary to Manager Aisha Rahman.\n{% /day_flow %}\n\n## Explain → Example → Ask: How Work Flows\n\nExplain: You follow a clear sequence. Start with the one-line goal. Then list fixed and variable costs. Split OpEx and CapEx. Add estimates and a buffer. Check the cap. Mark items to cut or phase if you are over.\n\nExample: The Marketing team needs event funds, software renewals, and two trainings. The yearly cap is $120,000. Last year, events cost $70,000, software was $18,000, and training was $6,000.\n\nAsk: What comes first? State the one-line goal.\n\n{% scenario_walkthrough title=\"Scoping a Simple Budget\" scenario=\"Marketing needs events, software renewals, and two trainings under a fixed cap.\" %}\n1. State the goal: “Grow leads by 15% with three events and better outreach.”\n2. List fixed costs: software licenses and annual vendor fees.\n3. List variable costs: event supplies, travel, and training seats.\n4. Separate OpEx vs CapEx: events and software are OpEx; a new booth is CapEx.\n5. Set estimates using last year’s spend and fresh quotes.\n6. Add a 5% buffer if policy allows. Note the assumption and the source.\n7. Check the total vs the $120,000 cap. Mark cuts or phases if needed.\n{% /scenario_walkthrough %}\n\n{% term_cards title=\"Key Budget Terms\" %}\n- **Operating expense (OpEx)** — Daily running costs like software or supplies.\n- **Capital expense (CapEx)** — A long-term asset like a trade-show booth.\n- **Fixed cost** — A cost that repeats and is hard to change mid-year.\n- **Variable cost** — A cost that changes with activity.\n- **Assumption** — A short note on where a number came from.\n- **Trade-off** — A choice: fund one item now, delay another.\n- **Spending cap** — The limit you cannot pass.\n- **Budget Analyst/Financial Analyst** — The role that turns needs into numbers.\n{% /term_cards %}\n\n### Simple Category Table\n\n| Category | Example Item | Type |\n| --- | --- | --- |\n| Software | Email tool license | Fixed, OpEx |\n| Events | Venue and supplies | Variable, OpEx |\n| Training | Two online courses | Variable, OpEx |\n| Booth | New trade-show booth | Fixed, CapEx |\n\n- Helpful list to remember:\n\n1. Write the one-line goal.\n2. List fixed costs first.\n3. List variable costs next.\n4. Split OpEx and CapEx.\n5. Set estimates and a small buffer if allowed.\n6. Check the total against the cap.\n\n{% do_dont title=\"Keep It Clear\" %}\n**Do:**\n- Match every item to the goal in one short note.\n- Show your source for each estimate.\n- Use simple categories that roll up cleanly.\n\n**Don't:**\n- Add items that do not tie to the goal.\n- Guess without a source.\n- Hide that you are over the cap.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"If your draft is $5,000 over the cap, what is your next safe step?\" %}\nThink about trade-offs. Reduce scope, delay an item, or find an offset, then send a short note to your manager.\n{% /checkpoint %}\n\n{% spotlight title=\"Why Assumptions Matter\" eyebrow=\"Be clear and fair\" %}\nA clear assumption note keeps trust. Write: “Venue quote from Harbor View Café, 4/10, includes chairs and AV.” Now others see your source and limits.\n{% /spotlight %}\n\n{% stat label=\"Typical items in a first draft\" value=\"8–12\" trend=\"up\" /%}\n\n> “Numbers tell the story. Your job is to make it easy to read.” — Manager Aisha Rahman\n\n{% cta href=\"#next\" label=\"Start Your First Draft\" /%}",
+            "description": "Warm, plain-language Markdoc scene for a neurodiverse high-school learner. Learn how a Budget Analyst scopes needs and sets a simple budget plan with clear steps, examples, and checks."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Scope Needs and Set a Simple Budget Plan — Choice Scene",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s1o1",
+                      "image": "https://images.unsplash.com/photo-1552581234-26160f608093",
+                      "label": "One-line goal for the plan"
+                    },
+                    {
+                      "id": "s1o2",
+                      "image": "https://images.unsplash.com/photo-1556157382-97eda2d62296",
+                      "label": "A buffer amount"
+                    },
+                    {
+                      "id": "s1o3",
+                      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                      "label": "Travel details for events"
+                    },
+                    {
+                      "id": "s1o4",
+                      "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+                      "label": "Manager’s full report"
+                    }
+                  ],
+                  "question": "Explain → Example → Ask: What should you write first before listing costs?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s1o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s2o1",
+                      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+                      "label": "Software license (fixed) + Event supplies (variable)"
+                    },
+                    {
+                      "id": "s2o2",
+                      "image": "https://images.unsplash.com/photo-1518085250887-2f903c200fee",
+                      "label": "Training seats (fixed) + Booth (variable)"
+                    },
+                    {
+                      "id": "s2o3",
+                      "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+                      "label": "Event supplies (fixed) + Software license (variable)"
+                    },
+                    {
+                      "id": "s2o4",
+                      "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+                      "label": "Manager review (fixed) + Quotes (variable)"
+                    }
+                  ],
+                  "question": "Classify costs: Which pair shows one fixed cost and one variable cost from the example flow?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s2o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s3o1",
+                      "image": "https://images.unsplash.com/photo-1556157382-97eda2d62296",
+                      "label": "Reduce scope, delay an item, or find offsets; then send a short note"
+                    },
+                    {
+                      "id": "s3o2",
+                      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                      "label": "Add a bigger buffer to cover it"
+                    },
+                    {
+                      "id": "s3o3",
+                      "image": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a",
+                      "label": "Hide the overage and hope for later approval"
+                    },
+                    {
+                      "id": "s3o4",
+                      "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+                      "label": "Reclassify all items as OpEx"
+                    }
+                  ],
+                  "question": "Decision under a cap: If your draft is over the $120,000 cap, what is the safe next step?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s3o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Tip: Start with the one-line goal. Then list fixed and variable costs. Split OpEx and CapEx. Use last year’s numbers or quotes. Add a small buffer only if policy allows. Check the total against the cap. If over, reduce scope, delay, or find offsets."
+            },
+            "description": "Purpose: Practice picking must-haves first, cutting or delaying if over the cap, and keeping the budget clear and simple. Steps: Read each question, pick the best option, and stay aligned with the goal, categories, and c"
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Classify: Scope Needs and Set a Simple Budget Plan",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-fixed-opex",
+                  "name": "Fixed, OpEx",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EE",
+                  "borderColor": "#0B6E4F",
+                  "description": "Repeating operating costs that are hard to change mid‑year (licenses, annual fees)."
+                },
+                {
+                  "id": "bin-variable-opex",
+                  "name": "Variable, OpEx",
+                  "color": "#1E4DB7",
+                  "bgColor": "#E8F0FE",
+                  "borderColor": "#1E4DB7",
+                  "description": "Daily operations that change with activity (events, travel, trainings)."
+                },
+                {
+                  "id": "bin-fixed-capex",
+                  "name": "Fixed, CapEx",
+                  "color": "#8A2D8E",
+                  "bgColor": "#F6ECF8",
+                  "borderColor": "#8A2D8E",
+                  "description": "Long‑term assets for many years of use (trade‑show booth)."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-software-licenses",
+                  "name": "Marketing software licenses (annual renewal)",
+                  "binId": "bin-fixed-opex",
+                  "image": "https://images.unsplash.com/photo-1556157382-97eda2d62296"
+                },
+                {
+                  "id": "item-annual-vendor-fee",
+                  "name": "Annual vendor support fee",
+                  "binId": "bin-fixed-opex",
+                  "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85"
+                },
+                {
+                  "id": "item-event-venue-supplies",
+                  "name": "Event venue and supplies for three events",
+                  "binId": "bin-variable-opex",
+                  "image": "https://images.unsplash.com/photo-1481833761820-0509d3217039"
+                },
+                {
+                  "id": "item-travel-for-events",
+                  "name": "Travel for event staff",
+                  "binId": "bin-variable-opex",
+                  "image": "https://images.unsplash.com/photo-1512412046876-f386342eddb3"
+                },
+                {
+                  "id": "item-two-trainings",
+                  "name": "Two online trainings (marketing skills)",
+                  "binId": "bin-variable-opex",
+                  "image": "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b"
+                },
+                {
+                  "id": "item-tradeshow-booth",
+                  "name": "New trade‑show booth (one‑time purchase)",
+                  "binId": "bin-fixed-capex",
+                  "image": "https://images.unsplash.com/photo-1534447677768-be436bb09401"
+                },
+                {
+                  "id": "item-venue-quote-note",
+                  "name": "Venue quote note (assumption source)",
+                  "binId": "bin-variable-opex",
+                  "image": "https://images.unsplash.com/photo-1519681393784-d120267933ba"
+                },
+                {
+                  "id": "task-1-item-8",
+                  "name": "Match items to goals before numbers",
+                  "binId": "bin-variable-opex",
+                  "image": "spreadsheet budget categories"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Save My Categories",
+                "itemsHeading": "Department Needs from the Marketing Meeting",
+                "emptyStateMessage": "Add items from the needs list to begin."
+              },
+              "helpTip": "Start with the one-line goal. List fixed costs first, then variable. Split OpEx and CapEx. Note assumptions and sources in plain words."
+            },
+            "description": "Purpose: Sort the department’s item list into clear categories you can use in a first budget draft. Steps: read the items, place each into the best bin, and think fixed vs variable and OpEx vs CapEx. Goal: leave with sim"
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Budget Analyst: Build and Defend a Budget — Task 1 Interaction",
+            "content": {
+              "limits": {
+                "maxTurns": 8,
+                "maxDurationSec": 480
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "goal_first",
+                  "weight": 1,
+                  "description": "States the goal simply and ties items back to it."
+                },
+                {
+                  "id": "r2",
+                  "key": "categorize",
+                  "weight": 1,
+                  "description": "Uses the table and definitions from the scene."
+                },
+                {
+                  "id": "r3",
+                  "key": "cap_check",
+                  "weight": 1,
+                  "description": "Names a safe next step that fits the workflow."
+                },
+                {
+                  "id": "r4",
+                  "key": "assumptions_handoff",
+                  "weight": 1,
+                  "description": "Notes source for each estimate and sends a brief, clear update to the right person."
+                }
+              ],
+              "persona": {
+                "name": "BlueStar Budget Coach",
+                "role": "Budget Analyst/Financial Analyst",
+                "style": "Warm, plain language, steady pace. Explain → Example → Ask. Focus on goal-first planning and clear categories.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_turbo_v2_5",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Purpose: Practice how a Budget Analyst scopes needs and sets a simple budget plan under a cap.",
+                "setting": "BlueStar Logistics Warehouse, Marketing support morning. Cap: $120,000. Needs: events, software renewals, two trainings.",
+                "summary": "You support the Marketing lead. You start with the goal, list fixed and variable costs, split OpEx and CapEx, set estimates from last year or quotes, add a small buffer if policy allows, and check the total against the cap. If over, reduce scope, delay, or offset. You send a short summary to your manager."
+              },
+              "difficulty": "Beginner",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the one-line goal before numbers",
+                  "description": "Write the clear goal in one line before listing any costs.",
+                  "completionSignal": "Learner writes a one-line goal that matches Marketing’s needs."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Sort costs into simple categories",
+                  "description": "Classify items as fixed vs variable and OpEx vs CapEx using the scene facts.",
+                  "completionSignal": "Learner places each example item into the correct buckets."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Check the draft against the cap and pick a safe next step",
+                  "description": "Add estimates from last year or quotes, then choose reduce, delay, or offset if over the cap.",
+                  "completionSignal": "Learner states the over-cap action that fits the workflow."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Write clear assumption notes and a short handoff",
+                  "description": "Add one short assumption per item and send a brief summary to the manager.",
+                  "completionSignal": "Learner writes a plain one-sentence assumption and a 2–3 sentence summary to the manager."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "Primary-school level"
+            },
+            "description": "Warm, step-by-step practice to scope needs and set a simple budget plan with clear categories and checks."
+          }
+        ],
+        "description": "Collect needs from a small department, set budget goals, and outline a first draft with simple categories."
+      },
+      {
+        "goal": "Explain the budget clearly and agree on next steps.",
+        "name": "Present and Defend the Budget",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Budget Analyst: Present and Defend the Budget — First-Day Orientation",
+            "markdown": "# Budget Analyst: Present and Defend the Budget\n\nWelcome. Your purpose is simple: explain the numbers so leaders can decide. You show how the budget supports goals and limits.\n\nYou will learn the flow, see an example, and then answer a question. Explain → Example → Ask.\n\n![Small team meeting reviewing a one-page budget summary](https://images.unsplash.com/photo-1552581234-26160f608093)\n\n![Simple budget slide with a bar chart on a laptop](https://images.unsplash.com/photo-1551281044-8d8d0d8b28d6)\n\n---\n\n## Meet Your Role\n\n{% role_snapshot title=\"Meet Carlos Rivera\" role=\"Budget Analyst at BlueStar Logistics Warehouse\" purpose=\"Explain the numbers so leaders can decide—clearly, briefly, and with evidence\" %}\nCarlos Rivera works with Team Lead Jordan Wu. He builds a short summary page and presents it in a 15-minute meeting at 9:30 AM.\n\nHe focuses on the goal, total, and main drivers first. Then he shares three key messages. He answers with numbers and sources. He records decisions before the meeting ends.\n{% /role_snapshot %}\n\n> “Start with the goal and total. Then explain the big drivers. Keep it simple.” — Jordan Wu\n\n---\n\n## How the Work Flows\n\nWe keep it short and clear. We use a set path so nothing is missed.\n\n{% day_flow title=\"A Typical Present-and-Defend Day (9:00 AM–11:00 AM)\" %}\n1. 9:00 AM — Make a one-page **executive summary**: goal, total, big categories.\n2. 9:10 AM — Prepare 3 key messages that link spend to goals.\n3. 9:15 AM — Anticipate Q&A. List likely questions and short data points.\n4. 9:30 AM — Present to the manager. Share a simple chart. Pause for questions.\n5. 9:45 AM — Capture decisions and actions. Confirm next steps out loud.\n6. 10:00 AM — Send a follow-up email with the updated file and notes.\n{% /day_flow %}\n\nOutside the tag, here is the same flow as steps you can follow today:\n\n1. Write the summary: goal, total, big buckets.\n2. Build one simple chart (bar or pie).\n3. Draft 3 messages.\n4. List 4 likely questions and answers.\n5. Practice a 60-second talk track.\n\n- Lead with the goal.\n- Use round numbers when possible.\n- Say the source for each number.\n- Ask for decisions before time runs out.\n\n{% callout type=\"info\" title=\"Tip: Keep it visual and brief\" %}\nUse one page and one chart. Aim for 60 seconds to explain the plan. This helps leaders decide fast.\n{% /callout %}\n\n---\n\n## Explain → Example → Ask\n\nFirst, the idea: An **executive summary** is a short page that shows the goal, total, and big categories. A **talk track** is your 60-second script. **Q&A** means questions and answers. A **data point** is a single fact with a source.\n\nNow, a real example at BlueStar Logistics Warehouse:\n\n- Department: Marketing\n- Goal: Drive 12% more qualified leads in Q3\n- Total request: $180,000 for Q3\n- Big categories: Events $70,000; Software $45,000; Ads $50,000; Misc $15,000\n\nSimple comparison table:\n\n| Category | Amount | Driver |\n| --- | --- | --- |\n| Events | $70,000 | Two trade shows (85 leads each) |\n| Software | $45,000 | Two renewals: CRM + design |\n| Ads | $50,000 | Targeted search and remarketing |\n| Misc | $15,000 | Content, printing, small fees |\n\nPractice talk track (about 60 seconds):\n\n> “Our Q3 goal is 12% more qualified leads. The total ask is $180,000. The main drivers are Events at $70k and Ads at $50k. Events bring about 170 leads total, based on last year’s shows. Ads support steady weekly leads. Software renewals keep our tools running. If we need to cut, we can reduce Ads by $10k and shift to organic content. I recommend we approve the plan and review lead results at week 6.”\n\nYour turn—Ask: What is your first line? Say the goal and the total in one short sentence.\n\n---\n\n## Handling Pushback with Data\n\n{% scenario_walkthrough title=\"Manager Pushback on Event Costs\" scenario=\"At Sunrise Medical Centre’s office, your manager, Dr. Amina Okafor, asks why events cost $70,000 and if software can wait.\" %}\n1. Listen and repeat back: “You’re asking about events and software timing.”\n2. Answer with a data point and source: “Events drove 160 leads last year; cost per lead was $410 from show reports.”\n3. Offer a trade-off: “We can cut Events by $10k or delay design software one month.”\n4. Confirm the decision: “Which option fits the Q3 goal best—smaller event booth, or a one-month delay on design?”\n5. Note it: Write the choice and next step before leaving the room.\n{% /scenario_walkthrough %}\n\n---\n\n## Words You Will Use\n\n{% term_cards title=\"Key Terms for Today\" %}\n- **Executive summary** — One short page with the goal, total, and big categories.\n- **Talk track** — A short script you practice for a clear 60-second overview.\n- **Q&A** — Questions and answers after your overview.\n- **Data point** — One clear fact with a source, like “$410 per lead from last year’s event report.”\n- **Trade-off** — A choice to change scope, timing, or quantity to stay within limits.\n- **Follow-up** — A short message after the meeting with decisions and the updated file.\n- **Budget Analyst/Financial Analyst** — The person who explains numbers so leaders can decide.\n- **Priority** — What matters most now to hit the goal.\n{% /term_cards %}\n\n{% do_dont title=\"Do and Don’t for Presenting\" %}\n**Do:**\n- Lead with the goal, total, and drivers.\n- Show one simple chart and name your source.\n- Pause after each key message and check for questions.\n\n**Don't:**\n- Start with tiny details or every line item.\n- Use jargon without defining it.\n- Leave without writing decisions and next steps.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What are the first three things you say before taking questions?\" %}\nThink: goal, total, and main drivers.\n{% /checkpoint %}\n\n{% spotlight title=\"Numbers that Speak\" eyebrow=\"Be clear, be brief\" %}\nLeaders want the goal, total, and main drivers first. Three key messages focus the talk. Simple charts help.\n{% /spotlight %}\n\n{% stat label=\"Meeting length\" value=\"15 min\" trend=\"neutral\" /%}\n\n{% cta href=\"#next\" label=\"Practice your 60-second talk\" /%}\n\n---\n\n## After the Meeting\n\nTo close well, follow these steps:\n\n1. Say the decisions and actions out loud.\n2. Confirm owners and dates.\n3. Send a follow-up with notes and the file by 10:15 AM.\n\n- Use consistent terms from your summary and slides.\n- Keep the message short. One screen is enough.\n- Accurate info prevents rework and builds trust.",
+            "description": "A warm, plain-language guide to help you present a small department budget, explain choices, handle questions, and agree on next steps."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Present and Defend the Budget — Make Clear Choices",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://images.unsplash.com/photo-1551281044-8d8d0d8b28d6",
+                      "label": "Goal, total, main drivers first"
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://images.unsplash.com/photo-1552581234-26160f608093",
+                      "label": "List every line item by code"
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+                      "label": "Start with risks and caveats"
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c",
+                      "label": "Open with team bios"
+                    }
+                  ],
+                  "question": "Select the best opening for your 60-second talk track.",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://images.unsplash.com/photo-1517433456452-f9633a875f6f",
+                      "label": "Share one data point and its source"
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+                      "label": "Offer a clear trade-off option"
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                      "label": "Repeat the question to confirm"
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61",
+                      "label": "Say you will rewrite the whole budget later"
+                    }
+                  ],
+                  "question": "During Q&A, the manager pushes back on a high-cost item. What do you say next?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                      "label": "Document decisions and next steps out loud"
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://images.unsplash.com/photo-1529336953121-ad5a0d43d0d2",
+                      "label": "Promise a long deck next week"
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d",
+                      "label": "Change terms on slides without notice"
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+                      "label": "Skip notes and end early"
+                    }
+                  ],
+                  "question": "Before you leave the room, what is the safest next action?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Explain → Example → Ask. Lead with goal, total, and drivers. Use 3 key messages. Answer with numbers and sources. Be ready to trade scope, timing, or quantity. Confirm next steps and send a short follow-up."
+            },
+            "description": "Purpose: Help you choose the right messages, handle pushback, and close strong. Steps: Pick key messages, respond with data and trade-offs, confirm next steps. Goal: Explain the budget clearly and agree on what happens n"
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Classify: Present and Defend the Budget",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_approve",
+                  "name": "Approve",
+                  "color": "#166534",
+                  "bgColor": "#ECFDF5",
+                  "borderColor": "#A7F3D0",
+                  "description": "Ready to use now. Clear, matches the executive summary and slides, supports decisions."
+                },
+                {
+                  "id": "bin_needs",
+                  "name": "Needs Revision",
+                  "color": "#92400E",
+                  "bgColor": "#FFFBEB",
+                  "borderColor": "#FDE68A",
+                  "description": "Close, but fix clarity, terms, totals, or sources before sharing."
+                },
+                {
+                  "id": "bin_out",
+                  "name": "Out-of-Scope",
+                  "color": "#991B1B",
+                  "bgColor": "#FEF2F2",
+                  "borderColor": "#FECACA",
+                  "description": "Not part of this meeting. Does not support the goal, total, or main drivers for today."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_exec_summary_clean",
+                  "name": "One-page executive summary with goal, total, big categories",
+                  "binId": "bin_approve",
+                  "image": "https://images.unsplash.com/photo-1552581234-26160f608093"
+                },
+                {
+                  "id": "item_simple_chart_slide",
+                  "name": "Simple slide with one bar chart that matches the summary terms",
+                  "binId": "bin_approve",
+                  "image": "https://images.unsplash.com/photo-1551281044-8d8d0d8b28d6"
+                },
+                {
+                  "id": "item_talk_track_60s",
+                  "name": "60-second talk track: goal, total, drivers, and the ask",
+                  "binId": "bin_approve",
+                  "image": "https://images.unsplash.com/photo-1551281044-8d8d0d8b28d6"
+                },
+                {
+                  "id": "item_meeting_notes_decisions",
+                  "name": "Meeting notes that document decisions and next steps",
+                  "binId": "bin_approve",
+                  "image": "https://images.unsplash.com/photo-1515187029135-18ee286d815b"
+                },
+                {
+                  "id": "item_data_point_source_gap",
+                  "name": "Answer without a source (no report cited for the data point)",
+                  "binId": "bin_needs",
+                  "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4"
+                },
+                {
+                  "id": "item_mixed_terms",
+                  "name": "Slides use different terms than the executive summary",
+                  "binId": "bin_needs",
+                  "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40"
+                },
+                {
+                  "id": "item_follow_up_email",
+                  "name": "Short follow-up with decisions and the updated file sent by 10:15 AM",
+                  "binId": "bin_approve",
+                  "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2"
+                },
+                {
+                  "id": "item_new_project_request",
+                  "name": "New request not tied to the Q3 goal, total, or main drivers",
+                  "binId": "bin_out",
+                  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit your sort",
+                "itemsHeading": "Drag each item into the best bin",
+                "emptyStateMessage": "No items yet—start sorting to practice your talk."
+              },
+              "helpTip": "Use the flow: goal, total, drivers first. Three key messages. Simple chart. Answer with numbers and sources. Be ready to trade scope, timing, or quantity. Confirm decisions. Send a short follow-up with the updated file."
+            },
+            "description": "Sort key artifacts from your budget presentation. Purpose: Practice what to approve now, what needs fixes, and what is out of scope. Steps: Read each item, think about the meeting flow, and drop it in the best bin. Goal:"
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Budget Analyst: Build and Defend a Budget — Task 3 Interaction",
+            "content": {
+              "limits": {
+                "maxTurns": 8,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "lead_with_core",
+                  "weight": 1,
+                  "description": "Starts the talk with the goal, total request, and main cost drivers before details."
+                },
+                {
+                  "id": "r2",
+                  "key": "messages_focus",
+                  "weight": 1,
+                  "description": "Keeps focus with exactly three short messages that link spend to goals."
+                },
+                {
+                  "id": "r3",
+                  "key": "answers_with_data",
+                  "weight": 1,
+                  "description": "Each answer includes one clear fact and its source, using consistent terms."
+                },
+                {
+                  "id": "r4",
+                  "key": "tradeoff_skill",
+                  "weight": 1,
+                  "description": "Offers one practical trade-off that fits the goal and limits, then confirms the choice."
+                },
+                {
+                  "id": "r5",
+                  "key": "close_and_followup",
+                  "weight": 1,
+                  "description": "Says decisions out loud, notes owners/dates, and plans a short follow-up with the updated file."
+                }
+              ],
+              "persona": {
+                "name": "Budget Analyst presenting to a manager",
+                "role": "Budget Analyst/Financial Analyst",
+                "style": "Warm, plain, step-by-step coach who keeps it short and clear.",
+                "voice": {
+                  "energy": "calm, confident, supportive",
+                  "cadence": "steady, clear, 1-2 short sentences at a time",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Purpose: Present your small department budget, explain choices, and agree on next steps.",
+                "setting": "You are in a 15-minute meeting with your manager at 9:30 AM. You have a one-page executive summary and one simple chart on your laptop.",
+                "summary": "You share your 60-second talk track, answer two objections with numbers and sources, and close the meeting with clear actions. Use three key messages. Keep terms consistent with your executive summary and slides."
+              },
+              "difficulty": "beginner",
+              "objectives": [
+                {
+                  "id": "say-the-goal-total-and-main-drivers-in-your-first-line-0",
+                  "label": "Say the goal, total, and main drivers in your first line.",
+                  "description": null,
+                  "completionSignal": "say-the-goal-total-and-main-drivers-in-your-first-line-completed-0"
+                },
+                {
+                  "id": "use-three-key-messages-and-one-data-point-per-question-1",
+                  "label": "Use three key messages and one data point per question.",
+                  "description": null,
+                  "completionSignal": "use-three-key-messages-and-one-data-point-per-question-completed-1"
+                },
+                {
+                  "id": "offer-a-simple-trade-off-and-confirm-the-decision-out-loud-2",
+                  "label": "Offer a simple trade-off and confirm the decision out loud.",
+                  "description": null,
+                  "completionSignal": "offer-a-simple-trade-off-and-confirm-the-decision-out-loud-completed-2"
+                },
+                {
+                  "id": "capture-actions-and-send-a-short-follow-up-with-the-updated-file-3",
+                  "label": "Capture actions and send a short follow-up with the updated file.",
+                  "description": null,
+                  "completionSignal": "capture-actions-and-send-a-short-follow-up-with-the-updated-file-completed-3"
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "primary-school"
+            },
+            "description": "Practice presenting your draft budget to a manager, answer pushback with data, and confirm next steps."
+          }
+        ],
+        "description": "Share the budget with a manager, explain choices, and handle pushback with simple evidence."
+      },
+      {
+        "goal": "Explain the budget clearly and agree on next steps.",
+        "name": "Present and Defend the Budget",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Budget Analyst: Present and Defend the Budget — First-Day Orientation",
+            "markdown": "# Budget Analyst: Present and Defend the Budget\n\nWelcome. Your purpose is simple: explain the numbers so leaders can decide. You show how the budget supports goals and limits.\n\nYou will learn the flow, see an example, and then answer a question. Explain → Example → Ask.\n\n![Small team meeting reviewing a one-page budget summary](https://images.unsplash.com/photo-1552581234-26160f608093)\n\n![Simple budget slide with a bar chart on a laptop](https://images.unsplash.com/photo-1551281044-8d8d0d8b28d6)\n\n---\n\n## Meet Your Role\n\n{% role_snapshot title=\"Meet Carlos Rivera\" role=\"Budget Analyst at BlueStar Logistics Warehouse\" purpose=\"Explain the numbers so leaders can decide—clearly, briefly, and with evidence\" %}\nCarlos Rivera works with Team Lead Jordan Wu. He builds a short summary page and presents it in a 15-minute meeting at 9:30 AM.\n\nHe focuses on the goal, total, and main drivers first. Then he shares three key messages. He answers with numbers and sources. He records decisions before the meeting ends.\n{% /role_snapshot %}\n\n> “Start with the goal and total. Then explain the big drivers. Keep it simple.” — Jordan Wu\n\n---\n\n## How the Work Flows\n\nWe keep it short and clear. We use a set path so nothing is missed.\n\n{% day_flow title=\"A Typical Present-and-Defend Day (9:00 AM–11:00 AM)\" %}\n1. 9:00 AM — Make a one-page **executive summary**: goal, total, big categories.\n2. 9:10 AM — Prepare 3 key messages that link spend to goals.\n3. 9:15 AM — Anticipate Q&A. List likely questions and short data points.\n4. 9:30 AM — Present to the manager. Share a simple chart. Pause for questions.\n5. 9:45 AM — Capture decisions and actions. Confirm next steps out loud.\n6. 10:00 AM — Send a follow-up email with the updated file and notes.\n{% /day_flow %}\n\nOutside the tag, here is the same flow as steps you can follow today:\n\n1. Write the summary: goal, total, big buckets.\n2. Build one simple chart (bar or pie).\n3. Draft 3 messages.\n4. List 4 likely questions and answers.\n5. Practice a 60-second talk track.\n\n- Lead with the goal.\n- Use round numbers when possible.\n- Say the source for each number.\n- Ask for decisions before time runs out.\n\n{% callout type=\"info\" title=\"Tip: Keep it visual and brief\" %}\nUse one page and one chart. Aim for 60 seconds to explain the plan. This helps leaders decide fast.\n{% /callout %}\n\n---\n\n## Explain → Example → Ask\n\nFirst, the idea: An **executive summary** is a short page that shows the goal, total, and big categories. A **talk track** is your 60-second script. **Q&A** means questions and answers. A **data point** is a single fact with a source.\n\nNow, a real example at BlueStar Logistics Warehouse:\n\n- Department: Marketing\n- Goal: Drive 12% more qualified leads in Q3\n- Total request: $180,000 for Q3\n- Big categories: Events $70,000; Software $45,000; Ads $50,000; Misc $15,000\n\nSimple comparison table:\n\n| Category | Amount | Driver |\n| --- | --- | --- |\n| Events | $70,000 | Two trade shows (85 leads each) |\n| Software | $45,000 | Two renewals: CRM + design |\n| Ads | $50,000 | Targeted search and remarketing |\n| Misc | $15,000 | Content, printing, small fees |\n\nPractice talk track (about 60 seconds):\n\n> “Our Q3 goal is 12% more qualified leads. The total ask is $180,000. The main drivers are Events at $70k and Ads at $50k. Events bring about 170 leads total, based on last year’s shows. Ads support steady weekly leads. Software renewals keep our tools running. If we need to cut, we can reduce Ads by $10k and shift to organic content. I recommend we approve the plan and review lead results at week 6.”\n\nYour turn—Ask: What is your first line? Say the goal and the total in one short sentence.\n\n---\n\n## Handling Pushback with Data\n\n{% scenario_walkthrough title=\"Manager Pushback on Event Costs\" scenario=\"At Sunrise Medical Centre’s office, your manager, Dr. Amina Okafor, asks why events cost $70,000 and if software can wait.\" %}\n1. Listen and repeat back: “You’re asking about events and software timing.”\n2. Answer with a data point and source: “Events drove 160 leads last year; cost per lead was $410 from show reports.”\n3. Offer a trade-off: “We can cut Events by $10k or delay design software one month.”\n4. Confirm the decision: “Which option fits the Q3 goal best—smaller event booth, or a one-month delay on design?”\n5. Note it: Write the choice and next step before leaving the room.\n{% /scenario_walkthrough %}\n\n---\n\n## Words You Will Use\n\n{% term_cards title=\"Key Terms for Today\" %}\n- **Executive summary** — One short page with the goal, total, and big categories.\n- **Talk track** — A short script you practice for a clear 60-second overview.\n- **Q&A** — Questions and answers after your overview.\n- **Data point** — One clear fact with a source, like “$410 per lead from last year’s event report.”\n- **Trade-off** — A choice to change scope, timing, or quantity to stay within limits.\n- **Follow-up** — A short message after the meeting with decisions and the updated file.\n- **Budget Analyst/Financial Analyst** — The person who explains numbers so leaders can decide.\n- **Priority** — What matters most now to hit the goal.\n{% /term_cards %}\n\n{% do_dont title=\"Do and Don’t for Presenting\" %}\n**Do:**\n- Lead with the goal, total, and drivers.\n- Show one simple chart and name your source.\n- Pause after each key message and check for questions.\n\n**Don't:**\n- Start with tiny details or every line item.\n- Use jargon without defining it.\n- Leave without writing decisions and next steps.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What are the first three things you say before taking questions?\" %}\nThink: goal, total, and main drivers.\n{% /checkpoint %}\n\n{% spotlight title=\"Numbers that Speak\" eyebrow=\"Be clear, be brief\" %}\nLeaders want the goal, total, and main drivers first. Three key messages focus the talk. Simple charts help.\n{% /spotlight %}\n\n{% stat label=\"Meeting length\" value=\"15 min\" trend=\"neutral\" /%}\n\n{% cta href=\"#next\" label=\"Practice your 60-second talk\" /%}\n\n---\n\n## After the Meeting\n\nTo close well, follow these steps:\n\n1. Say the decisions and actions out loud.\n2. Confirm owners and dates.\n3. Send a follow-up with notes and the file by 10:15 AM.\n\n- Use consistent terms from your summary and slides.\n- Keep the message short. One screen is enough.\n- Accurate info prevents rework and builds trust.",
+            "description": "A warm, plain-language guide to help you present a small department budget, explain choices, handle questions, and agree on next steps."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Present and Defend the Budget — Make Clear Choices",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://images.unsplash.com/photo-1551281044-8d8d0d8b28d6",
+                      "label": "Goal, total, main drivers first"
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://images.unsplash.com/photo-1552581234-26160f608093",
+                      "label": "List every line item by code"
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+                      "label": "Start with risks and caveats"
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c",
+                      "label": "Open with team bios"
+                    }
+                  ],
+                  "question": "Select the best opening for your 60-second talk track.",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://images.unsplash.com/photo-1517433456452-f9633a875f6f",
+                      "label": "Share one data point and its source"
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+                      "label": "Offer a clear trade-off option"
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                      "label": "Repeat the question to confirm"
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61",
+                      "label": "Say you will rewrite the whole budget later"
+                    }
+                  ],
+                  "question": "During Q&A, the manager pushes back on a high-cost item. What do you say next?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                      "label": "Document decisions and next steps out loud"
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://images.unsplash.com/photo-1529336953121-ad5a0d43d0d2",
+                      "label": "Promise a long deck next week"
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d",
+                      "label": "Change terms on slides without notice"
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+                      "label": "Skip notes and end early"
+                    }
+                  ],
+                  "question": "Before you leave the room, what is the safest next action?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Explain → Example → Ask. Lead with goal, total, and drivers. Use 3 key messages. Answer with numbers and sources. Be ready to trade scope, timing, or quantity. Confirm next steps and send a short follow-up."
+            },
+            "description": "Purpose: Help you choose the right messages, handle pushback, and close strong. Steps: Pick key messages, respond with data and trade-offs, confirm next steps. Goal: Explain the budget clearly and agree on what happens n"
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Classify: Present and Defend the Budget",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_approve",
+                  "name": "Approve",
+                  "color": "#166534",
+                  "bgColor": "#ECFDF5",
+                  "borderColor": "#A7F3D0",
+                  "description": "Ready to use now. Clear, matches the executive summary and slides, supports decisions."
+                },
+                {
+                  "id": "bin_needs",
+                  "name": "Needs Revision",
+                  "color": "#92400E",
+                  "bgColor": "#FFFBEB",
+                  "borderColor": "#FDE68A",
+                  "description": "Close, but fix clarity, terms, totals, or sources before sharing."
+                },
+                {
+                  "id": "bin_out",
+                  "name": "Out-of-Scope",
+                  "color": "#991B1B",
+                  "bgColor": "#FEF2F2",
+                  "borderColor": "#FECACA",
+                  "description": "Not part of this meeting. Does not support the goal, total, or main drivers for today."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_exec_summary_clean",
+                  "name": "One-page executive summary with goal, total, big categories",
+                  "binId": "bin_approve",
+                  "image": "https://images.unsplash.com/photo-1552581234-26160f608093"
+                },
+                {
+                  "id": "item_simple_chart_slide",
+                  "name": "Simple slide with one bar chart that matches the summary terms",
+                  "binId": "bin_approve",
+                  "image": "https://images.unsplash.com/photo-1551281044-8d8d0d8b28d6"
+                },
+                {
+                  "id": "item_talk_track_60s",
+                  "name": "60-second talk track: goal, total, drivers, and the ask",
+                  "binId": "bin_approve",
+                  "image": "https://images.unsplash.com/photo-1551281044-8d8d0d8b28d6"
+                },
+                {
+                  "id": "item_meeting_notes_decisions",
+                  "name": "Meeting notes that document decisions and next steps",
+                  "binId": "bin_approve",
+                  "image": "https://images.unsplash.com/photo-1515187029135-18ee286d815b"
+                },
+                {
+                  "id": "item_data_point_source_gap",
+                  "name": "Answer without a source (no report cited for the data point)",
+                  "binId": "bin_needs",
+                  "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4"
+                },
+                {
+                  "id": "item_mixed_terms",
+                  "name": "Slides use different terms than the executive summary",
+                  "binId": "bin_needs",
+                  "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40"
+                },
+                {
+                  "id": "item_follow_up_email",
+                  "name": "Short follow-up with decisions and the updated file sent by 10:15 AM",
+                  "binId": "bin_approve",
+                  "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2"
+                },
+                {
+                  "id": "item_new_project_request",
+                  "name": "New request not tied to the Q3 goal, total, or main drivers",
+                  "binId": "bin_out",
+                  "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit your sort",
+                "itemsHeading": "Drag each item into the best bin",
+                "emptyStateMessage": "No items yet—start sorting to practice your talk."
+              },
+              "helpTip": "Use the flow: goal, total, drivers first. Three key messages. Simple chart. Answer with numbers and sources. Be ready to trade scope, timing, or quantity. Confirm decisions. Send a short follow-up with the updated file."
+            },
+            "description": "Sort key artifacts from your budget presentation. Purpose: Practice what to approve now, what needs fixes, and what is out of scope. Steps: Read each item, think about the meeting flow, and drop it in the best bin. Goal:"
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Budget Analyst: Build and Defend a Budget — Task 3 Interaction",
+            "content": {
+              "limits": {
+                "maxTurns": 8,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "lead_with_core",
+                  "weight": 1,
+                  "description": "Starts the talk with the goal, total request, and main cost drivers before details."
+                },
+                {
+                  "id": "r2",
+                  "key": "messages_focus",
+                  "weight": 1,
+                  "description": "Keeps focus with exactly three short messages that link spend to goals."
+                },
+                {
+                  "id": "r3",
+                  "key": "answers_with_data",
+                  "weight": 1,
+                  "description": "Each answer includes one clear fact and its source, using consistent terms."
+                },
+                {
+                  "id": "r4",
+                  "key": "tradeoff_skill",
+                  "weight": 1,
+                  "description": "Offers one practical trade-off that fits the goal and limits, then confirms the choice."
+                },
+                {
+                  "id": "r5",
+                  "key": "close_and_followup",
+                  "weight": 1,
+                  "description": "Says decisions out loud, notes owners/dates, and plans a short follow-up with the updated file."
+                }
+              ],
+              "persona": {
+                "name": "Budget Analyst presenting to a manager",
+                "role": "Budget Analyst/Financial Analyst",
+                "style": "Warm, plain, step-by-step coach who keeps it short and clear.",
+                "voice": {
+                  "energy": "calm, confident, supportive",
+                  "cadence": "steady, clear, 1-2 short sentences at a time",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Purpose: Present your small department budget, explain choices, and agree on next steps.",
+                "setting": "You are in a 15-minute meeting with your manager at 9:30 AM. You have a one-page executive summary and one simple chart on your laptop.",
+                "summary": "You share your 60-second talk track, answer two objections with numbers and sources, and close the meeting with clear actions. Use three key messages. Keep terms consistent with your executive summary and slides."
+              },
+              "difficulty": "beginner",
+              "objectives": [
+                {
+                  "id": "say-the-goal-total-and-main-drivers-in-your-first-line-0",
+                  "label": "Say the goal, total, and main drivers in your first line.",
+                  "description": null,
+                  "completionSignal": "say-the-goal-total-and-main-drivers-in-your-first-line-completed-0"
+                },
+                {
+                  "id": "use-three-key-messages-and-one-data-point-per-question-1",
+                  "label": "Use three key messages and one data point per question.",
+                  "description": null,
+                  "completionSignal": "use-three-key-messages-and-one-data-point-per-question-completed-1"
+                },
+                {
+                  "id": "offer-a-simple-trade-off-and-confirm-the-decision-out-loud-2",
+                  "label": "Offer a simple trade-off and confirm the decision out loud.",
+                  "description": null,
+                  "completionSignal": "offer-a-simple-trade-off-and-confirm-the-decision-out-loud-completed-2"
+                },
+                {
+                  "id": "capture-actions-and-send-a-short-follow-up-with-the-updated-file-3",
+                  "label": "Capture actions and send a short follow-up with the updated file.",
+                  "description": null,
+                  "completionSignal": "capture-actions-and-send-a-short-follow-up-with-the-updated-file-completed-3"
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "primary-school"
+            },
+            "description": "Practice presenting your draft budget to a manager, answer pushback with data, and confirm next steps."
+          }
+        ],
+        "description": "Share the budget with a manager, explain choices, and handle pushback with simple evidence."
+      }
+    ],
+    "session": {
+      "goal": "Help learners create, review, and present a small department budget with clear, confident decisions.",
+      "name": "Budget Analyst: Build and Defend a Budget",
+      "role": "Budget Analyst/Financial Analyst",
+      "cluster": "Management & Business",
+      "description": "Practice building a simple budget, checking numbers, and explaining choices to a manager in clear steps."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-07T02:36:32.895Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Create a basic budget outline that matches goals, limits, and key needs.",
+          "name": "Scope Needs and Set a Simple Budget Plan",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Budget Analyst: Build and Defend a Budget — First-Day Orientation",
+              "markdown": "## Welcome to BlueStar Logistics Warehouse — Budget Analyst Orientation\n\n![Team budget meeting at a whiteboard](https://images.unsplash.com/photo-1552581234-26160f608093)\n\n![Spreadsheet with budget categories](https://images.unsplash.com/photo-1556157382-97eda2d62296)\n\nYou will learn how to turn team needs into numbers. Your purpose is to keep the plan clear and within limits.\n\nYou will work with real people and real choices. You will make simple categories and pick next steps.\n\n---\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Budget Analyst/Financial Analyst\" purpose=\"Turn needs and goals into numbers. Plan how money will be used. Keep the plan clear and within limits.\" %}\nMeet Maria Santos, Budget Analyst at BlueStar Logistics Warehouse. She supports the Marketing team and the Operations team.\n\nShe reviews last year’s budget, meets leads, and drafts a simple plan. She checks totals against the spending cap and flags trade-offs.\n{% /role_snapshot %}\n\n## What the Job Does\n\nYou translate team goals into a budget. A budget is a money plan.\n\nYou match items to goals before you set numbers. This keeps the plan honest and simple.\n\n> “Start with the goal. Then list must-haves. Numbers come next.” — Team Lead Jordan Wu\n\n- Purpose: make a plan that fits the cap and the work.\n- Steps: gather needs, sort costs, set estimates, and check the total.\n- Goal: share a clear draft that your manager can review.\n\n{% callout type=\"info\" title=\"Tip: Write it so others can scan\" %}\nUse short lines. Use simple categories like **operating expense (OpEx)**, which means daily running costs, and **capital expense (CapEx)**, which means long-term assets.\n{% /callout %}\n\n{% day_flow title=\"A Typical Morning (Marketing Support)\" %}\n1. 7:30 AM — Review last year’s budget notes and the event calendar.\n2. 8:00 AM — Meet Dr. Marcus Lee, Marketing Lead, to list needs under the spending cap.\n3. 9:00 AM — Sort items: fixed costs, variable costs, OpEx vs CapEx.\n4. 10:00 AM — Draft the first budget pass with a small buffer if policy allows.\n5. 10:30 AM — Check the total against the cap. Mark trade-offs.\n6. 11:00 AM — Send a short summary to Manager Aisha Rahman.\n{% /day_flow %}\n\n## Explain → Example → Ask: How Work Flows\n\nExplain: You follow a clear sequence. Start with the one-line goal. Then list fixed and variable costs. Split OpEx and CapEx. Add estimates and a buffer. Check the cap. Mark items to cut or phase if you are over.\n\nExample: The Marketing team needs event funds, software renewals, and two trainings. The yearly cap is $120,000. Last year, events cost $70,000, software was $18,000, and training was $6,000.\n\nAsk: What comes first? State the one-line goal.\n\n{% scenario_walkthrough title=\"Scoping a Simple Budget\" scenario=\"Marketing needs events, software renewals, and two trainings under a fixed cap.\" %}\n1. State the goal: “Grow leads by 15% with three events and better outreach.”\n2. List fixed costs: software licenses and annual vendor fees.\n3. List variable costs: event supplies, travel, and training seats.\n4. Separate OpEx vs CapEx: events and software are OpEx; a new booth is CapEx.\n5. Set estimates using last year’s spend and fresh quotes.\n6. Add a 5% buffer if policy allows. Note the assumption and the source.\n7. Check the total vs the $120,000 cap. Mark cuts or phases if needed.\n{% /scenario_walkthrough %}\n\n{% term_cards title=\"Key Budget Terms\" %}\n- **Operating expense (OpEx)** — Daily running costs like software or supplies.\n- **Capital expense (CapEx)** — A long-term asset like a trade-show booth.\n- **Fixed cost** — A cost that repeats and is hard to change mid-year.\n- **Variable cost** — A cost that changes with activity.\n- **Assumption** — A short note on where a number came from.\n- **Trade-off** — A choice: fund one item now, delay another.\n- **Spending cap** — The limit you cannot pass.\n- **Budget Analyst/Financial Analyst** — The role that turns needs into numbers.\n{% /term_cards %}\n\n### Simple Category Table\n\n| Category | Example Item | Type |\n| --- | --- | --- |\n| Software | Email tool license | Fixed, OpEx |\n| Events | Venue and supplies | Variable, OpEx |\n| Training | Two online courses | Variable, OpEx |\n| Booth | New trade-show booth | Fixed, CapEx |\n\n- Helpful list to remember:\n\n1. Write the one-line goal.\n2. List fixed costs first.\n3. List variable costs next.\n4. Split OpEx and CapEx.\n5. Set estimates and a small buffer if allowed.\n6. Check the total against the cap.\n\n{% do_dont title=\"Keep It Clear\" %}\n**Do:**\n- Match every item to the goal in one short note.\n- Show your source for each estimate.\n- Use simple categories that roll up cleanly.\n\n**Don't:**\n- Add items that do not tie to the goal.\n- Guess without a source.\n- Hide that you are over the cap.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"If your draft is $5,000 over the cap, what is your next safe step?\" %}\nThink about trade-offs. Reduce scope, delay an item, or find an offset, then send a short note to your manager.\n{% /checkpoint %}\n\n{% spotlight title=\"Why Assumptions Matter\" eyebrow=\"Be clear and fair\" %}\nA clear assumption note keeps trust. Write: “Venue quote from Harbor View Café, 4/10, includes chairs and AV.” Now others see your source and limits.\n{% /spotlight %}\n\n{% stat label=\"Typical items in a first draft\" value=\"8–12\" trend=\"up\" /%}\n\n> “Numbers tell the story. Your job is to make it easy to read.” — Manager Aisha Rahman\n\n{% cta href=\"#next\" label=\"Start Your First Draft\" /%}",
+              "description": "Warm, plain-language Markdoc scene for a neurodiverse high-school learner. Learn how a Budget Analyst scopes needs and sets a simple budget plan with clear steps, examples, and checks."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Scope Needs and Set a Simple Budget Plan — Choice Scene",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s1o1",
+                        "image": "https://images.unsplash.com/photo-1552581234-26160f608093",
+                        "label": "One-line goal for the plan"
+                      },
+                      {
+                        "id": "s1o2",
+                        "image": "https://images.unsplash.com/photo-1556157382-97eda2d62296",
+                        "label": "A buffer amount"
+                      },
+                      {
+                        "id": "s1o3",
+                        "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                        "label": "Travel details for events"
+                      },
+                      {
+                        "id": "s1o4",
+                        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+                        "label": "Manager’s full report"
+                      }
+                    ],
+                    "question": "Explain → Example → Ask: What should you write first before listing costs?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s1o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s2o1",
+                        "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+                        "label": "Software license (fixed) + Event supplies (variable)"
+                      },
+                      {
+                        "id": "s2o2",
+                        "image": "https://images.unsplash.com/photo-1518085250887-2f903c200fee",
+                        "label": "Training seats (fixed) + Booth (variable)"
+                      },
+                      {
+                        "id": "s2o3",
+                        "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+                        "label": "Event supplies (fixed) + Software license (variable)"
+                      },
+                      {
+                        "id": "s2o4",
+                        "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+                        "label": "Manager review (fixed) + Quotes (variable)"
+                      }
+                    ],
+                    "question": "Classify costs: Which pair shows one fixed cost and one variable cost from the example flow?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s2o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s3o1",
+                        "image": "https://images.unsplash.com/photo-1556157382-97eda2d62296",
+                        "label": "Reduce scope, delay an item, or find offsets; then send a short note"
+                      },
+                      {
+                        "id": "s3o2",
+                        "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                        "label": "Add a bigger buffer to cover it"
+                      },
+                      {
+                        "id": "s3o3",
+                        "image": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a",
+                        "label": "Hide the overage and hope for later approval"
+                      },
+                      {
+                        "id": "s3o4",
+                        "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+                        "label": "Reclassify all items as OpEx"
+                      }
+                    ],
+                    "question": "Decision under a cap: If your draft is over the $120,000 cap, what is the safe next step?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s3o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Tip: Start with the one-line goal. Then list fixed and variable costs. Split OpEx and CapEx. Use last year’s numbers or quotes. Add a small buffer only if policy allows. Check the total against the cap. If over, reduce scope, delay, or find offsets."
+              },
+              "description": "Purpose: Practice picking must-haves first, cutting or delaying if over the cap, and keeping the budget clear and simple. Steps: Read each question, pick the best option, and stay aligned with the goal, categories, and c"
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Classify: Scope Needs and Set a Simple Budget Plan",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-fixed-opex",
+                    "name": "Fixed, OpEx",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EE",
+                    "borderColor": "#0B6E4F",
+                    "description": "Repeating operating costs that are hard to change mid‑year (licenses, annual fees)."
+                  },
+                  {
+                    "id": "bin-variable-opex",
+                    "name": "Variable, OpEx",
+                    "color": "#1E4DB7",
+                    "bgColor": "#E8F0FE",
+                    "borderColor": "#1E4DB7",
+                    "description": "Daily operations that change with activity (events, travel, trainings)."
+                  },
+                  {
+                    "id": "bin-fixed-capex",
+                    "name": "Fixed, CapEx",
+                    "color": "#8A2D8E",
+                    "bgColor": "#F6ECF8",
+                    "borderColor": "#8A2D8E",
+                    "description": "Long‑term assets for many years of use (trade‑show booth)."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-software-licenses",
+                    "name": "Marketing software licenses (annual renewal)",
+                    "binId": "bin-fixed-opex",
+                    "image": "https://images.unsplash.com/photo-1556157382-97eda2d62296"
+                  },
+                  {
+                    "id": "item-annual-vendor-fee",
+                    "name": "Annual vendor support fee",
+                    "binId": "bin-fixed-opex",
+                    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85"
+                  },
+                  {
+                    "id": "item-event-venue-supplies",
+                    "name": "Event venue and supplies for three events",
+                    "binId": "bin-variable-opex",
+                    "image": "https://images.unsplash.com/photo-1481833761820-0509d3217039"
+                  },
+                  {
+                    "id": "item-travel-for-events",
+                    "name": "Travel for event staff",
+                    "binId": "bin-variable-opex",
+                    "image": "https://images.unsplash.com/photo-1512412046876-f386342eddb3"
+                  },
+                  {
+                    "id": "item-two-trainings",
+                    "name": "Two online trainings (marketing skills)",
+                    "binId": "bin-variable-opex",
+                    "image": "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b"
+                  },
+                  {
+                    "id": "item-tradeshow-booth",
+                    "name": "New trade‑show booth (one‑time purchase)",
+                    "binId": "bin-fixed-capex",
+                    "image": "https://images.unsplash.com/photo-1534447677768-be436bb09401"
+                  },
+                  {
+                    "id": "item-venue-quote-note",
+                    "name": "Venue quote note (assumption source)",
+                    "binId": "bin-variable-opex",
+                    "image": "https://images.unsplash.com/photo-1519681393784-d120267933ba"
+                  },
+                  {
+                    "id": "task-1-item-8",
+                    "name": "Match items to goals before numbers",
+                    "binId": "bin-variable-opex",
+                    "image": "spreadsheet budget categories"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Save My Categories",
+                  "itemsHeading": "Department Needs from the Marketing Meeting",
+                  "emptyStateMessage": "Add items from the needs list to begin."
+                },
+                "helpTip": "Start with the one-line goal. List fixed costs first, then variable. Split OpEx and CapEx. Note assumptions and sources in plain words."
+              },
+              "description": "Purpose: Sort the department’s item list into clear categories you can use in a first budget draft. Steps: read the items, place each into the best bin, and think fixed vs variable and OpEx vs CapEx. Goal: leave with sim"
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Budget Analyst: Build and Defend a Budget — Task 1 Interaction",
+              "content": {
+                "limits": {
+                  "maxTurns": 8,
+                  "maxDurationSec": 480
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "goal_first",
+                    "weight": 1,
+                    "description": "States the goal simply and ties items back to it."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "categorize",
+                    "weight": 1,
+                    "description": "Uses the table and definitions from the scene."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "cap_check",
+                    "weight": 1,
+                    "description": "Names a safe next step that fits the workflow."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "assumptions_handoff",
+                    "weight": 1,
+                    "description": "Notes source for each estimate and sends a brief, clear update to the right person."
+                  }
+                ],
+                "persona": {
+                  "name": "BlueStar Budget Coach",
+                  "role": "Budget Analyst/Financial Analyst",
+                  "style": "Warm, plain language, steady pace. Explain → Example → Ask. Focus on goal-first planning and clear categories.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_turbo_v2_5",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Purpose: Practice how a Budget Analyst scopes needs and sets a simple budget plan under a cap.",
+                  "setting": "BlueStar Logistics Warehouse, Marketing support morning. Cap: $120,000. Needs: events, software renewals, two trainings.",
+                  "summary": "You support the Marketing lead. You start with the goal, list fixed and variable costs, split OpEx and CapEx, set estimates from last year or quotes, add a small buffer if policy allows, and check the total against the cap. If over, reduce scope, delay, or offset. You send a short summary to your manager."
+                },
+                "difficulty": "Beginner",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the one-line goal before numbers",
+                    "description": "Write the clear goal in one line before listing any costs.",
+                    "completionSignal": "Learner writes a one-line goal that matches Marketing’s needs."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Sort costs into simple categories",
+                    "description": "Classify items as fixed vs variable and OpEx vs CapEx using the scene facts.",
+                    "completionSignal": "Learner places each example item into the correct buckets."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Check the draft against the cap and pick a safe next step",
+                    "description": "Add estimates from last year or quotes, then choose reduce, delay, or offset if over the cap.",
+                    "completionSignal": "Learner states the over-cap action that fits the workflow."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Write clear assumption notes and a short handoff",
+                    "description": "Add one short assumption per item and send a brief summary to the manager.",
+                    "completionSignal": "Learner writes a plain one-sentence assumption and a 2–3 sentence summary to the manager."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "Primary-school level"
+              },
+              "description": "Warm, step-by-step practice to scope needs and set a simple budget plan with clear categories and checks."
+            }
+          ],
+          "description": "Collect needs from a small department, set budget goals, and outline a first draft with simple categories."
+        },
+        {
+          "goal": "Explain the budget clearly and agree on next steps.",
+          "name": "Present and Defend the Budget",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Budget Analyst: Present and Defend the Budget — First-Day Orientation",
+              "markdown": "# Budget Analyst: Present and Defend the Budget\n\nWelcome. Your purpose is simple: explain the numbers so leaders can decide. You show how the budget supports goals and limits.\n\nYou will learn the flow, see an example, and then answer a question. Explain → Example → Ask.\n\n![Small team meeting reviewing a one-page budget summary](https://images.unsplash.com/photo-1552581234-26160f608093)\n\n![Simple budget slide with a bar chart on a laptop](https://images.unsplash.com/photo-1551281044-8d8d0d8b28d6)\n\n---\n\n## Meet Your Role\n\n{% role_snapshot title=\"Meet Carlos Rivera\" role=\"Budget Analyst at BlueStar Logistics Warehouse\" purpose=\"Explain the numbers so leaders can decide—clearly, briefly, and with evidence\" %}\nCarlos Rivera works with Team Lead Jordan Wu. He builds a short summary page and presents it in a 15-minute meeting at 9:30 AM.\n\nHe focuses on the goal, total, and main drivers first. Then he shares three key messages. He answers with numbers and sources. He records decisions before the meeting ends.\n{% /role_snapshot %}\n\n> “Start with the goal and total. Then explain the big drivers. Keep it simple.” — Jordan Wu\n\n---\n\n## How the Work Flows\n\nWe keep it short and clear. We use a set path so nothing is missed.\n\n{% day_flow title=\"A Typical Present-and-Defend Day (9:00 AM–11:00 AM)\" %}\n1. 9:00 AM — Make a one-page **executive summary**: goal, total, big categories.\n2. 9:10 AM — Prepare 3 key messages that link spend to goals.\n3. 9:15 AM — Anticipate Q&A. List likely questions and short data points.\n4. 9:30 AM — Present to the manager. Share a simple chart. Pause for questions.\n5. 9:45 AM — Capture decisions and actions. Confirm next steps out loud.\n6. 10:00 AM — Send a follow-up email with the updated file and notes.\n{% /day_flow %}\n\nOutside the tag, here is the same flow as steps you can follow today:\n\n1. Write the summary: goal, total, big buckets.\n2. Build one simple chart (bar or pie).\n3. Draft 3 messages.\n4. List 4 likely questions and answers.\n5. Practice a 60-second talk track.\n\n- Lead with the goal.\n- Use round numbers when possible.\n- Say the source for each number.\n- Ask for decisions before time runs out.\n\n{% callout type=\"info\" title=\"Tip: Keep it visual and brief\" %}\nUse one page and one chart. Aim for 60 seconds to explain the plan. This helps leaders decide fast.\n{% /callout %}\n\n---\n\n## Explain → Example → Ask\n\nFirst, the idea: An **executive summary** is a short page that shows the goal, total, and big categories. A **talk track** is your 60-second script. **Q&A** means questions and answers. A **data point** is a single fact with a source.\n\nNow, a real example at BlueStar Logistics Warehouse:\n\n- Department: Marketing\n- Goal: Drive 12% more qualified leads in Q3\n- Total request: $180,000 for Q3\n- Big categories: Events $70,000; Software $45,000; Ads $50,000; Misc $15,000\n\nSimple comparison table:\n\n| Category | Amount | Driver |\n| --- | --- | --- |\n| Events | $70,000 | Two trade shows (85 leads each) |\n| Software | $45,000 | Two renewals: CRM + design |\n| Ads | $50,000 | Targeted search and remarketing |\n| Misc | $15,000 | Content, printing, small fees |\n\nPractice talk track (about 60 seconds):\n\n> “Our Q3 goal is 12% more qualified leads. The total ask is $180,000. The main drivers are Events at $70k and Ads at $50k. Events bring about 170 leads total, based on last year’s shows. Ads support steady weekly leads. Software renewals keep our tools running. If we need to cut, we can reduce Ads by $10k and shift to organic content. I recommend we approve the plan and review lead results at week 6.”\n\nYour turn—Ask: What is your first line? Say the goal and the total in one short sentence.\n\n---\n\n## Handling Pushback with Data\n\n{% scenario_walkthrough title=\"Manager Pushback on Event Costs\" scenario=\"At Sunrise Medical Centre’s office, your manager, Dr. Amina Okafor, asks why events cost $70,000 and if software can wait.\" %}\n1. Listen and repeat back: “You’re asking about events and software timing.”\n2. Answer with a data point and source: “Events drove 160 leads last year; cost per lead was $410 from show reports.”\n3. Offer a trade-off: “We can cut Events by $10k or delay design software one month.”\n4. Confirm the decision: “Which option fits the Q3 goal best—smaller event booth, or a one-month delay on design?”\n5. Note it: Write the choice and next step before leaving the room.\n{% /scenario_walkthrough %}\n\n---\n\n## Words You Will Use\n\n{% term_cards title=\"Key Terms for Today\" %}\n- **Executive summary** — One short page with the goal, total, and big categories.\n- **Talk track** — A short script you practice for a clear 60-second overview.\n- **Q&A** — Questions and answers after your overview.\n- **Data point** — One clear fact with a source, like “$410 per lead from last year’s event report.”\n- **Trade-off** — A choice to change scope, timing, or quantity to stay within limits.\n- **Follow-up** — A short message after the meeting with decisions and the updated file.\n- **Budget Analyst/Financial Analyst** — The person who explains numbers so leaders can decide.\n- **Priority** — What matters most now to hit the goal.\n{% /term_cards %}\n\n{% do_dont title=\"Do and Don’t for Presenting\" %}\n**Do:**\n- Lead with the goal, total, and drivers.\n- Show one simple chart and name your source.\n- Pause after each key message and check for questions.\n\n**Don't:**\n- Start with tiny details or every line item.\n- Use jargon without defining it.\n- Leave without writing decisions and next steps.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What are the first three things you say before taking questions?\" %}\nThink: goal, total, and main drivers.\n{% /checkpoint %}\n\n{% spotlight title=\"Numbers that Speak\" eyebrow=\"Be clear, be brief\" %}\nLeaders want the goal, total, and main drivers first. Three key messages focus the talk. Simple charts help.\n{% /spotlight %}\n\n{% stat label=\"Meeting length\" value=\"15 min\" trend=\"neutral\" /%}\n\n{% cta href=\"#next\" label=\"Practice your 60-second talk\" /%}\n\n---\n\n## After the Meeting\n\nTo close well, follow these steps:\n\n1. Say the decisions and actions out loud.\n2. Confirm owners and dates.\n3. Send a follow-up with notes and the file by 10:15 AM.\n\n- Use consistent terms from your summary and slides.\n- Keep the message short. One screen is enough.\n- Accurate info prevents rework and builds trust.",
+              "description": "A warm, plain-language guide to help you present a small department budget, explain choices, handle questions, and agree on next steps."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Present and Defend the Budget — Make Clear Choices",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://images.unsplash.com/photo-1551281044-8d8d0d8b28d6",
+                        "label": "Goal, total, main drivers first"
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://images.unsplash.com/photo-1552581234-26160f608093",
+                        "label": "List every line item by code"
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+                        "label": "Start with risks and caveats"
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c",
+                        "label": "Open with team bios"
+                      }
+                    ],
+                    "question": "Select the best opening for your 60-second talk track.",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://images.unsplash.com/photo-1517433456452-f9633a875f6f",
+                        "label": "Share one data point and its source"
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+                        "label": "Offer a clear trade-off option"
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                        "label": "Repeat the question to confirm"
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61",
+                        "label": "Say you will rewrite the whole budget later"
+                      }
+                    ],
+                    "question": "During Q&A, the manager pushes back on a high-cost item. What do you say next?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                        "label": "Document decisions and next steps out loud"
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://images.unsplash.com/photo-1529336953121-ad5a0d43d0d2",
+                        "label": "Promise a long deck next week"
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d",
+                        "label": "Change terms on slides without notice"
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+                        "label": "Skip notes and end early"
+                      }
+                    ],
+                    "question": "Before you leave the room, what is the safest next action?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Explain → Example → Ask. Lead with goal, total, and drivers. Use 3 key messages. Answer with numbers and sources. Be ready to trade scope, timing, or quantity. Confirm next steps and send a short follow-up."
+              },
+              "description": "Purpose: Help you choose the right messages, handle pushback, and close strong. Steps: Pick key messages, respond with data and trade-offs, confirm next steps. Goal: Explain the budget clearly and agree on what happens n"
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Classify: Present and Defend the Budget",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_approve",
+                    "name": "Approve",
+                    "color": "#166534",
+                    "bgColor": "#ECFDF5",
+                    "borderColor": "#A7F3D0",
+                    "description": "Ready to use now. Clear, matches the executive summary and slides, supports decisions."
+                  },
+                  {
+                    "id": "bin_needs",
+                    "name": "Needs Revision",
+                    "color": "#92400E",
+                    "bgColor": "#FFFBEB",
+                    "borderColor": "#FDE68A",
+                    "description": "Close, but fix clarity, terms, totals, or sources before sharing."
+                  },
+                  {
+                    "id": "bin_out",
+                    "name": "Out-of-Scope",
+                    "color": "#991B1B",
+                    "bgColor": "#FEF2F2",
+                    "borderColor": "#FECACA",
+                    "description": "Not part of this meeting. Does not support the goal, total, or main drivers for today."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_exec_summary_clean",
+                    "name": "One-page executive summary with goal, total, big categories",
+                    "binId": "bin_approve",
+                    "image": "https://images.unsplash.com/photo-1552581234-26160f608093"
+                  },
+                  {
+                    "id": "item_simple_chart_slide",
+                    "name": "Simple slide with one bar chart that matches the summary terms",
+                    "binId": "bin_approve",
+                    "image": "https://images.unsplash.com/photo-1551281044-8d8d0d8b28d6"
+                  },
+                  {
+                    "id": "item_talk_track_60s",
+                    "name": "60-second talk track: goal, total, drivers, and the ask",
+                    "binId": "bin_approve",
+                    "image": "https://images.unsplash.com/photo-1551281044-8d8d0d8b28d6"
+                  },
+                  {
+                    "id": "item_meeting_notes_decisions",
+                    "name": "Meeting notes that document decisions and next steps",
+                    "binId": "bin_approve",
+                    "image": "https://images.unsplash.com/photo-1515187029135-18ee286d815b"
+                  },
+                  {
+                    "id": "item_data_point_source_gap",
+                    "name": "Answer without a source (no report cited for the data point)",
+                    "binId": "bin_needs",
+                    "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4"
+                  },
+                  {
+                    "id": "item_mixed_terms",
+                    "name": "Slides use different terms than the executive summary",
+                    "binId": "bin_needs",
+                    "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40"
+                  },
+                  {
+                    "id": "item_follow_up_email",
+                    "name": "Short follow-up with decisions and the updated file sent by 10:15 AM",
+                    "binId": "bin_approve",
+                    "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2"
+                  },
+                  {
+                    "id": "item_new_project_request",
+                    "name": "New request not tied to the Q3 goal, total, or main drivers",
+                    "binId": "bin_out",
+                    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit your sort",
+                  "itemsHeading": "Drag each item into the best bin",
+                  "emptyStateMessage": "No items yet—start sorting to practice your talk."
+                },
+                "helpTip": "Use the flow: goal, total, drivers first. Three key messages. Simple chart. Answer with numbers and sources. Be ready to trade scope, timing, or quantity. Confirm decisions. Send a short follow-up with the updated file."
+              },
+              "description": "Sort key artifacts from your budget presentation. Purpose: Practice what to approve now, what needs fixes, and what is out of scope. Steps: Read each item, think about the meeting flow, and drop it in the best bin. Goal:"
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Budget Analyst: Build and Defend a Budget — Task 3 Interaction",
+              "content": {
+                "limits": {
+                  "maxTurns": 8,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "lead_with_core",
+                    "weight": 1,
+                    "description": "Starts the talk with the goal, total request, and main cost drivers before details."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "messages_focus",
+                    "weight": 1,
+                    "description": "Keeps focus with exactly three short messages that link spend to goals."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "answers_with_data",
+                    "weight": 1,
+                    "description": "Each answer includes one clear fact and its source, using consistent terms."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "tradeoff_skill",
+                    "weight": 1,
+                    "description": "Offers one practical trade-off that fits the goal and limits, then confirms the choice."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "close_and_followup",
+                    "weight": 1,
+                    "description": "Says decisions out loud, notes owners/dates, and plans a short follow-up with the updated file."
+                  }
+                ],
+                "persona": {
+                  "name": "Budget Analyst presenting to a manager",
+                  "role": "Budget Analyst/Financial Analyst",
+                  "style": "Warm, plain, step-by-step coach who keeps it short and clear.",
+                  "voice": {
+                    "energy": "calm, confident, supportive",
+                    "cadence": "steady, clear, 1-2 short sentences at a time",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Purpose: Present your small department budget, explain choices, and agree on next steps.",
+                  "setting": "You are in a 15-minute meeting with your manager at 9:30 AM. You have a one-page executive summary and one simple chart on your laptop.",
+                  "summary": "You share your 60-second talk track, answer two objections with numbers and sources, and close the meeting with clear actions. Use three key messages. Keep terms consistent with your executive summary and slides."
+                },
+                "difficulty": "beginner",
+                "objectives": [
+                  {
+                    "id": "say-the-goal-total-and-main-drivers-in-your-first-line-0",
+                    "label": "Say the goal, total, and main drivers in your first line.",
+                    "description": null,
+                    "completionSignal": "say-the-goal-total-and-main-drivers-in-your-first-line-completed-0"
+                  },
+                  {
+                    "id": "use-three-key-messages-and-one-data-point-per-question-1",
+                    "label": "Use three key messages and one data point per question.",
+                    "description": null,
+                    "completionSignal": "use-three-key-messages-and-one-data-point-per-question-completed-1"
+                  },
+                  {
+                    "id": "offer-a-simple-trade-off-and-confirm-the-decision-out-loud-2",
+                    "label": "Offer a simple trade-off and confirm the decision out loud.",
+                    "description": null,
+                    "completionSignal": "offer-a-simple-trade-off-and-confirm-the-decision-out-loud-completed-2"
+                  },
+                  {
+                    "id": "capture-actions-and-send-a-short-follow-up-with-the-updated-file-3",
+                    "label": "Capture actions and send a short follow-up with the updated file.",
+                    "description": null,
+                    "completionSignal": "capture-actions-and-send-a-short-follow-up-with-the-updated-file-completed-3"
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "primary-school"
+              },
+              "description": "Practice presenting your draft budget to a manager, answer pushback with data, and confirm next steps."
+            }
+          ],
+          "description": "Share the budget with a manager, explain choices, and handle pushback with simple evidence."
+        },
+        {
+          "goal": "Explain the budget clearly and agree on next steps.",
+          "name": "Present and Defend the Budget",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Budget Analyst: Present and Defend the Budget — First-Day Orientation",
+              "markdown": "# Budget Analyst: Present and Defend the Budget\n\nWelcome. Your purpose is simple: explain the numbers so leaders can decide. You show how the budget supports goals and limits.\n\nYou will learn the flow, see an example, and then answer a question. Explain → Example → Ask.\n\n![Small team meeting reviewing a one-page budget summary](https://images.unsplash.com/photo-1552581234-26160f608093)\n\n![Simple budget slide with a bar chart on a laptop](https://images.unsplash.com/photo-1551281044-8d8d0d8b28d6)\n\n---\n\n## Meet Your Role\n\n{% role_snapshot title=\"Meet Carlos Rivera\" role=\"Budget Analyst at BlueStar Logistics Warehouse\" purpose=\"Explain the numbers so leaders can decide—clearly, briefly, and with evidence\" %}\nCarlos Rivera works with Team Lead Jordan Wu. He builds a short summary page and presents it in a 15-minute meeting at 9:30 AM.\n\nHe focuses on the goal, total, and main drivers first. Then he shares three key messages. He answers with numbers and sources. He records decisions before the meeting ends.\n{% /role_snapshot %}\n\n> “Start with the goal and total. Then explain the big drivers. Keep it simple.” — Jordan Wu\n\n---\n\n## How the Work Flows\n\nWe keep it short and clear. We use a set path so nothing is missed.\n\n{% day_flow title=\"A Typical Present-and-Defend Day (9:00 AM–11:00 AM)\" %}\n1. 9:00 AM — Make a one-page **executive summary**: goal, total, big categories.\n2. 9:10 AM — Prepare 3 key messages that link spend to goals.\n3. 9:15 AM — Anticipate Q&A. List likely questions and short data points.\n4. 9:30 AM — Present to the manager. Share a simple chart. Pause for questions.\n5. 9:45 AM — Capture decisions and actions. Confirm next steps out loud.\n6. 10:00 AM — Send a follow-up email with the updated file and notes.\n{% /day_flow %}\n\nOutside the tag, here is the same flow as steps you can follow today:\n\n1. Write the summary: goal, total, big buckets.\n2. Build one simple chart (bar or pie).\n3. Draft 3 messages.\n4. List 4 likely questions and answers.\n5. Practice a 60-second talk track.\n\n- Lead with the goal.\n- Use round numbers when possible.\n- Say the source for each number.\n- Ask for decisions before time runs out.\n\n{% callout type=\"info\" title=\"Tip: Keep it visual and brief\" %}\nUse one page and one chart. Aim for 60 seconds to explain the plan. This helps leaders decide fast.\n{% /callout %}\n\n---\n\n## Explain → Example → Ask\n\nFirst, the idea: An **executive summary** is a short page that shows the goal, total, and big categories. A **talk track** is your 60-second script. **Q&A** means questions and answers. A **data point** is a single fact with a source.\n\nNow, a real example at BlueStar Logistics Warehouse:\n\n- Department: Marketing\n- Goal: Drive 12% more qualified leads in Q3\n- Total request: $180,000 for Q3\n- Big categories: Events $70,000; Software $45,000; Ads $50,000; Misc $15,000\n\nSimple comparison table:\n\n| Category | Amount | Driver |\n| --- | --- | --- |\n| Events | $70,000 | Two trade shows (85 leads each) |\n| Software | $45,000 | Two renewals: CRM + design |\n| Ads | $50,000 | Targeted search and remarketing |\n| Misc | $15,000 | Content, printing, small fees |\n\nPractice talk track (about 60 seconds):\n\n> “Our Q3 goal is 12% more qualified leads. The total ask is $180,000. The main drivers are Events at $70k and Ads at $50k. Events bring about 170 leads total, based on last year’s shows. Ads support steady weekly leads. Software renewals keep our tools running. If we need to cut, we can reduce Ads by $10k and shift to organic content. I recommend we approve the plan and review lead results at week 6.”\n\nYour turn—Ask: What is your first line? Say the goal and the total in one short sentence.\n\n---\n\n## Handling Pushback with Data\n\n{% scenario_walkthrough title=\"Manager Pushback on Event Costs\" scenario=\"At Sunrise Medical Centre’s office, your manager, Dr. Amina Okafor, asks why events cost $70,000 and if software can wait.\" %}\n1. Listen and repeat back: “You’re asking about events and software timing.”\n2. Answer with a data point and source: “Events drove 160 leads last year; cost per lead was $410 from show reports.”\n3. Offer a trade-off: “We can cut Events by $10k or delay design software one month.”\n4. Confirm the decision: “Which option fits the Q3 goal best—smaller event booth, or a one-month delay on design?”\n5. Note it: Write the choice and next step before leaving the room.\n{% /scenario_walkthrough %}\n\n---\n\n## Words You Will Use\n\n{% term_cards title=\"Key Terms for Today\" %}\n- **Executive summary** — One short page with the goal, total, and big categories.\n- **Talk track** — A short script you practice for a clear 60-second overview.\n- **Q&A** — Questions and answers after your overview.\n- **Data point** — One clear fact with a source, like “$410 per lead from last year’s event report.”\n- **Trade-off** — A choice to change scope, timing, or quantity to stay within limits.\n- **Follow-up** — A short message after the meeting with decisions and the updated file.\n- **Budget Analyst/Financial Analyst** — The person who explains numbers so leaders can decide.\n- **Priority** — What matters most now to hit the goal.\n{% /term_cards %}\n\n{% do_dont title=\"Do and Don’t for Presenting\" %}\n**Do:**\n- Lead with the goal, total, and drivers.\n- Show one simple chart and name your source.\n- Pause after each key message and check for questions.\n\n**Don't:**\n- Start with tiny details or every line item.\n- Use jargon without defining it.\n- Leave without writing decisions and next steps.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What are the first three things you say before taking questions?\" %}\nThink: goal, total, and main drivers.\n{% /checkpoint %}\n\n{% spotlight title=\"Numbers that Speak\" eyebrow=\"Be clear, be brief\" %}\nLeaders want the goal, total, and main drivers first. Three key messages focus the talk. Simple charts help.\n{% /spotlight %}\n\n{% stat label=\"Meeting length\" value=\"15 min\" trend=\"neutral\" /%}\n\n{% cta href=\"#next\" label=\"Practice your 60-second talk\" /%}\n\n---\n\n## After the Meeting\n\nTo close well, follow these steps:\n\n1. Say the decisions and actions out loud.\n2. Confirm owners and dates.\n3. Send a follow-up with notes and the file by 10:15 AM.\n\n- Use consistent terms from your summary and slides.\n- Keep the message short. One screen is enough.\n- Accurate info prevents rework and builds trust.",
+              "description": "A warm, plain-language guide to help you present a small department budget, explain choices, handle questions, and agree on next steps."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Present and Defend the Budget — Make Clear Choices",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://images.unsplash.com/photo-1551281044-8d8d0d8b28d6",
+                        "label": "Goal, total, main drivers first"
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://images.unsplash.com/photo-1552581234-26160f608093",
+                        "label": "List every line item by code"
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+                        "label": "Start with risks and caveats"
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c",
+                        "label": "Open with team bios"
+                      }
+                    ],
+                    "question": "Select the best opening for your 60-second talk track.",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://images.unsplash.com/photo-1517433456452-f9633a875f6f",
+                        "label": "Share one data point and its source"
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df",
+                        "label": "Offer a clear trade-off option"
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                        "label": "Repeat the question to confirm"
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61",
+                        "label": "Say you will rewrite the whole budget later"
+                      }
+                    ],
+                    "question": "During Q&A, the manager pushes back on a high-cost item. What do you say next?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                        "label": "Document decisions and next steps out loud"
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://images.unsplash.com/photo-1529336953121-ad5a0d43d0d2",
+                        "label": "Promise a long deck next week"
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d",
+                        "label": "Change terms on slides without notice"
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+                        "label": "Skip notes and end early"
+                      }
+                    ],
+                    "question": "Before you leave the room, what is the safest next action?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Explain → Example → Ask. Lead with goal, total, and drivers. Use 3 key messages. Answer with numbers and sources. Be ready to trade scope, timing, or quantity. Confirm next steps and send a short follow-up."
+              },
+              "description": "Purpose: Help you choose the right messages, handle pushback, and close strong. Steps: Pick key messages, respond with data and trade-offs, confirm next steps. Goal: Explain the budget clearly and agree on what happens n"
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Classify: Present and Defend the Budget",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_approve",
+                    "name": "Approve",
+                    "color": "#166534",
+                    "bgColor": "#ECFDF5",
+                    "borderColor": "#A7F3D0",
+                    "description": "Ready to use now. Clear, matches the executive summary and slides, supports decisions."
+                  },
+                  {
+                    "id": "bin_needs",
+                    "name": "Needs Revision",
+                    "color": "#92400E",
+                    "bgColor": "#FFFBEB",
+                    "borderColor": "#FDE68A",
+                    "description": "Close, but fix clarity, terms, totals, or sources before sharing."
+                  },
+                  {
+                    "id": "bin_out",
+                    "name": "Out-of-Scope",
+                    "color": "#991B1B",
+                    "bgColor": "#FEF2F2",
+                    "borderColor": "#FECACA",
+                    "description": "Not part of this meeting. Does not support the goal, total, or main drivers for today."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_exec_summary_clean",
+                    "name": "One-page executive summary with goal, total, big categories",
+                    "binId": "bin_approve",
+                    "image": "https://images.unsplash.com/photo-1552581234-26160f608093"
+                  },
+                  {
+                    "id": "item_simple_chart_slide",
+                    "name": "Simple slide with one bar chart that matches the summary terms",
+                    "binId": "bin_approve",
+                    "image": "https://images.unsplash.com/photo-1551281044-8d8d0d8b28d6"
+                  },
+                  {
+                    "id": "item_talk_track_60s",
+                    "name": "60-second talk track: goal, total, drivers, and the ask",
+                    "binId": "bin_approve",
+                    "image": "https://images.unsplash.com/photo-1551281044-8d8d0d8b28d6"
+                  },
+                  {
+                    "id": "item_meeting_notes_decisions",
+                    "name": "Meeting notes that document decisions and next steps",
+                    "binId": "bin_approve",
+                    "image": "https://images.unsplash.com/photo-1515187029135-18ee286d815b"
+                  },
+                  {
+                    "id": "item_data_point_source_gap",
+                    "name": "Answer without a source (no report cited for the data point)",
+                    "binId": "bin_needs",
+                    "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4"
+                  },
+                  {
+                    "id": "item_mixed_terms",
+                    "name": "Slides use different terms than the executive summary",
+                    "binId": "bin_needs",
+                    "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40"
+                  },
+                  {
+                    "id": "item_follow_up_email",
+                    "name": "Short follow-up with decisions and the updated file sent by 10:15 AM",
+                    "binId": "bin_approve",
+                    "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2"
+                  },
+                  {
+                    "id": "item_new_project_request",
+                    "name": "New request not tied to the Q3 goal, total, or main drivers",
+                    "binId": "bin_out",
+                    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit your sort",
+                  "itemsHeading": "Drag each item into the best bin",
+                  "emptyStateMessage": "No items yet—start sorting to practice your talk."
+                },
+                "helpTip": "Use the flow: goal, total, drivers first. Three key messages. Simple chart. Answer with numbers and sources. Be ready to trade scope, timing, or quantity. Confirm decisions. Send a short follow-up with the updated file."
+              },
+              "description": "Sort key artifacts from your budget presentation. Purpose: Practice what to approve now, what needs fixes, and what is out of scope. Steps: Read each item, think about the meeting flow, and drop it in the best bin. Goal:"
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Budget Analyst: Build and Defend a Budget — Task 3 Interaction",
+              "content": {
+                "limits": {
+                  "maxTurns": 8,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "lead_with_core",
+                    "weight": 1,
+                    "description": "Starts the talk with the goal, total request, and main cost drivers before details."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "messages_focus",
+                    "weight": 1,
+                    "description": "Keeps focus with exactly three short messages that link spend to goals."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "answers_with_data",
+                    "weight": 1,
+                    "description": "Each answer includes one clear fact and its source, using consistent terms."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "tradeoff_skill",
+                    "weight": 1,
+                    "description": "Offers one practical trade-off that fits the goal and limits, then confirms the choice."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "close_and_followup",
+                    "weight": 1,
+                    "description": "Says decisions out loud, notes owners/dates, and plans a short follow-up with the updated file."
+                  }
+                ],
+                "persona": {
+                  "name": "Budget Analyst presenting to a manager",
+                  "role": "Budget Analyst/Financial Analyst",
+                  "style": "Warm, plain, step-by-step coach who keeps it short and clear.",
+                  "voice": {
+                    "energy": "calm, confident, supportive",
+                    "cadence": "steady, clear, 1-2 short sentences at a time",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Purpose: Present your small department budget, explain choices, and agree on next steps.",
+                  "setting": "You are in a 15-minute meeting with your manager at 9:30 AM. You have a one-page executive summary and one simple chart on your laptop.",
+                  "summary": "You share your 60-second talk track, answer two objections with numbers and sources, and close the meeting with clear actions. Use three key messages. Keep terms consistent with your executive summary and slides."
+                },
+                "difficulty": "beginner",
+                "objectives": [
+                  {
+                    "id": "say-the-goal-total-and-main-drivers-in-your-first-line-0",
+                    "label": "Say the goal, total, and main drivers in your first line.",
+                    "description": null,
+                    "completionSignal": "say-the-goal-total-and-main-drivers-in-your-first-line-completed-0"
+                  },
+                  {
+                    "id": "use-three-key-messages-and-one-data-point-per-question-1",
+                    "label": "Use three key messages and one data point per question.",
+                    "description": null,
+                    "completionSignal": "use-three-key-messages-and-one-data-point-per-question-completed-1"
+                  },
+                  {
+                    "id": "offer-a-simple-trade-off-and-confirm-the-decision-out-loud-2",
+                    "label": "Offer a simple trade-off and confirm the decision out loud.",
+                    "description": null,
+                    "completionSignal": "offer-a-simple-trade-off-and-confirm-the-decision-out-loud-completed-2"
+                  },
+                  {
+                    "id": "capture-actions-and-send-a-short-follow-up-with-the-updated-file-3",
+                    "label": "Capture actions and send a short follow-up with the updated file.",
+                    "description": null,
+                    "completionSignal": "capture-actions-and-send-a-short-follow-up-with-the-updated-file-completed-3"
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "primary-school"
+              },
+              "description": "Practice presenting your draft budget to a manager, answer pushback with data, and confirm next steps."
+            }
+          ],
+          "description": "Share the budget with a manager, explain choices, and handle pushback with simple evidence."
+        }
+      ],
+      "session": {
+        "goal": "Help learners create, review, and present a small department budget with clear, confident decisions.",
+        "name": "Budget Analyst: Build and Defend a Budget",
+        "role": "Budget Analyst/Financial Analyst",
+        "cluster": "Management & Business",
+        "description": "Practice building a simple budget, checking numbers, and explaining choices to a manager in clear steps."
+      }
+    }
+  }
+}

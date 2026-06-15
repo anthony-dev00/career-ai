@@ -1,0 +1,1846 @@
+{
+  "cluster": "Information Technology",
+  "role": "Information Security Analyst",
+  "variantIndex": 1,
+  "name": "SOC Basics: Triage, Phish, Patching",
+  "description": "You will triage SIEM alerts, handle a phishing report, and track a critical patch. You will read, quiz, sort, and practice.",
+  "goal": "Build core SOC workflow skills: alert triage, phishing handling, and patch follow-up.",
+  "hasImage": true,
+  "imageUrl": "https://www.ncbi.nlm.nih.gov/books/NBK599768/table/t09/?report=thumb",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T17:57:24.197Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Triage alerts using a runbook. Classify severity. Document clean handoffs.",
+        "name": "SIEM Alert Triage Basics",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "SOC Basics: Triage, Phish, Patching — SIEM Alert Triage Basics",
+            "markdown": "# SOC Basics: Triage, Phish, Patching\n\n## SIEM Alert Triage Basics — Day 1 Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Information Security Analyst\" purpose=\"Protect systems by watching alerts and acting fast and clean.\" %}\nYou work at SkyShield Bank SOC in Chicago.\nYou report to Senior Analyst Priya Desai.\nYou partner with Shift Lead Marcus Nguyen.\n{% /role_snapshot %}\n\nYou keep customers safe.\nYou reduce risk and stop damage.\nYou triage alerts, decide severity, and write clear tickets.\n\n{% spotlight title=\"Why this matters\" eyebrow=\"Purpose first\" %}\nFast triage cuts risk.\n**MTTA** means Mean Time To Acknowledge.\nLower MTTA shows quick response.\n{% /spotlight %}\n\n---\n\n## Tools, Terms, and People\n\nYou start in the **SIEM** which means Security Information and Event Management.\nYou use it to read alerts and link events.\nYou also use the ticket system to track work.\n\n{% term_cards title=\"Key SOC Terms\" %}\n- **SIEM** — Security Information and Event Management. The dashboard that shows alerts.\n- **IOC** — Indicator of Compromise. A data clue like an IP, domain, or hash.\n- **MTTA** — Mean Time To Acknowledge. The average time to first response.\n- **Disposition** — Your final decision on the alert: false positive, benign, or malicious.\n- **Priority** — The order work is handled based on impact and urgency.\n- **Handoff** — A clear ticket update to the next person or team.\n- **Next step** — The immediate action you take after your decision.\n{% /term_cards %}\n\n{% stat label=\"Start-of-day queue check\" value=\"08:30\" /%}\n\nYou log in at 08:30 and open the SIEM alert queue.\nYou check new alerts, open tickets, and overnight notes.\nYou read the runbook before you act.\n\n---\n\n## A Typical Triage Flow\n\n{% day_flow title=\"First 60 minutes\" %}\n1. 08:30 — Open SIEM queue. Scan 10 new alerts.\n2. 08:35 — Open the highest severity shown.\n3. 08:40 — Collect IOCs: IP, domain, hash. Add to ticket.\n4. 08:50 — Check last 24 hours for related alerts. Link them.\n5. 09:00 — Decide disposition and severity. Post summary.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Stay evidence-first\" %}\nYou avoid system changes before the playbook says to act.\nYou document facts, not guesses.\nYou keep tickets audit-ready.\n{% /callout %}\n\n## Step-by-Step: Triage One Alert\n\n{% scenario_walkthrough title=\"Multiple Failed Logins\" scenario=\"You see a medium alert: Multiple failed logins from one IP, then success.\" %}\n1. Read the alert title and severity. Note timestamps like 08:41.\n2. Collect IOCs: the source IP, the username, and any hash or domain.\n3. Check the last 24 hours for related alerts on the same user or IP.\n4. Decide disposition: false positive, benign, or malicious. Explain why.\n5. Create or update a ticket. Paste evidence and your next step.\n{% /scenario_walkthrough %}\n\nHere is an example.\nYou see 6 failed logins from 203.0.113.45 at 08:41, then 1 success at 08:44.\nYou find 3 similar alerts in the last 24 hours on the same IP.\n\nYou use the runbook to set severity.\nA medium alert with repeat failures may stay medium.\nYou escalate to Senior Analyst Priya Desai if impact grows.\n\nYou write a short summary.\nInclude scope, impact, and actions taken.\nUse exact fields every time for clear handoff.\n\n---\n\n## Do and Don't During Triage\n\n{% do_dont title=\"Triage habits\" %}\n**Do:**\n- Follow the runbook before acting.\n- Copy IOCs into the ticket.\n- Record timestamps for every action.\n\n**Don't:**\n- Change systems without playbook approval.\n- Skip the last 24-hour check.\n- Use vague language in tickets.\n{% /do_dont %}\n\n## Ticket Summary Template\n\nUse this format to stay clear.\nKeep it under 120 words.\nPaste it into the ticket each time.\n\n- Title: Alert name and severity.\n- Scope: 1 user, 1 host, 1 IP.\n- Impact: Account access risk.\n- Evidence: IP 203.0.113.45, 6 fails at 08:41, success at 08:44.\n- Disposition: benign until proven malicious.\n- Next step: monitor user for 24 hours; link related alerts.\n- Handoff: to Shift Lead Marcus Nguyen at 09:05.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What three IOC types do you collect first?\" %}\nAnswer: IP, domain, and hash.\n{% /checkpoint %}\n\n{% cta href=\"#practice\" label=\"Start practice: Triage your first alert\" /%}",
+            "description": "Day 1 orientation for Information Security Analysts at a SOC. Learn why triage matters, what tools and terms mean, and how to run a clear, step-by-step triage with severity, disposition, documentation, and a clean handof"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz — SIEM Alert Triage Basics",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s1-o1",
+                      "image": "https://images.unsplash.com/photo-1594398364406-d8038abdd73c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHw0fHxkaWdpdGFsJTIwY2xvY2slMjBkaXNwbGF5aW5nJTIwdGltZSUyMG5pbmUlMjB0d2VudHl8ZW58MHx8fHwxNzcyOTEzNzQwfDA&ixlib=rb-4.1.0&q=80&w=400",
+                      "label": "You open the SIEM queue at 08:30."
+                    },
+                    {
+                      "id": "s1-o2",
+                      "image": "https://images.unsplash.com/photo-1699316252686-38babd282ca3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwzfHxkaWdpdGFsJTIwY2xvY2slMjBkaXNwbGF5aW5nJTIwdGltZSUyMG5pbmUlMjB0d2VudHl8ZW58MHx8fHwxNzcyOTEzNzQwfDA&ixlib=rb-4.1.0&q=80&w=400",
+                      "label": "You open the SIEM queue at 09:30."
+                    },
+                    {
+                      "id": "s1-o3",
+                      "image": "https://assets.qlik.com/image/upload/w_1720/q_auto/qlik/glossary/kpi/seo-kpi-examples-and-templates-operations-kpis_huo9gf.webp",
+                      "label": "HR opens the SIEM queue for you."
+                    },
+                    {
+                      "id": "s1-o4",
+                      "image": "https://us1.discourse-cdn.com/spiceworks/optimized/4X/7/3/0/730414c11be6fd56812ff9fee5982cff5e73a5e9_2_690x325.jpeg",
+                      "label": "You open phishing reports first, not SIEM."
+                    },
+                    {
+                      "id": "s1-o5",
+                      "image": "https://www.simplekpi.com/images/kpi-dashboard-examples/production-kpi-charts-600.avif",
+                      "label": "You start by changing system settings."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s1-o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s2-o1",
+                      "image": "https://www.zenarmor.com/docs/assets/images/what-is-ioc-and-types-of-ioc-3426d256258abf2a034bcc67e9826209.png",
+                      "label": "You collect IOCs: IP, domain, hash."
+                    },
+                    {
+                      "id": "s2-o2",
+                      "image": "https://docs.cloud.google.com/static/chronicle/images/investigation/ioc-matching.png",
+                      "label": "You collect IOCs: MAC, VLAN, subnet."
+                    },
+                    {
+                      "id": "s2-o3",
+                      "image": "https://d1eipm3vz40hy0.cloudfront.net/ProProfs-Help-Desk-optimized.jpg",
+                      "label": "The help desk collects all IOCs for you."
+                    },
+                    {
+                      "id": "s2-o4",
+                      "image": "https://cdn.airops.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTY4NTQxMTQsInB1ciI6ImJsb2JfaWQifX0=--6da84ed906274080df4de9ec9c152cecb7c74323/https---www.atlassian.com-software-jira-service-management_1759934751.png",
+                      "label": "You only collect the username."
+                    },
+                    {
+                      "id": "s2-o5",
+                      "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-877-pub-servicenow-screenshot-1722423281.png",
+                      "label": "You wait to collect IOCs until after handoff."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s2-o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s3-o1",
+                      "image": "https://downloads.intercomcdn.com/i/o/bss4b318/1345973851/a5339d07de41d8611c60968bacc1/Threat+Intelligence_Jan22_morn2.png?expires=1772466300&signature=3d67a30f194ccd01f16a6fbcd29e56cb3718d8661b8dfe3dbc6e422c9346b2f7&req=dSMjE8B5nolaWPMW1HO4zeIX9xr61AiG5H9j1Hp6wZxSoi7GwtY2ia3YOJUrcoIIXhNdrP+lA5oo2Kg=",
+                      "label": "Disposition choices: false positive, benign, malicious."
+                    },
+                    {
+                      "id": "s3-o2",
+                      "image": "https://assets.qlik.com/image/upload/w_1720/q_auto/qlik/glossary/kpi/seo-kpi-xamples-and-templates-project-management-kpis_ysyp35.webp",
+                      "label": "Disposition choices: P1, P2, P3."
+                    },
+                    {
+                      "id": "s3-o3",
+                      "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq",
+                      "label": "Only seniors set disposition."
+                    },
+                    {
+                      "id": "s3-o4",
+                      "image": "https://www.nuclino.com/img/solutions/jira-screenshot.png",
+                      "label": "Disposition waits until after handoff."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s3-o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can open the description panel anytime. Read carefully, then choose."
+            },
+            "description": "You check what you remember. Read the question. Pick the one correct answer."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort: Alert Data vs Ticket Actions",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_alert_data",
+                  "name": "Alert Data",
+                  "color": "#0B8BD4",
+                  "bgColor": "#E8F4FB",
+                  "borderColor": "#0B8BD4",
+                  "description": "Information you read in the **SIEM** alert, including **IOC** details."
+                },
+                {
+                  "id": "bin_ticket_actions",
+                  "name": "Ticket Actions",
+                  "color": "#2E7D32",
+                  "bgColor": "#E8F5E9",
+                  "borderColor": "#2E7D32",
+                  "description": "Steps you write in the ticket to document work and handoff."
+                },
+                {
+                  "id": "task-1-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_ioc_ip_domain_hash",
+                  "name": "IOC: IP, domain, hash",
+                  "binId": "bin_alert_data",
+                  "image": "https://www.zenarmor.com/docs/assets/images/what-is-ioc-and-types-of-ioc-3426d256258abf2a034bcc67e9826209.png"
+                },
+                {
+                  "id": "item_example_failed_logins",
+                  "name": "6 failed logins at 08:41 and 1 success at 08:44",
+                  "binId": "bin_alert_data",
+                  "image": "https://middleware.io/wp-content/uploads/2022/08/Splunk-Dashboard.gif"
+                },
+                {
+                  "id": "item_source_ip_203",
+                  "name": "Source IP 203.0.113.45",
+                  "binId": "bin_alert_data",
+                  "image": "https://docs.cloud.google.com/static/chronicle/images/investigation/ioc-matching.png"
+                },
+                {
+                  "id": "item_link_related_24h",
+                  "name": "Link related alerts from last 24 hours",
+                  "binId": "bin_ticket_actions",
+                  "image": "https://stackify.com/wp-content/uploads/2018/03/monitoring-error-rates-1.png"
+                },
+                {
+                  "id": "item_decide_disposition_severity",
+                  "name": "Decide disposition and severity",
+                  "binId": "bin_ticket_actions",
+                  "image": "https://odown.com/static/50bde6169db43e980b6417e9d981235a/ee604/incident-severity-levels.png"
+                },
+                {
+                  "id": "item_post_summary_scope_impact_actions",
+                  "name": "Post summary with scope, impact, and actions taken",
+                  "binId": "bin_ticket_actions",
+                  "image": "https://plumsail.com/docs/help-desk-o365/v1.x/_images/online-user-guide-ticket-management-06.webp"
+                },
+                {
+                  "id": "item_record_timestamps",
+                  "name": "Record timestamps for every action",
+                  "binId": "bin_ticket_actions",
+                  "image": "https://www.splashlearn.com/math-vocabulary/wp-content/uploads/2022/08/Am-Pm-3.png"
+                },
+                {
+                  "id": "item_handoff_0905",
+                  "name": "Handoff to Shift Lead Marcus Nguyen at 09:05",
+                  "binId": "bin_ticket_actions",
+                  "image": "https://www.beekeeper.io/wp-content/uploads/2024/10/shift-handover-template.jpg"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "This builds your triage flow. Sort each item by what it is used for."
+            },
+            "description": "You practice clear sorting. You use exact terms. You build confidence."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "SOC Basics: Triage, Phish, Patching — Practice Chat: SIEM Alert Triage Basics",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner makes an attempt on each item."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_terms",
+                  "weight": 1,
+                  "description": "Says the exact options for disposition. Uses **IOC** and **SIEM** correctly."
+                },
+                {
+                  "id": "r3",
+                  "key": "workflow_steps",
+                  "weight": 1,
+                  "description": "Names one **IOC**. States the escalation trigger. States the next step fields."
+                },
+                {
+                  "id": "r4",
+                  "key": "discipline",
+                  "weight": 1,
+                  "description": "Mentions following the runbook before acting."
+                }
+              ],
+              "persona": {
+                "name": "Senior Analyst Priya Desai",
+                "role": "Senior Analyst at SkyShield Bank SOC in Chicago",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line. Support-first: purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey. Quick triage check on that login alert. I want the basics first.",
+                "setting": "SkyShield Bank SOC in Chicago. Start of day at 08:30. You opened the **SIEM** and saw the login alert with failed logins then one success.",
+                "summary": "You are the entry-level Security Analyst on SOC shift. You share a short triage summary with Senior Analyst Priya Desai. You use the runbook. You keep to the exact fields and steps from the description."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the disposition using the three exact options.",
+                  "description": "Say the three disposition options: false positive, benign, or malicious.",
+                  "completionSignal": "Learner says: \"false positive, benign, or malicious.\""
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State one IOC you would record.",
+                  "description": "Name one **IOC** to add to the ticket: IP, domain, or hash.",
+                  "completionSignal": "Learner says one of: IP, domain, hash."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State when you would escalate based on the runbook.",
+                  "description": "Say you escalate when severity or impact meets the runbook threshold or grows beyond runbook level.",
+                  "completionSignal": "Learner mentions escalate when severity meets runbook threshold or impact grows."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for SIEM alert triage basics.",
+                  "description": "Say the next step after decision: post summary with scope, impact, actions, and link related alerts. Follow the runbook before acting.",
+                  "completionSignal": "Learner says to post summary with scope, impact, actions and link related alerts, while following runbook."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "A short, friendly role-play to recall key facts for SIEM alert triage at SkyShield Bank SOC in Chicago. Learner practices start-of-day, IOCs, disposition, escalation, and next step."
+          }
+        ],
+        "description": "Learn how you triage SIEM alerts, decide severity, and document tickets."
+      },
+      {
+        "goal": "Collect the phishing email, check indicators, and guide the user safely.",
+        "name": "Handling a Phishing Report",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "SOC Basics: Triage, Phish, Patching — Handling a Phishing Report",
+            "markdown": "# SOC Basics: Triage, Phish, Patching\n\n## Handling a Phishing Report at NorthBridge Health\n\n{% role_snapshot title=\"Your Role\" role=\"Information Security Analyst\" purpose=\"You reduce risk by handling phishing reports quickly and clearly.\" %}\nYou work in the Security Operations Center at NorthBridge Health.\nYou report to Team Lead Jordan Wu.\nYou partner with Email Security Engineer Priya Desai.\n{% /role_snapshot %}\n\nYou protect users from harmful emails.\nYour goal is simple.\nCollect the phishing email, check indicators, and guide the user safely.\n\n{% spotlight title=\"Why this matters\" eyebrow=\"Purpose first\" %}\nMost incidents start with phishing.\nFast, correct handling lowers risk within 15 minutes.\nYou use the playbook to decide actions and document everything in the ticket.\n{% /spotlight %}\n\n---\n\n## Key Tools and Terms\n\nYou use a ticket and approved tools.\nYou never use personal tools.\nYou never click links in a live mailbox.\n\n{% term_cards title=\"Vocabulary for this task\" %}\n- **Information Security Analysts** — Security team members who investigate reports and reduce risk.\n- **.eml** — A saved email file with full headers and body kept exactly the same.\n- **URL** — A web link that points to a website or file.\n- **Quarantine** — Isolate the email so users cannot open it in their mailbox.\n- **priority** — How urgent a ticket is, based on impact and time.\n- **handoff** — Passing the case to another team with a clear summary.\n- **next step** — The single action you ask the user or a team to do now.\n{% /term_cards %}\n\n{% stat label=\"Target response time\" value=\"15 minutes\" trend=\"down\" /%}\n\n---\n\n## A Typical Moment in Your Shift\n\nYou receive a user report in the ticketing system at 09:10.\nYou aim to update the ticket by 09:25 to meet the SLA.\nYou may handle 6 to 10 user reports in one day.\n\n{% day_flow title=\"Phishing report flow\" %}\n1. 09:10 — Read the report and confirm details.\n2. 09:12 — Ask for the email as an .eml file, not a screenshot.\n3. 09:15 — Extract sender, subject, URLs, and attachment hash.\n4. 09:18 — Check the email security portal for similar hits.\n5. 09:22 — Decide disposition and severity using the playbook.\n6. 09:24 — Quarantine or block, or close as false positive.\n7. 09:25 — Tell the user the next step and update the ticket.\n{% /day_flow %}\n\n---\n\n## Step-by-Step: Handle a Reported Email\n\n{% scenario_walkthrough title=\"Intake to response\" scenario=\"User reports an 'urgent password reset' email with a strange URL.\" %}\n1. Confirm the user report and open or find the ticket.\n2. Request the email as an **.eml** file to keep headers intact.\n3. Save the **.eml** to the case folder.\n4. Never click links in the live mailbox.\n5. Extract IOCs: sender, subject, **URL** list, and attachment hash.\n6. Check the email security portal for similar hits in the last 24 hours.\n7. Decide disposition and severity with the playbook rules.\n8. Take action: **Quarantine** or block if the playbook says to act.\n9. Tell the user one clear **next step**: Delete the email and do not reply.\n10. Document actions, IOCs, and link any related tickets.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Safe evidence handling\" %}\n**Do:**\n- Ask for an **.eml** file, not a screenshot.\n- Use only approved analysis tools.\n- Record URLs and hashes in the ticket.\n\n**Don't:**\n- Click any link in the live mailbox.\n- Use personal scanners or websites.\n- Close the ticket without a user update.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Preserve evidence\" %}\nKeep the original **.eml**.\nIt contains headers with sender IP, path, and timing.\nA screenshot hides headers and breaks the investigation.\n{% /callout %}\n\n---\n\n## Communicate Clearly\n\nGive the user one action.\nSay: \"Please delete the email and do not reply.\"\nLink any similar tickets to show pattern.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What file format do you request to keep headers intact?\" %}\nAnswer this before you continue.\n{% /checkpoint %}",
+            "description": "Day 1 Orientation Handbook page for Information Security Analysts handling a phishing report from intake to response at NorthBridge Health."
+          },
+          {
+            "type": "CHOICE",
+            "title": "SOC Basics: Triage, Phish, Patching — Pop Quiz",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-eml",
+                      "image": "https://static.vecteezy.com/system/resources/thumbnails/056/658/547/small/document-file-in-computer-file-folder-icon-png.png",
+                      "label": "Ask for the email as an .eml file."
+                    },
+                    {
+                      "id": "opt-screenshot",
+                      "image": "https://clean.email/user/pages/parts/trash/girl-email-trash.svg",
+                      "label": "Ask for a screenshot instead of the .eml file."
+                    },
+                    {
+                      "id": "opt-forward",
+                      "image": "https://static.vecteezy.com/system/resources/thumbnails/024/460/129/small/file-or-document-in-computer-screen-icon-in-black-line-art-vector.jpg",
+                      "label": "Forward the email to your personal inbox."
+                    },
+                    {
+                      "id": "opt-pdf",
+                      "image": "https://res.cloudinary.com/indysigner/image/fetch/f_auto,q_80/w_400/https://files.smashing.media/articles/search-ideal-privacy-icon/1-set-privacy-icons-noun-project-search.jpeg",
+                      "label": "Convert the email to a PDF for headers."
+                    },
+                    {
+                      "id": "opt-call-it",
+                      "image": "https://cdn.extendoffice.com/images/stories/doc-outlook/doc-mark-email-as-private/doc-mark-email-as-private-4.1.png",
+                      "label": "Call IT to print the email headers."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-eml"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-925",
+                      "image": "https://www.slideteam.net/wp/wp-content/uploads/2024/01/IT-Operations-Dashboard-with-Ticket-Resolving-Status.jpg",
+                      "label": "Update the ticket by 09:25."
+                    },
+                    {
+                      "id": "opt-1000",
+                      "image": "https://web-static.wrike.com/cdn-cgi/image/format=auto/tp/storage/uploads/rebrand-cover-templates-complex-project-with-phases-2x.jpg",
+                      "label": "Update the ticket by 10:00."
+                    },
+                    {
+                      "id": "opt-eod",
+                      "image": "https://storage.googleapis.com/cdn-website-bolddesk/2025/05/91b9077f-agent-ticket-queue-management.webp",
+                      "label": "Update the ticket by end of day."
+                    },
+                    {
+                      "id": "opt-0930",
+                      "image": "https://www.boldbi.com/wp-content/uploads/2025/12/incident-management-dashboard-v2-768x538.webp",
+                      "label": "Update the ticket by 09:30 only if urgent."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-925"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-dontclick",
+                      "image": "https://office365atwork.com/wp-content/uploads/2021/04/phishing-policy-office365-1024x515.jpg",
+                      "label": "Never click links in the live mailbox."
+                    },
+                    {
+                      "id": "opt-safelink",
+                      "image": "https://www.msg.gg/media/aswkedtu/millhouse_final.jpg?anchor=center&mode=crop&quality=75&width=500&height=375&rnd=132720311055370000",
+                      "label": "Click links if the sender looks safe."
+                    },
+                    {
+                      "id": "opt-sandboxmail",
+                      "image": "https://us1.discourse-cdn.com/spiceworks/optimized/4X/7/3/0/730414c11be6fd56812ff9fee5982cff5e73a5e9_2_690x325.jpeg",
+                      "label": "Reply from a sandbox mailbox first."
+                    },
+                    {
+                      "id": "opt-teammail",
+                      "image": "https://us1.discourse-cdn.com/spiceworks/optimized/4X/9/7/9/9796c62bc02f4b8a0cb141b1b847007d1fbcf5cb_2_690x393.png",
+                      "label": "Ask the team lead to click the link."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-dontclick"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Look for exact words. Pick the one true fact."
+            },
+            "description": "You check safe handling steps. You recall one fact. You build confidence."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Safe vs Unsafe Phishing Handling Steps",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-safe",
+                  "name": "Safe Actions",
+                  "color": "#0B875B",
+                  "bgColor": "#E6F4EE",
+                  "borderColor": "#0B875B",
+                  "description": "Steps that protect you and the user when handling phishing evidence."
+                },
+                {
+                  "id": "bin-unsafe",
+                  "name": "Unsafe Actions",
+                  "color": "#B00020",
+                  "bgColor": "#FDECEC",
+                  "borderColor": "#B00020",
+                  "description": "Steps that break safety rules in the live mailbox or tools."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#5E4AE3",
+                  "bgColor": "#EFEFFE",
+                  "borderColor": "#5E4AE3",
+                  "description": "Use this only if a step matches neither safe nor unsafe."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-eml",
+                  "name": "Request the email as an .eml file",
+                  "binId": "bin-safe",
+                  "image": "https://cdn.extendoffice.com/images/stories/doc-outlook/doc-mark-email-as-private/doc-mark-email-as-private-4.1.png"
+                },
+                {
+                  "id": "item-no-click",
+                  "name": "Never click links in the live mailbox",
+                  "binId": "bin-safe",
+                  "image": "https://www.coretechnologies.com/products/AlwaysUp/Apps/outlook-2021-windows-service-logon.png"
+                },
+                {
+                  "id": "item-extract",
+                  "name": "Extract sender, subject, URLs, and attachment hash",
+                  "binId": "bin-safe",
+                  "image": "https://buffer.com/resources/content/images/2024/12/social-media-icons-flaticon.png"
+                },
+                {
+                  "id": "item-portal",
+                  "name": "Check the email security portal for similar hits",
+                  "binId": "bin-safe",
+                  "image": "https://thumbs.dreamstime.com/b/privacy-policy-data-protection-safety-cyber-security-151315886.jpg"
+                },
+                {
+                  "id": "item-quarantine",
+                  "name": "Quarantine or block if the playbook says to act",
+                  "binId": "bin-safe",
+                  "image": "https://learn.microsoft.com/en-us/defender-office-365/media/quarantine-teams-bulk-action.png"
+                },
+                {
+                  "id": "item-delete",
+                  "name": "Tell the user: Delete the email and do not reply",
+                  "binId": "bin-safe",
+                  "image": "https://www.shoviv.com/blog/wp-content/uploads/2024/08/2024-08-06-banner-for-understanding-Outlook-external-email-warning-in-Office-365.webp"
+                },
+                {
+                  "id": "item-personal",
+                  "name": "Use personal scanners or websites",
+                  "binId": "bin-unsafe",
+                  "image": "https://www.process.st/wp-content/uploads/2024/02/Configure-Process-Street-checklist-in-Zapier.png"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Preserve evidence with the .eml file.",
+                  "binId": "bin-unsafe",
+                  "image": "email security portal quarantine"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "Use the description panel. Match each exact term to the right bin."
+            },
+            "description": "You sort steps into clear bins. This builds safe habits fast."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "SOC Basics: Triage, Phish, Patching — Practice: Handling a Phishing Report",
+            "content": {
+              "limits": {
+                "maxTurns": 10,
+                "maxDurationSec": 360
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "safety_guidance",
+                  "weight": 1,
+                  "description": "Awards full credit for saying: Delete the email and do not reply."
+                },
+                {
+                  "id": "r2",
+                  "key": "evidence_format",
+                  "weight": 1,
+                  "description": "Awards credit for asking for an .eml file to keep headers intact."
+                },
+                {
+                  "id": "r3",
+                  "key": "ioc_recall",
+                  "weight": 1,
+                  "description": "Awards credit for naming any one correct IOC."
+                },
+                {
+                  "id": "r4",
+                  "key": "next_step",
+                  "weight": 1,
+                  "description": "Awards credit for naming the portal check as the next step."
+                }
+              ],
+              "persona": {
+                "name": "NorthBridge Health SOC Analyst",
+                "role": "Information Security Analyst",
+                "style": "Friendly peer coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use support-first wording: purpose, steps, goal. Keep sentences short. Keep one idea per line.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hi, I see your phishing report. We handle it safely and fast.",
+                "setting": "Live chat between you and the reporting user. You are the analyst on duty in the NorthBridge Health SOC.",
+                "summary": "You will guide the reporting user. You keep them safe. You collect the **.eml**. You check indicators. You follow the playbook. You give one clear next step."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "Tell the user to delete and not reply",
+                  "description": "Tell the user to delete the email and not reply.",
+                  "completionSignal": "Learner states: Delete the email and do not reply."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Request .eml evidence",
+                  "description": "Ask the user to send the email as an **.eml** file.",
+                  "completionSignal": "Learner asks for the .eml file."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State one IOC to check",
+                  "description": "State one IOC you will extract: sender, subject, URLs, or attachment hash.",
+                  "completionSignal": "Learner names one IOC from the list."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step after intake",
+                  "description": "State the best next step for handling a phishing report: check the email security portal for similar hits.",
+                  "completionSignal": "Learner says to check the email security portal."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short coaching chat to practice handling a user phishing email report from intake to response. You reply as the SOC analyst to a reporting user. You recall facts from the description panel to meet the SLA and keep users"
+          }
+        ],
+        "description": "Learn how you handle a user phishing email report from intake to response."
+      },
+      {
+        "goal": "Prioritize a critical CVE, open tickets, and confirm remediation status.",
+        "name": "Patch and Vulnerability Follow-Up",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "SOC Basics: Triage, Phish, Patching — Patch and Vulnerability Follow-Up",
+            "markdown": "## SOC Basics: Patch and Vulnerability Follow-Up at BlueStar Logistics Warehouse\n\n{% role_snapshot title=\"Your Role\" role=\"Information Security Analyst\" purpose=\"You lower risk by tracking vulnerabilities until patching is complete.\" %}\nYou work in the Security Operations Center at BlueStar Logistics Warehouse.\nYou support Team Lead Jordan Wu and IT Ops Manager Priya Shah.\nYou keep clear records and guide next steps.\n{% /role_snapshot %}\n\nYou do this work to reduce business risk.\nYou focus on the most serious items first.\nYou use facts, not guesses, to decide the next step.\n\n---\n\n## Key Tools and Words\n\n{% term_cards title=\"Vocabulary for This Task\" %}\n- **CVE** — Common Vulnerabilities and Exposures ID. A unique number for a known flaw.\n- **CVSS** — Common Vulnerability Scoring System score. A 0.0–10.0 risk rating for a flaw.\n- **Remediation** — The fix applied to remove the risk.\n- **Priority** — The order you work items based on risk and impact.\n- **Handoff** — A clear request to another team with what, when, and why.\n- **Next step** — The single action you choose to move work forward.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Critical Rule\" %}\nYou treat **CVSS** 9.0 to 10.0 as critical priority.\nAlways handle critical items before lower items.\nInclude the **CVE** and asset name in every ticket.\n{% /callout %}\n\n{% stat label=\"Critical CVSS range\" value=\"9.0–10.0\" trend=\"up\" /%}\n\n## How the Work Flows\n\nYou follow a clear sequence from start to finish.\nYou record dates for open, verify, and close.\nYou link related assets under one parent task.\n\n{% day_flow title=\"Patch Follow-Up Sequence\" %}\n1. Open the latest scanner results at 08:30.\n2. Flag CVSS 9.0–10.0 findings within 15 minutes.\n3. Match each finding to an asset and owner in the inventory.\n4. Create a ticket with CVE, asset, due date, and risk note.\n5. Notify IT ops with scope and rollback needs before 12:00.\n6. Verify patch status in the compliance dashboard at 16:00.\n7. Request a rescan within 24 hours after patching.\n8. Close the ticket only after verified remediation with evidence.\n{% /day_flow %}\n\n{% spotlight title=\"Why Verification Matters\" eyebrow=\"Trust but verify\" %}\nDashboards show evidence. Guessing does not.\nAlways confirm in the compliance dashboard, then attach proof.\n{% /spotlight %}\n\n## Example: Critical CVE on Finance Servers\n\nA critical **CVE** appears on three finance servers with internet access.\nThe servers are FIN-SRV-01, FIN-SRV-02, and FIN-SRV-03.\nEach server processes 200 invoices per day.\n\n{% scenario_walkthrough title=\"Step-by-Step: From Scan to Close\" scenario=\"CVE-2026-9999 shows CVSS 9.8 on three finance servers.\" %}\n1. Identify priority: CVSS 9.8 is critical. Set priority to critical.\n2. Find owners: Look in the inventory. Owner is Finance IT, contact is Priya Shah.\n3. Create tickets: One parent task plus 3 child tickets. Include CVE, asset, and a due date in 3 days.\n4. Notify IT ops: Send scope, maintenance window options, and rollback steps. Get acknowledgment in the ticket.\n5. Verify patch: At 16:00, check the compliance dashboard. Note version numbers and the patch KB.\n6. Rescan: Request a rescan after patch. Wait for results that show zero critical findings.\n7. Close out: Attach the rescan screenshot and dates. Close the parent and all children.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Do / Don't for Tickets and Changes\" %}\n**Do:**\n- Include CVE ID, asset name, due date, and a short risk note.\n- Ask IT ops for scope and rollback details.\n- Verify in dashboards before closing.\n\n**Don't:**\n- Make changes without change control approval.\n- Guess status or close without evidence.\n- Split one asset across many unrelated tasks.\n{% /do_dont %}\n\n## What to Write in a Good Ticket\n\nUse clear, short text.\nInclude four items every time.\nUse the same format across tickets.\n\n- CVE: CVE-2026-9999. CVSS: 9.8.\n- Asset: FIN-SRV-01. Owner: Finance IT.\n- Due date: complete patch in 3 days, by 17:00 Friday.\n- Risk note: Internet-exposed finance server. Remote code risk.\n\n{% callout type=\"warning\" title=\"Change Control\" %}\nYou avoid making changes without change control approval.\nCoordinate timing with IT ops during approved windows, like 02:00–04:00.\nDocument the window in the ticket.\n{% /callout %}\n\n## Quick Check\n\n{% checkpoint title=\"What comes first?\" prompt=\"What CVSS range counts as critical priority for this task?\" %}\nThink back to the Critical Rule.\n{% /checkpoint %}",
+            "description": "Day 1 Orientation Handbook page for Information Security Analysts at BlueStar Logistics Warehouse focusing on tracking a critical vulnerability and confirming patch completion."
+          },
+          {
+            "type": "CHOICE",
+            "title": "SOC Basics: Patch and Vulnerability Follow-Up — Quick Recall Quiz",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://runframe.io/images/articles/incident-severity-levels/incident-severity-levels-og.webp",
+                      "label": "CVSS 9.0–10.0 is critical priority."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://odown.com/static/50bde6169db43e980b6417e9d981235a/ee604/incident-severity-levels.png",
+                      "label": "CVSS 7.0–8.9 is critical priority."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://www.simplekpi.com/images/kpi-dashboard-examples/engineering-project-management-kpi-dashboard-example/engineering-project-management-kpi-dashboard-example-800w.avif",
+                      "label": "Project Manager sets all priorities."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://www.vuepilot.com/wp-content/uploads/2020/05/Screen-Shot-2020-05-27-at-11.11.33-am-1024x658.jpg",
+                      "label": "Use vendor severity, not CVSS."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://global.discourse-cdn.com/monday/optimized/3X/1/2/12e141ac583c4acac0c580342cfe0a52d6722f5b_2_690x418.png",
+                      "label": "Only execs decide priority."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://learn.microsoft.com/en-us/defender/media/defender-vulnerability-management/weaknesses-support-cve.png",
+                      "label": "Include CVE ID and asset name in every ticket."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://storage.googleapis.com/cdn-website-bolddesk/2025/05/91b9077f-agent-ticket-queue-management.webp",
+                      "label": "Only include the owner name."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://d1eipm3vz40hy0.cloudfront.net/Salesforce-Service-Cloud-optimized.jpg",
+                      "label": "Attach a budget estimate."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://www.nuclino.com/img/solutions/jira-screenshot.png",
+                      "label": "Skip CVE if CVSS is high."
+                    },
+                    {
+                      "id": "opt-2e",
+                      "image": "https://cdn.airops.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTY4NTQxMTQsInB1ciI6ImJsb2JfaWQifX0=--6da84ed906274080df4de9ec9c152cecb7c74323/https---www.atlassian.com-software-jira-service-management_1759934751.png",
+                      "label": "Write asset tag only, no CVE."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://www.activtrak.com/wp-content/uploads/2021/01/2021-01-04-11.png",
+                      "label": "Verify patch status at 16:00."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://www.simplekpi.com/images/kpi-dashboard-examples/youth-homelessness-prevention-kpi-dashboard-example/youth-homelessness-prevention-kpi-dashboard-example-800w.avif",
+                      "label": "Verify patch status at 08:30."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://www.vuepilot.com/wp-content/uploads/2020/05/Screen-Shot-2020-05-27-at-11.11.33-am-1024x658.jpg",
+                      "label": "Verify next Monday morning."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://global.discourse-cdn.com/monday/optimized/3X/1/2/12e141ac583c4acac0c580342cfe0a52d6722f5b_2_690x418.png",
+                      "label": "Verify after executive sign-off only."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Read each option. Pick the exact match from the text."
+            },
+            "description": "You just read how you track a critical vulnerability. You now answer quick recall questions. This checks that you remember key steps and times."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Ticket Must-Haves vs Verification Steps",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-ticket",
+                  "name": "Ticket Must-Haves",
+                  "color": "#0B6E99",
+                  "bgColor": "#E6F4F9",
+                  "borderColor": "#0B6E99",
+                  "description": "These are details you put in the vulnerability ticket."
+                },
+                {
+                  "id": "bin-verify",
+                  "name": "Verification Steps",
+                  "color": "#1B7F4B",
+                  "bgColor": "#E8F6EF",
+                  "borderColor": "#1B7F4B",
+                  "description": "These are actions you take to confirm **Remediation**."
+                },
+                {
+                  "id": "task-3-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-cve-asset",
+                  "name": "Include the CVE and asset name in every ticket",
+                  "binId": "bin-ticket",
+                  "image": "https://learn.microsoft.com/en-us/defender/media/defender-vulnerability-management/weaknesses-support-cve.png"
+                },
+                {
+                  "id": "item-due-date",
+                  "name": "Critical ticket due date is 3 days from open",
+                  "binId": "bin-ticket",
+                  "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-877-pub-servicenow-screenshot-1722423281.png"
+                },
+                {
+                  "id": "item-risk-note",
+                  "name": "Add a short risk note",
+                  "binId": "bin-ticket",
+                  "image": "https://cdn.dribbble.com/userupload/11583585/file/still-f3c36cf88cacde44698488a8774c6b07.png?format=webp&resize=400x300&vertical=center"
+                },
+                {
+                  "id": "item-link-assets",
+                  "name": "Link related assets under one parent task",
+                  "binId": "bin-ticket",
+                  "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-874-pub-jira-2c6382a4-7cc0-4eaa-b914-732b7624f156-screenshot-1722423264.png"
+                },
+                {
+                  "id": "item-verify-1600",
+                  "name": "Verify patch status in the compliance dashboard at 16:00",
+                  "binId": "bin-verify",
+                  "image": "https://images.contentstack.io/v3/assets/bltefdd0b53724fa2ce/blt7a2233231e6f3a59/5fad4a86c1502b76a169be9b/workplace-search-analytics-kibana-dashboard-blog.jpg"
+                },
+                {
+                  "id": "item-rescan-24h",
+                  "name": "Request a rescan within 24 hours after patching",
+                  "binId": "bin-verify",
+                  "image": "https://assets.esecurityplanet.com/uploads/2024/04/esp_20240405-open-source-vulnerability-scanners.png?w=1024"
+                },
+                {
+                  "id": "item-close-evidence",
+                  "name": "Close only after verified remediation with evidence",
+                  "binId": "bin-verify",
+                  "image": "https://www.simplekpi.com/images/kpi-dashboard-examples/engineering-project-management-kpi-dashboard-example/engineering-project-management-kpi-dashboard-example-800w.avif"
+                },
+                {
+                  "id": "task-3-item-8",
+                  "name": "Use CVSS to set priority.",
+                  "binId": "bin-verify",
+                  "image": "patch compliance dashboard"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items left to sort."
+              },
+              "helpTip": "This keeps work clear. Sort what you put in the ticket and what you do to verify."
+            },
+            "description": "You learn what goes in the ticket and how you verify fixes."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "SOC Basics: Triage, Phish, Patching — Practice Chat: Patch and Vulnerability Follow-Up",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 480
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Makes a reasonable attempt. Responds in simple sentences."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy",
+                  "weight": 1,
+                  "description": "States facts exactly from the description. No added details."
+                },
+                {
+                  "id": "r3",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Uses short sentences. Uses the same key terms."
+                },
+                {
+                  "id": "r4",
+                  "key": "completion",
+                  "weight": 1,
+                  "description": "Meets each objective in 2–3 turns."
+                }
+              ],
+              "persona": {
+                "name": "Priya Shah",
+                "role": "IT Ops Manager",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea at a time. Keep confidence high.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey. I want to start patching the critical item. What do you need from me first?",
+                "setting": "You are in the SOC chat with Priya Shah. You can see the description panel.",
+                "summary": "You are the Information Security Analyst. You explain what is needed to start patching. You recall the rules for priority, tickets, and verification. You keep it short and clear."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State critical CVSS range",
+                  "description": "Say that CVSS 9.0 to 10.0 is critical priority.",
+                  "completionSignal": "Learner clearly states: \"CVSS 9.0 to 10.0 is critical.\""
+                },
+                {
+                  "id": "obj-2",
+                  "label": "List ticket must-haves",
+                  "description": "List the two must-haves in the ticket: CVE and asset name.",
+                  "completionSignal": "Learner says both: \"CVE and asset name.\""
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State verification location/time",
+                  "description": "State that you will verify in the compliance dashboard at 16:00.",
+                  "completionSignal": "Learner says: \"Verify in the compliance dashboard at 16:00.\""
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for follow-up",
+                  "description": "State the next step: request a rescan within 24 hours after patching.",
+                  "completionSignal": "Learner says: \"Request a rescan within 24 hours after patching.\""
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short coaching chat where you update the IT ops lead on what is needed to start patching. You recall key facts from the description panel."
+          }
+        ],
+        "description": "Learn how you track a critical vulnerability and confirm patch completion."
+      }
+    ],
+    "session": {
+      "goal": "Build core SOC workflow skills: alert triage, phishing handling, and patch follow-up.",
+      "name": "SOC Basics: Triage, Phish, Patching",
+      "role": "Information Security Analysts",
+      "cluster": "Information Technology",
+      "description": "You will triage SIEM alerts, handle a phishing report, and track a critical patch. You will read, quiz, sort, and practice."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T17:57:24.197Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Triage alerts using a runbook. Classify severity. Document clean handoffs.",
+          "name": "SIEM Alert Triage Basics",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "SOC Basics: Triage, Phish, Patching — SIEM Alert Triage Basics",
+              "markdown": "# SOC Basics: Triage, Phish, Patching\n\n## SIEM Alert Triage Basics — Day 1 Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Information Security Analyst\" purpose=\"Protect systems by watching alerts and acting fast and clean.\" %}\nYou work at SkyShield Bank SOC in Chicago.\nYou report to Senior Analyst Priya Desai.\nYou partner with Shift Lead Marcus Nguyen.\n{% /role_snapshot %}\n\nYou keep customers safe.\nYou reduce risk and stop damage.\nYou triage alerts, decide severity, and write clear tickets.\n\n{% spotlight title=\"Why this matters\" eyebrow=\"Purpose first\" %}\nFast triage cuts risk.\n**MTTA** means Mean Time To Acknowledge.\nLower MTTA shows quick response.\n{% /spotlight %}\n\n---\n\n## Tools, Terms, and People\n\nYou start in the **SIEM** which means Security Information and Event Management.\nYou use it to read alerts and link events.\nYou also use the ticket system to track work.\n\n{% term_cards title=\"Key SOC Terms\" %}\n- **SIEM** — Security Information and Event Management. The dashboard that shows alerts.\n- **IOC** — Indicator of Compromise. A data clue like an IP, domain, or hash.\n- **MTTA** — Mean Time To Acknowledge. The average time to first response.\n- **Disposition** — Your final decision on the alert: false positive, benign, or malicious.\n- **Priority** — The order work is handled based on impact and urgency.\n- **Handoff** — A clear ticket update to the next person or team.\n- **Next step** — The immediate action you take after your decision.\n{% /term_cards %}\n\n{% stat label=\"Start-of-day queue check\" value=\"08:30\" /%}\n\nYou log in at 08:30 and open the SIEM alert queue.\nYou check new alerts, open tickets, and overnight notes.\nYou read the runbook before you act.\n\n---\n\n## A Typical Triage Flow\n\n{% day_flow title=\"First 60 minutes\" %}\n1. 08:30 — Open SIEM queue. Scan 10 new alerts.\n2. 08:35 — Open the highest severity shown.\n3. 08:40 — Collect IOCs: IP, domain, hash. Add to ticket.\n4. 08:50 — Check last 24 hours for related alerts. Link them.\n5. 09:00 — Decide disposition and severity. Post summary.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Stay evidence-first\" %}\nYou avoid system changes before the playbook says to act.\nYou document facts, not guesses.\nYou keep tickets audit-ready.\n{% /callout %}\n\n## Step-by-Step: Triage One Alert\n\n{% scenario_walkthrough title=\"Multiple Failed Logins\" scenario=\"You see a medium alert: Multiple failed logins from one IP, then success.\" %}\n1. Read the alert title and severity. Note timestamps like 08:41.\n2. Collect IOCs: the source IP, the username, and any hash or domain.\n3. Check the last 24 hours for related alerts on the same user or IP.\n4. Decide disposition: false positive, benign, or malicious. Explain why.\n5. Create or update a ticket. Paste evidence and your next step.\n{% /scenario_walkthrough %}\n\nHere is an example.\nYou see 6 failed logins from 203.0.113.45 at 08:41, then 1 success at 08:44.\nYou find 3 similar alerts in the last 24 hours on the same IP.\n\nYou use the runbook to set severity.\nA medium alert with repeat failures may stay medium.\nYou escalate to Senior Analyst Priya Desai if impact grows.\n\nYou write a short summary.\nInclude scope, impact, and actions taken.\nUse exact fields every time for clear handoff.\n\n---\n\n## Do and Don't During Triage\n\n{% do_dont title=\"Triage habits\" %}\n**Do:**\n- Follow the runbook before acting.\n- Copy IOCs into the ticket.\n- Record timestamps for every action.\n\n**Don't:**\n- Change systems without playbook approval.\n- Skip the last 24-hour check.\n- Use vague language in tickets.\n{% /do_dont %}\n\n## Ticket Summary Template\n\nUse this format to stay clear.\nKeep it under 120 words.\nPaste it into the ticket each time.\n\n- Title: Alert name and severity.\n- Scope: 1 user, 1 host, 1 IP.\n- Impact: Account access risk.\n- Evidence: IP 203.0.113.45, 6 fails at 08:41, success at 08:44.\n- Disposition: benign until proven malicious.\n- Next step: monitor user for 24 hours; link related alerts.\n- Handoff: to Shift Lead Marcus Nguyen at 09:05.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What three IOC types do you collect first?\" %}\nAnswer: IP, domain, and hash.\n{% /checkpoint %}\n\n{% cta href=\"#practice\" label=\"Start practice: Triage your first alert\" /%}",
+              "description": "Day 1 orientation for Information Security Analysts at a SOC. Learn why triage matters, what tools and terms mean, and how to run a clear, step-by-step triage with severity, disposition, documentation, and a clean handof"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz — SIEM Alert Triage Basics",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s1-o1",
+                        "image": "https://images.unsplash.com/photo-1594398364406-d8038abdd73c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHw0fHxkaWdpdGFsJTIwY2xvY2slMjBkaXNwbGF5aW5nJTIwdGltZSUyMG5pbmUlMjB0d2VudHl8ZW58MHx8fHwxNzcyOTEzNzQwfDA&ixlib=rb-4.1.0&q=80&w=400",
+                        "label": "You open the SIEM queue at 08:30."
+                      },
+                      {
+                        "id": "s1-o2",
+                        "image": "https://images.unsplash.com/photo-1699316252686-38babd282ca3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwzfHxkaWdpdGFsJTIwY2xvY2slMjBkaXNwbGF5aW5nJTIwdGltZSUyMG5pbmUlMjB0d2VudHl8ZW58MHx8fHwxNzcyOTEzNzQwfDA&ixlib=rb-4.1.0&q=80&w=400",
+                        "label": "You open the SIEM queue at 09:30."
+                      },
+                      {
+                        "id": "s1-o3",
+                        "image": "https://assets.qlik.com/image/upload/w_1720/q_auto/qlik/glossary/kpi/seo-kpi-examples-and-templates-operations-kpis_huo9gf.webp",
+                        "label": "HR opens the SIEM queue for you."
+                      },
+                      {
+                        "id": "s1-o4",
+                        "image": "https://us1.discourse-cdn.com/spiceworks/optimized/4X/7/3/0/730414c11be6fd56812ff9fee5982cff5e73a5e9_2_690x325.jpeg",
+                        "label": "You open phishing reports first, not SIEM."
+                      },
+                      {
+                        "id": "s1-o5",
+                        "image": "https://www.simplekpi.com/images/kpi-dashboard-examples/production-kpi-charts-600.avif",
+                        "label": "You start by changing system settings."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s1-o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s2-o1",
+                        "image": "https://www.zenarmor.com/docs/assets/images/what-is-ioc-and-types-of-ioc-3426d256258abf2a034bcc67e9826209.png",
+                        "label": "You collect IOCs: IP, domain, hash."
+                      },
+                      {
+                        "id": "s2-o2",
+                        "image": "https://docs.cloud.google.com/static/chronicle/images/investigation/ioc-matching.png",
+                        "label": "You collect IOCs: MAC, VLAN, subnet."
+                      },
+                      {
+                        "id": "s2-o3",
+                        "image": "https://d1eipm3vz40hy0.cloudfront.net/ProProfs-Help-Desk-optimized.jpg",
+                        "label": "The help desk collects all IOCs for you."
+                      },
+                      {
+                        "id": "s2-o4",
+                        "image": "https://cdn.airops.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTY4NTQxMTQsInB1ciI6ImJsb2JfaWQifX0=--6da84ed906274080df4de9ec9c152cecb7c74323/https---www.atlassian.com-software-jira-service-management_1759934751.png",
+                        "label": "You only collect the username."
+                      },
+                      {
+                        "id": "s2-o5",
+                        "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-877-pub-servicenow-screenshot-1722423281.png",
+                        "label": "You wait to collect IOCs until after handoff."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s2-o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s3-o1",
+                        "image": "https://downloads.intercomcdn.com/i/o/bss4b318/1345973851/a5339d07de41d8611c60968bacc1/Threat+Intelligence_Jan22_morn2.png?expires=1772466300&signature=3d67a30f194ccd01f16a6fbcd29e56cb3718d8661b8dfe3dbc6e422c9346b2f7&req=dSMjE8B5nolaWPMW1HO4zeIX9xr61AiG5H9j1Hp6wZxSoi7GwtY2ia3YOJUrcoIIXhNdrP+lA5oo2Kg=",
+                        "label": "Disposition choices: false positive, benign, malicious."
+                      },
+                      {
+                        "id": "s3-o2",
+                        "image": "https://assets.qlik.com/image/upload/w_1720/q_auto/qlik/glossary/kpi/seo-kpi-xamples-and-templates-project-management-kpis_ysyp35.webp",
+                        "label": "Disposition choices: P1, P2, P3."
+                      },
+                      {
+                        "id": "s3-o3",
+                        "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq",
+                        "label": "Only seniors set disposition."
+                      },
+                      {
+                        "id": "s3-o4",
+                        "image": "https://www.nuclino.com/img/solutions/jira-screenshot.png",
+                        "label": "Disposition waits until after handoff."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s3-o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can open the description panel anytime. Read carefully, then choose."
+              },
+              "description": "You check what you remember. Read the question. Pick the one correct answer."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort: Alert Data vs Ticket Actions",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_alert_data",
+                    "name": "Alert Data",
+                    "color": "#0B8BD4",
+                    "bgColor": "#E8F4FB",
+                    "borderColor": "#0B8BD4",
+                    "description": "Information you read in the **SIEM** alert, including **IOC** details."
+                  },
+                  {
+                    "id": "bin_ticket_actions",
+                    "name": "Ticket Actions",
+                    "color": "#2E7D32",
+                    "bgColor": "#E8F5E9",
+                    "borderColor": "#2E7D32",
+                    "description": "Steps you write in the ticket to document work and handoff."
+                  },
+                  {
+                    "id": "task-1-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_ioc_ip_domain_hash",
+                    "name": "IOC: IP, domain, hash",
+                    "binId": "bin_alert_data",
+                    "image": "https://www.zenarmor.com/docs/assets/images/what-is-ioc-and-types-of-ioc-3426d256258abf2a034bcc67e9826209.png"
+                  },
+                  {
+                    "id": "item_example_failed_logins",
+                    "name": "6 failed logins at 08:41 and 1 success at 08:44",
+                    "binId": "bin_alert_data",
+                    "image": "https://middleware.io/wp-content/uploads/2022/08/Splunk-Dashboard.gif"
+                  },
+                  {
+                    "id": "item_source_ip_203",
+                    "name": "Source IP 203.0.113.45",
+                    "binId": "bin_alert_data",
+                    "image": "https://docs.cloud.google.com/static/chronicle/images/investigation/ioc-matching.png"
+                  },
+                  {
+                    "id": "item_link_related_24h",
+                    "name": "Link related alerts from last 24 hours",
+                    "binId": "bin_ticket_actions",
+                    "image": "https://stackify.com/wp-content/uploads/2018/03/monitoring-error-rates-1.png"
+                  },
+                  {
+                    "id": "item_decide_disposition_severity",
+                    "name": "Decide disposition and severity",
+                    "binId": "bin_ticket_actions",
+                    "image": "https://odown.com/static/50bde6169db43e980b6417e9d981235a/ee604/incident-severity-levels.png"
+                  },
+                  {
+                    "id": "item_post_summary_scope_impact_actions",
+                    "name": "Post summary with scope, impact, and actions taken",
+                    "binId": "bin_ticket_actions",
+                    "image": "https://plumsail.com/docs/help-desk-o365/v1.x/_images/online-user-guide-ticket-management-06.webp"
+                  },
+                  {
+                    "id": "item_record_timestamps",
+                    "name": "Record timestamps for every action",
+                    "binId": "bin_ticket_actions",
+                    "image": "https://www.splashlearn.com/math-vocabulary/wp-content/uploads/2022/08/Am-Pm-3.png"
+                  },
+                  {
+                    "id": "item_handoff_0905",
+                    "name": "Handoff to Shift Lead Marcus Nguyen at 09:05",
+                    "binId": "bin_ticket_actions",
+                    "image": "https://www.beekeeper.io/wp-content/uploads/2024/10/shift-handover-template.jpg"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "This builds your triage flow. Sort each item by what it is used for."
+              },
+              "description": "You practice clear sorting. You use exact terms. You build confidence."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "SOC Basics: Triage, Phish, Patching — Practice Chat: SIEM Alert Triage Basics",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner makes an attempt on each item."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_terms",
+                    "weight": 1,
+                    "description": "Says the exact options for disposition. Uses **IOC** and **SIEM** correctly."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "workflow_steps",
+                    "weight": 1,
+                    "description": "Names one **IOC**. States the escalation trigger. States the next step fields."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "discipline",
+                    "weight": 1,
+                    "description": "Mentions following the runbook before acting."
+                  }
+                ],
+                "persona": {
+                  "name": "Senior Analyst Priya Desai",
+                  "role": "Senior Analyst at SkyShield Bank SOC in Chicago",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line. Support-first: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey. Quick triage check on that login alert. I want the basics first.",
+                  "setting": "SkyShield Bank SOC in Chicago. Start of day at 08:30. You opened the **SIEM** and saw the login alert with failed logins then one success.",
+                  "summary": "You are the entry-level Security Analyst on SOC shift. You share a short triage summary with Senior Analyst Priya Desai. You use the runbook. You keep to the exact fields and steps from the description."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the disposition using the three exact options.",
+                    "description": "Say the three disposition options: false positive, benign, or malicious.",
+                    "completionSignal": "Learner says: \"false positive, benign, or malicious.\""
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State one IOC you would record.",
+                    "description": "Name one **IOC** to add to the ticket: IP, domain, or hash.",
+                    "completionSignal": "Learner says one of: IP, domain, hash."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State when you would escalate based on the runbook.",
+                    "description": "Say you escalate when severity or impact meets the runbook threshold or grows beyond runbook level.",
+                    "completionSignal": "Learner mentions escalate when severity meets runbook threshold or impact grows."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for SIEM alert triage basics.",
+                    "description": "Say the next step after decision: post summary with scope, impact, actions, and link related alerts. Follow the runbook before acting.",
+                    "completionSignal": "Learner says to post summary with scope, impact, actions and link related alerts, while following runbook."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "A short, friendly role-play to recall key facts for SIEM alert triage at SkyShield Bank SOC in Chicago. Learner practices start-of-day, IOCs, disposition, escalation, and next step."
+            }
+          ],
+          "description": "Learn how you triage SIEM alerts, decide severity, and document tickets."
+        },
+        {
+          "goal": "Collect the phishing email, check indicators, and guide the user safely.",
+          "name": "Handling a Phishing Report",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "SOC Basics: Triage, Phish, Patching — Handling a Phishing Report",
+              "markdown": "# SOC Basics: Triage, Phish, Patching\n\n## Handling a Phishing Report at NorthBridge Health\n\n{% role_snapshot title=\"Your Role\" role=\"Information Security Analyst\" purpose=\"You reduce risk by handling phishing reports quickly and clearly.\" %}\nYou work in the Security Operations Center at NorthBridge Health.\nYou report to Team Lead Jordan Wu.\nYou partner with Email Security Engineer Priya Desai.\n{% /role_snapshot %}\n\nYou protect users from harmful emails.\nYour goal is simple.\nCollect the phishing email, check indicators, and guide the user safely.\n\n{% spotlight title=\"Why this matters\" eyebrow=\"Purpose first\" %}\nMost incidents start with phishing.\nFast, correct handling lowers risk within 15 minutes.\nYou use the playbook to decide actions and document everything in the ticket.\n{% /spotlight %}\n\n---\n\n## Key Tools and Terms\n\nYou use a ticket and approved tools.\nYou never use personal tools.\nYou never click links in a live mailbox.\n\n{% term_cards title=\"Vocabulary for this task\" %}\n- **Information Security Analysts** — Security team members who investigate reports and reduce risk.\n- **.eml** — A saved email file with full headers and body kept exactly the same.\n- **URL** — A web link that points to a website or file.\n- **Quarantine** — Isolate the email so users cannot open it in their mailbox.\n- **priority** — How urgent a ticket is, based on impact and time.\n- **handoff** — Passing the case to another team with a clear summary.\n- **next step** — The single action you ask the user or a team to do now.\n{% /term_cards %}\n\n{% stat label=\"Target response time\" value=\"15 minutes\" trend=\"down\" /%}\n\n---\n\n## A Typical Moment in Your Shift\n\nYou receive a user report in the ticketing system at 09:10.\nYou aim to update the ticket by 09:25 to meet the SLA.\nYou may handle 6 to 10 user reports in one day.\n\n{% day_flow title=\"Phishing report flow\" %}\n1. 09:10 — Read the report and confirm details.\n2. 09:12 — Ask for the email as an .eml file, not a screenshot.\n3. 09:15 — Extract sender, subject, URLs, and attachment hash.\n4. 09:18 — Check the email security portal for similar hits.\n5. 09:22 — Decide disposition and severity using the playbook.\n6. 09:24 — Quarantine or block, or close as false positive.\n7. 09:25 — Tell the user the next step and update the ticket.\n{% /day_flow %}\n\n---\n\n## Step-by-Step: Handle a Reported Email\n\n{% scenario_walkthrough title=\"Intake to response\" scenario=\"User reports an 'urgent password reset' email with a strange URL.\" %}\n1. Confirm the user report and open or find the ticket.\n2. Request the email as an **.eml** file to keep headers intact.\n3. Save the **.eml** to the case folder.\n4. Never click links in the live mailbox.\n5. Extract IOCs: sender, subject, **URL** list, and attachment hash.\n6. Check the email security portal for similar hits in the last 24 hours.\n7. Decide disposition and severity with the playbook rules.\n8. Take action: **Quarantine** or block if the playbook says to act.\n9. Tell the user one clear **next step**: Delete the email and do not reply.\n10. Document actions, IOCs, and link any related tickets.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Safe evidence handling\" %}\n**Do:**\n- Ask for an **.eml** file, not a screenshot.\n- Use only approved analysis tools.\n- Record URLs and hashes in the ticket.\n\n**Don't:**\n- Click any link in the live mailbox.\n- Use personal scanners or websites.\n- Close the ticket without a user update.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Preserve evidence\" %}\nKeep the original **.eml**.\nIt contains headers with sender IP, path, and timing.\nA screenshot hides headers and breaks the investigation.\n{% /callout %}\n\n---\n\n## Communicate Clearly\n\nGive the user one action.\nSay: \"Please delete the email and do not reply.\"\nLink any similar tickets to show pattern.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What file format do you request to keep headers intact?\" %}\nAnswer this before you continue.\n{% /checkpoint %}",
+              "description": "Day 1 Orientation Handbook page for Information Security Analysts handling a phishing report from intake to response at NorthBridge Health."
+            },
+            {
+              "type": "CHOICE",
+              "title": "SOC Basics: Triage, Phish, Patching — Pop Quiz",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-eml",
+                        "image": "https://static.vecteezy.com/system/resources/thumbnails/056/658/547/small/document-file-in-computer-file-folder-icon-png.png",
+                        "label": "Ask for the email as an .eml file."
+                      },
+                      {
+                        "id": "opt-screenshot",
+                        "image": "https://clean.email/user/pages/parts/trash/girl-email-trash.svg",
+                        "label": "Ask for a screenshot instead of the .eml file."
+                      },
+                      {
+                        "id": "opt-forward",
+                        "image": "https://static.vecteezy.com/system/resources/thumbnails/024/460/129/small/file-or-document-in-computer-screen-icon-in-black-line-art-vector.jpg",
+                        "label": "Forward the email to your personal inbox."
+                      },
+                      {
+                        "id": "opt-pdf",
+                        "image": "https://res.cloudinary.com/indysigner/image/fetch/f_auto,q_80/w_400/https://files.smashing.media/articles/search-ideal-privacy-icon/1-set-privacy-icons-noun-project-search.jpeg",
+                        "label": "Convert the email to a PDF for headers."
+                      },
+                      {
+                        "id": "opt-call-it",
+                        "image": "https://cdn.extendoffice.com/images/stories/doc-outlook/doc-mark-email-as-private/doc-mark-email-as-private-4.1.png",
+                        "label": "Call IT to print the email headers."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-eml"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-925",
+                        "image": "https://www.slideteam.net/wp/wp-content/uploads/2024/01/IT-Operations-Dashboard-with-Ticket-Resolving-Status.jpg",
+                        "label": "Update the ticket by 09:25."
+                      },
+                      {
+                        "id": "opt-1000",
+                        "image": "https://web-static.wrike.com/cdn-cgi/image/format=auto/tp/storage/uploads/rebrand-cover-templates-complex-project-with-phases-2x.jpg",
+                        "label": "Update the ticket by 10:00."
+                      },
+                      {
+                        "id": "opt-eod",
+                        "image": "https://storage.googleapis.com/cdn-website-bolddesk/2025/05/91b9077f-agent-ticket-queue-management.webp",
+                        "label": "Update the ticket by end of day."
+                      },
+                      {
+                        "id": "opt-0930",
+                        "image": "https://www.boldbi.com/wp-content/uploads/2025/12/incident-management-dashboard-v2-768x538.webp",
+                        "label": "Update the ticket by 09:30 only if urgent."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-925"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-dontclick",
+                        "image": "https://office365atwork.com/wp-content/uploads/2021/04/phishing-policy-office365-1024x515.jpg",
+                        "label": "Never click links in the live mailbox."
+                      },
+                      {
+                        "id": "opt-safelink",
+                        "image": "https://www.msg.gg/media/aswkedtu/millhouse_final.jpg?anchor=center&mode=crop&quality=75&width=500&height=375&rnd=132720311055370000",
+                        "label": "Click links if the sender looks safe."
+                      },
+                      {
+                        "id": "opt-sandboxmail",
+                        "image": "https://us1.discourse-cdn.com/spiceworks/optimized/4X/7/3/0/730414c11be6fd56812ff9fee5982cff5e73a5e9_2_690x325.jpeg",
+                        "label": "Reply from a sandbox mailbox first."
+                      },
+                      {
+                        "id": "opt-teammail",
+                        "image": "https://us1.discourse-cdn.com/spiceworks/optimized/4X/9/7/9/9796c62bc02f4b8a0cb141b1b847007d1fbcf5cb_2_690x393.png",
+                        "label": "Ask the team lead to click the link."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-dontclick"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Look for exact words. Pick the one true fact."
+              },
+              "description": "You check safe handling steps. You recall one fact. You build confidence."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Safe vs Unsafe Phishing Handling Steps",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-safe",
+                    "name": "Safe Actions",
+                    "color": "#0B875B",
+                    "bgColor": "#E6F4EE",
+                    "borderColor": "#0B875B",
+                    "description": "Steps that protect you and the user when handling phishing evidence."
+                  },
+                  {
+                    "id": "bin-unsafe",
+                    "name": "Unsafe Actions",
+                    "color": "#B00020",
+                    "bgColor": "#FDECEC",
+                    "borderColor": "#B00020",
+                    "description": "Steps that break safety rules in the live mailbox or tools."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#5E4AE3",
+                    "bgColor": "#EFEFFE",
+                    "borderColor": "#5E4AE3",
+                    "description": "Use this only if a step matches neither safe nor unsafe."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-eml",
+                    "name": "Request the email as an .eml file",
+                    "binId": "bin-safe",
+                    "image": "https://cdn.extendoffice.com/images/stories/doc-outlook/doc-mark-email-as-private/doc-mark-email-as-private-4.1.png"
+                  },
+                  {
+                    "id": "item-no-click",
+                    "name": "Never click links in the live mailbox",
+                    "binId": "bin-safe",
+                    "image": "https://www.coretechnologies.com/products/AlwaysUp/Apps/outlook-2021-windows-service-logon.png"
+                  },
+                  {
+                    "id": "item-extract",
+                    "name": "Extract sender, subject, URLs, and attachment hash",
+                    "binId": "bin-safe",
+                    "image": "https://buffer.com/resources/content/images/2024/12/social-media-icons-flaticon.png"
+                  },
+                  {
+                    "id": "item-portal",
+                    "name": "Check the email security portal for similar hits",
+                    "binId": "bin-safe",
+                    "image": "https://thumbs.dreamstime.com/b/privacy-policy-data-protection-safety-cyber-security-151315886.jpg"
+                  },
+                  {
+                    "id": "item-quarantine",
+                    "name": "Quarantine or block if the playbook says to act",
+                    "binId": "bin-safe",
+                    "image": "https://learn.microsoft.com/en-us/defender-office-365/media/quarantine-teams-bulk-action.png"
+                  },
+                  {
+                    "id": "item-delete",
+                    "name": "Tell the user: Delete the email and do not reply",
+                    "binId": "bin-safe",
+                    "image": "https://www.shoviv.com/blog/wp-content/uploads/2024/08/2024-08-06-banner-for-understanding-Outlook-external-email-warning-in-Office-365.webp"
+                  },
+                  {
+                    "id": "item-personal",
+                    "name": "Use personal scanners or websites",
+                    "binId": "bin-unsafe",
+                    "image": "https://www.process.st/wp-content/uploads/2024/02/Configure-Process-Street-checklist-in-Zapier.png"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Preserve evidence with the .eml file.",
+                    "binId": "bin-unsafe",
+                    "image": "email security portal quarantine"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "Use the description panel. Match each exact term to the right bin."
+              },
+              "description": "You sort steps into clear bins. This builds safe habits fast."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "SOC Basics: Triage, Phish, Patching — Practice: Handling a Phishing Report",
+              "content": {
+                "limits": {
+                  "maxTurns": 10,
+                  "maxDurationSec": 360
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "safety_guidance",
+                    "weight": 1,
+                    "description": "Awards full credit for saying: Delete the email and do not reply."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "evidence_format",
+                    "weight": 1,
+                    "description": "Awards credit for asking for an .eml file to keep headers intact."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "ioc_recall",
+                    "weight": 1,
+                    "description": "Awards credit for naming any one correct IOC."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "next_step",
+                    "weight": 1,
+                    "description": "Awards credit for naming the portal check as the next step."
+                  }
+                ],
+                "persona": {
+                  "name": "NorthBridge Health SOC Analyst",
+                  "role": "Information Security Analyst",
+                  "style": "Friendly peer coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use support-first wording: purpose, steps, goal. Keep sentences short. Keep one idea per line.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hi, I see your phishing report. We handle it safely and fast.",
+                  "setting": "Live chat between you and the reporting user. You are the analyst on duty in the NorthBridge Health SOC.",
+                  "summary": "You will guide the reporting user. You keep them safe. You collect the **.eml**. You check indicators. You follow the playbook. You give one clear next step."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "Tell the user to delete and not reply",
+                    "description": "Tell the user to delete the email and not reply.",
+                    "completionSignal": "Learner states: Delete the email and do not reply."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Request .eml evidence",
+                    "description": "Ask the user to send the email as an **.eml** file.",
+                    "completionSignal": "Learner asks for the .eml file."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State one IOC to check",
+                    "description": "State one IOC you will extract: sender, subject, URLs, or attachment hash.",
+                    "completionSignal": "Learner names one IOC from the list."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step after intake",
+                    "description": "State the best next step for handling a phishing report: check the email security portal for similar hits.",
+                    "completionSignal": "Learner says to check the email security portal."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short coaching chat to practice handling a user phishing email report from intake to response. You reply as the SOC analyst to a reporting user. You recall facts from the description panel to meet the SLA and keep users"
+            }
+          ],
+          "description": "Learn how you handle a user phishing email report from intake to response."
+        },
+        {
+          "goal": "Prioritize a critical CVE, open tickets, and confirm remediation status.",
+          "name": "Patch and Vulnerability Follow-Up",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "SOC Basics: Triage, Phish, Patching — Patch and Vulnerability Follow-Up",
+              "markdown": "## SOC Basics: Patch and Vulnerability Follow-Up at BlueStar Logistics Warehouse\n\n{% role_snapshot title=\"Your Role\" role=\"Information Security Analyst\" purpose=\"You lower risk by tracking vulnerabilities until patching is complete.\" %}\nYou work in the Security Operations Center at BlueStar Logistics Warehouse.\nYou support Team Lead Jordan Wu and IT Ops Manager Priya Shah.\nYou keep clear records and guide next steps.\n{% /role_snapshot %}\n\nYou do this work to reduce business risk.\nYou focus on the most serious items first.\nYou use facts, not guesses, to decide the next step.\n\n---\n\n## Key Tools and Words\n\n{% term_cards title=\"Vocabulary for This Task\" %}\n- **CVE** — Common Vulnerabilities and Exposures ID. A unique number for a known flaw.\n- **CVSS** — Common Vulnerability Scoring System score. A 0.0–10.0 risk rating for a flaw.\n- **Remediation** — The fix applied to remove the risk.\n- **Priority** — The order you work items based on risk and impact.\n- **Handoff** — A clear request to another team with what, when, and why.\n- **Next step** — The single action you choose to move work forward.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Critical Rule\" %}\nYou treat **CVSS** 9.0 to 10.0 as critical priority.\nAlways handle critical items before lower items.\nInclude the **CVE** and asset name in every ticket.\n{% /callout %}\n\n{% stat label=\"Critical CVSS range\" value=\"9.0–10.0\" trend=\"up\" /%}\n\n## How the Work Flows\n\nYou follow a clear sequence from start to finish.\nYou record dates for open, verify, and close.\nYou link related assets under one parent task.\n\n{% day_flow title=\"Patch Follow-Up Sequence\" %}\n1. Open the latest scanner results at 08:30.\n2. Flag CVSS 9.0–10.0 findings within 15 minutes.\n3. Match each finding to an asset and owner in the inventory.\n4. Create a ticket with CVE, asset, due date, and risk note.\n5. Notify IT ops with scope and rollback needs before 12:00.\n6. Verify patch status in the compliance dashboard at 16:00.\n7. Request a rescan within 24 hours after patching.\n8. Close the ticket only after verified remediation with evidence.\n{% /day_flow %}\n\n{% spotlight title=\"Why Verification Matters\" eyebrow=\"Trust but verify\" %}\nDashboards show evidence. Guessing does not.\nAlways confirm in the compliance dashboard, then attach proof.\n{% /spotlight %}\n\n## Example: Critical CVE on Finance Servers\n\nA critical **CVE** appears on three finance servers with internet access.\nThe servers are FIN-SRV-01, FIN-SRV-02, and FIN-SRV-03.\nEach server processes 200 invoices per day.\n\n{% scenario_walkthrough title=\"Step-by-Step: From Scan to Close\" scenario=\"CVE-2026-9999 shows CVSS 9.8 on three finance servers.\" %}\n1. Identify priority: CVSS 9.8 is critical. Set priority to critical.\n2. Find owners: Look in the inventory. Owner is Finance IT, contact is Priya Shah.\n3. Create tickets: One parent task plus 3 child tickets. Include CVE, asset, and a due date in 3 days.\n4. Notify IT ops: Send scope, maintenance window options, and rollback steps. Get acknowledgment in the ticket.\n5. Verify patch: At 16:00, check the compliance dashboard. Note version numbers and the patch KB.\n6. Rescan: Request a rescan after patch. Wait for results that show zero critical findings.\n7. Close out: Attach the rescan screenshot and dates. Close the parent and all children.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Do / Don't for Tickets and Changes\" %}\n**Do:**\n- Include CVE ID, asset name, due date, and a short risk note.\n- Ask IT ops for scope and rollback details.\n- Verify in dashboards before closing.\n\n**Don't:**\n- Make changes without change control approval.\n- Guess status or close without evidence.\n- Split one asset across many unrelated tasks.\n{% /do_dont %}\n\n## What to Write in a Good Ticket\n\nUse clear, short text.\nInclude four items every time.\nUse the same format across tickets.\n\n- CVE: CVE-2026-9999. CVSS: 9.8.\n- Asset: FIN-SRV-01. Owner: Finance IT.\n- Due date: complete patch in 3 days, by 17:00 Friday.\n- Risk note: Internet-exposed finance server. Remote code risk.\n\n{% callout type=\"warning\" title=\"Change Control\" %}\nYou avoid making changes without change control approval.\nCoordinate timing with IT ops during approved windows, like 02:00–04:00.\nDocument the window in the ticket.\n{% /callout %}\n\n## Quick Check\n\n{% checkpoint title=\"What comes first?\" prompt=\"What CVSS range counts as critical priority for this task?\" %}\nThink back to the Critical Rule.\n{% /checkpoint %}",
+              "description": "Day 1 Orientation Handbook page for Information Security Analysts at BlueStar Logistics Warehouse focusing on tracking a critical vulnerability and confirming patch completion."
+            },
+            {
+              "type": "CHOICE",
+              "title": "SOC Basics: Patch and Vulnerability Follow-Up — Quick Recall Quiz",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://runframe.io/images/articles/incident-severity-levels/incident-severity-levels-og.webp",
+                        "label": "CVSS 9.0–10.0 is critical priority."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://odown.com/static/50bde6169db43e980b6417e9d981235a/ee604/incident-severity-levels.png",
+                        "label": "CVSS 7.0–8.9 is critical priority."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://www.simplekpi.com/images/kpi-dashboard-examples/engineering-project-management-kpi-dashboard-example/engineering-project-management-kpi-dashboard-example-800w.avif",
+                        "label": "Project Manager sets all priorities."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://www.vuepilot.com/wp-content/uploads/2020/05/Screen-Shot-2020-05-27-at-11.11.33-am-1024x658.jpg",
+                        "label": "Use vendor severity, not CVSS."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://global.discourse-cdn.com/monday/optimized/3X/1/2/12e141ac583c4acac0c580342cfe0a52d6722f5b_2_690x418.png",
+                        "label": "Only execs decide priority."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://learn.microsoft.com/en-us/defender/media/defender-vulnerability-management/weaknesses-support-cve.png",
+                        "label": "Include CVE ID and asset name in every ticket."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://storage.googleapis.com/cdn-website-bolddesk/2025/05/91b9077f-agent-ticket-queue-management.webp",
+                        "label": "Only include the owner name."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://d1eipm3vz40hy0.cloudfront.net/Salesforce-Service-Cloud-optimized.jpg",
+                        "label": "Attach a budget estimate."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://www.nuclino.com/img/solutions/jira-screenshot.png",
+                        "label": "Skip CVE if CVSS is high."
+                      },
+                      {
+                        "id": "opt-2e",
+                        "image": "https://cdn.airops.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTY4NTQxMTQsInB1ciI6ImJsb2JfaWQifX0=--6da84ed906274080df4de9ec9c152cecb7c74323/https---www.atlassian.com-software-jira-service-management_1759934751.png",
+                        "label": "Write asset tag only, no CVE."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://www.activtrak.com/wp-content/uploads/2021/01/2021-01-04-11.png",
+                        "label": "Verify patch status at 16:00."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://www.simplekpi.com/images/kpi-dashboard-examples/youth-homelessness-prevention-kpi-dashboard-example/youth-homelessness-prevention-kpi-dashboard-example-800w.avif",
+                        "label": "Verify patch status at 08:30."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://www.vuepilot.com/wp-content/uploads/2020/05/Screen-Shot-2020-05-27-at-11.11.33-am-1024x658.jpg",
+                        "label": "Verify next Monday morning."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://global.discourse-cdn.com/monday/optimized/3X/1/2/12e141ac583c4acac0c580342cfe0a52d6722f5b_2_690x418.png",
+                        "label": "Verify after executive sign-off only."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Read each option. Pick the exact match from the text."
+              },
+              "description": "You just read how you track a critical vulnerability. You now answer quick recall questions. This checks that you remember key steps and times."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Ticket Must-Haves vs Verification Steps",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-ticket",
+                    "name": "Ticket Must-Haves",
+                    "color": "#0B6E99",
+                    "bgColor": "#E6F4F9",
+                    "borderColor": "#0B6E99",
+                    "description": "These are details you put in the vulnerability ticket."
+                  },
+                  {
+                    "id": "bin-verify",
+                    "name": "Verification Steps",
+                    "color": "#1B7F4B",
+                    "bgColor": "#E8F6EF",
+                    "borderColor": "#1B7F4B",
+                    "description": "These are actions you take to confirm **Remediation**."
+                  },
+                  {
+                    "id": "task-3-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-cve-asset",
+                    "name": "Include the CVE and asset name in every ticket",
+                    "binId": "bin-ticket",
+                    "image": "https://learn.microsoft.com/en-us/defender/media/defender-vulnerability-management/weaknesses-support-cve.png"
+                  },
+                  {
+                    "id": "item-due-date",
+                    "name": "Critical ticket due date is 3 days from open",
+                    "binId": "bin-ticket",
+                    "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-877-pub-servicenow-screenshot-1722423281.png"
+                  },
+                  {
+                    "id": "item-risk-note",
+                    "name": "Add a short risk note",
+                    "binId": "bin-ticket",
+                    "image": "https://cdn.dribbble.com/userupload/11583585/file/still-f3c36cf88cacde44698488a8774c6b07.png?format=webp&resize=400x300&vertical=center"
+                  },
+                  {
+                    "id": "item-link-assets",
+                    "name": "Link related assets under one parent task",
+                    "binId": "bin-ticket",
+                    "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-874-pub-jira-2c6382a4-7cc0-4eaa-b914-732b7624f156-screenshot-1722423264.png"
+                  },
+                  {
+                    "id": "item-verify-1600",
+                    "name": "Verify patch status in the compliance dashboard at 16:00",
+                    "binId": "bin-verify",
+                    "image": "https://images.contentstack.io/v3/assets/bltefdd0b53724fa2ce/blt7a2233231e6f3a59/5fad4a86c1502b76a169be9b/workplace-search-analytics-kibana-dashboard-blog.jpg"
+                  },
+                  {
+                    "id": "item-rescan-24h",
+                    "name": "Request a rescan within 24 hours after patching",
+                    "binId": "bin-verify",
+                    "image": "https://assets.esecurityplanet.com/uploads/2024/04/esp_20240405-open-source-vulnerability-scanners.png?w=1024"
+                  },
+                  {
+                    "id": "item-close-evidence",
+                    "name": "Close only after verified remediation with evidence",
+                    "binId": "bin-verify",
+                    "image": "https://www.simplekpi.com/images/kpi-dashboard-examples/engineering-project-management-kpi-dashboard-example/engineering-project-management-kpi-dashboard-example-800w.avif"
+                  },
+                  {
+                    "id": "task-3-item-8",
+                    "name": "Use CVSS to set priority.",
+                    "binId": "bin-verify",
+                    "image": "patch compliance dashboard"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items left to sort."
+                },
+                "helpTip": "This keeps work clear. Sort what you put in the ticket and what you do to verify."
+              },
+              "description": "You learn what goes in the ticket and how you verify fixes."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "SOC Basics: Triage, Phish, Patching — Practice Chat: Patch and Vulnerability Follow-Up",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 480
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Makes a reasonable attempt. Responds in simple sentences."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy",
+                    "weight": 1,
+                    "description": "States facts exactly from the description. No added details."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Uses short sentences. Uses the same key terms."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "completion",
+                    "weight": 1,
+                    "description": "Meets each objective in 2–3 turns."
+                  }
+                ],
+                "persona": {
+                  "name": "Priya Shah",
+                  "role": "IT Ops Manager",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea at a time. Keep confidence high.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey. I want to start patching the critical item. What do you need from me first?",
+                  "setting": "You are in the SOC chat with Priya Shah. You can see the description panel.",
+                  "summary": "You are the Information Security Analyst. You explain what is needed to start patching. You recall the rules for priority, tickets, and verification. You keep it short and clear."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State critical CVSS range",
+                    "description": "Say that CVSS 9.0 to 10.0 is critical priority.",
+                    "completionSignal": "Learner clearly states: \"CVSS 9.0 to 10.0 is critical.\""
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "List ticket must-haves",
+                    "description": "List the two must-haves in the ticket: CVE and asset name.",
+                    "completionSignal": "Learner says both: \"CVE and asset name.\""
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State verification location/time",
+                    "description": "State that you will verify in the compliance dashboard at 16:00.",
+                    "completionSignal": "Learner says: \"Verify in the compliance dashboard at 16:00.\""
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for follow-up",
+                    "description": "State the next step: request a rescan within 24 hours after patching.",
+                    "completionSignal": "Learner says: \"Request a rescan within 24 hours after patching.\""
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short coaching chat where you update the IT ops lead on what is needed to start patching. You recall key facts from the description panel."
+            }
+          ],
+          "description": "Learn how you track a critical vulnerability and confirm patch completion."
+        }
+      ],
+      "session": {
+        "goal": "Build core SOC workflow skills: alert triage, phishing handling, and patch follow-up.",
+        "name": "SOC Basics: Triage, Phish, Patching",
+        "role": "Information Security Analysts",
+        "cluster": "Information Technology",
+        "description": "You will triage SIEM alerts, handle a phishing report, and track a critical patch. You will read, quiz, sort, and practice."
+      }
+    }
+  }
+}

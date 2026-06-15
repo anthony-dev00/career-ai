@@ -1,0 +1,73 @@
+# Dev pipeline — every signal pretty-prints to stdout via the `debug` exporter.
+#
+# Use this when you want to verify your apps are emitting spans/logs/metrics
+# without polluting Better Stack. Collector container logs (`docker compose
+# logs -f otel-collector`) become a live tail of every signal received.
+#
+# Switch in via docker-compose.yml override (see infra/otel-collector/README.md)
+# or run the collector standalone:
+#   docker run --rm -v $(pwd)/infra/otel-collector/config.dev.yaml:/etc/otelcol-contrib/config.yaml \
+#     -p 4317:4317 -p 4318:4318 otel/opentelemetry-collector-contrib:0.119.0
+#
+# Production / staging continue to use config.yaml (Better Stack exporters).
+
+receivers:
+  otlp:
+    protocols:
+      http:
+        endpoint: 0.0.0.0:4318
+      grpc:
+        endpoint: 0.0.0.0:4317
+
+processors:
+  # Resource enrichment — same as prod so dev output matches what staging emits.
+  resource:
+    attributes:
+      - key: deployment.environment.name
+        value: ${env:ENVIRONMENT:-unknown}
+        action: insert
+      - key: service.namespace
+        value: thorneai
+        action: insert
+
+  # Smaller batches in dev so output appears quickly while debugging.
+  batch:
+    timeout: 1s
+    send_batch_size: 64
+
+exporters:
+  # `debug` writes every signal to the Collector's stdout. The Collector
+  # itself logs to stderr (its own bootstrap / errors), so:
+  #   docker logs <container>           → both streams
+  #   docker logs <container> 2>/dev/null  → only signal payloads (stdout)
+  #   docker logs <container> 1>/dev/null  → only Collector internals (stderr)
+  #
+  # verbosity options:
+  #   basic    — counts only ("traces sent: 12")
+  #   normal   — span/log/metric names + attributes count
+  #   detailed — full payload including every attribute and event
+  debug:
+    verbosity: detailed
+
+service:
+  pipelines:
+    logs:
+      receivers: [otlp]
+      processors: [resource, batch]
+      exporters: [debug]
+
+    traces:
+      receivers: [otlp]
+      processors: [resource, batch]
+      exporters: [debug]
+
+    metrics:
+      receivers: [otlp]
+      processors: [resource, batch]
+      exporters: [debug]
+
+  telemetry:
+    logs:
+      # Collector's own logs → stderr. Bump to debug if you suspect the
+      # Collector itself is dropping signals before exporting.
+      level: info

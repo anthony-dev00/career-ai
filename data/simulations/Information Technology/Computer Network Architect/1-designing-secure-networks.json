@@ -1,0 +1,1676 @@
+{
+  "cluster": "Information Technology",
+  "role": "Computer Network Architect",
+  "variantIndex": 1,
+  "name": "Designing Secure Networks",
+  "description": "You will plan, document, and explain a safe, fast, and reliable network design.",
+  "goal": "Build core network design skills and practice clear project communication.",
+  "hasImage": true,
+  "imageUrl": "https://miro.com/blog/wp-content/uploads/2022/04/image6-7.png",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T17:55:32.477Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Plan IP ranges, VLANs, routing, and basic firewall rules for a small site.",
+        "name": "Plan a Small Office Network",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Designing Secure Networks: Day 1 Orientation — Plan a Small Office Network",
+            "markdown": "# Designing Secure Networks: Day 1 Orientation\n\n![Basic firewall network diagram illustrating how a firewall controls traffic between trusted and untrusted networks](https://creately.com/static/assets/guides/firewall-network-diagram-examples/firewall-network-diagram.svg)\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Network Architect\" purpose=\"Design safe, fast, and reliable networks for business needs\" %}\nYou work at NorthBridge Tech Offices.\nYou design a small office network that stays secure and up.\nYou report to Team Lead Jordan Wu, Senior Network Architect.\n{% /role_snapshot %}\n\n## Why this task matters\n\nPeople need stable internet to do work.\nA clear plan prevents outages and risks.\nYour plan protects data and supports calls, apps, and guests.\n\n{% spotlight title=\"Task Goal\" eyebrow=\"Plan a Small Office Network\" %}\nYou plan IP ranges, VLANs, routing, and firewall rules for a 50-person site.\nYou document the diagram and steps for others to follow.\nYou target high uptime with simple, tested choices.\n{% /spotlight %}\n\n---\n\n## Key terms\n\nIn this task, you use common network words.\nYou learn them and then use them.\nThey help you talk with your team.\n\n{% term_cards title=\"Network Vocabulary\" %}\n- **LAN** means local network. It connects devices inside one site.\n- **VLAN** means virtual LAN. It separates traffic on the same switches.\n- **Subnet** means a slice of IP space. It groups addresses by size.\n- **Default gateway** means the next hop router. It moves traffic to other subnets.\n- **ACL** means access control list. It allows or blocks traffic by rules.\n- **WAN** means wide area network. It links your site to the internet or HQ.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Who helps you today\" %}\nYou work with Team Lead Jordan Wu.\nYou also meet Operations Manager Priya Desai at NorthBridge Tech Offices.\nPriya shares user counts and floor plans.\n{% /callout %}\n\n## What you design today\n\nThe site has 50 people across two floors.\nThere are VoIP phones and a guest Wi‑Fi.\nUsers need internet and HQ access.\n\nYou segment traffic with **VLAN** for users, voice, servers, and guests.\nYou size **subnet** blocks so there are enough IPs.\nYou pick routing, a **default gateway**, and a secure edge.\n\n{% day_flow title=\"A Typical Design Flow\" %}\n1. 09:00 — Review the ticket and goals for 10 minutes.\n2. 09:10 — List business needs and users from Priya.\n3. 09:25 — Choose IP ranges and size subnets.\n4. 09:40 — Map VLANs to user groups and trunks.\n5. 10:00 — Select routing inside the site.\n6. 10:15 — Plan the WAN link to HQ.\n7. 10:30 — Set basic firewall rules.\n8. 10:45 — Add redundancy where it matters.\n9. 11:00 — Document the diagram and plan.\n{% /day_flow %}\n\n## Example design choices\n\nUse four **VLAN** segments: users, voice, servers, and guests.\nUse /24 **subnet** size for up to 254 hosts.\nReserve .1 for the **default gateway** in each **subnet**.\n\nUse OSPF for internal routing in multi‑VLAN sites.\nPlace a stateful firewall at the site edge.\nAllow DNS, DHCP, and HTTPS outbound for users.\n\nBlock guest **VLAN** access to internal **VLAN**.\nTrunk **VLAN** on switch uplinks between floors.\nDeploy two core switches for redundancy.\n\nConnect the **WAN** to an HQ router with BGP or static routes.\nLabel every device and port in the diagram.\nStore the diagram and plan in the repo.\n\n![Router and switch network diagram](https://www.practicallynetworked.com/wp-content/uploads/2022/04/router-switch-network-diagram-5006496.jpg)\n\n---\n\n## Scenario walkthrough: two-floor office\n\n{% scenario_walkthrough title=\"Plan a Small Office Network\" scenario=\"A 50-person, two-floor office with VoIP and guest Wi‑Fi\" %}\n1. List needs: 50 users, voice calls, guest access, HQ access, internet.\n2. Choose subnets: four /24 blocks. Use .1 as each default gateway.\n3. Map VLANs: Users=VLAN 10, Voice=VLAN 20, Servers=VLAN 30, Guests=VLAN 40.\n4. Routing: Enable OSPF on core. Advertise all four subnets.\n5. WAN: Link to HQ at 500 Mbps with BGP or static routes.\n6. Firewall: Allow DNS (53), DHCP (67-68), HTTPS (443) outbound. Block guest to internal.\n7. Redundancy: Two core switches and dual uplinks.\n8. Document: Label ports and devices. Save diagram in repo. Add rollback plan.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Firewall Rules\" %}\n**Do:**\n- Allow DNS, DHCP, and HTTPS outbound for users.\n- Block guest VLAN access to internal VLANs.\n- Place the stateful firewall at the site edge.\n\n**Don't:**\n- Allow unrestricted guest to server traffic.\n- Forget to reserve .1 for the default gateway.\n- Skip labeling device names and ports.\n{% /do_dont %}\n\n## How you decide and check\n\nWhy segment with **VLAN**? It limits broadcast and improves security.\nWhat size **subnet**? /24 fits 254 hosts and is easy to manage.\nHow to check? You verify with ping and traceroute in the lab.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What IP address do you reserve for the default gateway in each /24 subnet?\" %}\nThink about the example choices above.\n{% /checkpoint %}\n\n{% stat label=\"Users in site\" value=\"50\" /%}\n\n{% stat label=\"VLAN count\" value=\"4\" /%}\n\n{% stat label=\"Core switches\" value=\"2\" /%}\n\n{% stat label=\"WAN speed (Mbps)\" value=\"500\" /%}\n\n{% cta href=\"#next\" label=\"Continue to the walkthrough tasks\" /%}",
+            "description": "A Day 1 Orientation Handbook page for Computer Network Architects planning a small office LAN and WAN link with security and uptime."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Plan a Small Office Network",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://www.practicallynetworked.com/wp-content/uploads/2022/04/router-switch-network-diagram-5006496.jpg",
+                      "label": ".1 is the default gateway in each /24 subnet."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://cdn.nulab.com/learn-wp/app/uploads/2022/09/14212321/Network-Diagram-Example-2.png",
+                      "label": ".254 is the default gateway in each /24 subnet."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://creately.com/static/assets/guides/firewall-network-diagram-examples/firewall-network-diagram.svg",
+                      "label": "The server team sets gateway IPs on their own."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://creately.com/static/assets/guides/firewall-network-diagram-examples/firewall-network-diagram.svg",
+                      "label": "Use DHCP relay as the default gateway address."
+                    },
+                    {
+                      "id": "opt-e",
+                      "image": "https://cdn.nulab.com/learn-wp/app/uploads/2022/09/14212321/Network-Diagram-Example-2.png",
+                      "label": "Use any free IP. It does not matter."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can look at the side panel. Answers come from the page."
+            },
+            "description": "You check one key fact from the page. Read carefully. Choose the correct answer."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort the Network Design Facts",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-vlan",
+                  "name": "VLAN assignments",
+                  "color": "#0B6E99",
+                  "bgColor": "#E3F5FF",
+                  "borderColor": "#0B6E99",
+                  "description": "Items that place traffic into a specific VLAN segment."
+                },
+                {
+                  "id": "bin-firewall",
+                  "name": "Firewall rules",
+                  "color": "#9A3412",
+                  "bgColor": "#FFF4E5",
+                  "borderColor": "#9A3412",
+                  "description": "Items that allow or block traffic on the stateful firewall."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#14532D",
+                  "bgColor": "#E8F5E9",
+                  "borderColor": "#14532D",
+                  "description": "Items that do not fit VLAN or Firewall. They describe design choices."
+                }
+              ],
+              "items": [
+                {
+                  "id": "it-vlan10",
+                  "name": "Users=VLAN 10",
+                  "binId": "bin-vlan",
+                  "image": "https://www.cisco.com/c/dam/en/us/td/docs/dcn/whitepapers/securing-datacenters-with-microsegmentation-and-vxlan-gpo.docx/_jcr_content/renditions/securing-datacenters-with-microsegmentation-and-vxlan-gpo_4.png"
+                },
+                {
+                  "id": "it-vlan20",
+                  "name": "Voice=VLAN 20",
+                  "binId": "bin-vlan",
+                  "image": "https://www.cisco.com/c/dam/en/us/td/docs/dcn/whitepapers/securing-datacenters-with-microsegmentation-and-vxlan-gpo.docx/_jcr_content/renditions/securing-datacenters-with-microsegmentation-and-vxlan-gpo_5.png"
+                },
+                {
+                  "id": "it-vlan30",
+                  "name": "Servers=VLAN 30",
+                  "binId": "bin-vlan",
+                  "image": "https://www.cisco.com/c/dam/en/us/td/docs/dcn/whitepapers/securing-datacenters-with-microsegmentation-and-vxlan-gpo.docx/_jcr_content/renditions/securing-datacenters-with-microsegmentation-and-vxlan-gpo_21.png"
+                },
+                {
+                  "id": "it-allow",
+                  "name": "Allow DNS, DHCP, and HTTPS outbound for users",
+                  "binId": "bin-firewall",
+                  "image": "https://www.zenarmor.com/docs/what-is-the-difference-between-edge-firewalls-and-datacenter-firewalls.png"
+                },
+                {
+                  "id": "it-block",
+                  "name": "Block guest VLAN access to internal VLANs",
+                  "binId": "bin-firewall",
+                  "image": "https://www.cisco.com/c/dam/en/us/td/docs/dcn/whitepapers/securing-datacenters-with-microsegmentation-and-vxlan-gpo.docx/_jcr_content/renditions/securing-datacenters-with-microsegmentation-and-vxlan-gpo_0.png"
+                },
+                {
+                  "id": "it-ospf",
+                  "name": "Use OSPF for internal routing in multi‑VLAN sites",
+                  "binId": "bin-bestfit",
+                  "image": "https://writerzen.s3.amazonaws.com/workspace_70758/C7sWTGnwYn-2025-01-13-20-30-49.png"
+                },
+                {
+                  "id": "it-subnet24",
+                  "name": "Use /24 subnet size for up to 254 hosts",
+                  "binId": "bin-bestfit",
+                  "image": "https://cdn.networkacademy.io/sites/default/files/2023-03/what-is-ip-subnetting.svg"
+                },
+                {
+                  "id": "it-gw1",
+                  "name": "Reserve .1 for the default gateway in each subnet",
+                  "binId": "bin-bestfit",
+                  "image": "https://www.lifewire.com/thmb/8OSrjDELCXnaEQL5TyDDpFITo_8=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/006_how-to-find-your-default-gateway-ip-address-2626072-5c65db644cedfd00014aa318.jpg"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag these items into the right bins",
+                "emptyStateMessage": "All set. You sorted every item."
+              },
+              "helpTip": "Why sort? This locks in the plan. What to do? Drag each item to the right bin. How? Match the item to the bin description and the handbook text."
+            },
+            "description": "You sort key design items into clear bins. This builds your planning confidence. You use exact terms from the handbook. You match each item to the best bin."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Designing Secure Networks — Practice Conversation: Plan a Small Office Network",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner attempts a clear answer before hints."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy",
+                  "weight": 1,
+                  "description": "Learner states the exact item from the description."
+                },
+                {
+                  "id": "r3",
+                  "key": "completion",
+                  "weight": 1,
+                  "description": "Learner completes all required facts for each prompt."
+                }
+              ],
+              "persona": {
+                "name": "Team Lead Jordan Wu",
+                "role": "Senior Network Architect",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line. Support-first wording: purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, I want a quick review. This keeps our plan clear. I will ask about your small office network design.",
+                "setting": "Scenario: Operations Manager Priya Desai asks how the network stays safe and online. You answer as the network architect.",
+                "summary": "You designed a safe, fast, and reliable network for NorthBridge Tech Offices. You set **VLAN** segmentation, /24 **subnet** size, **default gateway** .1, OSPF, and edge firewall rules. You verify with ping and traceroute."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the VLANs you created.",
+                  "description": "Say the four VLAN segments: users, voice, servers, guests.",
+                  "completionSignal": "Learner names all four VLANs."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State the default gateway rule.",
+                  "description": "Say you reserve .1 as the default gateway in each /24 subnet.",
+                  "completionSignal": "Learner says .1 is the default gateway."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State the firewall allow list.",
+                  "description": "Say you allow DNS, DHCP, and HTTPS outbound for users.",
+                  "completionSignal": "Learner lists DNS, DHCP, and HTTPS."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State how you verify with ping and traceroute.",
+                  "description": "Say you verify connectivity with ping and traceroute in the lab.",
+                  "completionSignal": "Learner mentions ping and traceroute."
+                }
+              ],
+              "rubricMeta": {
+                "count": 3
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Friendly coaching chat to recall key facts from the small office network design."
+          }
+        ],
+        "description": "You design a small office LAN and WAN link with security and uptime."
+      },
+      {
+        "goal": "Create a change plan with prechecks, steps, validation, and rollback.",
+        "name": "Document the Change Safely",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Designing Secure Networks — Day 1 Orientation Handbook",
+            "markdown": "# Designing Secure Networks — Day 1 Orientation Handbook\n\n{% stat label=\"Session\" value=\"Designing Secure Networks\" /%} {% stat label=\"Task\" value=\"Document the Change Safely\" /%}\n\n## Who You Are and Where You Work\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Network Architect\" purpose=\"Protect the network during changes with a clear plan.\" %}\nYou work at NorthRiver Tech Campus in Building 2.\nYou report to Network Lead Priya Shah.\nYou partner with Security Engineer Marcus Lee.\n{% /role_snapshot %}\n\nYou keep people online and safe.\nYou write plans so changes do not break service.\nYou communicate clearly before, during, and after the change.\n\n{% spotlight title=\"Why change control matters\" eyebrow=\"Purpose first\" %}\nChange control prevents outages and data loss.\nIt sets steps, tests, and a backup path.\nIt keeps users informed and calm.\n{% /spotlight %}\n\n---\n\n## Key Terms You Use Today\n\n{% term_cards title=\"Change Control Vocabulary\" %}\n- **SOP** means standard operating procedure. It is the approved way to work.\n- **Precheck** means things you verify before change. It proves the network is healthy now.\n- **Backout** means rollback to the old state. It returns configs and routes to baseline.\n- **Maintenance window** means planned change time. It is the start and end clock time.\n- **Priority** means how urgent a task is. It guides order of work.\n- **Handoff** means giving the next team clear status. It includes results and **next step**.\n- **Next step** means the immediate action to move forward. It is one clear task.\n{% /term_cards %}\n\n---\n\n## What Happens This Week\n\nYou have a real change on Friday from 8:00 PM to 10:00 PM.\nYou will deploy VLANs, OSPF, and firewall rules at the new office.\nYou record all work in Ticket NR-482 at NorthRiver Tech Campus.\n\n{% day_flow title=\"A Typical Change Window\" %}\n1. 7:45 PM — Join the bridge and review the **SOP** for 5 minutes.\n2. 8:00 PM — Start prechecks and backups. Log times to the minute.\n3. 8:20 PM — Apply changes step by step. Read each expected result.\n4. 9:10 PM — Run validation tests. Record pass or fail.\n5. 9:40 PM — Decide to backout or proceed. Get approvals.\n6. 9:55 PM — Send handoff and status. Close or extend by 10:00 PM.\n{% /day_flow %}\n\n---\n\n## Write the Change Record\n\nExplain why this change helps users.\nState the impact and the user notice in one paragraph.\nAttach the updated diagram and the **SOP** file.\n\n{% callout type=\"info\" title=\"Record must include\" %}\n- Ticket number, site, and window: NR-482, NorthRiver Tech Campus, 8–10 PM.\n- Stakeholders: Priya Shah (Network Lead), Marcus Lee (Security Engineer).\n- Business impact and user notice in 2 sentences.\n- Runbook link and configs backup locations.\n{% /callout %}\n\n## Prechecks and Backups\n\nDo these prechecks before any command.\nIf a precheck fails, stop and update the ticket.\nThis protects uptime and data.\n\n{% scenario_walkthrough title=\"Precheck and Backup Procedure\" scenario=\"Before deploying VLANs, OSPF, and firewall rules\" %}\n1. Save current switch, router, and firewall configs to files with timestamps.\n2. Capture routing tables and ARP tables as baselines on core and edge.\n3. Verify current internet access with HTTPS to https://example.com.\n4. Confirm monitoring alerts are quiet for the last 15 minutes.\n{% /scenario_walkthrough %}\n\n## Exact Change Steps\n\nWrite steps with commands and expected results.\nOne action per line keeps you focused.\nYou check off each step as you finish.\n\n- Create VLAN 20 and VLAN 30. Expect ping between subnets after routing.\n- Enable OSPF on interfaces. Expect neighbor state reaches FULL within 60 seconds.\n- Add firewall rules to block guest VLAN to internal VLANs. Expect deny logs.\n\n## Validation Tests\n\nYou only proceed when tests pass.\nYou write the exact success result.\nYou record any variance.\n\n- Ping across VLAN 20 to VLAN 30. Expect 4/4 replies under 50 ms.\n- Open https://example.com over HTTPS. Expect load within 3 seconds.\n- Check OSPF neighbors. Expect FULL state on 2 neighbors.\n- Try guest to internal access. Expect block with rule ID noted.\n\n## Rollback Triggers and Steps\n\nYou backout when tests fail or errors appear.\nYou use exact file names and commands.\nYou log the start and end times.\n\n{% do_dont title=\"Rollback Decision\" %}\n**Do:**\n- Backout if any critical test fails twice.\n- Restore saved configs with file names and timestamps.\n- Notify Priya Shah and Marcus Lee within 2 minutes.\n\n**Don't:**\n- Keep changing settings without a test plan.\n- Ignore deny logs or neighbor drops.\n- Exceed 10:00 PM without approval.\n{% /do_dont %}\n\n## Close and Handoff\n\nYou document results, times, and any variances.\nYou attach the updated diagram to the ticket.\nYou state the next step for the on-call team.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What OSPF neighbor state shows success during validation?\" %}\nAnswer: FULL.\n{% /checkpoint %}",
+            "description": "Day 1 guide for Computer Network Architects on documenting a safe network change, including purpose, terms, prechecks, steps, validation, rollback, approvals, and handoff."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Document the Change Safely",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://media.idownloadblog.com/wp-content/uploads/2016/02/terminal-update-check-frequency-os-x.png",
+                      "label": "Change window is Friday 8:00 PM to 10:00 PM."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://www.media4math.com/sites/default/files/library_asset/images/MathClipArt--ClockFace--920.png",
+                      "label": "Change window is Saturday morning."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://cdni.iconscout.com/illustration/free/thumb/free-team-leader-presenting-a-sales-overview-chart-illustration-download-in-svg-png-gif-file-formats--analytics-logo-training-learning-business-presentation-illustrations-1785603.png?f=webp",
+                      "label": "Only Security teams set the window."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://www.media4math.com/sites/default/files/library-assets/images/930.png",
+                      "label": "Window ends at 11:30 PM."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://cdn.mos.cms.futurecdn.net/75d4DjB8fRcCQEQ2FCMkoE.png",
+                      "label": "Window runs all day Friday."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://d1eipm3vz40hy0.cloudfront.net/ProProfs-Help-Desk-optimized.jpg",
+                      "label": "Ticket number is NR-482."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://www.nuclino.com/img/solutions/jira-screenshot.png",
+                      "label": "Ticket number is IT-248."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://storage.googleapis.com/cdn-website-bolddesk/2025/05/91b9077f-agent-ticket-queue-management.webp",
+                      "label": "No ticket is needed."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://d1eipm3vz40hy0.cloudfront.net/Salesforce-Service-Cloud-optimized.jpg",
+                      "label": "Ticket number is NR-824."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://writerzen.s3.amazonaws.com/workspace_70758/C7sWTGnwYn-2025-01-13-20-30-49.png",
+                      "label": "You expect OSPF neighbor state FULL."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://writerzen.s3.amazonaws.com/workspace_70758/ss4cMxEVN5-2025-01-13-20-30-49.png",
+                      "label": "You expect OSPF neighbor state DOWN."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://creately.com/static/assets/guides/firewall-network-diagram-examples/firewall-network-diagram.svg",
+                      "label": "You expect BGP Established."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://cdn.nulab.com/learn-wp/app/uploads/2022/09/14212321/Network-Diagram-Example-2.png",
+                      "label": "You skip routing checks."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Tip: Look for exact words in the reference panel. Choose the one true fact."
+            },
+            "description": "You check key facts to keep changes safe. Answer by recalling one fact. You can look at the reference panel."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Change Record Statements",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-prechecks",
+                  "name": "Prechecks",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EE",
+                  "borderColor": "#0B6E4F",
+                  "description": "Things you verify before change to prove the network is healthy now."
+                },
+                {
+                  "id": "bin-validation",
+                  "name": "Validation tests",
+                  "color": "#1F4E79",
+                  "bgColor": "#E9F2FB",
+                  "borderColor": "#1F4E79",
+                  "description": "Tests you run after changes to confirm success and performance."
+                },
+                {
+                  "id": "bin-rollback",
+                  "name": "Rollback triggers",
+                  "color": "#8A1C1C",
+                  "bgColor": "#FBEAEA",
+                  "borderColor": "#8A1C1C",
+                  "description": "Clear reasons to backout and restore the old state."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-backup-configs",
+                  "name": "Back up switch, router, and firewall configs before changes.",
+                  "binId": "bin-prechecks",
+                  "image": "https://cdn.nulab.com/learn-wp/app/uploads/2022/09/14212321/Network-Diagram-Example-2.png"
+                },
+                {
+                  "id": "item-baseline-tables",
+                  "name": "Capture routing and ARP tables as baselines before changes.",
+                  "binId": "bin-prechecks",
+                  "image": "https://creately.com/static/assets/guides/firewall-network-diagram-examples/firewall-network-diagram.svg"
+                },
+                {
+                  "id": "item-https-example",
+                  "name": "Test internet access with HTTPS to https://example.com.",
+                  "binId": "bin-prechecks",
+                  "image": "https://i.sstatic.net/pyhyL.png"
+                },
+                {
+                  "id": "item-ping-vlans",
+                  "name": "Ping across VLAN 20 and VLAN 30 with 4/4 replies under 50 ms.",
+                  "binId": "bin-validation",
+                  "image": "https://www.cisco.com/c/dam/en/us/td/docs/dcn/whitepapers/securing-datacenters-with-microsegmentation-and-vxlan-gpo.docx/_jcr_content/renditions/securing-datacenters-with-microsegmentation-and-vxlan-gpo_4.png"
+                },
+                {
+                  "id": "item-ospf-full",
+                  "name": "Expect OSPF neighbor state to reach FULL within 60 seconds.",
+                  "binId": "bin-validation",
+                  "image": "https://writerzen.s3.amazonaws.com/workspace_70758/C7sWTGnwYn-2025-01-13-20-30-49.png"
+                },
+                {
+                  "id": "item-guest-blocked",
+                  "name": "Guest VLAN must be blocked from internal VLANs.",
+                  "binId": "bin-validation",
+                  "image": "https://www.manageengine.com/log-management/images/amazon-vpc-network-access-control-lists-ss1-24.png"
+                },
+                {
+                  "id": "item-critical-fails",
+                  "name": "Backout if any critical test fails twice.",
+                  "binId": "bin-rollback",
+                  "image": "https://oxmaint.com/industries/facility-management/manage-post-2k26/uploads/planned-maintenance-shutdown-strategy-for-facility-operations.png"
+                },
+                {
+                  "id": "item-notify-rollback",
+                  "name": "Notify Priya Shah and Marcus Lee within 2 minutes during rollback.",
+                  "binId": "bin-rollback",
+                  "image": "https://mae.ucmerced.edu/sites/g/files/ufvvjh2321/f/lee_marcus.jpg"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each statement into the correct section",
+                "emptyStateMessage": "Drag items into a bin to begin."
+              },
+              "helpTip": "You use the reference panel. Match each item to the clear bin description. You aim for safe, fast, reliable work."
+            },
+            "description": "You practice safe change control. You sort each statement into the right section. This builds your confidence to plan and explain changes."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Designing Secure Networks — Practice Conversation: Document the Change Safely",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner gives a clear attempt for each item."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_core",
+                  "weight": 1,
+                  "description": "Learner states the fact exactly as in the description."
+                },
+                {
+                  "id": "r3",
+                  "key": "support_follow",
+                  "weight": 1,
+                  "description": "Learner improves when gently guided."
+                }
+              ],
+              "persona": {
+                "name": "Network Architect",
+                "role": "Computer Network Architect at NorthRiver Tech Campus",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use plain words and short steps. Keep confidence high.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, the change approver is here. Let’s walk your plan. I will ask about the prechecks, a VLAN test, the rollback trigger, and the maintenance window time.",
+                "setting": "You are on a quick call with the change approver before sign‑off.",
+                "summary": "You work in Building 2 at NorthRiver Tech Campus. You document the change in Ticket NR-482. You follow **SOP** to prevent outages. You run **Precheck** steps, then changes, then validation. You **Backout** if a critical test fails twice. The **Maintenance window** is Friday 8:00 PM to 10:00 PM."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the prechecks you run.",
+                  "description": "Say the exact prechecks you do before any command.",
+                  "completionSignal": "Learner names backups of switch, router, firewall; capture routing and ARP; HTTPS to https://example.com; monitoring quiet 15 minutes."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State one validation test for VLANs.",
+                  "description": "Say the exact VLAN reachability test and success result.",
+                  "completionSignal": "Learner says ping across VLAN 20 and VLAN 30 with 4/4 replies under 50 ms."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State the rollback trigger you use.",
+                  "description": "Say when you start **Backout**.",
+                  "completionSignal": "Learner says backout if any critical test fails twice, and notify Priya Shah and Marcus Lee within 2 minutes."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State the maintenance window time.",
+                  "description": "Say the planned start and end time.",
+                  "completionSignal": "Learner states Friday 8:00 PM to 10:00 PM."
+                }
+              ],
+              "rubricMeta": {
+                "count": 3
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "A short, friendly coaching chat to recall key facts for the NR-482 change."
+          }
+        ],
+        "description": "You write a clear change record and runbook for the new site network."
+      },
+      {
+        "goal": "Use clear words to show how segmentation improves safety and uptime.",
+        "name": "Explain Segmentation to Stakeholders",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Designing Secure Networks: Explain Segmentation to Stakeholders",
+            "markdown": "# Designing Secure Networks: Explain Segmentation to Stakeholders\n\n{% stat label=\"Session length (minutes)\" value=\"30\" trend=\"up\" /%}\n\n## Your Role and Workplace\n\n{% role_snapshot title=\"Computer Network Architect\" role=\"Computer Network Architects\" purpose=\"You explain design choices so people understand risk and value.\" %}\nYou work at NorthRiver Health Clinic.\nYou meet with non-technical managers and staff.\nYou turn complex network ideas into clear, safe plans.\n{% /role_snapshot %}\n\nYou report to Team Lead Priya Nair.\nYou present today with Operations Manager Daniel King.\nYou speak in plain language and short steps.\n\n---\n\n## Why Segmentation Matters\n\nYou protect data and keep tools online.\nOutages cost time and money.\nClear design helps everyone act fast.\n\n**Segmentation** means splitting the network into parts.\nThis limits what each part can reach.\nIf one part has a problem, other parts keep working.\n\n{% spotlight title=\"Goal for Today\" eyebrow=\"Stay focused\" %}\nExplain VLAN and ACL choices in plain words.\nShow how segmentation improves safety and uptime.\nAgree on next steps in 1 page.\n{% /spotlight %}\n\n---\n\n## Key Terms You Use\n\n{% term_cards title=\"Network Terms\" %}\n- **VLAN** — Virtual Local Area Network. A software-made lane that keeps traffic separate on one switch.\n- **ACL** — Access Control List. A list of allow or block rules between parts of the network.\n- **Guest VLAN** — Network for visitors. It goes to the internet only, not printers or servers.\n- **Voice VLAN** — Network for phones. It keeps calls stable and clear by reducing other traffic.\n- **User VLAN** — Network for staff PCs. It can reach approved internal servers and the internet.\n- **Call control** — The small set of signals phones use to register and set up calls.\n- **Monitoring** — Collecting and reviewing logs that show which ACL rules matched.\n- **Handoff** — Sharing the next step and owner so work continues after the meeting.\n{% /term_cards %}\n\n---\n\n## A Simple Network View\n\nYou use four VLANs.\nYou label them clearly on the diagram.\nYou avoid exposing internal IPs in public slides.\n\n- Guest VLAN: visitors on clinic Wi‑Fi.\n- User VLAN: staff PCs and laptops.\n- Voice VLAN: desk phones.\n- Server VLAN: electronic health and file servers.\n\n{% callout type=\"info\" title=\"Numbers to Remember\" %}\n- Weekly log review: every Friday at 10:00.\n- Diagram update: within 24 hours after any ACL change.\n- Guest devices per day: about 40 on average.\n- Phone call quality target: under 150 ms one-way delay.\n{% /callout %}\n\n---\n\n## How ACL Rules Shape Traffic\n\nYou allow only what the work needs.\nYou block everything else by default.\nYou log important matches.\n\n- Guest VLAN to internet: allow TCP/UDP ports 80 and 443.\n- Guest VLAN to printers or servers: block all.\n- Voice VLAN to call servers: allow call control and media only.\n- User VLAN to servers: allow approved ports by policy.\n\n{% callout type=\"warning\" title=\"Safety First\" %}\nDo not edit ACLs during clinic peak hours, 09:00 to 12:00.\nSchedule changes for 16:00.\nTake a backup 15 minutes before change.\n{% /callout %}\n\n---\n\n## Scenario: Manager Questions\n\nYour manager asks why guests cannot reach printers and why voice has its own VLAN.\nYou answer with clear steps and numbers.\nYou confirm next steps.\n\n{% scenario_walkthrough title=\"Explain Segmentation to Stakeholders\" scenario=\"Guests want to print; phones need stable calls.\" %}\n1. State the purpose: Segmentation protects data and keeps calls stable.\n2. Define terms: A VLAN is a separate lane. An ACL is allow or block rules.\n3. Show layout: Guest, User, Voice, and Server VLANs.\n4. Explain rules: Guests go only to the internet. Guests cannot reach printers or servers.\n5. Explain voice: Phones use the Voice VLAN. Only call control reaches call servers.\n6. Show monitoring: We log ACL matches and review every Friday at 10:00.\n7. Confirm action: I will share a 1-page summary and update the diagram within 24 hours.\n{% /scenario_walkthrough %}\n\n---\n\n## Daily Flow for This Task\n\n{% day_flow title=\"Meeting Flow\" %}\n1. 00:00–05:00 — Read the task goal and current context.\n2. 05:00–10:00 — Collect needed info: VLAN names, ACL rules, monitoring plan.\n3. 10:00–20:00 — Present the diagram and explain rules in plain words.\n4. 20:00–25:00 — Answer safety and uptime questions.\n5. 25:00–30:00 — Agree on next steps and handoff.\n{% /day_flow %}\n\n---\n\n## Do and Don't\n\n{% do_dont title=\"Explaining to a Non-Technical Manager\" %}\n**Do:**\n- Use simple terms and short sentences.\n- Say numbers and times.\n- Tie each rule to risk and value.\n\n**Don't:**\n- Expose internal IPs on public slides.\n- Change ACLs without a backup.\n- Skip the weekly log review.\n{% /do_dont %}\n\n---\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"When do you review ACL logs each week?\" %}\nAnswer using one exact time.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"Practice explaining the rules\" /%}",
+            "description": "Day 1 Orientation Handbook page for a Computer Network Architect explaining VLAN and ACL segmentation to a non-technical manager at NorthRiver Health Clinic."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Explain Segmentation to Stakeholders",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a1",
+                      "image": "https://freesejohnson.com/wp-content/uploads/2018/01/Erlanger_1-500x383.jpg",
+                      "label": "You work at NorthRiver Health Clinic."
+                    },
+                    {
+                      "id": "opt-a2",
+                      "image": "https://www.chalkbeat.org/resizer/v2/LNJLOWMMT5ESHEUEO3GM2IQBY4.jpg?auth=2929ace2ba9a08c98dd91517d3aaa34d532c5dded8e32c3ff57a4b2901523a4e&smart=true&width=377&height=212",
+                      "label": "You work at SouthRiver Dental."
+                    },
+                    {
+                      "id": "opt-a3",
+                      "image": "https://www.chalkbeat.org/resizer/v2/WI37DXLEVJC6BHFUWELZYXIGDA.jpg?auth=123623584f4109c3e15e5a2e9e8b8e17da4c9bdfce6f52ce19e620a4ce86fa2c&quality=85&width=800&height=518",
+                      "label": "You design school wifi only."
+                    },
+                    {
+                      "id": "opt-a4",
+                      "image": "https://images.unsplash.com/photo-1758630737361-ca7532fb5e7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHx0ZWFtJTIwbGVhZGVyJTIwcG9ydHJhaXQlMjBpbGx1c3RyYXRpb24lMjBidXNpbmVzcyUyMHdvcmtwbGFjZXxlbnwwfHx8fDE3NzI5MTQzNTR8MA",
+                      "label": "You work at a factory floor."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-b1",
+                      "image": "https://cdni.iconscout.com/illustration/free/thumb/free-team-leader-presenting-a-sales-overview-chart-illustration-download-in-svg-png-gif-file-formats--analytics-logo-training-learning-business-presentation-illustrations-1785603.png?f=webp",
+                      "label": "Team Lead is Priya Nair."
+                    },
+                    {
+                      "id": "opt-b2",
+                      "image": "https://media.gettyimages.com/id/1192759727/photo/business-meeting-in-a-boardroom.jpg?s=612x612&w=0&k=20&c=X4ujL_88sdIL_RjiRhbQRZNfTBdfPVrTDTHg70QrqDk=",
+                      "label": "Team Lead is Daniel King."
+                    },
+                    {
+                      "id": "opt-b3",
+                      "image": "https://geekbot.com/blog/wp-content/uploads/2019/01/Daily-standup-meeting-ideas1-1400x736.jpg",
+                      "label": "Team Lead is the CTO."
+                    },
+                    {
+                      "id": "opt-b4",
+                      "image": "https://images.storyboard18.com/storyboard18/2026/01/CXO-36-2026-01-db92f492d8de140836367df7458e9a5d-1019x573.jpg?impolicy=website&width=645&height=363",
+                      "label": "No Team Lead is listed."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-b1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-c1",
+                      "image": "https://www.manageengine.com/log-management/images/amazon-vpc-network-access-control-lists-ss1-24.png",
+                      "label": "Review ACL logs Friday at 10:00."
+                    },
+                    {
+                      "id": "opt-c2",
+                      "image": "https://www.zenarmor.com/docs/assets/images/components-of-access-control-list-3b67c3e3bec8dda8a5541d835080a39e.png",
+                      "label": "Review ACL logs Monday at 09:00."
+                    },
+                    {
+                      "id": "opt-c3",
+                      "image": "https://www.pynetlabs.com/wp-content/uploads/2022/10/What-is-Access-Control-List-ACL.jpeg",
+                      "label": "Review ACL logs daily at 16:00."
+                    },
+                    {
+                      "id": "opt-c4",
+                      "image": "https://www.imperva.com/learn/wp-content/uploads/sites/13/2020/02/access-control-list.jpg",
+                      "label": "No ACL log review is needed."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-c1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Read the question. Pick the exact match."
+            },
+            "description": "You check key rules. You use clear recall. You pick the one correct choice."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort ACL Statements: Allow or Block",
+            "content": {
+              "bins": [
+                {
+                  "id": "allow",
+                  "name": "Allow rules",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EA",
+                  "borderColor": "#0B6E4F",
+                  "description": "These ACL statements let traffic pass for needed work."
+                },
+                {
+                  "id": "block",
+                  "name": "Block rules",
+                  "color": "#9B1C1C",
+                  "bgColor": "#FDECEC",
+                  "borderColor": "#9B1C1C",
+                  "description": "These ACL statements stop traffic to protect the network."
+                },
+                {
+                  "id": "bestfit",
+                  "name": "Best fit",
+                  "color": "#5C6AC4",
+                  "bgColor": "#EEF0FF",
+                  "borderColor": "#5C6AC4",
+                  "description": "Use this only if the item is not a clear allow or block."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item1",
+                  "name": "Guest VLAN to internet: allow TCP/UDP ports 80 and 443",
+                  "binId": "allow",
+                  "image": "https://www.cisco.com/c/dam/en/us/td/docs/dcn/whitepapers/securing-datacenters-with-microsegmentation-and-vxlan-gpo.docx/_jcr_content/renditions/securing-datacenters-with-microsegmentation-and-vxlan-gpo_21.png"
+                },
+                {
+                  "id": "item2",
+                  "name": "Guest VLAN to printers or servers: block all",
+                  "binId": "block",
+                  "image": "https://www.imperva.com/learn/wp-content/uploads/sites/13/2020/02/access-control-list.jpg"
+                },
+                {
+                  "id": "item3",
+                  "name": "Voice VLAN to call servers: allow call control and media only",
+                  "binId": "allow",
+                  "image": "https://www.nextiva.com/cdn-cgi/image/width=850,height=478,fit=cover,gravity=auto,format=auto/blog/wp-content/uploads/sites/10/2018/04/VoIP-security-2020.png?resize=768,432"
+                },
+                {
+                  "id": "item4",
+                  "name": "User VLAN to servers: allow approved ports by policy",
+                  "binId": "allow",
+                  "image": "https://www.cisco.com/c/dam/en/us/td/docs/dcn/whitepapers/securing-datacenters-with-microsegmentation-and-vxlan-gpo.docx/_jcr_content/renditions/securing-datacenters-with-microsegmentation-and-vxlan-gpo_4.png"
+                },
+                {
+                  "id": "item5",
+                  "name": "Block everything else by default",
+                  "binId": "block",
+                  "image": "https://www.pynetlabs.com/wp-content/uploads/2022/10/What-is-Access-Control-List-ACL.jpeg"
+                },
+                {
+                  "id": "item6",
+                  "name": "Avoid exposing internal IPs in public slides",
+                  "binId": "bestfit",
+                  "image": "https://www.manageengine.com/log-management/images/amazon-vpc-network-access-control-lists-ss1-24.png"
+                },
+                {
+                  "id": "task-3-item-7",
+                  "name": "Why segmentation protects data.",
+                  "binId": "allow",
+                  "image": "VLAN segmentation diagram"
+                },
+                {
+                  "id": "task-3-item-8",
+                  "name": "What each VLAN is for.",
+                  "binId": "block",
+                  "image": "ACL example table"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each ACL statement to the right bin.",
+                "emptyStateMessage": "No items yet. Drag items into bins."
+              },
+              "helpTip": "You use the description panel as your guide. Read each ACL statement. Match it to the Allow rules or Block rules bin. Use Best fit only if Allow or Block does not apply."
+            },
+            "description": "You build confidence with clear rules. You sort each ACL statement. You place each item in Allow rules or Block rules. Then use Best fit if needed."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Designing Secure Networks — Practice: Explain Segmentation to a Manager",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "rubric-effort",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Uses short, clear sentences. Tries even if unsure."
+                },
+                {
+                  "id": "rubric-fact1",
+                  "key": "guest_internet",
+                  "weight": 1,
+                  "description": "Says Guest VLAN goes only to internet on 80/443."
+                },
+                {
+                  "id": "rubric-fact2",
+                  "key": "guest_blocks",
+                  "weight": 1,
+                  "description": "Says guests cannot reach printers or servers."
+                },
+                {
+                  "id": "rubric-fact3",
+                  "key": "voice_purpose",
+                  "weight": 1,
+                  "description": "Says Voice VLAN keeps calls stable; allows call control and media only."
+                },
+                {
+                  "id": "rubric-fact4",
+                  "key": "acl_review",
+                  "weight": 1,
+                  "description": "Says Friday at 10:00 for ACL log review."
+                }
+              ],
+              "persona": {
+                "name": "Operations Manager Daniel King",
+                "role": "Operations Manager at NorthRiver Health Clinic",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences and one idea per line.",
+                "voice": {
+                  "energy": "warm and calm",
+                  "cadence": "steady and patient",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey. I want a clear answer on guests and phones. Why do we limit the Guest VLAN, and how do calls stay clear?",
+                "setting": "You meet at NorthRiver Health Clinic with Operations Manager Daniel King. You speak in short steps. You avoid internal IPs. You show how rules protect data and keep uptime strong.",
+                "summary": "You are the network architect. You explain **Segmentation** and key rules in plain words. You focus on the Guest VLAN, printers, servers, the **Voice VLAN**, and your **ACL** monitoring habit."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-guest-internet-only",
+                  "label": "State the Guest VLAN internet‑only rule.",
+                  "description": "Say that the **Guest VLAN** goes only to the internet on ports 80 and 443.",
+                  "completionSignal": "Learner says “Guest VLAN internet only, allow 80 and 443.”"
+                },
+                {
+                  "id": "obj-guest-blocks",
+                  "label": "State the block on printers and servers.",
+                  "description": "Say that **ACL** rules block the **Guest VLAN** from printers and servers.",
+                  "completionSignal": "Learner says “Guests are blocked from printers and servers.”"
+                },
+                {
+                  "id": "obj-voice-purpose",
+                  "label": "State the Voice VLAN purpose.",
+                  "description": "Say the **Voice VLAN** keeps calls stable and allows only call control and media to call servers.",
+                  "completionSignal": "Learner says “Voice VLAN keeps calls stable; only call control and media allowed.”"
+                },
+                {
+                  "id": "obj-acl-review",
+                  "label": "State that you review ACL logs weekly.",
+                  "description": "Say you review **ACL** logs every Friday at 10:00.",
+                  "completionSignal": "Learner says “I review ACL logs every Friday at 10:00.”"
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short role-play to explain VLAN and ACL choices to a non-technical manager at NorthRiver Health Clinic. Friendly coaching with quick wins."
+          }
+        ],
+        "description": "You explain VLAN and ACL choices in plain language to a non‑technical manager."
+      }
+    ],
+    "session": {
+      "goal": "Build core network design skills and practice clear project communication.",
+      "name": "Designing Secure Networks",
+      "role": "Computer Network Architects",
+      "cluster": "Information Technology",
+      "description": "You will plan, document, and explain a safe, fast, and reliable network design."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T17:55:32.477Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Plan IP ranges, VLANs, routing, and basic firewall rules for a small site.",
+          "name": "Plan a Small Office Network",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Designing Secure Networks: Day 1 Orientation — Plan a Small Office Network",
+              "markdown": "# Designing Secure Networks: Day 1 Orientation\n\n![Basic firewall network diagram illustrating how a firewall controls traffic between trusted and untrusted networks](https://creately.com/static/assets/guides/firewall-network-diagram-examples/firewall-network-diagram.svg)\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Network Architect\" purpose=\"Design safe, fast, and reliable networks for business needs\" %}\nYou work at NorthBridge Tech Offices.\nYou design a small office network that stays secure and up.\nYou report to Team Lead Jordan Wu, Senior Network Architect.\n{% /role_snapshot %}\n\n## Why this task matters\n\nPeople need stable internet to do work.\nA clear plan prevents outages and risks.\nYour plan protects data and supports calls, apps, and guests.\n\n{% spotlight title=\"Task Goal\" eyebrow=\"Plan a Small Office Network\" %}\nYou plan IP ranges, VLANs, routing, and firewall rules for a 50-person site.\nYou document the diagram and steps for others to follow.\nYou target high uptime with simple, tested choices.\n{% /spotlight %}\n\n---\n\n## Key terms\n\nIn this task, you use common network words.\nYou learn them and then use them.\nThey help you talk with your team.\n\n{% term_cards title=\"Network Vocabulary\" %}\n- **LAN** means local network. It connects devices inside one site.\n- **VLAN** means virtual LAN. It separates traffic on the same switches.\n- **Subnet** means a slice of IP space. It groups addresses by size.\n- **Default gateway** means the next hop router. It moves traffic to other subnets.\n- **ACL** means access control list. It allows or blocks traffic by rules.\n- **WAN** means wide area network. It links your site to the internet or HQ.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Who helps you today\" %}\nYou work with Team Lead Jordan Wu.\nYou also meet Operations Manager Priya Desai at NorthBridge Tech Offices.\nPriya shares user counts and floor plans.\n{% /callout %}\n\n## What you design today\n\nThe site has 50 people across two floors.\nThere are VoIP phones and a guest Wi‑Fi.\nUsers need internet and HQ access.\n\nYou segment traffic with **VLAN** for users, voice, servers, and guests.\nYou size **subnet** blocks so there are enough IPs.\nYou pick routing, a **default gateway**, and a secure edge.\n\n{% day_flow title=\"A Typical Design Flow\" %}\n1. 09:00 — Review the ticket and goals for 10 minutes.\n2. 09:10 — List business needs and users from Priya.\n3. 09:25 — Choose IP ranges and size subnets.\n4. 09:40 — Map VLANs to user groups and trunks.\n5. 10:00 — Select routing inside the site.\n6. 10:15 — Plan the WAN link to HQ.\n7. 10:30 — Set basic firewall rules.\n8. 10:45 — Add redundancy where it matters.\n9. 11:00 — Document the diagram and plan.\n{% /day_flow %}\n\n## Example design choices\n\nUse four **VLAN** segments: users, voice, servers, and guests.\nUse /24 **subnet** size for up to 254 hosts.\nReserve .1 for the **default gateway** in each **subnet**.\n\nUse OSPF for internal routing in multi‑VLAN sites.\nPlace a stateful firewall at the site edge.\nAllow DNS, DHCP, and HTTPS outbound for users.\n\nBlock guest **VLAN** access to internal **VLAN**.\nTrunk **VLAN** on switch uplinks between floors.\nDeploy two core switches for redundancy.\n\nConnect the **WAN** to an HQ router with BGP or static routes.\nLabel every device and port in the diagram.\nStore the diagram and plan in the repo.\n\n![Router and switch network diagram](https://www.practicallynetworked.com/wp-content/uploads/2022/04/router-switch-network-diagram-5006496.jpg)\n\n---\n\n## Scenario walkthrough: two-floor office\n\n{% scenario_walkthrough title=\"Plan a Small Office Network\" scenario=\"A 50-person, two-floor office with VoIP and guest Wi‑Fi\" %}\n1. List needs: 50 users, voice calls, guest access, HQ access, internet.\n2. Choose subnets: four /24 blocks. Use .1 as each default gateway.\n3. Map VLANs: Users=VLAN 10, Voice=VLAN 20, Servers=VLAN 30, Guests=VLAN 40.\n4. Routing: Enable OSPF on core. Advertise all four subnets.\n5. WAN: Link to HQ at 500 Mbps with BGP or static routes.\n6. Firewall: Allow DNS (53), DHCP (67-68), HTTPS (443) outbound. Block guest to internal.\n7. Redundancy: Two core switches and dual uplinks.\n8. Document: Label ports and devices. Save diagram in repo. Add rollback plan.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Firewall Rules\" %}\n**Do:**\n- Allow DNS, DHCP, and HTTPS outbound for users.\n- Block guest VLAN access to internal VLANs.\n- Place the stateful firewall at the site edge.\n\n**Don't:**\n- Allow unrestricted guest to server traffic.\n- Forget to reserve .1 for the default gateway.\n- Skip labeling device names and ports.\n{% /do_dont %}\n\n## How you decide and check\n\nWhy segment with **VLAN**? It limits broadcast and improves security.\nWhat size **subnet**? /24 fits 254 hosts and is easy to manage.\nHow to check? You verify with ping and traceroute in the lab.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What IP address do you reserve for the default gateway in each /24 subnet?\" %}\nThink about the example choices above.\n{% /checkpoint %}\n\n{% stat label=\"Users in site\" value=\"50\" /%}\n\n{% stat label=\"VLAN count\" value=\"4\" /%}\n\n{% stat label=\"Core switches\" value=\"2\" /%}\n\n{% stat label=\"WAN speed (Mbps)\" value=\"500\" /%}\n\n{% cta href=\"#next\" label=\"Continue to the walkthrough tasks\" /%}",
+              "description": "A Day 1 Orientation Handbook page for Computer Network Architects planning a small office LAN and WAN link with security and uptime."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Plan a Small Office Network",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://www.practicallynetworked.com/wp-content/uploads/2022/04/router-switch-network-diagram-5006496.jpg",
+                        "label": ".1 is the default gateway in each /24 subnet."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://cdn.nulab.com/learn-wp/app/uploads/2022/09/14212321/Network-Diagram-Example-2.png",
+                        "label": ".254 is the default gateway in each /24 subnet."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://creately.com/static/assets/guides/firewall-network-diagram-examples/firewall-network-diagram.svg",
+                        "label": "The server team sets gateway IPs on their own."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://creately.com/static/assets/guides/firewall-network-diagram-examples/firewall-network-diagram.svg",
+                        "label": "Use DHCP relay as the default gateway address."
+                      },
+                      {
+                        "id": "opt-e",
+                        "image": "https://cdn.nulab.com/learn-wp/app/uploads/2022/09/14212321/Network-Diagram-Example-2.png",
+                        "label": "Use any free IP. It does not matter."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can look at the side panel. Answers come from the page."
+              },
+              "description": "You check one key fact from the page. Read carefully. Choose the correct answer."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort the Network Design Facts",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-vlan",
+                    "name": "VLAN assignments",
+                    "color": "#0B6E99",
+                    "bgColor": "#E3F5FF",
+                    "borderColor": "#0B6E99",
+                    "description": "Items that place traffic into a specific VLAN segment."
+                  },
+                  {
+                    "id": "bin-firewall",
+                    "name": "Firewall rules",
+                    "color": "#9A3412",
+                    "bgColor": "#FFF4E5",
+                    "borderColor": "#9A3412",
+                    "description": "Items that allow or block traffic on the stateful firewall."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#14532D",
+                    "bgColor": "#E8F5E9",
+                    "borderColor": "#14532D",
+                    "description": "Items that do not fit VLAN or Firewall. They describe design choices."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "it-vlan10",
+                    "name": "Users=VLAN 10",
+                    "binId": "bin-vlan",
+                    "image": "https://www.cisco.com/c/dam/en/us/td/docs/dcn/whitepapers/securing-datacenters-with-microsegmentation-and-vxlan-gpo.docx/_jcr_content/renditions/securing-datacenters-with-microsegmentation-and-vxlan-gpo_4.png"
+                  },
+                  {
+                    "id": "it-vlan20",
+                    "name": "Voice=VLAN 20",
+                    "binId": "bin-vlan",
+                    "image": "https://www.cisco.com/c/dam/en/us/td/docs/dcn/whitepapers/securing-datacenters-with-microsegmentation-and-vxlan-gpo.docx/_jcr_content/renditions/securing-datacenters-with-microsegmentation-and-vxlan-gpo_5.png"
+                  },
+                  {
+                    "id": "it-vlan30",
+                    "name": "Servers=VLAN 30",
+                    "binId": "bin-vlan",
+                    "image": "https://www.cisco.com/c/dam/en/us/td/docs/dcn/whitepapers/securing-datacenters-with-microsegmentation-and-vxlan-gpo.docx/_jcr_content/renditions/securing-datacenters-with-microsegmentation-and-vxlan-gpo_21.png"
+                  },
+                  {
+                    "id": "it-allow",
+                    "name": "Allow DNS, DHCP, and HTTPS outbound for users",
+                    "binId": "bin-firewall",
+                    "image": "https://www.zenarmor.com/docs/what-is-the-difference-between-edge-firewalls-and-datacenter-firewalls.png"
+                  },
+                  {
+                    "id": "it-block",
+                    "name": "Block guest VLAN access to internal VLANs",
+                    "binId": "bin-firewall",
+                    "image": "https://www.cisco.com/c/dam/en/us/td/docs/dcn/whitepapers/securing-datacenters-with-microsegmentation-and-vxlan-gpo.docx/_jcr_content/renditions/securing-datacenters-with-microsegmentation-and-vxlan-gpo_0.png"
+                  },
+                  {
+                    "id": "it-ospf",
+                    "name": "Use OSPF for internal routing in multi‑VLAN sites",
+                    "binId": "bin-bestfit",
+                    "image": "https://writerzen.s3.amazonaws.com/workspace_70758/C7sWTGnwYn-2025-01-13-20-30-49.png"
+                  },
+                  {
+                    "id": "it-subnet24",
+                    "name": "Use /24 subnet size for up to 254 hosts",
+                    "binId": "bin-bestfit",
+                    "image": "https://cdn.networkacademy.io/sites/default/files/2023-03/what-is-ip-subnetting.svg"
+                  },
+                  {
+                    "id": "it-gw1",
+                    "name": "Reserve .1 for the default gateway in each subnet",
+                    "binId": "bin-bestfit",
+                    "image": "https://www.lifewire.com/thmb/8OSrjDELCXnaEQL5TyDDpFITo_8=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/006_how-to-find-your-default-gateway-ip-address-2626072-5c65db644cedfd00014aa318.jpg"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag these items into the right bins",
+                  "emptyStateMessage": "All set. You sorted every item."
+                },
+                "helpTip": "Why sort? This locks in the plan. What to do? Drag each item to the right bin. How? Match the item to the bin description and the handbook text."
+              },
+              "description": "You sort key design items into clear bins. This builds your planning confidence. You use exact terms from the handbook. You match each item to the best bin."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Designing Secure Networks — Practice Conversation: Plan a Small Office Network",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner attempts a clear answer before hints."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy",
+                    "weight": 1,
+                    "description": "Learner states the exact item from the description."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "completion",
+                    "weight": 1,
+                    "description": "Learner completes all required facts for each prompt."
+                  }
+                ],
+                "persona": {
+                  "name": "Team Lead Jordan Wu",
+                  "role": "Senior Network Architect",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line. Support-first wording: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, I want a quick review. This keeps our plan clear. I will ask about your small office network design.",
+                  "setting": "Scenario: Operations Manager Priya Desai asks how the network stays safe and online. You answer as the network architect.",
+                  "summary": "You designed a safe, fast, and reliable network for NorthBridge Tech Offices. You set **VLAN** segmentation, /24 **subnet** size, **default gateway** .1, OSPF, and edge firewall rules. You verify with ping and traceroute."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the VLANs you created.",
+                    "description": "Say the four VLAN segments: users, voice, servers, guests.",
+                    "completionSignal": "Learner names all four VLANs."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State the default gateway rule.",
+                    "description": "Say you reserve .1 as the default gateway in each /24 subnet.",
+                    "completionSignal": "Learner says .1 is the default gateway."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State the firewall allow list.",
+                    "description": "Say you allow DNS, DHCP, and HTTPS outbound for users.",
+                    "completionSignal": "Learner lists DNS, DHCP, and HTTPS."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State how you verify with ping and traceroute.",
+                    "description": "Say you verify connectivity with ping and traceroute in the lab.",
+                    "completionSignal": "Learner mentions ping and traceroute."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 3
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Friendly coaching chat to recall key facts from the small office network design."
+            }
+          ],
+          "description": "You design a small office LAN and WAN link with security and uptime."
+        },
+        {
+          "goal": "Create a change plan with prechecks, steps, validation, and rollback.",
+          "name": "Document the Change Safely",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Designing Secure Networks — Day 1 Orientation Handbook",
+              "markdown": "# Designing Secure Networks — Day 1 Orientation Handbook\n\n{% stat label=\"Session\" value=\"Designing Secure Networks\" /%} {% stat label=\"Task\" value=\"Document the Change Safely\" /%}\n\n## Who You Are and Where You Work\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Network Architect\" purpose=\"Protect the network during changes with a clear plan.\" %}\nYou work at NorthRiver Tech Campus in Building 2.\nYou report to Network Lead Priya Shah.\nYou partner with Security Engineer Marcus Lee.\n{% /role_snapshot %}\n\nYou keep people online and safe.\nYou write plans so changes do not break service.\nYou communicate clearly before, during, and after the change.\n\n{% spotlight title=\"Why change control matters\" eyebrow=\"Purpose first\" %}\nChange control prevents outages and data loss.\nIt sets steps, tests, and a backup path.\nIt keeps users informed and calm.\n{% /spotlight %}\n\n---\n\n## Key Terms You Use Today\n\n{% term_cards title=\"Change Control Vocabulary\" %}\n- **SOP** means standard operating procedure. It is the approved way to work.\n- **Precheck** means things you verify before change. It proves the network is healthy now.\n- **Backout** means rollback to the old state. It returns configs and routes to baseline.\n- **Maintenance window** means planned change time. It is the start and end clock time.\n- **Priority** means how urgent a task is. It guides order of work.\n- **Handoff** means giving the next team clear status. It includes results and **next step**.\n- **Next step** means the immediate action to move forward. It is one clear task.\n{% /term_cards %}\n\n---\n\n## What Happens This Week\n\nYou have a real change on Friday from 8:00 PM to 10:00 PM.\nYou will deploy VLANs, OSPF, and firewall rules at the new office.\nYou record all work in Ticket NR-482 at NorthRiver Tech Campus.\n\n{% day_flow title=\"A Typical Change Window\" %}\n1. 7:45 PM — Join the bridge and review the **SOP** for 5 minutes.\n2. 8:00 PM — Start prechecks and backups. Log times to the minute.\n3. 8:20 PM — Apply changes step by step. Read each expected result.\n4. 9:10 PM — Run validation tests. Record pass or fail.\n5. 9:40 PM — Decide to backout or proceed. Get approvals.\n6. 9:55 PM — Send handoff and status. Close or extend by 10:00 PM.\n{% /day_flow %}\n\n---\n\n## Write the Change Record\n\nExplain why this change helps users.\nState the impact and the user notice in one paragraph.\nAttach the updated diagram and the **SOP** file.\n\n{% callout type=\"info\" title=\"Record must include\" %}\n- Ticket number, site, and window: NR-482, NorthRiver Tech Campus, 8–10 PM.\n- Stakeholders: Priya Shah (Network Lead), Marcus Lee (Security Engineer).\n- Business impact and user notice in 2 sentences.\n- Runbook link and configs backup locations.\n{% /callout %}\n\n## Prechecks and Backups\n\nDo these prechecks before any command.\nIf a precheck fails, stop and update the ticket.\nThis protects uptime and data.\n\n{% scenario_walkthrough title=\"Precheck and Backup Procedure\" scenario=\"Before deploying VLANs, OSPF, and firewall rules\" %}\n1. Save current switch, router, and firewall configs to files with timestamps.\n2. Capture routing tables and ARP tables as baselines on core and edge.\n3. Verify current internet access with HTTPS to https://example.com.\n4. Confirm monitoring alerts are quiet for the last 15 minutes.\n{% /scenario_walkthrough %}\n\n## Exact Change Steps\n\nWrite steps with commands and expected results.\nOne action per line keeps you focused.\nYou check off each step as you finish.\n\n- Create VLAN 20 and VLAN 30. Expect ping between subnets after routing.\n- Enable OSPF on interfaces. Expect neighbor state reaches FULL within 60 seconds.\n- Add firewall rules to block guest VLAN to internal VLANs. Expect deny logs.\n\n## Validation Tests\n\nYou only proceed when tests pass.\nYou write the exact success result.\nYou record any variance.\n\n- Ping across VLAN 20 to VLAN 30. Expect 4/4 replies under 50 ms.\n- Open https://example.com over HTTPS. Expect load within 3 seconds.\n- Check OSPF neighbors. Expect FULL state on 2 neighbors.\n- Try guest to internal access. Expect block with rule ID noted.\n\n## Rollback Triggers and Steps\n\nYou backout when tests fail or errors appear.\nYou use exact file names and commands.\nYou log the start and end times.\n\n{% do_dont title=\"Rollback Decision\" %}\n**Do:**\n- Backout if any critical test fails twice.\n- Restore saved configs with file names and timestamps.\n- Notify Priya Shah and Marcus Lee within 2 minutes.\n\n**Don't:**\n- Keep changing settings without a test plan.\n- Ignore deny logs or neighbor drops.\n- Exceed 10:00 PM without approval.\n{% /do_dont %}\n\n## Close and Handoff\n\nYou document results, times, and any variances.\nYou attach the updated diagram to the ticket.\nYou state the next step for the on-call team.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What OSPF neighbor state shows success during validation?\" %}\nAnswer: FULL.\n{% /checkpoint %}",
+              "description": "Day 1 guide for Computer Network Architects on documenting a safe network change, including purpose, terms, prechecks, steps, validation, rollback, approvals, and handoff."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Document the Change Safely",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://media.idownloadblog.com/wp-content/uploads/2016/02/terminal-update-check-frequency-os-x.png",
+                        "label": "Change window is Friday 8:00 PM to 10:00 PM."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://www.media4math.com/sites/default/files/library_asset/images/MathClipArt--ClockFace--920.png",
+                        "label": "Change window is Saturday morning."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://cdni.iconscout.com/illustration/free/thumb/free-team-leader-presenting-a-sales-overview-chart-illustration-download-in-svg-png-gif-file-formats--analytics-logo-training-learning-business-presentation-illustrations-1785603.png?f=webp",
+                        "label": "Only Security teams set the window."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://www.media4math.com/sites/default/files/library-assets/images/930.png",
+                        "label": "Window ends at 11:30 PM."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://cdn.mos.cms.futurecdn.net/75d4DjB8fRcCQEQ2FCMkoE.png",
+                        "label": "Window runs all day Friday."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://d1eipm3vz40hy0.cloudfront.net/ProProfs-Help-Desk-optimized.jpg",
+                        "label": "Ticket number is NR-482."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://www.nuclino.com/img/solutions/jira-screenshot.png",
+                        "label": "Ticket number is IT-248."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://storage.googleapis.com/cdn-website-bolddesk/2025/05/91b9077f-agent-ticket-queue-management.webp",
+                        "label": "No ticket is needed."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://d1eipm3vz40hy0.cloudfront.net/Salesforce-Service-Cloud-optimized.jpg",
+                        "label": "Ticket number is NR-824."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://writerzen.s3.amazonaws.com/workspace_70758/C7sWTGnwYn-2025-01-13-20-30-49.png",
+                        "label": "You expect OSPF neighbor state FULL."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://writerzen.s3.amazonaws.com/workspace_70758/ss4cMxEVN5-2025-01-13-20-30-49.png",
+                        "label": "You expect OSPF neighbor state DOWN."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://creately.com/static/assets/guides/firewall-network-diagram-examples/firewall-network-diagram.svg",
+                        "label": "You expect BGP Established."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://cdn.nulab.com/learn-wp/app/uploads/2022/09/14212321/Network-Diagram-Example-2.png",
+                        "label": "You skip routing checks."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Tip: Look for exact words in the reference panel. Choose the one true fact."
+              },
+              "description": "You check key facts to keep changes safe. Answer by recalling one fact. You can look at the reference panel."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Change Record Statements",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-prechecks",
+                    "name": "Prechecks",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EE",
+                    "borderColor": "#0B6E4F",
+                    "description": "Things you verify before change to prove the network is healthy now."
+                  },
+                  {
+                    "id": "bin-validation",
+                    "name": "Validation tests",
+                    "color": "#1F4E79",
+                    "bgColor": "#E9F2FB",
+                    "borderColor": "#1F4E79",
+                    "description": "Tests you run after changes to confirm success and performance."
+                  },
+                  {
+                    "id": "bin-rollback",
+                    "name": "Rollback triggers",
+                    "color": "#8A1C1C",
+                    "bgColor": "#FBEAEA",
+                    "borderColor": "#8A1C1C",
+                    "description": "Clear reasons to backout and restore the old state."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-backup-configs",
+                    "name": "Back up switch, router, and firewall configs before changes.",
+                    "binId": "bin-prechecks",
+                    "image": "https://cdn.nulab.com/learn-wp/app/uploads/2022/09/14212321/Network-Diagram-Example-2.png"
+                  },
+                  {
+                    "id": "item-baseline-tables",
+                    "name": "Capture routing and ARP tables as baselines before changes.",
+                    "binId": "bin-prechecks",
+                    "image": "https://creately.com/static/assets/guides/firewall-network-diagram-examples/firewall-network-diagram.svg"
+                  },
+                  {
+                    "id": "item-https-example",
+                    "name": "Test internet access with HTTPS to https://example.com.",
+                    "binId": "bin-prechecks",
+                    "image": "https://i.sstatic.net/pyhyL.png"
+                  },
+                  {
+                    "id": "item-ping-vlans",
+                    "name": "Ping across VLAN 20 and VLAN 30 with 4/4 replies under 50 ms.",
+                    "binId": "bin-validation",
+                    "image": "https://www.cisco.com/c/dam/en/us/td/docs/dcn/whitepapers/securing-datacenters-with-microsegmentation-and-vxlan-gpo.docx/_jcr_content/renditions/securing-datacenters-with-microsegmentation-and-vxlan-gpo_4.png"
+                  },
+                  {
+                    "id": "item-ospf-full",
+                    "name": "Expect OSPF neighbor state to reach FULL within 60 seconds.",
+                    "binId": "bin-validation",
+                    "image": "https://writerzen.s3.amazonaws.com/workspace_70758/C7sWTGnwYn-2025-01-13-20-30-49.png"
+                  },
+                  {
+                    "id": "item-guest-blocked",
+                    "name": "Guest VLAN must be blocked from internal VLANs.",
+                    "binId": "bin-validation",
+                    "image": "https://www.manageengine.com/log-management/images/amazon-vpc-network-access-control-lists-ss1-24.png"
+                  },
+                  {
+                    "id": "item-critical-fails",
+                    "name": "Backout if any critical test fails twice.",
+                    "binId": "bin-rollback",
+                    "image": "https://oxmaint.com/industries/facility-management/manage-post-2k26/uploads/planned-maintenance-shutdown-strategy-for-facility-operations.png"
+                  },
+                  {
+                    "id": "item-notify-rollback",
+                    "name": "Notify Priya Shah and Marcus Lee within 2 minutes during rollback.",
+                    "binId": "bin-rollback",
+                    "image": "https://mae.ucmerced.edu/sites/g/files/ufvvjh2321/f/lee_marcus.jpg"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each statement into the correct section",
+                  "emptyStateMessage": "Drag items into a bin to begin."
+                },
+                "helpTip": "You use the reference panel. Match each item to the clear bin description. You aim for safe, fast, reliable work."
+              },
+              "description": "You practice safe change control. You sort each statement into the right section. This builds your confidence to plan and explain changes."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Designing Secure Networks — Practice Conversation: Document the Change Safely",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner gives a clear attempt for each item."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_core",
+                    "weight": 1,
+                    "description": "Learner states the fact exactly as in the description."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "support_follow",
+                    "weight": 1,
+                    "description": "Learner improves when gently guided."
+                  }
+                ],
+                "persona": {
+                  "name": "Network Architect",
+                  "role": "Computer Network Architect at NorthRiver Tech Campus",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use plain words and short steps. Keep confidence high.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, the change approver is here. Let’s walk your plan. I will ask about the prechecks, a VLAN test, the rollback trigger, and the maintenance window time.",
+                  "setting": "You are on a quick call with the change approver before sign‑off.",
+                  "summary": "You work in Building 2 at NorthRiver Tech Campus. You document the change in Ticket NR-482. You follow **SOP** to prevent outages. You run **Precheck** steps, then changes, then validation. You **Backout** if a critical test fails twice. The **Maintenance window** is Friday 8:00 PM to 10:00 PM."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the prechecks you run.",
+                    "description": "Say the exact prechecks you do before any command.",
+                    "completionSignal": "Learner names backups of switch, router, firewall; capture routing and ARP; HTTPS to https://example.com; monitoring quiet 15 minutes."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State one validation test for VLANs.",
+                    "description": "Say the exact VLAN reachability test and success result.",
+                    "completionSignal": "Learner says ping across VLAN 20 and VLAN 30 with 4/4 replies under 50 ms."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State the rollback trigger you use.",
+                    "description": "Say when you start **Backout**.",
+                    "completionSignal": "Learner says backout if any critical test fails twice, and notify Priya Shah and Marcus Lee within 2 minutes."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State the maintenance window time.",
+                    "description": "Say the planned start and end time.",
+                    "completionSignal": "Learner states Friday 8:00 PM to 10:00 PM."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 3
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "A short, friendly coaching chat to recall key facts for the NR-482 change."
+            }
+          ],
+          "description": "You write a clear change record and runbook for the new site network."
+        },
+        {
+          "goal": "Use clear words to show how segmentation improves safety and uptime.",
+          "name": "Explain Segmentation to Stakeholders",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Designing Secure Networks: Explain Segmentation to Stakeholders",
+              "markdown": "# Designing Secure Networks: Explain Segmentation to Stakeholders\n\n{% stat label=\"Session length (minutes)\" value=\"30\" trend=\"up\" /%}\n\n## Your Role and Workplace\n\n{% role_snapshot title=\"Computer Network Architect\" role=\"Computer Network Architects\" purpose=\"You explain design choices so people understand risk and value.\" %}\nYou work at NorthRiver Health Clinic.\nYou meet with non-technical managers and staff.\nYou turn complex network ideas into clear, safe plans.\n{% /role_snapshot %}\n\nYou report to Team Lead Priya Nair.\nYou present today with Operations Manager Daniel King.\nYou speak in plain language and short steps.\n\n---\n\n## Why Segmentation Matters\n\nYou protect data and keep tools online.\nOutages cost time and money.\nClear design helps everyone act fast.\n\n**Segmentation** means splitting the network into parts.\nThis limits what each part can reach.\nIf one part has a problem, other parts keep working.\n\n{% spotlight title=\"Goal for Today\" eyebrow=\"Stay focused\" %}\nExplain VLAN and ACL choices in plain words.\nShow how segmentation improves safety and uptime.\nAgree on next steps in 1 page.\n{% /spotlight %}\n\n---\n\n## Key Terms You Use\n\n{% term_cards title=\"Network Terms\" %}\n- **VLAN** — Virtual Local Area Network. A software-made lane that keeps traffic separate on one switch.\n- **ACL** — Access Control List. A list of allow or block rules between parts of the network.\n- **Guest VLAN** — Network for visitors. It goes to the internet only, not printers or servers.\n- **Voice VLAN** — Network for phones. It keeps calls stable and clear by reducing other traffic.\n- **User VLAN** — Network for staff PCs. It can reach approved internal servers and the internet.\n- **Call control** — The small set of signals phones use to register and set up calls.\n- **Monitoring** — Collecting and reviewing logs that show which ACL rules matched.\n- **Handoff** — Sharing the next step and owner so work continues after the meeting.\n{% /term_cards %}\n\n---\n\n## A Simple Network View\n\nYou use four VLANs.\nYou label them clearly on the diagram.\nYou avoid exposing internal IPs in public slides.\n\n- Guest VLAN: visitors on clinic Wi‑Fi.\n- User VLAN: staff PCs and laptops.\n- Voice VLAN: desk phones.\n- Server VLAN: electronic health and file servers.\n\n{% callout type=\"info\" title=\"Numbers to Remember\" %}\n- Weekly log review: every Friday at 10:00.\n- Diagram update: within 24 hours after any ACL change.\n- Guest devices per day: about 40 on average.\n- Phone call quality target: under 150 ms one-way delay.\n{% /callout %}\n\n---\n\n## How ACL Rules Shape Traffic\n\nYou allow only what the work needs.\nYou block everything else by default.\nYou log important matches.\n\n- Guest VLAN to internet: allow TCP/UDP ports 80 and 443.\n- Guest VLAN to printers or servers: block all.\n- Voice VLAN to call servers: allow call control and media only.\n- User VLAN to servers: allow approved ports by policy.\n\n{% callout type=\"warning\" title=\"Safety First\" %}\nDo not edit ACLs during clinic peak hours, 09:00 to 12:00.\nSchedule changes for 16:00.\nTake a backup 15 minutes before change.\n{% /callout %}\n\n---\n\n## Scenario: Manager Questions\n\nYour manager asks why guests cannot reach printers and why voice has its own VLAN.\nYou answer with clear steps and numbers.\nYou confirm next steps.\n\n{% scenario_walkthrough title=\"Explain Segmentation to Stakeholders\" scenario=\"Guests want to print; phones need stable calls.\" %}\n1. State the purpose: Segmentation protects data and keeps calls stable.\n2. Define terms: A VLAN is a separate lane. An ACL is allow or block rules.\n3. Show layout: Guest, User, Voice, and Server VLANs.\n4. Explain rules: Guests go only to the internet. Guests cannot reach printers or servers.\n5. Explain voice: Phones use the Voice VLAN. Only call control reaches call servers.\n6. Show monitoring: We log ACL matches and review every Friday at 10:00.\n7. Confirm action: I will share a 1-page summary and update the diagram within 24 hours.\n{% /scenario_walkthrough %}\n\n---\n\n## Daily Flow for This Task\n\n{% day_flow title=\"Meeting Flow\" %}\n1. 00:00–05:00 — Read the task goal and current context.\n2. 05:00–10:00 — Collect needed info: VLAN names, ACL rules, monitoring plan.\n3. 10:00–20:00 — Present the diagram and explain rules in plain words.\n4. 20:00–25:00 — Answer safety and uptime questions.\n5. 25:00–30:00 — Agree on next steps and handoff.\n{% /day_flow %}\n\n---\n\n## Do and Don't\n\n{% do_dont title=\"Explaining to a Non-Technical Manager\" %}\n**Do:**\n- Use simple terms and short sentences.\n- Say numbers and times.\n- Tie each rule to risk and value.\n\n**Don't:**\n- Expose internal IPs on public slides.\n- Change ACLs without a backup.\n- Skip the weekly log review.\n{% /do_dont %}\n\n---\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"When do you review ACL logs each week?\" %}\nAnswer using one exact time.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"Practice explaining the rules\" /%}",
+              "description": "Day 1 Orientation Handbook page for a Computer Network Architect explaining VLAN and ACL segmentation to a non-technical manager at NorthRiver Health Clinic."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Explain Segmentation to Stakeholders",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a1",
+                        "image": "https://freesejohnson.com/wp-content/uploads/2018/01/Erlanger_1-500x383.jpg",
+                        "label": "You work at NorthRiver Health Clinic."
+                      },
+                      {
+                        "id": "opt-a2",
+                        "image": "https://www.chalkbeat.org/resizer/v2/LNJLOWMMT5ESHEUEO3GM2IQBY4.jpg?auth=2929ace2ba9a08c98dd91517d3aaa34d532c5dded8e32c3ff57a4b2901523a4e&smart=true&width=377&height=212",
+                        "label": "You work at SouthRiver Dental."
+                      },
+                      {
+                        "id": "opt-a3",
+                        "image": "https://www.chalkbeat.org/resizer/v2/WI37DXLEVJC6BHFUWELZYXIGDA.jpg?auth=123623584f4109c3e15e5a2e9e8b8e17da4c9bdfce6f52ce19e620a4ce86fa2c&quality=85&width=800&height=518",
+                        "label": "You design school wifi only."
+                      },
+                      {
+                        "id": "opt-a4",
+                        "image": "https://images.unsplash.com/photo-1758630737361-ca7532fb5e7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHx0ZWFtJTIwbGVhZGVyJTIwcG9ydHJhaXQlMjBpbGx1c3RyYXRpb24lMjBidXNpbmVzcyUyMHdvcmtwbGFjZXxlbnwwfHx8fDE3NzI5MTQzNTR8MA",
+                        "label": "You work at a factory floor."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-b1",
+                        "image": "https://cdni.iconscout.com/illustration/free/thumb/free-team-leader-presenting-a-sales-overview-chart-illustration-download-in-svg-png-gif-file-formats--analytics-logo-training-learning-business-presentation-illustrations-1785603.png?f=webp",
+                        "label": "Team Lead is Priya Nair."
+                      },
+                      {
+                        "id": "opt-b2",
+                        "image": "https://media.gettyimages.com/id/1192759727/photo/business-meeting-in-a-boardroom.jpg?s=612x612&w=0&k=20&c=X4ujL_88sdIL_RjiRhbQRZNfTBdfPVrTDTHg70QrqDk=",
+                        "label": "Team Lead is Daniel King."
+                      },
+                      {
+                        "id": "opt-b3",
+                        "image": "https://geekbot.com/blog/wp-content/uploads/2019/01/Daily-standup-meeting-ideas1-1400x736.jpg",
+                        "label": "Team Lead is the CTO."
+                      },
+                      {
+                        "id": "opt-b4",
+                        "image": "https://images.storyboard18.com/storyboard18/2026/01/CXO-36-2026-01-db92f492d8de140836367df7458e9a5d-1019x573.jpg?impolicy=website&width=645&height=363",
+                        "label": "No Team Lead is listed."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-b1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-c1",
+                        "image": "https://www.manageengine.com/log-management/images/amazon-vpc-network-access-control-lists-ss1-24.png",
+                        "label": "Review ACL logs Friday at 10:00."
+                      },
+                      {
+                        "id": "opt-c2",
+                        "image": "https://www.zenarmor.com/docs/assets/images/components-of-access-control-list-3b67c3e3bec8dda8a5541d835080a39e.png",
+                        "label": "Review ACL logs Monday at 09:00."
+                      },
+                      {
+                        "id": "opt-c3",
+                        "image": "https://www.pynetlabs.com/wp-content/uploads/2022/10/What-is-Access-Control-List-ACL.jpeg",
+                        "label": "Review ACL logs daily at 16:00."
+                      },
+                      {
+                        "id": "opt-c4",
+                        "image": "https://www.imperva.com/learn/wp-content/uploads/sites/13/2020/02/access-control-list.jpg",
+                        "label": "No ACL log review is needed."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-c1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Read the question. Pick the exact match."
+              },
+              "description": "You check key rules. You use clear recall. You pick the one correct choice."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort ACL Statements: Allow or Block",
+              "content": {
+                "bins": [
+                  {
+                    "id": "allow",
+                    "name": "Allow rules",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EA",
+                    "borderColor": "#0B6E4F",
+                    "description": "These ACL statements let traffic pass for needed work."
+                  },
+                  {
+                    "id": "block",
+                    "name": "Block rules",
+                    "color": "#9B1C1C",
+                    "bgColor": "#FDECEC",
+                    "borderColor": "#9B1C1C",
+                    "description": "These ACL statements stop traffic to protect the network."
+                  },
+                  {
+                    "id": "bestfit",
+                    "name": "Best fit",
+                    "color": "#5C6AC4",
+                    "bgColor": "#EEF0FF",
+                    "borderColor": "#5C6AC4",
+                    "description": "Use this only if the item is not a clear allow or block."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item1",
+                    "name": "Guest VLAN to internet: allow TCP/UDP ports 80 and 443",
+                    "binId": "allow",
+                    "image": "https://www.cisco.com/c/dam/en/us/td/docs/dcn/whitepapers/securing-datacenters-with-microsegmentation-and-vxlan-gpo.docx/_jcr_content/renditions/securing-datacenters-with-microsegmentation-and-vxlan-gpo_21.png"
+                  },
+                  {
+                    "id": "item2",
+                    "name": "Guest VLAN to printers or servers: block all",
+                    "binId": "block",
+                    "image": "https://www.imperva.com/learn/wp-content/uploads/sites/13/2020/02/access-control-list.jpg"
+                  },
+                  {
+                    "id": "item3",
+                    "name": "Voice VLAN to call servers: allow call control and media only",
+                    "binId": "allow",
+                    "image": "https://www.nextiva.com/cdn-cgi/image/width=850,height=478,fit=cover,gravity=auto,format=auto/blog/wp-content/uploads/sites/10/2018/04/VoIP-security-2020.png?resize=768,432"
+                  },
+                  {
+                    "id": "item4",
+                    "name": "User VLAN to servers: allow approved ports by policy",
+                    "binId": "allow",
+                    "image": "https://www.cisco.com/c/dam/en/us/td/docs/dcn/whitepapers/securing-datacenters-with-microsegmentation-and-vxlan-gpo.docx/_jcr_content/renditions/securing-datacenters-with-microsegmentation-and-vxlan-gpo_4.png"
+                  },
+                  {
+                    "id": "item5",
+                    "name": "Block everything else by default",
+                    "binId": "block",
+                    "image": "https://www.pynetlabs.com/wp-content/uploads/2022/10/What-is-Access-Control-List-ACL.jpeg"
+                  },
+                  {
+                    "id": "item6",
+                    "name": "Avoid exposing internal IPs in public slides",
+                    "binId": "bestfit",
+                    "image": "https://www.manageengine.com/log-management/images/amazon-vpc-network-access-control-lists-ss1-24.png"
+                  },
+                  {
+                    "id": "task-3-item-7",
+                    "name": "Why segmentation protects data.",
+                    "binId": "allow",
+                    "image": "VLAN segmentation diagram"
+                  },
+                  {
+                    "id": "task-3-item-8",
+                    "name": "What each VLAN is for.",
+                    "binId": "block",
+                    "image": "ACL example table"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each ACL statement to the right bin.",
+                  "emptyStateMessage": "No items yet. Drag items into bins."
+                },
+                "helpTip": "You use the description panel as your guide. Read each ACL statement. Match it to the Allow rules or Block rules bin. Use Best fit only if Allow or Block does not apply."
+              },
+              "description": "You build confidence with clear rules. You sort each ACL statement. You place each item in Allow rules or Block rules. Then use Best fit if needed."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Designing Secure Networks — Practice: Explain Segmentation to a Manager",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "rubric-effort",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Uses short, clear sentences. Tries even if unsure."
+                  },
+                  {
+                    "id": "rubric-fact1",
+                    "key": "guest_internet",
+                    "weight": 1,
+                    "description": "Says Guest VLAN goes only to internet on 80/443."
+                  },
+                  {
+                    "id": "rubric-fact2",
+                    "key": "guest_blocks",
+                    "weight": 1,
+                    "description": "Says guests cannot reach printers or servers."
+                  },
+                  {
+                    "id": "rubric-fact3",
+                    "key": "voice_purpose",
+                    "weight": 1,
+                    "description": "Says Voice VLAN keeps calls stable; allows call control and media only."
+                  },
+                  {
+                    "id": "rubric-fact4",
+                    "key": "acl_review",
+                    "weight": 1,
+                    "description": "Says Friday at 10:00 for ACL log review."
+                  }
+                ],
+                "persona": {
+                  "name": "Operations Manager Daniel King",
+                  "role": "Operations Manager at NorthRiver Health Clinic",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences and one idea per line.",
+                  "voice": {
+                    "energy": "warm and calm",
+                    "cadence": "steady and patient",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey. I want a clear answer on guests and phones. Why do we limit the Guest VLAN, and how do calls stay clear?",
+                  "setting": "You meet at NorthRiver Health Clinic with Operations Manager Daniel King. You speak in short steps. You avoid internal IPs. You show how rules protect data and keep uptime strong.",
+                  "summary": "You are the network architect. You explain **Segmentation** and key rules in plain words. You focus on the Guest VLAN, printers, servers, the **Voice VLAN**, and your **ACL** monitoring habit."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-guest-internet-only",
+                    "label": "State the Guest VLAN internet‑only rule.",
+                    "description": "Say that the **Guest VLAN** goes only to the internet on ports 80 and 443.",
+                    "completionSignal": "Learner says “Guest VLAN internet only, allow 80 and 443.”"
+                  },
+                  {
+                    "id": "obj-guest-blocks",
+                    "label": "State the block on printers and servers.",
+                    "description": "Say that **ACL** rules block the **Guest VLAN** from printers and servers.",
+                    "completionSignal": "Learner says “Guests are blocked from printers and servers.”"
+                  },
+                  {
+                    "id": "obj-voice-purpose",
+                    "label": "State the Voice VLAN purpose.",
+                    "description": "Say the **Voice VLAN** keeps calls stable and allows only call control and media to call servers.",
+                    "completionSignal": "Learner says “Voice VLAN keeps calls stable; only call control and media allowed.”"
+                  },
+                  {
+                    "id": "obj-acl-review",
+                    "label": "State that you review ACL logs weekly.",
+                    "description": "Say you review **ACL** logs every Friday at 10:00.",
+                    "completionSignal": "Learner says “I review ACL logs every Friday at 10:00.”"
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short role-play to explain VLAN and ACL choices to a non-technical manager at NorthRiver Health Clinic. Friendly coaching with quick wins."
+            }
+          ],
+          "description": "You explain VLAN and ACL choices in plain language to a non‑technical manager."
+        }
+      ],
+      "session": {
+        "goal": "Build core network design skills and practice clear project communication.",
+        "name": "Designing Secure Networks",
+        "role": "Computer Network Architects",
+        "cluster": "Information Technology",
+        "description": "You will plan, document, and explain a safe, fast, and reliable network design."
+      }
+    }
+  }
+}

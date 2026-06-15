@@ -1,0 +1,1880 @@
+{
+  "cluster": "Engineering & Technical",
+  "role": "Calibration Technologist",
+  "variantIndex": 1,
+  "name": "Calibrate, Decide, and Report",
+  "description": "Practice a full calibration workflow: plan work, run checks, decide pass/fail, and report clearly.",
+  "goal": "Help you follow a simple, safe, and complete calibration workflow.",
+  "hasImage": true,
+  "imageUrl": "https://management.org/wp-content/uploads/2024/11/Ethical-Decision-Making-in-the-Workplace.jpg",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T18:00:49.929Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "You set priorities, prepare standards, and make a safe, traceable start.",
+        "name": "Plan the Calibration Day",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Plan the Calibration Day — Orientation Handbook",
+            "markdown": "## Calibrate, Decide, and Report — Day 1 Orientation\n\nWelcome to NorthBridge Metrology Lab. You start as a Calibration Technologist.\n\nYour goal today is simple. You plan the calibration day. You make a safe, traceable start.\n\n{% stat label=\"Session length (minutes)\" value=\"20\" trend=\"up\" /%}\n\n{% role_snapshot title=\"Your Role\" role=\"Calibration Technologist\" purpose=\"Keep instruments accurate, safe, and traceable from the start of day.\" %}\nYou work with Supervisor Priya Nair and Quality Engineer Daniel Ortiz.\n\nYou set priorities, prepare tools, and follow procedures. You make clear handoffs.\n\nYou report in the **CMMS** means Computerized Maintenance Management System. You follow written methods.\n{% /role_snapshot %}\n\n---\n\n## Why This Planning Matters\n\nGood planning prevents mistakes. It protects **traceability** means links to national standards like NIST.\n\nIt saves time for owners. It keeps your lab data audit-ready.\n\nYou also protect tools and parts. You use **ESD** means Electrostatic Discharge controls when needed.\n\n{% term_cards title=\"Key Lab Terms\" %}\n- **CMMS** — Computerized Maintenance Management System. The software with jobs, due dates, and owners.\n- **Traceability** — Links to national standards like NIST that prove accuracy.\n- **Tolerance** — The allowed error range for a measurement.\n- **Standard** — The device you use to check accuracy.\n- **Environmental limits** — The required temperature and humidity range for testing.\n- **Priority** — The order you choose based on risk and due date.\n- **Handoff** — A short update you give to the next person.\n{% /term_cards %}\n\n## What You Do Each Morning\n\nYou start at 8:00. You finish the setup by 8:30.\n\nYou review the **CMMS**. You scan jobs and sort by due date and criticality.\n\nYou check the lab log. The **environmental limits** are 20°C to 24°C and 30% to 60% RH.\n\n{% day_flow title=\"Morning Flow (30 minutes)\" %}\n1. 08:00 — Open CMMS and sort jobs by due date and asset criticality.\n2. 08:10 — Check temperature and humidity logs meet limits.\n3. 08:15 — Inspect each **standard** for damage and sticker date.\n4. 08:20 — Power **standards** that need a 15-minute warm-up.\n5. 08:25 — Lay out leads, adapters, ESD mat, and wrist strap.\n6. 08:30 — Open the written procedure and confirm **tolerance** limits.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Environmental Rule\" %}\nPause work if the lab is out of limits. Record the time and value.\n\nResume when conditions return between 20°C and 24°C and 30% to 60% RH.\n{% /callout %}\n\n## How Decisions Are Made\n\nYou set the **priority** by two things. Due date and asset criticality.\n\nYou only use **standards** with current stickers. The next due date must be in the future.\n\nYou allow warm-up when the method says so. Many DMM **standards** need 15 minutes.\n\n---\n\n## Example Morning: Gauge, DMM, Probe\n\nYou have three assets at 08:00. A pressure gauge, a DMM, and a temperature probe.\n\n- The gauge is due today. The DMM is due in 2 days. The probe is due in 7 days.\n\n- The gauge owner needs it by 10:00. The DMM owner is flexible.\n\n{% scenario_walkthrough title=\"Plan the Calibration Day\" scenario=\"You must plan order and prep\" %}\n1. Choose order: gauge first, DMM second, probe third.\n2. Open CMMS job pages and create work orders for all three.\n3. Check the lab log: 22°C and 45% RH. Within **environmental limits**.\n4. Inspect **standards**: pressure controller sticker due 2027-03-01; DMM **standard** due 2026-11-15.\n5. Power the DMM **standard** at 08:10 for 15 minutes of warm-up.\n6. Gather fittings, leads, and the ESD wrist strap for the first job.\n7. Open the written procedure and highlight **tolerance** and acceptance limits.\n8. Send a handoff note: “Gauge reserved 09:00–09:40. Return by 10:00.”\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Do and Don't for Stickers and Data\" %}\n**Do:**\n- Use **standards** with current calibration stickers.\n- Record as-found data before any adjustment.\n- Stop and notify if a sticker is expired.\n\n**Don't:**\n- Use a **standard** with a missing or expired sticker.\n- Skip warm-up when the method requires it.\n- Start testing before confirming **tolerance**.\n{% /do_dont %}\n\n## Quick Procedure: Open and Sort in CMMS\n\nFollow these steps to start jobs fast.\n\n1. Open CMMS and filter by “Due in 7 days.”\n2. Sort by due date, then mark critical assets with a star.\n3. Open each work order and read the **tolerance** and notes.\n4. Pin the first three jobs to your list.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What humidity range is within environmental limits?\" %}\nAnswer from the numbers above.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"You are ready to begin setup\" /%}",
+            "description": "Day 1 handbook page for Calibration Technologists planning the morning: schedule, environment, standards, warm-up, tolerances, and communication. Includes named people, workplace, concrete numbers, vocabulary, steps, dec"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz — Plan the Calibration Day",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://www.scosarg.com/media/catalog/product/cache/b651487a9880ca73f3ee740c9aa9f44d/l/i/licombiscan.jpg",
+                      "label": "Environmental limits are 20°C–24°C and 30%–60% RH."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://arctic-warriors.com/cdn/shop/files/H41b0188a4a1b4f7c92caedcac03cb2355.webp?v=1708437045",
+                      "label": "Environmental limits are 24°C–28°C and 10%–20% RH."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://www.krellprecision.com/uploads/201919279/small/small-animal-weighing-scale04341951489.jpg",
+                      "label": "Facilities sets limits for shipping, not the lab."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://m.media-amazon.com/images/I/61373VlOoQL.jpg",
+                      "label": "Environmental limits change each afternoon."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://uk.nuby.com/cdn/shop/files/3_4b96082e-bc4f-4d1a-9bef-36bf273fcab6.png?crop=center&format=pjpg&height=650&v=1770219140&width=650",
+                      "label": "You ignore humidity during planning."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://www.timeelectronics.com/ate-bench-calibrators-multimeters/image/s/5065-65-digit-multimeter/5065-digital-multimeter_front.webp",
+                      "label": "Many DMM standards need 15 minutes of warm-up."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://i.ebayimg.com/images/g/rNMAAeSwRg9o1ozY/s-l225.jpg",
+                      "label": "DMM standards never need warm-up time."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://www.timeelectronics.com/multifunction-calibrators/image/s/5051-multifunction-calibration-system/5051plus-multifunction-calibrator_front.webp",
+                      "label": "Only pressure gauges need 15 minutes of warm-up."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://www.timeelectronics.com/calibration-benches/modules/multimeters-and-electrical-testing-modules/image/s/5075b-digital-multimeter-module/5075b-digital-multimeter-module.webp",
+                      "label": "Warm-up takes 45 minutes for all standards."
+                    },
+                    {
+                      "id": "opt-2e",
+                      "image": "https://www.timeelectronics.com/calibration-benches/modules/multimeters-and-electrical-testing-modules/image/s/5065b-digital-multimeter-module/5065b-digital-multimeter-module.webp",
+                      "label": "Warm-up happens after testing starts."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1",
+                      "label": "You use standards with current stickers only."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://7solutions.eu/images/2020/02/17/Calibration_in%20_gas_detection.jpg",
+                      "label": "You may use a standard with a missing sticker."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/500x659/products/1588/1581/1650392621.1280.1280__62504.1666816269.1280.1280__99467.1681407941.jpg?c=1",
+                      "label": "Production sets stickers after testing."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/500x659/products/762/1063/17152455__41077.1533674006__79616.1679333900.png?c=1",
+                      "label": "Only DMM standards need stickers."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can peek at the handbook panel. Answer what it says, word for word."
+            },
+            "description": "You check key facts. You recall one fact per question. You build confidence."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Start-of-Day Actions",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-planning",
+                  "name": "Planning actions",
+                  "color": "#0B7285",
+                  "bgColor": "#E6F4F7",
+                  "borderColor": "#0B7285",
+                  "description": "You plan work in the **CMMS**, set **priority**, and share timing."
+                },
+                {
+                  "id": "bin-setup",
+                  "name": "Setup checks",
+                  "color": "#2B8A3E",
+                  "bgColor": "#E9F7EE",
+                  "borderColor": "#2B8A3E",
+                  "description": "You check **environmental limits**, stickers, warm-up, and needed gear."
+                },
+                {
+                  "id": "task-1-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-1",
+                  "name": "Open CMMS and sort jobs by due date and asset criticality",
+                  "binId": "bin-planning",
+                  "image": "https://cdn.prod.website-files.com/637491fa6c6243bcab0d4fce/67acc565127a11f65b6f64dc_ai-powered-cmms-maintenance-software.webp"
+                },
+                {
+                  "id": "item-2",
+                  "name": "Notify the asset owner with a clear time window",
+                  "binId": "bin-planning",
+                  "image": "https://www.clickmaint.com/hs-fs/hubfs/Click-Maint/software/work-order-software/work-order-management-feature-screenshot.webp?width=1200&height=792&name=work-order-software-work-order-management-feature-screenshot.webp"
+                },
+                {
+                  "id": "item-3",
+                  "name": "Open the written procedure and confirm tolerance and acceptance limits",
+                  "binId": "bin-planning",
+                  "image": "https://cdn.prod.website-files.com/61b9653424ac8d065acfd5f0/64260f914154be223016bbcf_633e5c945cff56ab5390394f_intake.png"
+                },
+                {
+                  "id": "item-4",
+                  "name": "Check temperature and humidity logs meet environmental limits",
+                  "binId": "bin-setup",
+                  "image": "https://ichef.bbci.co.uk/news/480/cpsprodpb/63b6/live/a5568700-6237-11f0-95b1-6318e9091eec.jpg.webp"
+                },
+                {
+                  "id": "item-5",
+                  "name": "Inspect each standard for damage and sticker date",
+                  "binId": "bin-setup",
+                  "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1"
+                },
+                {
+                  "id": "item-6",
+                  "name": "Power standards that need a 15-minute warm-up",
+                  "binId": "bin-setup",
+                  "image": "https://m.media-amazon.com/images/I/41aSwqFU1AL.jpg"
+                },
+                {
+                  "id": "item-7",
+                  "name": "Lay out leads, adapters, ESD mat, and wrist strap",
+                  "binId": "bin-setup",
+                  "image": "https://elimstat.com/wp-content/uploads/2017/12/Grounding-Nylon-ESD-Wrist-Straps.jpg"
+                },
+                {
+                  "id": "task-1-item-8",
+                  "name": "Safety and ESD setup.",
+                  "binId": "bin-setup",
+                  "image": "CMMS schedule screen"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item to the right bin.",
+                "emptyStateMessage": "No items to sort."
+              },
+              "helpTip": "Why: This keeps work safe and smooth. What: Sort items into Planning actions or Setup checks. How: Drag each exact term to the right bin."
+            },
+            "description": "You build a safe, traceable start. Sort each item by when you do it: during planning or during setup checks."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice Conversation — Plan the Calibration Day",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner responds to each cue, even if unsure."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_fact",
+                  "weight": 1,
+                  "description": "States the specific rule or number from the description."
+                },
+                {
+                  "id": "r3",
+                  "key": "support_first",
+                  "weight": 1,
+                  "description": "Shares purpose first, then the step, then how to do it."
+                },
+                {
+                  "id": "r4",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Keeps sentences short and concrete."
+                }
+              ],
+              "persona": {
+                "name": "Supervisor Priya Nair",
+                "role": "Supervisor",
+                "style": "Warm, patient coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Morning. We will walk through your start-of-day plan.",
+                "setting": "NorthBridge Metrology Lab, 08:00 to 08:30 morning planning window.",
+                "summary": "You plan work for three assets. You set priorities, check environment, and prepare standards. You follow the written procedure and protect traceability."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State CMMS sort rule",
+                  "description": "State you sort **CMMS** jobs by due date and criticality.",
+                  "completionSignal": "Learner says: “I sort CMMS jobs by due date and criticality.”"
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State sticker check",
+                  "description": "State you verify **standards** have current stickers before use.",
+                  "completionSignal": "Learner says: “I verify standard stickers are current.”"
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State environment review",
+                  "description": "State you review **environmental limits** of 20°C–24°C and 30%–60% RH before testing.",
+                  "completionSignal": "Learner says: “I review environmental limits 20°C–24°C and 30%–60% RH.”"
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step",
+                  "description": "Choose the best next step for planning the day: open the written procedure and confirm **tolerance** limits before testing.",
+                  "completionSignal": "Learner says: “Open the written procedure and confirm tolerance limits.”"
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short, friendly role-play to practice morning planning steps for Calibration Technologists at NorthBridge Metrology Lab."
+          }
+        ],
+        "description": "You plan work in the morning. You set up tools and standards the right way."
+      },
+      {
+        "goal": "You follow the method, avoid over-range, and record clear data.",
+        "name": "Run a Basic Calibration",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Calibrate, Decide, and Report — Day 1 Orientation",
+            "markdown": "# Calibrate, Decide, and Report — Day 1 Orientation\n\n{% stat label=\"Session length (reading)\" value=\"3–5 minutes\" trend=\"up\" /%}\n\n## Your Role at NorthBridge Metrology Lab\n\n{% role_snapshot title=\"Your Role\" role=\"Entry-Level Calibration Technologist\" purpose=\"Compare instruments to a known standard and decide pass or fail\" %}\nYou work at NorthBridge Metrology Lab in Bay 3.\nYou report to Senior Technologist Priya Desai.\nQuality Manager Carlos Rivera reviews your reports.\n{% /role_snapshot %}\n\nYou make measurements trustworthy. This supports safe work and clear decisions.\n\nYou test instruments against a known standard. You then decide pass or fail.\n\nYou follow a simple workflow. This reduces mistakes and saves time.\n\n---\n\n## Key Terms You Will Use Today\n\n{% term_cards title=\"Calibration Vocabulary\" %}\n- **Calibration Technologists** — Technicians who compare instruments to a known standard and record results.\n- **As-found** — Data before any adjustment. You record it first at every test point.\n- **As-left** — Data after any allowed adjustment. You record it last.\n- **Tolerance** — The allowed error range. You compare error to this limit.\n- **OOT** — Out of tolerance. The error is larger than the tolerance.\n- **Label** — The sticker with the date and the next due date.\n- **Priority** — The order you do jobs. Rush items go first.\n- **Handoff** — The short note you give when you pass work to someone.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Why order matters\" %}\nYou record **As-found** before any change.\nThis shows true incoming performance.\nYou record **As-left** only after allowed adjustment.\n{% /callout %}\n\n---\n\n## A Typical Bench Calibration Block\n\n{% day_flow title=\"Pressure Gauge, 0–100 psi — Morning Block\" %}\n1. 08:00 — Confirm instrument ID and serial number match the work order.\n2. 08:05 — Verify the standard ID, due date, and 0–100 psi range.\n3. 08:10 — Connect fittings. Do not exceed 100 psi.\n4. 08:15 — Apply 0, 25, 50, 75, 100 psi. Wait for stability.\n5. 08:35 — Record **As-found** readings for five points.\n6. 08:45 — Compare errors to ±1 psi **Tolerance**.\n7. 08:50 — Adjust only if the method allows adjustment.\n8. 09:00 — Record **As-left** data and apply the **Label**.\n{% /day_flow %}\n\n{% spotlight title=\"The main goal\" eyebrow=\"Focus first\" %}\nYou follow the method, avoid over-range, and record clear data.\n{% /spotlight %}\n\n---\n\n## Explain → Example → Ask\n\nYou confirm identity first. This prevents mix-ups and wrong data.\n\nExample: Work order shows Asset ID PG-231 and Serial SN-7782.\nYou check the gauge tag. Both numbers must match the sheet.\n\nAsk: What two numbers do you match before testing?\n\nYou verify the standard next. This protects traceability and accuracy.\n\nExample: Standard ID PS-410 is due on 2026-06-30.\nIt covers 0–150 psi, so your 0–100 psi job is within range.\n\nAsk: What date proves the standard is in date?\n\nYou record **As-found** data first at all points. This shows incoming error.\n\nExample: At 50 psi setpoint, the gauge reads 49 psi.\nThe error is −1 psi. This is inside ±1 psi **Tolerance**.\n\nAsk: Is −1 psi within ±1 psi **Tolerance**?\n\n---\n\n## Step-by-Step: Run a Basic Calibration\n\n{% scenario_walkthrough title=\"Bench Calibration of a 0–100 psi Gauge\" scenario=\"Five points: 0, 25, 50, 75, 100 psi. Tolerance is ±1 psi.\" %}\n1. Confirm instrument ID and serial number match the work order.\n2. Verify the standard ID, due date, and needed range.\n3. Connect the gauge to the standard with the correct fittings.\n4. Apply the first test point and wait for a stable reading for 10 seconds.\n5. Record **As-found** readings for all five points, then compare errors to **Tolerance**.\n{% /scenario_walkthrough %}\n\nIf any point is **OOT**, you stop and follow the method.\nYou only adjust when the method allows adjustment.\nYou record **As-left** after any allowed adjustment.\n\n{% do_dont title=\"Over-Range and Recording\" %}\n**Do:**\n- Keep pressure at or below 100 psi.\n- Wait for a stable reading for 10 seconds.\n- Write **As-found** before any adjustment.\n\n**Don't:**\n- Exceed 100 psi, even by 1 psi.\n- Skip the error vs **Tolerance** check.\n- Change settings before you record **As-found**.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Safety and documentation\" %}\nCapture environment if the method requires it.\nSign or initial the data sheet when complete.\nInclude the standard ID on the data sheet.\n{% /callout %}\n\n---\n\n## Decide, Label, and Handoff\n\nYou decide pass or fail by comparing error to **Tolerance** at each point.\nA pass means every point is within ±1 psi.\nA fail means one or more points are **OOT**.\n\nYou apply the **Label** on the case side.\nWrite the date, your initials, and the next due date 12 months out.\nExample: Calibrated 2026-03-09, Due 2027-03-09.\n\nWrite a clear **Handoff** to Quality Manager Carlos Rivera.\nState pass or fail, points checked, and any notes.\nAdd your name and time, like 09:15.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What data do you record first: As-found or As-left?\" %}\nThink about the order. Answer with one word.\n{% /checkpoint %}",
+            "description": "Day 1 handbook for Entry-Level Calibration Technologists running a basic bench calibration on a 0–100 psi pressure gauge, with clear steps, decisions, numbers, and defined vocabulary."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz — Run a Basic Calibration",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://www.garbermetrology.com/wp-content/uploads/2023/02/Pressure-Vacuum-500x500-1.jpg",
+                      "label": "Gauge range is 0–100 psi."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://www.timeelectronics.com/ate-bench-calibrators-multimeters/image/s/5065-65-digit-multimeter/5065-digital-multimeter_front.webp",
+                      "label": "Gauge range is 0–150 psi."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://www.timeelectronics.com/multifunction-calibrators/image/s/5051-multifunction-calibration-system/5051plus-multifunction-calibrator_front.webp",
+                      "label": "Only electricians set the range."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://www.machmall.com/images/store/439193/item/Instrument%20Panel%20Cluster%20(1).JPG_t.JPG",
+                      "label": "Range changes during testing."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://blog.ashcroft.com/hs-fs/hubfs/Repost-ISO17025%EF%80%A2NIST_BLOG_V1.jpg?width=1600&height=534&name=Repost-ISO17025%EF%80%A2NIST_BLOG_V1.jpg",
+                      "label": "Range is not limited."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://www.machmall.com/images/store/439193/item/Instrument%20Panel%20Cluster%20(4).JPG_t.JPG",
+                      "label": "You test five points."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://www.timeelectronics.com/calibration-benches/modules/multimeters-and-electrical-testing-modules/image/s/5075b-digital-multimeter-module/5075b-digital-multimeter-module.webp",
+                      "label": "You test three points."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://www.timeelectronics.com/ate-bench-calibrators-multimeters/image/s/5065-65-digit-multimeter/5065-digital-multimeter_front.webp",
+                      "label": "Maintenance sets the points."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://i.ebayimg.com/images/g/rNMAAeSwRg9o1ozY/s-l225.jpg",
+                      "label": "Points are random each day."
+                    },
+                    {
+                      "id": "opt-2e",
+                      "image": "https://www.timeelectronics.com/multifunction-calibrators/image/s/5051-multifunction-calibration-system/5051plus-multifunction-calibrator_front.webp",
+                      "label": "You test until noon only."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://kodiakcontrols.com/wp-content/uploads/2023/11/Certify-your-Pressure-Gauge-scaled.jpg",
+                      "label": "Tolerance is ±1 psi."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://www.garbermetrology.com/wp-content/uploads/2023/02/Pressure-Vacuum-500x500-1.jpg",
+                      "label": "Tolerance is ±2 psi."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://data2.elsmar.com/attachments/15/15477-8284e676d4580f045bfdaa07163acd03.jpg?hash=goTmdtRYDw",
+                      "label": "Safety sets tolerance daily."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://blog.ashcroft.com/hs-fs/hubfs/Repost-ISO17025%EF%80%A2NIST_BLOG_V1.jpg?width=1600&height=534&name=Repost-ISO17025%EF%80%A2NIST_BLOG_V1.jpg",
+                      "label": "Tolerance uses percent only."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Look for exact words and numbers."
+            },
+            "description": "You just read the guide. Now check key facts. Each question has one correct answer. Trust what you saw. Keep answers short and sure."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Bench Steps: As-found vs As-left",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-as-found",
+                  "name": "As-found steps",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EE",
+                  "borderColor": "#0B6E4F",
+                  "description": "Steps you do and record before any adjustment."
+                },
+                {
+                  "id": "bin-as-left",
+                  "name": "As-left steps",
+                  "color": "#274690",
+                  "bgColor": "#E8F0FF",
+                  "borderColor": "#274690",
+                  "description": "Steps you do and record after any allowed adjustment."
+                },
+                {
+                  "id": "task-2-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-record-as-found-five-points",
+                  "name": "Record As-found readings for five points",
+                  "binId": "bin-as-found",
+                  "image": "https://www.timeelectronics.com/calibration-benches/modules/multimeters-and-electrical-testing-modules/image/s/5075b-digital-multimeter-module/5075b-digital-multimeter-module.webp"
+                },
+                {
+                  "id": "item-wait-10-seconds-stability",
+                  "name": "Wait for a stable reading for 10 seconds",
+                  "binId": "bin-as-found",
+                  "image": "https://focuskeeper.co/glossary/wp-content/uploads/2024/10/stopwatch-for-work-1024x682.jpg"
+                },
+                {
+                  "id": "item-compare-errors-to-tolerance",
+                  "name": "Compare errors to ±1 psi Tolerance",
+                  "binId": "bin-as-found",
+                  "image": "https://circuitdigest.com/sites/default/files/inlineimages/calibrating-weight-sensor.jpg"
+                },
+                {
+                  "id": "item-record-as-left-data",
+                  "name": "Record As-left data",
+                  "binId": "bin-as-left",
+                  "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1"
+                },
+                {
+                  "id": "item-apply-label-next-due-date",
+                  "name": "Apply the Label with the next due date",
+                  "binId": "bin-as-left",
+                  "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1"
+                },
+                {
+                  "id": "item-adjust-if-method-allows",
+                  "name": "Adjust only if the method allows adjustment",
+                  "binId": "bin-as-left",
+                  "image": "https://www.timeelectronics.com/multifunction-calibrators/image/s/5051-multifunction-calibration-system/5051plus-multifunction-calibrator_front.webp"
+                },
+                {
+                  "id": "task-2-item-7",
+                  "name": "Instrument identification.",
+                  "binId": "bin-as-found",
+                  "image": "bench pressure calibrator with gauge"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "As-found before adjustment.",
+                  "binId": "bin-as-left",
+                  "image": "as-found as-left data sheet"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sort",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "This keeps data clear. Sort each step into the right phase. Use the reference panel if needed."
+            },
+            "description": "You practice the correct order. You sort steps into As-found or As-left. This builds safe habits."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Calibrate, Decide, and Report — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 10,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner gives a clear attempt on each turn."
+                },
+                {
+                  "id": "r2",
+                  "key": "fact_order",
+                  "weight": 1,
+                  "description": "Learner says **As-found** before any adjustment."
+                },
+                {
+                  "id": "r3",
+                  "key": "tolerance",
+                  "weight": 1,
+                  "description": "Learner says compare error to ±1 psi **Tolerance**."
+                },
+                {
+                  "id": "r4",
+                  "key": "label_due",
+                  "weight": 1,
+                  "description": "Learner says apply **Label** with next due date 12 months out."
+                },
+                {
+                  "id": "r5",
+                  "key": "next_step",
+                  "weight": 1,
+                  "description": "Learner gives a correct next step from the workflow."
+                }
+              ],
+              "persona": {
+                "name": "Senior Technologist Priya Desai",
+                "role": "Senior Technologist, NorthBridge Metrology Lab — Bay 3",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Use support-first order: purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, I am here at the bench with you in Bay 3. We run a basic pressure gauge calibration today. I will ask short questions that match the steps you read.",
+                "setting": "NorthBridge Metrology Lab, Bay 3. Quality Manager Carlos Rivera reviews your reports. We work on a 0–100 psi gauge with five points: 0, 25, 50, 75, 100 psi. Tolerance is ±1 psi.",
+                "summary": "You practice a simple bench calibration. You recall the order, the points, the limit, and the pass or fail rule. You keep data clear. You avoid over-range."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State you record As-found before any adjustment.",
+                  "description": "Say you record **As-found** first at every point.",
+                  "completionSignal": "Learner states: Record As-found before any adjustment."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State you compare errors to tolerance to decide pass or fail.",
+                  "description": "Say you compare error to ±1 psi **Tolerance** for pass or fail.",
+                  "completionSignal": "Learner states: Compare error to tolerance to decide pass or fail."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State you apply a calibration label with next due date.",
+                  "description": "Say you apply a **Label** with the next due date 12 months out.",
+                  "completionSignal": "Learner states: Apply label with next due date 12 months out."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for run a basic calibration.",
+                  "description": "Say the next correct step in the basic workflow from the scene.",
+                  "completionSignal": "Learner states a correct next step from the listed workflow."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short coaching chat to practice the basic calibration workflow for a 0–100 psi pressure gauge. You recall key facts and steps from the Day 1 orientation."
+          }
+        ],
+        "description": "You run a simple bench calibration. You record as-found and as-left data."
+      },
+      {
+        "goal": "You follow the method, avoid over-range, and record clear data.",
+        "name": "Run a Basic Calibration",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Calibrate, Decide, and Report — Day 1 Orientation",
+            "markdown": "# Calibrate, Decide, and Report — Day 1 Orientation\n\n{% stat label=\"Session length (reading)\" value=\"3–5 minutes\" trend=\"up\" /%}\n\n## Your Role at NorthBridge Metrology Lab\n\n{% role_snapshot title=\"Your Role\" role=\"Entry-Level Calibration Technologist\" purpose=\"Compare instruments to a known standard and decide pass or fail\" %}\nYou work at NorthBridge Metrology Lab in Bay 3.\nYou report to Senior Technologist Priya Desai.\nQuality Manager Carlos Rivera reviews your reports.\n{% /role_snapshot %}\n\nYou make measurements trustworthy. This supports safe work and clear decisions.\n\nYou test instruments against a known standard. You then decide pass or fail.\n\nYou follow a simple workflow. This reduces mistakes and saves time.\n\n---\n\n## Key Terms You Will Use Today\n\n{% term_cards title=\"Calibration Vocabulary\" %}\n- **Calibration Technologists** — Technicians who compare instruments to a known standard and record results.\n- **As-found** — Data before any adjustment. You record it first at every test point.\n- **As-left** — Data after any allowed adjustment. You record it last.\n- **Tolerance** — The allowed error range. You compare error to this limit.\n- **OOT** — Out of tolerance. The error is larger than the tolerance.\n- **Label** — The sticker with the date and the next due date.\n- **Priority** — The order you do jobs. Rush items go first.\n- **Handoff** — The short note you give when you pass work to someone.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Why order matters\" %}\nYou record **As-found** before any change.\nThis shows true incoming performance.\nYou record **As-left** only after allowed adjustment.\n{% /callout %}\n\n---\n\n## A Typical Bench Calibration Block\n\n{% day_flow title=\"Pressure Gauge, 0–100 psi — Morning Block\" %}\n1. 08:00 — Confirm instrument ID and serial number match the work order.\n2. 08:05 — Verify the standard ID, due date, and 0–100 psi range.\n3. 08:10 — Connect fittings. Do not exceed 100 psi.\n4. 08:15 — Apply 0, 25, 50, 75, 100 psi. Wait for stability.\n5. 08:35 — Record **As-found** readings for five points.\n6. 08:45 — Compare errors to ±1 psi **Tolerance**.\n7. 08:50 — Adjust only if the method allows adjustment.\n8. 09:00 — Record **As-left** data and apply the **Label**.\n{% /day_flow %}\n\n{% spotlight title=\"The main goal\" eyebrow=\"Focus first\" %}\nYou follow the method, avoid over-range, and record clear data.\n{% /spotlight %}\n\n---\n\n## Explain → Example → Ask\n\nYou confirm identity first. This prevents mix-ups and wrong data.\n\nExample: Work order shows Asset ID PG-231 and Serial SN-7782.\nYou check the gauge tag. Both numbers must match the sheet.\n\nAsk: What two numbers do you match before testing?\n\nYou verify the standard next. This protects traceability and accuracy.\n\nExample: Standard ID PS-410 is due on 2026-06-30.\nIt covers 0–150 psi, so your 0–100 psi job is within range.\n\nAsk: What date proves the standard is in date?\n\nYou record **As-found** data first at all points. This shows incoming error.\n\nExample: At 50 psi setpoint, the gauge reads 49 psi.\nThe error is −1 psi. This is inside ±1 psi **Tolerance**.\n\nAsk: Is −1 psi within ±1 psi **Tolerance**?\n\n---\n\n## Step-by-Step: Run a Basic Calibration\n\n{% scenario_walkthrough title=\"Bench Calibration of a 0–100 psi Gauge\" scenario=\"Five points: 0, 25, 50, 75, 100 psi. Tolerance is ±1 psi.\" %}\n1. Confirm instrument ID and serial number match the work order.\n2. Verify the standard ID, due date, and needed range.\n3. Connect the gauge to the standard with the correct fittings.\n4. Apply the first test point and wait for a stable reading for 10 seconds.\n5. Record **As-found** readings for all five points, then compare errors to **Tolerance**.\n{% /scenario_walkthrough %}\n\nIf any point is **OOT**, you stop and follow the method.\nYou only adjust when the method allows adjustment.\nYou record **As-left** after any allowed adjustment.\n\n{% do_dont title=\"Over-Range and Recording\" %}\n**Do:**\n- Keep pressure at or below 100 psi.\n- Wait for a stable reading for 10 seconds.\n- Write **As-found** before any adjustment.\n\n**Don't:**\n- Exceed 100 psi, even by 1 psi.\n- Skip the error vs **Tolerance** check.\n- Change settings before you record **As-found**.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Safety and documentation\" %}\nCapture environment if the method requires it.\nSign or initial the data sheet when complete.\nInclude the standard ID on the data sheet.\n{% /callout %}\n\n---\n\n## Decide, Label, and Handoff\n\nYou decide pass or fail by comparing error to **Tolerance** at each point.\nA pass means every point is within ±1 psi.\nA fail means one or more points are **OOT**.\n\nYou apply the **Label** on the case side.\nWrite the date, your initials, and the next due date 12 months out.\nExample: Calibrated 2026-03-09, Due 2027-03-09.\n\nWrite a clear **Handoff** to Quality Manager Carlos Rivera.\nState pass or fail, points checked, and any notes.\nAdd your name and time, like 09:15.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What data do you record first: As-found or As-left?\" %}\nThink about the order. Answer with one word.\n{% /checkpoint %}",
+            "description": "Day 1 handbook for Entry-Level Calibration Technologists running a basic bench calibration on a 0–100 psi pressure gauge, with clear steps, decisions, numbers, and defined vocabulary."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz — Run a Basic Calibration",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://www.garbermetrology.com/wp-content/uploads/2023/02/Pressure-Vacuum-500x500-1.jpg",
+                      "label": "Gauge range is 0–100 psi."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://www.timeelectronics.com/ate-bench-calibrators-multimeters/image/s/5065-65-digit-multimeter/5065-digital-multimeter_front.webp",
+                      "label": "Gauge range is 0–150 psi."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://www.timeelectronics.com/multifunction-calibrators/image/s/5051-multifunction-calibration-system/5051plus-multifunction-calibrator_front.webp",
+                      "label": "Only electricians set the range."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://www.machmall.com/images/store/439193/item/Instrument%20Panel%20Cluster%20(1).JPG_t.JPG",
+                      "label": "Range changes during testing."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://blog.ashcroft.com/hs-fs/hubfs/Repost-ISO17025%EF%80%A2NIST_BLOG_V1.jpg?width=1600&height=534&name=Repost-ISO17025%EF%80%A2NIST_BLOG_V1.jpg",
+                      "label": "Range is not limited."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://www.machmall.com/images/store/439193/item/Instrument%20Panel%20Cluster%20(4).JPG_t.JPG",
+                      "label": "You test five points."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://www.timeelectronics.com/calibration-benches/modules/multimeters-and-electrical-testing-modules/image/s/5075b-digital-multimeter-module/5075b-digital-multimeter-module.webp",
+                      "label": "You test three points."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://www.timeelectronics.com/ate-bench-calibrators-multimeters/image/s/5065-65-digit-multimeter/5065-digital-multimeter_front.webp",
+                      "label": "Maintenance sets the points."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://i.ebayimg.com/images/g/rNMAAeSwRg9o1ozY/s-l225.jpg",
+                      "label": "Points are random each day."
+                    },
+                    {
+                      "id": "opt-2e",
+                      "image": "https://www.timeelectronics.com/multifunction-calibrators/image/s/5051-multifunction-calibration-system/5051plus-multifunction-calibrator_front.webp",
+                      "label": "You test until noon only."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://kodiakcontrols.com/wp-content/uploads/2023/11/Certify-your-Pressure-Gauge-scaled.jpg",
+                      "label": "Tolerance is ±1 psi."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://www.garbermetrology.com/wp-content/uploads/2023/02/Pressure-Vacuum-500x500-1.jpg",
+                      "label": "Tolerance is ±2 psi."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://data2.elsmar.com/attachments/15/15477-8284e676d4580f045bfdaa07163acd03.jpg?hash=goTmdtRYDw",
+                      "label": "Safety sets tolerance daily."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://blog.ashcroft.com/hs-fs/hubfs/Repost-ISO17025%EF%80%A2NIST_BLOG_V1.jpg?width=1600&height=534&name=Repost-ISO17025%EF%80%A2NIST_BLOG_V1.jpg",
+                      "label": "Tolerance uses percent only."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Look for exact words and numbers."
+            },
+            "description": "You just read the guide. Now check key facts. Each question has one correct answer. Trust what you saw. Keep answers short and sure."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Bench Steps: As-found vs As-left",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-as-found",
+                  "name": "As-found steps",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EE",
+                  "borderColor": "#0B6E4F",
+                  "description": "Steps you do and record before any adjustment."
+                },
+                {
+                  "id": "bin-as-left",
+                  "name": "As-left steps",
+                  "color": "#274690",
+                  "bgColor": "#E8F0FF",
+                  "borderColor": "#274690",
+                  "description": "Steps you do and record after any allowed adjustment."
+                },
+                {
+                  "id": "task-2-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-record-as-found-five-points",
+                  "name": "Record As-found readings for five points",
+                  "binId": "bin-as-found",
+                  "image": "https://www.timeelectronics.com/calibration-benches/modules/multimeters-and-electrical-testing-modules/image/s/5075b-digital-multimeter-module/5075b-digital-multimeter-module.webp"
+                },
+                {
+                  "id": "item-wait-10-seconds-stability",
+                  "name": "Wait for a stable reading for 10 seconds",
+                  "binId": "bin-as-found",
+                  "image": "https://focuskeeper.co/glossary/wp-content/uploads/2024/10/stopwatch-for-work-1024x682.jpg"
+                },
+                {
+                  "id": "item-compare-errors-to-tolerance",
+                  "name": "Compare errors to ±1 psi Tolerance",
+                  "binId": "bin-as-found",
+                  "image": "https://circuitdigest.com/sites/default/files/inlineimages/calibrating-weight-sensor.jpg"
+                },
+                {
+                  "id": "item-record-as-left-data",
+                  "name": "Record As-left data",
+                  "binId": "bin-as-left",
+                  "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1"
+                },
+                {
+                  "id": "item-apply-label-next-due-date",
+                  "name": "Apply the Label with the next due date",
+                  "binId": "bin-as-left",
+                  "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1"
+                },
+                {
+                  "id": "item-adjust-if-method-allows",
+                  "name": "Adjust only if the method allows adjustment",
+                  "binId": "bin-as-left",
+                  "image": "https://www.timeelectronics.com/multifunction-calibrators/image/s/5051-multifunction-calibration-system/5051plus-multifunction-calibrator_front.webp"
+                },
+                {
+                  "id": "task-2-item-7",
+                  "name": "Instrument identification.",
+                  "binId": "bin-as-found",
+                  "image": "bench pressure calibrator with gauge"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "As-found before adjustment.",
+                  "binId": "bin-as-left",
+                  "image": "as-found as-left data sheet"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sort",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "This keeps data clear. Sort each step into the right phase. Use the reference panel if needed."
+            },
+            "description": "You practice the correct order. You sort steps into As-found or As-left. This builds safe habits."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Calibrate, Decide, and Report — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 10,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner gives a clear attempt on each turn."
+                },
+                {
+                  "id": "r2",
+                  "key": "fact_order",
+                  "weight": 1,
+                  "description": "Learner says **As-found** before any adjustment."
+                },
+                {
+                  "id": "r3",
+                  "key": "tolerance",
+                  "weight": 1,
+                  "description": "Learner says compare error to ±1 psi **Tolerance**."
+                },
+                {
+                  "id": "r4",
+                  "key": "label_due",
+                  "weight": 1,
+                  "description": "Learner says apply **Label** with next due date 12 months out."
+                },
+                {
+                  "id": "r5",
+                  "key": "next_step",
+                  "weight": 1,
+                  "description": "Learner gives a correct next step from the workflow."
+                }
+              ],
+              "persona": {
+                "name": "Senior Technologist Priya Desai",
+                "role": "Senior Technologist, NorthBridge Metrology Lab — Bay 3",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Use support-first order: purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, I am here at the bench with you in Bay 3. We run a basic pressure gauge calibration today. I will ask short questions that match the steps you read.",
+                "setting": "NorthBridge Metrology Lab, Bay 3. Quality Manager Carlos Rivera reviews your reports. We work on a 0–100 psi gauge with five points: 0, 25, 50, 75, 100 psi. Tolerance is ±1 psi.",
+                "summary": "You practice a simple bench calibration. You recall the order, the points, the limit, and the pass or fail rule. You keep data clear. You avoid over-range."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State you record As-found before any adjustment.",
+                  "description": "Say you record **As-found** first at every point.",
+                  "completionSignal": "Learner states: Record As-found before any adjustment."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State you compare errors to tolerance to decide pass or fail.",
+                  "description": "Say you compare error to ±1 psi **Tolerance** for pass or fail.",
+                  "completionSignal": "Learner states: Compare error to tolerance to decide pass or fail."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State you apply a calibration label with next due date.",
+                  "description": "Say you apply a **Label** with the next due date 12 months out.",
+                  "completionSignal": "Learner states: Apply label with next due date 12 months out."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for run a basic calibration.",
+                  "description": "Say the next correct step in the basic workflow from the scene.",
+                  "completionSignal": "Learner states a correct next step from the listed workflow."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short coaching chat to practice the basic calibration workflow for a 0–100 psi pressure gauge. You recall key facts and steps from the Day 1 orientation."
+          }
+        ],
+        "description": "You run a simple bench calibration. You record as-found and as-left data."
+      }
+    ],
+    "session": {
+      "goal": "Help you follow a simple, safe, and complete calibration workflow.",
+      "name": "Calibrate, Decide, and Report",
+      "role": "Calibration Technologists",
+      "cluster": "Engineering & Technical",
+      "description": "Practice a full calibration workflow: plan work, run checks, decide pass/fail, and report clearly."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T18:00:49.929Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "You set priorities, prepare standards, and make a safe, traceable start.",
+          "name": "Plan the Calibration Day",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Plan the Calibration Day — Orientation Handbook",
+              "markdown": "## Calibrate, Decide, and Report — Day 1 Orientation\n\nWelcome to NorthBridge Metrology Lab. You start as a Calibration Technologist.\n\nYour goal today is simple. You plan the calibration day. You make a safe, traceable start.\n\n{% stat label=\"Session length (minutes)\" value=\"20\" trend=\"up\" /%}\n\n{% role_snapshot title=\"Your Role\" role=\"Calibration Technologist\" purpose=\"Keep instruments accurate, safe, and traceable from the start of day.\" %}\nYou work with Supervisor Priya Nair and Quality Engineer Daniel Ortiz.\n\nYou set priorities, prepare tools, and follow procedures. You make clear handoffs.\n\nYou report in the **CMMS** means Computerized Maintenance Management System. You follow written methods.\n{% /role_snapshot %}\n\n---\n\n## Why This Planning Matters\n\nGood planning prevents mistakes. It protects **traceability** means links to national standards like NIST.\n\nIt saves time for owners. It keeps your lab data audit-ready.\n\nYou also protect tools and parts. You use **ESD** means Electrostatic Discharge controls when needed.\n\n{% term_cards title=\"Key Lab Terms\" %}\n- **CMMS** — Computerized Maintenance Management System. The software with jobs, due dates, and owners.\n- **Traceability** — Links to national standards like NIST that prove accuracy.\n- **Tolerance** — The allowed error range for a measurement.\n- **Standard** — The device you use to check accuracy.\n- **Environmental limits** — The required temperature and humidity range for testing.\n- **Priority** — The order you choose based on risk and due date.\n- **Handoff** — A short update you give to the next person.\n{% /term_cards %}\n\n## What You Do Each Morning\n\nYou start at 8:00. You finish the setup by 8:30.\n\nYou review the **CMMS**. You scan jobs and sort by due date and criticality.\n\nYou check the lab log. The **environmental limits** are 20°C to 24°C and 30% to 60% RH.\n\n{% day_flow title=\"Morning Flow (30 minutes)\" %}\n1. 08:00 — Open CMMS and sort jobs by due date and asset criticality.\n2. 08:10 — Check temperature and humidity logs meet limits.\n3. 08:15 — Inspect each **standard** for damage and sticker date.\n4. 08:20 — Power **standards** that need a 15-minute warm-up.\n5. 08:25 — Lay out leads, adapters, ESD mat, and wrist strap.\n6. 08:30 — Open the written procedure and confirm **tolerance** limits.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Environmental Rule\" %}\nPause work if the lab is out of limits. Record the time and value.\n\nResume when conditions return between 20°C and 24°C and 30% to 60% RH.\n{% /callout %}\n\n## How Decisions Are Made\n\nYou set the **priority** by two things. Due date and asset criticality.\n\nYou only use **standards** with current stickers. The next due date must be in the future.\n\nYou allow warm-up when the method says so. Many DMM **standards** need 15 minutes.\n\n---\n\n## Example Morning: Gauge, DMM, Probe\n\nYou have three assets at 08:00. A pressure gauge, a DMM, and a temperature probe.\n\n- The gauge is due today. The DMM is due in 2 days. The probe is due in 7 days.\n\n- The gauge owner needs it by 10:00. The DMM owner is flexible.\n\n{% scenario_walkthrough title=\"Plan the Calibration Day\" scenario=\"You must plan order and prep\" %}\n1. Choose order: gauge first, DMM second, probe third.\n2. Open CMMS job pages and create work orders for all three.\n3. Check the lab log: 22°C and 45% RH. Within **environmental limits**.\n4. Inspect **standards**: pressure controller sticker due 2027-03-01; DMM **standard** due 2026-11-15.\n5. Power the DMM **standard** at 08:10 for 15 minutes of warm-up.\n6. Gather fittings, leads, and the ESD wrist strap for the first job.\n7. Open the written procedure and highlight **tolerance** and acceptance limits.\n8. Send a handoff note: “Gauge reserved 09:00–09:40. Return by 10:00.”\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Do and Don't for Stickers and Data\" %}\n**Do:**\n- Use **standards** with current calibration stickers.\n- Record as-found data before any adjustment.\n- Stop and notify if a sticker is expired.\n\n**Don't:**\n- Use a **standard** with a missing or expired sticker.\n- Skip warm-up when the method requires it.\n- Start testing before confirming **tolerance**.\n{% /do_dont %}\n\n## Quick Procedure: Open and Sort in CMMS\n\nFollow these steps to start jobs fast.\n\n1. Open CMMS and filter by “Due in 7 days.”\n2. Sort by due date, then mark critical assets with a star.\n3. Open each work order and read the **tolerance** and notes.\n4. Pin the first three jobs to your list.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What humidity range is within environmental limits?\" %}\nAnswer from the numbers above.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"You are ready to begin setup\" /%}",
+              "description": "Day 1 handbook page for Calibration Technologists planning the morning: schedule, environment, standards, warm-up, tolerances, and communication. Includes named people, workplace, concrete numbers, vocabulary, steps, dec"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz — Plan the Calibration Day",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://www.scosarg.com/media/catalog/product/cache/b651487a9880ca73f3ee740c9aa9f44d/l/i/licombiscan.jpg",
+                        "label": "Environmental limits are 20°C–24°C and 30%–60% RH."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://arctic-warriors.com/cdn/shop/files/H41b0188a4a1b4f7c92caedcac03cb2355.webp?v=1708437045",
+                        "label": "Environmental limits are 24°C–28°C and 10%–20% RH."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://www.krellprecision.com/uploads/201919279/small/small-animal-weighing-scale04341951489.jpg",
+                        "label": "Facilities sets limits for shipping, not the lab."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://m.media-amazon.com/images/I/61373VlOoQL.jpg",
+                        "label": "Environmental limits change each afternoon."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://uk.nuby.com/cdn/shop/files/3_4b96082e-bc4f-4d1a-9bef-36bf273fcab6.png?crop=center&format=pjpg&height=650&v=1770219140&width=650",
+                        "label": "You ignore humidity during planning."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://www.timeelectronics.com/ate-bench-calibrators-multimeters/image/s/5065-65-digit-multimeter/5065-digital-multimeter_front.webp",
+                        "label": "Many DMM standards need 15 minutes of warm-up."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://i.ebayimg.com/images/g/rNMAAeSwRg9o1ozY/s-l225.jpg",
+                        "label": "DMM standards never need warm-up time."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://www.timeelectronics.com/multifunction-calibrators/image/s/5051-multifunction-calibration-system/5051plus-multifunction-calibrator_front.webp",
+                        "label": "Only pressure gauges need 15 minutes of warm-up."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://www.timeelectronics.com/calibration-benches/modules/multimeters-and-electrical-testing-modules/image/s/5075b-digital-multimeter-module/5075b-digital-multimeter-module.webp",
+                        "label": "Warm-up takes 45 minutes for all standards."
+                      },
+                      {
+                        "id": "opt-2e",
+                        "image": "https://www.timeelectronics.com/calibration-benches/modules/multimeters-and-electrical-testing-modules/image/s/5065b-digital-multimeter-module/5065b-digital-multimeter-module.webp",
+                        "label": "Warm-up happens after testing starts."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1",
+                        "label": "You use standards with current stickers only."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://7solutions.eu/images/2020/02/17/Calibration_in%20_gas_detection.jpg",
+                        "label": "You may use a standard with a missing sticker."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/500x659/products/1588/1581/1650392621.1280.1280__62504.1666816269.1280.1280__99467.1681407941.jpg?c=1",
+                        "label": "Production sets stickers after testing."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/500x659/products/762/1063/17152455__41077.1533674006__79616.1679333900.png?c=1",
+                        "label": "Only DMM standards need stickers."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can peek at the handbook panel. Answer what it says, word for word."
+              },
+              "description": "You check key facts. You recall one fact per question. You build confidence."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Start-of-Day Actions",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-planning",
+                    "name": "Planning actions",
+                    "color": "#0B7285",
+                    "bgColor": "#E6F4F7",
+                    "borderColor": "#0B7285",
+                    "description": "You plan work in the **CMMS**, set **priority**, and share timing."
+                  },
+                  {
+                    "id": "bin-setup",
+                    "name": "Setup checks",
+                    "color": "#2B8A3E",
+                    "bgColor": "#E9F7EE",
+                    "borderColor": "#2B8A3E",
+                    "description": "You check **environmental limits**, stickers, warm-up, and needed gear."
+                  },
+                  {
+                    "id": "task-1-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-1",
+                    "name": "Open CMMS and sort jobs by due date and asset criticality",
+                    "binId": "bin-planning",
+                    "image": "https://cdn.prod.website-files.com/637491fa6c6243bcab0d4fce/67acc565127a11f65b6f64dc_ai-powered-cmms-maintenance-software.webp"
+                  },
+                  {
+                    "id": "item-2",
+                    "name": "Notify the asset owner with a clear time window",
+                    "binId": "bin-planning",
+                    "image": "https://www.clickmaint.com/hs-fs/hubfs/Click-Maint/software/work-order-software/work-order-management-feature-screenshot.webp?width=1200&height=792&name=work-order-software-work-order-management-feature-screenshot.webp"
+                  },
+                  {
+                    "id": "item-3",
+                    "name": "Open the written procedure and confirm tolerance and acceptance limits",
+                    "binId": "bin-planning",
+                    "image": "https://cdn.prod.website-files.com/61b9653424ac8d065acfd5f0/64260f914154be223016bbcf_633e5c945cff56ab5390394f_intake.png"
+                  },
+                  {
+                    "id": "item-4",
+                    "name": "Check temperature and humidity logs meet environmental limits",
+                    "binId": "bin-setup",
+                    "image": "https://ichef.bbci.co.uk/news/480/cpsprodpb/63b6/live/a5568700-6237-11f0-95b1-6318e9091eec.jpg.webp"
+                  },
+                  {
+                    "id": "item-5",
+                    "name": "Inspect each standard for damage and sticker date",
+                    "binId": "bin-setup",
+                    "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1"
+                  },
+                  {
+                    "id": "item-6",
+                    "name": "Power standards that need a 15-minute warm-up",
+                    "binId": "bin-setup",
+                    "image": "https://m.media-amazon.com/images/I/41aSwqFU1AL.jpg"
+                  },
+                  {
+                    "id": "item-7",
+                    "name": "Lay out leads, adapters, ESD mat, and wrist strap",
+                    "binId": "bin-setup",
+                    "image": "https://elimstat.com/wp-content/uploads/2017/12/Grounding-Nylon-ESD-Wrist-Straps.jpg"
+                  },
+                  {
+                    "id": "task-1-item-8",
+                    "name": "Safety and ESD setup.",
+                    "binId": "bin-setup",
+                    "image": "CMMS schedule screen"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item to the right bin.",
+                  "emptyStateMessage": "No items to sort."
+                },
+                "helpTip": "Why: This keeps work safe and smooth. What: Sort items into Planning actions or Setup checks. How: Drag each exact term to the right bin."
+              },
+              "description": "You build a safe, traceable start. Sort each item by when you do it: during planning or during setup checks."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice Conversation — Plan the Calibration Day",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner responds to each cue, even if unsure."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_fact",
+                    "weight": 1,
+                    "description": "States the specific rule or number from the description."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "support_first",
+                    "weight": 1,
+                    "description": "Shares purpose first, then the step, then how to do it."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Keeps sentences short and concrete."
+                  }
+                ],
+                "persona": {
+                  "name": "Supervisor Priya Nair",
+                  "role": "Supervisor",
+                  "style": "Warm, patient coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Morning. We will walk through your start-of-day plan.",
+                  "setting": "NorthBridge Metrology Lab, 08:00 to 08:30 morning planning window.",
+                  "summary": "You plan work for three assets. You set priorities, check environment, and prepare standards. You follow the written procedure and protect traceability."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State CMMS sort rule",
+                    "description": "State you sort **CMMS** jobs by due date and criticality.",
+                    "completionSignal": "Learner says: “I sort CMMS jobs by due date and criticality.”"
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State sticker check",
+                    "description": "State you verify **standards** have current stickers before use.",
+                    "completionSignal": "Learner says: “I verify standard stickers are current.”"
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State environment review",
+                    "description": "State you review **environmental limits** of 20°C–24°C and 30%–60% RH before testing.",
+                    "completionSignal": "Learner says: “I review environmental limits 20°C–24°C and 30%–60% RH.”"
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step",
+                    "description": "Choose the best next step for planning the day: open the written procedure and confirm **tolerance** limits before testing.",
+                    "completionSignal": "Learner says: “Open the written procedure and confirm tolerance limits.”"
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short, friendly role-play to practice morning planning steps for Calibration Technologists at NorthBridge Metrology Lab."
+            }
+          ],
+          "description": "You plan work in the morning. You set up tools and standards the right way."
+        },
+        {
+          "goal": "You follow the method, avoid over-range, and record clear data.",
+          "name": "Run a Basic Calibration",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Calibrate, Decide, and Report — Day 1 Orientation",
+              "markdown": "# Calibrate, Decide, and Report — Day 1 Orientation\n\n{% stat label=\"Session length (reading)\" value=\"3–5 minutes\" trend=\"up\" /%}\n\n## Your Role at NorthBridge Metrology Lab\n\n{% role_snapshot title=\"Your Role\" role=\"Entry-Level Calibration Technologist\" purpose=\"Compare instruments to a known standard and decide pass or fail\" %}\nYou work at NorthBridge Metrology Lab in Bay 3.\nYou report to Senior Technologist Priya Desai.\nQuality Manager Carlos Rivera reviews your reports.\n{% /role_snapshot %}\n\nYou make measurements trustworthy. This supports safe work and clear decisions.\n\nYou test instruments against a known standard. You then decide pass or fail.\n\nYou follow a simple workflow. This reduces mistakes and saves time.\n\n---\n\n## Key Terms You Will Use Today\n\n{% term_cards title=\"Calibration Vocabulary\" %}\n- **Calibration Technologists** — Technicians who compare instruments to a known standard and record results.\n- **As-found** — Data before any adjustment. You record it first at every test point.\n- **As-left** — Data after any allowed adjustment. You record it last.\n- **Tolerance** — The allowed error range. You compare error to this limit.\n- **OOT** — Out of tolerance. The error is larger than the tolerance.\n- **Label** — The sticker with the date and the next due date.\n- **Priority** — The order you do jobs. Rush items go first.\n- **Handoff** — The short note you give when you pass work to someone.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Why order matters\" %}\nYou record **As-found** before any change.\nThis shows true incoming performance.\nYou record **As-left** only after allowed adjustment.\n{% /callout %}\n\n---\n\n## A Typical Bench Calibration Block\n\n{% day_flow title=\"Pressure Gauge, 0–100 psi — Morning Block\" %}\n1. 08:00 — Confirm instrument ID and serial number match the work order.\n2. 08:05 — Verify the standard ID, due date, and 0–100 psi range.\n3. 08:10 — Connect fittings. Do not exceed 100 psi.\n4. 08:15 — Apply 0, 25, 50, 75, 100 psi. Wait for stability.\n5. 08:35 — Record **As-found** readings for five points.\n6. 08:45 — Compare errors to ±1 psi **Tolerance**.\n7. 08:50 — Adjust only if the method allows adjustment.\n8. 09:00 — Record **As-left** data and apply the **Label**.\n{% /day_flow %}\n\n{% spotlight title=\"The main goal\" eyebrow=\"Focus first\" %}\nYou follow the method, avoid over-range, and record clear data.\n{% /spotlight %}\n\n---\n\n## Explain → Example → Ask\n\nYou confirm identity first. This prevents mix-ups and wrong data.\n\nExample: Work order shows Asset ID PG-231 and Serial SN-7782.\nYou check the gauge tag. Both numbers must match the sheet.\n\nAsk: What two numbers do you match before testing?\n\nYou verify the standard next. This protects traceability and accuracy.\n\nExample: Standard ID PS-410 is due on 2026-06-30.\nIt covers 0–150 psi, so your 0–100 psi job is within range.\n\nAsk: What date proves the standard is in date?\n\nYou record **As-found** data first at all points. This shows incoming error.\n\nExample: At 50 psi setpoint, the gauge reads 49 psi.\nThe error is −1 psi. This is inside ±1 psi **Tolerance**.\n\nAsk: Is −1 psi within ±1 psi **Tolerance**?\n\n---\n\n## Step-by-Step: Run a Basic Calibration\n\n{% scenario_walkthrough title=\"Bench Calibration of a 0–100 psi Gauge\" scenario=\"Five points: 0, 25, 50, 75, 100 psi. Tolerance is ±1 psi.\" %}\n1. Confirm instrument ID and serial number match the work order.\n2. Verify the standard ID, due date, and needed range.\n3. Connect the gauge to the standard with the correct fittings.\n4. Apply the first test point and wait for a stable reading for 10 seconds.\n5. Record **As-found** readings for all five points, then compare errors to **Tolerance**.\n{% /scenario_walkthrough %}\n\nIf any point is **OOT**, you stop and follow the method.\nYou only adjust when the method allows adjustment.\nYou record **As-left** after any allowed adjustment.\n\n{% do_dont title=\"Over-Range and Recording\" %}\n**Do:**\n- Keep pressure at or below 100 psi.\n- Wait for a stable reading for 10 seconds.\n- Write **As-found** before any adjustment.\n\n**Don't:**\n- Exceed 100 psi, even by 1 psi.\n- Skip the error vs **Tolerance** check.\n- Change settings before you record **As-found**.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Safety and documentation\" %}\nCapture environment if the method requires it.\nSign or initial the data sheet when complete.\nInclude the standard ID on the data sheet.\n{% /callout %}\n\n---\n\n## Decide, Label, and Handoff\n\nYou decide pass or fail by comparing error to **Tolerance** at each point.\nA pass means every point is within ±1 psi.\nA fail means one or more points are **OOT**.\n\nYou apply the **Label** on the case side.\nWrite the date, your initials, and the next due date 12 months out.\nExample: Calibrated 2026-03-09, Due 2027-03-09.\n\nWrite a clear **Handoff** to Quality Manager Carlos Rivera.\nState pass or fail, points checked, and any notes.\nAdd your name and time, like 09:15.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What data do you record first: As-found or As-left?\" %}\nThink about the order. Answer with one word.\n{% /checkpoint %}",
+              "description": "Day 1 handbook for Entry-Level Calibration Technologists running a basic bench calibration on a 0–100 psi pressure gauge, with clear steps, decisions, numbers, and defined vocabulary."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz — Run a Basic Calibration",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://www.garbermetrology.com/wp-content/uploads/2023/02/Pressure-Vacuum-500x500-1.jpg",
+                        "label": "Gauge range is 0–100 psi."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://www.timeelectronics.com/ate-bench-calibrators-multimeters/image/s/5065-65-digit-multimeter/5065-digital-multimeter_front.webp",
+                        "label": "Gauge range is 0–150 psi."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://www.timeelectronics.com/multifunction-calibrators/image/s/5051-multifunction-calibration-system/5051plus-multifunction-calibrator_front.webp",
+                        "label": "Only electricians set the range."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://www.machmall.com/images/store/439193/item/Instrument%20Panel%20Cluster%20(1).JPG_t.JPG",
+                        "label": "Range changes during testing."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://blog.ashcroft.com/hs-fs/hubfs/Repost-ISO17025%EF%80%A2NIST_BLOG_V1.jpg?width=1600&height=534&name=Repost-ISO17025%EF%80%A2NIST_BLOG_V1.jpg",
+                        "label": "Range is not limited."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://www.machmall.com/images/store/439193/item/Instrument%20Panel%20Cluster%20(4).JPG_t.JPG",
+                        "label": "You test five points."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://www.timeelectronics.com/calibration-benches/modules/multimeters-and-electrical-testing-modules/image/s/5075b-digital-multimeter-module/5075b-digital-multimeter-module.webp",
+                        "label": "You test three points."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://www.timeelectronics.com/ate-bench-calibrators-multimeters/image/s/5065-65-digit-multimeter/5065-digital-multimeter_front.webp",
+                        "label": "Maintenance sets the points."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://i.ebayimg.com/images/g/rNMAAeSwRg9o1ozY/s-l225.jpg",
+                        "label": "Points are random each day."
+                      },
+                      {
+                        "id": "opt-2e",
+                        "image": "https://www.timeelectronics.com/multifunction-calibrators/image/s/5051-multifunction-calibration-system/5051plus-multifunction-calibrator_front.webp",
+                        "label": "You test until noon only."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://kodiakcontrols.com/wp-content/uploads/2023/11/Certify-your-Pressure-Gauge-scaled.jpg",
+                        "label": "Tolerance is ±1 psi."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://www.garbermetrology.com/wp-content/uploads/2023/02/Pressure-Vacuum-500x500-1.jpg",
+                        "label": "Tolerance is ±2 psi."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://data2.elsmar.com/attachments/15/15477-8284e676d4580f045bfdaa07163acd03.jpg?hash=goTmdtRYDw",
+                        "label": "Safety sets tolerance daily."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://blog.ashcroft.com/hs-fs/hubfs/Repost-ISO17025%EF%80%A2NIST_BLOG_V1.jpg?width=1600&height=534&name=Repost-ISO17025%EF%80%A2NIST_BLOG_V1.jpg",
+                        "label": "Tolerance uses percent only."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Look for exact words and numbers."
+              },
+              "description": "You just read the guide. Now check key facts. Each question has one correct answer. Trust what you saw. Keep answers short and sure."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Bench Steps: As-found vs As-left",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-as-found",
+                    "name": "As-found steps",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EE",
+                    "borderColor": "#0B6E4F",
+                    "description": "Steps you do and record before any adjustment."
+                  },
+                  {
+                    "id": "bin-as-left",
+                    "name": "As-left steps",
+                    "color": "#274690",
+                    "bgColor": "#E8F0FF",
+                    "borderColor": "#274690",
+                    "description": "Steps you do and record after any allowed adjustment."
+                  },
+                  {
+                    "id": "task-2-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-record-as-found-five-points",
+                    "name": "Record As-found readings for five points",
+                    "binId": "bin-as-found",
+                    "image": "https://www.timeelectronics.com/calibration-benches/modules/multimeters-and-electrical-testing-modules/image/s/5075b-digital-multimeter-module/5075b-digital-multimeter-module.webp"
+                  },
+                  {
+                    "id": "item-wait-10-seconds-stability",
+                    "name": "Wait for a stable reading for 10 seconds",
+                    "binId": "bin-as-found",
+                    "image": "https://focuskeeper.co/glossary/wp-content/uploads/2024/10/stopwatch-for-work-1024x682.jpg"
+                  },
+                  {
+                    "id": "item-compare-errors-to-tolerance",
+                    "name": "Compare errors to ±1 psi Tolerance",
+                    "binId": "bin-as-found",
+                    "image": "https://circuitdigest.com/sites/default/files/inlineimages/calibrating-weight-sensor.jpg"
+                  },
+                  {
+                    "id": "item-record-as-left-data",
+                    "name": "Record As-left data",
+                    "binId": "bin-as-left",
+                    "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1"
+                  },
+                  {
+                    "id": "item-apply-label-next-due-date",
+                    "name": "Apply the Label with the next due date",
+                    "binId": "bin-as-left",
+                    "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1"
+                  },
+                  {
+                    "id": "item-adjust-if-method-allows",
+                    "name": "Adjust only if the method allows adjustment",
+                    "binId": "bin-as-left",
+                    "image": "https://www.timeelectronics.com/multifunction-calibrators/image/s/5051-multifunction-calibration-system/5051plus-multifunction-calibrator_front.webp"
+                  },
+                  {
+                    "id": "task-2-item-7",
+                    "name": "Instrument identification.",
+                    "binId": "bin-as-found",
+                    "image": "bench pressure calibrator with gauge"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "As-found before adjustment.",
+                    "binId": "bin-as-left",
+                    "image": "as-found as-left data sheet"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sort",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "This keeps data clear. Sort each step into the right phase. Use the reference panel if needed."
+              },
+              "description": "You practice the correct order. You sort steps into As-found or As-left. This builds safe habits."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Calibrate, Decide, and Report — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 10,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner gives a clear attempt on each turn."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "fact_order",
+                    "weight": 1,
+                    "description": "Learner says **As-found** before any adjustment."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "tolerance",
+                    "weight": 1,
+                    "description": "Learner says compare error to ±1 psi **Tolerance**."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "label_due",
+                    "weight": 1,
+                    "description": "Learner says apply **Label** with next due date 12 months out."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "next_step",
+                    "weight": 1,
+                    "description": "Learner gives a correct next step from the workflow."
+                  }
+                ],
+                "persona": {
+                  "name": "Senior Technologist Priya Desai",
+                  "role": "Senior Technologist, NorthBridge Metrology Lab — Bay 3",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Use support-first order: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, I am here at the bench with you in Bay 3. We run a basic pressure gauge calibration today. I will ask short questions that match the steps you read.",
+                  "setting": "NorthBridge Metrology Lab, Bay 3. Quality Manager Carlos Rivera reviews your reports. We work on a 0–100 psi gauge with five points: 0, 25, 50, 75, 100 psi. Tolerance is ±1 psi.",
+                  "summary": "You practice a simple bench calibration. You recall the order, the points, the limit, and the pass or fail rule. You keep data clear. You avoid over-range."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State you record As-found before any adjustment.",
+                    "description": "Say you record **As-found** first at every point.",
+                    "completionSignal": "Learner states: Record As-found before any adjustment."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State you compare errors to tolerance to decide pass or fail.",
+                    "description": "Say you compare error to ±1 psi **Tolerance** for pass or fail.",
+                    "completionSignal": "Learner states: Compare error to tolerance to decide pass or fail."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State you apply a calibration label with next due date.",
+                    "description": "Say you apply a **Label** with the next due date 12 months out.",
+                    "completionSignal": "Learner states: Apply label with next due date 12 months out."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for run a basic calibration.",
+                    "description": "Say the next correct step in the basic workflow from the scene.",
+                    "completionSignal": "Learner states a correct next step from the listed workflow."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short coaching chat to practice the basic calibration workflow for a 0–100 psi pressure gauge. You recall key facts and steps from the Day 1 orientation."
+            }
+          ],
+          "description": "You run a simple bench calibration. You record as-found and as-left data."
+        },
+        {
+          "goal": "You follow the method, avoid over-range, and record clear data.",
+          "name": "Run a Basic Calibration",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Calibrate, Decide, and Report — Day 1 Orientation",
+              "markdown": "# Calibrate, Decide, and Report — Day 1 Orientation\n\n{% stat label=\"Session length (reading)\" value=\"3–5 minutes\" trend=\"up\" /%}\n\n## Your Role at NorthBridge Metrology Lab\n\n{% role_snapshot title=\"Your Role\" role=\"Entry-Level Calibration Technologist\" purpose=\"Compare instruments to a known standard and decide pass or fail\" %}\nYou work at NorthBridge Metrology Lab in Bay 3.\nYou report to Senior Technologist Priya Desai.\nQuality Manager Carlos Rivera reviews your reports.\n{% /role_snapshot %}\n\nYou make measurements trustworthy. This supports safe work and clear decisions.\n\nYou test instruments against a known standard. You then decide pass or fail.\n\nYou follow a simple workflow. This reduces mistakes and saves time.\n\n---\n\n## Key Terms You Will Use Today\n\n{% term_cards title=\"Calibration Vocabulary\" %}\n- **Calibration Technologists** — Technicians who compare instruments to a known standard and record results.\n- **As-found** — Data before any adjustment. You record it first at every test point.\n- **As-left** — Data after any allowed adjustment. You record it last.\n- **Tolerance** — The allowed error range. You compare error to this limit.\n- **OOT** — Out of tolerance. The error is larger than the tolerance.\n- **Label** — The sticker with the date and the next due date.\n- **Priority** — The order you do jobs. Rush items go first.\n- **Handoff** — The short note you give when you pass work to someone.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Why order matters\" %}\nYou record **As-found** before any change.\nThis shows true incoming performance.\nYou record **As-left** only after allowed adjustment.\n{% /callout %}\n\n---\n\n## A Typical Bench Calibration Block\n\n{% day_flow title=\"Pressure Gauge, 0–100 psi — Morning Block\" %}\n1. 08:00 — Confirm instrument ID and serial number match the work order.\n2. 08:05 — Verify the standard ID, due date, and 0–100 psi range.\n3. 08:10 — Connect fittings. Do not exceed 100 psi.\n4. 08:15 — Apply 0, 25, 50, 75, 100 psi. Wait for stability.\n5. 08:35 — Record **As-found** readings for five points.\n6. 08:45 — Compare errors to ±1 psi **Tolerance**.\n7. 08:50 — Adjust only if the method allows adjustment.\n8. 09:00 — Record **As-left** data and apply the **Label**.\n{% /day_flow %}\n\n{% spotlight title=\"The main goal\" eyebrow=\"Focus first\" %}\nYou follow the method, avoid over-range, and record clear data.\n{% /spotlight %}\n\n---\n\n## Explain → Example → Ask\n\nYou confirm identity first. This prevents mix-ups and wrong data.\n\nExample: Work order shows Asset ID PG-231 and Serial SN-7782.\nYou check the gauge tag. Both numbers must match the sheet.\n\nAsk: What two numbers do you match before testing?\n\nYou verify the standard next. This protects traceability and accuracy.\n\nExample: Standard ID PS-410 is due on 2026-06-30.\nIt covers 0–150 psi, so your 0–100 psi job is within range.\n\nAsk: What date proves the standard is in date?\n\nYou record **As-found** data first at all points. This shows incoming error.\n\nExample: At 50 psi setpoint, the gauge reads 49 psi.\nThe error is −1 psi. This is inside ±1 psi **Tolerance**.\n\nAsk: Is −1 psi within ±1 psi **Tolerance**?\n\n---\n\n## Step-by-Step: Run a Basic Calibration\n\n{% scenario_walkthrough title=\"Bench Calibration of a 0–100 psi Gauge\" scenario=\"Five points: 0, 25, 50, 75, 100 psi. Tolerance is ±1 psi.\" %}\n1. Confirm instrument ID and serial number match the work order.\n2. Verify the standard ID, due date, and needed range.\n3. Connect the gauge to the standard with the correct fittings.\n4. Apply the first test point and wait for a stable reading for 10 seconds.\n5. Record **As-found** readings for all five points, then compare errors to **Tolerance**.\n{% /scenario_walkthrough %}\n\nIf any point is **OOT**, you stop and follow the method.\nYou only adjust when the method allows adjustment.\nYou record **As-left** after any allowed adjustment.\n\n{% do_dont title=\"Over-Range and Recording\" %}\n**Do:**\n- Keep pressure at or below 100 psi.\n- Wait for a stable reading for 10 seconds.\n- Write **As-found** before any adjustment.\n\n**Don't:**\n- Exceed 100 psi, even by 1 psi.\n- Skip the error vs **Tolerance** check.\n- Change settings before you record **As-found**.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Safety and documentation\" %}\nCapture environment if the method requires it.\nSign or initial the data sheet when complete.\nInclude the standard ID on the data sheet.\n{% /callout %}\n\n---\n\n## Decide, Label, and Handoff\n\nYou decide pass or fail by comparing error to **Tolerance** at each point.\nA pass means every point is within ±1 psi.\nA fail means one or more points are **OOT**.\n\nYou apply the **Label** on the case side.\nWrite the date, your initials, and the next due date 12 months out.\nExample: Calibrated 2026-03-09, Due 2027-03-09.\n\nWrite a clear **Handoff** to Quality Manager Carlos Rivera.\nState pass or fail, points checked, and any notes.\nAdd your name and time, like 09:15.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What data do you record first: As-found or As-left?\" %}\nThink about the order. Answer with one word.\n{% /checkpoint %}",
+              "description": "Day 1 handbook for Entry-Level Calibration Technologists running a basic bench calibration on a 0–100 psi pressure gauge, with clear steps, decisions, numbers, and defined vocabulary."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz — Run a Basic Calibration",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://www.garbermetrology.com/wp-content/uploads/2023/02/Pressure-Vacuum-500x500-1.jpg",
+                        "label": "Gauge range is 0–100 psi."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://www.timeelectronics.com/ate-bench-calibrators-multimeters/image/s/5065-65-digit-multimeter/5065-digital-multimeter_front.webp",
+                        "label": "Gauge range is 0–150 psi."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://www.timeelectronics.com/multifunction-calibrators/image/s/5051-multifunction-calibration-system/5051plus-multifunction-calibrator_front.webp",
+                        "label": "Only electricians set the range."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://www.machmall.com/images/store/439193/item/Instrument%20Panel%20Cluster%20(1).JPG_t.JPG",
+                        "label": "Range changes during testing."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://blog.ashcroft.com/hs-fs/hubfs/Repost-ISO17025%EF%80%A2NIST_BLOG_V1.jpg?width=1600&height=534&name=Repost-ISO17025%EF%80%A2NIST_BLOG_V1.jpg",
+                        "label": "Range is not limited."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://www.machmall.com/images/store/439193/item/Instrument%20Panel%20Cluster%20(4).JPG_t.JPG",
+                        "label": "You test five points."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://www.timeelectronics.com/calibration-benches/modules/multimeters-and-electrical-testing-modules/image/s/5075b-digital-multimeter-module/5075b-digital-multimeter-module.webp",
+                        "label": "You test three points."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://www.timeelectronics.com/ate-bench-calibrators-multimeters/image/s/5065-65-digit-multimeter/5065-digital-multimeter_front.webp",
+                        "label": "Maintenance sets the points."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://i.ebayimg.com/images/g/rNMAAeSwRg9o1ozY/s-l225.jpg",
+                        "label": "Points are random each day."
+                      },
+                      {
+                        "id": "opt-2e",
+                        "image": "https://www.timeelectronics.com/multifunction-calibrators/image/s/5051-multifunction-calibration-system/5051plus-multifunction-calibrator_front.webp",
+                        "label": "You test until noon only."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://kodiakcontrols.com/wp-content/uploads/2023/11/Certify-your-Pressure-Gauge-scaled.jpg",
+                        "label": "Tolerance is ±1 psi."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://www.garbermetrology.com/wp-content/uploads/2023/02/Pressure-Vacuum-500x500-1.jpg",
+                        "label": "Tolerance is ±2 psi."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://data2.elsmar.com/attachments/15/15477-8284e676d4580f045bfdaa07163acd03.jpg?hash=goTmdtRYDw",
+                        "label": "Safety sets tolerance daily."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://blog.ashcroft.com/hs-fs/hubfs/Repost-ISO17025%EF%80%A2NIST_BLOG_V1.jpg?width=1600&height=534&name=Repost-ISO17025%EF%80%A2NIST_BLOG_V1.jpg",
+                        "label": "Tolerance uses percent only."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Look for exact words and numbers."
+              },
+              "description": "You just read the guide. Now check key facts. Each question has one correct answer. Trust what you saw. Keep answers short and sure."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Bench Steps: As-found vs As-left",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-as-found",
+                    "name": "As-found steps",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EE",
+                    "borderColor": "#0B6E4F",
+                    "description": "Steps you do and record before any adjustment."
+                  },
+                  {
+                    "id": "bin-as-left",
+                    "name": "As-left steps",
+                    "color": "#274690",
+                    "bgColor": "#E8F0FF",
+                    "borderColor": "#274690",
+                    "description": "Steps you do and record after any allowed adjustment."
+                  },
+                  {
+                    "id": "task-2-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-record-as-found-five-points",
+                    "name": "Record As-found readings for five points",
+                    "binId": "bin-as-found",
+                    "image": "https://www.timeelectronics.com/calibration-benches/modules/multimeters-and-electrical-testing-modules/image/s/5075b-digital-multimeter-module/5075b-digital-multimeter-module.webp"
+                  },
+                  {
+                    "id": "item-wait-10-seconds-stability",
+                    "name": "Wait for a stable reading for 10 seconds",
+                    "binId": "bin-as-found",
+                    "image": "https://focuskeeper.co/glossary/wp-content/uploads/2024/10/stopwatch-for-work-1024x682.jpg"
+                  },
+                  {
+                    "id": "item-compare-errors-to-tolerance",
+                    "name": "Compare errors to ±1 psi Tolerance",
+                    "binId": "bin-as-found",
+                    "image": "https://circuitdigest.com/sites/default/files/inlineimages/calibrating-weight-sensor.jpg"
+                  },
+                  {
+                    "id": "item-record-as-left-data",
+                    "name": "Record As-left data",
+                    "binId": "bin-as-left",
+                    "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1"
+                  },
+                  {
+                    "id": "item-apply-label-next-due-date",
+                    "name": "Apply the Label with the next due date",
+                    "binId": "bin-as-left",
+                    "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1"
+                  },
+                  {
+                    "id": "item-adjust-if-method-allows",
+                    "name": "Adjust only if the method allows adjustment",
+                    "binId": "bin-as-left",
+                    "image": "https://www.timeelectronics.com/multifunction-calibrators/image/s/5051-multifunction-calibration-system/5051plus-multifunction-calibrator_front.webp"
+                  },
+                  {
+                    "id": "task-2-item-7",
+                    "name": "Instrument identification.",
+                    "binId": "bin-as-found",
+                    "image": "bench pressure calibrator with gauge"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "As-found before adjustment.",
+                    "binId": "bin-as-left",
+                    "image": "as-found as-left data sheet"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sort",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "This keeps data clear. Sort each step into the right phase. Use the reference panel if needed."
+              },
+              "description": "You practice the correct order. You sort steps into As-found or As-left. This builds safe habits."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Calibrate, Decide, and Report — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 10,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner gives a clear attempt on each turn."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "fact_order",
+                    "weight": 1,
+                    "description": "Learner says **As-found** before any adjustment."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "tolerance",
+                    "weight": 1,
+                    "description": "Learner says compare error to ±1 psi **Tolerance**."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "label_due",
+                    "weight": 1,
+                    "description": "Learner says apply **Label** with next due date 12 months out."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "next_step",
+                    "weight": 1,
+                    "description": "Learner gives a correct next step from the workflow."
+                  }
+                ],
+                "persona": {
+                  "name": "Senior Technologist Priya Desai",
+                  "role": "Senior Technologist, NorthBridge Metrology Lab — Bay 3",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Use support-first order: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, I am here at the bench with you in Bay 3. We run a basic pressure gauge calibration today. I will ask short questions that match the steps you read.",
+                  "setting": "NorthBridge Metrology Lab, Bay 3. Quality Manager Carlos Rivera reviews your reports. We work on a 0–100 psi gauge with five points: 0, 25, 50, 75, 100 psi. Tolerance is ±1 psi.",
+                  "summary": "You practice a simple bench calibration. You recall the order, the points, the limit, and the pass or fail rule. You keep data clear. You avoid over-range."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State you record As-found before any adjustment.",
+                    "description": "Say you record **As-found** first at every point.",
+                    "completionSignal": "Learner states: Record As-found before any adjustment."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State you compare errors to tolerance to decide pass or fail.",
+                    "description": "Say you compare error to ±1 psi **Tolerance** for pass or fail.",
+                    "completionSignal": "Learner states: Compare error to tolerance to decide pass or fail."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State you apply a calibration label with next due date.",
+                    "description": "Say you apply a **Label** with the next due date 12 months out.",
+                    "completionSignal": "Learner states: Apply label with next due date 12 months out."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for run a basic calibration.",
+                    "description": "Say the next correct step in the basic workflow from the scene.",
+                    "completionSignal": "Learner states a correct next step from the listed workflow."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short coaching chat to practice the basic calibration workflow for a 0–100 psi pressure gauge. You recall key facts and steps from the Day 1 orientation."
+            }
+          ],
+          "description": "You run a simple bench calibration. You record as-found and as-left data."
+        }
+      ],
+      "session": {
+        "goal": "Help you follow a simple, safe, and complete calibration workflow.",
+        "name": "Calibrate, Decide, and Report",
+        "role": "Calibration Technologists",
+        "cluster": "Engineering & Technical",
+        "description": "Practice a full calibration workflow: plan work, run checks, decide pass/fail, and report clearly."
+      }
+    }
+  }
+}

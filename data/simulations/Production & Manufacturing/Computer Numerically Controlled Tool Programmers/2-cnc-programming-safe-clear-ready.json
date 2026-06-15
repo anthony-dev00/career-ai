@@ -1,0 +1,1714 @@
+{
+  "cluster": "Production & Manufacturing",
+  "role": "Computer Numerically Controlled Tool Programmers",
+  "variantIndex": 2,
+  "name": "CNC Programming: Safe, Clear, Ready",
+  "description": "You learn core CNC programming steps. You plan tools, set feeds, verify paths, and release clear setup sheets.",
+  "goal": "Build safe, simple CNC programming habits from intake to release.",
+  "hasImage": true,
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0217/1112/6600/files/cta-guide-to-operating-cnc-machine-safely.jpg?v=1672921193",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T18:57:01.090Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Read drawings, confirm revision, plan operations, and choose safe tooling.",
+        "name": "Start Right: Job Intake and Toolpath Plan",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "CNC Programming: Safe, Clear, Ready — Day 1 Orientation",
+            "markdown": "## CNC Programming: Safe, Clear, Ready — Day 1 Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Numerically Controlled Tool Programmers\" purpose=\"Translate drawings into safe CNC programs and setup sheets\" %}\nYou work at NorthRiver Precision Machining.\nYou turn drawings into clear plans and safe code.\nYou hand off setup sheets that machinists can trust.\n{% /role_snapshot %}\n\n{% stat label=\"Shift start time\" value=\"7:00 AM\" /%} {% stat label=\"Break length\" value=\"15 min\" /%}\n\n{% spotlight title=\"Why Start Right Matters\" eyebrow=\"Safety and clarity first\" %}\nYou protect parts, people, and time.\nYou prevent scrap and crashes by following a clear flow.\nYou write notes so others understand your plan.\n{% /spotlight %}\n\n![CNC CAM operation tree](https://images.sw.cdn.siemens.com/siemens-disw-assets/public/5FRruxyFDjZv8qPdbf0Iwy/en-US/nx-cam-3-axis-milling-b-tc-1200x600.jpg?auto=format,compress&w=843&q=60)\n\n## Key People and Support\n\nYou report to Team Lead Jordan Wu.\nYou partner with Senior Machinist Carla Nguyen.\nAsk for help early when you see risk.\n\n## Words You Will Use Today\n\n**Revision** means the current official drawing version.\n\n**GD&T** means rules for size and shape on the drawing.\n\n**Workholding** means how you hold the part safely.\n\n**Clearance plane** means a safe height above the part.\n\n**Operation** means one machining step in CAM.\n\n**Tool library** means saved, approved tools.\n\n**Setup** means how you orient and hold the part.\n\n---\n\n## A Typical Start-Right Flow\n\n{% day_flow title=\"Your first 60 minutes\" %}\n1. 7:00 AM — Log in and open the job queue.\n2. 7:05 AM — Check the drawing **Revision** and model version.\n3. 7:10 AM — List critical features and any **GD&T** callouts.\n4. 7:20 AM — Choose machine and **Workholding**.\n5. 7:35 AM — Plan **Operation** order: rough, semi-finish, finish.\n6. 7:50 AM — Select tools from the **Tool library**.\n7. 7:55 AM — Set one **Clearance plane** above clamps.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Numbers to remember\" %}\nUse one Clearance plane at least 10 mm above the tallest clamp.\nSave planning notes with work order and date, like WO-2481 on 2026-03-09.\nRecord risks like tool reach and thin walls.\n{% /callout %}\n\n## Explain → Example → Ask\n\nYou always confirm the latest **Revision** before planning.\nThis prevents using old dimensions.\nYou then scan for **GD&T** that controls position or flatness.\n\nExample: You open WO-2481 for a 6061 aluminum bracket.\nThe bracket needs two **Setup** positions.\nIt has a 10 mm through-hole and a 0.8 mm fillet edge.\n\nAsk: What do you check at 7:05 AM?\nYou check the **Revision** and the model version.\nYou do this before any other decision.\n\n---\n\n## Step-by-Step: Job Intake and Toolpath Plan\n\n{% scenario_walkthrough title=\"Plan the 6061 bracket safely\" scenario=\"Two setups, 10 mm hole, 0.8 mm fillet\" %}\n1. Open the work order and confirm the drawing **Revision**.\n2. List critical features, sizes, and **GD&T** from the drawing.\n3. Choose a machine that fits part size and needed axes.\n4. Pick **Workholding**: vise or fixture that grips at least 12 mm of stock.\n5. Plan **Operation** order: rough first, then semi-finish, then finish.\n6. Select cutters from the approved **Tool library**.\n7. Set a single **Clearance plane** at 10 mm or more above clamps.\n8. Write planning notes with risks like tool reach and thin walls.\n{% /scenario_walkthrough %}\n\n![Vise and fixture workholding](https://cdn11.bigcommerce.com/s-yh2g6i/images/stencil/558x558/products/1327/24004/71107_p1__13036.1727940326.jpg?c=2)\n\n## Decisions You Make\n\nChoose the machine that fits travel and axes.\nFor a 200 mm long part, a 3-axis mill with 300 mm travel fits.\nIf you need a fourth side, use a 4-axis.\n\nPick approved tools first.\nChoose a 6 mm end mill for pockets and a 10 mm drill for the hole.\nUse manufacturer data for speeds and feeds.\n\nSet one **Clearance plane** for all rapid moves.\nSet it to at least 10 mm above all clamps and fixtures.\nThis protects tools and holders.\n\nRecord your plan.\nSave notes with the work order and the date.\nAdd risks and checks in one clear list.\n\n{% do_dont title=\"Start-Right Habits\" %}\n**Do:**\n- Confirm the **Revision** before you plan.\n- Use approved tools from the **Tool library**.\n- Set one **Clearance plane** for every **Operation**.\n\n**Don't:**\n- Start toolpaths on an old **Revision**.\n- Mix unapproved tools with approved tools.\n- Use different Clearance planes on the same part.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What height must the Clearance plane meet in this plan?\" %}\nAnswer: At least 10 mm above the tallest clamp or fixture.\n{% /checkpoint %}",
+            "description": "Day 1 handbook page for Computer Numerically Controlled Tool Programmers at NorthRiver Precision Machining. Focus: Start Right — job intake and toolpath plan with clear steps, defined terms, and concrete numbers."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Start Right — Job Intake and Toolpath Plan",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1A",
+                      "image": "https://www.wikihow.com/images/thumb/6/63/Read-Engineering-Drawings-Step-15.jpg/v4-460px-Read-Engineering-Drawings-Step-15.jpg",
+                      "label": "You check the Revision at 7:05 AM."
+                    },
+                    {
+                      "id": "opt-1B",
+                      "image": "https://6b675416.delivery.rocketcdn.me/wp-content/uploads/2024/04/Exploring-Engineering-Drawing-Views_1200%C3%97628-02.jpg",
+                      "label": "You skip the Revision until after toolpaths."
+                    },
+                    {
+                      "id": "opt-1C",
+                      "image": "https://thors.com/wp-content/uploads/2022/04/engineering-drawings-for-machining-course.webp",
+                      "label": "The machinist checks Revision, not you."
+                    },
+                    {
+                      "id": "opt-1D",
+                      "image": "https://cqeacademy.com/wp-content/uploads/2013/08/Feature-Control-Frame2.jpg",
+                      "label": "You only check GD&T at 7:05 AM."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1A"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2A",
+                      "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2025/02/Setup-Sheets-Traditions-vs-Digital.webp?fit=1024,817&ssl=1",
+                      "label": "Set Clearance plane at least 10 mm above clamps."
+                    },
+                    {
+                      "id": "opt-2B",
+                      "image": "https://cdn.shopify.com/s/files/1/0403/8760/8730/files/machine-guards_1024x1024.webp?v=1728914625",
+                      "label": "Set Clearance plane 1 mm below clamps."
+                    },
+                    {
+                      "id": "opt-2C",
+                      "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2025/11/Setup-sheet1-1.webp?resize=794,475&ssl=1",
+                      "label": "Only finishing ops need a Clearance plane."
+                    },
+                    {
+                      "id": "opt-2D",
+                      "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2024/12/custom-setup-sheet-app.jpg?resize=577,350&ssl=1",
+                      "label": "Use many Clearance planes for one part."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2A"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3A",
+                      "image": "https://www.lyah-machining.com/wp-content/uploads/2025/08/Custom-Metal-Bracket.jpg",
+                      "label": "The example bracket needs two setups."
+                    },
+                    {
+                      "id": "opt-3B",
+                      "image": "https://www.jcldd.com/uploads/file/20240126/14/heavy-duty-metal-brackets.webp",
+                      "label": "The example bracket needs one setup."
+                    },
+                    {
+                      "id": "opt-3C",
+                      "image": "https://thors.com/wp-content/uploads/2025/06/engineering-drawings-for-welding-course-300x169.webp",
+                      "label": "The welder plans the setups."
+                    },
+                    {
+                      "id": "opt-3D",
+                      "image": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/5FRruxyFDjZv8qPdbf0Iwy/en-US/nx-cam-3-axis-milling-b-tc-1200x600.jpg?auto=format,compress&w=843&q=60",
+                      "label": "The example uses titanium, not 6061."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3A"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Look for bold key terms and numbers."
+            },
+            "description": "You check one fact per question. Read, recall, click. You’ve got this."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort the Steps: Intake vs Planning",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-intake",
+                  "name": "Intake Steps",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EA",
+                  "borderColor": "#0B6E4F",
+                  "description": "You check drawings and job details before any CAM planning."
+                },
+                {
+                  "id": "bin-planning",
+                  "name": "Planning Choices",
+                  "color": "#1D4ED8",
+                  "bgColor": "#E8F0FE",
+                  "borderColor": "#1D4ED8",
+                  "description": "You make CAM and setup choices to machine the part safely."
+                },
+                {
+                  "id": "task-1-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-revision-705",
+                  "name": "7:05 AM — Check the drawing Revision and model version",
+                  "binId": "bin-intake",
+                  "image": "https://safetyculture.com/_next/image?url=https://images.ctfassets.net/ueprkma36dz5/5uinMRUAh0tfkc0ZmP7FO4/774be1068f680a06f593a943901878e7/Importance_of_Manufacturing__Work_Instructions.png&w=1920&q=65"
+                },
+                {
+                  "id": "item-list-gdt",
+                  "name": "List critical features and any GD&T callouts",
+                  "binId": "bin-intake",
+                  "image": "https://thors.com/wp-content/uploads/2022/04/engineering-drawings-for-machining-course.webp"
+                },
+                {
+                  "id": "item-choose-machine",
+                  "name": "Choose a machine that fits travel and axes",
+                  "binId": "bin-planning",
+                  "image": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/5if1cT2luope2ryJJ2odeq/en-US/nx-cad-cam-3-axis-milling-b-tc-1200x600.jpg?auto=format,compress&w=843&q=60"
+                },
+                {
+                  "id": "item-select-workholding",
+                  "name": "Select approved Workholding: vise or fixture",
+                  "binId": "bin-planning",
+                  "image": "https://cdn11.bigcommerce.com/s-yh2g6i/images/stencil/558x558/products/1327/24004/71107_p1__13036.1727940326.jpg?c=2"
+                },
+                {
+                  "id": "item-plan-ops",
+                  "name": "Plan Operation order: rough, semi-finish, finish",
+                  "binId": "bin-planning",
+                  "image": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/5FRruxyFDjZv8qPdbf0Iwy/en-US/nx-cam-3-axis-milling-b-tc-1200x600.jpg?auto=format,compress&w=843&q=60"
+                },
+                {
+                  "id": "item-pick-tools",
+                  "name": "Select tools from the Tool library",
+                  "binId": "bin-planning",
+                  "image": "https://www.caroneng.com/wp-content/uploads/Tool-RFID-Data_Caron-Engineering_Web.jpg"
+                },
+                {
+                  "id": "item-set-clearance",
+                  "name": "Set one Clearance plane at least 10 mm above clamps",
+                  "binId": "bin-planning",
+                  "image": "https://cdn.shopify.com/s/files/1/0217/1112/6600/files/cta-guide-to-operating-cnc-machine-safely.jpg?v=1672921193"
+                },
+                {
+                  "id": "task-1-item-8",
+                  "name": "Use the latest revision.",
+                  "binId": "bin-planning",
+                  "image": "CAM operation tree screen"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items left. Nice work!"
+              },
+              "helpTip": "You use the reference panel. You match exact words. You sort with confidence."
+            },
+            "description": "You build safe, clear habits. You sort each item. You show what happens in intake or in CAM planning."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice Chat: Start Right—Job Intake and Toolpath Plan",
+            "content": {
+              "limits": {
+                "maxTurns": 10,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner responds to each cue with a clear attempt."
+                },
+                {
+                  "id": "r2",
+                  "key": "fact1",
+                  "weight": 1,
+                  "description": "Says they checked the latest Revision and model version first."
+                },
+                {
+                  "id": "r3",
+                  "key": "fact2",
+                  "weight": 1,
+                  "description": "Says one Clearance plane is at least 10 mm above clamps."
+                },
+                {
+                  "id": "r4",
+                  "key": "fact3",
+                  "weight": 1,
+                  "description": "Says they picked tools from the approved Tool library."
+                },
+                {
+                  "id": "r5",
+                  "key": "fact4",
+                  "weight": 1,
+                  "description": "Names the next step from the Start-Right flow."
+                }
+              ],
+              "persona": {
+                "name": "Carla Nguyen",
+                "role": "Senior Machinist",
+                "style": "Warm coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Praise small wins.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, quick check on your bracket plan. First thing you did before planning?",
+                "setting": "Shop floor chat beside the 3-axis mill. You can see the description panel.",
+                "summary": "You are the CNC Tool Programmer. A machinist asks how you planned the new 6061 bracket job. You explain four Start-Right items. Keep answers short and clear."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "Confirm latest Revision",
+                  "description": "State that you confirmed the latest Revision before planning.",
+                  "completionSignal": "Learner says they checked the latest Revision first."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Set safe Clearance plane",
+                  "description": "State that you set one Clearance plane at least 10 mm above clamps.",
+                  "completionSignal": "Learner says the Clearance plane is ≥ 10 mm above clamps."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Choose approved tools",
+                  "description": "State that you chose tools from the approved Tool library.",
+                  "completionSignal": "Learner says they picked tools from the Tool library."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step",
+                  "description": "State the best next step for Start Right: job intake and toolpath plan.",
+                  "completionSignal": "Learner names the next action in the sequence, like list critical features and GD&T or choose machine and Workholding, based on where the chat points."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Friendly role-play with a machinist. You recall key Start-Right steps for the 6061 bracket job."
+          }
+        ],
+        "description": "You learn how to intake a job, choose a machine, plan steps, and pick tools."
+      },
+      {
+        "goal": "Read drawings, confirm revision, plan operations, and choose safe tooling.",
+        "name": "Start Right: Job Intake and Toolpath Plan",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "CNC Programming: Safe, Clear, Ready — Day 1 Orientation",
+            "markdown": "## CNC Programming: Safe, Clear, Ready — Day 1 Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Numerically Controlled Tool Programmers\" purpose=\"Translate drawings into safe CNC programs and setup sheets\" %}\nYou work at NorthRiver Precision Machining.\nYou turn drawings into clear plans and safe code.\nYou hand off setup sheets that machinists can trust.\n{% /role_snapshot %}\n\n{% stat label=\"Shift start time\" value=\"7:00 AM\" /%} {% stat label=\"Break length\" value=\"15 min\" /%}\n\n{% spotlight title=\"Why Start Right Matters\" eyebrow=\"Safety and clarity first\" %}\nYou protect parts, people, and time.\nYou prevent scrap and crashes by following a clear flow.\nYou write notes so others understand your plan.\n{% /spotlight %}\n\n![CNC CAM operation tree](https://images.sw.cdn.siemens.com/siemens-disw-assets/public/5FRruxyFDjZv8qPdbf0Iwy/en-US/nx-cam-3-axis-milling-b-tc-1200x600.jpg?auto=format,compress&w=843&q=60)\n\n## Key People and Support\n\nYou report to Team Lead Jordan Wu.\nYou partner with Senior Machinist Carla Nguyen.\nAsk for help early when you see risk.\n\n## Words You Will Use Today\n\n**Revision** means the current official drawing version.\n\n**GD&T** means rules for size and shape on the drawing.\n\n**Workholding** means how you hold the part safely.\n\n**Clearance plane** means a safe height above the part.\n\n**Operation** means one machining step in CAM.\n\n**Tool library** means saved, approved tools.\n\n**Setup** means how you orient and hold the part.\n\n---\n\n## A Typical Start-Right Flow\n\n{% day_flow title=\"Your first 60 minutes\" %}\n1. 7:00 AM — Log in and open the job queue.\n2. 7:05 AM — Check the drawing **Revision** and model version.\n3. 7:10 AM — List critical features and any **GD&T** callouts.\n4. 7:20 AM — Choose machine and **Workholding**.\n5. 7:35 AM — Plan **Operation** order: rough, semi-finish, finish.\n6. 7:50 AM — Select tools from the **Tool library**.\n7. 7:55 AM — Set one **Clearance plane** above clamps.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Numbers to remember\" %}\nUse one Clearance plane at least 10 mm above the tallest clamp.\nSave planning notes with work order and date, like WO-2481 on 2026-03-09.\nRecord risks like tool reach and thin walls.\n{% /callout %}\n\n## Explain → Example → Ask\n\nYou always confirm the latest **Revision** before planning.\nThis prevents using old dimensions.\nYou then scan for **GD&T** that controls position or flatness.\n\nExample: You open WO-2481 for a 6061 aluminum bracket.\nThe bracket needs two **Setup** positions.\nIt has a 10 mm through-hole and a 0.8 mm fillet edge.\n\nAsk: What do you check at 7:05 AM?\nYou check the **Revision** and the model version.\nYou do this before any other decision.\n\n---\n\n## Step-by-Step: Job Intake and Toolpath Plan\n\n{% scenario_walkthrough title=\"Plan the 6061 bracket safely\" scenario=\"Two setups, 10 mm hole, 0.8 mm fillet\" %}\n1. Open the work order and confirm the drawing **Revision**.\n2. List critical features, sizes, and **GD&T** from the drawing.\n3. Choose a machine that fits part size and needed axes.\n4. Pick **Workholding**: vise or fixture that grips at least 12 mm of stock.\n5. Plan **Operation** order: rough first, then semi-finish, then finish.\n6. Select cutters from the approved **Tool library**.\n7. Set a single **Clearance plane** at 10 mm or more above clamps.\n8. Write planning notes with risks like tool reach and thin walls.\n{% /scenario_walkthrough %}\n\n![Vise and fixture workholding](https://cdn11.bigcommerce.com/s-yh2g6i/images/stencil/558x558/products/1327/24004/71107_p1__13036.1727940326.jpg?c=2)\n\n## Decisions You Make\n\nChoose the machine that fits travel and axes.\nFor a 200 mm long part, a 3-axis mill with 300 mm travel fits.\nIf you need a fourth side, use a 4-axis.\n\nPick approved tools first.\nChoose a 6 mm end mill for pockets and a 10 mm drill for the hole.\nUse manufacturer data for speeds and feeds.\n\nSet one **Clearance plane** for all rapid moves.\nSet it to at least 10 mm above all clamps and fixtures.\nThis protects tools and holders.\n\nRecord your plan.\nSave notes with the work order and the date.\nAdd risks and checks in one clear list.\n\n{% do_dont title=\"Start-Right Habits\" %}\n**Do:**\n- Confirm the **Revision** before you plan.\n- Use approved tools from the **Tool library**.\n- Set one **Clearance plane** for every **Operation**.\n\n**Don't:**\n- Start toolpaths on an old **Revision**.\n- Mix unapproved tools with approved tools.\n- Use different Clearance planes on the same part.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What height must the Clearance plane meet in this plan?\" %}\nAnswer: At least 10 mm above the tallest clamp or fixture.\n{% /checkpoint %}",
+            "description": "Day 1 handbook page for Computer Numerically Controlled Tool Programmers at NorthRiver Precision Machining. Focus: Start Right — job intake and toolpath plan with clear steps, defined terms, and concrete numbers."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Start Right — Job Intake and Toolpath Plan",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1A",
+                      "image": "https://www.wikihow.com/images/thumb/6/63/Read-Engineering-Drawings-Step-15.jpg/v4-460px-Read-Engineering-Drawings-Step-15.jpg",
+                      "label": "You check the Revision at 7:05 AM."
+                    },
+                    {
+                      "id": "opt-1B",
+                      "image": "https://6b675416.delivery.rocketcdn.me/wp-content/uploads/2024/04/Exploring-Engineering-Drawing-Views_1200%C3%97628-02.jpg",
+                      "label": "You skip the Revision until after toolpaths."
+                    },
+                    {
+                      "id": "opt-1C",
+                      "image": "https://thors.com/wp-content/uploads/2022/04/engineering-drawings-for-machining-course.webp",
+                      "label": "The machinist checks Revision, not you."
+                    },
+                    {
+                      "id": "opt-1D",
+                      "image": "https://cqeacademy.com/wp-content/uploads/2013/08/Feature-Control-Frame2.jpg",
+                      "label": "You only check GD&T at 7:05 AM."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1A"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2A",
+                      "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2025/02/Setup-Sheets-Traditions-vs-Digital.webp?fit=1024,817&ssl=1",
+                      "label": "Set Clearance plane at least 10 mm above clamps."
+                    },
+                    {
+                      "id": "opt-2B",
+                      "image": "https://cdn.shopify.com/s/files/1/0403/8760/8730/files/machine-guards_1024x1024.webp?v=1728914625",
+                      "label": "Set Clearance plane 1 mm below clamps."
+                    },
+                    {
+                      "id": "opt-2C",
+                      "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2025/11/Setup-sheet1-1.webp?resize=794,475&ssl=1",
+                      "label": "Only finishing ops need a Clearance plane."
+                    },
+                    {
+                      "id": "opt-2D",
+                      "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2024/12/custom-setup-sheet-app.jpg?resize=577,350&ssl=1",
+                      "label": "Use many Clearance planes for one part."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2A"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3A",
+                      "image": "https://www.lyah-machining.com/wp-content/uploads/2025/08/Custom-Metal-Bracket.jpg",
+                      "label": "The example bracket needs two setups."
+                    },
+                    {
+                      "id": "opt-3B",
+                      "image": "https://www.jcldd.com/uploads/file/20240126/14/heavy-duty-metal-brackets.webp",
+                      "label": "The example bracket needs one setup."
+                    },
+                    {
+                      "id": "opt-3C",
+                      "image": "https://thors.com/wp-content/uploads/2025/06/engineering-drawings-for-welding-course-300x169.webp",
+                      "label": "The welder plans the setups."
+                    },
+                    {
+                      "id": "opt-3D",
+                      "image": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/5FRruxyFDjZv8qPdbf0Iwy/en-US/nx-cam-3-axis-milling-b-tc-1200x600.jpg?auto=format,compress&w=843&q=60",
+                      "label": "The example uses titanium, not 6061."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3A"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Look for bold key terms and numbers."
+            },
+            "description": "You check one fact per question. Read, recall, click. You’ve got this."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort the Steps: Intake vs Planning",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-intake",
+                  "name": "Intake Steps",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EA",
+                  "borderColor": "#0B6E4F",
+                  "description": "You check drawings and job details before any CAM planning."
+                },
+                {
+                  "id": "bin-planning",
+                  "name": "Planning Choices",
+                  "color": "#1D4ED8",
+                  "bgColor": "#E8F0FE",
+                  "borderColor": "#1D4ED8",
+                  "description": "You make CAM and setup choices to machine the part safely."
+                },
+                {
+                  "id": "task-1-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-revision-705",
+                  "name": "7:05 AM — Check the drawing Revision and model version",
+                  "binId": "bin-intake",
+                  "image": "https://safetyculture.com/_next/image?url=https://images.ctfassets.net/ueprkma36dz5/5uinMRUAh0tfkc0ZmP7FO4/774be1068f680a06f593a943901878e7/Importance_of_Manufacturing__Work_Instructions.png&w=1920&q=65"
+                },
+                {
+                  "id": "item-list-gdt",
+                  "name": "List critical features and any GD&T callouts",
+                  "binId": "bin-intake",
+                  "image": "https://thors.com/wp-content/uploads/2022/04/engineering-drawings-for-machining-course.webp"
+                },
+                {
+                  "id": "item-choose-machine",
+                  "name": "Choose a machine that fits travel and axes",
+                  "binId": "bin-planning",
+                  "image": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/5if1cT2luope2ryJJ2odeq/en-US/nx-cad-cam-3-axis-milling-b-tc-1200x600.jpg?auto=format,compress&w=843&q=60"
+                },
+                {
+                  "id": "item-select-workholding",
+                  "name": "Select approved Workholding: vise or fixture",
+                  "binId": "bin-planning",
+                  "image": "https://cdn11.bigcommerce.com/s-yh2g6i/images/stencil/558x558/products/1327/24004/71107_p1__13036.1727940326.jpg?c=2"
+                },
+                {
+                  "id": "item-plan-ops",
+                  "name": "Plan Operation order: rough, semi-finish, finish",
+                  "binId": "bin-planning",
+                  "image": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/5FRruxyFDjZv8qPdbf0Iwy/en-US/nx-cam-3-axis-milling-b-tc-1200x600.jpg?auto=format,compress&w=843&q=60"
+                },
+                {
+                  "id": "item-pick-tools",
+                  "name": "Select tools from the Tool library",
+                  "binId": "bin-planning",
+                  "image": "https://www.caroneng.com/wp-content/uploads/Tool-RFID-Data_Caron-Engineering_Web.jpg"
+                },
+                {
+                  "id": "item-set-clearance",
+                  "name": "Set one Clearance plane at least 10 mm above clamps",
+                  "binId": "bin-planning",
+                  "image": "https://cdn.shopify.com/s/files/1/0217/1112/6600/files/cta-guide-to-operating-cnc-machine-safely.jpg?v=1672921193"
+                },
+                {
+                  "id": "task-1-item-8",
+                  "name": "Use the latest revision.",
+                  "binId": "bin-planning",
+                  "image": "CAM operation tree screen"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items left. Nice work!"
+              },
+              "helpTip": "You use the reference panel. You match exact words. You sort with confidence."
+            },
+            "description": "You build safe, clear habits. You sort each item. You show what happens in intake or in CAM planning."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice Chat: Start Right—Job Intake and Toolpath Plan",
+            "content": {
+              "limits": {
+                "maxTurns": 10,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner responds to each cue with a clear attempt."
+                },
+                {
+                  "id": "r2",
+                  "key": "fact1",
+                  "weight": 1,
+                  "description": "Says they checked the latest Revision and model version first."
+                },
+                {
+                  "id": "r3",
+                  "key": "fact2",
+                  "weight": 1,
+                  "description": "Says one Clearance plane is at least 10 mm above clamps."
+                },
+                {
+                  "id": "r4",
+                  "key": "fact3",
+                  "weight": 1,
+                  "description": "Says they picked tools from the approved Tool library."
+                },
+                {
+                  "id": "r5",
+                  "key": "fact4",
+                  "weight": 1,
+                  "description": "Names the next step from the Start-Right flow."
+                }
+              ],
+              "persona": {
+                "name": "Carla Nguyen",
+                "role": "Senior Machinist",
+                "style": "Warm coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Praise small wins.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, quick check on your bracket plan. First thing you did before planning?",
+                "setting": "Shop floor chat beside the 3-axis mill. You can see the description panel.",
+                "summary": "You are the CNC Tool Programmer. A machinist asks how you planned the new 6061 bracket job. You explain four Start-Right items. Keep answers short and clear."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "Confirm latest Revision",
+                  "description": "State that you confirmed the latest Revision before planning.",
+                  "completionSignal": "Learner says they checked the latest Revision first."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Set safe Clearance plane",
+                  "description": "State that you set one Clearance plane at least 10 mm above clamps.",
+                  "completionSignal": "Learner says the Clearance plane is ≥ 10 mm above clamps."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Choose approved tools",
+                  "description": "State that you chose tools from the approved Tool library.",
+                  "completionSignal": "Learner says they picked tools from the Tool library."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step",
+                  "description": "State the best next step for Start Right: job intake and toolpath plan.",
+                  "completionSignal": "Learner names the next action in the sequence, like list critical features and GD&T or choose machine and Workholding, based on where the chat points."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Friendly role-play with a machinist. You recall key Start-Right steps for the 6061 bracket job."
+          }
+        ],
+        "description": "You learn how to intake a job, choose a machine, plan steps, and pick tools."
+      },
+      {
+        "goal": "Choose safe feeds, speeds, stepdown, stepover, coolant, and retracts for first-article.",
+        "name": "Feeds, Speeds, and Toolpath Safety",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "CNC Programming: Safe, Clear, Ready — Feeds, Speeds, and Toolpath Safety",
+            "markdown": "## CNC Programming: Safe, Clear, Ready — Feeds, Speeds, and Toolpath Safety\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Numerically Controlled Tool Programmers\" purpose=\"You set cutting parameters that protect the tool and the part.\" %}\nYou work at SilverGate Precision Machining in Bay 3.\nYou report to Team Lead Jordan Wu and Process Engineer Priya Shah.\nYou keep first-article parts safe and on time.\n{% /role_snapshot %}\n\n{% spotlight title=\"Why this matters\" eyebrow=\"Purpose First\" %}\nSafe parameters prevent broken tools, damaged parts, and delays.\nClear notes help the next person run the job the same way.\nYou make choices that protect people, tools, and the schedule.\n{% /spotlight %}\n\n---\n\n## Key Terms for This Task\n\nIn this section, you see short, clear term meanings.\nYou use these terms during setup and checks.\nLearn them now, and refer back as needed.\n\n{% term_cards title=\"CNC Programming Terms\" %}\n- **SFM** means surface speed at the tool edge.\n- **Chip load** means thickness of each chip per tooth.\n- **Stepdown** means depth per pass.\n- **Stepover** means width per pass.\n- **Adaptive roughing** means constant tool load strategy.\n- **Flood coolant** means liquid flow for cooling and chips.\n- **Retract** means move up to a safe height.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Use vendor or library data first\" %}\nYou start with tool vendor data or the CAM tool library.\nYou choose conservative values for first-article parts.\nYou write the final numbers in the setup sheet.\n{% /callout %}\n\n{% stat label=\"Tool diameter\" value=\"10 mm\" trend=\"neutral\" /%}\n\n{% stat label=\"Flute count\" value=\"3 flutes\" trend=\"neutral\" /%}\n\n{% stat label=\"Max roughing stepover\" value=\"≤ 50% D\" trend=\"up\" /%}\n\n{% stat label=\"Clearance height\" value=\">= 10 mm\" trend=\"neutral\" /%}\n\n---\n\n## A Typical Shift Moment: Setting Data in CAM\n\nYou review the job card at 8:00 AM.\nYou see material is 6061 aluminum and a 10 mm end mill.\nYou open the CAM toolpath dialog.\n\nYou select the 10 mm carbide end mill from the library.\nYou check the vendor chart for SFM and chip load.\nYou keep values conservative for the first-article.\n\n{% day_flow title=\"Morning Flow\" %}\n1. 8:00 — Read the print and job notes with Jordan Wu.\n2. 8:10 — Pick tool: 10 mm, 3-flute carbide end mill.\n3. 8:15 — Set SFM and calculate RPM in the CAM tool.\n4. 8:20 — Set chip load per tooth and feed rate.\n5. 8:25 — Choose adaptive roughing for the pocket.\n6. 8:30 — Set stepdown and stepover limits.\n7. 8:35 — Turn on flood coolant for aluminum roughing.\n8. 8:40 — Set retract and clearance above clamps by at least 10 mm.\n{% /day_flow %}\n\n---\n\n## Example: Rough a Pocket in 6061 Aluminum\n\nYou rough a pocket with a 10 mm, 3-flute carbide end mill.\nYour goal is a safe first-article, not maximum removal.\nYou must avoid tool breakage and pull-out.\n\n{% scenario_walkthrough title=\"Pocket Roughing — Safe Parameters First\" scenario=\"Material: 6061 aluminum. Tool: 10 mm, 3 flutes.\" %}\n1. Read vendor SFM and chip load for 6061 aluminum.\n2. Set spindle speed using SFM guidance, not a guess.\n3. Set chip load per tooth for 3 flutes, then compute feed.\n4. Choose adaptive roughing to keep a constant tool load.\n5. Set stepover at or below 50% of 10 mm (≤ 5 mm).\n6. Set stepdown within vendor depth limit for this tool.\n7. Turn on flood coolant for aluminum roughing.\n8. Set retract and clearance above all clamps by at least 10 mm.\n9. Use a ramp or helical entry to reduce shock.\n10. Save notes and parameters in the setup sheet.\n{% /scenario_walkthrough %}\n\nExplain: You follow vendor or library data first.\nExample: You program ≤ 5 mm stepover and a safe stepdown.\nAsk: What entry move reduces shock on the tool?\n\n{% do_dont title=\"Adaptive Roughing — Do and Don't\" %}\n**Do:**\n- Use adaptive roughing instead of full-width slotting.\n- Keep stepover at or below 50% of tool diameter.\n- Set retract and clearance above all clamps.\n- Check feed matches RPM and flute count.\n\n**Don't:**\n- Do not slot full 10 mm width on first-article.\n- Do not ignore vendor depth limits.\n- Do not run dry on aluminum roughing.\n- Do not leave unclear setup sheet notes.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Clamp and Fixture Safety\" %}\nSet clearance at least 10 mm above the tallest clamp or fixture.\nHigher is fine if clamps are tall.\nRetract before crossing clamps.\n{% /callout %}\n\n## Decisions You Make\n\nYou choose SFM and chip load using vendor data.\nYou choose adaptive roughing to control tool load.\nYou choose ramp entries to protect the tool.\n\nYou set stepover to 5 mm or less for a 10 mm tool.\nYou keep stepdown inside the vendor limit.\nYou turn on flood coolant unless the job restricts coolant.\n\nYou set retract and clearance heights above clamps.\nYou save the final numbers in the setup sheet at 9:00 AM.\nYou hand off to Priya Shah for review.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What is the maximum safe stepover for a 10 mm tool on adaptive roughing here?\" %}\nAnswer from the page above.\n{% /checkpoint %}",
+            "description": "Day 1 Orientation Handbook page for CNC Tool Programmers focusing on safe feeds, speeds, stepdown, stepover, coolant, and retracts for first-article in 6061 aluminum."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Feeds, Speeds, and Toolpath Safety",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://i.ebayimg.com/images/g/CjYAAOSwrz5nfI~-/s-l960.webp",
+                      "label": "Max stepover is 5 mm for a 10 mm tool."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                      "label": "Max stepover is 10 mm full width."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/UltimaxWide.jpg",
+                      "label": "Only operators set stepover, not programmers."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2025/11/Setup-sheet1-1.webp?resize=794,475&ssl=1",
+                      "label": "Max stepover is 7 mm for first-article."
+                    },
+                    {
+                      "id": "opt-e",
+                      "image": "https://s3.amazonaws.com/ppt-ct2.crystalgraphics.com/cutting-tools-set-for-metal_bbccydcybx_6.5_ws.jpg",
+                      "label": "Stepdown and stepover always match each other."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can look at the description panel anytime. Read first. Then choose."
+            },
+            "description": "You check one key fact. Read the options. Pick the one that matches the page."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Cutting Parameters vs Safety Controls",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_parameters",
+                  "name": "Cutting Parameters",
+                  "color": "#0B74DE",
+                  "bgColor": "#E6F0FE",
+                  "borderColor": "#0B74DE",
+                  "description": "Numbers and choices that set how the tool cuts the metal."
+                },
+                {
+                  "id": "bin_safety",
+                  "name": "Safety Controls",
+                  "color": "#138A36",
+                  "bgColor": "#E8F7ED",
+                  "borderColor": "#138A36",
+                  "description": "Moves and limits that keep the tool and clamps safe."
+                },
+                {
+                  "id": "bin_bestfit",
+                  "name": "Best fit",
+                  "color": "#8A8A8A",
+                  "bgColor": "#F2F2F2",
+                  "borderColor": "#8A8A8A",
+                  "description": "Use only if an item does not match other bins. You likely will not use this."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_sfm",
+                  "name": "SFM",
+                  "binId": "bin_parameters",
+                  "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2024/12/custom-setup-sheet-app.jpg?resize=577,350&ssl=1"
+                },
+                {
+                  "id": "item_chipload",
+                  "name": "Chip load",
+                  "binId": "bin_parameters",
+                  "image": "https://areacalculators.com/wp-content/uploads/2025/07/blow-up-ratio-calculator-768x432.webp"
+                },
+                {
+                  "id": "item_stepdown",
+                  "name": "Stepdown",
+                  "binId": "bin_parameters",
+                  "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg"
+                },
+                {
+                  "id": "item_stepover",
+                  "name": "Stepover",
+                  "binId": "bin_parameters",
+                  "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg"
+                },
+                {
+                  "id": "item_flood",
+                  "name": "Flood coolant",
+                  "binId": "bin_safety",
+                  "image": "https://cdn2.sandvik.coromant.com/files/a53b485b-be0f-019d-8100-3f0d1619b9fa/b59b3c64-9ade-4cf1-a541-b7bfe67b6c47/coolant-flow-2_jpg.webp"
+                },
+                {
+                  "id": "item_retract",
+                  "name": "Retract",
+                  "binId": "bin_safety",
+                  "image": "https://cdn.shopify.com/s/files/1/0403/8760/8730/files/machine-guards_1024x1024.webp?v=1728914625"
+                },
+                {
+                  "id": "item_adaptive",
+                  "name": "Adaptive roughing",
+                  "binId": "bin_safety",
+                  "image": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/5if1cT2luope2ryJJ2odeq/en-US/nx-cad-cam-3-axis-milling-b-tc-1200x600.jpg?auto=format,compress&fit=crop&crop=faces,edges&w=1280&h=720&q=60"
+                },
+                {
+                  "id": "item_clearance10",
+                  "name": "Clearance height ≥ 10 mm",
+                  "binId": "bin_safety",
+                  "image": "https://cdn.shopify.com/s/files/1/0403/8760/8730/files/machine-guards_1024x1024.webp?v=1728914625"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "Tip: Use vendor or library data first. Keep first-article values conservative."
+            },
+            "description": "You build safe habits. You sort terms into clear bins. You get ready to program safely."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "CNC Programming: Safe, Clear, Ready — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 10,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner responds to each hint, even if unsure."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_stepover",
+                  "weight": 1,
+                  "description": "Learner recalls stepover ≤ 50% D. For 10 mm, 5 mm."
+                },
+                {
+                  "id": "r3",
+                  "key": "accuracy_vendor",
+                  "weight": 1,
+                  "description": "Learner says they used vendor or library data for **SFM** and **Chip load**."
+                },
+                {
+                  "id": "r4",
+                  "key": "accuracy_coolant",
+                  "weight": 1,
+                  "description": "Learner says **Flood coolant** is on."
+                },
+                {
+                  "id": "r5",
+                  "key": "next_step",
+                  "weight": 1,
+                  "description": "Learner says to save notes in the setup sheet and hand off to Priya Shah."
+                }
+              ],
+              "persona": {
+                "name": "Team Lead Jordan Wu",
+                "role": "Team Lead",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use plain words. Short steps. Support first, then action.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey. Quick review of your pocket roughing plan in 6061 aluminum.",
+                "setting": "You stand at your CAM station in Bay 3. Jordan Wu asks about your roughing settings for a pocket using a 10 mm, 3-flute carbide end mill.",
+                "summary": "You work at SilverGate Precision Machining in Bay 3. You set safe feeds, speeds, stepdown, stepover, coolant, and retracts. You use vendor or library data first. Keep first-article settings conservative. Save notes for the setup sheet."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj1",
+                  "label": "State the 50% stepover limit for adaptive roughing.",
+                  "description": "Say the adaptive roughing stepover is at or below 50% of diameter. For a 10 mm tool, that is 5 mm.",
+                  "completionSignal": "Learner says “50%” or “5 mm” for a 10 mm tool."
+                },
+                {
+                  "id": "obj2",
+                  "label": "State that you used vendor SFM and chip load data.",
+                  "description": "Say you used vendor or library data to set **SFM** and **Chip load**.",
+                  "completionSignal": "Learner mentions vendor or library data for **SFM** and **Chip load**."
+                },
+                {
+                  "id": "obj3",
+                  "label": "State that you turned on flood coolant for aluminum roughing.",
+                  "description": "Say you turned on **Flood coolant** for aluminum roughing.",
+                  "completionSignal": "Learner says “Flood coolant on.”"
+                },
+                {
+                  "id": "obj4",
+                  "label": "Best next step for feeds, speeds, and toolpath safety.",
+                  "description": "Say the next step is to save notes in the setup sheet and hand off to Priya Shah for review.",
+                  "completionSignal": "Learner says “Save notes in the setup sheet” or “Hand off to Priya Shah.”"
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short coaching chat with Team Lead Jordan Wu about roughing settings for a pocket in 6061 aluminum. Focus on stepover, vendor SFM and chip load, coolant, and best next step."
+          }
+        ],
+        "description": "You set cutting data, coolant, depths, and stepovers for aluminum. You keep tools safe."
+      }
+    ],
+    "session": {
+      "goal": "Build safe, simple CNC programming habits from intake to release.",
+      "name": "CNC Programming: Safe, Clear, Ready",
+      "role": "Computer Numerically Controlled Tool Programmers",
+      "cluster": "Production & Manufacturing",
+      "description": "You learn core CNC programming steps. You plan tools, set feeds, verify paths, and release clear setup sheets."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T18:57:01.090Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Read drawings, confirm revision, plan operations, and choose safe tooling.",
+          "name": "Start Right: Job Intake and Toolpath Plan",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "CNC Programming: Safe, Clear, Ready — Day 1 Orientation",
+              "markdown": "## CNC Programming: Safe, Clear, Ready — Day 1 Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Numerically Controlled Tool Programmers\" purpose=\"Translate drawings into safe CNC programs and setup sheets\" %}\nYou work at NorthRiver Precision Machining.\nYou turn drawings into clear plans and safe code.\nYou hand off setup sheets that machinists can trust.\n{% /role_snapshot %}\n\n{% stat label=\"Shift start time\" value=\"7:00 AM\" /%} {% stat label=\"Break length\" value=\"15 min\" /%}\n\n{% spotlight title=\"Why Start Right Matters\" eyebrow=\"Safety and clarity first\" %}\nYou protect parts, people, and time.\nYou prevent scrap and crashes by following a clear flow.\nYou write notes so others understand your plan.\n{% /spotlight %}\n\n![CNC CAM operation tree](https://images.sw.cdn.siemens.com/siemens-disw-assets/public/5FRruxyFDjZv8qPdbf0Iwy/en-US/nx-cam-3-axis-milling-b-tc-1200x600.jpg?auto=format,compress&w=843&q=60)\n\n## Key People and Support\n\nYou report to Team Lead Jordan Wu.\nYou partner with Senior Machinist Carla Nguyen.\nAsk for help early when you see risk.\n\n## Words You Will Use Today\n\n**Revision** means the current official drawing version.\n\n**GD&T** means rules for size and shape on the drawing.\n\n**Workholding** means how you hold the part safely.\n\n**Clearance plane** means a safe height above the part.\n\n**Operation** means one machining step in CAM.\n\n**Tool library** means saved, approved tools.\n\n**Setup** means how you orient and hold the part.\n\n---\n\n## A Typical Start-Right Flow\n\n{% day_flow title=\"Your first 60 minutes\" %}\n1. 7:00 AM — Log in and open the job queue.\n2. 7:05 AM — Check the drawing **Revision** and model version.\n3. 7:10 AM — List critical features and any **GD&T** callouts.\n4. 7:20 AM — Choose machine and **Workholding**.\n5. 7:35 AM — Plan **Operation** order: rough, semi-finish, finish.\n6. 7:50 AM — Select tools from the **Tool library**.\n7. 7:55 AM — Set one **Clearance plane** above clamps.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Numbers to remember\" %}\nUse one Clearance plane at least 10 mm above the tallest clamp.\nSave planning notes with work order and date, like WO-2481 on 2026-03-09.\nRecord risks like tool reach and thin walls.\n{% /callout %}\n\n## Explain → Example → Ask\n\nYou always confirm the latest **Revision** before planning.\nThis prevents using old dimensions.\nYou then scan for **GD&T** that controls position or flatness.\n\nExample: You open WO-2481 for a 6061 aluminum bracket.\nThe bracket needs two **Setup** positions.\nIt has a 10 mm through-hole and a 0.8 mm fillet edge.\n\nAsk: What do you check at 7:05 AM?\nYou check the **Revision** and the model version.\nYou do this before any other decision.\n\n---\n\n## Step-by-Step: Job Intake and Toolpath Plan\n\n{% scenario_walkthrough title=\"Plan the 6061 bracket safely\" scenario=\"Two setups, 10 mm hole, 0.8 mm fillet\" %}\n1. Open the work order and confirm the drawing **Revision**.\n2. List critical features, sizes, and **GD&T** from the drawing.\n3. Choose a machine that fits part size and needed axes.\n4. Pick **Workholding**: vise or fixture that grips at least 12 mm of stock.\n5. Plan **Operation** order: rough first, then semi-finish, then finish.\n6. Select cutters from the approved **Tool library**.\n7. Set a single **Clearance plane** at 10 mm or more above clamps.\n8. Write planning notes with risks like tool reach and thin walls.\n{% /scenario_walkthrough %}\n\n![Vise and fixture workholding](https://cdn11.bigcommerce.com/s-yh2g6i/images/stencil/558x558/products/1327/24004/71107_p1__13036.1727940326.jpg?c=2)\n\n## Decisions You Make\n\nChoose the machine that fits travel and axes.\nFor a 200 mm long part, a 3-axis mill with 300 mm travel fits.\nIf you need a fourth side, use a 4-axis.\n\nPick approved tools first.\nChoose a 6 mm end mill for pockets and a 10 mm drill for the hole.\nUse manufacturer data for speeds and feeds.\n\nSet one **Clearance plane** for all rapid moves.\nSet it to at least 10 mm above all clamps and fixtures.\nThis protects tools and holders.\n\nRecord your plan.\nSave notes with the work order and the date.\nAdd risks and checks in one clear list.\n\n{% do_dont title=\"Start-Right Habits\" %}\n**Do:**\n- Confirm the **Revision** before you plan.\n- Use approved tools from the **Tool library**.\n- Set one **Clearance plane** for every **Operation**.\n\n**Don't:**\n- Start toolpaths on an old **Revision**.\n- Mix unapproved tools with approved tools.\n- Use different Clearance planes on the same part.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What height must the Clearance plane meet in this plan?\" %}\nAnswer: At least 10 mm above the tallest clamp or fixture.\n{% /checkpoint %}",
+              "description": "Day 1 handbook page for Computer Numerically Controlled Tool Programmers at NorthRiver Precision Machining. Focus: Start Right — job intake and toolpath plan with clear steps, defined terms, and concrete numbers."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Start Right — Job Intake and Toolpath Plan",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1A",
+                        "image": "https://www.wikihow.com/images/thumb/6/63/Read-Engineering-Drawings-Step-15.jpg/v4-460px-Read-Engineering-Drawings-Step-15.jpg",
+                        "label": "You check the Revision at 7:05 AM."
+                      },
+                      {
+                        "id": "opt-1B",
+                        "image": "https://6b675416.delivery.rocketcdn.me/wp-content/uploads/2024/04/Exploring-Engineering-Drawing-Views_1200%C3%97628-02.jpg",
+                        "label": "You skip the Revision until after toolpaths."
+                      },
+                      {
+                        "id": "opt-1C",
+                        "image": "https://thors.com/wp-content/uploads/2022/04/engineering-drawings-for-machining-course.webp",
+                        "label": "The machinist checks Revision, not you."
+                      },
+                      {
+                        "id": "opt-1D",
+                        "image": "https://cqeacademy.com/wp-content/uploads/2013/08/Feature-Control-Frame2.jpg",
+                        "label": "You only check GD&T at 7:05 AM."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1A"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2A",
+                        "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2025/02/Setup-Sheets-Traditions-vs-Digital.webp?fit=1024,817&ssl=1",
+                        "label": "Set Clearance plane at least 10 mm above clamps."
+                      },
+                      {
+                        "id": "opt-2B",
+                        "image": "https://cdn.shopify.com/s/files/1/0403/8760/8730/files/machine-guards_1024x1024.webp?v=1728914625",
+                        "label": "Set Clearance plane 1 mm below clamps."
+                      },
+                      {
+                        "id": "opt-2C",
+                        "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2025/11/Setup-sheet1-1.webp?resize=794,475&ssl=1",
+                        "label": "Only finishing ops need a Clearance plane."
+                      },
+                      {
+                        "id": "opt-2D",
+                        "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2024/12/custom-setup-sheet-app.jpg?resize=577,350&ssl=1",
+                        "label": "Use many Clearance planes for one part."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2A"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3A",
+                        "image": "https://www.lyah-machining.com/wp-content/uploads/2025/08/Custom-Metal-Bracket.jpg",
+                        "label": "The example bracket needs two setups."
+                      },
+                      {
+                        "id": "opt-3B",
+                        "image": "https://www.jcldd.com/uploads/file/20240126/14/heavy-duty-metal-brackets.webp",
+                        "label": "The example bracket needs one setup."
+                      },
+                      {
+                        "id": "opt-3C",
+                        "image": "https://thors.com/wp-content/uploads/2025/06/engineering-drawings-for-welding-course-300x169.webp",
+                        "label": "The welder plans the setups."
+                      },
+                      {
+                        "id": "opt-3D",
+                        "image": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/5FRruxyFDjZv8qPdbf0Iwy/en-US/nx-cam-3-axis-milling-b-tc-1200x600.jpg?auto=format,compress&w=843&q=60",
+                        "label": "The example uses titanium, not 6061."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3A"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Look for bold key terms and numbers."
+              },
+              "description": "You check one fact per question. Read, recall, click. You’ve got this."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort the Steps: Intake vs Planning",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-intake",
+                    "name": "Intake Steps",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EA",
+                    "borderColor": "#0B6E4F",
+                    "description": "You check drawings and job details before any CAM planning."
+                  },
+                  {
+                    "id": "bin-planning",
+                    "name": "Planning Choices",
+                    "color": "#1D4ED8",
+                    "bgColor": "#E8F0FE",
+                    "borderColor": "#1D4ED8",
+                    "description": "You make CAM and setup choices to machine the part safely."
+                  },
+                  {
+                    "id": "task-1-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-revision-705",
+                    "name": "7:05 AM — Check the drawing Revision and model version",
+                    "binId": "bin-intake",
+                    "image": "https://safetyculture.com/_next/image?url=https://images.ctfassets.net/ueprkma36dz5/5uinMRUAh0tfkc0ZmP7FO4/774be1068f680a06f593a943901878e7/Importance_of_Manufacturing__Work_Instructions.png&w=1920&q=65"
+                  },
+                  {
+                    "id": "item-list-gdt",
+                    "name": "List critical features and any GD&T callouts",
+                    "binId": "bin-intake",
+                    "image": "https://thors.com/wp-content/uploads/2022/04/engineering-drawings-for-machining-course.webp"
+                  },
+                  {
+                    "id": "item-choose-machine",
+                    "name": "Choose a machine that fits travel and axes",
+                    "binId": "bin-planning",
+                    "image": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/5if1cT2luope2ryJJ2odeq/en-US/nx-cad-cam-3-axis-milling-b-tc-1200x600.jpg?auto=format,compress&w=843&q=60"
+                  },
+                  {
+                    "id": "item-select-workholding",
+                    "name": "Select approved Workholding: vise or fixture",
+                    "binId": "bin-planning",
+                    "image": "https://cdn11.bigcommerce.com/s-yh2g6i/images/stencil/558x558/products/1327/24004/71107_p1__13036.1727940326.jpg?c=2"
+                  },
+                  {
+                    "id": "item-plan-ops",
+                    "name": "Plan Operation order: rough, semi-finish, finish",
+                    "binId": "bin-planning",
+                    "image": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/5FRruxyFDjZv8qPdbf0Iwy/en-US/nx-cam-3-axis-milling-b-tc-1200x600.jpg?auto=format,compress&w=843&q=60"
+                  },
+                  {
+                    "id": "item-pick-tools",
+                    "name": "Select tools from the Tool library",
+                    "binId": "bin-planning",
+                    "image": "https://www.caroneng.com/wp-content/uploads/Tool-RFID-Data_Caron-Engineering_Web.jpg"
+                  },
+                  {
+                    "id": "item-set-clearance",
+                    "name": "Set one Clearance plane at least 10 mm above clamps",
+                    "binId": "bin-planning",
+                    "image": "https://cdn.shopify.com/s/files/1/0217/1112/6600/files/cta-guide-to-operating-cnc-machine-safely.jpg?v=1672921193"
+                  },
+                  {
+                    "id": "task-1-item-8",
+                    "name": "Use the latest revision.",
+                    "binId": "bin-planning",
+                    "image": "CAM operation tree screen"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items left. Nice work!"
+                },
+                "helpTip": "You use the reference panel. You match exact words. You sort with confidence."
+              },
+              "description": "You build safe, clear habits. You sort each item. You show what happens in intake or in CAM planning."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice Chat: Start Right—Job Intake and Toolpath Plan",
+              "content": {
+                "limits": {
+                  "maxTurns": 10,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner responds to each cue with a clear attempt."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "fact1",
+                    "weight": 1,
+                    "description": "Says they checked the latest Revision and model version first."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "fact2",
+                    "weight": 1,
+                    "description": "Says one Clearance plane is at least 10 mm above clamps."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "fact3",
+                    "weight": 1,
+                    "description": "Says they picked tools from the approved Tool library."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "fact4",
+                    "weight": 1,
+                    "description": "Names the next step from the Start-Right flow."
+                  }
+                ],
+                "persona": {
+                  "name": "Carla Nguyen",
+                  "role": "Senior Machinist",
+                  "style": "Warm coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Praise small wins.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, quick check on your bracket plan. First thing you did before planning?",
+                  "setting": "Shop floor chat beside the 3-axis mill. You can see the description panel.",
+                  "summary": "You are the CNC Tool Programmer. A machinist asks how you planned the new 6061 bracket job. You explain four Start-Right items. Keep answers short and clear."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "Confirm latest Revision",
+                    "description": "State that you confirmed the latest Revision before planning.",
+                    "completionSignal": "Learner says they checked the latest Revision first."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Set safe Clearance plane",
+                    "description": "State that you set one Clearance plane at least 10 mm above clamps.",
+                    "completionSignal": "Learner says the Clearance plane is ≥ 10 mm above clamps."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Choose approved tools",
+                    "description": "State that you chose tools from the approved Tool library.",
+                    "completionSignal": "Learner says they picked tools from the Tool library."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step",
+                    "description": "State the best next step for Start Right: job intake and toolpath plan.",
+                    "completionSignal": "Learner names the next action in the sequence, like list critical features and GD&T or choose machine and Workholding, based on where the chat points."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Friendly role-play with a machinist. You recall key Start-Right steps for the 6061 bracket job."
+            }
+          ],
+          "description": "You learn how to intake a job, choose a machine, plan steps, and pick tools."
+        },
+        {
+          "goal": "Read drawings, confirm revision, plan operations, and choose safe tooling.",
+          "name": "Start Right: Job Intake and Toolpath Plan",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "CNC Programming: Safe, Clear, Ready — Day 1 Orientation",
+              "markdown": "## CNC Programming: Safe, Clear, Ready — Day 1 Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Numerically Controlled Tool Programmers\" purpose=\"Translate drawings into safe CNC programs and setup sheets\" %}\nYou work at NorthRiver Precision Machining.\nYou turn drawings into clear plans and safe code.\nYou hand off setup sheets that machinists can trust.\n{% /role_snapshot %}\n\n{% stat label=\"Shift start time\" value=\"7:00 AM\" /%} {% stat label=\"Break length\" value=\"15 min\" /%}\n\n{% spotlight title=\"Why Start Right Matters\" eyebrow=\"Safety and clarity first\" %}\nYou protect parts, people, and time.\nYou prevent scrap and crashes by following a clear flow.\nYou write notes so others understand your plan.\n{% /spotlight %}\n\n![CNC CAM operation tree](https://images.sw.cdn.siemens.com/siemens-disw-assets/public/5FRruxyFDjZv8qPdbf0Iwy/en-US/nx-cam-3-axis-milling-b-tc-1200x600.jpg?auto=format,compress&w=843&q=60)\n\n## Key People and Support\n\nYou report to Team Lead Jordan Wu.\nYou partner with Senior Machinist Carla Nguyen.\nAsk for help early when you see risk.\n\n## Words You Will Use Today\n\n**Revision** means the current official drawing version.\n\n**GD&T** means rules for size and shape on the drawing.\n\n**Workholding** means how you hold the part safely.\n\n**Clearance plane** means a safe height above the part.\n\n**Operation** means one machining step in CAM.\n\n**Tool library** means saved, approved tools.\n\n**Setup** means how you orient and hold the part.\n\n---\n\n## A Typical Start-Right Flow\n\n{% day_flow title=\"Your first 60 minutes\" %}\n1. 7:00 AM — Log in and open the job queue.\n2. 7:05 AM — Check the drawing **Revision** and model version.\n3. 7:10 AM — List critical features and any **GD&T** callouts.\n4. 7:20 AM — Choose machine and **Workholding**.\n5. 7:35 AM — Plan **Operation** order: rough, semi-finish, finish.\n6. 7:50 AM — Select tools from the **Tool library**.\n7. 7:55 AM — Set one **Clearance plane** above clamps.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Numbers to remember\" %}\nUse one Clearance plane at least 10 mm above the tallest clamp.\nSave planning notes with work order and date, like WO-2481 on 2026-03-09.\nRecord risks like tool reach and thin walls.\n{% /callout %}\n\n## Explain → Example → Ask\n\nYou always confirm the latest **Revision** before planning.\nThis prevents using old dimensions.\nYou then scan for **GD&T** that controls position or flatness.\n\nExample: You open WO-2481 for a 6061 aluminum bracket.\nThe bracket needs two **Setup** positions.\nIt has a 10 mm through-hole and a 0.8 mm fillet edge.\n\nAsk: What do you check at 7:05 AM?\nYou check the **Revision** and the model version.\nYou do this before any other decision.\n\n---\n\n## Step-by-Step: Job Intake and Toolpath Plan\n\n{% scenario_walkthrough title=\"Plan the 6061 bracket safely\" scenario=\"Two setups, 10 mm hole, 0.8 mm fillet\" %}\n1. Open the work order and confirm the drawing **Revision**.\n2. List critical features, sizes, and **GD&T** from the drawing.\n3. Choose a machine that fits part size and needed axes.\n4. Pick **Workholding**: vise or fixture that grips at least 12 mm of stock.\n5. Plan **Operation** order: rough first, then semi-finish, then finish.\n6. Select cutters from the approved **Tool library**.\n7. Set a single **Clearance plane** at 10 mm or more above clamps.\n8. Write planning notes with risks like tool reach and thin walls.\n{% /scenario_walkthrough %}\n\n![Vise and fixture workholding](https://cdn11.bigcommerce.com/s-yh2g6i/images/stencil/558x558/products/1327/24004/71107_p1__13036.1727940326.jpg?c=2)\n\n## Decisions You Make\n\nChoose the machine that fits travel and axes.\nFor a 200 mm long part, a 3-axis mill with 300 mm travel fits.\nIf you need a fourth side, use a 4-axis.\n\nPick approved tools first.\nChoose a 6 mm end mill for pockets and a 10 mm drill for the hole.\nUse manufacturer data for speeds and feeds.\n\nSet one **Clearance plane** for all rapid moves.\nSet it to at least 10 mm above all clamps and fixtures.\nThis protects tools and holders.\n\nRecord your plan.\nSave notes with the work order and the date.\nAdd risks and checks in one clear list.\n\n{% do_dont title=\"Start-Right Habits\" %}\n**Do:**\n- Confirm the **Revision** before you plan.\n- Use approved tools from the **Tool library**.\n- Set one **Clearance plane** for every **Operation**.\n\n**Don't:**\n- Start toolpaths on an old **Revision**.\n- Mix unapproved tools with approved tools.\n- Use different Clearance planes on the same part.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What height must the Clearance plane meet in this plan?\" %}\nAnswer: At least 10 mm above the tallest clamp or fixture.\n{% /checkpoint %}",
+              "description": "Day 1 handbook page for Computer Numerically Controlled Tool Programmers at NorthRiver Precision Machining. Focus: Start Right — job intake and toolpath plan with clear steps, defined terms, and concrete numbers."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Start Right — Job Intake and Toolpath Plan",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1A",
+                        "image": "https://www.wikihow.com/images/thumb/6/63/Read-Engineering-Drawings-Step-15.jpg/v4-460px-Read-Engineering-Drawings-Step-15.jpg",
+                        "label": "You check the Revision at 7:05 AM."
+                      },
+                      {
+                        "id": "opt-1B",
+                        "image": "https://6b675416.delivery.rocketcdn.me/wp-content/uploads/2024/04/Exploring-Engineering-Drawing-Views_1200%C3%97628-02.jpg",
+                        "label": "You skip the Revision until after toolpaths."
+                      },
+                      {
+                        "id": "opt-1C",
+                        "image": "https://thors.com/wp-content/uploads/2022/04/engineering-drawings-for-machining-course.webp",
+                        "label": "The machinist checks Revision, not you."
+                      },
+                      {
+                        "id": "opt-1D",
+                        "image": "https://cqeacademy.com/wp-content/uploads/2013/08/Feature-Control-Frame2.jpg",
+                        "label": "You only check GD&T at 7:05 AM."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1A"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2A",
+                        "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2025/02/Setup-Sheets-Traditions-vs-Digital.webp?fit=1024,817&ssl=1",
+                        "label": "Set Clearance plane at least 10 mm above clamps."
+                      },
+                      {
+                        "id": "opt-2B",
+                        "image": "https://cdn.shopify.com/s/files/1/0403/8760/8730/files/machine-guards_1024x1024.webp?v=1728914625",
+                        "label": "Set Clearance plane 1 mm below clamps."
+                      },
+                      {
+                        "id": "opt-2C",
+                        "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2025/11/Setup-sheet1-1.webp?resize=794,475&ssl=1",
+                        "label": "Only finishing ops need a Clearance plane."
+                      },
+                      {
+                        "id": "opt-2D",
+                        "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2024/12/custom-setup-sheet-app.jpg?resize=577,350&ssl=1",
+                        "label": "Use many Clearance planes for one part."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2A"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3A",
+                        "image": "https://www.lyah-machining.com/wp-content/uploads/2025/08/Custom-Metal-Bracket.jpg",
+                        "label": "The example bracket needs two setups."
+                      },
+                      {
+                        "id": "opt-3B",
+                        "image": "https://www.jcldd.com/uploads/file/20240126/14/heavy-duty-metal-brackets.webp",
+                        "label": "The example bracket needs one setup."
+                      },
+                      {
+                        "id": "opt-3C",
+                        "image": "https://thors.com/wp-content/uploads/2025/06/engineering-drawings-for-welding-course-300x169.webp",
+                        "label": "The welder plans the setups."
+                      },
+                      {
+                        "id": "opt-3D",
+                        "image": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/5FRruxyFDjZv8qPdbf0Iwy/en-US/nx-cam-3-axis-milling-b-tc-1200x600.jpg?auto=format,compress&w=843&q=60",
+                        "label": "The example uses titanium, not 6061."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3A"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Look for bold key terms and numbers."
+              },
+              "description": "You check one fact per question. Read, recall, click. You’ve got this."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort the Steps: Intake vs Planning",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-intake",
+                    "name": "Intake Steps",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EA",
+                    "borderColor": "#0B6E4F",
+                    "description": "You check drawings and job details before any CAM planning."
+                  },
+                  {
+                    "id": "bin-planning",
+                    "name": "Planning Choices",
+                    "color": "#1D4ED8",
+                    "bgColor": "#E8F0FE",
+                    "borderColor": "#1D4ED8",
+                    "description": "You make CAM and setup choices to machine the part safely."
+                  },
+                  {
+                    "id": "task-1-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-revision-705",
+                    "name": "7:05 AM — Check the drawing Revision and model version",
+                    "binId": "bin-intake",
+                    "image": "https://safetyculture.com/_next/image?url=https://images.ctfassets.net/ueprkma36dz5/5uinMRUAh0tfkc0ZmP7FO4/774be1068f680a06f593a943901878e7/Importance_of_Manufacturing__Work_Instructions.png&w=1920&q=65"
+                  },
+                  {
+                    "id": "item-list-gdt",
+                    "name": "List critical features and any GD&T callouts",
+                    "binId": "bin-intake",
+                    "image": "https://thors.com/wp-content/uploads/2022/04/engineering-drawings-for-machining-course.webp"
+                  },
+                  {
+                    "id": "item-choose-machine",
+                    "name": "Choose a machine that fits travel and axes",
+                    "binId": "bin-planning",
+                    "image": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/5if1cT2luope2ryJJ2odeq/en-US/nx-cad-cam-3-axis-milling-b-tc-1200x600.jpg?auto=format,compress&w=843&q=60"
+                  },
+                  {
+                    "id": "item-select-workholding",
+                    "name": "Select approved Workholding: vise or fixture",
+                    "binId": "bin-planning",
+                    "image": "https://cdn11.bigcommerce.com/s-yh2g6i/images/stencil/558x558/products/1327/24004/71107_p1__13036.1727940326.jpg?c=2"
+                  },
+                  {
+                    "id": "item-plan-ops",
+                    "name": "Plan Operation order: rough, semi-finish, finish",
+                    "binId": "bin-planning",
+                    "image": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/5FRruxyFDjZv8qPdbf0Iwy/en-US/nx-cam-3-axis-milling-b-tc-1200x600.jpg?auto=format,compress&w=843&q=60"
+                  },
+                  {
+                    "id": "item-pick-tools",
+                    "name": "Select tools from the Tool library",
+                    "binId": "bin-planning",
+                    "image": "https://www.caroneng.com/wp-content/uploads/Tool-RFID-Data_Caron-Engineering_Web.jpg"
+                  },
+                  {
+                    "id": "item-set-clearance",
+                    "name": "Set one Clearance plane at least 10 mm above clamps",
+                    "binId": "bin-planning",
+                    "image": "https://cdn.shopify.com/s/files/1/0217/1112/6600/files/cta-guide-to-operating-cnc-machine-safely.jpg?v=1672921193"
+                  },
+                  {
+                    "id": "task-1-item-8",
+                    "name": "Use the latest revision.",
+                    "binId": "bin-planning",
+                    "image": "CAM operation tree screen"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items left. Nice work!"
+                },
+                "helpTip": "You use the reference panel. You match exact words. You sort with confidence."
+              },
+              "description": "You build safe, clear habits. You sort each item. You show what happens in intake or in CAM planning."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice Chat: Start Right—Job Intake and Toolpath Plan",
+              "content": {
+                "limits": {
+                  "maxTurns": 10,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner responds to each cue with a clear attempt."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "fact1",
+                    "weight": 1,
+                    "description": "Says they checked the latest Revision and model version first."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "fact2",
+                    "weight": 1,
+                    "description": "Says one Clearance plane is at least 10 mm above clamps."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "fact3",
+                    "weight": 1,
+                    "description": "Says they picked tools from the approved Tool library."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "fact4",
+                    "weight": 1,
+                    "description": "Names the next step from the Start-Right flow."
+                  }
+                ],
+                "persona": {
+                  "name": "Carla Nguyen",
+                  "role": "Senior Machinist",
+                  "style": "Warm coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Praise small wins.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, quick check on your bracket plan. First thing you did before planning?",
+                  "setting": "Shop floor chat beside the 3-axis mill. You can see the description panel.",
+                  "summary": "You are the CNC Tool Programmer. A machinist asks how you planned the new 6061 bracket job. You explain four Start-Right items. Keep answers short and clear."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "Confirm latest Revision",
+                    "description": "State that you confirmed the latest Revision before planning.",
+                    "completionSignal": "Learner says they checked the latest Revision first."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Set safe Clearance plane",
+                    "description": "State that you set one Clearance plane at least 10 mm above clamps.",
+                    "completionSignal": "Learner says the Clearance plane is ≥ 10 mm above clamps."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Choose approved tools",
+                    "description": "State that you chose tools from the approved Tool library.",
+                    "completionSignal": "Learner says they picked tools from the Tool library."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step",
+                    "description": "State the best next step for Start Right: job intake and toolpath plan.",
+                    "completionSignal": "Learner names the next action in the sequence, like list critical features and GD&T or choose machine and Workholding, based on where the chat points."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Friendly role-play with a machinist. You recall key Start-Right steps for the 6061 bracket job."
+            }
+          ],
+          "description": "You learn how to intake a job, choose a machine, plan steps, and pick tools."
+        },
+        {
+          "goal": "Choose safe feeds, speeds, stepdown, stepover, coolant, and retracts for first-article.",
+          "name": "Feeds, Speeds, and Toolpath Safety",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "CNC Programming: Safe, Clear, Ready — Feeds, Speeds, and Toolpath Safety",
+              "markdown": "## CNC Programming: Safe, Clear, Ready — Feeds, Speeds, and Toolpath Safety\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Numerically Controlled Tool Programmers\" purpose=\"You set cutting parameters that protect the tool and the part.\" %}\nYou work at SilverGate Precision Machining in Bay 3.\nYou report to Team Lead Jordan Wu and Process Engineer Priya Shah.\nYou keep first-article parts safe and on time.\n{% /role_snapshot %}\n\n{% spotlight title=\"Why this matters\" eyebrow=\"Purpose First\" %}\nSafe parameters prevent broken tools, damaged parts, and delays.\nClear notes help the next person run the job the same way.\nYou make choices that protect people, tools, and the schedule.\n{% /spotlight %}\n\n---\n\n## Key Terms for This Task\n\nIn this section, you see short, clear term meanings.\nYou use these terms during setup and checks.\nLearn them now, and refer back as needed.\n\n{% term_cards title=\"CNC Programming Terms\" %}\n- **SFM** means surface speed at the tool edge.\n- **Chip load** means thickness of each chip per tooth.\n- **Stepdown** means depth per pass.\n- **Stepover** means width per pass.\n- **Adaptive roughing** means constant tool load strategy.\n- **Flood coolant** means liquid flow for cooling and chips.\n- **Retract** means move up to a safe height.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Use vendor or library data first\" %}\nYou start with tool vendor data or the CAM tool library.\nYou choose conservative values for first-article parts.\nYou write the final numbers in the setup sheet.\n{% /callout %}\n\n{% stat label=\"Tool diameter\" value=\"10 mm\" trend=\"neutral\" /%}\n\n{% stat label=\"Flute count\" value=\"3 flutes\" trend=\"neutral\" /%}\n\n{% stat label=\"Max roughing stepover\" value=\"≤ 50% D\" trend=\"up\" /%}\n\n{% stat label=\"Clearance height\" value=\">= 10 mm\" trend=\"neutral\" /%}\n\n---\n\n## A Typical Shift Moment: Setting Data in CAM\n\nYou review the job card at 8:00 AM.\nYou see material is 6061 aluminum and a 10 mm end mill.\nYou open the CAM toolpath dialog.\n\nYou select the 10 mm carbide end mill from the library.\nYou check the vendor chart for SFM and chip load.\nYou keep values conservative for the first-article.\n\n{% day_flow title=\"Morning Flow\" %}\n1. 8:00 — Read the print and job notes with Jordan Wu.\n2. 8:10 — Pick tool: 10 mm, 3-flute carbide end mill.\n3. 8:15 — Set SFM and calculate RPM in the CAM tool.\n4. 8:20 — Set chip load per tooth and feed rate.\n5. 8:25 — Choose adaptive roughing for the pocket.\n6. 8:30 — Set stepdown and stepover limits.\n7. 8:35 — Turn on flood coolant for aluminum roughing.\n8. 8:40 — Set retract and clearance above clamps by at least 10 mm.\n{% /day_flow %}\n\n---\n\n## Example: Rough a Pocket in 6061 Aluminum\n\nYou rough a pocket with a 10 mm, 3-flute carbide end mill.\nYour goal is a safe first-article, not maximum removal.\nYou must avoid tool breakage and pull-out.\n\n{% scenario_walkthrough title=\"Pocket Roughing — Safe Parameters First\" scenario=\"Material: 6061 aluminum. Tool: 10 mm, 3 flutes.\" %}\n1. Read vendor SFM and chip load for 6061 aluminum.\n2. Set spindle speed using SFM guidance, not a guess.\n3. Set chip load per tooth for 3 flutes, then compute feed.\n4. Choose adaptive roughing to keep a constant tool load.\n5. Set stepover at or below 50% of 10 mm (≤ 5 mm).\n6. Set stepdown within vendor depth limit for this tool.\n7. Turn on flood coolant for aluminum roughing.\n8. Set retract and clearance above all clamps by at least 10 mm.\n9. Use a ramp or helical entry to reduce shock.\n10. Save notes and parameters in the setup sheet.\n{% /scenario_walkthrough %}\n\nExplain: You follow vendor or library data first.\nExample: You program ≤ 5 mm stepover and a safe stepdown.\nAsk: What entry move reduces shock on the tool?\n\n{% do_dont title=\"Adaptive Roughing — Do and Don't\" %}\n**Do:**\n- Use adaptive roughing instead of full-width slotting.\n- Keep stepover at or below 50% of tool diameter.\n- Set retract and clearance above all clamps.\n- Check feed matches RPM and flute count.\n\n**Don't:**\n- Do not slot full 10 mm width on first-article.\n- Do not ignore vendor depth limits.\n- Do not run dry on aluminum roughing.\n- Do not leave unclear setup sheet notes.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Clamp and Fixture Safety\" %}\nSet clearance at least 10 mm above the tallest clamp or fixture.\nHigher is fine if clamps are tall.\nRetract before crossing clamps.\n{% /callout %}\n\n## Decisions You Make\n\nYou choose SFM and chip load using vendor data.\nYou choose adaptive roughing to control tool load.\nYou choose ramp entries to protect the tool.\n\nYou set stepover to 5 mm or less for a 10 mm tool.\nYou keep stepdown inside the vendor limit.\nYou turn on flood coolant unless the job restricts coolant.\n\nYou set retract and clearance heights above clamps.\nYou save the final numbers in the setup sheet at 9:00 AM.\nYou hand off to Priya Shah for review.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What is the maximum safe stepover for a 10 mm tool on adaptive roughing here?\" %}\nAnswer from the page above.\n{% /checkpoint %}",
+              "description": "Day 1 Orientation Handbook page for CNC Tool Programmers focusing on safe feeds, speeds, stepdown, stepover, coolant, and retracts for first-article in 6061 aluminum."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Feeds, Speeds, and Toolpath Safety",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://i.ebayimg.com/images/g/CjYAAOSwrz5nfI~-/s-l960.webp",
+                        "label": "Max stepover is 5 mm for a 10 mm tool."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                        "label": "Max stepover is 10 mm full width."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/UltimaxWide.jpg",
+                        "label": "Only operators set stepover, not programmers."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2025/11/Setup-sheet1-1.webp?resize=794,475&ssl=1",
+                        "label": "Max stepover is 7 mm for first-article."
+                      },
+                      {
+                        "id": "opt-e",
+                        "image": "https://s3.amazonaws.com/ppt-ct2.crystalgraphics.com/cutting-tools-set-for-metal_bbccydcybx_6.5_ws.jpg",
+                        "label": "Stepdown and stepover always match each other."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can look at the description panel anytime. Read first. Then choose."
+              },
+              "description": "You check one key fact. Read the options. Pick the one that matches the page."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Cutting Parameters vs Safety Controls",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_parameters",
+                    "name": "Cutting Parameters",
+                    "color": "#0B74DE",
+                    "bgColor": "#E6F0FE",
+                    "borderColor": "#0B74DE",
+                    "description": "Numbers and choices that set how the tool cuts the metal."
+                  },
+                  {
+                    "id": "bin_safety",
+                    "name": "Safety Controls",
+                    "color": "#138A36",
+                    "bgColor": "#E8F7ED",
+                    "borderColor": "#138A36",
+                    "description": "Moves and limits that keep the tool and clamps safe."
+                  },
+                  {
+                    "id": "bin_bestfit",
+                    "name": "Best fit",
+                    "color": "#8A8A8A",
+                    "bgColor": "#F2F2F2",
+                    "borderColor": "#8A8A8A",
+                    "description": "Use only if an item does not match other bins. You likely will not use this."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_sfm",
+                    "name": "SFM",
+                    "binId": "bin_parameters",
+                    "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2024/12/custom-setup-sheet-app.jpg?resize=577,350&ssl=1"
+                  },
+                  {
+                    "id": "item_chipload",
+                    "name": "Chip load",
+                    "binId": "bin_parameters",
+                    "image": "https://areacalculators.com/wp-content/uploads/2025/07/blow-up-ratio-calculator-768x432.webp"
+                  },
+                  {
+                    "id": "item_stepdown",
+                    "name": "Stepdown",
+                    "binId": "bin_parameters",
+                    "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg"
+                  },
+                  {
+                    "id": "item_stepover",
+                    "name": "Stepover",
+                    "binId": "bin_parameters",
+                    "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg"
+                  },
+                  {
+                    "id": "item_flood",
+                    "name": "Flood coolant",
+                    "binId": "bin_safety",
+                    "image": "https://cdn2.sandvik.coromant.com/files/a53b485b-be0f-019d-8100-3f0d1619b9fa/b59b3c64-9ade-4cf1-a541-b7bfe67b6c47/coolant-flow-2_jpg.webp"
+                  },
+                  {
+                    "id": "item_retract",
+                    "name": "Retract",
+                    "binId": "bin_safety",
+                    "image": "https://cdn.shopify.com/s/files/1/0403/8760/8730/files/machine-guards_1024x1024.webp?v=1728914625"
+                  },
+                  {
+                    "id": "item_adaptive",
+                    "name": "Adaptive roughing",
+                    "binId": "bin_safety",
+                    "image": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/5if1cT2luope2ryJJ2odeq/en-US/nx-cad-cam-3-axis-milling-b-tc-1200x600.jpg?auto=format,compress&fit=crop&crop=faces,edges&w=1280&h=720&q=60"
+                  },
+                  {
+                    "id": "item_clearance10",
+                    "name": "Clearance height ≥ 10 mm",
+                    "binId": "bin_safety",
+                    "image": "https://cdn.shopify.com/s/files/1/0403/8760/8730/files/machine-guards_1024x1024.webp?v=1728914625"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "Tip: Use vendor or library data first. Keep first-article values conservative."
+              },
+              "description": "You build safe habits. You sort terms into clear bins. You get ready to program safely."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "CNC Programming: Safe, Clear, Ready — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 10,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner responds to each hint, even if unsure."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_stepover",
+                    "weight": 1,
+                    "description": "Learner recalls stepover ≤ 50% D. For 10 mm, 5 mm."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "accuracy_vendor",
+                    "weight": 1,
+                    "description": "Learner says they used vendor or library data for **SFM** and **Chip load**."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "accuracy_coolant",
+                    "weight": 1,
+                    "description": "Learner says **Flood coolant** is on."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "next_step",
+                    "weight": 1,
+                    "description": "Learner says to save notes in the setup sheet and hand off to Priya Shah."
+                  }
+                ],
+                "persona": {
+                  "name": "Team Lead Jordan Wu",
+                  "role": "Team Lead",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use plain words. Short steps. Support first, then action.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey. Quick review of your pocket roughing plan in 6061 aluminum.",
+                  "setting": "You stand at your CAM station in Bay 3. Jordan Wu asks about your roughing settings for a pocket using a 10 mm, 3-flute carbide end mill.",
+                  "summary": "You work at SilverGate Precision Machining in Bay 3. You set safe feeds, speeds, stepdown, stepover, coolant, and retracts. You use vendor or library data first. Keep first-article settings conservative. Save notes for the setup sheet."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj1",
+                    "label": "State the 50% stepover limit for adaptive roughing.",
+                    "description": "Say the adaptive roughing stepover is at or below 50% of diameter. For a 10 mm tool, that is 5 mm.",
+                    "completionSignal": "Learner says “50%” or “5 mm” for a 10 mm tool."
+                  },
+                  {
+                    "id": "obj2",
+                    "label": "State that you used vendor SFM and chip load data.",
+                    "description": "Say you used vendor or library data to set **SFM** and **Chip load**.",
+                    "completionSignal": "Learner mentions vendor or library data for **SFM** and **Chip load**."
+                  },
+                  {
+                    "id": "obj3",
+                    "label": "State that you turned on flood coolant for aluminum roughing.",
+                    "description": "Say you turned on **Flood coolant** for aluminum roughing.",
+                    "completionSignal": "Learner says “Flood coolant on.”"
+                  },
+                  {
+                    "id": "obj4",
+                    "label": "Best next step for feeds, speeds, and toolpath safety.",
+                    "description": "Say the next step is to save notes in the setup sheet and hand off to Priya Shah for review.",
+                    "completionSignal": "Learner says “Save notes in the setup sheet” or “Hand off to Priya Shah.”"
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short coaching chat with Team Lead Jordan Wu about roughing settings for a pocket in 6061 aluminum. Focus on stepover, vendor SFM and chip load, coolant, and best next step."
+            }
+          ],
+          "description": "You set cutting data, coolant, depths, and stepovers for aluminum. You keep tools safe."
+        }
+      ],
+      "session": {
+        "goal": "Build safe, simple CNC programming habits from intake to release.",
+        "name": "CNC Programming: Safe, Clear, Ready",
+        "role": "Computer Numerically Controlled Tool Programmers",
+        "cluster": "Production & Manufacturing",
+        "description": "You learn core CNC programming steps. You plan tools, set feeds, verify paths, and release clear setup sheets."
+      }
+    }
+  }
+}

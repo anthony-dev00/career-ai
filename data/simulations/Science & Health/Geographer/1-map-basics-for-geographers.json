@@ -1,0 +1,1840 @@
+{
+  "cluster": "Science & Health",
+  "role": "Geographer",
+  "variantIndex": 1,
+  "name": "Map Basics for Geographers",
+  "description": "Practice core GIS tasks: open data, clean joins, make a safe map, and brief a stakeholder.",
+  "goal": "Help you read, recall, sort, and apply key GIS workflow steps for entry-level geographers.",
+  "hasImage": true,
+  "imageUrl": "https://training.caltopo.com/user/pages/all_users/05.%20layers/06.%20custom-source/customsource1a.png",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T17:46:39.233Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Build a safe, organized GIS workspace that you can reuse.",
+        "name": "Start a GIS Project Right",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Map Basics for Geographers: Start a GIS Project Right",
+            "markdown": "## Map Basics for Geographers: Start a GIS Project Right\n\n{% role_snapshot title=\"Your Role\" role=\"Entry-Level Geographer\" purpose=\"You make clear maps that answer location questions.\" %}\nYou work at Lakeside City Planning Office.\nTeam Lead Carlos Rivera guides your tasks.\nSenior Analyst Priya Shah reviews your work.\n{% /role_snapshot %}\n\n{% stat label=\"Project folders to create\" value=\"4\" trend=\"up\" /%}\n\n{% spotlight title=\"Why this matters\" eyebrow=\"Start strong\" %}\nGood setup prevents errors.\nIt saves time today and later.\nYou build a workspace you can reuse.\n{% /spotlight %}\n\n## What You Do First\n\nYou receive a request.\nA teacher needs a schools-in-city map by Friday at 4:00 PM.\nYour goal is a safe map and a short note.\nYou plan your steps before you click.\n\n{% day_flow title=\"A Typical Startup Flow (about 45 minutes)\" %}\n1. 0–5 min — Read the request and note the due date.\n2. 5–15 min — Create folders and name the project.\n3. 15–25 min — Add layers and check CRS.\n4. 25–35 min — Write metadata and a README.\n5. 35–45 min — Export a simple map to outputs.\n{% /day_flow %}\n\n---\n\n## Key Terms You Use\n\n{% term_cards title=\"Project Vocabulary\" %}\n- **GIS** — geographic information system. A tool to store, view, and analyze location data.\n- **CRS** — coordinate reference system. Rules that match map points to Earth locations.\n- **Layer** — a map data file. It can be points, lines, or areas.\n- **Metadata** — notes about data. It lists source, date, and contact.\n- **Raw data** — original files. You do not change these files.\n- **Processed data** — cleaned files. You save these separate from raw.\n- **Priority** — what task matters most. It affects what you do first.\n{% /term_cards %}\n\n## Set Up Your Project Folder\n\nYou set up four folders right away.\nYou create data/raw, data/processed, scripts, and outputs.\nYou save the project file in the project root.\n\n{% callout type=\"info\" title=\"Naming Tip\" %}\nUse a clear name with a date.\nExample: schools_map_Lakeside_2026-03-10.qgz.\nThis helps you find the latest version.\n{% /callout %}\n\n## Example: First Steps in QGIS\n\nYou open QGIS at 9:00 AM.\nYou start a new project.\nYou add a city boundary layer and a schools layer.\nYou add layers through the Add Layer tool.\n\n{% scenario_walkthrough title=\"Check and Match CRS\" scenario=\"City boundary and schools do not line up.\" %}\n1. Select each layer and open Layer Properties.\n2. Read the CRS name for each layer.\n3. Confirm both layers use EPSG:4326 or another shared CRS.\n4. If different, use Reproject Layer to match the CRS.\n5. Save the new processed layer in data/processed.\n{% /scenario_walkthrough %}\n\nYou match all layer CRS before analysis.\nThis prevents location errors.\nYou keep raw data unchanged in data/raw.\nYou save cleaned files in data/processed.\n\n---\n\n## Document Your Work\n\nYou write metadata after loading layers.\nKeep it short and clear.\nInclude who, what, when, and source.\nAdd data license notes if the license requires it.\n\n- Who: Teacher Maya Lee, Lakeside High School.\n- What: Map of schools inside the city boundary.\n- When: Due Friday at 4:00 PM.\n- Source: City open data portal, downloaded today at 10:15 AM.\n\nSave this in a README.txt in the project root.\nKeep it under 120 words.\nAdd your contact.\n\n## Export a Simple Map\n\nYou make a quick layout.\nYou add a title and a scale bar.\nYou export a PNG at 1600×1200 pixels to outputs.\nYou name it schools_city_2026-03-10.png.\n\n{% do_dont title=\"Protect Your Data\" %}\n**Do:**\n- Keep raw data unchanged in data/raw.\n- Save processed copies in data/processed.\n- Match all layer CRS before analysis.\n\n**Don't:**\n- Rename or edit files in data/raw.\n- Mix raw and processed files.\n- Ignore a CRS mismatch warning.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"Where do you save cleaned files?\" %}\nAnswer using the terms above.\n{% /checkpoint %}\n\n## Decision Guide\n\nYou set your priority by the goal.\nThe goal is a safe, clear map.\nYou focus on folder setup, CRS checks, and metadata first.\nYou leave extra styling for later if time is short.\n\n{% cta href=\"#next\" label=\"I am ready to start my project\" /%}",
+            "description": "Day 1 orientation page for entry-level geographers setting up a clean GIS project, adding layers, checking CRS, writing metadata, and exporting a map."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Start a GIS Project Right",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://sfplanning.org/sites/default/files/styles/card/public/image/2019-01/zoning_project.png?h=ab5cf2d2&itok=C-CgMsBc",
+                      "label": "You work at Lakeside City Planning Office."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://cdn.apartmenttherapy.info/image/upload/f_auto,q_auto:eco,w_730/at/house%20tours%20stock%20archive/85dafe301e30a5e3d80bf06da81605b9708e0e05",
+                      "label": "You work at a private delivery company."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://cdn.apartmenttherapy.info/image/upload/f_auto,q_auto:eco,w_730/at/house%20tours%20stock%20archive/85dafe301e30a5e3d80bf06da81605b9708e0e05",
+                      "label": "You work in hospital records."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://cdn.apartmenttherapy.info/image/upload/f_auto,q_auto:eco,w_730/at/house%20tours%20stock%20archive/85dafe301e30a5e3d80bf06da81605b9708e0e05",
+                      "label": "You work for a national park ranger team."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-5",
+                      "image": "https://giscience.github.io/gis-training-resource-center/_images/en_qgis_CRS_settings.png",
+                      "label": "You match all layer CRS before analysis."
+                    },
+                    {
+                      "id": "opt-6",
+                      "image": "https://docs.qgis.org/3.40/en/_images/project_viewsettings.png",
+                      "label": "You ignore CRS and start analysis."
+                    },
+                    {
+                      "id": "opt-7",
+                      "image": "https://docs.qgis.org/3.40/en/_images/project_viewsettings.png",
+                      "label": "Only Priya Shah matches CRS for you."
+                    },
+                    {
+                      "id": "opt-8",
+                      "image": "https://docs.qgis.org/3.40/en/_images/project_viewsettings.png",
+                      "label": "You change raw data to fix CRS."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-5"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-9",
+                      "image": "https://media.geospatial.science/vector/Images/gis_1040_data_organization.png",
+                      "label": "Save cleaned files in data/processed."
+                    },
+                    {
+                      "id": "opt-10",
+                      "image": "https://reproducible-science-curriculum.github.io/organization-RR-Jupyter/fig//organization_case_study.png",
+                      "label": "Save cleaned files in data/raw."
+                    },
+                    {
+                      "id": "opt-11",
+                      "image": "https://reproducible-science-curriculum.github.io/organization-RR-Jupyter/fig//organization_case_study.png",
+                      "label": "Save cleaned files in scripts."
+                    },
+                    {
+                      "id": "opt-12",
+                      "image": "https://static.vecteezy.com/system/resources/thumbnails/008/062/792/small/empty-file-folder-with-hand-writing-on-business-desk-office-with-copy-space-top-view-photo.JPG",
+                      "label": "Save cleaned files in downloads folder."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-9"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can open the description panel anytime. Read first. Then choose."
+            },
+            "description": "You check key setup steps. You show what you remember. You aim for quick, clear answers."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Project Files: Raw vs Processed",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-raw",
+                  "name": "Raw data",
+                  "color": "#1e88e5",
+                  "bgColor": "#e3f2fd",
+                  "borderColor": "#90caf9",
+                  "description": "Original files you do not change. You store them in data/raw."
+                },
+                {
+                  "id": "bin-processed",
+                  "name": "Processed data",
+                  "color": "#43a047",
+                  "bgColor": "#e8f5e9",
+                  "borderColor": "#a5d6a7",
+                  "description": "Cleaned or reprojected files you save in data/processed."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#8e24aa",
+                  "bgColor": "#f3e5f5",
+                  "borderColor": "#ce93d8",
+                  "description": "If it is not raw or processed, place it here."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-1",
+                  "name": "city boundary layer (original download)",
+                  "binId": "bin-raw",
+                  "image": "https://media.geospatial.science/vector/Images/gis_1040_data_organization.png"
+                },
+                {
+                  "id": "item-2",
+                  "name": "schools layer (original download)",
+                  "binId": "bin-raw",
+                  "image": "https://reproducible-science-curriculum.github.io/organization-RR-Jupyter/fig//organization_case_study.png"
+                },
+                {
+                  "id": "item-3",
+                  "name": "reprojected schools layer (EPSG:4326)",
+                  "binId": "bin-processed",
+                  "image": "https://docs.qgis.org/3.40/en/_images/project_viewsettings.png"
+                },
+                {
+                  "id": "item-4",
+                  "name": "cleaned city boundary layer saved to data/processed",
+                  "binId": "bin-processed",
+                  "image": "https://live.osgeo.org/_images/qgis_add_raster_layer.png"
+                },
+                {
+                  "id": "item-5",
+                  "name": "README.txt in project root",
+                  "binId": "bin-bestfit",
+                  "image": "https://pro.arcgis.com/en/pro-app/latest/get-started/GUID-15ACF8C4-56BA-4D5B-8D28-FE2C5ACE250D-web.png"
+                },
+                {
+                  "id": "item-6",
+                  "name": "exported PNG 1600×1200 in outputs",
+                  "binId": "bin-bestfit",
+                  "image": "https://kevelyn1.github.io/QGIS-Intro/images/2_switch%20layout%20crs.png"
+                },
+                {
+                  "id": "item-7",
+                  "name": "metadata notes in README",
+                  "binId": "bin-bestfit",
+                  "image": "https://cdn.vectorstock.com/i/preview-1x/68/74/executive-summary-icon-monochrome-simple-vector-43526874.jpg"
+                },
+                {
+                  "id": "task-1-item-8",
+                  "name": "Why organization prevents errors.",
+                  "binId": "bin-processed",
+                  "image": "GIS folder structure screenshot"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check My Sort",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "You keep raw data unchanged in data/raw. You save cleaned files in data/processed."
+            },
+            "description": "You keep files tidy to prevent errors. Sort each item by folder rule. Your goal is a clean, safe GIS workspace."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice Chat: Start a GIS Project Right",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "accuracy",
+                  "weight": 1,
+                  "description": "Learner uses data/raw, data/processed, **CRS**, and **Metadata** correctly."
+                },
+                {
+                  "id": "r2",
+                  "key": "completeness",
+                  "weight": 1,
+                  "description": "Learner gives one clear line for each prompt."
+                },
+                {
+                  "id": "r3",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner responds and accepts gentle guidance."
+                },
+                {
+                  "id": "r4",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Learner keeps answers under 12 words."
+                }
+              ],
+              "persona": {
+                "name": "Carlos Rivera",
+                "role": "Team Lead, Lakeside City Planning Office",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                "voice": {
+                  "energy": "warm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, I want to hear how you set up the schools map. We keep raw files safe, match **CRS**, and write **metadata**. You can check your notes on the side.",
+                "setting": "You are an entry-level geographer at Lakeside City Planning Office. Carlos Rivera chats with you at your desk before you export the map due Friday at 4:00 PM.",
+                "summary": "Explain → Example → Ask. You recall exact steps from the project page. You answer in short lines. I guide you if you pause."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj1",
+                  "label": "State where you keep raw data unchanged.",
+                  "description": "Say: You keep raw data unchanged in data/raw.",
+                  "completionSignal": "Learner says data/raw for raw data."
+                },
+                {
+                  "id": "obj2",
+                  "label": "State where you save cleaned files.",
+                  "description": "Say: You save cleaned files in data/processed.",
+                  "completionSignal": "Learner says data/processed for cleaned files."
+                },
+                {
+                  "id": "obj3",
+                  "label": "State why you match layer CRS.",
+                  "description": "Say: You match all layer **CRS** before analysis to prevent location errors.",
+                  "completionSignal": "Learner says CRS must match before analysis, to prevent errors."
+                },
+                {
+                  "id": "obj4",
+                  "label": "State what metadata must include.",
+                  "description": "Say: **Metadata** must include who, what, when, and source.",
+                  "completionSignal": "Learner lists who, what, when, source."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short coaching chat to recall key GIS setup facts for the schools map project."
+          }
+        ],
+        "description": "You set up a clean GIS project, load layers, check CRS, and document data."
+      },
+      {
+        "goal": "Create a correct join and share safe, clear counts.",
+        "name": "Clean Joins and Safe Counts",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Map Basics for Geographers — Clean Joins and Safe Counts",
+            "markdown": "## Map Basics at RiverCity Public Health GIS Lab\n\nYou work as an entry-level geographer at RiverCity Public Health GIS Lab.\nYour shift today supports a parent meeting at 4:00 PM.\nYou join school points to districts and report safe counts.\n\n{% stat label=\"Meeting time\" value=\"4:00 PM\" /%}\n\n{% role_snapshot title=\"Your Role\" role=\"Junior Geographer\" purpose=\"Combine tables and shapes to answer count questions\" %}\nYou report to Team Lead Jordan Wu.\nYou also coordinate with Data Analyst Priya Singh.\nYou focus on clean joins and safe counts.\n{% /role_snapshot %}\n\n---\n\n## Why this task matters\n\nParents need clear numbers by district.\nSmall numbers can reveal private details.\nYou protect privacy while staying accurate.\n\n{% spotlight title=\"Goal for Today\" eyebrow=\"Stay accurate and safe\" %}\nCreate a correct join and share safe, clear counts by district.\n{% /spotlight %}\n\n## What you handle\n\nYou open two layers.\nYou open districts as polygons and schools as points.\nYou deliver a short map and one-page counts.\n\n{% day_flow title=\"A Typical 3-Hour Work Block\" %}\n1. 1:00 PM — Open districts (polygons) and schools (points).\n2. 1:10 PM — Confirm both layers use the same CRS.\n3. 1:20 PM — Check the join key field in both tables.\n4. 1:40 PM — Run the attribute join from schools to districts.\n5. 2:00 PM — Verify row counts and sample values.\n6. 2:20 PM — Fix nulls and re-run the join.\n7. 2:40 PM — Summarize counts by district.\n8. 3:00 PM — Mask counts less than 5 and export.\n{% /day_flow %}\n\n{% term_cards title=\"Key GIS Terms\" %}\n- **Geographers** — People who study places using maps and data.\n- **Join key** — The field that links tables.\n- **Null** — Missing data.\n- **Summarize** — Group and count.\n- **Mask** — Hide sensitive numbers.\n- **Polygon** — Area shape.\n- **Point** — Location dot.\n- **CRS** — Coordinate Reference System. It controls how maps line up.\n- **Metadata** — Notes that explain data fixes and sources.\n{% /term_cards %}\n\n## How clean joins work\n\nA **Join key** must be the same in both tables.\nYou use the field named district_id in both layers.\nYou match CRS before any join or spatial step.\n\n{% callout type=\"info\" title=\"Row checks\" %}\nYou check row counts before and after the join.\nA large jump or drop means an issue.\nYou then sample 5 records to confirm matches.\n{% /callout %}\n\n{% scenario_walkthrough title=\"Clean Joins and Safe Counts\" scenario=\"You must report school counts by district for a parent meeting.\" %}\n1. Open districts (polygons) and schools (points).\n2. Confirm both layers use the same CRS.\n3. Check the join key: district_id exists in both tables.\n4. Run an attribute join from schools to districts.\n5. Verify row counts and sample values after the join.\n6. Fix nulls by checking names and trimming spaces.\n7. Summarize school counts by district.\n8. Mask counts less than 5 to protect privacy.\n{% /scenario_walkthrough %}\n\n## How to spot and fix nulls\n\nMany **Null** values after a join signal a key problem.\nYou open the field and look for extra spaces.\nYou trim spaces and re-run the join.\n\n{% do_dont title=\"Handling Nulls and Privacy\" %}\n**Do:**\n- Use the same CRS in both layers.\n- Use the same Join key name and format.\n- Trim spaces to fix Null joins.\n- Mask counts that are less than 5.\n\n**Don't:**\n- Change raw tables during cleaning.\n- Ignore a sudden jump in row counts.\n- Share a table with small unmasked numbers.\n- Guess the CRS.\n{% /do_dont %}\n\n## What to deliver\n\nYou summarize by district to get counts per area.\nYou save the table as processed/school_counts.csv.\nYou add two lines of metadata notes.\n\n{% callout type=\"success\" title=\"Field names to use\" %}\nUse district_id and school_count.\nThese names are clear and consistent.\nThey support easy review.\n{% /callout %}\n\n## Quick checks and numbers to remember\n\nYou mask any count less than 5.\nYou sample 5 records after every join.\nYou finish by 3:30 PM and brief at 4:00 PM.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What is the minimum count you must mask to protect privacy?\" %}\nThink about the masking rule stated above.\n{% /checkpoint %}",
+            "description": "Day 1 orientation handbook for Junior Geographers on clean table joins, fixing nulls, matching CRS, summarizing counts, and masking small numbers for privacy at RiverCity Public Health GIS Lab. Includes terms, workflow,"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz — Clean Joins and Safe Counts",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-join-key",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-join-correct",
+                      "image": "https://learn.arcgis.com/en/projects/identify-schools-for-a-mentoring-program/GUID-A9E219CB-45A2-47CE-BACB-6FAC836BFF35-web.png",
+                      "label": "Use district_id as the join key."
+                    },
+                    {
+                      "id": "opt-join-opposite",
+                      "image": "https://learn.arcgis.com/en/projects/identify-schools-for-a-mentoring-program/GUID-C7D18A73-8DCC-4F89-A62E-CFE3F6EAA86D-web.png",
+                      "label": "Use different keys in each table."
+                    },
+                    {
+                      "id": "opt-join-context",
+                      "image": "https://learn.arcgis.com/en/projects/identify-schools-for-a-mentoring-program/GUID-3F940A4D-F36C-491C-8F0F-4A3201D19514-web.png",
+                      "label": "Use parcel_id from the assessor’s office."
+                    },
+                    {
+                      "id": "opt-join-fab1",
+                      "image": "https://i.sstatic.net/7XJbH.png",
+                      "label": "Create a random key during export."
+                    },
+                    {
+                      "id": "opt-join-fab2",
+                      "image": "https://images.examples.com/wp-content/uploads/2018/08/How-to-Write-a-Data-Analysis-Report.png",
+                      "label": "Only match names by eye."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-join-correct"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-crs",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-crs-correct",
+                      "image": "https://giscience.github.io/gis-training-resource-center/_images/en_qgis_CRS_settings.png",
+                      "label": "Match CRS before any join."
+                    },
+                    {
+                      "id": "opt-crs-opposite",
+                      "image": "https://docs.qgis.org/3.40/en/_images/project_viewsettings.png",
+                      "label": "Join first, match CRS later."
+                    },
+                    {
+                      "id": "opt-crs-context",
+                      "image": "https://i0.wp.com/office365itpros.com/wp-content/uploads/2019/04/Outlook-End-Meeting-Early-Option.jpg?resize=838,683&ssl=1",
+                      "label": "Ask IT to set printer defaults."
+                    },
+                    {
+                      "id": "opt-crs-fab1",
+                      "image": "https://i0.wp.com/gis-university.com/wp-content/uploads/Step-9-Transformation-settings.png?resize=653,907&ssl=1",
+                      "label": "Ignore CRS if maps look okay."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-crs-correct"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-privacy",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-mask-correct",
+                      "image": "https://www.techtarget.com/rms/onlineimages/examples_of_the_various_data_masking_techniques-f_mobile.png",
+                      "label": "Mask counts less than 5."
+                    },
+                    {
+                      "id": "opt-mask-opposite",
+                      "image": "https://www.stationx.net/wp-content/uploads/2023/11/17.-Share-of-Companies-Implementing-Key-Data-Security-and-Privacy-Measures.png",
+                      "label": "Mask counts greater than 5."
+                    },
+                    {
+                      "id": "opt-mask-context",
+                      "image": "https://www.pewresearch.org/wp-content/uploads/sites/20/2023/10/PI_2023.10.18_data-privacy_0-09.png",
+                      "label": "Post raw counts on social media."
+                    },
+                    {
+                      "id": "opt-mask-fab1",
+                      "image": "https://cdnwebsite.databox.com/wp-content/uploads/2023/11/30094738/HS-for-CS-1000x554.png",
+                      "label": "Round all numbers to tens only."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-mask-correct"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the reference panel. Look for the exact words used."
+            },
+            "description": "You check one fact per question. Read, recall, and choose."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Join Keys for Clean Joins",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_good",
+                  "name": "Good join key",
+                  "color": "#1e7f3f",
+                  "bgColor": "#e5f6ea",
+                  "borderColor": "#1e7f3f",
+                  "description": "These field pairs match in both tables and support a clean join."
+                },
+                {
+                  "id": "bin_bad",
+                  "name": "Bad join key",
+                  "color": "#b00020",
+                  "bgColor": "#fdecea",
+                  "borderColor": "#b00020",
+                  "description": "These field pairs do not match or include problems that break the join."
+                },
+                {
+                  "id": "bin_best",
+                  "name": "Best fit",
+                  "color": "#003f88",
+                  "bgColor": "#e7f1ff",
+                  "borderColor": "#003f88",
+                  "description": "This is the exact field pair used in the task and is the safest choice."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_1",
+                  "name": "district_id ↔ district_id",
+                  "binId": "bin_best",
+                  "image": "https://learn.arcgis.com/en/projects/identify-schools-for-a-mentoring-program/GUID-A9E219CB-45A2-47CE-BACB-6FAC836BFF35-web.png"
+                },
+                {
+                  "id": "item_2",
+                  "name": "district_id ↔ District_ID",
+                  "binId": "bin_good",
+                  "image": "https://learn.arcgis.com/en/projects/identify-schools-for-a-mentoring-program/GUID-02B5BDAC-0B9E-4483-B19B-43427F212C52-web.png"
+                },
+                {
+                  "id": "item_3",
+                  "name": "district_id ↔ district code",
+                  "binId": "bin_bad",
+                  "image": "https://learn.arcgis.com/en/projects/identify-schools-for-a-mentoring-program/GUID-3F940A4D-F36C-491C-8F0F-4A3201D19514-web.png"
+                },
+                {
+                  "id": "item_4",
+                  "name": "district_id with extra spaces ↔ district_id",
+                  "binId": "bin_bad",
+                  "image": "https://preview.redd.it/one-cell-in-pivot-table-column-is-blank-when-there-is-data-v0-095bcpkq91r81.png?width=342&format=png&auto=webp&s=1ed2ab0b445e9eda2fa0999fe4cbc236e2971929"
+                },
+                {
+                  "id": "item_5",
+                  "name": "district_id ↔ district_id (CRS matched)",
+                  "binId": "bin_good",
+                  "image": "https://giscience.github.io/gis-training-resource-center/_images/en_qgis_CRS_settings.png"
+                },
+                {
+                  "id": "item_6",
+                  "name": "district_id ↔ district_id (Nulls fixed by trimming spaces)",
+                  "binId": "bin_good",
+                  "image": "https://docs.qgis.org/3.40/en/_images/project_viewsettings.png"
+                },
+                {
+                  "id": "task-2-item-7",
+                  "name": "Why joins need a clean key.",
+                  "binId": "bin_good",
+                  "image": "GIS attribute table join"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "What to check after a join.",
+                  "binId": "bin_bad",
+                  "image": "null values table GIS"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the right bin",
+                "emptyStateMessage": "No items to sort yet."
+              },
+              "helpTip": "Why: This prevents bad joins. What: Sort each field pair. How: Drag each item into the bin that matches its rule."
+            },
+            "description": "You sort field pairs into the right bin. This helps you make a safe, correct join."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice Conversation: Clean Joins and Safe Counts",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner gives a clear try on each turn."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy1",
+                  "weight": 1,
+                  "description": "Says: Mask counts less than 5."
+                },
+                {
+                  "id": "r3",
+                  "key": "accuracy2",
+                  "weight": 1,
+                  "description": "Says: Check row counts, then sample 5 records."
+                },
+                {
+                  "id": "r4",
+                  "key": "accuracy3",
+                  "weight": 1,
+                  "description": "Says: Counts per district with school_count."
+                },
+                {
+                  "id": "r5",
+                  "key": "accuracy4",
+                  "weight": 1,
+                  "description": "Says: Save to processed/school_counts.csv and finish by 3:30 PM."
+                }
+              ],
+              "persona": {
+                "name": "Entry-level Geographer",
+                "role": "Junior Geographer at RiverCity Public Health GIS Lab",
+                "style": "Friendly, patient coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use plain words and short steps.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, quick check before the 4:00 PM parent meeting. I need to share safe district counts.",
+                "setting": "You chat at your desk in the RiverCity Public Health GIS Lab. You have the handbook open in a side panel.",
+                "summary": "You joined school points to districts. You fixed nulls. You made safe counts. You saved the output for handoff."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj1",
+                  "label": "State the masking rule",
+                  "description": "State the rule for masking small counts.",
+                  "completionSignal": "Learner says: Mask counts less than 5."
+                },
+                {
+                  "id": "obj2",
+                  "label": "State join verification",
+                  "description": "State how you verified the join worked.",
+                  "completionSignal": "Learner says: Check row counts before and after, then sample 5 records."
+                },
+                {
+                  "id": "obj3",
+                  "label": "State summarize output",
+                  "description": "State what summarize by district produces.",
+                  "completionSignal": "Learner says: Counts per district with the school_count field."
+                },
+                {
+                  "id": "obj4",
+                  "label": "State best next step",
+                  "description": "State the best next step for clean joins and safe counts.",
+                  "completionSignal": "Learner says: Save as processed/school_counts.csv before the 3:30 PM finish."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Role-play with a friendly coworker to recall key GIS steps for safe district counts."
+          }
+        ],
+        "description": "You join school points to districts, fix nulls, and avoid small-number risks."
+      },
+      {
+        "goal": "Build a clear choropleth map and explain it simply.",
+        "name": "Make and Brief a Clear Choropleth",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Map Basics for Geographers: Make and Brief a Clear Choropleth",
+            "markdown": "## Map Basics for Geographers: Make and Brief a Clear Choropleth\n\n{% role_snapshot title=\"Your Role at Work\" role=\"Entry-Level Geographer\" purpose=\"Turn counts into a clear, trusted map that guides a decision\" %}\nYou work at RiverCity Education Office. You support school planning.\n\nYour supervisor is Maya Patel, GIS Analyst. Your stakeholder is Principal David Chen.\n\nYou help both by making one clear map and three short points.\n{% /role_snapshot %}\n\n{% stat label=\"Classes recommended\" value=\"4–5\" trend=\"up\" /%}\n\n## Why this task matters\n\nLeaders decide faster with one clear view. Your map gives that view.\n\nA **Choropleth** means a map that shades areas by value. It shows patterns.\n\nClear **Classification breaks** means value ranges for colors. This keeps reading simple.\n\n---\n\n## What you make today\n\nYou map school_count by district. You show 2025 planning information.\n\nYou use QGIS on a Windows laptop. You save work to the project folder.\n\nYou deliver one PDF and one PNG. You also write three bullets.\n\n{% term_cards title=\"Key GIS Terms Today\" %}\n- **Choropleth** — a map that shades polygons by a numeric value.\n- **Classification breaks** — value ranges that group data into classes for colors.\n- **Legend** — the key that explains symbols and class ranges on the map.\n- **Source** — where the data comes from and the date it was pulled.\n- **CRS** — Coordinate Reference System. It sets how the map projects Earth.\n- **Denominator** — the population or base you compare counts against.\n- **Handoff** — the final package you give to the stakeholder.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Keep numbers concrete\" %}\nUse 4 or 5 classes. For example, 0–4, 5–9, 10–14, 15–19, and 20–24.\n\nKeep the same CRS as the analysis layer. Do not switch projections mid-task.\n{% /callout %}\n\n## How work flows here\n\n{% day_flow title=\"A Typical 2-hour Build and Brief\" %}\n1. 0:00–0:10 — Load districts and school_count. Confirm the layer has 20 features.\n2. 0:10–0:25 — Choose 4–5 classes. Pick quantile or equal interval breaks.\n3. 0:25–0:40 — Set the Legend labels to match breaks exactly.\n4. 0:40–0:50 — Add a Title with topic, place, and year.\n5. 0:50–1:00 — Add a Source line and today’s date.\n6. 1:00–1:10 — Add a north arrow and a 1 km scale bar.\n7. 1:10–1:25 — Export PDF and PNG to outputs.\n8. 1:25–2:00 — Write three findings and one caveat.\n{% /day_flow %}\n\n## Example: District school counts for 2025\n\nYou receive a layer with field school_count. Values range from 2 to 23.\n\nYou choose 5 classes. You use equal interval at 2–7, 8–13, 14–19, 20–25.\n\nYou label the Legend exactly: 2–7, 8–13, 14–19, 20–25, and No data.\n\n{% spotlight title=\"Trust comes from labels\" eyebrow=\"Build confidence\" %}\nA Title states topic, place, and year. A Source lists dataset and date.\n\nExample Title: \"RiverCity District School Counts, 2025\". Example Source: \"RiverCity Education Office, 2025-03-01\".\n{% /spotlight %}\n\n{% scenario_walkthrough title=\"Make and Brief a Clear Choropleth\" scenario=\"You must brief Principal David Chen with one map and three points.\" %}\n1. Load the district layer with school_count. Check there are 20 districts.\n2. Pick 4–5 classes. Use quantile or equal interval from the data values.\n3. Set the Legend. Make labels match the breaks exactly.\n4. Add a clear Title, a Source line, and today’s date.\n5. Add north arrow and a 1 km scale bar. Keep the same CRS.\n6. Export to outputs as PDF and PNG. Name files map_2025.pdf and map_2025.png.\n7. Write three bullets: two findings and one caveat about counts.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Legend and Counts\" %}\n**Do:**\n- Use 4 or 5 classes for simple reading.\n- Match Legend labels to your breaks.\n- Note if you map raw counts across different sizes.\n\n**Don't:**\n- Use colors that hide differences in the Legend.\n- Change CRS after styling.\n- Leave out the Source line or the date.\n{% /do_dont %}\n\n## What to say in the brief\n\nYour audience is non-expert. Keep it short and clear.\n\nWrite three bullets. Keep each bullet under 20 words.\n\nExample bullets:\n\n- Four districts show 14–19 schools. Priority planning starts there.\n- Two districts show 20–25 schools. Space is tight now.\n- Caveat: counts are raw. Denominator differences may change comparisons.\n\n{% checkpoint title=\"Quick Check\" prompt=\"How many classes keep a choropleth simple for readers?\" %}\nAnswer with a number range.\n{% /checkpoint %}\n\n{% callout type=\"warning\" title=\"Accuracy before action\" %}\nClassification breaks must match the data. The Legend labels must match the breaks.\n\nSave the styled map file with the project. Keep raw data unchanged.\n{% /callout %}\n\n{% cta href=\"#next\" label=\"Practice the steps now\" /%}",
+            "description": "Day 1 orientation for entry-level geographers at RiverCity Education Office. Build a clear choropleth map with 4–5 classes, precise legend labels, title, source, and date. Export PDF and PNG, then brief a stakeholder wit"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Make and Brief a Clear Choropleth",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-classes-45",
+                      "image": "https://desktop.arcgis.com/en/arcmap/10.3/map/working-with-layers/GUID-78AB3285-E713-43B4-A15C-E56E854882F1-web.gif",
+                      "label": "Use 4 or 5 classes."
+                    },
+                    {
+                      "id": "opt-classes-10",
+                      "image": "https://courses.ems.psu.edu/geog486/sites/geog486/files/Lesson_04/Images/4.5.11.PNG",
+                      "label": "Use 9 or 10 classes."
+                    },
+                    {
+                      "id": "opt-classes-3",
+                      "image": "https://doc.arcgis.com/en/insights/latest/create/GUID-5AB96CBD-8251-4C1A-A4F9-E933F076CCD1-web.png",
+                      "label": "Use 2 or 3 classes."
+                    },
+                    {
+                      "id": "opt-picture-symbols",
+                      "image": "https://sos.noaa.gov/img/Q9hFo872l0-686.png",
+                      "label": "Use picture symbols, not colors."
+                    },
+                    {
+                      "id": "opt-heatmap",
+                      "image": "https://sos.noaa.gov/img/AFtRXOJKeV-944.png",
+                      "label": "Make a heat map instead."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-classes-45"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-legend-match",
+                      "image": "https://doc.arcgis.com/en/insights/latest/create/GUID-5AB96CBD-8251-4C1A-A4F9-E933F076CCD1-web.png",
+                      "label": "Legend labels match the breaks."
+                    },
+                    {
+                      "id": "opt-legend-approx",
+                      "image": "https://github.com/bricker0/choropleth_map/raw/master/images/demo1.png",
+                      "label": "Legend labels can be approximate."
+                    },
+                    {
+                      "id": "opt-legend-symbols-only",
+                      "image": "https://sos.noaa.gov/img/Q9hFo872l0-686.png",
+                      "label": "Legend shows symbols only, no ranges."
+                    },
+                    {
+                      "id": "opt-legend-hide",
+                      "image": "https://sos.noaa.gov/img/AFtRXOJKeV-944.png",
+                      "label": "Hide the legend for simple maps."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-legend-match"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-export-formats",
+                      "image": "https://rdrr.io/github/thomasgredig/checkRAWfolder/f/man/figures/README-Raw-Data-Project-Package.png",
+                      "label": "Export PDF and PNG."
+                    },
+                    {
+                      "id": "opt-export-jpg-only",
+                      "image": "https://media.geospatial.science/vector/Images/gis_1040_data_organization.png",
+                      "label": "Export JPG only."
+                    },
+                    {
+                      "id": "opt-export-pptx",
+                      "image": "https://reproducible-science-curriculum.github.io/organization-RR-Jupyter/fig//organization_case_study.png",
+                      "label": "Export PPTX and DOCX."
+                    },
+                    {
+                      "id": "opt-export-svg-only",
+                      "image": "https://doc.arcgis.com/en/arcmap/10.3/map/page-layouts/GUID-B1EC3759-D72F-4CCA-BBFC-8839A6B19BC9-web.png",
+                      "label": "Export SVG only."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-export-formats"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Look for the exact words you read."
+            },
+            "description": "You check one key fact from the reading. Pick the correct option."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Map Elements for a Clear Choropleth",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-map-elements",
+                  "name": "Map elements",
+                  "color": "#0E7C86",
+                  "bgColor": "#E3F7F9",
+                  "borderColor": "#0E7C86",
+                  "description": "Things you place on the map layout, like labels or symbols."
+                },
+                {
+                  "id": "bin-not-map-elements",
+                  "name": "Not a map element",
+                  "color": "#7251B5",
+                  "bgColor": "#F0EAFE",
+                  "borderColor": "#7251B5",
+                  "description": "Steps, rules, or files that are not placed on the map layout."
+                },
+                {
+                  "id": "task-3-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-legend",
+                  "name": "Legend",
+                  "binId": "bin-map-elements",
+                  "image": "https://sos.noaa.gov/img/AFtRXOJKeV-944.png"
+                },
+                {
+                  "id": "item-title",
+                  "name": "Title",
+                  "binId": "bin-map-elements",
+                  "image": "https://training.caltopo.com/user/pages/all_users/05.%20layers/06.%20custom-source/customsource1a.png"
+                },
+                {
+                  "id": "item-source",
+                  "name": "Source",
+                  "binId": "bin-map-elements",
+                  "image": "https://training.caltopo.com/user/pages/all_users/05.%20layers/06.%20custom-source/customsource1a.png"
+                },
+                {
+                  "id": "item-north-arrow",
+                  "name": "north arrow",
+                  "binId": "bin-map-elements",
+                  "image": "https://pro.arcgis.com/en/pro-app/latest/get-started/GUID-15ACF8C4-56BA-4D5B-8D28-FE2C5ACE250D-web.png"
+                },
+                {
+                  "id": "item-scale-bar",
+                  "name": "1 km scale bar",
+                  "binId": "bin-map-elements",
+                  "image": "https://pro.arcgis.com/en/pro-app/latest/get-started/GUID-15ACF8C4-56BA-4D5B-8D28-FE2C5ACE250D-web.png"
+                },
+                {
+                  "id": "item-crs",
+                  "name": "CRS",
+                  "binId": "bin-not-map-elements",
+                  "image": "https://maps.nls.uk/projects/urbhist/images/qgis_add_wms_window_2.jpg"
+                },
+                {
+                  "id": "item-export",
+                  "name": "Export PDF and PNG",
+                  "binId": "bin-not-map-elements",
+                  "image": "https://icon-library.com/images/export-to-csv-icon/export-to-csv-icon-21.jpg"
+                },
+                {
+                  "id": "item-bullets",
+                  "name": "three bullets",
+                  "binId": "bin-not-map-elements",
+                  "image": "https://maps.nls.uk/projects/urbhist/images/qgis_add_wms_window_2.jpg"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into a bin",
+                "emptyStateMessage": "No items yet. Your items load in a moment."
+              },
+              "helpTip": "Why: This makes your map clear. What: Sort each item. How: Drag each term into the correct bin."
+            },
+            "description": "You sort terms into two bins. This builds map confidence. You use exact words from the description. You practice what goes on the map and what does not."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice: Make and Brief a Clear Choropleth",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Responds to each cue. Accepts gentle hints."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_classes",
+                  "weight": 1,
+                  "description": "Says 4–5 classes. Says it keeps reading simple."
+                },
+                {
+                  "id": "r3",
+                  "key": "accuracy_legend",
+                  "weight": 1,
+                  "description": "Says legend labels match the breaks exactly."
+                },
+                {
+                  "id": "r4",
+                  "key": "accuracy_source",
+                  "weight": 1,
+                  "description": "Says Source lists dataset and date."
+                },
+                {
+                  "id": "r5",
+                  "key": "sequence",
+                  "weight": 1,
+                  "description": "Says export PDF and PNG, or write three bullets with a caveat, or keep the same CRS, based on context."
+                }
+              ],
+              "persona": {
+                "name": "Entry-Level Geographer",
+                "role": "Entry-Level Geographer at RiverCity Education Office",
+                "style": "Friendly coworker tone. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line. Support-first wording: purpose, steps, goal.",
+                "voice": {
+                  "energy": "warm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Principal David Chen asks you to explain your map in plain words.",
+                "setting": "RiverCity Education Office. Supervisor Maya Patel. Stakeholder Principal David Chen.",
+                "summary": "You made a **Choropleth**. You used clear **Classification breaks**. Your **Legend** matches your breaks. Your Title has topic, place, year. Your **Source** lists dataset and date. You keep the same **CRS**. You export PDF and PNG. You write three bullets with one caveat."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-classes-why",
+                  "label": "State how many classes you used and why.",
+                  "description": "Learner states: 4 or 5 classes. Reason: simple reading.",
+                  "completionSignal": "Learner says “4–5 classes” and mentions simple reading."
+                },
+                {
+                  "id": "obj-legend",
+                  "label": "State what the legend shows.",
+                  "description": "Learner states: Legend shows class ranges and labels that match breaks exactly.",
+                  "completionSignal": "Learner mentions legend labels match the breaks."
+                },
+                {
+                  "id": "obj-source",
+                  "label": "State what the source line includes.",
+                  "description": "Learner states: Source lists dataset and date.",
+                  "completionSignal": "Learner says dataset and date."
+                },
+                {
+                  "id": "obj-next-step",
+                  "label": "Best next step for make and brief a clear choropleth.",
+                  "description": "Learner states the next step in the flow, such as export PDF and PNG, or write three bullets with one caveat, depending on where they are.",
+                  "completionSignal": "Learner names one correct next step from the sequence."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "A short, friendly role-play to recall core steps for a clear choropleth map and a simple brief to a principal."
+          }
+        ],
+        "description": "You classify counts, set a legend, add title and source, and brief a non-expert."
+      }
+    ],
+    "session": {
+      "goal": "Help you read, recall, sort, and apply key GIS workflow steps for entry-level geographers.",
+      "name": "Map Basics for Geographers",
+      "role": "Geographers",
+      "cluster": "Science & Health",
+      "description": "Practice core GIS tasks: open data, clean joins, make a safe map, and brief a stakeholder."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T17:46:39.233Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Build a safe, organized GIS workspace that you can reuse.",
+          "name": "Start a GIS Project Right",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Map Basics for Geographers: Start a GIS Project Right",
+              "markdown": "## Map Basics for Geographers: Start a GIS Project Right\n\n{% role_snapshot title=\"Your Role\" role=\"Entry-Level Geographer\" purpose=\"You make clear maps that answer location questions.\" %}\nYou work at Lakeside City Planning Office.\nTeam Lead Carlos Rivera guides your tasks.\nSenior Analyst Priya Shah reviews your work.\n{% /role_snapshot %}\n\n{% stat label=\"Project folders to create\" value=\"4\" trend=\"up\" /%}\n\n{% spotlight title=\"Why this matters\" eyebrow=\"Start strong\" %}\nGood setup prevents errors.\nIt saves time today and later.\nYou build a workspace you can reuse.\n{% /spotlight %}\n\n## What You Do First\n\nYou receive a request.\nA teacher needs a schools-in-city map by Friday at 4:00 PM.\nYour goal is a safe map and a short note.\nYou plan your steps before you click.\n\n{% day_flow title=\"A Typical Startup Flow (about 45 minutes)\" %}\n1. 0–5 min — Read the request and note the due date.\n2. 5–15 min — Create folders and name the project.\n3. 15–25 min — Add layers and check CRS.\n4. 25–35 min — Write metadata and a README.\n5. 35–45 min — Export a simple map to outputs.\n{% /day_flow %}\n\n---\n\n## Key Terms You Use\n\n{% term_cards title=\"Project Vocabulary\" %}\n- **GIS** — geographic information system. A tool to store, view, and analyze location data.\n- **CRS** — coordinate reference system. Rules that match map points to Earth locations.\n- **Layer** — a map data file. It can be points, lines, or areas.\n- **Metadata** — notes about data. It lists source, date, and contact.\n- **Raw data** — original files. You do not change these files.\n- **Processed data** — cleaned files. You save these separate from raw.\n- **Priority** — what task matters most. It affects what you do first.\n{% /term_cards %}\n\n## Set Up Your Project Folder\n\nYou set up four folders right away.\nYou create data/raw, data/processed, scripts, and outputs.\nYou save the project file in the project root.\n\n{% callout type=\"info\" title=\"Naming Tip\" %}\nUse a clear name with a date.\nExample: schools_map_Lakeside_2026-03-10.qgz.\nThis helps you find the latest version.\n{% /callout %}\n\n## Example: First Steps in QGIS\n\nYou open QGIS at 9:00 AM.\nYou start a new project.\nYou add a city boundary layer and a schools layer.\nYou add layers through the Add Layer tool.\n\n{% scenario_walkthrough title=\"Check and Match CRS\" scenario=\"City boundary and schools do not line up.\" %}\n1. Select each layer and open Layer Properties.\n2. Read the CRS name for each layer.\n3. Confirm both layers use EPSG:4326 or another shared CRS.\n4. If different, use Reproject Layer to match the CRS.\n5. Save the new processed layer in data/processed.\n{% /scenario_walkthrough %}\n\nYou match all layer CRS before analysis.\nThis prevents location errors.\nYou keep raw data unchanged in data/raw.\nYou save cleaned files in data/processed.\n\n---\n\n## Document Your Work\n\nYou write metadata after loading layers.\nKeep it short and clear.\nInclude who, what, when, and source.\nAdd data license notes if the license requires it.\n\n- Who: Teacher Maya Lee, Lakeside High School.\n- What: Map of schools inside the city boundary.\n- When: Due Friday at 4:00 PM.\n- Source: City open data portal, downloaded today at 10:15 AM.\n\nSave this in a README.txt in the project root.\nKeep it under 120 words.\nAdd your contact.\n\n## Export a Simple Map\n\nYou make a quick layout.\nYou add a title and a scale bar.\nYou export a PNG at 1600×1200 pixels to outputs.\nYou name it schools_city_2026-03-10.png.\n\n{% do_dont title=\"Protect Your Data\" %}\n**Do:**\n- Keep raw data unchanged in data/raw.\n- Save processed copies in data/processed.\n- Match all layer CRS before analysis.\n\n**Don't:**\n- Rename or edit files in data/raw.\n- Mix raw and processed files.\n- Ignore a CRS mismatch warning.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"Where do you save cleaned files?\" %}\nAnswer using the terms above.\n{% /checkpoint %}\n\n## Decision Guide\n\nYou set your priority by the goal.\nThe goal is a safe, clear map.\nYou focus on folder setup, CRS checks, and metadata first.\nYou leave extra styling for later if time is short.\n\n{% cta href=\"#next\" label=\"I am ready to start my project\" /%}",
+              "description": "Day 1 orientation page for entry-level geographers setting up a clean GIS project, adding layers, checking CRS, writing metadata, and exporting a map."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Start a GIS Project Right",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://sfplanning.org/sites/default/files/styles/card/public/image/2019-01/zoning_project.png?h=ab5cf2d2&itok=C-CgMsBc",
+                        "label": "You work at Lakeside City Planning Office."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://cdn.apartmenttherapy.info/image/upload/f_auto,q_auto:eco,w_730/at/house%20tours%20stock%20archive/85dafe301e30a5e3d80bf06da81605b9708e0e05",
+                        "label": "You work at a private delivery company."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://cdn.apartmenttherapy.info/image/upload/f_auto,q_auto:eco,w_730/at/house%20tours%20stock%20archive/85dafe301e30a5e3d80bf06da81605b9708e0e05",
+                        "label": "You work in hospital records."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://cdn.apartmenttherapy.info/image/upload/f_auto,q_auto:eco,w_730/at/house%20tours%20stock%20archive/85dafe301e30a5e3d80bf06da81605b9708e0e05",
+                        "label": "You work for a national park ranger team."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-5",
+                        "image": "https://giscience.github.io/gis-training-resource-center/_images/en_qgis_CRS_settings.png",
+                        "label": "You match all layer CRS before analysis."
+                      },
+                      {
+                        "id": "opt-6",
+                        "image": "https://docs.qgis.org/3.40/en/_images/project_viewsettings.png",
+                        "label": "You ignore CRS and start analysis."
+                      },
+                      {
+                        "id": "opt-7",
+                        "image": "https://docs.qgis.org/3.40/en/_images/project_viewsettings.png",
+                        "label": "Only Priya Shah matches CRS for you."
+                      },
+                      {
+                        "id": "opt-8",
+                        "image": "https://docs.qgis.org/3.40/en/_images/project_viewsettings.png",
+                        "label": "You change raw data to fix CRS."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-5"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-9",
+                        "image": "https://media.geospatial.science/vector/Images/gis_1040_data_organization.png",
+                        "label": "Save cleaned files in data/processed."
+                      },
+                      {
+                        "id": "opt-10",
+                        "image": "https://reproducible-science-curriculum.github.io/organization-RR-Jupyter/fig//organization_case_study.png",
+                        "label": "Save cleaned files in data/raw."
+                      },
+                      {
+                        "id": "opt-11",
+                        "image": "https://reproducible-science-curriculum.github.io/organization-RR-Jupyter/fig//organization_case_study.png",
+                        "label": "Save cleaned files in scripts."
+                      },
+                      {
+                        "id": "opt-12",
+                        "image": "https://static.vecteezy.com/system/resources/thumbnails/008/062/792/small/empty-file-folder-with-hand-writing-on-business-desk-office-with-copy-space-top-view-photo.JPG",
+                        "label": "Save cleaned files in downloads folder."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-9"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can open the description panel anytime. Read first. Then choose."
+              },
+              "description": "You check key setup steps. You show what you remember. You aim for quick, clear answers."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Project Files: Raw vs Processed",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-raw",
+                    "name": "Raw data",
+                    "color": "#1e88e5",
+                    "bgColor": "#e3f2fd",
+                    "borderColor": "#90caf9",
+                    "description": "Original files you do not change. You store them in data/raw."
+                  },
+                  {
+                    "id": "bin-processed",
+                    "name": "Processed data",
+                    "color": "#43a047",
+                    "bgColor": "#e8f5e9",
+                    "borderColor": "#a5d6a7",
+                    "description": "Cleaned or reprojected files you save in data/processed."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#8e24aa",
+                    "bgColor": "#f3e5f5",
+                    "borderColor": "#ce93d8",
+                    "description": "If it is not raw or processed, place it here."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-1",
+                    "name": "city boundary layer (original download)",
+                    "binId": "bin-raw",
+                    "image": "https://media.geospatial.science/vector/Images/gis_1040_data_organization.png"
+                  },
+                  {
+                    "id": "item-2",
+                    "name": "schools layer (original download)",
+                    "binId": "bin-raw",
+                    "image": "https://reproducible-science-curriculum.github.io/organization-RR-Jupyter/fig//organization_case_study.png"
+                  },
+                  {
+                    "id": "item-3",
+                    "name": "reprojected schools layer (EPSG:4326)",
+                    "binId": "bin-processed",
+                    "image": "https://docs.qgis.org/3.40/en/_images/project_viewsettings.png"
+                  },
+                  {
+                    "id": "item-4",
+                    "name": "cleaned city boundary layer saved to data/processed",
+                    "binId": "bin-processed",
+                    "image": "https://live.osgeo.org/_images/qgis_add_raster_layer.png"
+                  },
+                  {
+                    "id": "item-5",
+                    "name": "README.txt in project root",
+                    "binId": "bin-bestfit",
+                    "image": "https://pro.arcgis.com/en/pro-app/latest/get-started/GUID-15ACF8C4-56BA-4D5B-8D28-FE2C5ACE250D-web.png"
+                  },
+                  {
+                    "id": "item-6",
+                    "name": "exported PNG 1600×1200 in outputs",
+                    "binId": "bin-bestfit",
+                    "image": "https://kevelyn1.github.io/QGIS-Intro/images/2_switch%20layout%20crs.png"
+                  },
+                  {
+                    "id": "item-7",
+                    "name": "metadata notes in README",
+                    "binId": "bin-bestfit",
+                    "image": "https://cdn.vectorstock.com/i/preview-1x/68/74/executive-summary-icon-monochrome-simple-vector-43526874.jpg"
+                  },
+                  {
+                    "id": "task-1-item-8",
+                    "name": "Why organization prevents errors.",
+                    "binId": "bin-processed",
+                    "image": "GIS folder structure screenshot"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check My Sort",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "You keep raw data unchanged in data/raw. You save cleaned files in data/processed."
+              },
+              "description": "You keep files tidy to prevent errors. Sort each item by folder rule. Your goal is a clean, safe GIS workspace."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice Chat: Start a GIS Project Right",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "accuracy",
+                    "weight": 1,
+                    "description": "Learner uses data/raw, data/processed, **CRS**, and **Metadata** correctly."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "completeness",
+                    "weight": 1,
+                    "description": "Learner gives one clear line for each prompt."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner responds and accepts gentle guidance."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Learner keeps answers under 12 words."
+                  }
+                ],
+                "persona": {
+                  "name": "Carlos Rivera",
+                  "role": "Team Lead, Lakeside City Planning Office",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                  "voice": {
+                    "energy": "warm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, I want to hear how you set up the schools map. We keep raw files safe, match **CRS**, and write **metadata**. You can check your notes on the side.",
+                  "setting": "You are an entry-level geographer at Lakeside City Planning Office. Carlos Rivera chats with you at your desk before you export the map due Friday at 4:00 PM.",
+                  "summary": "Explain → Example → Ask. You recall exact steps from the project page. You answer in short lines. I guide you if you pause."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj1",
+                    "label": "State where you keep raw data unchanged.",
+                    "description": "Say: You keep raw data unchanged in data/raw.",
+                    "completionSignal": "Learner says data/raw for raw data."
+                  },
+                  {
+                    "id": "obj2",
+                    "label": "State where you save cleaned files.",
+                    "description": "Say: You save cleaned files in data/processed.",
+                    "completionSignal": "Learner says data/processed for cleaned files."
+                  },
+                  {
+                    "id": "obj3",
+                    "label": "State why you match layer CRS.",
+                    "description": "Say: You match all layer **CRS** before analysis to prevent location errors.",
+                    "completionSignal": "Learner says CRS must match before analysis, to prevent errors."
+                  },
+                  {
+                    "id": "obj4",
+                    "label": "State what metadata must include.",
+                    "description": "Say: **Metadata** must include who, what, when, and source.",
+                    "completionSignal": "Learner lists who, what, when, source."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short coaching chat to recall key GIS setup facts for the schools map project."
+            }
+          ],
+          "description": "You set up a clean GIS project, load layers, check CRS, and document data."
+        },
+        {
+          "goal": "Create a correct join and share safe, clear counts.",
+          "name": "Clean Joins and Safe Counts",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Map Basics for Geographers — Clean Joins and Safe Counts",
+              "markdown": "## Map Basics at RiverCity Public Health GIS Lab\n\nYou work as an entry-level geographer at RiverCity Public Health GIS Lab.\nYour shift today supports a parent meeting at 4:00 PM.\nYou join school points to districts and report safe counts.\n\n{% stat label=\"Meeting time\" value=\"4:00 PM\" /%}\n\n{% role_snapshot title=\"Your Role\" role=\"Junior Geographer\" purpose=\"Combine tables and shapes to answer count questions\" %}\nYou report to Team Lead Jordan Wu.\nYou also coordinate with Data Analyst Priya Singh.\nYou focus on clean joins and safe counts.\n{% /role_snapshot %}\n\n---\n\n## Why this task matters\n\nParents need clear numbers by district.\nSmall numbers can reveal private details.\nYou protect privacy while staying accurate.\n\n{% spotlight title=\"Goal for Today\" eyebrow=\"Stay accurate and safe\" %}\nCreate a correct join and share safe, clear counts by district.\n{% /spotlight %}\n\n## What you handle\n\nYou open two layers.\nYou open districts as polygons and schools as points.\nYou deliver a short map and one-page counts.\n\n{% day_flow title=\"A Typical 3-Hour Work Block\" %}\n1. 1:00 PM — Open districts (polygons) and schools (points).\n2. 1:10 PM — Confirm both layers use the same CRS.\n3. 1:20 PM — Check the join key field in both tables.\n4. 1:40 PM — Run the attribute join from schools to districts.\n5. 2:00 PM — Verify row counts and sample values.\n6. 2:20 PM — Fix nulls and re-run the join.\n7. 2:40 PM — Summarize counts by district.\n8. 3:00 PM — Mask counts less than 5 and export.\n{% /day_flow %}\n\n{% term_cards title=\"Key GIS Terms\" %}\n- **Geographers** — People who study places using maps and data.\n- **Join key** — The field that links tables.\n- **Null** — Missing data.\n- **Summarize** — Group and count.\n- **Mask** — Hide sensitive numbers.\n- **Polygon** — Area shape.\n- **Point** — Location dot.\n- **CRS** — Coordinate Reference System. It controls how maps line up.\n- **Metadata** — Notes that explain data fixes and sources.\n{% /term_cards %}\n\n## How clean joins work\n\nA **Join key** must be the same in both tables.\nYou use the field named district_id in both layers.\nYou match CRS before any join or spatial step.\n\n{% callout type=\"info\" title=\"Row checks\" %}\nYou check row counts before and after the join.\nA large jump or drop means an issue.\nYou then sample 5 records to confirm matches.\n{% /callout %}\n\n{% scenario_walkthrough title=\"Clean Joins and Safe Counts\" scenario=\"You must report school counts by district for a parent meeting.\" %}\n1. Open districts (polygons) and schools (points).\n2. Confirm both layers use the same CRS.\n3. Check the join key: district_id exists in both tables.\n4. Run an attribute join from schools to districts.\n5. Verify row counts and sample values after the join.\n6. Fix nulls by checking names and trimming spaces.\n7. Summarize school counts by district.\n8. Mask counts less than 5 to protect privacy.\n{% /scenario_walkthrough %}\n\n## How to spot and fix nulls\n\nMany **Null** values after a join signal a key problem.\nYou open the field and look for extra spaces.\nYou trim spaces and re-run the join.\n\n{% do_dont title=\"Handling Nulls and Privacy\" %}\n**Do:**\n- Use the same CRS in both layers.\n- Use the same Join key name and format.\n- Trim spaces to fix Null joins.\n- Mask counts that are less than 5.\n\n**Don't:**\n- Change raw tables during cleaning.\n- Ignore a sudden jump in row counts.\n- Share a table with small unmasked numbers.\n- Guess the CRS.\n{% /do_dont %}\n\n## What to deliver\n\nYou summarize by district to get counts per area.\nYou save the table as processed/school_counts.csv.\nYou add two lines of metadata notes.\n\n{% callout type=\"success\" title=\"Field names to use\" %}\nUse district_id and school_count.\nThese names are clear and consistent.\nThey support easy review.\n{% /callout %}\n\n## Quick checks and numbers to remember\n\nYou mask any count less than 5.\nYou sample 5 records after every join.\nYou finish by 3:30 PM and brief at 4:00 PM.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What is the minimum count you must mask to protect privacy?\" %}\nThink about the masking rule stated above.\n{% /checkpoint %}",
+              "description": "Day 1 orientation handbook for Junior Geographers on clean table joins, fixing nulls, matching CRS, summarizing counts, and masking small numbers for privacy at RiverCity Public Health GIS Lab. Includes terms, workflow,"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz — Clean Joins and Safe Counts",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-join-key",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-join-correct",
+                        "image": "https://learn.arcgis.com/en/projects/identify-schools-for-a-mentoring-program/GUID-A9E219CB-45A2-47CE-BACB-6FAC836BFF35-web.png",
+                        "label": "Use district_id as the join key."
+                      },
+                      {
+                        "id": "opt-join-opposite",
+                        "image": "https://learn.arcgis.com/en/projects/identify-schools-for-a-mentoring-program/GUID-C7D18A73-8DCC-4F89-A62E-CFE3F6EAA86D-web.png",
+                        "label": "Use different keys in each table."
+                      },
+                      {
+                        "id": "opt-join-context",
+                        "image": "https://learn.arcgis.com/en/projects/identify-schools-for-a-mentoring-program/GUID-3F940A4D-F36C-491C-8F0F-4A3201D19514-web.png",
+                        "label": "Use parcel_id from the assessor’s office."
+                      },
+                      {
+                        "id": "opt-join-fab1",
+                        "image": "https://i.sstatic.net/7XJbH.png",
+                        "label": "Create a random key during export."
+                      },
+                      {
+                        "id": "opt-join-fab2",
+                        "image": "https://images.examples.com/wp-content/uploads/2018/08/How-to-Write-a-Data-Analysis-Report.png",
+                        "label": "Only match names by eye."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-join-correct"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-crs",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-crs-correct",
+                        "image": "https://giscience.github.io/gis-training-resource-center/_images/en_qgis_CRS_settings.png",
+                        "label": "Match CRS before any join."
+                      },
+                      {
+                        "id": "opt-crs-opposite",
+                        "image": "https://docs.qgis.org/3.40/en/_images/project_viewsettings.png",
+                        "label": "Join first, match CRS later."
+                      },
+                      {
+                        "id": "opt-crs-context",
+                        "image": "https://i0.wp.com/office365itpros.com/wp-content/uploads/2019/04/Outlook-End-Meeting-Early-Option.jpg?resize=838,683&ssl=1",
+                        "label": "Ask IT to set printer defaults."
+                      },
+                      {
+                        "id": "opt-crs-fab1",
+                        "image": "https://i0.wp.com/gis-university.com/wp-content/uploads/Step-9-Transformation-settings.png?resize=653,907&ssl=1",
+                        "label": "Ignore CRS if maps look okay."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-crs-correct"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-privacy",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-mask-correct",
+                        "image": "https://www.techtarget.com/rms/onlineimages/examples_of_the_various_data_masking_techniques-f_mobile.png",
+                        "label": "Mask counts less than 5."
+                      },
+                      {
+                        "id": "opt-mask-opposite",
+                        "image": "https://www.stationx.net/wp-content/uploads/2023/11/17.-Share-of-Companies-Implementing-Key-Data-Security-and-Privacy-Measures.png",
+                        "label": "Mask counts greater than 5."
+                      },
+                      {
+                        "id": "opt-mask-context",
+                        "image": "https://www.pewresearch.org/wp-content/uploads/sites/20/2023/10/PI_2023.10.18_data-privacy_0-09.png",
+                        "label": "Post raw counts on social media."
+                      },
+                      {
+                        "id": "opt-mask-fab1",
+                        "image": "https://cdnwebsite.databox.com/wp-content/uploads/2023/11/30094738/HS-for-CS-1000x554.png",
+                        "label": "Round all numbers to tens only."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-mask-correct"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the reference panel. Look for the exact words used."
+              },
+              "description": "You check one fact per question. Read, recall, and choose."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Join Keys for Clean Joins",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_good",
+                    "name": "Good join key",
+                    "color": "#1e7f3f",
+                    "bgColor": "#e5f6ea",
+                    "borderColor": "#1e7f3f",
+                    "description": "These field pairs match in both tables and support a clean join."
+                  },
+                  {
+                    "id": "bin_bad",
+                    "name": "Bad join key",
+                    "color": "#b00020",
+                    "bgColor": "#fdecea",
+                    "borderColor": "#b00020",
+                    "description": "These field pairs do not match or include problems that break the join."
+                  },
+                  {
+                    "id": "bin_best",
+                    "name": "Best fit",
+                    "color": "#003f88",
+                    "bgColor": "#e7f1ff",
+                    "borderColor": "#003f88",
+                    "description": "This is the exact field pair used in the task and is the safest choice."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_1",
+                    "name": "district_id ↔ district_id",
+                    "binId": "bin_best",
+                    "image": "https://learn.arcgis.com/en/projects/identify-schools-for-a-mentoring-program/GUID-A9E219CB-45A2-47CE-BACB-6FAC836BFF35-web.png"
+                  },
+                  {
+                    "id": "item_2",
+                    "name": "district_id ↔ District_ID",
+                    "binId": "bin_good",
+                    "image": "https://learn.arcgis.com/en/projects/identify-schools-for-a-mentoring-program/GUID-02B5BDAC-0B9E-4483-B19B-43427F212C52-web.png"
+                  },
+                  {
+                    "id": "item_3",
+                    "name": "district_id ↔ district code",
+                    "binId": "bin_bad",
+                    "image": "https://learn.arcgis.com/en/projects/identify-schools-for-a-mentoring-program/GUID-3F940A4D-F36C-491C-8F0F-4A3201D19514-web.png"
+                  },
+                  {
+                    "id": "item_4",
+                    "name": "district_id with extra spaces ↔ district_id",
+                    "binId": "bin_bad",
+                    "image": "https://preview.redd.it/one-cell-in-pivot-table-column-is-blank-when-there-is-data-v0-095bcpkq91r81.png?width=342&format=png&auto=webp&s=1ed2ab0b445e9eda2fa0999fe4cbc236e2971929"
+                  },
+                  {
+                    "id": "item_5",
+                    "name": "district_id ↔ district_id (CRS matched)",
+                    "binId": "bin_good",
+                    "image": "https://giscience.github.io/gis-training-resource-center/_images/en_qgis_CRS_settings.png"
+                  },
+                  {
+                    "id": "item_6",
+                    "name": "district_id ↔ district_id (Nulls fixed by trimming spaces)",
+                    "binId": "bin_good",
+                    "image": "https://docs.qgis.org/3.40/en/_images/project_viewsettings.png"
+                  },
+                  {
+                    "id": "task-2-item-7",
+                    "name": "Why joins need a clean key.",
+                    "binId": "bin_good",
+                    "image": "GIS attribute table join"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "What to check after a join.",
+                    "binId": "bin_bad",
+                    "image": "null values table GIS"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the right bin",
+                  "emptyStateMessage": "No items to sort yet."
+                },
+                "helpTip": "Why: This prevents bad joins. What: Sort each field pair. How: Drag each item into the bin that matches its rule."
+              },
+              "description": "You sort field pairs into the right bin. This helps you make a safe, correct join."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice Conversation: Clean Joins and Safe Counts",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner gives a clear try on each turn."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy1",
+                    "weight": 1,
+                    "description": "Says: Mask counts less than 5."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "accuracy2",
+                    "weight": 1,
+                    "description": "Says: Check row counts, then sample 5 records."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "accuracy3",
+                    "weight": 1,
+                    "description": "Says: Counts per district with school_count."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "accuracy4",
+                    "weight": 1,
+                    "description": "Says: Save to processed/school_counts.csv and finish by 3:30 PM."
+                  }
+                ],
+                "persona": {
+                  "name": "Entry-level Geographer",
+                  "role": "Junior Geographer at RiverCity Public Health GIS Lab",
+                  "style": "Friendly, patient coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use plain words and short steps.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, quick check before the 4:00 PM parent meeting. I need to share safe district counts.",
+                  "setting": "You chat at your desk in the RiverCity Public Health GIS Lab. You have the handbook open in a side panel.",
+                  "summary": "You joined school points to districts. You fixed nulls. You made safe counts. You saved the output for handoff."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj1",
+                    "label": "State the masking rule",
+                    "description": "State the rule for masking small counts.",
+                    "completionSignal": "Learner says: Mask counts less than 5."
+                  },
+                  {
+                    "id": "obj2",
+                    "label": "State join verification",
+                    "description": "State how you verified the join worked.",
+                    "completionSignal": "Learner says: Check row counts before and after, then sample 5 records."
+                  },
+                  {
+                    "id": "obj3",
+                    "label": "State summarize output",
+                    "description": "State what summarize by district produces.",
+                    "completionSignal": "Learner says: Counts per district with the school_count field."
+                  },
+                  {
+                    "id": "obj4",
+                    "label": "State best next step",
+                    "description": "State the best next step for clean joins and safe counts.",
+                    "completionSignal": "Learner says: Save as processed/school_counts.csv before the 3:30 PM finish."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Role-play with a friendly coworker to recall key GIS steps for safe district counts."
+            }
+          ],
+          "description": "You join school points to districts, fix nulls, and avoid small-number risks."
+        },
+        {
+          "goal": "Build a clear choropleth map and explain it simply.",
+          "name": "Make and Brief a Clear Choropleth",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Map Basics for Geographers: Make and Brief a Clear Choropleth",
+              "markdown": "## Map Basics for Geographers: Make and Brief a Clear Choropleth\n\n{% role_snapshot title=\"Your Role at Work\" role=\"Entry-Level Geographer\" purpose=\"Turn counts into a clear, trusted map that guides a decision\" %}\nYou work at RiverCity Education Office. You support school planning.\n\nYour supervisor is Maya Patel, GIS Analyst. Your stakeholder is Principal David Chen.\n\nYou help both by making one clear map and three short points.\n{% /role_snapshot %}\n\n{% stat label=\"Classes recommended\" value=\"4–5\" trend=\"up\" /%}\n\n## Why this task matters\n\nLeaders decide faster with one clear view. Your map gives that view.\n\nA **Choropleth** means a map that shades areas by value. It shows patterns.\n\nClear **Classification breaks** means value ranges for colors. This keeps reading simple.\n\n---\n\n## What you make today\n\nYou map school_count by district. You show 2025 planning information.\n\nYou use QGIS on a Windows laptop. You save work to the project folder.\n\nYou deliver one PDF and one PNG. You also write three bullets.\n\n{% term_cards title=\"Key GIS Terms Today\" %}\n- **Choropleth** — a map that shades polygons by a numeric value.\n- **Classification breaks** — value ranges that group data into classes for colors.\n- **Legend** — the key that explains symbols and class ranges on the map.\n- **Source** — where the data comes from and the date it was pulled.\n- **CRS** — Coordinate Reference System. It sets how the map projects Earth.\n- **Denominator** — the population or base you compare counts against.\n- **Handoff** — the final package you give to the stakeholder.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Keep numbers concrete\" %}\nUse 4 or 5 classes. For example, 0–4, 5–9, 10–14, 15–19, and 20–24.\n\nKeep the same CRS as the analysis layer. Do not switch projections mid-task.\n{% /callout %}\n\n## How work flows here\n\n{% day_flow title=\"A Typical 2-hour Build and Brief\" %}\n1. 0:00–0:10 — Load districts and school_count. Confirm the layer has 20 features.\n2. 0:10–0:25 — Choose 4–5 classes. Pick quantile or equal interval breaks.\n3. 0:25–0:40 — Set the Legend labels to match breaks exactly.\n4. 0:40–0:50 — Add a Title with topic, place, and year.\n5. 0:50–1:00 — Add a Source line and today’s date.\n6. 1:00–1:10 — Add a north arrow and a 1 km scale bar.\n7. 1:10–1:25 — Export PDF and PNG to outputs.\n8. 1:25–2:00 — Write three findings and one caveat.\n{% /day_flow %}\n\n## Example: District school counts for 2025\n\nYou receive a layer with field school_count. Values range from 2 to 23.\n\nYou choose 5 classes. You use equal interval at 2–7, 8–13, 14–19, 20–25.\n\nYou label the Legend exactly: 2–7, 8–13, 14–19, 20–25, and No data.\n\n{% spotlight title=\"Trust comes from labels\" eyebrow=\"Build confidence\" %}\nA Title states topic, place, and year. A Source lists dataset and date.\n\nExample Title: \"RiverCity District School Counts, 2025\". Example Source: \"RiverCity Education Office, 2025-03-01\".\n{% /spotlight %}\n\n{% scenario_walkthrough title=\"Make and Brief a Clear Choropleth\" scenario=\"You must brief Principal David Chen with one map and three points.\" %}\n1. Load the district layer with school_count. Check there are 20 districts.\n2. Pick 4–5 classes. Use quantile or equal interval from the data values.\n3. Set the Legend. Make labels match the breaks exactly.\n4. Add a clear Title, a Source line, and today’s date.\n5. Add north arrow and a 1 km scale bar. Keep the same CRS.\n6. Export to outputs as PDF and PNG. Name files map_2025.pdf and map_2025.png.\n7. Write three bullets: two findings and one caveat about counts.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Legend and Counts\" %}\n**Do:**\n- Use 4 or 5 classes for simple reading.\n- Match Legend labels to your breaks.\n- Note if you map raw counts across different sizes.\n\n**Don't:**\n- Use colors that hide differences in the Legend.\n- Change CRS after styling.\n- Leave out the Source line or the date.\n{% /do_dont %}\n\n## What to say in the brief\n\nYour audience is non-expert. Keep it short and clear.\n\nWrite three bullets. Keep each bullet under 20 words.\n\nExample bullets:\n\n- Four districts show 14–19 schools. Priority planning starts there.\n- Two districts show 20–25 schools. Space is tight now.\n- Caveat: counts are raw. Denominator differences may change comparisons.\n\n{% checkpoint title=\"Quick Check\" prompt=\"How many classes keep a choropleth simple for readers?\" %}\nAnswer with a number range.\n{% /checkpoint %}\n\n{% callout type=\"warning\" title=\"Accuracy before action\" %}\nClassification breaks must match the data. The Legend labels must match the breaks.\n\nSave the styled map file with the project. Keep raw data unchanged.\n{% /callout %}\n\n{% cta href=\"#next\" label=\"Practice the steps now\" /%}",
+              "description": "Day 1 orientation for entry-level geographers at RiverCity Education Office. Build a clear choropleth map with 4–5 classes, precise legend labels, title, source, and date. Export PDF and PNG, then brief a stakeholder wit"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Make and Brief a Clear Choropleth",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-classes-45",
+                        "image": "https://desktop.arcgis.com/en/arcmap/10.3/map/working-with-layers/GUID-78AB3285-E713-43B4-A15C-E56E854882F1-web.gif",
+                        "label": "Use 4 or 5 classes."
+                      },
+                      {
+                        "id": "opt-classes-10",
+                        "image": "https://courses.ems.psu.edu/geog486/sites/geog486/files/Lesson_04/Images/4.5.11.PNG",
+                        "label": "Use 9 or 10 classes."
+                      },
+                      {
+                        "id": "opt-classes-3",
+                        "image": "https://doc.arcgis.com/en/insights/latest/create/GUID-5AB96CBD-8251-4C1A-A4F9-E933F076CCD1-web.png",
+                        "label": "Use 2 or 3 classes."
+                      },
+                      {
+                        "id": "opt-picture-symbols",
+                        "image": "https://sos.noaa.gov/img/Q9hFo872l0-686.png",
+                        "label": "Use picture symbols, not colors."
+                      },
+                      {
+                        "id": "opt-heatmap",
+                        "image": "https://sos.noaa.gov/img/AFtRXOJKeV-944.png",
+                        "label": "Make a heat map instead."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-classes-45"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-legend-match",
+                        "image": "https://doc.arcgis.com/en/insights/latest/create/GUID-5AB96CBD-8251-4C1A-A4F9-E933F076CCD1-web.png",
+                        "label": "Legend labels match the breaks."
+                      },
+                      {
+                        "id": "opt-legend-approx",
+                        "image": "https://github.com/bricker0/choropleth_map/raw/master/images/demo1.png",
+                        "label": "Legend labels can be approximate."
+                      },
+                      {
+                        "id": "opt-legend-symbols-only",
+                        "image": "https://sos.noaa.gov/img/Q9hFo872l0-686.png",
+                        "label": "Legend shows symbols only, no ranges."
+                      },
+                      {
+                        "id": "opt-legend-hide",
+                        "image": "https://sos.noaa.gov/img/AFtRXOJKeV-944.png",
+                        "label": "Hide the legend for simple maps."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-legend-match"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-export-formats",
+                        "image": "https://rdrr.io/github/thomasgredig/checkRAWfolder/f/man/figures/README-Raw-Data-Project-Package.png",
+                        "label": "Export PDF and PNG."
+                      },
+                      {
+                        "id": "opt-export-jpg-only",
+                        "image": "https://media.geospatial.science/vector/Images/gis_1040_data_organization.png",
+                        "label": "Export JPG only."
+                      },
+                      {
+                        "id": "opt-export-pptx",
+                        "image": "https://reproducible-science-curriculum.github.io/organization-RR-Jupyter/fig//organization_case_study.png",
+                        "label": "Export PPTX and DOCX."
+                      },
+                      {
+                        "id": "opt-export-svg-only",
+                        "image": "https://doc.arcgis.com/en/arcmap/10.3/map/page-layouts/GUID-B1EC3759-D72F-4CCA-BBFC-8839A6B19BC9-web.png",
+                        "label": "Export SVG only."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-export-formats"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Look for the exact words you read."
+              },
+              "description": "You check one key fact from the reading. Pick the correct option."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Map Elements for a Clear Choropleth",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-map-elements",
+                    "name": "Map elements",
+                    "color": "#0E7C86",
+                    "bgColor": "#E3F7F9",
+                    "borderColor": "#0E7C86",
+                    "description": "Things you place on the map layout, like labels or symbols."
+                  },
+                  {
+                    "id": "bin-not-map-elements",
+                    "name": "Not a map element",
+                    "color": "#7251B5",
+                    "bgColor": "#F0EAFE",
+                    "borderColor": "#7251B5",
+                    "description": "Steps, rules, or files that are not placed on the map layout."
+                  },
+                  {
+                    "id": "task-3-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-legend",
+                    "name": "Legend",
+                    "binId": "bin-map-elements",
+                    "image": "https://sos.noaa.gov/img/AFtRXOJKeV-944.png"
+                  },
+                  {
+                    "id": "item-title",
+                    "name": "Title",
+                    "binId": "bin-map-elements",
+                    "image": "https://training.caltopo.com/user/pages/all_users/05.%20layers/06.%20custom-source/customsource1a.png"
+                  },
+                  {
+                    "id": "item-source",
+                    "name": "Source",
+                    "binId": "bin-map-elements",
+                    "image": "https://training.caltopo.com/user/pages/all_users/05.%20layers/06.%20custom-source/customsource1a.png"
+                  },
+                  {
+                    "id": "item-north-arrow",
+                    "name": "north arrow",
+                    "binId": "bin-map-elements",
+                    "image": "https://pro.arcgis.com/en/pro-app/latest/get-started/GUID-15ACF8C4-56BA-4D5B-8D28-FE2C5ACE250D-web.png"
+                  },
+                  {
+                    "id": "item-scale-bar",
+                    "name": "1 km scale bar",
+                    "binId": "bin-map-elements",
+                    "image": "https://pro.arcgis.com/en/pro-app/latest/get-started/GUID-15ACF8C4-56BA-4D5B-8D28-FE2C5ACE250D-web.png"
+                  },
+                  {
+                    "id": "item-crs",
+                    "name": "CRS",
+                    "binId": "bin-not-map-elements",
+                    "image": "https://maps.nls.uk/projects/urbhist/images/qgis_add_wms_window_2.jpg"
+                  },
+                  {
+                    "id": "item-export",
+                    "name": "Export PDF and PNG",
+                    "binId": "bin-not-map-elements",
+                    "image": "https://icon-library.com/images/export-to-csv-icon/export-to-csv-icon-21.jpg"
+                  },
+                  {
+                    "id": "item-bullets",
+                    "name": "three bullets",
+                    "binId": "bin-not-map-elements",
+                    "image": "https://maps.nls.uk/projects/urbhist/images/qgis_add_wms_window_2.jpg"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into a bin",
+                  "emptyStateMessage": "No items yet. Your items load in a moment."
+                },
+                "helpTip": "Why: This makes your map clear. What: Sort each item. How: Drag each term into the correct bin."
+              },
+              "description": "You sort terms into two bins. This builds map confidence. You use exact words from the description. You practice what goes on the map and what does not."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice: Make and Brief a Clear Choropleth",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Responds to each cue. Accepts gentle hints."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_classes",
+                    "weight": 1,
+                    "description": "Says 4–5 classes. Says it keeps reading simple."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "accuracy_legend",
+                    "weight": 1,
+                    "description": "Says legend labels match the breaks exactly."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "accuracy_source",
+                    "weight": 1,
+                    "description": "Says Source lists dataset and date."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "sequence",
+                    "weight": 1,
+                    "description": "Says export PDF and PNG, or write three bullets with a caveat, or keep the same CRS, based on context."
+                  }
+                ],
+                "persona": {
+                  "name": "Entry-Level Geographer",
+                  "role": "Entry-Level Geographer at RiverCity Education Office",
+                  "style": "Friendly coworker tone. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line. Support-first wording: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "warm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Principal David Chen asks you to explain your map in plain words.",
+                  "setting": "RiverCity Education Office. Supervisor Maya Patel. Stakeholder Principal David Chen.",
+                  "summary": "You made a **Choropleth**. You used clear **Classification breaks**. Your **Legend** matches your breaks. Your Title has topic, place, year. Your **Source** lists dataset and date. You keep the same **CRS**. You export PDF and PNG. You write three bullets with one caveat."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-classes-why",
+                    "label": "State how many classes you used and why.",
+                    "description": "Learner states: 4 or 5 classes. Reason: simple reading.",
+                    "completionSignal": "Learner says “4–5 classes” and mentions simple reading."
+                  },
+                  {
+                    "id": "obj-legend",
+                    "label": "State what the legend shows.",
+                    "description": "Learner states: Legend shows class ranges and labels that match breaks exactly.",
+                    "completionSignal": "Learner mentions legend labels match the breaks."
+                  },
+                  {
+                    "id": "obj-source",
+                    "label": "State what the source line includes.",
+                    "description": "Learner states: Source lists dataset and date.",
+                    "completionSignal": "Learner says dataset and date."
+                  },
+                  {
+                    "id": "obj-next-step",
+                    "label": "Best next step for make and brief a clear choropleth.",
+                    "description": "Learner states the next step in the flow, such as export PDF and PNG, or write three bullets with one caveat, depending on where they are.",
+                    "completionSignal": "Learner names one correct next step from the sequence."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "A short, friendly role-play to recall core steps for a clear choropleth map and a simple brief to a principal."
+            }
+          ],
+          "description": "You classify counts, set a legend, add title and source, and brief a non-expert."
+        }
+      ],
+      "session": {
+        "goal": "Help you read, recall, sort, and apply key GIS workflow steps for entry-level geographers.",
+        "name": "Map Basics for Geographers",
+        "role": "Geographers",
+        "cluster": "Science & Health",
+        "description": "Practice core GIS tasks: open data, clean joins, make a safe map, and brief a stakeholder."
+      }
+    }
+  }
+}

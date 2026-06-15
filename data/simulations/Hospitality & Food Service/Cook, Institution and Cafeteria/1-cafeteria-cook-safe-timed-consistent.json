@@ -1,0 +1,1868 @@
+{
+  "cluster": "Hospitality & Food Service",
+  "role": "Cook, Institution and Cafeteria",
+  "variantIndex": 1,
+  "name": "Cafeteria Cook: Safe, Timed, Consistent",
+  "description": "Practice cafeteria cooking basics: temperature logs, batch timing, and allergen-safe service.",
+  "goal": "Help you prepare safe, on-time, consistent meals using standard recipes and logs.",
+  "hasImage": true,
+  "imageUrl": "https://sp-ao.shortpixel.ai/client/to_auto,q_glossy,ret_img,w_1080,h_675/https://sirvo.com/wp-content/uploads/sites/16/2016/02/line-cook.jpg",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T18:09:24.722Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "You keep food safe with correct temperatures and complete logs.",
+        "name": "Hot and Cold Holding Basics",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Cafeteria Cook: Safe, Timed, Consistent — Day 1 Orientation",
+            "markdown": "## Cafeteria Cook: Safe, Timed, Consistent — Day 1 Orientation\n\n{% stat label=\"Session Goal\" value=\"Safe, on-time, consistent\" trend=\"up\" /%}\n\n## Who You Are and Where You Work\n\n{% role_snapshot title=\"Your Role\" role=\"Cafeteria Cook\" purpose=\"Keep food safe, ready, and consistent for service\" %}\nYou work at Lakeside High Cafeteria. You serve students and staff.\n\nYour Supervisor Priya Nair, Kitchen Manager, guides the menu and checks safety.\n\nYour Lead Cook Marcus Allen, Shift Lead, supports timing and line setup.\n{% /role_snapshot %}\n\nYou focus on safety first. This keeps people healthy.\n\nYou also hit time windows. Lunch starts at 11:30 AM.\n\nYou follow plans and logs. This keeps work consistent.\n\n---\n\n## Key Terms for This Task\n\n{% term_cards title=\"Hot and Cold Holding Basics — Terms\" %}\n- **HACCP** means a food safety plan. It lists hazards and controls.\n- **Holding temperature** keeps cooked food safe to serve. It is not for cooking.\n- **Internal temperature** is heat measured at the food center. Use a probe.\n- **Danger Zone** is 41°F to 135°F. Germs grow fast here.\n- **Time log** is a record of times and temperatures. You sign it.\n- **Cooling** means lowering food temperature fast. You follow time limits.\n- **Cold hold** keeps food at 41°F or below. Use ice or a cooler.\n- **Hot hold** keeps food at 135°F or above. Use hot wells or a cabinet.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Why This Matters\" %}\nYou prevent illness by holding food out of the Danger Zone.\n\nYou protect trust with correct logs every 2 hours.\n\nYou reduce waste with fast Cooling and clear labels.\n{% /callout %}\n\n## What You Do in a Typical Service\n\n{% day_flow title=\"A Typical Lunch Service Timeline\" %}\n1. 10:45 AM — Turn on hot holding. Set to 160°F.\n2. 10:50 AM — Set cold holding to 36°F. Add ice under pans.\n3. 11:10 AM — Cook soup to 165°F for 15 seconds. Stir before temping.\n4. 11:20 AM — Load pans. Check Internal temperature in the thickest part.\n5. 11:30 AM — Service opens. Start the Time log.\n6. 1:30 PM — Service ends. Begin Cooling and labeling leftovers.\n{% /day_flow %}\n\nYou use a probe thermometer. You clean and sanitize the probe before use.\n\nYou take Internal temperature at least every 2 hours during holding.\n\n---\n\n## Safe Ranges and Decisions\n\nHot hold stays at 135°F or above. Cold hold stays at 41°F or below.\n\nIf hot food drops below 135°F, you swap the pan or reheat to 165°F for 15 seconds.\n\nIf cold food rises above 41°F, you add ice or replace the pan.\n\n{% do_dont title=\"Hot and Cold Holding: Do and Don't\" %}\n**Do:**\n- Log temperatures every 2 hours.\n- Stir large pots before taking temperature.\n- Temp the thickest part for accuracy.\n\n**Don't:**\n- Leave food in the Danger Zone for 4 hours.\n- Skip cleaning the thermometer probe.\n- Guess temperatures without measuring.\n{% /do_dont %}\n\n## Example: Chicken Soup and Pasta Salad at Lunch\n\n{% scenario_walkthrough title=\"Hold Hot and Cold Safely\" scenario=\"Lunch starts at 11:30 AM with chicken soup hot and pasta salad cold.\" %}\n1. Preheat: Set hot wells to 160°F and cold holding to 36°F by 10:50 AM.\n2. Cook: Heat chicken soup to 165°F for 15 seconds by 11:10 AM.\n3. Load: Place soup in hot well at 11:20 AM. Place pasta salad on ice.\n4. Log: At 11:30 AM and 1:30 PM, record temperatures on the Time log.\n5. Correct: If soup reads 130°F, swap pan or reheat to 165°F for 15 seconds.\n{% /scenario_walkthrough %}\n\nYou label cooled food with product, date, and time. Use clear print.\n\nYou discard food held in the Danger Zone for 4 hours.\n\n## How to Take a Correct Temperature\n\n1. Wash hands. Clean and sanitize the probe.\n\n2. Stir the pot. Insert the probe into the thickest part.\n\n3. Wait 10 seconds. Read the Internal temperature. Record it.\n\n---\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What is the safe Hot hold temperature?\" %}\nAnswer from the Safe Ranges and Decisions section.\n{% /checkpoint %}\n\n{% spotlight title=\"Your Next Step\" eyebrow=\"Be ready\" %}\nReview your station. Collect the thermometer, the Time log, and labels now.\n{% /spotlight %}",
+            "description": "Day 1 handbook page for a Cafeteria Cook covering hot and cold holding basics, safe ranges, timing, logging, thermometer use, and corrective actions, with clear terms, steps, and a scenario."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Hot and Cold Holding Basics",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://restaurantequipment.com/cdn/shop/files/media_35655a57-024d-470f-b104-545d2571f993.png?v=1770192412&width=480",
+                      "label": "Hot hold is 135°F or above."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://restaurantequipment.com/cdn/shop/files/picture_e8720457-fc66-46b6-b057-83c3169c5fd2.png?v=1770186425&width=480",
+                      "label": "Hot hold is 125°F or below."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://www.rovsun.com/cdn/shop/files/image_1_57282315-0fae-4cfb-97d0-5078637e8b8c.jpg?v=1703840150&width=1600",
+                      "label": "Only servers check hot wells."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://restaurantequipment.com/cdn/shop/files/media_245736b8-c780-481b-b5a6-03dd68a2d9ae.png?v=1749073107&width=480",
+                      "label": "Hot hold needs 150°F exactly."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://restaurantequipment.com/cdn/shop/files/picture_e8720457-fc66-46b6-b057-83c3169c5fd2.png?v=1770186425&width=480",
+                      "label": "Hot hold is for cooking food."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://www.thermoworks.com/content/images/lc/Saf-T-Log.jpg",
+                      "label": "You log temperatures every 2 hours."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://www.thermoworks.com/content/images/lc/Saf-T-Log.jpg",
+                      "label": "You log temperatures once per day."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://www.thermoworks.com/content/images/lc/Saf-T-Log.jpg",
+                      "label": "Only the manager signs the Time log."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://www.thermoworks.com/content/images/lc/Saf-T-Log.jpg",
+                      "label": "You log only at 11:30 AM."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-i",
+                      "image": "https://www.highspeedtraining.co.uk/hub/wp-content/uploads/2021/04/4.1.png",
+                      "label": "Place the probe in the thickest part."
+                    },
+                    {
+                      "id": "opt-ii",
+                      "image": "https://vcrma.org/wp-content/uploads/2023/11/local-government-food-safety-thermometers.jpg",
+                      "label": "Touch the pan to read temperature."
+                    },
+                    {
+                      "id": "opt-iii",
+                      "image": "https://vcrma.org/wp-content/uploads/2023/11/local-government-food-safety-thermometers.jpg",
+                      "label": "Skip cleaning the probe first."
+                    },
+                    {
+                      "id": "opt-iv",
+                      "image": "https://renau.com/wp-content/uploads/2023/03/1TH4076_Renau-Standard-Probe-e1690996199815-700x461.png",
+                      "label": "Insert and read in 1 second."
+                    },
+                    {
+                      "id": "opt-v",
+                      "image": "https://www.rovsun.com/cdn/shop/files/image_1_57282315-0fae-4cfb-97d0-5078637e8b8c.jpg?v=1703840150&width=1600",
+                      "label": "Aim for 120°F when reheating."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-i"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can view the description on the side. Read each option. Pick the one that matches the text exactly."
+            },
+            "description": "You just read the Day 1 page. This quick check rewards careful reading. Aim for 90%+ by recalling one clear fact per question."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Hot Hold vs Cold Hold Steps",
+            "content": {
+              "bins": [
+                {
+                  "id": "hot-hold-steps",
+                  "name": "Hot hold steps",
+                  "color": "#B33A3A",
+                  "bgColor": "#FDECEA",
+                  "borderColor": "#B33A3A",
+                  "description": "Actions you use to keep hot food at 135°F or above."
+                },
+                {
+                  "id": "cold-hold-steps",
+                  "name": "Cold hold steps",
+                  "color": "#2A6F97",
+                  "bgColor": "#EAF6FF",
+                  "borderColor": "#2A6F97",
+                  "description": "Actions you use to keep cold food at 41°F or below."
+                },
+                {
+                  "id": "best-fit",
+                  "name": "Best fit for both",
+                  "color": "#5C5C5C",
+                  "bgColor": "#F3F3F3",
+                  "borderColor": "#5C5C5C",
+                  "description": "Actions that support both hot hold and cold hold."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-1",
+                  "name": "Turn on hot holding. Set to 160°F by 10:45 AM.",
+                  "binId": "hot-hold-steps",
+                  "image": "https://restaurantequipment.com/cdn/shop/files/media_35655a57-024d-470f-b104-545d2571f993.png?v=1770192412&width=480"
+                },
+                {
+                  "id": "item-2",
+                  "name": "Add ice under pans. Set cold holding to 36°F by 10:50 AM.",
+                  "binId": "cold-hold-steps",
+                  "image": "https://cdnimg.webstaurantstore.com/images/products/large/43052/544555.jpg"
+                },
+                {
+                  "id": "item-3",
+                  "name": "Reheat hot food to 165°F for 15 seconds before hot holding.",
+                  "binId": "hot-hold-steps",
+                  "image": "https://www.rovsun.com/cdn/shop/files/image_1_57282315-0fae-4cfb-97d0-5078637e8b8c.jpg?v=1703840150&width=1600"
+                },
+                {
+                  "id": "item-4",
+                  "name": "Add ice or replace pans that rise above 41°F in cold hold.",
+                  "binId": "cold-hold-steps",
+                  "image": "https://www.webstaurantstore.com/uploads/blog/2021/12/cooling-of-food-with-ice-holder.jpg"
+                },
+                {
+                  "id": "item-5",
+                  "name": "Rotate or replace pans that drop below 135°F in hot hold.",
+                  "binId": "hot-hold-steps",
+                  "image": "https://restaurantequipment.com/cdn/shop/files/picture_e8720457-fc66-46b6-b057-83c3169c5fd2.png?v=1770186425&width=480"
+                },
+                {
+                  "id": "item-6",
+                  "name": "Clean and sanitize the thermometer probe before use.",
+                  "binId": "best-fit",
+                  "image": "https://vcrma.org/wp-content/uploads/2023/11/local-government-food-safety-thermometers.jpg"
+                },
+                {
+                  "id": "item-7",
+                  "name": "Take Internal temperature in the thickest part. Log every 2 hours.",
+                  "binId": "best-fit",
+                  "image": "https://moderntype.com/cdn/shop/products/Moderntype-EmployeeTempLogTEL002_z.jpg?v=1595019897&width=2000"
+                },
+                {
+                  "id": "task-1-item-8",
+                  "name": "Safe temperature ranges",
+                  "binId": "cold-hold-steps",
+                  "image": "food thermometer checking soup"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit",
+                "itemsHeading": "Drag each action card into the correct bin.",
+                "emptyStateMessage": "No items yet. Drag items here."
+              },
+              "helpTip": "You use Hot hold at 135°F or above. You use Cold hold at 41°F or below. You log every 2 hours."
+            },
+            "description": "You keep food safe during service. Sort each action card into the right steps. Then press Submit."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice: Hot and Cold Holding Basics",
+            "content": {
+              "limits": {
+                "maxTurns": 16,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "accuracy_hot",
+                  "weight": 1,
+                  "description": "Full credit for exact number and direction."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_cold",
+                  "weight": 1,
+                  "description": "Full credit for exact number and direction."
+                },
+                {
+                  "id": "r3",
+                  "key": "accuracy_log",
+                  "weight": 1,
+                  "description": "Full credit for exact time gap."
+                },
+                {
+                  "id": "r4",
+                  "key": "accuracy_cool",
+                  "weight": 1,
+                  "description": "Full credit for both limits in order."
+                },
+                {
+                  "id": "r5",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Partial credit for close answers corrected after a hint."
+                }
+              ],
+              "persona": {
+                "name": "Priya Nair, Kitchen Manager",
+                "role": "Kitchen Manager at Lakeside High Cafeteria",
+                "style": "Friendly coach on the line. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use support-first wording. Keep sentences short.",
+                "voice": {
+                  "energy": "warm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey cook, I am checking your line now. We keep food safe and on time.",
+                "setting": "Location: Lakeside High Cafeteria hot line during lunch service. You have the thermometer, the Time log, and labels.",
+                "summary": "You run hot and cold holding for lunch at 11:30 AM. You use safe temperature ranges. You log times and temperatures every 2 hours. You cool leftovers fast with labels."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the Hot hold target",
+                  "description": "Say the Hot hold target is 135°F or above.",
+                  "completionSignal": "Learner states: 135°F or above."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State the Cold hold target",
+                  "description": "Say the Cold hold target is 41°F or below.",
+                  "completionSignal": "Learner states: 41°F or below."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State logging frequency",
+                  "description": "Say you log holding temperatures every 2 hours.",
+                  "completionSignal": "Learner states: every 2 hours."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Explain cooling time limits",
+                  "description": "Explain you cool leftovers to 70°F within 2 hours, then to 41°F within 4 hours.",
+                  "completionSignal": "Learner states both limits in correct order."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Role-play with your Kitchen Manager during lunch line check. Recall key safety facts and steps."
+          }
+        ],
+        "description": "Learn safe temperatures, logging times, and hot/cold holding during service."
+      },
+      {
+        "goal": "You build safe trays by separating allergens and using clear labels.",
+        "name": "Allergen-Safe Tray Assembly",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Cafeteria Cook: Safe, Timed, Consistent — Day 1 Orientation",
+            "markdown": "## Cafeteria Cook: Safe, Timed, Consistent — Day 1 Orientation\n\n{% stat label=\"Session length (minutes)\" value=\"12\" trend=\"up\" /%}\n\n{% role_snapshot title=\"Your Role\" role=\"Cooks, Institution and Cafeteria\" purpose=\"Protect guests with allergies by building allergen-safe trays correctly\" %}\nYou work at Lakeside High Cafeteria. You report to Kitchen Manager Priya Nair.\n\nYou protect students during meal service. You keep food safe and on time.\n\nYou follow standard recipes and logs. You use labels and checklists.\n{% /role_snapshot %}\n\nYou also work with Server Lead Marcus Chen. You confirm tray details before handoff.\n\nSafe trays prevent reactions. Safe trays also build trust with families.\n\n---\n\n## Key Terms You Use Today\n\n{% term_cards title=\"Words You Will See\" %}\n- **Allergen** — a food that can cause an allergic reaction.\n- **Cross-contact** — when allergens touch safe food.\n- **Diet list** — a list that shows names and allergen needs.\n- **Separate tools** — utensils used only for allergen-safe food.\n- **Label** — a sticker that shows the name and allergens avoided.\n- **Priority** — the order you do tasks to protect safety first.\n- **Handoff** — the final check and pass of a tray to the server.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Top Cafeteria Allergens\" %}\nYou watch for milk, peanuts, tree nuts, eggs, soy, wheat, fish, and shellfish.\n\nToday’s example uses milk and peanuts.\n{% /callout %}\n\n## What Happens in a Shift Moment\n\nYou review the **Diet list** at 10:15 AM. You mark today’s names.\n\nYou set up a clean allergen-safe area by 10:20 AM. You keep it dry.\n\nYou assemble allergen-safe trays from 10:30 AM to 11:00 AM.\n\n{% day_flow title=\"A Typical Pre-Lunch Flow\" %}\n1. 10:10 AM — Wash hands with warm water for 20 seconds.\n2. 10:15 AM — Read the Diet list and highlight names.\n3. 10:20 AM — Set up the clean area and place Separate tools.\n4. 10:25 AM — Pull verified allergen-free ingredients from labeled bins.\n5. 10:30-11:00 AM — Assemble trays in the safe order.\n6. 11:05 AM — Label trays with names and allergens avoided.\n7. 11:10 AM — Confirm handoff details with Marcus Chen.\n{% /day_flow %}\n\n---\n\n## How Decisions Are Made\n\nSafety is the first **Priority**. Speed comes next.\n\nYou decide the order by risk. You start with allergen-safe items.\n\nYou use the Diet list and labels to guide each move.\n\n{% spotlight title=\"The Goal\" eyebrow=\"Focus first\" %}\nBuild safe trays by separating allergens and using clear labels.\n{% /spotlight %}\n\n## Step-by-Step: Allergen-Safe Tray Assembly\n\n{% scenario_walkthrough title=\"Alex Avoids Peanuts and Milk\" scenario=\"You build a tray for student Alex Chen that avoids peanuts and milk.\" %}\n1. Read the Diet list. Find “Alex Chen — avoids peanuts, milk.”\n2. Wash hands and change gloves. Do this before touching any food.\n3. Set up a clean area. Place Separate tools in a marked container.\n4. Pull verified allergen-free ingredients. Check each bin label twice.\n5. Assemble from safe to risky. Place main entrée, sides, then condiments.\n6. Keep peanut and milk items 30 cm away. Use a separate line if needed.\n7. Place a Label: “Alex Chen — NO peanuts, NO milk.” Date it 11:05.\n8. Confirm handoff. Say to Marcus Chen: “Alex Chen, peanuts and milk avoided.”\n{% /scenario_walkthrough %}\n\nExplain: You follow a clear sequence. You avoid **Cross-contact**.\n\nExample: You keep tongs for safe food in a blue bin.\n\nAsk: What step comes before you place the Label?\n\n{% do_dont title=\"Tool and Area Rules\" %}\n**Do:**\n- Store Separate tools in a marked container.\n- Change gloves after touching any allergen.\n- Keep at least 30 cm between safe and allergen items.\n\n**Don't:**\n- Mix tools between areas.\n- Move the clean area once service starts.\n- Guess a student’s allergen needs.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Prevent Cross-Contact\" %}\nUse new gloves and clean tongs for each allergen-safe tray.\n\nWipe the area with sanitizer for 60 seconds of contact time.\n{% /callout %}\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"When do you read the Diet list during pre-lunch flow?\" %}\nThink about the timeline above.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"Continue to practice timing and labels\" /%}",
+            "description": "Day 1 handbook page for Cooks, Institution and Cafeteria: allergen-safe tray assembly, terms, timing, labeling, and handoff."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Cafeteria Cook Pop Quiz: Allergen-Safe Tray Assembly",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Daily-Sign-In-Attendance-and-Lunch-Count-Recording-Sheets-091613500-1373248498-1657166782/original-760530-1.jpg",
+                      "label": "Read the Diet list at 10:15 AM."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Daily-Sign-In-Attendance-and-Lunch-Count-Recording-Sheets-091613500-1373248498-1657166782/original-760530-1.jpg",
+                      "label": "Read the Diet list at 11:10 AM."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://www.tastingtable.com/img/gallery/what-does-expo-refer-to-in-a-restaurant/intro-1752276419.jpg",
+                      "label": "A server reads the Diet list."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://www.getknowapp.com/blog/wp-content/uploads/2025/10/Employee-Burnout-in-Restaurants-360x240.png",
+                      "label": "Scan the Diet list with a POS app."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Daily-Sign-In-Attendance-and-Lunch-Count-Recording-Sheets-091613500-1373248498-1657166782/original-760530-1.jpg",
+                      "label": "Read the Diet list after labeling."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://mindreaderproducts.com/cdn/shop/products/1CSTOR-BLK_01.jpg?v=1673366083&width=533",
+                      "label": "Keep 30 cm between safe and allergen items."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://mindreaderproducts.com/cdn/shop/products/1CSTOR-BLK_01.jpg?v=1673366083&width=533",
+                      "label": "Keep 3 cm between items."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://www.tastingtable.com/img/gallery/what-does-expo-refer-to-in-a-restaurant/intro-1752276419.jpg",
+                      "label": "Servers set distance during service."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://mindreaderproducts.com/cdn/shop/products/1CSTOR-BLK_01.jpg?v=1673366083&width=533",
+                      "label": "Use the same tongs for all trays."
+                    },
+                    {
+                      "id": "opt-2e",
+                      "image": "https://mindreaderproducts.com/cdn/shop/products/1CSTOR-BLK_01.jpg?v=1673366083&width=533",
+                      "label": "Move the clean area once service starts."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://ecompack.ca/cdn/shop/products/70_Hand_Surface_Germs_Away_1L_Spray_Front_1200x.jpg?v=1752163867",
+                      "label": "Sanitizer contact time is 60 seconds."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://ecompack.ca/cdn/shop/products/70_Hand_Surface_Germs_Away_1L_Spray_Front_1200x.jpg?v=1752163867",
+                      "label": "Sanitizer contact time is 6 seconds."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://www.tastingtable.com/img/gallery/what-does-expo-refer-to-in-a-restaurant/intro-1752276419.jpg",
+                      "label": "Only servers use sanitizer."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://ecompack.ca/cdn/shop/products/70_Hand_Surface_Germs_Away_1L_Spray_Front_1200x.jpg?v=1752163867",
+                      "label": "Contact time depends on tray color."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the reference panel. Look for exact words and times."
+            },
+            "description": "Quick check on tool separation, labels, and timing. You can use the reference panel."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Actions: Allergen-Safe or Not",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-safe",
+                  "name": "Allergen-safe steps",
+                  "color": "#0B8F48",
+                  "bgColor": "#E7F6EE",
+                  "borderColor": "#0B8F48",
+                  "description": "Actions that prevent cross-contact and follow the timeline."
+                },
+                {
+                  "id": "bin-not-safe",
+                  "name": "Not allergen-safe",
+                  "color": "#C62828",
+                  "bgColor": "#FDECEC",
+                  "borderColor": "#C62828",
+                  "description": "Actions that risk cross-contact or skip a required step."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#6A1B9A",
+                  "bgColor": "#F3E5F5",
+                  "borderColor": "#6A1B9A",
+                  "description": "If you feel stuck, place the item here. Then review the panel."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-dietlist-1015",
+                  "name": "Read the Diet list at 10:15 AM",
+                  "binId": "bin-safe",
+                  "image": "https://media.gettyimages.com/id/155151948/photo/dining.jpg?s=612x612&w=0&k=20&c=fTVf7bBxwdU8m6xrVB3Xal0LHPGnLY2aaqYVgOkwGWM="
+                },
+                {
+                  "id": "item-separatetools",
+                  "name": "Use Separate tools stored in a marked container",
+                  "binId": "bin-safe",
+                  "image": "https://cdn.shopify.com/s/files/1/0840/1021/files/w1200_e852_DSC_8545_480x480.jpg?v=1699018782"
+                },
+                {
+                  "id": "item-sanitizer-60",
+                  "name": "Wipe the area with sanitizer for 60 seconds",
+                  "binId": "bin-safe",
+                  "image": "https://www.corkpops.com/cdn/shop/products/12ozsaniproofimage_2000x.jpg?v=1589909571"
+                },
+                {
+                  "id": "item-mix-tools",
+                  "name": "Mix tools between areas",
+                  "binId": "bin-not-safe",
+                  "image": "https://cdn.shortpixel.ai/spai/q_lossy+ret_img+to_auto/reliablewater247.com/wp-content/uploads/2023/02/professional-cook-cutting-onions-plastic-board-kitchen-restaurant-1024x683.jpg"
+                },
+                {
+                  "id": "item-no-separation",
+                  "name": "Place safe food next to peanut items without 30 cm",
+                  "binId": "bin-not-safe",
+                  "image": "https://rtaoutdoorliving.com/wp-content/uploads/2022/07/moks-linear-island-with-two-electric-grills.jpg"
+                },
+                {
+                  "id": "item-pull-verified",
+                  "name": "Pull verified allergen-free ingredients from labeled bins",
+                  "binId": "bin-safe",
+                  "image": "https://www.restaurantsupply.com/cdn/shop/collections/2b1f1702-6216-4ca1-89c7-f07b60e1c736_54b720c7-315e-45d7-a51d-01e78b45c93d.jpg?v=1767980304&width=300"
+                },
+                {
+                  "id": "item-handoff-marcus",
+                  "name": "Confirm handoff with Marcus Chen at 11:10 AM",
+                  "binId": "bin-safe",
+                  "image": "https://www.restaurantsupply.com/cdn/shop/collections/2b1f1702-6216-4ca1-89c7-f07b60e1c736_54b720c7-315e-45d7-a51d-01e78b45c93d.jpg?v=1767980304&width=300"
+                },
+                {
+                  "id": "task-3-item-8",
+                  "name": "Top allergens list",
+                  "binId": "bin-not-safe",
+                  "image": "separate allergen prep area sign"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sort",
+                "itemsHeading": "Drag each action into the correct bin.",
+                "emptyStateMessage": "No items yet. Start sorting actions now."
+              },
+              "helpTip": "Why: This keeps students safe. What: Sort each action. How: Drag items into the right bin."
+            },
+            "description": "You sort actions into clear bins. This builds safe habits fast."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Cafeteria Cook: Allergen-Safe Tray Assembly — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner makes a clear attempt on each prompt."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_core",
+                  "weight": 3,
+                  "description": "States time 10:15 AM, uses Separate tools, 60 seconds sanitizer, 30 cm separation, correct label text and 11:05 AM, and Marcus at 11:10 AM."
+                },
+                {
+                  "id": "r3",
+                  "key": "order",
+                  "weight": 2,
+                  "description": "Names the immediate next step correctly based on the flow."
+                },
+                {
+                  "id": "r4",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Uses short, clear statements that match the glossary terms."
+                }
+              ],
+              "persona": {
+                "name": "Server Lead Marcus Chen",
+                "role": "Server Lead at Lakeside High Cafeteria",
+                "style": "Warm coach and teammate. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line. Support-first wording: purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, I need to explain Alex’s allergen-safe tray to a parent.",
+                "setting": "Back of house near the tray line. Pre-lunch window. You have the description open in a side panel.",
+                "summary": "You work at Lakeside High Cafeteria. You protect students by building allergen-safe trays. You follow the timeline, keep 30 cm separation, use **Separate tools**, and place a **Label** with name and allergens avoided. You confirm **Handoff** with me at 11:10 AM."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State you read the Diet list first.",
+                  "description": "Say the time you read the **Diet list**.",
+                  "completionSignal": "Learner says: “10:15 AM” or “I read the Diet list at 10:15 AM.”"
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Explain you used separate tools and clean area.",
+                  "description": "State you used **Separate tools** in a marked container and kept the area clean with sanitizer contact time.",
+                  "completionSignal": "Learner mentions Separate tools and 60 seconds sanitizer contact time."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Explain you labeled the tray with name and allergens.",
+                  "description": "State the exact **Label** words for Alex and the time placed.",
+                  "completionSignal": "Learner says: “Alex Chen — NO peanuts, NO milk,” placed at 11:05 AM."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for allergen-safe tray assembly.",
+                  "description": "Choose the correct next step from the sequence shown.",
+                  "completionSignal": "Learner states the correct next action based on where Marcus pauses."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Friendly coaching chat to recall allergen-safe steps, labels, and timing."
+          }
+        ],
+        "description": "Learn the top allergens, label rules, and safe tray assembly steps."
+      },
+      {
+        "goal": "You build safe trays by separating allergens and using clear labels.",
+        "name": "Allergen-Safe Tray Assembly",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Cafeteria Cook: Safe, Timed, Consistent — Day 1 Orientation",
+            "markdown": "## Cafeteria Cook: Safe, Timed, Consistent — Day 1 Orientation\n\n{% stat label=\"Session length (minutes)\" value=\"12\" trend=\"up\" /%}\n\n{% role_snapshot title=\"Your Role\" role=\"Cooks, Institution and Cafeteria\" purpose=\"Protect guests with allergies by building allergen-safe trays correctly\" %}\nYou work at Lakeside High Cafeteria. You report to Kitchen Manager Priya Nair.\n\nYou protect students during meal service. You keep food safe and on time.\n\nYou follow standard recipes and logs. You use labels and checklists.\n{% /role_snapshot %}\n\nYou also work with Server Lead Marcus Chen. You confirm tray details before handoff.\n\nSafe trays prevent reactions. Safe trays also build trust with families.\n\n---\n\n## Key Terms You Use Today\n\n{% term_cards title=\"Words You Will See\" %}\n- **Allergen** — a food that can cause an allergic reaction.\n- **Cross-contact** — when allergens touch safe food.\n- **Diet list** — a list that shows names and allergen needs.\n- **Separate tools** — utensils used only for allergen-safe food.\n- **Label** — a sticker that shows the name and allergens avoided.\n- **Priority** — the order you do tasks to protect safety first.\n- **Handoff** — the final check and pass of a tray to the server.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Top Cafeteria Allergens\" %}\nYou watch for milk, peanuts, tree nuts, eggs, soy, wheat, fish, and shellfish.\n\nToday’s example uses milk and peanuts.\n{% /callout %}\n\n## What Happens in a Shift Moment\n\nYou review the **Diet list** at 10:15 AM. You mark today’s names.\n\nYou set up a clean allergen-safe area by 10:20 AM. You keep it dry.\n\nYou assemble allergen-safe trays from 10:30 AM to 11:00 AM.\n\n{% day_flow title=\"A Typical Pre-Lunch Flow\" %}\n1. 10:10 AM — Wash hands with warm water for 20 seconds.\n2. 10:15 AM — Read the Diet list and highlight names.\n3. 10:20 AM — Set up the clean area and place Separate tools.\n4. 10:25 AM — Pull verified allergen-free ingredients from labeled bins.\n5. 10:30-11:00 AM — Assemble trays in the safe order.\n6. 11:05 AM — Label trays with names and allergens avoided.\n7. 11:10 AM — Confirm handoff details with Marcus Chen.\n{% /day_flow %}\n\n---\n\n## How Decisions Are Made\n\nSafety is the first **Priority**. Speed comes next.\n\nYou decide the order by risk. You start with allergen-safe items.\n\nYou use the Diet list and labels to guide each move.\n\n{% spotlight title=\"The Goal\" eyebrow=\"Focus first\" %}\nBuild safe trays by separating allergens and using clear labels.\n{% /spotlight %}\n\n## Step-by-Step: Allergen-Safe Tray Assembly\n\n{% scenario_walkthrough title=\"Alex Avoids Peanuts and Milk\" scenario=\"You build a tray for student Alex Chen that avoids peanuts and milk.\" %}\n1. Read the Diet list. Find “Alex Chen — avoids peanuts, milk.”\n2. Wash hands and change gloves. Do this before touching any food.\n3. Set up a clean area. Place Separate tools in a marked container.\n4. Pull verified allergen-free ingredients. Check each bin label twice.\n5. Assemble from safe to risky. Place main entrée, sides, then condiments.\n6. Keep peanut and milk items 30 cm away. Use a separate line if needed.\n7. Place a Label: “Alex Chen — NO peanuts, NO milk.” Date it 11:05.\n8. Confirm handoff. Say to Marcus Chen: “Alex Chen, peanuts and milk avoided.”\n{% /scenario_walkthrough %}\n\nExplain: You follow a clear sequence. You avoid **Cross-contact**.\n\nExample: You keep tongs for safe food in a blue bin.\n\nAsk: What step comes before you place the Label?\n\n{% do_dont title=\"Tool and Area Rules\" %}\n**Do:**\n- Store Separate tools in a marked container.\n- Change gloves after touching any allergen.\n- Keep at least 30 cm between safe and allergen items.\n\n**Don't:**\n- Mix tools between areas.\n- Move the clean area once service starts.\n- Guess a student’s allergen needs.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Prevent Cross-Contact\" %}\nUse new gloves and clean tongs for each allergen-safe tray.\n\nWipe the area with sanitizer for 60 seconds of contact time.\n{% /callout %}\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"When do you read the Diet list during pre-lunch flow?\" %}\nThink about the timeline above.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"Continue to practice timing and labels\" /%}",
+            "description": "Day 1 handbook page for Cooks, Institution and Cafeteria: allergen-safe tray assembly, terms, timing, labeling, and handoff."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Cafeteria Cook Pop Quiz: Allergen-Safe Tray Assembly",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Daily-Sign-In-Attendance-and-Lunch-Count-Recording-Sheets-091613500-1373248498-1657166782/original-760530-1.jpg",
+                      "label": "Read the Diet list at 10:15 AM."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Daily-Sign-In-Attendance-and-Lunch-Count-Recording-Sheets-091613500-1373248498-1657166782/original-760530-1.jpg",
+                      "label": "Read the Diet list at 11:10 AM."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://www.tastingtable.com/img/gallery/what-does-expo-refer-to-in-a-restaurant/intro-1752276419.jpg",
+                      "label": "A server reads the Diet list."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://www.getknowapp.com/blog/wp-content/uploads/2025/10/Employee-Burnout-in-Restaurants-360x240.png",
+                      "label": "Scan the Diet list with a POS app."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://ecdn.teacherspayteachers.com/thumbitem/Daily-Sign-In-Attendance-and-Lunch-Count-Recording-Sheets-091613500-1373248498-1657166782/original-760530-1.jpg",
+                      "label": "Read the Diet list after labeling."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://mindreaderproducts.com/cdn/shop/products/1CSTOR-BLK_01.jpg?v=1673366083&width=533",
+                      "label": "Keep 30 cm between safe and allergen items."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://mindreaderproducts.com/cdn/shop/products/1CSTOR-BLK_01.jpg?v=1673366083&width=533",
+                      "label": "Keep 3 cm between items."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://www.tastingtable.com/img/gallery/what-does-expo-refer-to-in-a-restaurant/intro-1752276419.jpg",
+                      "label": "Servers set distance during service."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://mindreaderproducts.com/cdn/shop/products/1CSTOR-BLK_01.jpg?v=1673366083&width=533",
+                      "label": "Use the same tongs for all trays."
+                    },
+                    {
+                      "id": "opt-2e",
+                      "image": "https://mindreaderproducts.com/cdn/shop/products/1CSTOR-BLK_01.jpg?v=1673366083&width=533",
+                      "label": "Move the clean area once service starts."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://ecompack.ca/cdn/shop/products/70_Hand_Surface_Germs_Away_1L_Spray_Front_1200x.jpg?v=1752163867",
+                      "label": "Sanitizer contact time is 60 seconds."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://ecompack.ca/cdn/shop/products/70_Hand_Surface_Germs_Away_1L_Spray_Front_1200x.jpg?v=1752163867",
+                      "label": "Sanitizer contact time is 6 seconds."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://www.tastingtable.com/img/gallery/what-does-expo-refer-to-in-a-restaurant/intro-1752276419.jpg",
+                      "label": "Only servers use sanitizer."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://ecompack.ca/cdn/shop/products/70_Hand_Surface_Germs_Away_1L_Spray_Front_1200x.jpg?v=1752163867",
+                      "label": "Contact time depends on tray color."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the reference panel. Look for exact words and times."
+            },
+            "description": "Quick check on tool separation, labels, and timing. You can use the reference panel."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Actions: Allergen-Safe or Not",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-safe",
+                  "name": "Allergen-safe steps",
+                  "color": "#0B8F48",
+                  "bgColor": "#E7F6EE",
+                  "borderColor": "#0B8F48",
+                  "description": "Actions that prevent cross-contact and follow the timeline."
+                },
+                {
+                  "id": "bin-not-safe",
+                  "name": "Not allergen-safe",
+                  "color": "#C62828",
+                  "bgColor": "#FDECEC",
+                  "borderColor": "#C62828",
+                  "description": "Actions that risk cross-contact or skip a required step."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#6A1B9A",
+                  "bgColor": "#F3E5F5",
+                  "borderColor": "#6A1B9A",
+                  "description": "If you feel stuck, place the item here. Then review the panel."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-dietlist-1015",
+                  "name": "Read the Diet list at 10:15 AM",
+                  "binId": "bin-safe",
+                  "image": "https://media.gettyimages.com/id/155151948/photo/dining.jpg?s=612x612&w=0&k=20&c=fTVf7bBxwdU8m6xrVB3Xal0LHPGnLY2aaqYVgOkwGWM="
+                },
+                {
+                  "id": "item-separatetools",
+                  "name": "Use Separate tools stored in a marked container",
+                  "binId": "bin-safe",
+                  "image": "https://cdn.shopify.com/s/files/1/0840/1021/files/w1200_e852_DSC_8545_480x480.jpg?v=1699018782"
+                },
+                {
+                  "id": "item-sanitizer-60",
+                  "name": "Wipe the area with sanitizer for 60 seconds",
+                  "binId": "bin-safe",
+                  "image": "https://www.corkpops.com/cdn/shop/products/12ozsaniproofimage_2000x.jpg?v=1589909571"
+                },
+                {
+                  "id": "item-mix-tools",
+                  "name": "Mix tools between areas",
+                  "binId": "bin-not-safe",
+                  "image": "https://cdn.shortpixel.ai/spai/q_lossy+ret_img+to_auto/reliablewater247.com/wp-content/uploads/2023/02/professional-cook-cutting-onions-plastic-board-kitchen-restaurant-1024x683.jpg"
+                },
+                {
+                  "id": "item-no-separation",
+                  "name": "Place safe food next to peanut items without 30 cm",
+                  "binId": "bin-not-safe",
+                  "image": "https://rtaoutdoorliving.com/wp-content/uploads/2022/07/moks-linear-island-with-two-electric-grills.jpg"
+                },
+                {
+                  "id": "item-pull-verified",
+                  "name": "Pull verified allergen-free ingredients from labeled bins",
+                  "binId": "bin-safe",
+                  "image": "https://www.restaurantsupply.com/cdn/shop/collections/2b1f1702-6216-4ca1-89c7-f07b60e1c736_54b720c7-315e-45d7-a51d-01e78b45c93d.jpg?v=1767980304&width=300"
+                },
+                {
+                  "id": "item-handoff-marcus",
+                  "name": "Confirm handoff with Marcus Chen at 11:10 AM",
+                  "binId": "bin-safe",
+                  "image": "https://www.restaurantsupply.com/cdn/shop/collections/2b1f1702-6216-4ca1-89c7-f07b60e1c736_54b720c7-315e-45d7-a51d-01e78b45c93d.jpg?v=1767980304&width=300"
+                },
+                {
+                  "id": "task-3-item-8",
+                  "name": "Top allergens list",
+                  "binId": "bin-not-safe",
+                  "image": "separate allergen prep area sign"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sort",
+                "itemsHeading": "Drag each action into the correct bin.",
+                "emptyStateMessage": "No items yet. Start sorting actions now."
+              },
+              "helpTip": "Why: This keeps students safe. What: Sort each action. How: Drag items into the right bin."
+            },
+            "description": "You sort actions into clear bins. This builds safe habits fast."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Cafeteria Cook: Allergen-Safe Tray Assembly — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner makes a clear attempt on each prompt."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_core",
+                  "weight": 3,
+                  "description": "States time 10:15 AM, uses Separate tools, 60 seconds sanitizer, 30 cm separation, correct label text and 11:05 AM, and Marcus at 11:10 AM."
+                },
+                {
+                  "id": "r3",
+                  "key": "order",
+                  "weight": 2,
+                  "description": "Names the immediate next step correctly based on the flow."
+                },
+                {
+                  "id": "r4",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Uses short, clear statements that match the glossary terms."
+                }
+              ],
+              "persona": {
+                "name": "Server Lead Marcus Chen",
+                "role": "Server Lead at Lakeside High Cafeteria",
+                "style": "Warm coach and teammate. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line. Support-first wording: purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, I need to explain Alex’s allergen-safe tray to a parent.",
+                "setting": "Back of house near the tray line. Pre-lunch window. You have the description open in a side panel.",
+                "summary": "You work at Lakeside High Cafeteria. You protect students by building allergen-safe trays. You follow the timeline, keep 30 cm separation, use **Separate tools**, and place a **Label** with name and allergens avoided. You confirm **Handoff** with me at 11:10 AM."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State you read the Diet list first.",
+                  "description": "Say the time you read the **Diet list**.",
+                  "completionSignal": "Learner says: “10:15 AM” or “I read the Diet list at 10:15 AM.”"
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Explain you used separate tools and clean area.",
+                  "description": "State you used **Separate tools** in a marked container and kept the area clean with sanitizer contact time.",
+                  "completionSignal": "Learner mentions Separate tools and 60 seconds sanitizer contact time."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Explain you labeled the tray with name and allergens.",
+                  "description": "State the exact **Label** words for Alex and the time placed.",
+                  "completionSignal": "Learner says: “Alex Chen — NO peanuts, NO milk,” placed at 11:05 AM."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for allergen-safe tray assembly.",
+                  "description": "Choose the correct next step from the sequence shown.",
+                  "completionSignal": "Learner states the correct next action based on where Marcus pauses."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Friendly coaching chat to recall allergen-safe steps, labels, and timing."
+          }
+        ],
+        "description": "Learn the top allergens, label rules, and safe tray assembly steps."
+      }
+    ],
+    "session": {
+      "goal": "Help you prepare safe, on-time, consistent meals using standard recipes and logs.",
+      "name": "Cafeteria Cook: Safe, Timed, Consistent",
+      "role": "Cooks, Institution and Cafeteria",
+      "cluster": "Hospitality & Food Service",
+      "description": "Practice cafeteria cooking basics: temperature logs, batch timing, and allergen-safe service."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T18:09:24.722Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "You keep food safe with correct temperatures and complete logs.",
+          "name": "Hot and Cold Holding Basics",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Cafeteria Cook: Safe, Timed, Consistent — Day 1 Orientation",
+              "markdown": "## Cafeteria Cook: Safe, Timed, Consistent — Day 1 Orientation\n\n{% stat label=\"Session Goal\" value=\"Safe, on-time, consistent\" trend=\"up\" /%}\n\n## Who You Are and Where You Work\n\n{% role_snapshot title=\"Your Role\" role=\"Cafeteria Cook\" purpose=\"Keep food safe, ready, and consistent for service\" %}\nYou work at Lakeside High Cafeteria. You serve students and staff.\n\nYour Supervisor Priya Nair, Kitchen Manager, guides the menu and checks safety.\n\nYour Lead Cook Marcus Allen, Shift Lead, supports timing and line setup.\n{% /role_snapshot %}\n\nYou focus on safety first. This keeps people healthy.\n\nYou also hit time windows. Lunch starts at 11:30 AM.\n\nYou follow plans and logs. This keeps work consistent.\n\n---\n\n## Key Terms for This Task\n\n{% term_cards title=\"Hot and Cold Holding Basics — Terms\" %}\n- **HACCP** means a food safety plan. It lists hazards and controls.\n- **Holding temperature** keeps cooked food safe to serve. It is not for cooking.\n- **Internal temperature** is heat measured at the food center. Use a probe.\n- **Danger Zone** is 41°F to 135°F. Germs grow fast here.\n- **Time log** is a record of times and temperatures. You sign it.\n- **Cooling** means lowering food temperature fast. You follow time limits.\n- **Cold hold** keeps food at 41°F or below. Use ice or a cooler.\n- **Hot hold** keeps food at 135°F or above. Use hot wells or a cabinet.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Why This Matters\" %}\nYou prevent illness by holding food out of the Danger Zone.\n\nYou protect trust with correct logs every 2 hours.\n\nYou reduce waste with fast Cooling and clear labels.\n{% /callout %}\n\n## What You Do in a Typical Service\n\n{% day_flow title=\"A Typical Lunch Service Timeline\" %}\n1. 10:45 AM — Turn on hot holding. Set to 160°F.\n2. 10:50 AM — Set cold holding to 36°F. Add ice under pans.\n3. 11:10 AM — Cook soup to 165°F for 15 seconds. Stir before temping.\n4. 11:20 AM — Load pans. Check Internal temperature in the thickest part.\n5. 11:30 AM — Service opens. Start the Time log.\n6. 1:30 PM — Service ends. Begin Cooling and labeling leftovers.\n{% /day_flow %}\n\nYou use a probe thermometer. You clean and sanitize the probe before use.\n\nYou take Internal temperature at least every 2 hours during holding.\n\n---\n\n## Safe Ranges and Decisions\n\nHot hold stays at 135°F or above. Cold hold stays at 41°F or below.\n\nIf hot food drops below 135°F, you swap the pan or reheat to 165°F for 15 seconds.\n\nIf cold food rises above 41°F, you add ice or replace the pan.\n\n{% do_dont title=\"Hot and Cold Holding: Do and Don't\" %}\n**Do:**\n- Log temperatures every 2 hours.\n- Stir large pots before taking temperature.\n- Temp the thickest part for accuracy.\n\n**Don't:**\n- Leave food in the Danger Zone for 4 hours.\n- Skip cleaning the thermometer probe.\n- Guess temperatures without measuring.\n{% /do_dont %}\n\n## Example: Chicken Soup and Pasta Salad at Lunch\n\n{% scenario_walkthrough title=\"Hold Hot and Cold Safely\" scenario=\"Lunch starts at 11:30 AM with chicken soup hot and pasta salad cold.\" %}\n1. Preheat: Set hot wells to 160°F and cold holding to 36°F by 10:50 AM.\n2. Cook: Heat chicken soup to 165°F for 15 seconds by 11:10 AM.\n3. Load: Place soup in hot well at 11:20 AM. Place pasta salad on ice.\n4. Log: At 11:30 AM and 1:30 PM, record temperatures on the Time log.\n5. Correct: If soup reads 130°F, swap pan or reheat to 165°F for 15 seconds.\n{% /scenario_walkthrough %}\n\nYou label cooled food with product, date, and time. Use clear print.\n\nYou discard food held in the Danger Zone for 4 hours.\n\n## How to Take a Correct Temperature\n\n1. Wash hands. Clean and sanitize the probe.\n\n2. Stir the pot. Insert the probe into the thickest part.\n\n3. Wait 10 seconds. Read the Internal temperature. Record it.\n\n---\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What is the safe Hot hold temperature?\" %}\nAnswer from the Safe Ranges and Decisions section.\n{% /checkpoint %}\n\n{% spotlight title=\"Your Next Step\" eyebrow=\"Be ready\" %}\nReview your station. Collect the thermometer, the Time log, and labels now.\n{% /spotlight %}",
+              "description": "Day 1 handbook page for a Cafeteria Cook covering hot and cold holding basics, safe ranges, timing, logging, thermometer use, and corrective actions, with clear terms, steps, and a scenario."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Hot and Cold Holding Basics",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://restaurantequipment.com/cdn/shop/files/media_35655a57-024d-470f-b104-545d2571f993.png?v=1770192412&width=480",
+                        "label": "Hot hold is 135°F or above."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://restaurantequipment.com/cdn/shop/files/picture_e8720457-fc66-46b6-b057-83c3169c5fd2.png?v=1770186425&width=480",
+                        "label": "Hot hold is 125°F or below."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://www.rovsun.com/cdn/shop/files/image_1_57282315-0fae-4cfb-97d0-5078637e8b8c.jpg?v=1703840150&width=1600",
+                        "label": "Only servers check hot wells."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://restaurantequipment.com/cdn/shop/files/media_245736b8-c780-481b-b5a6-03dd68a2d9ae.png?v=1749073107&width=480",
+                        "label": "Hot hold needs 150°F exactly."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://restaurantequipment.com/cdn/shop/files/picture_e8720457-fc66-46b6-b057-83c3169c5fd2.png?v=1770186425&width=480",
+                        "label": "Hot hold is for cooking food."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://www.thermoworks.com/content/images/lc/Saf-T-Log.jpg",
+                        "label": "You log temperatures every 2 hours."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://www.thermoworks.com/content/images/lc/Saf-T-Log.jpg",
+                        "label": "You log temperatures once per day."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://www.thermoworks.com/content/images/lc/Saf-T-Log.jpg",
+                        "label": "Only the manager signs the Time log."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://www.thermoworks.com/content/images/lc/Saf-T-Log.jpg",
+                        "label": "You log only at 11:30 AM."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-i",
+                        "image": "https://www.highspeedtraining.co.uk/hub/wp-content/uploads/2021/04/4.1.png",
+                        "label": "Place the probe in the thickest part."
+                      },
+                      {
+                        "id": "opt-ii",
+                        "image": "https://vcrma.org/wp-content/uploads/2023/11/local-government-food-safety-thermometers.jpg",
+                        "label": "Touch the pan to read temperature."
+                      },
+                      {
+                        "id": "opt-iii",
+                        "image": "https://vcrma.org/wp-content/uploads/2023/11/local-government-food-safety-thermometers.jpg",
+                        "label": "Skip cleaning the probe first."
+                      },
+                      {
+                        "id": "opt-iv",
+                        "image": "https://renau.com/wp-content/uploads/2023/03/1TH4076_Renau-Standard-Probe-e1690996199815-700x461.png",
+                        "label": "Insert and read in 1 second."
+                      },
+                      {
+                        "id": "opt-v",
+                        "image": "https://www.rovsun.com/cdn/shop/files/image_1_57282315-0fae-4cfb-97d0-5078637e8b8c.jpg?v=1703840150&width=1600",
+                        "label": "Aim for 120°F when reheating."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-i"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can view the description on the side. Read each option. Pick the one that matches the text exactly."
+              },
+              "description": "You just read the Day 1 page. This quick check rewards careful reading. Aim for 90%+ by recalling one clear fact per question."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Hot Hold vs Cold Hold Steps",
+              "content": {
+                "bins": [
+                  {
+                    "id": "hot-hold-steps",
+                    "name": "Hot hold steps",
+                    "color": "#B33A3A",
+                    "bgColor": "#FDECEA",
+                    "borderColor": "#B33A3A",
+                    "description": "Actions you use to keep hot food at 135°F or above."
+                  },
+                  {
+                    "id": "cold-hold-steps",
+                    "name": "Cold hold steps",
+                    "color": "#2A6F97",
+                    "bgColor": "#EAF6FF",
+                    "borderColor": "#2A6F97",
+                    "description": "Actions you use to keep cold food at 41°F or below."
+                  },
+                  {
+                    "id": "best-fit",
+                    "name": "Best fit for both",
+                    "color": "#5C5C5C",
+                    "bgColor": "#F3F3F3",
+                    "borderColor": "#5C5C5C",
+                    "description": "Actions that support both hot hold and cold hold."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-1",
+                    "name": "Turn on hot holding. Set to 160°F by 10:45 AM.",
+                    "binId": "hot-hold-steps",
+                    "image": "https://restaurantequipment.com/cdn/shop/files/media_35655a57-024d-470f-b104-545d2571f993.png?v=1770192412&width=480"
+                  },
+                  {
+                    "id": "item-2",
+                    "name": "Add ice under pans. Set cold holding to 36°F by 10:50 AM.",
+                    "binId": "cold-hold-steps",
+                    "image": "https://cdnimg.webstaurantstore.com/images/products/large/43052/544555.jpg"
+                  },
+                  {
+                    "id": "item-3",
+                    "name": "Reheat hot food to 165°F for 15 seconds before hot holding.",
+                    "binId": "hot-hold-steps",
+                    "image": "https://www.rovsun.com/cdn/shop/files/image_1_57282315-0fae-4cfb-97d0-5078637e8b8c.jpg?v=1703840150&width=1600"
+                  },
+                  {
+                    "id": "item-4",
+                    "name": "Add ice or replace pans that rise above 41°F in cold hold.",
+                    "binId": "cold-hold-steps",
+                    "image": "https://www.webstaurantstore.com/uploads/blog/2021/12/cooling-of-food-with-ice-holder.jpg"
+                  },
+                  {
+                    "id": "item-5",
+                    "name": "Rotate or replace pans that drop below 135°F in hot hold.",
+                    "binId": "hot-hold-steps",
+                    "image": "https://restaurantequipment.com/cdn/shop/files/picture_e8720457-fc66-46b6-b057-83c3169c5fd2.png?v=1770186425&width=480"
+                  },
+                  {
+                    "id": "item-6",
+                    "name": "Clean and sanitize the thermometer probe before use.",
+                    "binId": "best-fit",
+                    "image": "https://vcrma.org/wp-content/uploads/2023/11/local-government-food-safety-thermometers.jpg"
+                  },
+                  {
+                    "id": "item-7",
+                    "name": "Take Internal temperature in the thickest part. Log every 2 hours.",
+                    "binId": "best-fit",
+                    "image": "https://moderntype.com/cdn/shop/products/Moderntype-EmployeeTempLogTEL002_z.jpg?v=1595019897&width=2000"
+                  },
+                  {
+                    "id": "task-1-item-8",
+                    "name": "Safe temperature ranges",
+                    "binId": "cold-hold-steps",
+                    "image": "food thermometer checking soup"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit",
+                  "itemsHeading": "Drag each action card into the correct bin.",
+                  "emptyStateMessage": "No items yet. Drag items here."
+                },
+                "helpTip": "You use Hot hold at 135°F or above. You use Cold hold at 41°F or below. You log every 2 hours."
+              },
+              "description": "You keep food safe during service. Sort each action card into the right steps. Then press Submit."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice: Hot and Cold Holding Basics",
+              "content": {
+                "limits": {
+                  "maxTurns": 16,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "accuracy_hot",
+                    "weight": 1,
+                    "description": "Full credit for exact number and direction."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_cold",
+                    "weight": 1,
+                    "description": "Full credit for exact number and direction."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "accuracy_log",
+                    "weight": 1,
+                    "description": "Full credit for exact time gap."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "accuracy_cool",
+                    "weight": 1,
+                    "description": "Full credit for both limits in order."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Partial credit for close answers corrected after a hint."
+                  }
+                ],
+                "persona": {
+                  "name": "Priya Nair, Kitchen Manager",
+                  "role": "Kitchen Manager at Lakeside High Cafeteria",
+                  "style": "Friendly coach on the line. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use support-first wording. Keep sentences short.",
+                  "voice": {
+                    "energy": "warm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey cook, I am checking your line now. We keep food safe and on time.",
+                  "setting": "Location: Lakeside High Cafeteria hot line during lunch service. You have the thermometer, the Time log, and labels.",
+                  "summary": "You run hot and cold holding for lunch at 11:30 AM. You use safe temperature ranges. You log times and temperatures every 2 hours. You cool leftovers fast with labels."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the Hot hold target",
+                    "description": "Say the Hot hold target is 135°F or above.",
+                    "completionSignal": "Learner states: 135°F or above."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State the Cold hold target",
+                    "description": "Say the Cold hold target is 41°F or below.",
+                    "completionSignal": "Learner states: 41°F or below."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State logging frequency",
+                    "description": "Say you log holding temperatures every 2 hours.",
+                    "completionSignal": "Learner states: every 2 hours."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Explain cooling time limits",
+                    "description": "Explain you cool leftovers to 70°F within 2 hours, then to 41°F within 4 hours.",
+                    "completionSignal": "Learner states both limits in correct order."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Role-play with your Kitchen Manager during lunch line check. Recall key safety facts and steps."
+            }
+          ],
+          "description": "Learn safe temperatures, logging times, and hot/cold holding during service."
+        },
+        {
+          "goal": "You build safe trays by separating allergens and using clear labels.",
+          "name": "Allergen-Safe Tray Assembly",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Cafeteria Cook: Safe, Timed, Consistent — Day 1 Orientation",
+              "markdown": "## Cafeteria Cook: Safe, Timed, Consistent — Day 1 Orientation\n\n{% stat label=\"Session length (minutes)\" value=\"12\" trend=\"up\" /%}\n\n{% role_snapshot title=\"Your Role\" role=\"Cooks, Institution and Cafeteria\" purpose=\"Protect guests with allergies by building allergen-safe trays correctly\" %}\nYou work at Lakeside High Cafeteria. You report to Kitchen Manager Priya Nair.\n\nYou protect students during meal service. You keep food safe and on time.\n\nYou follow standard recipes and logs. You use labels and checklists.\n{% /role_snapshot %}\n\nYou also work with Server Lead Marcus Chen. You confirm tray details before handoff.\n\nSafe trays prevent reactions. Safe trays also build trust with families.\n\n---\n\n## Key Terms You Use Today\n\n{% term_cards title=\"Words You Will See\" %}\n- **Allergen** — a food that can cause an allergic reaction.\n- **Cross-contact** — when allergens touch safe food.\n- **Diet list** — a list that shows names and allergen needs.\n- **Separate tools** — utensils used only for allergen-safe food.\n- **Label** — a sticker that shows the name and allergens avoided.\n- **Priority** — the order you do tasks to protect safety first.\n- **Handoff** — the final check and pass of a tray to the server.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Top Cafeteria Allergens\" %}\nYou watch for milk, peanuts, tree nuts, eggs, soy, wheat, fish, and shellfish.\n\nToday’s example uses milk and peanuts.\n{% /callout %}\n\n## What Happens in a Shift Moment\n\nYou review the **Diet list** at 10:15 AM. You mark today’s names.\n\nYou set up a clean allergen-safe area by 10:20 AM. You keep it dry.\n\nYou assemble allergen-safe trays from 10:30 AM to 11:00 AM.\n\n{% day_flow title=\"A Typical Pre-Lunch Flow\" %}\n1. 10:10 AM — Wash hands with warm water for 20 seconds.\n2. 10:15 AM — Read the Diet list and highlight names.\n3. 10:20 AM — Set up the clean area and place Separate tools.\n4. 10:25 AM — Pull verified allergen-free ingredients from labeled bins.\n5. 10:30-11:00 AM — Assemble trays in the safe order.\n6. 11:05 AM — Label trays with names and allergens avoided.\n7. 11:10 AM — Confirm handoff details with Marcus Chen.\n{% /day_flow %}\n\n---\n\n## How Decisions Are Made\n\nSafety is the first **Priority**. Speed comes next.\n\nYou decide the order by risk. You start with allergen-safe items.\n\nYou use the Diet list and labels to guide each move.\n\n{% spotlight title=\"The Goal\" eyebrow=\"Focus first\" %}\nBuild safe trays by separating allergens and using clear labels.\n{% /spotlight %}\n\n## Step-by-Step: Allergen-Safe Tray Assembly\n\n{% scenario_walkthrough title=\"Alex Avoids Peanuts and Milk\" scenario=\"You build a tray for student Alex Chen that avoids peanuts and milk.\" %}\n1. Read the Diet list. Find “Alex Chen — avoids peanuts, milk.”\n2. Wash hands and change gloves. Do this before touching any food.\n3. Set up a clean area. Place Separate tools in a marked container.\n4. Pull verified allergen-free ingredients. Check each bin label twice.\n5. Assemble from safe to risky. Place main entrée, sides, then condiments.\n6. Keep peanut and milk items 30 cm away. Use a separate line if needed.\n7. Place a Label: “Alex Chen — NO peanuts, NO milk.” Date it 11:05.\n8. Confirm handoff. Say to Marcus Chen: “Alex Chen, peanuts and milk avoided.”\n{% /scenario_walkthrough %}\n\nExplain: You follow a clear sequence. You avoid **Cross-contact**.\n\nExample: You keep tongs for safe food in a blue bin.\n\nAsk: What step comes before you place the Label?\n\n{% do_dont title=\"Tool and Area Rules\" %}\n**Do:**\n- Store Separate tools in a marked container.\n- Change gloves after touching any allergen.\n- Keep at least 30 cm between safe and allergen items.\n\n**Don't:**\n- Mix tools between areas.\n- Move the clean area once service starts.\n- Guess a student’s allergen needs.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Prevent Cross-Contact\" %}\nUse new gloves and clean tongs for each allergen-safe tray.\n\nWipe the area with sanitizer for 60 seconds of contact time.\n{% /callout %}\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"When do you read the Diet list during pre-lunch flow?\" %}\nThink about the timeline above.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"Continue to practice timing and labels\" /%}",
+              "description": "Day 1 handbook page for Cooks, Institution and Cafeteria: allergen-safe tray assembly, terms, timing, labeling, and handoff."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Cafeteria Cook Pop Quiz: Allergen-Safe Tray Assembly",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://ecdn.teacherspayteachers.com/thumbitem/Daily-Sign-In-Attendance-and-Lunch-Count-Recording-Sheets-091613500-1373248498-1657166782/original-760530-1.jpg",
+                        "label": "Read the Diet list at 10:15 AM."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://ecdn.teacherspayteachers.com/thumbitem/Daily-Sign-In-Attendance-and-Lunch-Count-Recording-Sheets-091613500-1373248498-1657166782/original-760530-1.jpg",
+                        "label": "Read the Diet list at 11:10 AM."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://www.tastingtable.com/img/gallery/what-does-expo-refer-to-in-a-restaurant/intro-1752276419.jpg",
+                        "label": "A server reads the Diet list."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://www.getknowapp.com/blog/wp-content/uploads/2025/10/Employee-Burnout-in-Restaurants-360x240.png",
+                        "label": "Scan the Diet list with a POS app."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://ecdn.teacherspayteachers.com/thumbitem/Daily-Sign-In-Attendance-and-Lunch-Count-Recording-Sheets-091613500-1373248498-1657166782/original-760530-1.jpg",
+                        "label": "Read the Diet list after labeling."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://mindreaderproducts.com/cdn/shop/products/1CSTOR-BLK_01.jpg?v=1673366083&width=533",
+                        "label": "Keep 30 cm between safe and allergen items."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://mindreaderproducts.com/cdn/shop/products/1CSTOR-BLK_01.jpg?v=1673366083&width=533",
+                        "label": "Keep 3 cm between items."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://www.tastingtable.com/img/gallery/what-does-expo-refer-to-in-a-restaurant/intro-1752276419.jpg",
+                        "label": "Servers set distance during service."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://mindreaderproducts.com/cdn/shop/products/1CSTOR-BLK_01.jpg?v=1673366083&width=533",
+                        "label": "Use the same tongs for all trays."
+                      },
+                      {
+                        "id": "opt-2e",
+                        "image": "https://mindreaderproducts.com/cdn/shop/products/1CSTOR-BLK_01.jpg?v=1673366083&width=533",
+                        "label": "Move the clean area once service starts."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://ecompack.ca/cdn/shop/products/70_Hand_Surface_Germs_Away_1L_Spray_Front_1200x.jpg?v=1752163867",
+                        "label": "Sanitizer contact time is 60 seconds."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://ecompack.ca/cdn/shop/products/70_Hand_Surface_Germs_Away_1L_Spray_Front_1200x.jpg?v=1752163867",
+                        "label": "Sanitizer contact time is 6 seconds."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://www.tastingtable.com/img/gallery/what-does-expo-refer-to-in-a-restaurant/intro-1752276419.jpg",
+                        "label": "Only servers use sanitizer."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://ecompack.ca/cdn/shop/products/70_Hand_Surface_Germs_Away_1L_Spray_Front_1200x.jpg?v=1752163867",
+                        "label": "Contact time depends on tray color."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the reference panel. Look for exact words and times."
+              },
+              "description": "Quick check on tool separation, labels, and timing. You can use the reference panel."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Actions: Allergen-Safe or Not",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-safe",
+                    "name": "Allergen-safe steps",
+                    "color": "#0B8F48",
+                    "bgColor": "#E7F6EE",
+                    "borderColor": "#0B8F48",
+                    "description": "Actions that prevent cross-contact and follow the timeline."
+                  },
+                  {
+                    "id": "bin-not-safe",
+                    "name": "Not allergen-safe",
+                    "color": "#C62828",
+                    "bgColor": "#FDECEC",
+                    "borderColor": "#C62828",
+                    "description": "Actions that risk cross-contact or skip a required step."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#6A1B9A",
+                    "bgColor": "#F3E5F5",
+                    "borderColor": "#6A1B9A",
+                    "description": "If you feel stuck, place the item here. Then review the panel."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-dietlist-1015",
+                    "name": "Read the Diet list at 10:15 AM",
+                    "binId": "bin-safe",
+                    "image": "https://media.gettyimages.com/id/155151948/photo/dining.jpg?s=612x612&w=0&k=20&c=fTVf7bBxwdU8m6xrVB3Xal0LHPGnLY2aaqYVgOkwGWM="
+                  },
+                  {
+                    "id": "item-separatetools",
+                    "name": "Use Separate tools stored in a marked container",
+                    "binId": "bin-safe",
+                    "image": "https://cdn.shopify.com/s/files/1/0840/1021/files/w1200_e852_DSC_8545_480x480.jpg?v=1699018782"
+                  },
+                  {
+                    "id": "item-sanitizer-60",
+                    "name": "Wipe the area with sanitizer for 60 seconds",
+                    "binId": "bin-safe",
+                    "image": "https://www.corkpops.com/cdn/shop/products/12ozsaniproofimage_2000x.jpg?v=1589909571"
+                  },
+                  {
+                    "id": "item-mix-tools",
+                    "name": "Mix tools between areas",
+                    "binId": "bin-not-safe",
+                    "image": "https://cdn.shortpixel.ai/spai/q_lossy+ret_img+to_auto/reliablewater247.com/wp-content/uploads/2023/02/professional-cook-cutting-onions-plastic-board-kitchen-restaurant-1024x683.jpg"
+                  },
+                  {
+                    "id": "item-no-separation",
+                    "name": "Place safe food next to peanut items without 30 cm",
+                    "binId": "bin-not-safe",
+                    "image": "https://rtaoutdoorliving.com/wp-content/uploads/2022/07/moks-linear-island-with-two-electric-grills.jpg"
+                  },
+                  {
+                    "id": "item-pull-verified",
+                    "name": "Pull verified allergen-free ingredients from labeled bins",
+                    "binId": "bin-safe",
+                    "image": "https://www.restaurantsupply.com/cdn/shop/collections/2b1f1702-6216-4ca1-89c7-f07b60e1c736_54b720c7-315e-45d7-a51d-01e78b45c93d.jpg?v=1767980304&width=300"
+                  },
+                  {
+                    "id": "item-handoff-marcus",
+                    "name": "Confirm handoff with Marcus Chen at 11:10 AM",
+                    "binId": "bin-safe",
+                    "image": "https://www.restaurantsupply.com/cdn/shop/collections/2b1f1702-6216-4ca1-89c7-f07b60e1c736_54b720c7-315e-45d7-a51d-01e78b45c93d.jpg?v=1767980304&width=300"
+                  },
+                  {
+                    "id": "task-3-item-8",
+                    "name": "Top allergens list",
+                    "binId": "bin-not-safe",
+                    "image": "separate allergen prep area sign"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sort",
+                  "itemsHeading": "Drag each action into the correct bin.",
+                  "emptyStateMessage": "No items yet. Start sorting actions now."
+                },
+                "helpTip": "Why: This keeps students safe. What: Sort each action. How: Drag items into the right bin."
+              },
+              "description": "You sort actions into clear bins. This builds safe habits fast."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Cafeteria Cook: Allergen-Safe Tray Assembly — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner makes a clear attempt on each prompt."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_core",
+                    "weight": 3,
+                    "description": "States time 10:15 AM, uses Separate tools, 60 seconds sanitizer, 30 cm separation, correct label text and 11:05 AM, and Marcus at 11:10 AM."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "order",
+                    "weight": 2,
+                    "description": "Names the immediate next step correctly based on the flow."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Uses short, clear statements that match the glossary terms."
+                  }
+                ],
+                "persona": {
+                  "name": "Server Lead Marcus Chen",
+                  "role": "Server Lead at Lakeside High Cafeteria",
+                  "style": "Warm coach and teammate. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line. Support-first wording: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, I need to explain Alex’s allergen-safe tray to a parent.",
+                  "setting": "Back of house near the tray line. Pre-lunch window. You have the description open in a side panel.",
+                  "summary": "You work at Lakeside High Cafeteria. You protect students by building allergen-safe trays. You follow the timeline, keep 30 cm separation, use **Separate tools**, and place a **Label** with name and allergens avoided. You confirm **Handoff** with me at 11:10 AM."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State you read the Diet list first.",
+                    "description": "Say the time you read the **Diet list**.",
+                    "completionSignal": "Learner says: “10:15 AM” or “I read the Diet list at 10:15 AM.”"
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Explain you used separate tools and clean area.",
+                    "description": "State you used **Separate tools** in a marked container and kept the area clean with sanitizer contact time.",
+                    "completionSignal": "Learner mentions Separate tools and 60 seconds sanitizer contact time."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Explain you labeled the tray with name and allergens.",
+                    "description": "State the exact **Label** words for Alex and the time placed.",
+                    "completionSignal": "Learner says: “Alex Chen — NO peanuts, NO milk,” placed at 11:05 AM."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for allergen-safe tray assembly.",
+                    "description": "Choose the correct next step from the sequence shown.",
+                    "completionSignal": "Learner states the correct next action based on where Marcus pauses."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Friendly coaching chat to recall allergen-safe steps, labels, and timing."
+            }
+          ],
+          "description": "Learn the top allergens, label rules, and safe tray assembly steps."
+        },
+        {
+          "goal": "You build safe trays by separating allergens and using clear labels.",
+          "name": "Allergen-Safe Tray Assembly",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Cafeteria Cook: Safe, Timed, Consistent — Day 1 Orientation",
+              "markdown": "## Cafeteria Cook: Safe, Timed, Consistent — Day 1 Orientation\n\n{% stat label=\"Session length (minutes)\" value=\"12\" trend=\"up\" /%}\n\n{% role_snapshot title=\"Your Role\" role=\"Cooks, Institution and Cafeteria\" purpose=\"Protect guests with allergies by building allergen-safe trays correctly\" %}\nYou work at Lakeside High Cafeteria. You report to Kitchen Manager Priya Nair.\n\nYou protect students during meal service. You keep food safe and on time.\n\nYou follow standard recipes and logs. You use labels and checklists.\n{% /role_snapshot %}\n\nYou also work with Server Lead Marcus Chen. You confirm tray details before handoff.\n\nSafe trays prevent reactions. Safe trays also build trust with families.\n\n---\n\n## Key Terms You Use Today\n\n{% term_cards title=\"Words You Will See\" %}\n- **Allergen** — a food that can cause an allergic reaction.\n- **Cross-contact** — when allergens touch safe food.\n- **Diet list** — a list that shows names and allergen needs.\n- **Separate tools** — utensils used only for allergen-safe food.\n- **Label** — a sticker that shows the name and allergens avoided.\n- **Priority** — the order you do tasks to protect safety first.\n- **Handoff** — the final check and pass of a tray to the server.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Top Cafeteria Allergens\" %}\nYou watch for milk, peanuts, tree nuts, eggs, soy, wheat, fish, and shellfish.\n\nToday’s example uses milk and peanuts.\n{% /callout %}\n\n## What Happens in a Shift Moment\n\nYou review the **Diet list** at 10:15 AM. You mark today’s names.\n\nYou set up a clean allergen-safe area by 10:20 AM. You keep it dry.\n\nYou assemble allergen-safe trays from 10:30 AM to 11:00 AM.\n\n{% day_flow title=\"A Typical Pre-Lunch Flow\" %}\n1. 10:10 AM — Wash hands with warm water for 20 seconds.\n2. 10:15 AM — Read the Diet list and highlight names.\n3. 10:20 AM — Set up the clean area and place Separate tools.\n4. 10:25 AM — Pull verified allergen-free ingredients from labeled bins.\n5. 10:30-11:00 AM — Assemble trays in the safe order.\n6. 11:05 AM — Label trays with names and allergens avoided.\n7. 11:10 AM — Confirm handoff details with Marcus Chen.\n{% /day_flow %}\n\n---\n\n## How Decisions Are Made\n\nSafety is the first **Priority**. Speed comes next.\n\nYou decide the order by risk. You start with allergen-safe items.\n\nYou use the Diet list and labels to guide each move.\n\n{% spotlight title=\"The Goal\" eyebrow=\"Focus first\" %}\nBuild safe trays by separating allergens and using clear labels.\n{% /spotlight %}\n\n## Step-by-Step: Allergen-Safe Tray Assembly\n\n{% scenario_walkthrough title=\"Alex Avoids Peanuts and Milk\" scenario=\"You build a tray for student Alex Chen that avoids peanuts and milk.\" %}\n1. Read the Diet list. Find “Alex Chen — avoids peanuts, milk.”\n2. Wash hands and change gloves. Do this before touching any food.\n3. Set up a clean area. Place Separate tools in a marked container.\n4. Pull verified allergen-free ingredients. Check each bin label twice.\n5. Assemble from safe to risky. Place main entrée, sides, then condiments.\n6. Keep peanut and milk items 30 cm away. Use a separate line if needed.\n7. Place a Label: “Alex Chen — NO peanuts, NO milk.” Date it 11:05.\n8. Confirm handoff. Say to Marcus Chen: “Alex Chen, peanuts and milk avoided.”\n{% /scenario_walkthrough %}\n\nExplain: You follow a clear sequence. You avoid **Cross-contact**.\n\nExample: You keep tongs for safe food in a blue bin.\n\nAsk: What step comes before you place the Label?\n\n{% do_dont title=\"Tool and Area Rules\" %}\n**Do:**\n- Store Separate tools in a marked container.\n- Change gloves after touching any allergen.\n- Keep at least 30 cm between safe and allergen items.\n\n**Don't:**\n- Mix tools between areas.\n- Move the clean area once service starts.\n- Guess a student’s allergen needs.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Prevent Cross-Contact\" %}\nUse new gloves and clean tongs for each allergen-safe tray.\n\nWipe the area with sanitizer for 60 seconds of contact time.\n{% /callout %}\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"When do you read the Diet list during pre-lunch flow?\" %}\nThink about the timeline above.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"Continue to practice timing and labels\" /%}",
+              "description": "Day 1 handbook page for Cooks, Institution and Cafeteria: allergen-safe tray assembly, terms, timing, labeling, and handoff."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Cafeteria Cook Pop Quiz: Allergen-Safe Tray Assembly",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://ecdn.teacherspayteachers.com/thumbitem/Daily-Sign-In-Attendance-and-Lunch-Count-Recording-Sheets-091613500-1373248498-1657166782/original-760530-1.jpg",
+                        "label": "Read the Diet list at 10:15 AM."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://ecdn.teacherspayteachers.com/thumbitem/Daily-Sign-In-Attendance-and-Lunch-Count-Recording-Sheets-091613500-1373248498-1657166782/original-760530-1.jpg",
+                        "label": "Read the Diet list at 11:10 AM."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://www.tastingtable.com/img/gallery/what-does-expo-refer-to-in-a-restaurant/intro-1752276419.jpg",
+                        "label": "A server reads the Diet list."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://www.getknowapp.com/blog/wp-content/uploads/2025/10/Employee-Burnout-in-Restaurants-360x240.png",
+                        "label": "Scan the Diet list with a POS app."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://ecdn.teacherspayteachers.com/thumbitem/Daily-Sign-In-Attendance-and-Lunch-Count-Recording-Sheets-091613500-1373248498-1657166782/original-760530-1.jpg",
+                        "label": "Read the Diet list after labeling."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://mindreaderproducts.com/cdn/shop/products/1CSTOR-BLK_01.jpg?v=1673366083&width=533",
+                        "label": "Keep 30 cm between safe and allergen items."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://mindreaderproducts.com/cdn/shop/products/1CSTOR-BLK_01.jpg?v=1673366083&width=533",
+                        "label": "Keep 3 cm between items."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://www.tastingtable.com/img/gallery/what-does-expo-refer-to-in-a-restaurant/intro-1752276419.jpg",
+                        "label": "Servers set distance during service."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://mindreaderproducts.com/cdn/shop/products/1CSTOR-BLK_01.jpg?v=1673366083&width=533",
+                        "label": "Use the same tongs for all trays."
+                      },
+                      {
+                        "id": "opt-2e",
+                        "image": "https://mindreaderproducts.com/cdn/shop/products/1CSTOR-BLK_01.jpg?v=1673366083&width=533",
+                        "label": "Move the clean area once service starts."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://ecompack.ca/cdn/shop/products/70_Hand_Surface_Germs_Away_1L_Spray_Front_1200x.jpg?v=1752163867",
+                        "label": "Sanitizer contact time is 60 seconds."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://ecompack.ca/cdn/shop/products/70_Hand_Surface_Germs_Away_1L_Spray_Front_1200x.jpg?v=1752163867",
+                        "label": "Sanitizer contact time is 6 seconds."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://www.tastingtable.com/img/gallery/what-does-expo-refer-to-in-a-restaurant/intro-1752276419.jpg",
+                        "label": "Only servers use sanitizer."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://ecompack.ca/cdn/shop/products/70_Hand_Surface_Germs_Away_1L_Spray_Front_1200x.jpg?v=1752163867",
+                        "label": "Contact time depends on tray color."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the reference panel. Look for exact words and times."
+              },
+              "description": "Quick check on tool separation, labels, and timing. You can use the reference panel."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Actions: Allergen-Safe or Not",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-safe",
+                    "name": "Allergen-safe steps",
+                    "color": "#0B8F48",
+                    "bgColor": "#E7F6EE",
+                    "borderColor": "#0B8F48",
+                    "description": "Actions that prevent cross-contact and follow the timeline."
+                  },
+                  {
+                    "id": "bin-not-safe",
+                    "name": "Not allergen-safe",
+                    "color": "#C62828",
+                    "bgColor": "#FDECEC",
+                    "borderColor": "#C62828",
+                    "description": "Actions that risk cross-contact or skip a required step."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#6A1B9A",
+                    "bgColor": "#F3E5F5",
+                    "borderColor": "#6A1B9A",
+                    "description": "If you feel stuck, place the item here. Then review the panel."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-dietlist-1015",
+                    "name": "Read the Diet list at 10:15 AM",
+                    "binId": "bin-safe",
+                    "image": "https://media.gettyimages.com/id/155151948/photo/dining.jpg?s=612x612&w=0&k=20&c=fTVf7bBxwdU8m6xrVB3Xal0LHPGnLY2aaqYVgOkwGWM="
+                  },
+                  {
+                    "id": "item-separatetools",
+                    "name": "Use Separate tools stored in a marked container",
+                    "binId": "bin-safe",
+                    "image": "https://cdn.shopify.com/s/files/1/0840/1021/files/w1200_e852_DSC_8545_480x480.jpg?v=1699018782"
+                  },
+                  {
+                    "id": "item-sanitizer-60",
+                    "name": "Wipe the area with sanitizer for 60 seconds",
+                    "binId": "bin-safe",
+                    "image": "https://www.corkpops.com/cdn/shop/products/12ozsaniproofimage_2000x.jpg?v=1589909571"
+                  },
+                  {
+                    "id": "item-mix-tools",
+                    "name": "Mix tools between areas",
+                    "binId": "bin-not-safe",
+                    "image": "https://cdn.shortpixel.ai/spai/q_lossy+ret_img+to_auto/reliablewater247.com/wp-content/uploads/2023/02/professional-cook-cutting-onions-plastic-board-kitchen-restaurant-1024x683.jpg"
+                  },
+                  {
+                    "id": "item-no-separation",
+                    "name": "Place safe food next to peanut items without 30 cm",
+                    "binId": "bin-not-safe",
+                    "image": "https://rtaoutdoorliving.com/wp-content/uploads/2022/07/moks-linear-island-with-two-electric-grills.jpg"
+                  },
+                  {
+                    "id": "item-pull-verified",
+                    "name": "Pull verified allergen-free ingredients from labeled bins",
+                    "binId": "bin-safe",
+                    "image": "https://www.restaurantsupply.com/cdn/shop/collections/2b1f1702-6216-4ca1-89c7-f07b60e1c736_54b720c7-315e-45d7-a51d-01e78b45c93d.jpg?v=1767980304&width=300"
+                  },
+                  {
+                    "id": "item-handoff-marcus",
+                    "name": "Confirm handoff with Marcus Chen at 11:10 AM",
+                    "binId": "bin-safe",
+                    "image": "https://www.restaurantsupply.com/cdn/shop/collections/2b1f1702-6216-4ca1-89c7-f07b60e1c736_54b720c7-315e-45d7-a51d-01e78b45c93d.jpg?v=1767980304&width=300"
+                  },
+                  {
+                    "id": "task-3-item-8",
+                    "name": "Top allergens list",
+                    "binId": "bin-not-safe",
+                    "image": "separate allergen prep area sign"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sort",
+                  "itemsHeading": "Drag each action into the correct bin.",
+                  "emptyStateMessage": "No items yet. Start sorting actions now."
+                },
+                "helpTip": "Why: This keeps students safe. What: Sort each action. How: Drag items into the right bin."
+              },
+              "description": "You sort actions into clear bins. This builds safe habits fast."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Cafeteria Cook: Allergen-Safe Tray Assembly — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner makes a clear attempt on each prompt."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_core",
+                    "weight": 3,
+                    "description": "States time 10:15 AM, uses Separate tools, 60 seconds sanitizer, 30 cm separation, correct label text and 11:05 AM, and Marcus at 11:10 AM."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "order",
+                    "weight": 2,
+                    "description": "Names the immediate next step correctly based on the flow."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Uses short, clear statements that match the glossary terms."
+                  }
+                ],
+                "persona": {
+                  "name": "Server Lead Marcus Chen",
+                  "role": "Server Lead at Lakeside High Cafeteria",
+                  "style": "Warm coach and teammate. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line. Support-first wording: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, I need to explain Alex’s allergen-safe tray to a parent.",
+                  "setting": "Back of house near the tray line. Pre-lunch window. You have the description open in a side panel.",
+                  "summary": "You work at Lakeside High Cafeteria. You protect students by building allergen-safe trays. You follow the timeline, keep 30 cm separation, use **Separate tools**, and place a **Label** with name and allergens avoided. You confirm **Handoff** with me at 11:10 AM."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State you read the Diet list first.",
+                    "description": "Say the time you read the **Diet list**.",
+                    "completionSignal": "Learner says: “10:15 AM” or “I read the Diet list at 10:15 AM.”"
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Explain you used separate tools and clean area.",
+                    "description": "State you used **Separate tools** in a marked container and kept the area clean with sanitizer contact time.",
+                    "completionSignal": "Learner mentions Separate tools and 60 seconds sanitizer contact time."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Explain you labeled the tray with name and allergens.",
+                    "description": "State the exact **Label** words for Alex and the time placed.",
+                    "completionSignal": "Learner says: “Alex Chen — NO peanuts, NO milk,” placed at 11:05 AM."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for allergen-safe tray assembly.",
+                    "description": "Choose the correct next step from the sequence shown.",
+                    "completionSignal": "Learner states the correct next action based on where Marcus pauses."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Friendly coaching chat to recall allergen-safe steps, labels, and timing."
+            }
+          ],
+          "description": "Learn the top allergens, label rules, and safe tray assembly steps."
+        }
+      ],
+      "session": {
+        "goal": "Help you prepare safe, on-time, consistent meals using standard recipes and logs.",
+        "name": "Cafeteria Cook: Safe, Timed, Consistent",
+        "role": "Cooks, Institution and Cafeteria",
+        "cluster": "Hospitality & Food Service",
+        "description": "Practice cafeteria cooking basics: temperature logs, batch timing, and allergen-safe service."
+      }
+    }
+  }
+}

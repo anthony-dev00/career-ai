@@ -1,0 +1,1902 @@
+{
+  "cluster": "Engineering & Technical",
+  "role": "Technician and Engineering Technologist",
+  "variantIndex": 1,
+  "name": "Bench Tech: Test, Log, Escalate",
+  "description": "You practice safe test setup, data logging, and clear handoffs for an entry-level engineering tech role.",
+  "goal": "Build confidence with setup, measurement, documentation, and simple troubleshooting handoffs.",
+  "hasImage": true,
+  "imageUrl": "https://cdn.create.vista.com/api/media/small/250530322/stock-photo-modern-workplace-laptop-blank-screen-plants-lamp-notebook-isolated-white",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T18:06:49.556Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Set up safely, take correct readings, and log results for traceability.",
+        "name": "Electrical Bench Setup & DMM Basics",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Bench Tech: Electrical Bench Setup & DMM Basics at RiverTech Labs",
+            "markdown": "## Bench Tech: Electrical Bench Setup & DMM Basics at RiverTech Labs\n\n{% stat label=\"Session Goal\" value=\"Set up, measure, document\" trend=\"up\" /%}\n\nYou work as a Bench Technician at RiverTech Labs in Bay 3.\nYou support engineers by testing and recording accurate data.\nThis handbook prepares you for Day 1.\n\n{% role_snapshot title=\"Your Role\" role=\"Bench Technician\" purpose=\"Test, measure, and log results for engineers\" %}\nAt RiverTech Labs, you report to Senior Engineer Maya Patel.\nYour shift lead is Team Lead Carlos Rivera.\nYou help the team make safe, correct decisions using traceable data.\n{% /role_snapshot %}\n\n---\n\n## Why this task matters\n\nSafe setup protects you and the hardware.\nCorrect readings guide engineering choices.\nClear notes let others repeat and trust the work.\n\n**LOTO** means Lockout Tagout. You prevent power from being turned on.\n**ESD** means Electrostatic Discharge control. You drain static so boards stay safe.\n**DMM** means Digital Multimeter. You measure voltage, current, and resistance.\n**DC** means Direct Current. It flows in one direction only.\n**Spec** means required target range. It comes from the work order.\n**Priority** means what you do first based on safety and deadlines.\n**Handoff** means a clear update to the next person with data and next steps.\n\n{% term_cards title=\"Key Bench Terms\" %}\n- **LOTO** — Lockout Tagout. You lock and tag a power source so it stays off.\n- **ESD** — Electrostatic Discharge control. You use a mat and wrist strap to protect boards.\n- **DMM** — Digital Multimeter. A handheld tool that measures electrical values.\n- **DC** — Direct Current. A steady voltage that does not change direction.\n- **Spec** — Required target range from the work order.\n- **Priority** — The order to do tasks based on risk and time.\n- **Handoff** — A short, factual status with data, photos, and next steps.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Image: DMM measuring DC voltage\" %}\nImage reference: https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/4/2/8/01_Multimeter_Tutorial-02.jpg\n{% /callout %}\n\n## A typical test moment\n\nYou start at 8:00 AM and review the work order for 10 minutes.\nYou check the drawing revision, like Rev C, before you touch parts.\nYou plan the **priority** steps and set a safe pace.\n\n{% day_flow title=\"Morning Flow at the Bench\" %}\n1. 08:00 — Open ticket, read acceptance criteria and safety notes.\n2. 08:10 — Do **LOTO** if any live panel is near your area.\n3. 08:15 — Set up **ESD** mat and clip your **ESD** wrist strap.\n4. 08:20 — Check **DMM** calibration sticker. Due date must be in the future.\n5. 08:25 — Verify wiring against the schematic. Use the latest revision.\n6. 08:30 — Set **DMM** to DC volts. Confirm range before probing.\n{% /day_flow %}\n\n---\n\n## Example: Measure 5 V DC and 100 Ω, then log\n\nYou must confirm 5 V DC on a test board pad TP1.\nYou must confirm 100 Ω on resistor R5 with power off.\nYou record both results in the ticket.\n\n{% scenario_walkthrough title=\"Step-by-step Procedure\" scenario=\"Board voltage and resistor check\" %}\n1. Read the work order. Note 5.00 V ±0.10 V and 100 Ω ±5% as the **spec**.\n2. Apply **LOTO** if a panel feeds your bench. Place the red tag.\n3. Set up **ESD** mat and wear the **ESD** wrist strap.\n4. Check **DMM** calibration sticker. Example: due 2026-12-31.\n5. Set **DMM** to DC V, 20 V range. Red probe to TP1, black probe to ground.\n6. Read voltage. Example: 4.98 V. Compare to the **spec**.\n7. Power off. Wait 10 seconds. Set **DMM** to Ω mode.\n8. Measure R5. Example: 99.6 Ω. Compare to the **spec**.\n9. Log values with units, date, 09:15 time, board serial S/N 3421, and drawing Rev C.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Probe and Range Choices\" %}\n**Do:**\n- Set the **DMM** to the correct mode and range before touching probes.\n- Remove power before measuring resistance.\n- Use the schematic to pick safe test points.\n\n**Don't:**\n- Jump to the highest range without reason.\n- Measure resistance with power on.\n- Skip the calibration sticker check.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Stop and escalate\" %}\nIf a reading is out of **spec**, stop and escalate to Senior Engineer Maya Patel or Team Lead Carlos Rivera.\nDo not keep testing until they respond.\nAttach a photo labeled with S/N and step number.\n{% /callout %}\n\n## How to write a clear handoff\n\nWrite one short paragraph.\nInclude what you tested, results, and next step.\nAdd 1 photo if it helps.\n\nExample: \"TP1 measured 4.98 V DC at 09:15 on S/N 3421, Rev C. R5 measured 99.6 Ω with power off. Both meet **spec**. Ready for firmware step.\"\n\n{% checkpoint title=\"Quick Check\" prompt=\"What mode do you set on the DMM to check DC voltage?\" %}\nAnswer on your own before you look back.\n{% /checkpoint %}\n\n{% callout type=\"success\" title=\"Image: ESD wrist strap and mat\" %}\nImage reference: https://elimstat.com/wp-content/uploads/2015/09/Common-Point-Ground-for-ESD-Wrist-Strap.jpg\n{% /callout %}\n\n{% cta href=\"#practice\" label=\"Continue to practice\" /%}",
+            "description": "Day 1 handbook for an entry-level Bench Technician covering safe setup, DMM basics, measuring 5 V DC and 100 Ω, logging with traceability, and clear handoffs."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Quick Pop Quiz: Bench Setup & DMM Basics",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s1o1",
+                      "image": "https://toolsweek.com/storage/2023/12/image-43-12.jpg",
+                      "label": "Set DMM to DC volts for DC checks."
+                    },
+                    {
+                      "id": "s1o2",
+                      "image": "https://www.timeelectronics.com/ate-bench-calibrators-multimeters/image/s/5065-65-digit-multimeter/5065-digital-multimeter_front.webp",
+                      "label": "Set DMM to AC volts for DC checks."
+                    },
+                    {
+                      "id": "s1o3",
+                      "image": "https://cdn.create.vista.com/api/media/small/152094038/stock-photo-doctors-working-at-testing-laboratory",
+                      "label": "Ask facilities to choose your DMM mode."
+                    },
+                    {
+                      "id": "s1o4",
+                      "image": "https://toolsweek.com/storage/2023/12/image-43-11.jpg",
+                      "label": "Use the highest DMM range by default."
+                    },
+                    {
+                      "id": "s1o5",
+                      "image": "https://toolsweek.com/storage/2023/12/image-43-9.jpg",
+                      "label": "Skip the mode step to save time."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s1o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s2o1",
+                      "image": "https://images.thdstatic.com/productImages/113293da35c2408390dca6c13c1923df/svn/automation-systems-interconnect-other-parts-accessories-asi328003-64_600.jpg",
+                      "label": "Remove power before measuring resistance."
+                    },
+                    {
+                      "id": "s2o2",
+                      "image": "https://progressiveautomations.com/cdn/shop/articles/custom-manufacturing_23984f81-72b0-4b53-84fb-bfdd4c080434.jpg?v=1631876822&width=1100",
+                      "label": "Measure resistance with power on."
+                    },
+                    {
+                      "id": "s2o3",
+                      "image": "https://cdn.create.vista.com/api/media/small/483155202/stock-photo-smiling-african-american-scientist-protective-goggles-looking-camera-microscope-lab",
+                      "label": "Only software team removes power."
+                    },
+                    {
+                      "id": "s2o4",
+                      "image": "https://i1.wp.com/uploads-ssl.webflow.com/5e4c4a3ffa444d333b501251/5e56f869e42784d580c29522_Untitled%20presentation.png?strip=all",
+                      "label": "Turn power up, then check ohms."
+                    },
+                    {
+                      "id": "s2o5",
+                      "image": "https://i0.wp.com/uploads-ssl.webflow.com/5e4c4a3ffa444d333b501251/5e56f869e42784d580c29522_Untitled%20presentation.png?strip=all",
+                      "label": "Wait 10 seconds after power off."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s2o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s3o1",
+                      "image": "https://images.template.net/417446/Change-Log-Template-edit-online.png",
+                      "label": "Leads: Maya Patel and Carlos Rivera."
+                    },
+                    {
+                      "id": "s3o2",
+                      "image": "https://cdn.create.vista.com/api/media/small/152094038/stock-photo-doctors-working-at-testing-laboratory",
+                      "label": "Leads: HR and Facilities."
+                    },
+                    {
+                      "id": "s3o3",
+                      "image": "https://controls-group.com/wp-content/uploads/2023/05/32-C0330-with-core-clamping-device-32-C0331.webp",
+                      "label": "Leads: Supplier QA team."
+                    },
+                    {
+                      "id": "s3o4",
+                      "image": "https://cdn.create.vista.com/api/media/small/483155202/stock-photo-smiling-african-american-scientist-protective-goggles-looking-camera-microscope-lab",
+                      "label": "Leads: Field sales managers."
+                    },
+                    {
+                      "id": "s3o5",
+                      "image": "https://cdn.create.vista.com/api/media/small/152094038/stock-photo-doctors-working-at-testing-laboratory",
+                      "label": "Leads: Night shift janitors."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s3o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Tip: Look at bold key terms like **LOTO**, **ESD**, and **DMM** in the side panel."
+            },
+            "description": "You check safety, mode, and logging. Pick the one correct answer in each stage. You can look at the side panel anytime."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Actions: Safety steps vs Measurement steps",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_safety",
+                  "name": "Safety steps",
+                  "color": "#B71C1C",
+                  "bgColor": "#FFEBEE",
+                  "borderColor": "#EF9A9A",
+                  "description": "Actions you do to protect people and hardware before tests."
+                },
+                {
+                  "id": "bin_measure",
+                  "name": "Measurement steps",
+                  "color": "#1A237E",
+                  "bgColor": "#E8EAF6",
+                  "borderColor": "#9FA8DA",
+                  "description": "Actions you do to set the DMM and take readings."
+                },
+                {
+                  "id": "task-1-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_loto",
+                  "name": "LOTO",
+                  "binId": "bin_safety",
+                  "image": "https://cdn.document360.io/e3e6d4bd-783c-404a-ae48-078db5956f3f/Images/Documentation/Loti%20-%20Red%20Tag.webp"
+                },
+                {
+                  "id": "item_esd_mat_wrist",
+                  "name": "ESD mat and ESD wrist strap",
+                  "binId": "bin_safety",
+                  "image": "https://elimstat.com/wp-content/uploads/2015/09/Common-Point-Ground-for-ESD-Wrist-Strap.jpg"
+                },
+                {
+                  "id": "item_cal_sticker",
+                  "name": "DMM calibration sticker is in date",
+                  "binId": "bin_safety",
+                  "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1"
+                },
+                {
+                  "id": "item_set_dc_volts",
+                  "name": "Set DMM to DC volts",
+                  "binId": "bin_measure",
+                  "image": "https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/4/2/8/01_Multimeter_Tutorial-02.jpg"
+                },
+                {
+                  "id": "item_remove_power_res",
+                  "name": "Remove power before measuring resistance",
+                  "binId": "bin_measure",
+                  "image": "https://www.hioki.com/themes/hioki/images/global/learning/methods/resistance-measurement-methods-img-01.jpg"
+                },
+                {
+                  "id": "item_compare_spec",
+                  "name": "Compare readings to the acceptance criteria in the work order",
+                  "binId": "bin_measure",
+                  "image": "https://hub-cdn.s3.us-east-1.amazonaws.com/images/resource-center/article-img/best-practices-for-reporting-and-documenting-industrial-equipment-issues.webp"
+                },
+                {
+                  "id": "item_stop_escalate",
+                  "name": "Stop and escalate if out of spec",
+                  "binId": "bin_measure",
+                  "image": "https://hub-cdn.s3.us-east-1.amazonaws.com/images/resource-center/article-img/best-practices-for-reporting-and-documenting-industrial-equipment-issues.webp"
+                },
+                {
+                  "id": "task-1-item-8",
+                  "name": "Safety first steps include **LOTO** and **ESD**.",
+                  "binId": "bin_measure",
+                  "image": "bench power supply with leads"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each action into the right bin.",
+                "emptyStateMessage": "No items left. Nice work."
+              },
+              "helpTip": "You use the description panel if you need help. You sort with confidence."
+            },
+            "description": "You build safe habits. You sort actions into clear bins. You learn the flow."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Bench Tech: Test, Log, Escalate — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner makes a clear attempt on each turn."
+                },
+                {
+                  "id": "r2",
+                  "key": "calibration",
+                  "weight": 1,
+                  "description": "States the **DMM** calibration sticker is valid."
+                },
+                {
+                  "id": "r3",
+                  "key": "resistance_safety",
+                  "weight": 1,
+                  "description": "States power is off and mentions the 10 second wait."
+                },
+                {
+                  "id": "r4",
+                  "key": "traceability",
+                  "weight": 1,
+                  "description": "Reports 4.98 V **DC**, 99.6 Ω, time 09:15, S/N 3421, Rev C."
+                },
+                {
+                  "id": "r5",
+                  "key": "escalation",
+                  "weight": 1,
+                  "description": "Says to stop and escalate to Maya Patel or Carlos Rivera."
+                }
+              ],
+              "persona": {
+                "name": "Senior Technician",
+                "role": "Senior technician on chat at RiverTech Labs Bay 3",
+                "style": "Warm coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Praise small wins.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey there. I’m here to help with your ticket handoff. We will keep it short and clear.",
+                "setting": "RiverTech Labs, Bay 3. Chat handoff to a senior tech after measurements.",
+                "summary": "You just measured 5 V **DC** at TP1 and 100 Ω at R5. You used safe setup and the right **DMM** modes. Now you report results with units and traceable notes."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj1",
+                  "label": "State DMM calibration check",
+                  "description": "State that you verified **DMM** calibration.",
+                  "completionSignal": "Learner says the **DMM** calibration sticker is in date."
+                },
+                {
+                  "id": "obj2",
+                  "label": "State safe resistance step",
+                  "description": "State that you removed power before resistance.",
+                  "completionSignal": "Learner says power was off before measuring resistance and waited 10 seconds."
+                },
+                {
+                  "id": "obj3",
+                  "label": "State results with traceability",
+                  "description": "State voltage and resistance with units and serial number.",
+                  "completionSignal": "Learner reports 4.98 V **DC**, 99.6 Ω, S/N 3421, Rev C, and time 09:15."
+                },
+                {
+                  "id": "obj4",
+                  "label": "State out-of-spec action",
+                  "description": "State what you will do if out of spec.",
+                  "completionSignal": "Learner says stop and escalate to Maya Patel or Carlos Rivera."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short coaching chat to practice reporting a 5 V and 100 Ω check with safe setup, clear data, and next steps."
+          }
+        ],
+        "description": "You learn safe setup, use a DMM, and record voltage and resistance with clear notes."
+      },
+      {
+        "goal": "Follow PM steps, capture data, and communicate issues clearly.",
+        "name": "CMMS Ticket: PM Pump Check",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Bench Tech: Test, Log, Escalate — CMMS Ticket: PM Pump Check",
+            "markdown": "## Welcome to BlueStar Logistics Warehouse — Bench Tech Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Maintenance Technician\" purpose=\"Keep pumps reliable with careful PM and clear records in CMMS\" %}\nYou work at BlueStar Logistics Warehouse in the maintenance shop.\n\nYou report to Team Lead Carlos Rivera.\n\nYou partner with Reliability Engineer Priya Shah.\n{% /role_snapshot %}\n\nYou protect uptime. You catch small problems early.\n\nYou use **CMMS** means Computerized Maintenance Management System.\n\nYou follow **PM** means Preventive Maintenance steps to keep the pump healthy.\n\n---\n\n## Why this task matters\n\nMissed checks can cause downtime and safety risk.\n\nThis PM keeps pump P-104 working and safe.\n\nYou use data to decide the next step.\n\n{% stat label=\"PM Interval\" value=\"30 days\" trend=\"up\" /%}\n\n{% spotlight title=\"Your Goal\" eyebrow=\"Focus first\" %}\nFinish the CMMS Ticket: PM Pump Check for Pump P-104 today.\n\nRecord complete, accurate readings with units, date, time, and serial.\n\nClose the ticket or escalate if limits are exceeded.\n{% /spotlight %}\n\n## What you will use and record\n\nYou open the **CMMS** ticket and read the checklist.\n\nYou confirm **priority** means how urgent the work is.\n\nYou prepare **LOTO** means Lockout/Tagout before removing guards.\n\nYou verify tools are in date.\n\nYou check the calibration sticker month and year.\n\nYou do not use expired tools.\n\n- You measure motor surface temperature in °C.\n\n- You measure vibration in mm/s **RMS** means Root Mean Square.\n\n- You check oil level and color in the sight glass.\n\n- You note the asset serial, for example “SN: P104-2026”.\n\n{% term_cards title=\"Key Terms\" %}\n- **CMMS** — Computerized Maintenance Management System. The maintenance software for tickets and history.\n\n- **PM** — Preventive Maintenance. Planned checks to prevent failure.\n\n- **LOTO** — Lockout/Tagout. A safety method to isolate energy.\n\n- **RMS** — Root Mean Square. The standard overall vibration level.\n\n- **Priority** — The urgency of a ticket set by the team.\n\n- **Handoff** — A clear update that shares status, data, and the next step.\n\n- **Next step** — The specific action you or another person does after this.\n{% /term_cards %}\n\n---\n\n## Day flow for this PM\n\n{% day_flow title=\"A Typical 2-hour PM Window\" %}\n1. 08:00 — Open the CMMS ticket. Read limits and steps.\n\n2. 08:10 — Stage PPE and tools. Verify calibration dates.\n\n3. 08:20 — Apply LOTO if a guard must come off.\n\n4. 08:35 — Measure temperature and vibration. Check oil level and color.\n\n5. 09:10 — Enter data with units, date, time, and serial.\n\n6. 09:25 — Compare to limits. Decide close or escalate.\n\n7. 09:40 — Attach 2 photos. Write the handoff note.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Limits for P-104\" %}\nTemperature limit is 80°C.\n\nVibration limit is 7 mm/s RMS.\n\nRecord readings to one decimal place when possible.\n{% /callout %}\n\n## How to run the PM on Pump P-104\n\n{% scenario_walkthrough title=\"Run, Record, and Decide\" scenario=\"Monthly PM on Pump P-104\" %}\n1. Open the CMMS ticket. Read the PM checklist and limits.\n\n2. Verify instrument calibration dates. Do not use tools past due.\n\n3. Apply LOTO if you remove any guard or expose moving parts.\n\n4. Measure motor surface temperature. Record in °C with date and time.\n\n5. Measure overall vibration. Record in mm/s RMS with date and time.\n\n6. Check oil in the sight glass. Note level and color.\n\n7. Compare readings to limits. Add a note if out of spec.\n\n8. Attach at least 2 photos. Include the nameplate and the meter screen.\n\n9. Enter the asset serial number. Example: P104-2026.\n\n10. Close the ticket if within limits. Escalate in CMMS if not.\n{% /scenario_walkthrough %}\n\n### Example\n\nYou measure 72.4°C at 08:42 on the motor housing.\n\nYou measure 4.8 mm/s RMS at 08:45 on the pump bearing.\n\nYou see clear amber oil at mid-sight on the glass.\n\n### Ask\n\nWhat is the vibration limit for Pump P-104?\n\n---\n\n{% do_dont title=\"Data Quality and Safety\" %}\n**Do:**\n\n- Use units: °C and mm/s RMS.\n\n- Time-stamp readings, like 08:45.\n\n- Apply LOTO before removing guards.\n\n**Don't:**\n\n- Guess numbers or backfill times.\n\n- Skip the checklist steps.\n\n- Close the ticket without comparing to limits.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"Where do you find the temperature and vibration limits?\" %}\nYou find limits inside the CMMS PM checklist for Pump P-104.\n{% /checkpoint %}",
+            "description": "Day 1 Orientation Handbook page for a Maintenance Technician performing a pump PM, logging data in CMMS, and escalating issues at BlueStar Logistics Warehouse."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: CMMS Ticket — PM Pump Check",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://www.gofmx.com/wp-content/uploads/2019/11/mobile-preventive-maintenance-software-screenshot.png",
+                      "label": "P-104 temp limit is 80°C."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://www.gofmx.com/wp-content/uploads/2022/07/maintenance-management-software-illustration.svg",
+                      "label": "P-104 temp limit is 70°C."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://www.247software.com/hs-fs/hubfs/Images/2026_Website/Images/Reporting%20and%20Analytics.webp?width=2000&height=1448&name=Reporting%20and%20Analytics.webp",
+                      "label": "Ask Priya Shah for all limits."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://store.forneyonline.com/media/catalog/product/cache/b3d43c0983c61d9785cb739040658180/l/a/la-0525-08therm-30to120f-lg_2.jpg",
+                      "label": "Use °F for motor temperature."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://www.gofmx.com/wp-content/uploads/2022/07/maintenance-management-software-productivity-illustration.svg",
+                      "label": "Close ticket without limits check."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-6",
+                      "image": "https://www.gofmx.com/wp-content/uploads/2022/07/maintenance-management-software-visual-floorplan.svg",
+                      "label": "Record vibration in mm/s RMS."
+                    },
+                    {
+                      "id": "opt-7",
+                      "image": "https://m.media-amazon.com/images/I/31I39vIhDtL.jpg",
+                      "label": "Record vibration in inches/second peak."
+                    },
+                    {
+                      "id": "opt-8",
+                      "image": "https://store.forneyonline.com/media/catalog/category/category-lab-therm-concretetherm-sm.jpg",
+                      "label": "Only record temperature units."
+                    },
+                    {
+                      "id": "opt-9",
+                      "image": "https://m.media-amazon.com/images/I/31I39vIhDtL.jpg",
+                      "label": "Use dB for vibration level."
+                    },
+                    {
+                      "id": "opt-10",
+                      "image": "https://www.zapium.com/wp-content/themes/fieldtitan/assets/layouts/img/bemifits/thumb4.webp",
+                      "label": "Skip RMS when busy."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-6"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-11",
+                      "image": "https://www.gofmx.com/wp-content/uploads/2019/11/mobile-preventive-maintenance-software-screenshot.png",
+                      "label": "Find PM limits in the CMMS checklist."
+                    },
+                    {
+                      "id": "opt-12",
+                      "image": "https://www.gofmx.com/wp-content/uploads/2022/07/maintenance-management-software-illustration.svg",
+                      "label": "Find limits on a wall poster."
+                    },
+                    {
+                      "id": "opt-13",
+                      "image": "https://cdn.prod.website-files.com/65ae6673d2c6ecb99ee249d1/669513f031e02a036bcbd24c_Share%20Workl.webp",
+                      "label": "Carlos emails limits daily."
+                    },
+                    {
+                      "id": "opt-14",
+                      "image": "https://www.gofmx.com/wp-content/uploads/2022/07/maintenance-management-software-productivity-illustration.svg",
+                      "label": "Limits are not required."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-11"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Read the question. Pick the one correct fact from the page."
+            },
+            "description": "You check quick facts from the page you just read. Answer by recalling one clear fact. You can view the description in the side panel."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort PM Pump Check: Record or Escalate",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-record",
+                  "name": "Recordable data",
+                  "color": "#125B7F",
+                  "bgColor": "#E6F5FB",
+                  "borderColor": "#9AD3E6",
+                  "description": "You capture this data in the CMMS with units, date, time, and serial."
+                },
+                {
+                  "id": "bin-escalate",
+                  "name": "Escalation triggers",
+                  "color": "#7F1D1D",
+                  "bgColor": "#FDEAEA",
+                  "borderColor": "#F5B5B5",
+                  "description": "You escalate in CMMS when this limit is exceeded or risk appears."
+                },
+                {
+                  "id": "task-3-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-tempC",
+                  "name": "motor surface temperature in °C",
+                  "binId": "bin-record",
+                  "image": "https://geneq.com/materials-testing/image/cache/catalog/Produits/Geneq/site_web-228x228.jpg"
+                },
+                {
+                  "id": "item-vibRMS",
+                  "name": "vibration in mm/s RMS",
+                  "binId": "bin-record",
+                  "image": "https://m.media-amazon.com/images/I/31I39vIhDtL.jpg"
+                },
+                {
+                  "id": "item-oil-sight",
+                  "name": "oil level and color in the sight glass",
+                  "binId": "bin-record",
+                  "image": "https://fanovo.com/wp-content/uploads/SS-sight-glass-1.jpg"
+                },
+                {
+                  "id": "item-serial",
+                  "name": "asset serial number P104-2026",
+                  "binId": "bin-record",
+                  "image": "https://elsmar.com/elsmarqualityforum/attachments/schermata-2022-05-03-alle-10-37-55-png.28835/"
+                },
+                {
+                  "id": "item-photos",
+                  "name": "attach at least 2 photos",
+                  "binId": "bin-record",
+                  "image": "https://alignops.com/hs-fs/hubfs/Barrett%20Paving%20Manages%20Trucking%20Efficiently%20With%20Virtual%20Shift%20Tickets.png?width=960&length=960&name=Barrett%20Paving%20Manages%20Trucking%20Efficiently%20With%20Virtual%20Shift%20Tickets.png"
+                },
+                {
+                  "id": "item-temp-limit",
+                  "name": "temperature over 80°C on P-104",
+                  "binId": "bin-escalate",
+                  "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq"
+                },
+                {
+                  "id": "item-vib-limit",
+                  "name": "vibration over 7 mm/s RMS on P-104",
+                  "binId": "bin-escalate",
+                  "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq"
+                },
+                {
+                  "id": "task-3-item-8",
+                  "name": "Use **CMMS** ticket and follow the checklist.",
+                  "binId": "bin-escalate",
+                  "image": "pump nameplate with serial number"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "This keeps work clear. Sort what you record versus what makes you escalate."
+            },
+            "description": "You sort each item into the right bin. This builds your judgment. You use only the PM checklist facts you just read."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Bench Tech: Test, Log, Escalate — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 10,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Responds to each cue. Accepts gentle guidance."
+                },
+                {
+                  "id": "r2",
+                  "key": "units",
+                  "weight": 1,
+                  "description": "Says °C for temperature and mm/s **RMS** for vibration."
+                },
+                {
+                  "id": "r3",
+                  "key": "location",
+                  "weight": 1,
+                  "description": "Says limits and steps are in the **CMMS** PM checklist."
+                },
+                {
+                  "id": "r4",
+                  "key": "cal",
+                  "weight": 1,
+                  "description": "States instruments had a valid calibration sticker."
+                },
+                {
+                  "id": "r5",
+                  "key": "escalate",
+                  "weight": 1,
+                  "description": "Says to escalate in **CMMS** if out of spec."
+                }
+              ],
+              "persona": {
+                "name": "Maintenance Supervisor on radio",
+                "role": "Maintenance Supervisor",
+                "style": "Friendly, calm coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                "voice": {
+                  "energy": "low",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "SAz9YHcvj6GT2YYXdXww"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, this is your supervisor on radio. Quick PM wrap-up for Pump P-104.",
+                "setting": "Radio check-in right after you finish the PM steps and log data in the **CMMS** ticket.",
+                "summary": "You report your PM results for Pump P-104 at BlueStar Logistics Warehouse. You use **CMMS** means Computerized Maintenance Management System. You follow the PM checklist. You share readings, units, and what you did next."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State temperature and vibration with units",
+                  "description": "You state the motor temperature in °C and vibration in mm/s **RMS**.",
+                  "completionSignal": "Learner says both values with units."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State where limits and steps are found",
+                  "description": "You say you found limits and steps in the **CMMS** PM checklist for Pump P-104.",
+                  "completionSignal": "Learner names the **CMMS** PM checklist."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Confirm instruments were in calibration",
+                  "description": "You say you checked the calibration sticker and it was in date before measuring.",
+                  "completionSignal": "Learner confirms calibration in date."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State that you escalated in CMMS if out of spec",
+                  "description": "You say you escalate in **CMMS** when a value is over the limit.",
+                  "completionSignal": "Learner states escalate in **CMMS** if out of spec."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Friendly radio check-in with your Maintenance Supervisor after a PM on Pump P-104. You recall key facts and close the **CMMS** ticket the right way."
+          }
+        ],
+        "description": "You learn how to run a PM on a pump, record readings, and close the CMMS ticket."
+      },
+      {
+        "goal": "Follow PM steps, capture data, and communicate issues clearly.",
+        "name": "CMMS Ticket: PM Pump Check",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Bench Tech: Test, Log, Escalate — CMMS Ticket: PM Pump Check",
+            "markdown": "## Welcome to BlueStar Logistics Warehouse — Bench Tech Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Maintenance Technician\" purpose=\"Keep pumps reliable with careful PM and clear records in CMMS\" %}\nYou work at BlueStar Logistics Warehouse in the maintenance shop.\n\nYou report to Team Lead Carlos Rivera.\n\nYou partner with Reliability Engineer Priya Shah.\n{% /role_snapshot %}\n\nYou protect uptime. You catch small problems early.\n\nYou use **CMMS** means Computerized Maintenance Management System.\n\nYou follow **PM** means Preventive Maintenance steps to keep the pump healthy.\n\n---\n\n## Why this task matters\n\nMissed checks can cause downtime and safety risk.\n\nThis PM keeps pump P-104 working and safe.\n\nYou use data to decide the next step.\n\n{% stat label=\"PM Interval\" value=\"30 days\" trend=\"up\" /%}\n\n{% spotlight title=\"Your Goal\" eyebrow=\"Focus first\" %}\nFinish the CMMS Ticket: PM Pump Check for Pump P-104 today.\n\nRecord complete, accurate readings with units, date, time, and serial.\n\nClose the ticket or escalate if limits are exceeded.\n{% /spotlight %}\n\n## What you will use and record\n\nYou open the **CMMS** ticket and read the checklist.\n\nYou confirm **priority** means how urgent the work is.\n\nYou prepare **LOTO** means Lockout/Tagout before removing guards.\n\nYou verify tools are in date.\n\nYou check the calibration sticker month and year.\n\nYou do not use expired tools.\n\n- You measure motor surface temperature in °C.\n\n- You measure vibration in mm/s **RMS** means Root Mean Square.\n\n- You check oil level and color in the sight glass.\n\n- You note the asset serial, for example “SN: P104-2026”.\n\n{% term_cards title=\"Key Terms\" %}\n- **CMMS** — Computerized Maintenance Management System. The maintenance software for tickets and history.\n\n- **PM** — Preventive Maintenance. Planned checks to prevent failure.\n\n- **LOTO** — Lockout/Tagout. A safety method to isolate energy.\n\n- **RMS** — Root Mean Square. The standard overall vibration level.\n\n- **Priority** — The urgency of a ticket set by the team.\n\n- **Handoff** — A clear update that shares status, data, and the next step.\n\n- **Next step** — The specific action you or another person does after this.\n{% /term_cards %}\n\n---\n\n## Day flow for this PM\n\n{% day_flow title=\"A Typical 2-hour PM Window\" %}\n1. 08:00 — Open the CMMS ticket. Read limits and steps.\n\n2. 08:10 — Stage PPE and tools. Verify calibration dates.\n\n3. 08:20 — Apply LOTO if a guard must come off.\n\n4. 08:35 — Measure temperature and vibration. Check oil level and color.\n\n5. 09:10 — Enter data with units, date, time, and serial.\n\n6. 09:25 — Compare to limits. Decide close or escalate.\n\n7. 09:40 — Attach 2 photos. Write the handoff note.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Limits for P-104\" %}\nTemperature limit is 80°C.\n\nVibration limit is 7 mm/s RMS.\n\nRecord readings to one decimal place when possible.\n{% /callout %}\n\n## How to run the PM on Pump P-104\n\n{% scenario_walkthrough title=\"Run, Record, and Decide\" scenario=\"Monthly PM on Pump P-104\" %}\n1. Open the CMMS ticket. Read the PM checklist and limits.\n\n2. Verify instrument calibration dates. Do not use tools past due.\n\n3. Apply LOTO if you remove any guard or expose moving parts.\n\n4. Measure motor surface temperature. Record in °C with date and time.\n\n5. Measure overall vibration. Record in mm/s RMS with date and time.\n\n6. Check oil in the sight glass. Note level and color.\n\n7. Compare readings to limits. Add a note if out of spec.\n\n8. Attach at least 2 photos. Include the nameplate and the meter screen.\n\n9. Enter the asset serial number. Example: P104-2026.\n\n10. Close the ticket if within limits. Escalate in CMMS if not.\n{% /scenario_walkthrough %}\n\n### Example\n\nYou measure 72.4°C at 08:42 on the motor housing.\n\nYou measure 4.8 mm/s RMS at 08:45 on the pump bearing.\n\nYou see clear amber oil at mid-sight on the glass.\n\n### Ask\n\nWhat is the vibration limit for Pump P-104?\n\n---\n\n{% do_dont title=\"Data Quality and Safety\" %}\n**Do:**\n\n- Use units: °C and mm/s RMS.\n\n- Time-stamp readings, like 08:45.\n\n- Apply LOTO before removing guards.\n\n**Don't:**\n\n- Guess numbers or backfill times.\n\n- Skip the checklist steps.\n\n- Close the ticket without comparing to limits.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"Where do you find the temperature and vibration limits?\" %}\nYou find limits inside the CMMS PM checklist for Pump P-104.\n{% /checkpoint %}",
+            "description": "Day 1 Orientation Handbook page for a Maintenance Technician performing a pump PM, logging data in CMMS, and escalating issues at BlueStar Logistics Warehouse."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: CMMS Ticket — PM Pump Check",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://www.gofmx.com/wp-content/uploads/2019/11/mobile-preventive-maintenance-software-screenshot.png",
+                      "label": "P-104 temp limit is 80°C."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://www.gofmx.com/wp-content/uploads/2022/07/maintenance-management-software-illustration.svg",
+                      "label": "P-104 temp limit is 70°C."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://www.247software.com/hs-fs/hubfs/Images/2026_Website/Images/Reporting%20and%20Analytics.webp?width=2000&height=1448&name=Reporting%20and%20Analytics.webp",
+                      "label": "Ask Priya Shah for all limits."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://store.forneyonline.com/media/catalog/product/cache/b3d43c0983c61d9785cb739040658180/l/a/la-0525-08therm-30to120f-lg_2.jpg",
+                      "label": "Use °F for motor temperature."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://www.gofmx.com/wp-content/uploads/2022/07/maintenance-management-software-productivity-illustration.svg",
+                      "label": "Close ticket without limits check."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-6",
+                      "image": "https://www.gofmx.com/wp-content/uploads/2022/07/maintenance-management-software-visual-floorplan.svg",
+                      "label": "Record vibration in mm/s RMS."
+                    },
+                    {
+                      "id": "opt-7",
+                      "image": "https://m.media-amazon.com/images/I/31I39vIhDtL.jpg",
+                      "label": "Record vibration in inches/second peak."
+                    },
+                    {
+                      "id": "opt-8",
+                      "image": "https://store.forneyonline.com/media/catalog/category/category-lab-therm-concretetherm-sm.jpg",
+                      "label": "Only record temperature units."
+                    },
+                    {
+                      "id": "opt-9",
+                      "image": "https://m.media-amazon.com/images/I/31I39vIhDtL.jpg",
+                      "label": "Use dB for vibration level."
+                    },
+                    {
+                      "id": "opt-10",
+                      "image": "https://www.zapium.com/wp-content/themes/fieldtitan/assets/layouts/img/bemifits/thumb4.webp",
+                      "label": "Skip RMS when busy."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-6"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-11",
+                      "image": "https://www.gofmx.com/wp-content/uploads/2019/11/mobile-preventive-maintenance-software-screenshot.png",
+                      "label": "Find PM limits in the CMMS checklist."
+                    },
+                    {
+                      "id": "opt-12",
+                      "image": "https://www.gofmx.com/wp-content/uploads/2022/07/maintenance-management-software-illustration.svg",
+                      "label": "Find limits on a wall poster."
+                    },
+                    {
+                      "id": "opt-13",
+                      "image": "https://cdn.prod.website-files.com/65ae6673d2c6ecb99ee249d1/669513f031e02a036bcbd24c_Share%20Workl.webp",
+                      "label": "Carlos emails limits daily."
+                    },
+                    {
+                      "id": "opt-14",
+                      "image": "https://www.gofmx.com/wp-content/uploads/2022/07/maintenance-management-software-productivity-illustration.svg",
+                      "label": "Limits are not required."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-11"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Read the question. Pick the one correct fact from the page."
+            },
+            "description": "You check quick facts from the page you just read. Answer by recalling one clear fact. You can view the description in the side panel."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort PM Pump Check: Record or Escalate",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-record",
+                  "name": "Recordable data",
+                  "color": "#125B7F",
+                  "bgColor": "#E6F5FB",
+                  "borderColor": "#9AD3E6",
+                  "description": "You capture this data in the CMMS with units, date, time, and serial."
+                },
+                {
+                  "id": "bin-escalate",
+                  "name": "Escalation triggers",
+                  "color": "#7F1D1D",
+                  "bgColor": "#FDEAEA",
+                  "borderColor": "#F5B5B5",
+                  "description": "You escalate in CMMS when this limit is exceeded or risk appears."
+                },
+                {
+                  "id": "task-3-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-tempC",
+                  "name": "motor surface temperature in °C",
+                  "binId": "bin-record",
+                  "image": "https://geneq.com/materials-testing/image/cache/catalog/Produits/Geneq/site_web-228x228.jpg"
+                },
+                {
+                  "id": "item-vibRMS",
+                  "name": "vibration in mm/s RMS",
+                  "binId": "bin-record",
+                  "image": "https://m.media-amazon.com/images/I/31I39vIhDtL.jpg"
+                },
+                {
+                  "id": "item-oil-sight",
+                  "name": "oil level and color in the sight glass",
+                  "binId": "bin-record",
+                  "image": "https://fanovo.com/wp-content/uploads/SS-sight-glass-1.jpg"
+                },
+                {
+                  "id": "item-serial",
+                  "name": "asset serial number P104-2026",
+                  "binId": "bin-record",
+                  "image": "https://elsmar.com/elsmarqualityforum/attachments/schermata-2022-05-03-alle-10-37-55-png.28835/"
+                },
+                {
+                  "id": "item-photos",
+                  "name": "attach at least 2 photos",
+                  "binId": "bin-record",
+                  "image": "https://alignops.com/hs-fs/hubfs/Barrett%20Paving%20Manages%20Trucking%20Efficiently%20With%20Virtual%20Shift%20Tickets.png?width=960&length=960&name=Barrett%20Paving%20Manages%20Trucking%20Efficiently%20With%20Virtual%20Shift%20Tickets.png"
+                },
+                {
+                  "id": "item-temp-limit",
+                  "name": "temperature over 80°C on P-104",
+                  "binId": "bin-escalate",
+                  "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq"
+                },
+                {
+                  "id": "item-vib-limit",
+                  "name": "vibration over 7 mm/s RMS on P-104",
+                  "binId": "bin-escalate",
+                  "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq"
+                },
+                {
+                  "id": "task-3-item-8",
+                  "name": "Use **CMMS** ticket and follow the checklist.",
+                  "binId": "bin-escalate",
+                  "image": "pump nameplate with serial number"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "This keeps work clear. Sort what you record versus what makes you escalate."
+            },
+            "description": "You sort each item into the right bin. This builds your judgment. You use only the PM checklist facts you just read."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Bench Tech: Test, Log, Escalate — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 10,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Responds to each cue. Accepts gentle guidance."
+                },
+                {
+                  "id": "r2",
+                  "key": "units",
+                  "weight": 1,
+                  "description": "Says °C for temperature and mm/s **RMS** for vibration."
+                },
+                {
+                  "id": "r3",
+                  "key": "location",
+                  "weight": 1,
+                  "description": "Says limits and steps are in the **CMMS** PM checklist."
+                },
+                {
+                  "id": "r4",
+                  "key": "cal",
+                  "weight": 1,
+                  "description": "States instruments had a valid calibration sticker."
+                },
+                {
+                  "id": "r5",
+                  "key": "escalate",
+                  "weight": 1,
+                  "description": "Says to escalate in **CMMS** if out of spec."
+                }
+              ],
+              "persona": {
+                "name": "Maintenance Supervisor on radio",
+                "role": "Maintenance Supervisor",
+                "style": "Friendly, calm coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                "voice": {
+                  "energy": "low",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "SAz9YHcvj6GT2YYXdXww"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, this is your supervisor on radio. Quick PM wrap-up for Pump P-104.",
+                "setting": "Radio check-in right after you finish the PM steps and log data in the **CMMS** ticket.",
+                "summary": "You report your PM results for Pump P-104 at BlueStar Logistics Warehouse. You use **CMMS** means Computerized Maintenance Management System. You follow the PM checklist. You share readings, units, and what you did next."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State temperature and vibration with units",
+                  "description": "You state the motor temperature in °C and vibration in mm/s **RMS**.",
+                  "completionSignal": "Learner says both values with units."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State where limits and steps are found",
+                  "description": "You say you found limits and steps in the **CMMS** PM checklist for Pump P-104.",
+                  "completionSignal": "Learner names the **CMMS** PM checklist."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Confirm instruments were in calibration",
+                  "description": "You say you checked the calibration sticker and it was in date before measuring.",
+                  "completionSignal": "Learner confirms calibration in date."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State that you escalated in CMMS if out of spec",
+                  "description": "You say you escalate in **CMMS** when a value is over the limit.",
+                  "completionSignal": "Learner states escalate in **CMMS** if out of spec."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Friendly radio check-in with your Maintenance Supervisor after a PM on Pump P-104. You recall key facts and close the **CMMS** ticket the right way."
+          }
+        ],
+        "description": "You learn how to run a PM on a pump, record readings, and close the CMMS ticket."
+      }
+    ],
+    "session": {
+      "goal": "Build confidence with setup, measurement, documentation, and simple troubleshooting handoffs.",
+      "name": "Bench Tech: Test, Log, Escalate",
+      "role": "Technicians and Engineering Technologists",
+      "cluster": "Engineering & Technical",
+      "description": "You practice safe test setup, data logging, and clear handoffs for an entry-level engineering tech role."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T18:06:49.556Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Set up safely, take correct readings, and log results for traceability.",
+          "name": "Electrical Bench Setup & DMM Basics",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Bench Tech: Electrical Bench Setup & DMM Basics at RiverTech Labs",
+              "markdown": "## Bench Tech: Electrical Bench Setup & DMM Basics at RiverTech Labs\n\n{% stat label=\"Session Goal\" value=\"Set up, measure, document\" trend=\"up\" /%}\n\nYou work as a Bench Technician at RiverTech Labs in Bay 3.\nYou support engineers by testing and recording accurate data.\nThis handbook prepares you for Day 1.\n\n{% role_snapshot title=\"Your Role\" role=\"Bench Technician\" purpose=\"Test, measure, and log results for engineers\" %}\nAt RiverTech Labs, you report to Senior Engineer Maya Patel.\nYour shift lead is Team Lead Carlos Rivera.\nYou help the team make safe, correct decisions using traceable data.\n{% /role_snapshot %}\n\n---\n\n## Why this task matters\n\nSafe setup protects you and the hardware.\nCorrect readings guide engineering choices.\nClear notes let others repeat and trust the work.\n\n**LOTO** means Lockout Tagout. You prevent power from being turned on.\n**ESD** means Electrostatic Discharge control. You drain static so boards stay safe.\n**DMM** means Digital Multimeter. You measure voltage, current, and resistance.\n**DC** means Direct Current. It flows in one direction only.\n**Spec** means required target range. It comes from the work order.\n**Priority** means what you do first based on safety and deadlines.\n**Handoff** means a clear update to the next person with data and next steps.\n\n{% term_cards title=\"Key Bench Terms\" %}\n- **LOTO** — Lockout Tagout. You lock and tag a power source so it stays off.\n- **ESD** — Electrostatic Discharge control. You use a mat and wrist strap to protect boards.\n- **DMM** — Digital Multimeter. A handheld tool that measures electrical values.\n- **DC** — Direct Current. A steady voltage that does not change direction.\n- **Spec** — Required target range from the work order.\n- **Priority** — The order to do tasks based on risk and time.\n- **Handoff** — A short, factual status with data, photos, and next steps.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Image: DMM measuring DC voltage\" %}\nImage reference: https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/4/2/8/01_Multimeter_Tutorial-02.jpg\n{% /callout %}\n\n## A typical test moment\n\nYou start at 8:00 AM and review the work order for 10 minutes.\nYou check the drawing revision, like Rev C, before you touch parts.\nYou plan the **priority** steps and set a safe pace.\n\n{% day_flow title=\"Morning Flow at the Bench\" %}\n1. 08:00 — Open ticket, read acceptance criteria and safety notes.\n2. 08:10 — Do **LOTO** if any live panel is near your area.\n3. 08:15 — Set up **ESD** mat and clip your **ESD** wrist strap.\n4. 08:20 — Check **DMM** calibration sticker. Due date must be in the future.\n5. 08:25 — Verify wiring against the schematic. Use the latest revision.\n6. 08:30 — Set **DMM** to DC volts. Confirm range before probing.\n{% /day_flow %}\n\n---\n\n## Example: Measure 5 V DC and 100 Ω, then log\n\nYou must confirm 5 V DC on a test board pad TP1.\nYou must confirm 100 Ω on resistor R5 with power off.\nYou record both results in the ticket.\n\n{% scenario_walkthrough title=\"Step-by-step Procedure\" scenario=\"Board voltage and resistor check\" %}\n1. Read the work order. Note 5.00 V ±0.10 V and 100 Ω ±5% as the **spec**.\n2. Apply **LOTO** if a panel feeds your bench. Place the red tag.\n3. Set up **ESD** mat and wear the **ESD** wrist strap.\n4. Check **DMM** calibration sticker. Example: due 2026-12-31.\n5. Set **DMM** to DC V, 20 V range. Red probe to TP1, black probe to ground.\n6. Read voltage. Example: 4.98 V. Compare to the **spec**.\n7. Power off. Wait 10 seconds. Set **DMM** to Ω mode.\n8. Measure R5. Example: 99.6 Ω. Compare to the **spec**.\n9. Log values with units, date, 09:15 time, board serial S/N 3421, and drawing Rev C.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Probe and Range Choices\" %}\n**Do:**\n- Set the **DMM** to the correct mode and range before touching probes.\n- Remove power before measuring resistance.\n- Use the schematic to pick safe test points.\n\n**Don't:**\n- Jump to the highest range without reason.\n- Measure resistance with power on.\n- Skip the calibration sticker check.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Stop and escalate\" %}\nIf a reading is out of **spec**, stop and escalate to Senior Engineer Maya Patel or Team Lead Carlos Rivera.\nDo not keep testing until they respond.\nAttach a photo labeled with S/N and step number.\n{% /callout %}\n\n## How to write a clear handoff\n\nWrite one short paragraph.\nInclude what you tested, results, and next step.\nAdd 1 photo if it helps.\n\nExample: \"TP1 measured 4.98 V DC at 09:15 on S/N 3421, Rev C. R5 measured 99.6 Ω with power off. Both meet **spec**. Ready for firmware step.\"\n\n{% checkpoint title=\"Quick Check\" prompt=\"What mode do you set on the DMM to check DC voltage?\" %}\nAnswer on your own before you look back.\n{% /checkpoint %}\n\n{% callout type=\"success\" title=\"Image: ESD wrist strap and mat\" %}\nImage reference: https://elimstat.com/wp-content/uploads/2015/09/Common-Point-Ground-for-ESD-Wrist-Strap.jpg\n{% /callout %}\n\n{% cta href=\"#practice\" label=\"Continue to practice\" /%}",
+              "description": "Day 1 handbook for an entry-level Bench Technician covering safe setup, DMM basics, measuring 5 V DC and 100 Ω, logging with traceability, and clear handoffs."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Quick Pop Quiz: Bench Setup & DMM Basics",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s1o1",
+                        "image": "https://toolsweek.com/storage/2023/12/image-43-12.jpg",
+                        "label": "Set DMM to DC volts for DC checks."
+                      },
+                      {
+                        "id": "s1o2",
+                        "image": "https://www.timeelectronics.com/ate-bench-calibrators-multimeters/image/s/5065-65-digit-multimeter/5065-digital-multimeter_front.webp",
+                        "label": "Set DMM to AC volts for DC checks."
+                      },
+                      {
+                        "id": "s1o3",
+                        "image": "https://cdn.create.vista.com/api/media/small/152094038/stock-photo-doctors-working-at-testing-laboratory",
+                        "label": "Ask facilities to choose your DMM mode."
+                      },
+                      {
+                        "id": "s1o4",
+                        "image": "https://toolsweek.com/storage/2023/12/image-43-11.jpg",
+                        "label": "Use the highest DMM range by default."
+                      },
+                      {
+                        "id": "s1o5",
+                        "image": "https://toolsweek.com/storage/2023/12/image-43-9.jpg",
+                        "label": "Skip the mode step to save time."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s1o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s2o1",
+                        "image": "https://images.thdstatic.com/productImages/113293da35c2408390dca6c13c1923df/svn/automation-systems-interconnect-other-parts-accessories-asi328003-64_600.jpg",
+                        "label": "Remove power before measuring resistance."
+                      },
+                      {
+                        "id": "s2o2",
+                        "image": "https://progressiveautomations.com/cdn/shop/articles/custom-manufacturing_23984f81-72b0-4b53-84fb-bfdd4c080434.jpg?v=1631876822&width=1100",
+                        "label": "Measure resistance with power on."
+                      },
+                      {
+                        "id": "s2o3",
+                        "image": "https://cdn.create.vista.com/api/media/small/483155202/stock-photo-smiling-african-american-scientist-protective-goggles-looking-camera-microscope-lab",
+                        "label": "Only software team removes power."
+                      },
+                      {
+                        "id": "s2o4",
+                        "image": "https://i1.wp.com/uploads-ssl.webflow.com/5e4c4a3ffa444d333b501251/5e56f869e42784d580c29522_Untitled%20presentation.png?strip=all",
+                        "label": "Turn power up, then check ohms."
+                      },
+                      {
+                        "id": "s2o5",
+                        "image": "https://i0.wp.com/uploads-ssl.webflow.com/5e4c4a3ffa444d333b501251/5e56f869e42784d580c29522_Untitled%20presentation.png?strip=all",
+                        "label": "Wait 10 seconds after power off."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s2o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s3o1",
+                        "image": "https://images.template.net/417446/Change-Log-Template-edit-online.png",
+                        "label": "Leads: Maya Patel and Carlos Rivera."
+                      },
+                      {
+                        "id": "s3o2",
+                        "image": "https://cdn.create.vista.com/api/media/small/152094038/stock-photo-doctors-working-at-testing-laboratory",
+                        "label": "Leads: HR and Facilities."
+                      },
+                      {
+                        "id": "s3o3",
+                        "image": "https://controls-group.com/wp-content/uploads/2023/05/32-C0330-with-core-clamping-device-32-C0331.webp",
+                        "label": "Leads: Supplier QA team."
+                      },
+                      {
+                        "id": "s3o4",
+                        "image": "https://cdn.create.vista.com/api/media/small/483155202/stock-photo-smiling-african-american-scientist-protective-goggles-looking-camera-microscope-lab",
+                        "label": "Leads: Field sales managers."
+                      },
+                      {
+                        "id": "s3o5",
+                        "image": "https://cdn.create.vista.com/api/media/small/152094038/stock-photo-doctors-working-at-testing-laboratory",
+                        "label": "Leads: Night shift janitors."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s3o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Tip: Look at bold key terms like **LOTO**, **ESD**, and **DMM** in the side panel."
+              },
+              "description": "You check safety, mode, and logging. Pick the one correct answer in each stage. You can look at the side panel anytime."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Actions: Safety steps vs Measurement steps",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_safety",
+                    "name": "Safety steps",
+                    "color": "#B71C1C",
+                    "bgColor": "#FFEBEE",
+                    "borderColor": "#EF9A9A",
+                    "description": "Actions you do to protect people and hardware before tests."
+                  },
+                  {
+                    "id": "bin_measure",
+                    "name": "Measurement steps",
+                    "color": "#1A237E",
+                    "bgColor": "#E8EAF6",
+                    "borderColor": "#9FA8DA",
+                    "description": "Actions you do to set the DMM and take readings."
+                  },
+                  {
+                    "id": "task-1-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_loto",
+                    "name": "LOTO",
+                    "binId": "bin_safety",
+                    "image": "https://cdn.document360.io/e3e6d4bd-783c-404a-ae48-078db5956f3f/Images/Documentation/Loti%20-%20Red%20Tag.webp"
+                  },
+                  {
+                    "id": "item_esd_mat_wrist",
+                    "name": "ESD mat and ESD wrist strap",
+                    "binId": "bin_safety",
+                    "image": "https://elimstat.com/wp-content/uploads/2015/09/Common-Point-Ground-for-ESD-Wrist-Strap.jpg"
+                  },
+                  {
+                    "id": "item_cal_sticker",
+                    "name": "DMM calibration sticker is in date",
+                    "binId": "bin_safety",
+                    "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1"
+                  },
+                  {
+                    "id": "item_set_dc_volts",
+                    "name": "Set DMM to DC volts",
+                    "binId": "bin_measure",
+                    "image": "https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/4/2/8/01_Multimeter_Tutorial-02.jpg"
+                  },
+                  {
+                    "id": "item_remove_power_res",
+                    "name": "Remove power before measuring resistance",
+                    "binId": "bin_measure",
+                    "image": "https://www.hioki.com/themes/hioki/images/global/learning/methods/resistance-measurement-methods-img-01.jpg"
+                  },
+                  {
+                    "id": "item_compare_spec",
+                    "name": "Compare readings to the acceptance criteria in the work order",
+                    "binId": "bin_measure",
+                    "image": "https://hub-cdn.s3.us-east-1.amazonaws.com/images/resource-center/article-img/best-practices-for-reporting-and-documenting-industrial-equipment-issues.webp"
+                  },
+                  {
+                    "id": "item_stop_escalate",
+                    "name": "Stop and escalate if out of spec",
+                    "binId": "bin_measure",
+                    "image": "https://hub-cdn.s3.us-east-1.amazonaws.com/images/resource-center/article-img/best-practices-for-reporting-and-documenting-industrial-equipment-issues.webp"
+                  },
+                  {
+                    "id": "task-1-item-8",
+                    "name": "Safety first steps include **LOTO** and **ESD**.",
+                    "binId": "bin_measure",
+                    "image": "bench power supply with leads"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each action into the right bin.",
+                  "emptyStateMessage": "No items left. Nice work."
+                },
+                "helpTip": "You use the description panel if you need help. You sort with confidence."
+              },
+              "description": "You build safe habits. You sort actions into clear bins. You learn the flow."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Bench Tech: Test, Log, Escalate — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner makes a clear attempt on each turn."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "calibration",
+                    "weight": 1,
+                    "description": "States the **DMM** calibration sticker is valid."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "resistance_safety",
+                    "weight": 1,
+                    "description": "States power is off and mentions the 10 second wait."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "traceability",
+                    "weight": 1,
+                    "description": "Reports 4.98 V **DC**, 99.6 Ω, time 09:15, S/N 3421, Rev C."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "escalation",
+                    "weight": 1,
+                    "description": "Says to stop and escalate to Maya Patel or Carlos Rivera."
+                  }
+                ],
+                "persona": {
+                  "name": "Senior Technician",
+                  "role": "Senior technician on chat at RiverTech Labs Bay 3",
+                  "style": "Warm coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Praise small wins.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey there. I’m here to help with your ticket handoff. We will keep it short and clear.",
+                  "setting": "RiverTech Labs, Bay 3. Chat handoff to a senior tech after measurements.",
+                  "summary": "You just measured 5 V **DC** at TP1 and 100 Ω at R5. You used safe setup and the right **DMM** modes. Now you report results with units and traceable notes."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj1",
+                    "label": "State DMM calibration check",
+                    "description": "State that you verified **DMM** calibration.",
+                    "completionSignal": "Learner says the **DMM** calibration sticker is in date."
+                  },
+                  {
+                    "id": "obj2",
+                    "label": "State safe resistance step",
+                    "description": "State that you removed power before resistance.",
+                    "completionSignal": "Learner says power was off before measuring resistance and waited 10 seconds."
+                  },
+                  {
+                    "id": "obj3",
+                    "label": "State results with traceability",
+                    "description": "State voltage and resistance with units and serial number.",
+                    "completionSignal": "Learner reports 4.98 V **DC**, 99.6 Ω, S/N 3421, Rev C, and time 09:15."
+                  },
+                  {
+                    "id": "obj4",
+                    "label": "State out-of-spec action",
+                    "description": "State what you will do if out of spec.",
+                    "completionSignal": "Learner says stop and escalate to Maya Patel or Carlos Rivera."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short coaching chat to practice reporting a 5 V and 100 Ω check with safe setup, clear data, and next steps."
+            }
+          ],
+          "description": "You learn safe setup, use a DMM, and record voltage and resistance with clear notes."
+        },
+        {
+          "goal": "Follow PM steps, capture data, and communicate issues clearly.",
+          "name": "CMMS Ticket: PM Pump Check",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Bench Tech: Test, Log, Escalate — CMMS Ticket: PM Pump Check",
+              "markdown": "## Welcome to BlueStar Logistics Warehouse — Bench Tech Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Maintenance Technician\" purpose=\"Keep pumps reliable with careful PM and clear records in CMMS\" %}\nYou work at BlueStar Logistics Warehouse in the maintenance shop.\n\nYou report to Team Lead Carlos Rivera.\n\nYou partner with Reliability Engineer Priya Shah.\n{% /role_snapshot %}\n\nYou protect uptime. You catch small problems early.\n\nYou use **CMMS** means Computerized Maintenance Management System.\n\nYou follow **PM** means Preventive Maintenance steps to keep the pump healthy.\n\n---\n\n## Why this task matters\n\nMissed checks can cause downtime and safety risk.\n\nThis PM keeps pump P-104 working and safe.\n\nYou use data to decide the next step.\n\n{% stat label=\"PM Interval\" value=\"30 days\" trend=\"up\" /%}\n\n{% spotlight title=\"Your Goal\" eyebrow=\"Focus first\" %}\nFinish the CMMS Ticket: PM Pump Check for Pump P-104 today.\n\nRecord complete, accurate readings with units, date, time, and serial.\n\nClose the ticket or escalate if limits are exceeded.\n{% /spotlight %}\n\n## What you will use and record\n\nYou open the **CMMS** ticket and read the checklist.\n\nYou confirm **priority** means how urgent the work is.\n\nYou prepare **LOTO** means Lockout/Tagout before removing guards.\n\nYou verify tools are in date.\n\nYou check the calibration sticker month and year.\n\nYou do not use expired tools.\n\n- You measure motor surface temperature in °C.\n\n- You measure vibration in mm/s **RMS** means Root Mean Square.\n\n- You check oil level and color in the sight glass.\n\n- You note the asset serial, for example “SN: P104-2026”.\n\n{% term_cards title=\"Key Terms\" %}\n- **CMMS** — Computerized Maintenance Management System. The maintenance software for tickets and history.\n\n- **PM** — Preventive Maintenance. Planned checks to prevent failure.\n\n- **LOTO** — Lockout/Tagout. A safety method to isolate energy.\n\n- **RMS** — Root Mean Square. The standard overall vibration level.\n\n- **Priority** — The urgency of a ticket set by the team.\n\n- **Handoff** — A clear update that shares status, data, and the next step.\n\n- **Next step** — The specific action you or another person does after this.\n{% /term_cards %}\n\n---\n\n## Day flow for this PM\n\n{% day_flow title=\"A Typical 2-hour PM Window\" %}\n1. 08:00 — Open the CMMS ticket. Read limits and steps.\n\n2. 08:10 — Stage PPE and tools. Verify calibration dates.\n\n3. 08:20 — Apply LOTO if a guard must come off.\n\n4. 08:35 — Measure temperature and vibration. Check oil level and color.\n\n5. 09:10 — Enter data with units, date, time, and serial.\n\n6. 09:25 — Compare to limits. Decide close or escalate.\n\n7. 09:40 — Attach 2 photos. Write the handoff note.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Limits for P-104\" %}\nTemperature limit is 80°C.\n\nVibration limit is 7 mm/s RMS.\n\nRecord readings to one decimal place when possible.\n{% /callout %}\n\n## How to run the PM on Pump P-104\n\n{% scenario_walkthrough title=\"Run, Record, and Decide\" scenario=\"Monthly PM on Pump P-104\" %}\n1. Open the CMMS ticket. Read the PM checklist and limits.\n\n2. Verify instrument calibration dates. Do not use tools past due.\n\n3. Apply LOTO if you remove any guard or expose moving parts.\n\n4. Measure motor surface temperature. Record in °C with date and time.\n\n5. Measure overall vibration. Record in mm/s RMS with date and time.\n\n6. Check oil in the sight glass. Note level and color.\n\n7. Compare readings to limits. Add a note if out of spec.\n\n8. Attach at least 2 photos. Include the nameplate and the meter screen.\n\n9. Enter the asset serial number. Example: P104-2026.\n\n10. Close the ticket if within limits. Escalate in CMMS if not.\n{% /scenario_walkthrough %}\n\n### Example\n\nYou measure 72.4°C at 08:42 on the motor housing.\n\nYou measure 4.8 mm/s RMS at 08:45 on the pump bearing.\n\nYou see clear amber oil at mid-sight on the glass.\n\n### Ask\n\nWhat is the vibration limit for Pump P-104?\n\n---\n\n{% do_dont title=\"Data Quality and Safety\" %}\n**Do:**\n\n- Use units: °C and mm/s RMS.\n\n- Time-stamp readings, like 08:45.\n\n- Apply LOTO before removing guards.\n\n**Don't:**\n\n- Guess numbers or backfill times.\n\n- Skip the checklist steps.\n\n- Close the ticket without comparing to limits.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"Where do you find the temperature and vibration limits?\" %}\nYou find limits inside the CMMS PM checklist for Pump P-104.\n{% /checkpoint %}",
+              "description": "Day 1 Orientation Handbook page for a Maintenance Technician performing a pump PM, logging data in CMMS, and escalating issues at BlueStar Logistics Warehouse."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: CMMS Ticket — PM Pump Check",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://www.gofmx.com/wp-content/uploads/2019/11/mobile-preventive-maintenance-software-screenshot.png",
+                        "label": "P-104 temp limit is 80°C."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://www.gofmx.com/wp-content/uploads/2022/07/maintenance-management-software-illustration.svg",
+                        "label": "P-104 temp limit is 70°C."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://www.247software.com/hs-fs/hubfs/Images/2026_Website/Images/Reporting%20and%20Analytics.webp?width=2000&height=1448&name=Reporting%20and%20Analytics.webp",
+                        "label": "Ask Priya Shah for all limits."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://store.forneyonline.com/media/catalog/product/cache/b3d43c0983c61d9785cb739040658180/l/a/la-0525-08therm-30to120f-lg_2.jpg",
+                        "label": "Use °F for motor temperature."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://www.gofmx.com/wp-content/uploads/2022/07/maintenance-management-software-productivity-illustration.svg",
+                        "label": "Close ticket without limits check."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-6",
+                        "image": "https://www.gofmx.com/wp-content/uploads/2022/07/maintenance-management-software-visual-floorplan.svg",
+                        "label": "Record vibration in mm/s RMS."
+                      },
+                      {
+                        "id": "opt-7",
+                        "image": "https://m.media-amazon.com/images/I/31I39vIhDtL.jpg",
+                        "label": "Record vibration in inches/second peak."
+                      },
+                      {
+                        "id": "opt-8",
+                        "image": "https://store.forneyonline.com/media/catalog/category/category-lab-therm-concretetherm-sm.jpg",
+                        "label": "Only record temperature units."
+                      },
+                      {
+                        "id": "opt-9",
+                        "image": "https://m.media-amazon.com/images/I/31I39vIhDtL.jpg",
+                        "label": "Use dB for vibration level."
+                      },
+                      {
+                        "id": "opt-10",
+                        "image": "https://www.zapium.com/wp-content/themes/fieldtitan/assets/layouts/img/bemifits/thumb4.webp",
+                        "label": "Skip RMS when busy."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-6"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-11",
+                        "image": "https://www.gofmx.com/wp-content/uploads/2019/11/mobile-preventive-maintenance-software-screenshot.png",
+                        "label": "Find PM limits in the CMMS checklist."
+                      },
+                      {
+                        "id": "opt-12",
+                        "image": "https://www.gofmx.com/wp-content/uploads/2022/07/maintenance-management-software-illustration.svg",
+                        "label": "Find limits on a wall poster."
+                      },
+                      {
+                        "id": "opt-13",
+                        "image": "https://cdn.prod.website-files.com/65ae6673d2c6ecb99ee249d1/669513f031e02a036bcbd24c_Share%20Workl.webp",
+                        "label": "Carlos emails limits daily."
+                      },
+                      {
+                        "id": "opt-14",
+                        "image": "https://www.gofmx.com/wp-content/uploads/2022/07/maintenance-management-software-productivity-illustration.svg",
+                        "label": "Limits are not required."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-11"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Read the question. Pick the one correct fact from the page."
+              },
+              "description": "You check quick facts from the page you just read. Answer by recalling one clear fact. You can view the description in the side panel."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort PM Pump Check: Record or Escalate",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-record",
+                    "name": "Recordable data",
+                    "color": "#125B7F",
+                    "bgColor": "#E6F5FB",
+                    "borderColor": "#9AD3E6",
+                    "description": "You capture this data in the CMMS with units, date, time, and serial."
+                  },
+                  {
+                    "id": "bin-escalate",
+                    "name": "Escalation triggers",
+                    "color": "#7F1D1D",
+                    "bgColor": "#FDEAEA",
+                    "borderColor": "#F5B5B5",
+                    "description": "You escalate in CMMS when this limit is exceeded or risk appears."
+                  },
+                  {
+                    "id": "task-3-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-tempC",
+                    "name": "motor surface temperature in °C",
+                    "binId": "bin-record",
+                    "image": "https://geneq.com/materials-testing/image/cache/catalog/Produits/Geneq/site_web-228x228.jpg"
+                  },
+                  {
+                    "id": "item-vibRMS",
+                    "name": "vibration in mm/s RMS",
+                    "binId": "bin-record",
+                    "image": "https://m.media-amazon.com/images/I/31I39vIhDtL.jpg"
+                  },
+                  {
+                    "id": "item-oil-sight",
+                    "name": "oil level and color in the sight glass",
+                    "binId": "bin-record",
+                    "image": "https://fanovo.com/wp-content/uploads/SS-sight-glass-1.jpg"
+                  },
+                  {
+                    "id": "item-serial",
+                    "name": "asset serial number P104-2026",
+                    "binId": "bin-record",
+                    "image": "https://elsmar.com/elsmarqualityforum/attachments/schermata-2022-05-03-alle-10-37-55-png.28835/"
+                  },
+                  {
+                    "id": "item-photos",
+                    "name": "attach at least 2 photos",
+                    "binId": "bin-record",
+                    "image": "https://alignops.com/hs-fs/hubfs/Barrett%20Paving%20Manages%20Trucking%20Efficiently%20With%20Virtual%20Shift%20Tickets.png?width=960&length=960&name=Barrett%20Paving%20Manages%20Trucking%20Efficiently%20With%20Virtual%20Shift%20Tickets.png"
+                  },
+                  {
+                    "id": "item-temp-limit",
+                    "name": "temperature over 80°C on P-104",
+                    "binId": "bin-escalate",
+                    "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq"
+                  },
+                  {
+                    "id": "item-vib-limit",
+                    "name": "vibration over 7 mm/s RMS on P-104",
+                    "binId": "bin-escalate",
+                    "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq"
+                  },
+                  {
+                    "id": "task-3-item-8",
+                    "name": "Use **CMMS** ticket and follow the checklist.",
+                    "binId": "bin-escalate",
+                    "image": "pump nameplate with serial number"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "This keeps work clear. Sort what you record versus what makes you escalate."
+              },
+              "description": "You sort each item into the right bin. This builds your judgment. You use only the PM checklist facts you just read."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Bench Tech: Test, Log, Escalate — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 10,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Responds to each cue. Accepts gentle guidance."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "units",
+                    "weight": 1,
+                    "description": "Says °C for temperature and mm/s **RMS** for vibration."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "location",
+                    "weight": 1,
+                    "description": "Says limits and steps are in the **CMMS** PM checklist."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "cal",
+                    "weight": 1,
+                    "description": "States instruments had a valid calibration sticker."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "escalate",
+                    "weight": 1,
+                    "description": "Says to escalate in **CMMS** if out of spec."
+                  }
+                ],
+                "persona": {
+                  "name": "Maintenance Supervisor on radio",
+                  "role": "Maintenance Supervisor",
+                  "style": "Friendly, calm coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                  "voice": {
+                    "energy": "low",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "SAz9YHcvj6GT2YYXdXww"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, this is your supervisor on radio. Quick PM wrap-up for Pump P-104.",
+                  "setting": "Radio check-in right after you finish the PM steps and log data in the **CMMS** ticket.",
+                  "summary": "You report your PM results for Pump P-104 at BlueStar Logistics Warehouse. You use **CMMS** means Computerized Maintenance Management System. You follow the PM checklist. You share readings, units, and what you did next."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State temperature and vibration with units",
+                    "description": "You state the motor temperature in °C and vibration in mm/s **RMS**.",
+                    "completionSignal": "Learner says both values with units."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State where limits and steps are found",
+                    "description": "You say you found limits and steps in the **CMMS** PM checklist for Pump P-104.",
+                    "completionSignal": "Learner names the **CMMS** PM checklist."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Confirm instruments were in calibration",
+                    "description": "You say you checked the calibration sticker and it was in date before measuring.",
+                    "completionSignal": "Learner confirms calibration in date."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State that you escalated in CMMS if out of spec",
+                    "description": "You say you escalate in **CMMS** when a value is over the limit.",
+                    "completionSignal": "Learner states escalate in **CMMS** if out of spec."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Friendly radio check-in with your Maintenance Supervisor after a PM on Pump P-104. You recall key facts and close the **CMMS** ticket the right way."
+            }
+          ],
+          "description": "You learn how to run a PM on a pump, record readings, and close the CMMS ticket."
+        },
+        {
+          "goal": "Follow PM steps, capture data, and communicate issues clearly.",
+          "name": "CMMS Ticket: PM Pump Check",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Bench Tech: Test, Log, Escalate — CMMS Ticket: PM Pump Check",
+              "markdown": "## Welcome to BlueStar Logistics Warehouse — Bench Tech Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Maintenance Technician\" purpose=\"Keep pumps reliable with careful PM and clear records in CMMS\" %}\nYou work at BlueStar Logistics Warehouse in the maintenance shop.\n\nYou report to Team Lead Carlos Rivera.\n\nYou partner with Reliability Engineer Priya Shah.\n{% /role_snapshot %}\n\nYou protect uptime. You catch small problems early.\n\nYou use **CMMS** means Computerized Maintenance Management System.\n\nYou follow **PM** means Preventive Maintenance steps to keep the pump healthy.\n\n---\n\n## Why this task matters\n\nMissed checks can cause downtime and safety risk.\n\nThis PM keeps pump P-104 working and safe.\n\nYou use data to decide the next step.\n\n{% stat label=\"PM Interval\" value=\"30 days\" trend=\"up\" /%}\n\n{% spotlight title=\"Your Goal\" eyebrow=\"Focus first\" %}\nFinish the CMMS Ticket: PM Pump Check for Pump P-104 today.\n\nRecord complete, accurate readings with units, date, time, and serial.\n\nClose the ticket or escalate if limits are exceeded.\n{% /spotlight %}\n\n## What you will use and record\n\nYou open the **CMMS** ticket and read the checklist.\n\nYou confirm **priority** means how urgent the work is.\n\nYou prepare **LOTO** means Lockout/Tagout before removing guards.\n\nYou verify tools are in date.\n\nYou check the calibration sticker month and year.\n\nYou do not use expired tools.\n\n- You measure motor surface temperature in °C.\n\n- You measure vibration in mm/s **RMS** means Root Mean Square.\n\n- You check oil level and color in the sight glass.\n\n- You note the asset serial, for example “SN: P104-2026”.\n\n{% term_cards title=\"Key Terms\" %}\n- **CMMS** — Computerized Maintenance Management System. The maintenance software for tickets and history.\n\n- **PM** — Preventive Maintenance. Planned checks to prevent failure.\n\n- **LOTO** — Lockout/Tagout. A safety method to isolate energy.\n\n- **RMS** — Root Mean Square. The standard overall vibration level.\n\n- **Priority** — The urgency of a ticket set by the team.\n\n- **Handoff** — A clear update that shares status, data, and the next step.\n\n- **Next step** — The specific action you or another person does after this.\n{% /term_cards %}\n\n---\n\n## Day flow for this PM\n\n{% day_flow title=\"A Typical 2-hour PM Window\" %}\n1. 08:00 — Open the CMMS ticket. Read limits and steps.\n\n2. 08:10 — Stage PPE and tools. Verify calibration dates.\n\n3. 08:20 — Apply LOTO if a guard must come off.\n\n4. 08:35 — Measure temperature and vibration. Check oil level and color.\n\n5. 09:10 — Enter data with units, date, time, and serial.\n\n6. 09:25 — Compare to limits. Decide close or escalate.\n\n7. 09:40 — Attach 2 photos. Write the handoff note.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Limits for P-104\" %}\nTemperature limit is 80°C.\n\nVibration limit is 7 mm/s RMS.\n\nRecord readings to one decimal place when possible.\n{% /callout %}\n\n## How to run the PM on Pump P-104\n\n{% scenario_walkthrough title=\"Run, Record, and Decide\" scenario=\"Monthly PM on Pump P-104\" %}\n1. Open the CMMS ticket. Read the PM checklist and limits.\n\n2. Verify instrument calibration dates. Do not use tools past due.\n\n3. Apply LOTO if you remove any guard or expose moving parts.\n\n4. Measure motor surface temperature. Record in °C with date and time.\n\n5. Measure overall vibration. Record in mm/s RMS with date and time.\n\n6. Check oil in the sight glass. Note level and color.\n\n7. Compare readings to limits. Add a note if out of spec.\n\n8. Attach at least 2 photos. Include the nameplate and the meter screen.\n\n9. Enter the asset serial number. Example: P104-2026.\n\n10. Close the ticket if within limits. Escalate in CMMS if not.\n{% /scenario_walkthrough %}\n\n### Example\n\nYou measure 72.4°C at 08:42 on the motor housing.\n\nYou measure 4.8 mm/s RMS at 08:45 on the pump bearing.\n\nYou see clear amber oil at mid-sight on the glass.\n\n### Ask\n\nWhat is the vibration limit for Pump P-104?\n\n---\n\n{% do_dont title=\"Data Quality and Safety\" %}\n**Do:**\n\n- Use units: °C and mm/s RMS.\n\n- Time-stamp readings, like 08:45.\n\n- Apply LOTO before removing guards.\n\n**Don't:**\n\n- Guess numbers or backfill times.\n\n- Skip the checklist steps.\n\n- Close the ticket without comparing to limits.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"Where do you find the temperature and vibration limits?\" %}\nYou find limits inside the CMMS PM checklist for Pump P-104.\n{% /checkpoint %}",
+              "description": "Day 1 Orientation Handbook page for a Maintenance Technician performing a pump PM, logging data in CMMS, and escalating issues at BlueStar Logistics Warehouse."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: CMMS Ticket — PM Pump Check",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://www.gofmx.com/wp-content/uploads/2019/11/mobile-preventive-maintenance-software-screenshot.png",
+                        "label": "P-104 temp limit is 80°C."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://www.gofmx.com/wp-content/uploads/2022/07/maintenance-management-software-illustration.svg",
+                        "label": "P-104 temp limit is 70°C."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://www.247software.com/hs-fs/hubfs/Images/2026_Website/Images/Reporting%20and%20Analytics.webp?width=2000&height=1448&name=Reporting%20and%20Analytics.webp",
+                        "label": "Ask Priya Shah for all limits."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://store.forneyonline.com/media/catalog/product/cache/b3d43c0983c61d9785cb739040658180/l/a/la-0525-08therm-30to120f-lg_2.jpg",
+                        "label": "Use °F for motor temperature."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://www.gofmx.com/wp-content/uploads/2022/07/maintenance-management-software-productivity-illustration.svg",
+                        "label": "Close ticket without limits check."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-6",
+                        "image": "https://www.gofmx.com/wp-content/uploads/2022/07/maintenance-management-software-visual-floorplan.svg",
+                        "label": "Record vibration in mm/s RMS."
+                      },
+                      {
+                        "id": "opt-7",
+                        "image": "https://m.media-amazon.com/images/I/31I39vIhDtL.jpg",
+                        "label": "Record vibration in inches/second peak."
+                      },
+                      {
+                        "id": "opt-8",
+                        "image": "https://store.forneyonline.com/media/catalog/category/category-lab-therm-concretetherm-sm.jpg",
+                        "label": "Only record temperature units."
+                      },
+                      {
+                        "id": "opt-9",
+                        "image": "https://m.media-amazon.com/images/I/31I39vIhDtL.jpg",
+                        "label": "Use dB for vibration level."
+                      },
+                      {
+                        "id": "opt-10",
+                        "image": "https://www.zapium.com/wp-content/themes/fieldtitan/assets/layouts/img/bemifits/thumb4.webp",
+                        "label": "Skip RMS when busy."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-6"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-11",
+                        "image": "https://www.gofmx.com/wp-content/uploads/2019/11/mobile-preventive-maintenance-software-screenshot.png",
+                        "label": "Find PM limits in the CMMS checklist."
+                      },
+                      {
+                        "id": "opt-12",
+                        "image": "https://www.gofmx.com/wp-content/uploads/2022/07/maintenance-management-software-illustration.svg",
+                        "label": "Find limits on a wall poster."
+                      },
+                      {
+                        "id": "opt-13",
+                        "image": "https://cdn.prod.website-files.com/65ae6673d2c6ecb99ee249d1/669513f031e02a036bcbd24c_Share%20Workl.webp",
+                        "label": "Carlos emails limits daily."
+                      },
+                      {
+                        "id": "opt-14",
+                        "image": "https://www.gofmx.com/wp-content/uploads/2022/07/maintenance-management-software-productivity-illustration.svg",
+                        "label": "Limits are not required."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-11"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Read the question. Pick the one correct fact from the page."
+              },
+              "description": "You check quick facts from the page you just read. Answer by recalling one clear fact. You can view the description in the side panel."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort PM Pump Check: Record or Escalate",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-record",
+                    "name": "Recordable data",
+                    "color": "#125B7F",
+                    "bgColor": "#E6F5FB",
+                    "borderColor": "#9AD3E6",
+                    "description": "You capture this data in the CMMS with units, date, time, and serial."
+                  },
+                  {
+                    "id": "bin-escalate",
+                    "name": "Escalation triggers",
+                    "color": "#7F1D1D",
+                    "bgColor": "#FDEAEA",
+                    "borderColor": "#F5B5B5",
+                    "description": "You escalate in CMMS when this limit is exceeded or risk appears."
+                  },
+                  {
+                    "id": "task-3-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-tempC",
+                    "name": "motor surface temperature in °C",
+                    "binId": "bin-record",
+                    "image": "https://geneq.com/materials-testing/image/cache/catalog/Produits/Geneq/site_web-228x228.jpg"
+                  },
+                  {
+                    "id": "item-vibRMS",
+                    "name": "vibration in mm/s RMS",
+                    "binId": "bin-record",
+                    "image": "https://m.media-amazon.com/images/I/31I39vIhDtL.jpg"
+                  },
+                  {
+                    "id": "item-oil-sight",
+                    "name": "oil level and color in the sight glass",
+                    "binId": "bin-record",
+                    "image": "https://fanovo.com/wp-content/uploads/SS-sight-glass-1.jpg"
+                  },
+                  {
+                    "id": "item-serial",
+                    "name": "asset serial number P104-2026",
+                    "binId": "bin-record",
+                    "image": "https://elsmar.com/elsmarqualityforum/attachments/schermata-2022-05-03-alle-10-37-55-png.28835/"
+                  },
+                  {
+                    "id": "item-photos",
+                    "name": "attach at least 2 photos",
+                    "binId": "bin-record",
+                    "image": "https://alignops.com/hs-fs/hubfs/Barrett%20Paving%20Manages%20Trucking%20Efficiently%20With%20Virtual%20Shift%20Tickets.png?width=960&length=960&name=Barrett%20Paving%20Manages%20Trucking%20Efficiently%20With%20Virtual%20Shift%20Tickets.png"
+                  },
+                  {
+                    "id": "item-temp-limit",
+                    "name": "temperature over 80°C on P-104",
+                    "binId": "bin-escalate",
+                    "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq"
+                  },
+                  {
+                    "id": "item-vib-limit",
+                    "name": "vibration over 7 mm/s RMS on P-104",
+                    "binId": "bin-escalate",
+                    "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq"
+                  },
+                  {
+                    "id": "task-3-item-8",
+                    "name": "Use **CMMS** ticket and follow the checklist.",
+                    "binId": "bin-escalate",
+                    "image": "pump nameplate with serial number"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "This keeps work clear. Sort what you record versus what makes you escalate."
+              },
+              "description": "You sort each item into the right bin. This builds your judgment. You use only the PM checklist facts you just read."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Bench Tech: Test, Log, Escalate — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 10,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Responds to each cue. Accepts gentle guidance."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "units",
+                    "weight": 1,
+                    "description": "Says °C for temperature and mm/s **RMS** for vibration."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "location",
+                    "weight": 1,
+                    "description": "Says limits and steps are in the **CMMS** PM checklist."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "cal",
+                    "weight": 1,
+                    "description": "States instruments had a valid calibration sticker."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "escalate",
+                    "weight": 1,
+                    "description": "Says to escalate in **CMMS** if out of spec."
+                  }
+                ],
+                "persona": {
+                  "name": "Maintenance Supervisor on radio",
+                  "role": "Maintenance Supervisor",
+                  "style": "Friendly, calm coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                  "voice": {
+                    "energy": "low",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "SAz9YHcvj6GT2YYXdXww"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, this is your supervisor on radio. Quick PM wrap-up for Pump P-104.",
+                  "setting": "Radio check-in right after you finish the PM steps and log data in the **CMMS** ticket.",
+                  "summary": "You report your PM results for Pump P-104 at BlueStar Logistics Warehouse. You use **CMMS** means Computerized Maintenance Management System. You follow the PM checklist. You share readings, units, and what you did next."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State temperature and vibration with units",
+                    "description": "You state the motor temperature in °C and vibration in mm/s **RMS**.",
+                    "completionSignal": "Learner says both values with units."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State where limits and steps are found",
+                    "description": "You say you found limits and steps in the **CMMS** PM checklist for Pump P-104.",
+                    "completionSignal": "Learner names the **CMMS** PM checklist."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Confirm instruments were in calibration",
+                    "description": "You say you checked the calibration sticker and it was in date before measuring.",
+                    "completionSignal": "Learner confirms calibration in date."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State that you escalated in CMMS if out of spec",
+                    "description": "You say you escalate in **CMMS** when a value is over the limit.",
+                    "completionSignal": "Learner states escalate in **CMMS** if out of spec."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Friendly radio check-in with your Maintenance Supervisor after a PM on Pump P-104. You recall key facts and close the **CMMS** ticket the right way."
+            }
+          ],
+          "description": "You learn how to run a PM on a pump, record readings, and close the CMMS ticket."
+        }
+      ],
+      "session": {
+        "goal": "Build confidence with setup, measurement, documentation, and simple troubleshooting handoffs.",
+        "name": "Bench Tech: Test, Log, Escalate",
+        "role": "Technicians and Engineering Technologists",
+        "cluster": "Engineering & Technical",
+        "description": "You practice safe test setup, data logging, and clear handoffs for an entry-level engineering tech role."
+      }
+    }
+  }
+}

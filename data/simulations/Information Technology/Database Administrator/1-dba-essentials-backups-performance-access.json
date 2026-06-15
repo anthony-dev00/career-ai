@@ -1,0 +1,1874 @@
+{
+  "cluster": "Information Technology",
+  "role": "Database Administrator",
+  "variantIndex": 1,
+  "name": "DBA Essentials: Backups, Performance, Access",
+  "description": "You practice safe database work: run backups and restores, tune slow queries, and grant least-privilege access.",
+  "goal": "Help a new DBA handle backups, performance, and access with safe, clear steps.",
+  "hasImage": true,
+  "imageUrl": "https://www.techtarget.com/rms/onlineimages/automated_backup_in_action-f_mobile.png",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T17:56:49.132Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Run a full backup, verify it, and complete a test restore.",
+        "name": "Backups and Restores Basics",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "DBA Essentials: Backups, Performance, Access — Backups and Restores Basics",
+            "markdown": "## Welcome to BlueStar Logistics Warehouse IT: Backups and Restores Basics\n\n{% stat label=\"Session length (minutes)\" value=\"25\" trend=\"up\" /%}\n\nYou work as a **Database Administrators** team member. You keep data safe and available.\n\nYou are at BlueStar Logistics Warehouse in the IT room.\n\nYour leads are Priya Shah, Senior DBA, and Miguel Alvarez, IT Manager.\n\n---\n\n## Why this matters\n\nBackups protect the business. A restore brings data back after a problem.\n\nYour goal today is clear. You run a full backup, verify it, and test a restore.\n\nSafe steps prevent mistakes. You use least-privilege on every task.\n\n{% term_cards title=\"Key DBA Terms\" %}\n- **Full backup** means a complete copy of the database.\n- **Differential backup** means changes since the last full backup.\n- **Incremental backup** means changes since the last backup of any type.\n- **Retention** means how long backups stay stored.\n- **Checksum** means a data integrity check during backup or restore.\n- **RTO** means time to restore service after a failure.\n- **RPO** means maximum data loss allowed.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Policy Numbers\" %}\nBackups run on a schedule set by policy. At BlueStar, full backups run at 02:00.\n\nDifferential backups run at 12:00 and 18:00. Incremental runs every 60 minutes.\n\nThe retention policy keeps full backups for 30 days and differentials for 14 days.\n{% /callout %}\n\n## Your role and tools\n\n{% role_snapshot title=\"Your Role\" role=\"Junior Database Administrator\" purpose=\"Keep data safe and available with reliable backups and tested restores\" %}\nYou report to Priya Shah, Senior DBA. You follow change and ticket rules.\n\nYou use the backup dashboard and the ticket system. You store files in approved paths only.\n\nYou test restores in non-prod to avoid risk. You never overwrite production during tests.\n{% /role_snapshot %}\n\n{% day_flow title=\"A Typical Morning Check (30 minutes)\" %}\n1. 08:30 — Log in and open the backup monitoring dashboard.\n2. 08:35 — Check last night’s full backup time and size in gigabytes.\n3. 08:40 — Check differential or incremental job results and durations in minutes.\n4. 08:45 — Perform a test restore to the TEST database server.\n5. 09:00 — Update the ticket with start and end times and next steps.\n{% /day_flow %}\n\n---\n\n## Example: Test a restore after a successful backup\n\nA nightly full backup succeeded at 02:00. You must test a restore now.\n\nUse this safe procedure. You use least-privilege and non-prod only.\n\n{% scenario_walkthrough title=\"Test Restore Procedure\" scenario=\"Full backup succeeded. You verify by restoring to a test database.\" %}\n1. Open the monitoring dashboard. Confirm the full backup status is Success and note 02:00.\n2. Find the backup file path. Confirm it is the approved storage path.\n3. Restore to the TEST server. Use a new database name with date, like SalesDB_Test_2026_03_09.\n4. Enable the checksum or verify option. Start the restore and time it in minutes.\n5. After restore, run a simple read test. Confirm the database opens and tables list.\n{% /scenario_walkthrough %}\n\n{% callout type=\"warning\" title=\"Non-Prod Safety\" %}\nOnly restore to non-prod servers during tests. Never point to production.\n\nUse the least-privilege service account for restores. Do not use sysadmin if not needed.\n{% /callout %}\n\n## What to record in the ticket\n\nRecord your start time and end time. Example: 08:45 to 09:05.\n\nRecord file path, sizes in GB, and duration in minutes. Add the verify result.\n\nState next steps. Example: \"Schedule weekly test restore\" or \"Alert Priya about warning logs.\"\n\n{% do_dont title=\"Ticket and Access Hygiene\" %}\n**Do:**\n- Use approved storage paths only.\n- Note times, sizes, and durations.\n- Use least-privilege accounts.\n\n**Don't:**\n- Delete or move backup files.\n- Restore to production during a test.\n- Skip the checksum or verify option.\n{% /do_dont %}\n\n## Quick check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What server do you use for test restores at BlueStar?\" %}\nThink about the safety callout and the day flow.\n{% /checkpoint %}\n\n---\n\n## You are ready\n\nYou know the schedule times: 02:00, 12:00, and 18:00, plus every 60 minutes.\n\nYou keep backups for 30 days and 14 days by type.\n\nYou follow the safe steps. You restore in test, verify with checksum, and document times.",
+            "description": "Day 1 orientation page for a Junior Database Administrator at BlueStar Logistics Warehouse IT, focused on running and verifying backups, performing safe test restores in non-prod, and documenting results with clear times"
+          },
+          {
+            "type": "CHOICE",
+            "title": "DBA Essentials: Backups and Restores Basics — Quick Pop Quiz",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://fsa2-assets.imgix.net/assets/iStock-1334004104.jpg?auto=compress,format&crop=focalpoint&domain=fsa2-assets.imgix.net&fit=crop&fp-x=0.5&fp-y=0.5&h=800&ixlib=php-3.3.1&w=1200",
+                      "label": "Full backups run at 02:00."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://helpcenter.veeam.com/docs/backup/agents/images/agent_job_schedule_linux.png",
+                      "label": "Full backups run at 12:00."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://media.designrush.com/articles/741270/conversions/Staging-Environment-Software-Testing-in-Staging-Explained-details.jpg",
+                      "label": "Developers set the backup times."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://www.nakivo.com/wp-content/uploads/2023/05/Asset-333.webp",
+                      "label": "Full backups run every 60 minutes."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://www.techtarget.com/rms/onlineimages/folder-files14_searchsitetablet_520X173.jpg",
+                      "label": "Backups run only on weekends."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-6",
+                      "image": "https://media.designrush.com/articles/741270/conversions/Staging-Environment-Software-Testing-in-Staging-Explained-details.jpg",
+                      "label": "You test restores on non-prod."
+                    },
+                    {
+                      "id": "opt-7",
+                      "image": "https://www.mssqltips.com/wp-content/images-tips/2343_Backup%20Script%20-%20stats_10_pic3.png",
+                      "label": "You restore tests on production."
+                    },
+                    {
+                      "id": "opt-8",
+                      "image": "https://d2fl3xywvvllvq.cloudfront.net/wp-content/uploads/2017/08/continuousintegration2.jpg",
+                      "label": "Network team approves restore servers."
+                    },
+                    {
+                      "id": "opt-9",
+                      "image": "https://oroinc.com/b2b-ecommerce/wp-content/uploads/sites/3/2019/05/Software-environments.png?x70520",
+                      "label": "You use the DEVOPS cluster only."
+                    },
+                    {
+                      "id": "opt-10",
+                      "image": "https://warwickinc.com/wp-content/uploads/2022/12/why-workstation-backups-are-essential.jpg",
+                      "label": "You restore to laptops for tests."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-6"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-11",
+                      "image": "https://www.red-gate.com/assets/products/sql-backup/images/walkthroughs/walkthrough-verify/restorewiz4.gif",
+                      "label": "Enable checksum or verify during restore."
+                    },
+                    {
+                      "id": "opt-12",
+                      "image": "https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/media/restore-database-general-page/open-restore-page.png?view=sql-server-ver17",
+                      "label": "Skip verify to save time."
+                    },
+                    {
+                      "id": "opt-13",
+                      "image": "https://blog.sqlauthority.com/i/c/apexrecovery/apexrecovery20.png",
+                      "label": "Use sysadmin for all restores."
+                    },
+                    {
+                      "id": "opt-14",
+                      "image": "https://www.red-gate.com/assets/products/sql-backup/images/walkthroughs/walkthrough-verify/restorewiz5.gif",
+                      "label": "Only check table names later."
+                    },
+                    {
+                      "id": "opt-15",
+                      "image": "https://www.nakivo.com/wp-content/uploads/2024/09/how_to_backup_from_hpe_storage_snapshots_fb.webp",
+                      "label": "Checksum runs only on backups."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-11"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Tip: Look at the reference panel if you feel unsure."
+            },
+            "description": "You just read the page. This quick check rewards careful reading. Aim for safe restores and clean documentation."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort: Backup Types vs Policy and Safety",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-backup-types",
+                  "name": "Backup types",
+                  "color": "#1e88e5",
+                  "bgColor": "#e3f2fd",
+                  "borderColor": "#90caf9",
+                  "description": "These are names of backup kinds or what they copy."
+                },
+                {
+                  "id": "bin-policy-safety",
+                  "name": "Policy and safety rules",
+                  "color": "#43a047",
+                  "bgColor": "#e8f5e9",
+                  "borderColor": "#a5d6a7",
+                  "description": "These are rules, times, or safe steps you must follow."
+                },
+                {
+                  "id": "bin-best-fit",
+                  "name": "Best fit",
+                  "color": "#757575",
+                  "bgColor": "#f5f5f5",
+                  "borderColor": "#e0e0e0",
+                  "description": "Use this only if an item does not match other bins."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-full-backup",
+                  "name": "Full backup",
+                  "binId": "bin-backup-types",
+                  "image": "https://www.nakivo.com/wp-content/uploads/2023/05/Asset-333.webp"
+                },
+                {
+                  "id": "item-differential-backup",
+                  "name": "Differential backup",
+                  "binId": "bin-backup-types",
+                  "image": "https://www.nakivo.com/wp-content/uploads/2023/05/Asset-333.webp"
+                },
+                {
+                  "id": "item-incremental-backup",
+                  "name": "Incremental backup",
+                  "binId": "bin-backup-types",
+                  "image": "https://www.nakivo.com/wp-content/uploads/2023/05/Asset-333.webp"
+                },
+                {
+                  "id": "item-retention",
+                  "name": "Retention",
+                  "binId": "bin-policy-safety",
+                  "image": "https://www.nakivo.com/wp-content/uploads/2024/09/how_to_backup_from_hpe_storage_snapshots_fb.webp"
+                },
+                {
+                  "id": "item-checksum",
+                  "name": "Checksum",
+                  "binId": "bin-policy-safety",
+                  "image": "https://www.red-gate.com/assets/products/sql-backup/images/walkthroughs/walkthrough-verify/restorewiz4.gif"
+                },
+                {
+                  "id": "item-non-prod-test-restore-only",
+                  "name": "Non-prod test restore only",
+                  "binId": "bin-policy-safety",
+                  "image": "https://assets.northflank.com/staging_env_95ca6c42e7.png?auto=avif&quality=100&width=937"
+                },
+                {
+                  "id": "item-full-backup-0200",
+                  "name": "Full backup at 02:00",
+                  "binId": "bin-policy-safety",
+                  "image": "https://www.nakivo.com/wp-content/uploads/2023/05/Asset-333.webp"
+                },
+                {
+                  "id": "item-ticket-start-end-times",
+                  "name": "Ticket start and end times",
+                  "binId": "bin-policy-safety",
+                  "image": "https://www.manageengine.com/products/service-desk-msp/help/adminguide/requests/images/List-settings.png"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item to the right bin.",
+                "emptyStateMessage": "No items yet. Start dragging."
+              },
+              "helpTip": "You match each item to the best bin. Use the side panel for help."
+            },
+            "description": "You practice clear sorting. You sort words you saw. This builds your backup habit."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "DBA Essentials: Backups, Performance, Access — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "accuracy_core_facts",
+                  "weight": 1,
+                  "description": "Says: Success at 02:00, non-prod restore, checksum or verify, start and end times logged."
+                },
+                {
+                  "id": "r2",
+                  "key": "effort_and_clarity",
+                  "weight": 1,
+                  "description": "Uses short, clear statements. Tries to answer each prompt."
+                },
+                {
+                  "id": "r3",
+                  "key": "safety_alignment",
+                  "weight": 1,
+                  "description": "Mentions non-prod only. Mentions no production overwrite."
+                }
+              ],
+              "persona": {
+                "name": "Priya Shah",
+                "role": "Senior DBA",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey. Quick status from last night’s work, please. I want simple facts.",
+                "setting": "You stand in the BlueStar Logistics Warehouse IT room with the dashboard open.",
+                "summary": "You are a Junior Database Administrator at BlueStar Logistics Warehouse IT. You report to Priya Shah. You check backup results and a safe test restore. You log times in the ticket."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj1",
+                  "label": "State last full backup status and time",
+                  "description": "Say the last full backup status and that it ran at 02:00.",
+                  "completionSignal": "Learner says Success at 02:00 or equivalent."
+                },
+                {
+                  "id": "obj2",
+                  "label": "State test restore location",
+                  "description": "Say you tested the restore in non-prod only.",
+                  "completionSignal": "Learner says non-prod or TEST server."
+                },
+                {
+                  "id": "obj3",
+                  "label": "State integrity check",
+                  "description": "Say you enabled checksum or verify during the restore.",
+                  "completionSignal": "Learner says checksum or verify."
+                },
+                {
+                  "id": "obj4",
+                  "label": "State logged times",
+                  "description": "Say you logged start and end times in the ticket.",
+                  "completionSignal": "Learner states both start and end times were logged."
+                }
+              ],
+              "rubricMeta": {
+                "count": 3
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short coaching conversation to report backup health and test restore results."
+          }
+        ],
+        "description": "You learn backup types, test a restore, and log your steps."
+      },
+      {
+        "goal": "Run a full backup, verify it, and complete a test restore.",
+        "name": "Backups and Restores Basics",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "DBA Essentials: Backups, Performance, Access — Backups and Restores Basics",
+            "markdown": "## Welcome to BlueStar Logistics Warehouse IT: Backups and Restores Basics\n\n{% stat label=\"Session length (minutes)\" value=\"25\" trend=\"up\" /%}\n\nYou work as a **Database Administrators** team member. You keep data safe and available.\n\nYou are at BlueStar Logistics Warehouse in the IT room.\n\nYour leads are Priya Shah, Senior DBA, and Miguel Alvarez, IT Manager.\n\n---\n\n## Why this matters\n\nBackups protect the business. A restore brings data back after a problem.\n\nYour goal today is clear. You run a full backup, verify it, and test a restore.\n\nSafe steps prevent mistakes. You use least-privilege on every task.\n\n{% term_cards title=\"Key DBA Terms\" %}\n- **Full backup** means a complete copy of the database.\n- **Differential backup** means changes since the last full backup.\n- **Incremental backup** means changes since the last backup of any type.\n- **Retention** means how long backups stay stored.\n- **Checksum** means a data integrity check during backup or restore.\n- **RTO** means time to restore service after a failure.\n- **RPO** means maximum data loss allowed.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Policy Numbers\" %}\nBackups run on a schedule set by policy. At BlueStar, full backups run at 02:00.\n\nDifferential backups run at 12:00 and 18:00. Incremental runs every 60 minutes.\n\nThe retention policy keeps full backups for 30 days and differentials for 14 days.\n{% /callout %}\n\n## Your role and tools\n\n{% role_snapshot title=\"Your Role\" role=\"Junior Database Administrator\" purpose=\"Keep data safe and available with reliable backups and tested restores\" %}\nYou report to Priya Shah, Senior DBA. You follow change and ticket rules.\n\nYou use the backup dashboard and the ticket system. You store files in approved paths only.\n\nYou test restores in non-prod to avoid risk. You never overwrite production during tests.\n{% /role_snapshot %}\n\n{% day_flow title=\"A Typical Morning Check (30 minutes)\" %}\n1. 08:30 — Log in and open the backup monitoring dashboard.\n2. 08:35 — Check last night’s full backup time and size in gigabytes.\n3. 08:40 — Check differential or incremental job results and durations in minutes.\n4. 08:45 — Perform a test restore to the TEST database server.\n5. 09:00 — Update the ticket with start and end times and next steps.\n{% /day_flow %}\n\n---\n\n## Example: Test a restore after a successful backup\n\nA nightly full backup succeeded at 02:00. You must test a restore now.\n\nUse this safe procedure. You use least-privilege and non-prod only.\n\n{% scenario_walkthrough title=\"Test Restore Procedure\" scenario=\"Full backup succeeded. You verify by restoring to a test database.\" %}\n1. Open the monitoring dashboard. Confirm the full backup status is Success and note 02:00.\n2. Find the backup file path. Confirm it is the approved storage path.\n3. Restore to the TEST server. Use a new database name with date, like SalesDB_Test_2026_03_09.\n4. Enable the checksum or verify option. Start the restore and time it in minutes.\n5. After restore, run a simple read test. Confirm the database opens and tables list.\n{% /scenario_walkthrough %}\n\n{% callout type=\"warning\" title=\"Non-Prod Safety\" %}\nOnly restore to non-prod servers during tests. Never point to production.\n\nUse the least-privilege service account for restores. Do not use sysadmin if not needed.\n{% /callout %}\n\n## What to record in the ticket\n\nRecord your start time and end time. Example: 08:45 to 09:05.\n\nRecord file path, sizes in GB, and duration in minutes. Add the verify result.\n\nState next steps. Example: \"Schedule weekly test restore\" or \"Alert Priya about warning logs.\"\n\n{% do_dont title=\"Ticket and Access Hygiene\" %}\n**Do:**\n- Use approved storage paths only.\n- Note times, sizes, and durations.\n- Use least-privilege accounts.\n\n**Don't:**\n- Delete or move backup files.\n- Restore to production during a test.\n- Skip the checksum or verify option.\n{% /do_dont %}\n\n## Quick check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What server do you use for test restores at BlueStar?\" %}\nThink about the safety callout and the day flow.\n{% /checkpoint %}\n\n---\n\n## You are ready\n\nYou know the schedule times: 02:00, 12:00, and 18:00, plus every 60 minutes.\n\nYou keep backups for 30 days and 14 days by type.\n\nYou follow the safe steps. You restore in test, verify with checksum, and document times.",
+            "description": "Day 1 orientation page for a Junior Database Administrator at BlueStar Logistics Warehouse IT, focused on running and verifying backups, performing safe test restores in non-prod, and documenting results with clear times"
+          },
+          {
+            "type": "CHOICE",
+            "title": "DBA Essentials: Backups and Restores Basics — Quick Pop Quiz",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://fsa2-assets.imgix.net/assets/iStock-1334004104.jpg?auto=compress,format&crop=focalpoint&domain=fsa2-assets.imgix.net&fit=crop&fp-x=0.5&fp-y=0.5&h=800&ixlib=php-3.3.1&w=1200",
+                      "label": "Full backups run at 02:00."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://helpcenter.veeam.com/docs/backup/agents/images/agent_job_schedule_linux.png",
+                      "label": "Full backups run at 12:00."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://media.designrush.com/articles/741270/conversions/Staging-Environment-Software-Testing-in-Staging-Explained-details.jpg",
+                      "label": "Developers set the backup times."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://www.nakivo.com/wp-content/uploads/2023/05/Asset-333.webp",
+                      "label": "Full backups run every 60 minutes."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://www.techtarget.com/rms/onlineimages/folder-files14_searchsitetablet_520X173.jpg",
+                      "label": "Backups run only on weekends."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-6",
+                      "image": "https://media.designrush.com/articles/741270/conversions/Staging-Environment-Software-Testing-in-Staging-Explained-details.jpg",
+                      "label": "You test restores on non-prod."
+                    },
+                    {
+                      "id": "opt-7",
+                      "image": "https://www.mssqltips.com/wp-content/images-tips/2343_Backup%20Script%20-%20stats_10_pic3.png",
+                      "label": "You restore tests on production."
+                    },
+                    {
+                      "id": "opt-8",
+                      "image": "https://d2fl3xywvvllvq.cloudfront.net/wp-content/uploads/2017/08/continuousintegration2.jpg",
+                      "label": "Network team approves restore servers."
+                    },
+                    {
+                      "id": "opt-9",
+                      "image": "https://oroinc.com/b2b-ecommerce/wp-content/uploads/sites/3/2019/05/Software-environments.png?x70520",
+                      "label": "You use the DEVOPS cluster only."
+                    },
+                    {
+                      "id": "opt-10",
+                      "image": "https://warwickinc.com/wp-content/uploads/2022/12/why-workstation-backups-are-essential.jpg",
+                      "label": "You restore to laptops for tests."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-6"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-11",
+                      "image": "https://www.red-gate.com/assets/products/sql-backup/images/walkthroughs/walkthrough-verify/restorewiz4.gif",
+                      "label": "Enable checksum or verify during restore."
+                    },
+                    {
+                      "id": "opt-12",
+                      "image": "https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/media/restore-database-general-page/open-restore-page.png?view=sql-server-ver17",
+                      "label": "Skip verify to save time."
+                    },
+                    {
+                      "id": "opt-13",
+                      "image": "https://blog.sqlauthority.com/i/c/apexrecovery/apexrecovery20.png",
+                      "label": "Use sysadmin for all restores."
+                    },
+                    {
+                      "id": "opt-14",
+                      "image": "https://www.red-gate.com/assets/products/sql-backup/images/walkthroughs/walkthrough-verify/restorewiz5.gif",
+                      "label": "Only check table names later."
+                    },
+                    {
+                      "id": "opt-15",
+                      "image": "https://www.nakivo.com/wp-content/uploads/2024/09/how_to_backup_from_hpe_storage_snapshots_fb.webp",
+                      "label": "Checksum runs only on backups."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-11"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Tip: Look at the reference panel if you feel unsure."
+            },
+            "description": "You just read the page. This quick check rewards careful reading. Aim for safe restores and clean documentation."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort: Backup Types vs Policy and Safety",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-backup-types",
+                  "name": "Backup types",
+                  "color": "#1e88e5",
+                  "bgColor": "#e3f2fd",
+                  "borderColor": "#90caf9",
+                  "description": "These are names of backup kinds or what they copy."
+                },
+                {
+                  "id": "bin-policy-safety",
+                  "name": "Policy and safety rules",
+                  "color": "#43a047",
+                  "bgColor": "#e8f5e9",
+                  "borderColor": "#a5d6a7",
+                  "description": "These are rules, times, or safe steps you must follow."
+                },
+                {
+                  "id": "bin-best-fit",
+                  "name": "Best fit",
+                  "color": "#757575",
+                  "bgColor": "#f5f5f5",
+                  "borderColor": "#e0e0e0",
+                  "description": "Use this only if an item does not match other bins."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-full-backup",
+                  "name": "Full backup",
+                  "binId": "bin-backup-types",
+                  "image": "https://www.nakivo.com/wp-content/uploads/2023/05/Asset-333.webp"
+                },
+                {
+                  "id": "item-differential-backup",
+                  "name": "Differential backup",
+                  "binId": "bin-backup-types",
+                  "image": "https://www.nakivo.com/wp-content/uploads/2023/05/Asset-333.webp"
+                },
+                {
+                  "id": "item-incremental-backup",
+                  "name": "Incremental backup",
+                  "binId": "bin-backup-types",
+                  "image": "https://www.nakivo.com/wp-content/uploads/2023/05/Asset-333.webp"
+                },
+                {
+                  "id": "item-retention",
+                  "name": "Retention",
+                  "binId": "bin-policy-safety",
+                  "image": "https://www.nakivo.com/wp-content/uploads/2024/09/how_to_backup_from_hpe_storage_snapshots_fb.webp"
+                },
+                {
+                  "id": "item-checksum",
+                  "name": "Checksum",
+                  "binId": "bin-policy-safety",
+                  "image": "https://www.red-gate.com/assets/products/sql-backup/images/walkthroughs/walkthrough-verify/restorewiz4.gif"
+                },
+                {
+                  "id": "item-non-prod-test-restore-only",
+                  "name": "Non-prod test restore only",
+                  "binId": "bin-policy-safety",
+                  "image": "https://assets.northflank.com/staging_env_95ca6c42e7.png?auto=avif&quality=100&width=937"
+                },
+                {
+                  "id": "item-full-backup-0200",
+                  "name": "Full backup at 02:00",
+                  "binId": "bin-policy-safety",
+                  "image": "https://www.nakivo.com/wp-content/uploads/2023/05/Asset-333.webp"
+                },
+                {
+                  "id": "item-ticket-start-end-times",
+                  "name": "Ticket start and end times",
+                  "binId": "bin-policy-safety",
+                  "image": "https://www.manageengine.com/products/service-desk-msp/help/adminguide/requests/images/List-settings.png"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item to the right bin.",
+                "emptyStateMessage": "No items yet. Start dragging."
+              },
+              "helpTip": "You match each item to the best bin. Use the side panel for help."
+            },
+            "description": "You practice clear sorting. You sort words you saw. This builds your backup habit."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "DBA Essentials: Backups, Performance, Access — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "accuracy_core_facts",
+                  "weight": 1,
+                  "description": "Says: Success at 02:00, non-prod restore, checksum or verify, start and end times logged."
+                },
+                {
+                  "id": "r2",
+                  "key": "effort_and_clarity",
+                  "weight": 1,
+                  "description": "Uses short, clear statements. Tries to answer each prompt."
+                },
+                {
+                  "id": "r3",
+                  "key": "safety_alignment",
+                  "weight": 1,
+                  "description": "Mentions non-prod only. Mentions no production overwrite."
+                }
+              ],
+              "persona": {
+                "name": "Priya Shah",
+                "role": "Senior DBA",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey. Quick status from last night’s work, please. I want simple facts.",
+                "setting": "You stand in the BlueStar Logistics Warehouse IT room with the dashboard open.",
+                "summary": "You are a Junior Database Administrator at BlueStar Logistics Warehouse IT. You report to Priya Shah. You check backup results and a safe test restore. You log times in the ticket."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj1",
+                  "label": "State last full backup status and time",
+                  "description": "Say the last full backup status and that it ran at 02:00.",
+                  "completionSignal": "Learner says Success at 02:00 or equivalent."
+                },
+                {
+                  "id": "obj2",
+                  "label": "State test restore location",
+                  "description": "Say you tested the restore in non-prod only.",
+                  "completionSignal": "Learner says non-prod or TEST server."
+                },
+                {
+                  "id": "obj3",
+                  "label": "State integrity check",
+                  "description": "Say you enabled checksum or verify during the restore.",
+                  "completionSignal": "Learner says checksum or verify."
+                },
+                {
+                  "id": "obj4",
+                  "label": "State logged times",
+                  "description": "Say you logged start and end times in the ticket.",
+                  "completionSignal": "Learner states both start and end times were logged."
+                }
+              ],
+              "rubricMeta": {
+                "count": 3
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short coaching conversation to report backup health and test restore results."
+          }
+        ],
+        "description": "You learn backup types, test a restore, and log your steps."
+      },
+      {
+        "goal": "Explain a slow query cause and apply a safe, tested change.",
+        "name": "Tuning a Slow Query",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "DBA Essentials: Tuning a Slow Query — Day 1 Handbook",
+            "markdown": "## Welcome to BlueStar Logistics Warehouse IT — Your DBA Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Junior Database Administrator\" purpose=\"Keep queries fast and safe\" %}\nYou work at BlueStar Logistics Warehouse in the IT team.\nYou report to Team Lead Jordan Wu, Senior Database Administrator.\nYou partner with Mia Patel, Reporting Developer, on report queries.\n{% /role_snapshot %}\n\nYou tune slow queries to protect business time.\nFast queries help orders ship on time.\nYou act with safety and clear steps.\n\n---\n\n## Why this task matters\n\nA slow report can block decisions at noon.\nLeaders need data in under 5 seconds.\nYou prevent delays and reduce errors.\n\n{% spotlight title=\"Goal for today\" eyebrow=\"Tuning a Slow Query\" %}\nBring a 30-second report query under 5 seconds without breaking anything.\nWork in non-prod first. Keep a rollback plan ready.\nDocument what changed and why.\n{% /spotlight %}\n\n{% stat label=\"Target runtime\" value=\"5 seconds or less\" trend=\"down\" /%}\n\n---\n\n## Key terms you will use\n\nIn this task, clear words help you decide.\nRead these terms now.\nThey appear again in the steps.\n\n{% term_cards title=\"Tuning Vocabulary\" %}\n- **Database Administrators** — People who keep databases fast, stable, and secure.\n- **Execution plan** — Steps the database uses to run a query.\n- **Index** — A data structure that speeds lookups.\n- **Statistics** — Data that helps the optimizer pick a plan.\n- **Baseline** — The normal time or resource use to compare against.\n- **Blocking** — One query waits for another to finish.\n- **Priority** — The order you handle work by impact and time.\n- **Handoff** — Passing clear results and next steps to another person.\n{% /term_cards %}\n\n---\n\n## A typical shift moment\n\nYou start at 9:00 AM.\nYou open the slow query dashboard within 2 minutes.\nYou plan work for the next 60 minutes.\n\n{% day_flow title=\"Morning flow for tuning\" %}\n1. 09:00 — Open the slow query dashboard and pick the top offender.\n2. 09:05 — Capture the query text and a **baseline** average duration.\n3. 09:15 — Open the **execution plan** and find the highest cost step.\n4. 09:25 — Check **index** usage and **statistics** freshness.\n5. 09:35 — Test a change in non-prod and re-run the query.\n6. 09:45 — Compare times to the **baseline** and document results.\n7. 09:55 — Share a short **handoff** with Mia Patel for review.\n{% /day_flow %}\n\n---\n\n## Safe sequence for tuning a slow query\n\nYou follow this exact order before any change.\nThis keeps production safe.\nYou avoid ad-hoc production changes without a ticket.\n\n{% scenario_walkthrough title=\"Read, test, and improve\" scenario=\"A noon report runs in 30 seconds. Your goal is under 5 seconds.\" %}\n1. Pick the top slow query by longest average time.\n2. Record a **baseline**: 30 seconds over the last 10 runs.\n3. Open the **execution plan**. Note the highest cost step.\n4. Check **blocking** in monitoring at 12:00–12:15.\n5. If **statistics** are older than 7 days, update them first.\n6. If time stays over 5 seconds, test a new **index** in non-prod.\n7. Re-run the query 3 times and average the time.\n8. Document plan before and after, times, and risk.\n9. Ask Jordan Wu for peer review before production.\n10. Keep a rollback plan if performance worsens.\n{% /scenario_walkthrough %}\n\n{% callout type=\"info\" title=\"Tip: Choose stats before index\" %}\nYou update **statistics** before adding a new **index** when stats are stale.\nThis is safer and faster to test.\nIt often fixes the plan without schema changes.\n{% /callout %}\n\n{% do_dont title=\"What to do / What NOT to do\" %}\n**Do:**\n- Test in non-prod first.\n- Capture a clear **baseline** time.\n- Share a short **handoff** with Mia Patel.\n\n**Don't:**\n- Change production without a ticket.\n- Skip the **execution plan** review.\n- Forget the rollback plan.\n{% /do_dont %}\n\n---\n\n## Example and check\n\nExample: The plan shows a table scan reading 1,000,000 rows.\nYou update **statistics** that are 14 days old.\nAverage time drops from 30 seconds to 4 seconds after 3 runs.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What do you update first when **statistics** are stale?\" %}\nAnswer: You update **statistics** before adding an **index**.\n{% /checkpoint %}\n\n## Wrap-up and handoff\n\nYou summarize in 4 lines.\nStart time 12:00, end time 12:40, average now 4 seconds.\nSend results to Jordan Wu and Mia Patel for peer review and release.",
+            "description": "Orientation page for a Junior Database Administrator at BlueStar Logistics Warehouse focused on tuning a slow query with safe, step-by-step workflow: read the execution plan, baseline and compare times, choose statistics"
+          },
+          {
+            "type": "CHOICE",
+            "title": "DBA Essentials: Backups, Performance, Access — Pop Quiz",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://www.finereport.com/en/wp-content/uploads/2021/04/MKT-analysis-20210426C-1024x543.png",
+                      "label": "Target runtime is 5 seconds or less."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://lh7-rt.googleusercontent.com/docsz/AD_4nXeqG4Hff5D7t49qXlkLuFJQLcZut_x36C0gyw9i4whKdIexXVHZ_YvXlnDwF37qvKjPtACK-BsGrE1X7LT5J_qdUow63fzoyv5_t_jDNMyiAN-tml038dYZsN8P1e_ajEetUg_N?key=0TWNYfgffOd_psw7OmvJMo0o",
+                      "label": "Target runtime is 15 seconds or less."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://img.freepik.com/premium-photo/coworkers-meeting-business-people-tablet-office-planning-collaboration-idea-teamwork-professional-group-diverse-staff-by-technology-brainstorm-research-discussion_590464-326003.jpg?semt=ais_hybrid&w=740&q=80",
+                      "label": "Target runtime is set by Sales."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://s38063.pcdn.co/wp-content/uploads/2021/09/BlogPost-DatabaseTuningTips-IM-JY-64546.png",
+                      "label": "Target runtime is not tracked."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://virtual-dba.com/wp-content/uploads/The-Basics-of-Database-Performance-Tuning.jpg",
+                      "label": "Target runtime is 30 seconds or less."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://www.mssqltips.com/wp-content/images-tips/6599_sql-server-performance-tuning-via-query-plans-and-new-indexes.001.png",
+                      "label": "You update statistics first when stale."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://database.guide/wp-content/uploads/2020/09/Azure-Data-Studio-Query-Execution-Plan-4-1-1024x618.jpg",
+                      "label": "You add a new index first always."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://s38063.pcdn.co/wp-content/uploads/2021/09/BlogPost-IM-SQLPerformance-TJ-60164.jpg.optimal.jpg",
+                      "label": "You change app code before tuning SQL."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://cdn.prod.website-files.com/5e0f1144930a8bc8aace526c/66a9b5ed331a37c5df8878f8_66a98a48142eabceacbdefa2-cfad977f8ba6b1d55a68669c02235bb6.jpeg",
+                      "label": "You disable all indexes to test."
+                    },
+                    {
+                      "id": "opt-e",
+                      "image": "https://blog.newtum.com/wp-content/uploads/2026/01/Execution-Plan-Optimizer-View.png",
+                      "label": "You ignore statistics age."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-i",
+                      "image": "https://oroinc.com/b2b-ecommerce/wp-content/uploads/sites/3/2019/05/Software-environments.png?x70520",
+                      "label": "You test changes in non-prod first."
+                    },
+                    {
+                      "id": "opt-ii",
+                      "image": "https://assets.northflank.com/staging_env_95ca6c42e7.png?auto=avif&quality=100&width=937",
+                      "label": "You deploy straight to production."
+                    },
+                    {
+                      "id": "opt-iii",
+                      "image": "https://media.designrush.com/articles/741270/conversions/Staging-Environment-Software-Testing-in-Staging-Explained-details.jpg",
+                      "label": "You test in Sales demo data only."
+                    },
+                    {
+                      "id": "opt-iv",
+                      "image": "https://d8iqbmvu05s9c.cloudfront.net/e13lv70c99dvtnyzhg28qeqfsfov",
+                      "label": "You test on a teammate’s laptop."
+                    },
+                    {
+                      "id": "opt-v",
+                      "image": "https://flatirons.com/static/29a6e2132dba94118ff622f18777647f/bf828/5-2.webp",
+                      "label": "You skip testing to save time."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-i"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Read each option. Pick the exact match."
+            },
+            "description": "Quick recall check. You just read the handbook. Answer from what you saw."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort the Steps: Diagnose vs. Safe Change",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-diagnosis",
+                  "name": "Performance diagnosis steps",
+                  "color": "#0B74DE",
+                  "bgColor": "#E8F2FF",
+                  "borderColor": "#0B74DE",
+                  "description": "Steps you use to find the slow cause before any change."
+                },
+                {
+                  "id": "bin-safe",
+                  "name": "Safe change process",
+                  "color": "#0E8A16",
+                  "bgColor": "#E9F7EF",
+                  "borderColor": "#0E8A16",
+                  "description": "Steps you use to change safely and share results."
+                },
+                {
+                  "id": "task-2-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-slowdash",
+                  "name": "slow query dashboard",
+                  "binId": "bin-diagnosis",
+                  "image": "https://middleware.io/wp-content/uploads/2022/08/Splunk-Dashboard.gif"
+                },
+                {
+                  "id": "item-baseline",
+                  "name": "Baseline",
+                  "binId": "bin-diagnosis",
+                  "image": "https://i5.walmartimages.com/seo/TWENTY5-SEVEN-Countdown-Timer-7-5-inch-60-Minute-1-Hour-Visual-Timer-Classroom-Teaching-Tool-Office-Meeting-Mechanical-Countdown-Clock-Kids-Exam-Time_294fca12-19fd-426e-a177-c6e639ed5cfe.1958630283f8fe9a81c7d41c49410170.jpeg?odnHeight=576&odnWidth=576&odnBg=FFFFFF"
+                },
+                {
+                  "id": "item-plan",
+                  "name": "Execution plan",
+                  "binId": "bin-diagnosis",
+                  "image": "https://www.mssqltips.com/wp-content/images-tips/6599_sql-server-performance-tuning-via-query-plans-and-new-indexes.001.png"
+                },
+                {
+                  "id": "item-blocking",
+                  "name": "Blocking",
+                  "binId": "bin-diagnosis",
+                  "image": "https://media.gettyimages.com/id/1307220882/vector/secured-documents-icon-on-black-button-with-white-rollover.jpg?s=612x612&w=0&k=20&c=y8OKt6K-zcf6tOXeKWEqz3HP20jALH_6iSmEClUTSeY="
+                },
+                {
+                  "id": "item-nonprod",
+                  "name": "Test in non-prod",
+                  "binId": "bin-safe",
+                  "image": "https://d8iqbmvu05s9c.cloudfront.net/e13lv70c99dvtnyzhg28qeqfsfov"
+                },
+                {
+                  "id": "item-statsfirst",
+                  "name": "Update Statistics",
+                  "binId": "bin-safe",
+                  "image": "https://www.haurumit.dk/wp-content/uploads/2025/09/FHSQLMonitor-Index-usage-report-1024x576.png"
+                },
+                {
+                  "id": "item-compare",
+                  "name": "Compare to Baseline",
+                  "binId": "bin-safe",
+                  "image": "https://i5.walmartimages.com/seo/TWENTY5-SEVEN-Countdown-Timer-7-5-inch-60-Minute-1-Hour-Visual-Timer-Classroom-Teaching-Tool-Office-Meeting-Mechanical-Countdown-Clock-Kids-Exam-Time_294fca12-19fd-426e-a177-c6e639ed5cfe.1958630283f8fe9a81c7d41c49410170.jpeg?odnHeight=576&odnWidth=576&odnBg=FFFFFF"
+                },
+                {
+                  "id": "item-review",
+                  "name": "Peer review from Jordan Wu",
+                  "binId": "bin-safe",
+                  "image": "https://www.myshyft.com/wp-content/uploads/2025/05/Deployment-rollback-planning.jpeg"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item to the correct bin.",
+                "emptyStateMessage": "No items left. Nice work!"
+              },
+              "helpTip": "You match each item to the right bin. Read the one-line bin guide first."
+            },
+            "description": "You sort items into clear bins. This builds strong habits. You use exact terms from your reference panel."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "DBA Essentials: Backups, Performance, Access — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner gives a clear try on each turn."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_times",
+                  "weight": 1,
+                  "description": "Says 30 seconds over 10 runs, then 4 seconds after the fix."
+                },
+                {
+                  "id": "r3",
+                  "key": "accuracy_plan",
+                  "weight": 1,
+                  "description": "Says the table scan reading 1,000,000 rows, or states the highest cost step from the plan."
+                },
+                {
+                  "id": "r4",
+                  "key": "safety_stats",
+                  "weight": 1,
+                  "description": "States that stale statistics are updated first in non-prod."
+                },
+                {
+                  "id": "r5",
+                  "key": "review_index",
+                  "weight": 1,
+                  "description": "Mentions Jordan Wu peer review before production index."
+                }
+              ],
+              "persona": {
+                "name": "Junior DBA",
+                "role": "Junior Database Administrator at BlueStar Logistics Warehouse",
+                "style": "Friendly peer coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, it is Mia from Reporting. Our noon report feels slow. I need the numbers you saw and what you changed.",
+                "setting": "Chat between Junior DBA and Mia Patel during a noon report check.",
+                "summary": "You explain the slow query cause and the safe change. You share exact times and the key plan step. You confirm where you tested and who reviewed."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State baseline and new time",
+                  "description": "Say the baseline 30 seconds over 10 runs, and the new 4 seconds after the fix.",
+                  "completionSignal": "Learner says both times correctly."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Name highest cost step",
+                  "description": "Say the highest cost step from the execution plan, like the table scan reading 1,000,000 rows.",
+                  "completionSignal": "Learner names the highest cost step."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State stats first in non-prod",
+                  "description": "Say that you updated statistics first in non-prod when statistics were stale.",
+                  "completionSignal": "Learner states updating statistics first in non-prod."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State peer review for index",
+                  "description": "Say that you requested peer review from Jordan Wu before a new index.",
+                  "completionSignal": "Learner mentions Jordan Wu peer review for index."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Junior DBA talks with Mia Patel about a slow report. You recall facts and share safe steps."
+          }
+        ],
+        "description": "You read a plan, find the bottleneck, and choose a safe fix."
+      }
+    ],
+    "session": {
+      "goal": "Help a new DBA handle backups, performance, and access with safe, clear steps.",
+      "name": "DBA Essentials: Backups, Performance, Access",
+      "role": "Database Administrators",
+      "cluster": "Information Technology",
+      "description": "You practice safe database work: run backups and restores, tune slow queries, and grant least-privilege access."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T17:56:49.132Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Run a full backup, verify it, and complete a test restore.",
+          "name": "Backups and Restores Basics",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "DBA Essentials: Backups, Performance, Access — Backups and Restores Basics",
+              "markdown": "## Welcome to BlueStar Logistics Warehouse IT: Backups and Restores Basics\n\n{% stat label=\"Session length (minutes)\" value=\"25\" trend=\"up\" /%}\n\nYou work as a **Database Administrators** team member. You keep data safe and available.\n\nYou are at BlueStar Logistics Warehouse in the IT room.\n\nYour leads are Priya Shah, Senior DBA, and Miguel Alvarez, IT Manager.\n\n---\n\n## Why this matters\n\nBackups protect the business. A restore brings data back after a problem.\n\nYour goal today is clear. You run a full backup, verify it, and test a restore.\n\nSafe steps prevent mistakes. You use least-privilege on every task.\n\n{% term_cards title=\"Key DBA Terms\" %}\n- **Full backup** means a complete copy of the database.\n- **Differential backup** means changes since the last full backup.\n- **Incremental backup** means changes since the last backup of any type.\n- **Retention** means how long backups stay stored.\n- **Checksum** means a data integrity check during backup or restore.\n- **RTO** means time to restore service after a failure.\n- **RPO** means maximum data loss allowed.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Policy Numbers\" %}\nBackups run on a schedule set by policy. At BlueStar, full backups run at 02:00.\n\nDifferential backups run at 12:00 and 18:00. Incremental runs every 60 minutes.\n\nThe retention policy keeps full backups for 30 days and differentials for 14 days.\n{% /callout %}\n\n## Your role and tools\n\n{% role_snapshot title=\"Your Role\" role=\"Junior Database Administrator\" purpose=\"Keep data safe and available with reliable backups and tested restores\" %}\nYou report to Priya Shah, Senior DBA. You follow change and ticket rules.\n\nYou use the backup dashboard and the ticket system. You store files in approved paths only.\n\nYou test restores in non-prod to avoid risk. You never overwrite production during tests.\n{% /role_snapshot %}\n\n{% day_flow title=\"A Typical Morning Check (30 minutes)\" %}\n1. 08:30 — Log in and open the backup monitoring dashboard.\n2. 08:35 — Check last night’s full backup time and size in gigabytes.\n3. 08:40 — Check differential or incremental job results and durations in minutes.\n4. 08:45 — Perform a test restore to the TEST database server.\n5. 09:00 — Update the ticket with start and end times and next steps.\n{% /day_flow %}\n\n---\n\n## Example: Test a restore after a successful backup\n\nA nightly full backup succeeded at 02:00. You must test a restore now.\n\nUse this safe procedure. You use least-privilege and non-prod only.\n\n{% scenario_walkthrough title=\"Test Restore Procedure\" scenario=\"Full backup succeeded. You verify by restoring to a test database.\" %}\n1. Open the monitoring dashboard. Confirm the full backup status is Success and note 02:00.\n2. Find the backup file path. Confirm it is the approved storage path.\n3. Restore to the TEST server. Use a new database name with date, like SalesDB_Test_2026_03_09.\n4. Enable the checksum or verify option. Start the restore and time it in minutes.\n5. After restore, run a simple read test. Confirm the database opens and tables list.\n{% /scenario_walkthrough %}\n\n{% callout type=\"warning\" title=\"Non-Prod Safety\" %}\nOnly restore to non-prod servers during tests. Never point to production.\n\nUse the least-privilege service account for restores. Do not use sysadmin if not needed.\n{% /callout %}\n\n## What to record in the ticket\n\nRecord your start time and end time. Example: 08:45 to 09:05.\n\nRecord file path, sizes in GB, and duration in minutes. Add the verify result.\n\nState next steps. Example: \"Schedule weekly test restore\" or \"Alert Priya about warning logs.\"\n\n{% do_dont title=\"Ticket and Access Hygiene\" %}\n**Do:**\n- Use approved storage paths only.\n- Note times, sizes, and durations.\n- Use least-privilege accounts.\n\n**Don't:**\n- Delete or move backup files.\n- Restore to production during a test.\n- Skip the checksum or verify option.\n{% /do_dont %}\n\n## Quick check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What server do you use for test restores at BlueStar?\" %}\nThink about the safety callout and the day flow.\n{% /checkpoint %}\n\n---\n\n## You are ready\n\nYou know the schedule times: 02:00, 12:00, and 18:00, plus every 60 minutes.\n\nYou keep backups for 30 days and 14 days by type.\n\nYou follow the safe steps. You restore in test, verify with checksum, and document times.",
+              "description": "Day 1 orientation page for a Junior Database Administrator at BlueStar Logistics Warehouse IT, focused on running and verifying backups, performing safe test restores in non-prod, and documenting results with clear times"
+            },
+            {
+              "type": "CHOICE",
+              "title": "DBA Essentials: Backups and Restores Basics — Quick Pop Quiz",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://fsa2-assets.imgix.net/assets/iStock-1334004104.jpg?auto=compress,format&crop=focalpoint&domain=fsa2-assets.imgix.net&fit=crop&fp-x=0.5&fp-y=0.5&h=800&ixlib=php-3.3.1&w=1200",
+                        "label": "Full backups run at 02:00."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://helpcenter.veeam.com/docs/backup/agents/images/agent_job_schedule_linux.png",
+                        "label": "Full backups run at 12:00."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://media.designrush.com/articles/741270/conversions/Staging-Environment-Software-Testing-in-Staging-Explained-details.jpg",
+                        "label": "Developers set the backup times."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://www.nakivo.com/wp-content/uploads/2023/05/Asset-333.webp",
+                        "label": "Full backups run every 60 minutes."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://www.techtarget.com/rms/onlineimages/folder-files14_searchsitetablet_520X173.jpg",
+                        "label": "Backups run only on weekends."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-6",
+                        "image": "https://media.designrush.com/articles/741270/conversions/Staging-Environment-Software-Testing-in-Staging-Explained-details.jpg",
+                        "label": "You test restores on non-prod."
+                      },
+                      {
+                        "id": "opt-7",
+                        "image": "https://www.mssqltips.com/wp-content/images-tips/2343_Backup%20Script%20-%20stats_10_pic3.png",
+                        "label": "You restore tests on production."
+                      },
+                      {
+                        "id": "opt-8",
+                        "image": "https://d2fl3xywvvllvq.cloudfront.net/wp-content/uploads/2017/08/continuousintegration2.jpg",
+                        "label": "Network team approves restore servers."
+                      },
+                      {
+                        "id": "opt-9",
+                        "image": "https://oroinc.com/b2b-ecommerce/wp-content/uploads/sites/3/2019/05/Software-environments.png?x70520",
+                        "label": "You use the DEVOPS cluster only."
+                      },
+                      {
+                        "id": "opt-10",
+                        "image": "https://warwickinc.com/wp-content/uploads/2022/12/why-workstation-backups-are-essential.jpg",
+                        "label": "You restore to laptops for tests."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-6"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-11",
+                        "image": "https://www.red-gate.com/assets/products/sql-backup/images/walkthroughs/walkthrough-verify/restorewiz4.gif",
+                        "label": "Enable checksum or verify during restore."
+                      },
+                      {
+                        "id": "opt-12",
+                        "image": "https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/media/restore-database-general-page/open-restore-page.png?view=sql-server-ver17",
+                        "label": "Skip verify to save time."
+                      },
+                      {
+                        "id": "opt-13",
+                        "image": "https://blog.sqlauthority.com/i/c/apexrecovery/apexrecovery20.png",
+                        "label": "Use sysadmin for all restores."
+                      },
+                      {
+                        "id": "opt-14",
+                        "image": "https://www.red-gate.com/assets/products/sql-backup/images/walkthroughs/walkthrough-verify/restorewiz5.gif",
+                        "label": "Only check table names later."
+                      },
+                      {
+                        "id": "opt-15",
+                        "image": "https://www.nakivo.com/wp-content/uploads/2024/09/how_to_backup_from_hpe_storage_snapshots_fb.webp",
+                        "label": "Checksum runs only on backups."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-11"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Tip: Look at the reference panel if you feel unsure."
+              },
+              "description": "You just read the page. This quick check rewards careful reading. Aim for safe restores and clean documentation."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort: Backup Types vs Policy and Safety",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-backup-types",
+                    "name": "Backup types",
+                    "color": "#1e88e5",
+                    "bgColor": "#e3f2fd",
+                    "borderColor": "#90caf9",
+                    "description": "These are names of backup kinds or what they copy."
+                  },
+                  {
+                    "id": "bin-policy-safety",
+                    "name": "Policy and safety rules",
+                    "color": "#43a047",
+                    "bgColor": "#e8f5e9",
+                    "borderColor": "#a5d6a7",
+                    "description": "These are rules, times, or safe steps you must follow."
+                  },
+                  {
+                    "id": "bin-best-fit",
+                    "name": "Best fit",
+                    "color": "#757575",
+                    "bgColor": "#f5f5f5",
+                    "borderColor": "#e0e0e0",
+                    "description": "Use this only if an item does not match other bins."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-full-backup",
+                    "name": "Full backup",
+                    "binId": "bin-backup-types",
+                    "image": "https://www.nakivo.com/wp-content/uploads/2023/05/Asset-333.webp"
+                  },
+                  {
+                    "id": "item-differential-backup",
+                    "name": "Differential backup",
+                    "binId": "bin-backup-types",
+                    "image": "https://www.nakivo.com/wp-content/uploads/2023/05/Asset-333.webp"
+                  },
+                  {
+                    "id": "item-incremental-backup",
+                    "name": "Incremental backup",
+                    "binId": "bin-backup-types",
+                    "image": "https://www.nakivo.com/wp-content/uploads/2023/05/Asset-333.webp"
+                  },
+                  {
+                    "id": "item-retention",
+                    "name": "Retention",
+                    "binId": "bin-policy-safety",
+                    "image": "https://www.nakivo.com/wp-content/uploads/2024/09/how_to_backup_from_hpe_storage_snapshots_fb.webp"
+                  },
+                  {
+                    "id": "item-checksum",
+                    "name": "Checksum",
+                    "binId": "bin-policy-safety",
+                    "image": "https://www.red-gate.com/assets/products/sql-backup/images/walkthroughs/walkthrough-verify/restorewiz4.gif"
+                  },
+                  {
+                    "id": "item-non-prod-test-restore-only",
+                    "name": "Non-prod test restore only",
+                    "binId": "bin-policy-safety",
+                    "image": "https://assets.northflank.com/staging_env_95ca6c42e7.png?auto=avif&quality=100&width=937"
+                  },
+                  {
+                    "id": "item-full-backup-0200",
+                    "name": "Full backup at 02:00",
+                    "binId": "bin-policy-safety",
+                    "image": "https://www.nakivo.com/wp-content/uploads/2023/05/Asset-333.webp"
+                  },
+                  {
+                    "id": "item-ticket-start-end-times",
+                    "name": "Ticket start and end times",
+                    "binId": "bin-policy-safety",
+                    "image": "https://www.manageengine.com/products/service-desk-msp/help/adminguide/requests/images/List-settings.png"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item to the right bin.",
+                  "emptyStateMessage": "No items yet. Start dragging."
+                },
+                "helpTip": "You match each item to the best bin. Use the side panel for help."
+              },
+              "description": "You practice clear sorting. You sort words you saw. This builds your backup habit."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "DBA Essentials: Backups, Performance, Access — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "accuracy_core_facts",
+                    "weight": 1,
+                    "description": "Says: Success at 02:00, non-prod restore, checksum or verify, start and end times logged."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "effort_and_clarity",
+                    "weight": 1,
+                    "description": "Uses short, clear statements. Tries to answer each prompt."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "safety_alignment",
+                    "weight": 1,
+                    "description": "Mentions non-prod only. Mentions no production overwrite."
+                  }
+                ],
+                "persona": {
+                  "name": "Priya Shah",
+                  "role": "Senior DBA",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey. Quick status from last night’s work, please. I want simple facts.",
+                  "setting": "You stand in the BlueStar Logistics Warehouse IT room with the dashboard open.",
+                  "summary": "You are a Junior Database Administrator at BlueStar Logistics Warehouse IT. You report to Priya Shah. You check backup results and a safe test restore. You log times in the ticket."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj1",
+                    "label": "State last full backup status and time",
+                    "description": "Say the last full backup status and that it ran at 02:00.",
+                    "completionSignal": "Learner says Success at 02:00 or equivalent."
+                  },
+                  {
+                    "id": "obj2",
+                    "label": "State test restore location",
+                    "description": "Say you tested the restore in non-prod only.",
+                    "completionSignal": "Learner says non-prod or TEST server."
+                  },
+                  {
+                    "id": "obj3",
+                    "label": "State integrity check",
+                    "description": "Say you enabled checksum or verify during the restore.",
+                    "completionSignal": "Learner says checksum or verify."
+                  },
+                  {
+                    "id": "obj4",
+                    "label": "State logged times",
+                    "description": "Say you logged start and end times in the ticket.",
+                    "completionSignal": "Learner states both start and end times were logged."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 3
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short coaching conversation to report backup health and test restore results."
+            }
+          ],
+          "description": "You learn backup types, test a restore, and log your steps."
+        },
+        {
+          "goal": "Run a full backup, verify it, and complete a test restore.",
+          "name": "Backups and Restores Basics",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "DBA Essentials: Backups, Performance, Access — Backups and Restores Basics",
+              "markdown": "## Welcome to BlueStar Logistics Warehouse IT: Backups and Restores Basics\n\n{% stat label=\"Session length (minutes)\" value=\"25\" trend=\"up\" /%}\n\nYou work as a **Database Administrators** team member. You keep data safe and available.\n\nYou are at BlueStar Logistics Warehouse in the IT room.\n\nYour leads are Priya Shah, Senior DBA, and Miguel Alvarez, IT Manager.\n\n---\n\n## Why this matters\n\nBackups protect the business. A restore brings data back after a problem.\n\nYour goal today is clear. You run a full backup, verify it, and test a restore.\n\nSafe steps prevent mistakes. You use least-privilege on every task.\n\n{% term_cards title=\"Key DBA Terms\" %}\n- **Full backup** means a complete copy of the database.\n- **Differential backup** means changes since the last full backup.\n- **Incremental backup** means changes since the last backup of any type.\n- **Retention** means how long backups stay stored.\n- **Checksum** means a data integrity check during backup or restore.\n- **RTO** means time to restore service after a failure.\n- **RPO** means maximum data loss allowed.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Policy Numbers\" %}\nBackups run on a schedule set by policy. At BlueStar, full backups run at 02:00.\n\nDifferential backups run at 12:00 and 18:00. Incremental runs every 60 minutes.\n\nThe retention policy keeps full backups for 30 days and differentials for 14 days.\n{% /callout %}\n\n## Your role and tools\n\n{% role_snapshot title=\"Your Role\" role=\"Junior Database Administrator\" purpose=\"Keep data safe and available with reliable backups and tested restores\" %}\nYou report to Priya Shah, Senior DBA. You follow change and ticket rules.\n\nYou use the backup dashboard and the ticket system. You store files in approved paths only.\n\nYou test restores in non-prod to avoid risk. You never overwrite production during tests.\n{% /role_snapshot %}\n\n{% day_flow title=\"A Typical Morning Check (30 minutes)\" %}\n1. 08:30 — Log in and open the backup monitoring dashboard.\n2. 08:35 — Check last night’s full backup time and size in gigabytes.\n3. 08:40 — Check differential or incremental job results and durations in minutes.\n4. 08:45 — Perform a test restore to the TEST database server.\n5. 09:00 — Update the ticket with start and end times and next steps.\n{% /day_flow %}\n\n---\n\n## Example: Test a restore after a successful backup\n\nA nightly full backup succeeded at 02:00. You must test a restore now.\n\nUse this safe procedure. You use least-privilege and non-prod only.\n\n{% scenario_walkthrough title=\"Test Restore Procedure\" scenario=\"Full backup succeeded. You verify by restoring to a test database.\" %}\n1. Open the monitoring dashboard. Confirm the full backup status is Success and note 02:00.\n2. Find the backup file path. Confirm it is the approved storage path.\n3. Restore to the TEST server. Use a new database name with date, like SalesDB_Test_2026_03_09.\n4. Enable the checksum or verify option. Start the restore and time it in minutes.\n5. After restore, run a simple read test. Confirm the database opens and tables list.\n{% /scenario_walkthrough %}\n\n{% callout type=\"warning\" title=\"Non-Prod Safety\" %}\nOnly restore to non-prod servers during tests. Never point to production.\n\nUse the least-privilege service account for restores. Do not use sysadmin if not needed.\n{% /callout %}\n\n## What to record in the ticket\n\nRecord your start time and end time. Example: 08:45 to 09:05.\n\nRecord file path, sizes in GB, and duration in minutes. Add the verify result.\n\nState next steps. Example: \"Schedule weekly test restore\" or \"Alert Priya about warning logs.\"\n\n{% do_dont title=\"Ticket and Access Hygiene\" %}\n**Do:**\n- Use approved storage paths only.\n- Note times, sizes, and durations.\n- Use least-privilege accounts.\n\n**Don't:**\n- Delete or move backup files.\n- Restore to production during a test.\n- Skip the checksum or verify option.\n{% /do_dont %}\n\n## Quick check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What server do you use for test restores at BlueStar?\" %}\nThink about the safety callout and the day flow.\n{% /checkpoint %}\n\n---\n\n## You are ready\n\nYou know the schedule times: 02:00, 12:00, and 18:00, plus every 60 minutes.\n\nYou keep backups for 30 days and 14 days by type.\n\nYou follow the safe steps. You restore in test, verify with checksum, and document times.",
+              "description": "Day 1 orientation page for a Junior Database Administrator at BlueStar Logistics Warehouse IT, focused on running and verifying backups, performing safe test restores in non-prod, and documenting results with clear times"
+            },
+            {
+              "type": "CHOICE",
+              "title": "DBA Essentials: Backups and Restores Basics — Quick Pop Quiz",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://fsa2-assets.imgix.net/assets/iStock-1334004104.jpg?auto=compress,format&crop=focalpoint&domain=fsa2-assets.imgix.net&fit=crop&fp-x=0.5&fp-y=0.5&h=800&ixlib=php-3.3.1&w=1200",
+                        "label": "Full backups run at 02:00."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://helpcenter.veeam.com/docs/backup/agents/images/agent_job_schedule_linux.png",
+                        "label": "Full backups run at 12:00."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://media.designrush.com/articles/741270/conversions/Staging-Environment-Software-Testing-in-Staging-Explained-details.jpg",
+                        "label": "Developers set the backup times."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://www.nakivo.com/wp-content/uploads/2023/05/Asset-333.webp",
+                        "label": "Full backups run every 60 minutes."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://www.techtarget.com/rms/onlineimages/folder-files14_searchsitetablet_520X173.jpg",
+                        "label": "Backups run only on weekends."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-6",
+                        "image": "https://media.designrush.com/articles/741270/conversions/Staging-Environment-Software-Testing-in-Staging-Explained-details.jpg",
+                        "label": "You test restores on non-prod."
+                      },
+                      {
+                        "id": "opt-7",
+                        "image": "https://www.mssqltips.com/wp-content/images-tips/2343_Backup%20Script%20-%20stats_10_pic3.png",
+                        "label": "You restore tests on production."
+                      },
+                      {
+                        "id": "opt-8",
+                        "image": "https://d2fl3xywvvllvq.cloudfront.net/wp-content/uploads/2017/08/continuousintegration2.jpg",
+                        "label": "Network team approves restore servers."
+                      },
+                      {
+                        "id": "opt-9",
+                        "image": "https://oroinc.com/b2b-ecommerce/wp-content/uploads/sites/3/2019/05/Software-environments.png?x70520",
+                        "label": "You use the DEVOPS cluster only."
+                      },
+                      {
+                        "id": "opt-10",
+                        "image": "https://warwickinc.com/wp-content/uploads/2022/12/why-workstation-backups-are-essential.jpg",
+                        "label": "You restore to laptops for tests."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-6"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-11",
+                        "image": "https://www.red-gate.com/assets/products/sql-backup/images/walkthroughs/walkthrough-verify/restorewiz4.gif",
+                        "label": "Enable checksum or verify during restore."
+                      },
+                      {
+                        "id": "opt-12",
+                        "image": "https://learn.microsoft.com/en-us/sql/relational-databases/backup-restore/media/restore-database-general-page/open-restore-page.png?view=sql-server-ver17",
+                        "label": "Skip verify to save time."
+                      },
+                      {
+                        "id": "opt-13",
+                        "image": "https://blog.sqlauthority.com/i/c/apexrecovery/apexrecovery20.png",
+                        "label": "Use sysadmin for all restores."
+                      },
+                      {
+                        "id": "opt-14",
+                        "image": "https://www.red-gate.com/assets/products/sql-backup/images/walkthroughs/walkthrough-verify/restorewiz5.gif",
+                        "label": "Only check table names later."
+                      },
+                      {
+                        "id": "opt-15",
+                        "image": "https://www.nakivo.com/wp-content/uploads/2024/09/how_to_backup_from_hpe_storage_snapshots_fb.webp",
+                        "label": "Checksum runs only on backups."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-11"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Tip: Look at the reference panel if you feel unsure."
+              },
+              "description": "You just read the page. This quick check rewards careful reading. Aim for safe restores and clean documentation."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort: Backup Types vs Policy and Safety",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-backup-types",
+                    "name": "Backup types",
+                    "color": "#1e88e5",
+                    "bgColor": "#e3f2fd",
+                    "borderColor": "#90caf9",
+                    "description": "These are names of backup kinds or what they copy."
+                  },
+                  {
+                    "id": "bin-policy-safety",
+                    "name": "Policy and safety rules",
+                    "color": "#43a047",
+                    "bgColor": "#e8f5e9",
+                    "borderColor": "#a5d6a7",
+                    "description": "These are rules, times, or safe steps you must follow."
+                  },
+                  {
+                    "id": "bin-best-fit",
+                    "name": "Best fit",
+                    "color": "#757575",
+                    "bgColor": "#f5f5f5",
+                    "borderColor": "#e0e0e0",
+                    "description": "Use this only if an item does not match other bins."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-full-backup",
+                    "name": "Full backup",
+                    "binId": "bin-backup-types",
+                    "image": "https://www.nakivo.com/wp-content/uploads/2023/05/Asset-333.webp"
+                  },
+                  {
+                    "id": "item-differential-backup",
+                    "name": "Differential backup",
+                    "binId": "bin-backup-types",
+                    "image": "https://www.nakivo.com/wp-content/uploads/2023/05/Asset-333.webp"
+                  },
+                  {
+                    "id": "item-incremental-backup",
+                    "name": "Incremental backup",
+                    "binId": "bin-backup-types",
+                    "image": "https://www.nakivo.com/wp-content/uploads/2023/05/Asset-333.webp"
+                  },
+                  {
+                    "id": "item-retention",
+                    "name": "Retention",
+                    "binId": "bin-policy-safety",
+                    "image": "https://www.nakivo.com/wp-content/uploads/2024/09/how_to_backup_from_hpe_storage_snapshots_fb.webp"
+                  },
+                  {
+                    "id": "item-checksum",
+                    "name": "Checksum",
+                    "binId": "bin-policy-safety",
+                    "image": "https://www.red-gate.com/assets/products/sql-backup/images/walkthroughs/walkthrough-verify/restorewiz4.gif"
+                  },
+                  {
+                    "id": "item-non-prod-test-restore-only",
+                    "name": "Non-prod test restore only",
+                    "binId": "bin-policy-safety",
+                    "image": "https://assets.northflank.com/staging_env_95ca6c42e7.png?auto=avif&quality=100&width=937"
+                  },
+                  {
+                    "id": "item-full-backup-0200",
+                    "name": "Full backup at 02:00",
+                    "binId": "bin-policy-safety",
+                    "image": "https://www.nakivo.com/wp-content/uploads/2023/05/Asset-333.webp"
+                  },
+                  {
+                    "id": "item-ticket-start-end-times",
+                    "name": "Ticket start and end times",
+                    "binId": "bin-policy-safety",
+                    "image": "https://www.manageengine.com/products/service-desk-msp/help/adminguide/requests/images/List-settings.png"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item to the right bin.",
+                  "emptyStateMessage": "No items yet. Start dragging."
+                },
+                "helpTip": "You match each item to the best bin. Use the side panel for help."
+              },
+              "description": "You practice clear sorting. You sort words you saw. This builds your backup habit."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "DBA Essentials: Backups, Performance, Access — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "accuracy_core_facts",
+                    "weight": 1,
+                    "description": "Says: Success at 02:00, non-prod restore, checksum or verify, start and end times logged."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "effort_and_clarity",
+                    "weight": 1,
+                    "description": "Uses short, clear statements. Tries to answer each prompt."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "safety_alignment",
+                    "weight": 1,
+                    "description": "Mentions non-prod only. Mentions no production overwrite."
+                  }
+                ],
+                "persona": {
+                  "name": "Priya Shah",
+                  "role": "Senior DBA",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey. Quick status from last night’s work, please. I want simple facts.",
+                  "setting": "You stand in the BlueStar Logistics Warehouse IT room with the dashboard open.",
+                  "summary": "You are a Junior Database Administrator at BlueStar Logistics Warehouse IT. You report to Priya Shah. You check backup results and a safe test restore. You log times in the ticket."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj1",
+                    "label": "State last full backup status and time",
+                    "description": "Say the last full backup status and that it ran at 02:00.",
+                    "completionSignal": "Learner says Success at 02:00 or equivalent."
+                  },
+                  {
+                    "id": "obj2",
+                    "label": "State test restore location",
+                    "description": "Say you tested the restore in non-prod only.",
+                    "completionSignal": "Learner says non-prod or TEST server."
+                  },
+                  {
+                    "id": "obj3",
+                    "label": "State integrity check",
+                    "description": "Say you enabled checksum or verify during the restore.",
+                    "completionSignal": "Learner says checksum or verify."
+                  },
+                  {
+                    "id": "obj4",
+                    "label": "State logged times",
+                    "description": "Say you logged start and end times in the ticket.",
+                    "completionSignal": "Learner states both start and end times were logged."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 3
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short coaching conversation to report backup health and test restore results."
+            }
+          ],
+          "description": "You learn backup types, test a restore, and log your steps."
+        },
+        {
+          "goal": "Explain a slow query cause and apply a safe, tested change.",
+          "name": "Tuning a Slow Query",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "DBA Essentials: Tuning a Slow Query — Day 1 Handbook",
+              "markdown": "## Welcome to BlueStar Logistics Warehouse IT — Your DBA Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Junior Database Administrator\" purpose=\"Keep queries fast and safe\" %}\nYou work at BlueStar Logistics Warehouse in the IT team.\nYou report to Team Lead Jordan Wu, Senior Database Administrator.\nYou partner with Mia Patel, Reporting Developer, on report queries.\n{% /role_snapshot %}\n\nYou tune slow queries to protect business time.\nFast queries help orders ship on time.\nYou act with safety and clear steps.\n\n---\n\n## Why this task matters\n\nA slow report can block decisions at noon.\nLeaders need data in under 5 seconds.\nYou prevent delays and reduce errors.\n\n{% spotlight title=\"Goal for today\" eyebrow=\"Tuning a Slow Query\" %}\nBring a 30-second report query under 5 seconds without breaking anything.\nWork in non-prod first. Keep a rollback plan ready.\nDocument what changed and why.\n{% /spotlight %}\n\n{% stat label=\"Target runtime\" value=\"5 seconds or less\" trend=\"down\" /%}\n\n---\n\n## Key terms you will use\n\nIn this task, clear words help you decide.\nRead these terms now.\nThey appear again in the steps.\n\n{% term_cards title=\"Tuning Vocabulary\" %}\n- **Database Administrators** — People who keep databases fast, stable, and secure.\n- **Execution plan** — Steps the database uses to run a query.\n- **Index** — A data structure that speeds lookups.\n- **Statistics** — Data that helps the optimizer pick a plan.\n- **Baseline** — The normal time or resource use to compare against.\n- **Blocking** — One query waits for another to finish.\n- **Priority** — The order you handle work by impact and time.\n- **Handoff** — Passing clear results and next steps to another person.\n{% /term_cards %}\n\n---\n\n## A typical shift moment\n\nYou start at 9:00 AM.\nYou open the slow query dashboard within 2 minutes.\nYou plan work for the next 60 minutes.\n\n{% day_flow title=\"Morning flow for tuning\" %}\n1. 09:00 — Open the slow query dashboard and pick the top offender.\n2. 09:05 — Capture the query text and a **baseline** average duration.\n3. 09:15 — Open the **execution plan** and find the highest cost step.\n4. 09:25 — Check **index** usage and **statistics** freshness.\n5. 09:35 — Test a change in non-prod and re-run the query.\n6. 09:45 — Compare times to the **baseline** and document results.\n7. 09:55 — Share a short **handoff** with Mia Patel for review.\n{% /day_flow %}\n\n---\n\n## Safe sequence for tuning a slow query\n\nYou follow this exact order before any change.\nThis keeps production safe.\nYou avoid ad-hoc production changes without a ticket.\n\n{% scenario_walkthrough title=\"Read, test, and improve\" scenario=\"A noon report runs in 30 seconds. Your goal is under 5 seconds.\" %}\n1. Pick the top slow query by longest average time.\n2. Record a **baseline**: 30 seconds over the last 10 runs.\n3. Open the **execution plan**. Note the highest cost step.\n4. Check **blocking** in monitoring at 12:00–12:15.\n5. If **statistics** are older than 7 days, update them first.\n6. If time stays over 5 seconds, test a new **index** in non-prod.\n7. Re-run the query 3 times and average the time.\n8. Document plan before and after, times, and risk.\n9. Ask Jordan Wu for peer review before production.\n10. Keep a rollback plan if performance worsens.\n{% /scenario_walkthrough %}\n\n{% callout type=\"info\" title=\"Tip: Choose stats before index\" %}\nYou update **statistics** before adding a new **index** when stats are stale.\nThis is safer and faster to test.\nIt often fixes the plan without schema changes.\n{% /callout %}\n\n{% do_dont title=\"What to do / What NOT to do\" %}\n**Do:**\n- Test in non-prod first.\n- Capture a clear **baseline** time.\n- Share a short **handoff** with Mia Patel.\n\n**Don't:**\n- Change production without a ticket.\n- Skip the **execution plan** review.\n- Forget the rollback plan.\n{% /do_dont %}\n\n---\n\n## Example and check\n\nExample: The plan shows a table scan reading 1,000,000 rows.\nYou update **statistics** that are 14 days old.\nAverage time drops from 30 seconds to 4 seconds after 3 runs.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What do you update first when **statistics** are stale?\" %}\nAnswer: You update **statistics** before adding an **index**.\n{% /checkpoint %}\n\n## Wrap-up and handoff\n\nYou summarize in 4 lines.\nStart time 12:00, end time 12:40, average now 4 seconds.\nSend results to Jordan Wu and Mia Patel for peer review and release.",
+              "description": "Orientation page for a Junior Database Administrator at BlueStar Logistics Warehouse focused on tuning a slow query with safe, step-by-step workflow: read the execution plan, baseline and compare times, choose statistics"
+            },
+            {
+              "type": "CHOICE",
+              "title": "DBA Essentials: Backups, Performance, Access — Pop Quiz",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://www.finereport.com/en/wp-content/uploads/2021/04/MKT-analysis-20210426C-1024x543.png",
+                        "label": "Target runtime is 5 seconds or less."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://lh7-rt.googleusercontent.com/docsz/AD_4nXeqG4Hff5D7t49qXlkLuFJQLcZut_x36C0gyw9i4whKdIexXVHZ_YvXlnDwF37qvKjPtACK-BsGrE1X7LT5J_qdUow63fzoyv5_t_jDNMyiAN-tml038dYZsN8P1e_ajEetUg_N?key=0TWNYfgffOd_psw7OmvJMo0o",
+                        "label": "Target runtime is 15 seconds or less."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://img.freepik.com/premium-photo/coworkers-meeting-business-people-tablet-office-planning-collaboration-idea-teamwork-professional-group-diverse-staff-by-technology-brainstorm-research-discussion_590464-326003.jpg?semt=ais_hybrid&w=740&q=80",
+                        "label": "Target runtime is set by Sales."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://s38063.pcdn.co/wp-content/uploads/2021/09/BlogPost-DatabaseTuningTips-IM-JY-64546.png",
+                        "label": "Target runtime is not tracked."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://virtual-dba.com/wp-content/uploads/The-Basics-of-Database-Performance-Tuning.jpg",
+                        "label": "Target runtime is 30 seconds or less."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://www.mssqltips.com/wp-content/images-tips/6599_sql-server-performance-tuning-via-query-plans-and-new-indexes.001.png",
+                        "label": "You update statistics first when stale."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://database.guide/wp-content/uploads/2020/09/Azure-Data-Studio-Query-Execution-Plan-4-1-1024x618.jpg",
+                        "label": "You add a new index first always."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://s38063.pcdn.co/wp-content/uploads/2021/09/BlogPost-IM-SQLPerformance-TJ-60164.jpg.optimal.jpg",
+                        "label": "You change app code before tuning SQL."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://cdn.prod.website-files.com/5e0f1144930a8bc8aace526c/66a9b5ed331a37c5df8878f8_66a98a48142eabceacbdefa2-cfad977f8ba6b1d55a68669c02235bb6.jpeg",
+                        "label": "You disable all indexes to test."
+                      },
+                      {
+                        "id": "opt-e",
+                        "image": "https://blog.newtum.com/wp-content/uploads/2026/01/Execution-Plan-Optimizer-View.png",
+                        "label": "You ignore statistics age."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-i",
+                        "image": "https://oroinc.com/b2b-ecommerce/wp-content/uploads/sites/3/2019/05/Software-environments.png?x70520",
+                        "label": "You test changes in non-prod first."
+                      },
+                      {
+                        "id": "opt-ii",
+                        "image": "https://assets.northflank.com/staging_env_95ca6c42e7.png?auto=avif&quality=100&width=937",
+                        "label": "You deploy straight to production."
+                      },
+                      {
+                        "id": "opt-iii",
+                        "image": "https://media.designrush.com/articles/741270/conversions/Staging-Environment-Software-Testing-in-Staging-Explained-details.jpg",
+                        "label": "You test in Sales demo data only."
+                      },
+                      {
+                        "id": "opt-iv",
+                        "image": "https://d8iqbmvu05s9c.cloudfront.net/e13lv70c99dvtnyzhg28qeqfsfov",
+                        "label": "You test on a teammate’s laptop."
+                      },
+                      {
+                        "id": "opt-v",
+                        "image": "https://flatirons.com/static/29a6e2132dba94118ff622f18777647f/bf828/5-2.webp",
+                        "label": "You skip testing to save time."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-i"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Read each option. Pick the exact match."
+              },
+              "description": "Quick recall check. You just read the handbook. Answer from what you saw."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort the Steps: Diagnose vs. Safe Change",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-diagnosis",
+                    "name": "Performance diagnosis steps",
+                    "color": "#0B74DE",
+                    "bgColor": "#E8F2FF",
+                    "borderColor": "#0B74DE",
+                    "description": "Steps you use to find the slow cause before any change."
+                  },
+                  {
+                    "id": "bin-safe",
+                    "name": "Safe change process",
+                    "color": "#0E8A16",
+                    "bgColor": "#E9F7EF",
+                    "borderColor": "#0E8A16",
+                    "description": "Steps you use to change safely and share results."
+                  },
+                  {
+                    "id": "task-2-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-slowdash",
+                    "name": "slow query dashboard",
+                    "binId": "bin-diagnosis",
+                    "image": "https://middleware.io/wp-content/uploads/2022/08/Splunk-Dashboard.gif"
+                  },
+                  {
+                    "id": "item-baseline",
+                    "name": "Baseline",
+                    "binId": "bin-diagnosis",
+                    "image": "https://i5.walmartimages.com/seo/TWENTY5-SEVEN-Countdown-Timer-7-5-inch-60-Minute-1-Hour-Visual-Timer-Classroom-Teaching-Tool-Office-Meeting-Mechanical-Countdown-Clock-Kids-Exam-Time_294fca12-19fd-426e-a177-c6e639ed5cfe.1958630283f8fe9a81c7d41c49410170.jpeg?odnHeight=576&odnWidth=576&odnBg=FFFFFF"
+                  },
+                  {
+                    "id": "item-plan",
+                    "name": "Execution plan",
+                    "binId": "bin-diagnosis",
+                    "image": "https://www.mssqltips.com/wp-content/images-tips/6599_sql-server-performance-tuning-via-query-plans-and-new-indexes.001.png"
+                  },
+                  {
+                    "id": "item-blocking",
+                    "name": "Blocking",
+                    "binId": "bin-diagnosis",
+                    "image": "https://media.gettyimages.com/id/1307220882/vector/secured-documents-icon-on-black-button-with-white-rollover.jpg?s=612x612&w=0&k=20&c=y8OKt6K-zcf6tOXeKWEqz3HP20jALH_6iSmEClUTSeY="
+                  },
+                  {
+                    "id": "item-nonprod",
+                    "name": "Test in non-prod",
+                    "binId": "bin-safe",
+                    "image": "https://d8iqbmvu05s9c.cloudfront.net/e13lv70c99dvtnyzhg28qeqfsfov"
+                  },
+                  {
+                    "id": "item-statsfirst",
+                    "name": "Update Statistics",
+                    "binId": "bin-safe",
+                    "image": "https://www.haurumit.dk/wp-content/uploads/2025/09/FHSQLMonitor-Index-usage-report-1024x576.png"
+                  },
+                  {
+                    "id": "item-compare",
+                    "name": "Compare to Baseline",
+                    "binId": "bin-safe",
+                    "image": "https://i5.walmartimages.com/seo/TWENTY5-SEVEN-Countdown-Timer-7-5-inch-60-Minute-1-Hour-Visual-Timer-Classroom-Teaching-Tool-Office-Meeting-Mechanical-Countdown-Clock-Kids-Exam-Time_294fca12-19fd-426e-a177-c6e639ed5cfe.1958630283f8fe9a81c7d41c49410170.jpeg?odnHeight=576&odnWidth=576&odnBg=FFFFFF"
+                  },
+                  {
+                    "id": "item-review",
+                    "name": "Peer review from Jordan Wu",
+                    "binId": "bin-safe",
+                    "image": "https://www.myshyft.com/wp-content/uploads/2025/05/Deployment-rollback-planning.jpeg"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item to the correct bin.",
+                  "emptyStateMessage": "No items left. Nice work!"
+                },
+                "helpTip": "You match each item to the right bin. Read the one-line bin guide first."
+              },
+              "description": "You sort items into clear bins. This builds strong habits. You use exact terms from your reference panel."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "DBA Essentials: Backups, Performance, Access — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner gives a clear try on each turn."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_times",
+                    "weight": 1,
+                    "description": "Says 30 seconds over 10 runs, then 4 seconds after the fix."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "accuracy_plan",
+                    "weight": 1,
+                    "description": "Says the table scan reading 1,000,000 rows, or states the highest cost step from the plan."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "safety_stats",
+                    "weight": 1,
+                    "description": "States that stale statistics are updated first in non-prod."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "review_index",
+                    "weight": 1,
+                    "description": "Mentions Jordan Wu peer review before production index."
+                  }
+                ],
+                "persona": {
+                  "name": "Junior DBA",
+                  "role": "Junior Database Administrator at BlueStar Logistics Warehouse",
+                  "style": "Friendly peer coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, it is Mia from Reporting. Our noon report feels slow. I need the numbers you saw and what you changed.",
+                  "setting": "Chat between Junior DBA and Mia Patel during a noon report check.",
+                  "summary": "You explain the slow query cause and the safe change. You share exact times and the key plan step. You confirm where you tested and who reviewed."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State baseline and new time",
+                    "description": "Say the baseline 30 seconds over 10 runs, and the new 4 seconds after the fix.",
+                    "completionSignal": "Learner says both times correctly."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Name highest cost step",
+                    "description": "Say the highest cost step from the execution plan, like the table scan reading 1,000,000 rows.",
+                    "completionSignal": "Learner names the highest cost step."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State stats first in non-prod",
+                    "description": "Say that you updated statistics first in non-prod when statistics were stale.",
+                    "completionSignal": "Learner states updating statistics first in non-prod."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State peer review for index",
+                    "description": "Say that you requested peer review from Jordan Wu before a new index.",
+                    "completionSignal": "Learner mentions Jordan Wu peer review for index."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Junior DBA talks with Mia Patel about a slow report. You recall facts and share safe steps."
+            }
+          ],
+          "description": "You read a plan, find the bottleneck, and choose a safe fix."
+        }
+      ],
+      "session": {
+        "goal": "Help a new DBA handle backups, performance, and access with safe, clear steps.",
+        "name": "DBA Essentials: Backups, Performance, Access",
+        "role": "Database Administrators",
+        "cluster": "Information Technology",
+        "description": "You practice safe database work: run backups and restores, tune slow queries, and grant least-privilege access."
+      }
+    }
+  }
+}

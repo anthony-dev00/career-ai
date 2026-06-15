@@ -1,0 +1,2932 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider          = "prisma-client"
+  output            = "../src/generated"
+  moduleFormat      = "esm"
+  shadowDatabaseUrl = env("SHADOW_DATABASE_URL")
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum UserStatus {
+  ACTIVE
+  DECOMMISSIONED
+}
+
+enum AdminRole {
+  OWNER
+  ADMIN
+  CONTENT_MANAGER
+  ACCOUNT_MANAGER
+  SUPPORT
+}
+
+enum AdminStatus {
+  ACTIVE
+  DEACTIVATED
+}
+
+model User {
+  id                            String                           @id @default(cuid())
+  name                          String?
+  email                         String                           @unique
+  passwordHash                  String?                          @map("password_hash")
+  emailVerified                 Boolean                          @default(false) @map("email_verified")
+  emailVerifiedAt               DateTime?                        @map("email_verified_at") @db.Timestamptz(3)
+  status                        UserStatus                       @default(ACTIVE)
+  image                         String?
+  role                          String                           @default("user")
+  /// Admin sub-taxonomy. Set only when role="admin"; null for regular users.
+  /// Expresses OWNER/ADMIN/CONTENT_MANAGER/ACCOUNT_MANAGER/SUPPORT
+  /// distinctions on the unified User table. The single-OWNER invariant is
+  /// enforced by a partial unique index `users_admin_role_owner_unique` on
+  /// `admin_role WHERE admin_role = 'OWNER'` (raw SQL — Prisma cannot express
+  /// filtered indexes natively).
+  adminRole                     AdminRole?                       @map("admin_role")
+  /// Sign-in / refresh hot path checks `banned = true` to fail fast. A
+  /// partial index `users_banned_active_idx ON banned WHERE banned = true`
+  /// keeps the index tiny since the vast majority of rows are not banned.
+  /// The index lives in raw SQL (see migration `20260425010000_user_auth_indexes`)
+  /// because Prisma cannot model filtered indexes — DRIFT RISK if a future
+  /// `prisma migrate dev` runs in an environment that hasn't applied that
+  /// migration.
+  banned                        Boolean                          @default(false)
+  banReason                     String?                          @map("ban_reason")
+  banExpiresAt                  DateTime?                        @map("ban_expires_at") @db.Timestamptz(3)
+  /// Active org is tracked as a scalar to avoid a FK cycle with organizations.ownerId
+  activeOrganizationId          String?                          @map("active_organization_id")
+  createdAt                     DateTime                         @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt                     DateTime                         @updatedAt @map("updated_at") @db.Timestamptz(3)
+  profile                       UserProfile?
+  speechCoachSessions           SpeechCoachSession[]
+  cvAnalysisSessions            CVAnalysisSession[]
+  cvBuilderDrafts               CVBuilderDraft[]
+  simulationSessions            SimulationSession[]
+  simulationGenerationJobs      SimulationGenerationJob[]
+  simulationWorkflowRunAccesses SimulationWorkflowRunAccess[]
+  choiceStageResponses          SimulationChoiceStageResponse[]  @relation("UserChoiceStageResponses")
+  classifyPlacements            SimulationClassifyPlacement[]    @relation("UserClassifyPlacements")
+  sceneScores                   SimulationSceneScore[]           @relation("UserSceneScores")
+  sceneProgress                 SimulationSceneProgress[]        @relation("UserSceneProgress")
+  interactionTurnScores         InteractionTurnScore[]
+  organizationMemberships       OrganizationMember[]             @relation("OrganizationMemberUser")
+  invites                       UserInvite[]                     @relation("UserInvites")
+  // Admin-side relations keyed on users(id) (admins are Users with role="admin").
+  createdOrganizations          Organization[]                   @relation("OrganizationCreatedByUser")
+  createdUserInvites            UserInvite[]                     @relation("UserInviteCreatedByUser")
+  revokedUserInvites            UserInvite[]                     @relation("UserInviteRevokedByUser")
+  invitedOrganizationMembers    OrganizationMember[]             @relation("OrganizationMemberInvitedByUser")
+  simulationGenerationBatches   AdminSimulationGenerationBatch[]
+  organizationAssignments       AdminOrganizationAssignment[]
+  assignedByAssignments         AdminOrganizationAssignment[]    @relation("AssignedByUser")
+  passwordResetTokens           PasswordResetToken[]
+  interviewSessions             InterviewSession[]
+  taughtClasses                 Class[]                          @relation("ClassTeacher")
+  classEnrollments              ClassEnrollment[]                @relation("ClassStudent")
+  lessonProgress                StudentLessonProgress[]
+  quizSubmissions               StudentQuizSubmission[]
+  testSubmissions               StudentTestSubmission[]
+  lessonWorkspaces              StudentLessonWorkspace[]
+  portfolioItems                StudentPortfolioItem[]
+  peerReviewsAsReviewer         PeerReviewAssignment[]           @relation("PeerReviewsAsReviewer")
+  peerReviewsAsReviewee         PeerReviewAssignment[]           @relation("PeerReviewsAsReviewee")
+  authoredClassAnnouncements    ClassAnnouncement[]              @relation("ClassAnnouncementAuthor")
+  notifications                 Notification[]
+  ssoIdentities                 SsoIdentity[]
+  refreshTokens                 RefreshToken[]
+  sseTickets                    SseTicket[]
+
+  @@index([role])
+  @@map("users")
+}
+
+/// Scope assignment for ThorneAI staff (Users with role="admin") against
+/// customer Organizations. Distinct from OrganizationMember — staff assigned
+/// here do NOT become members of the org, they just gain RBAC visibility
+/// into it.
+model AdminOrganizationAssignment {
+  id               String   @id @default(cuid())
+  userId           String   @map("user_id")
+  organizationId   String   @map("organization_id")
+  assignedAt       DateTime @default(now()) @map("assigned_at") @db.Timestamptz(3)
+  assignedByUserId String?  @map("assigned_by_user_id")
+
+  user           User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  organization   Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  assignedByUser User?        @relation("AssignedByUser", fields: [assignedByUserId], references: [id])
+
+  @@unique([userId, organizationId])
+  @@index([userId])
+  @@index([organizationId])
+  @@index([assignedByUserId])
+  @@map("admin_organization_assignments")
+}
+
+/// Unified invite model — covers both org-scoped invites (organizationId
+/// set, adminRole null) and admin invites (organizationId null, adminRole
+/// set). Single-use semantics with redeemed/revoked timestamps; `userId`
+/// FK is filled in once the redemption flow links the new account back.
+model UserInvite {
+  id              String     @id @default(cuid())
+  token           String     @unique
+  email           String
+  name            String
+  /// Org-scoped invites set this; admin invites leave it null.
+  organizationId  String?    @map("organization_id")
+  /// Admin invites set this — when present, redemption promotes the user to
+  /// role="admin" with the given AdminRole sub-taxonomy.
+  adminRole       AdminRole? @map("admin_role")
+  expiresAt       DateTime   @map("expires_at") @db.Timestamptz(3)
+  redeemedAt      DateTime?  @map("redeemed_at") @db.Timestamptz(3)
+  userId          String?    @map("user_id")
+  createdByUserId String?    @map("created_by_user_id")
+  createdAt       DateTime   @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt       DateTime   @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  revokedAt       DateTime? @map("revoked_at") @db.Timestamptz(3)
+  revokedByUserId String?   @map("revoked_by_user_id")
+
+  /// Captured at invite time so the resulting OrganizationMember row is
+  /// created with the correct IDD flag at redemption. Only meaningful for
+  /// STUDENT-role org-scoped invites.
+  isIDD Boolean @default(false) @map("is_idd")
+
+  organization Organization? @relation("OrganizationInvites", fields: [organizationId], references: [id], onDelete: Cascade)
+  user         User?         @relation("UserInvites", fields: [userId], references: [id], onDelete: SetNull)
+  createdBy    User?         @relation("UserInviteCreatedByUser", fields: [createdByUserId], references: [id])
+  revokedBy    User?         @relation("UserInviteRevokedByUser", fields: [revokedByUserId], references: [id])
+
+  @@map("user_invites")
+}
+
+/// D3: Opaque single-use tickets for SSE authentication. Server-Sent Events
+/// over EventSource cannot send custom headers, so the historical workaround
+/// was to pass the raw access JWT in the `?token=` query string. JWTs in URLs
+/// leak via referer headers, browser history, web-server access logs, and CDN
+/// edge logs, so we replaced that with a short-lived (≤30s), single-use,
+/// random opaque ticket. The ticket is created via POST /api/auth/sse-ticket
+/// (cookie-authenticated), returned to the client, and consumed by the Python
+/// service via an atomic UPDATE...RETURNING that flips `consumedAt` from NULL.
+/// The id IS the ticket — there is no hash because the ticket itself never
+/// leaves the trusted client/server channel and lives only seconds. The id is
+/// crypto.randomBytes(32) base64url-encoded (~256 bits entropy).
+model SseTicket {
+  /// The ticket value itself — base64url-encoded 256-bit random.
+  id         String    @id
+  userId     String    @map("user_id")
+  expiresAt  DateTime  @map("expires_at") @db.Timestamptz(3)
+  consumedAt DateTime? @map("consumed_at") @db.Timestamptz(3)
+  createdAt  DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([expiresAt])
+  @@map("sse_tickets")
+}
+
+/// R4-4: Password reset tokens use crypto.randomBytes(32) → SHA-256 hash stored
+/// in `tokenHash`. The raw token is sent to the user via email; only the hash
+/// is persisted. CUIDs leak timestamps and have insufficient entropy (~80 bits)
+/// for security tokens — OWASP requires ≥128 bits of cryptographic randomness.
+model PasswordResetToken {
+  id        String   @id @default(cuid())
+  /// SHA-256 hash of the raw token. Lookup is by hash, never by raw token.
+  tokenHash String?  @unique @map("token_hash")
+  userId    String   @map("user_id")
+  expiresAt DateTime @map("expires_at") @db.Timestamptz(3)
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([expiresAt])
+  @@map("password_reset_tokens")
+}
+
+// Stores user profile preferences and contact details
+model UserProfile {
+  id                       String    @id @default(cuid())
+  userId                   String    @unique @map("user_id")
+  phone                    String?   @map("phone")
+  location                 String?   @map("location")
+  timezone                 String?   @map("timezone")
+  website                  String?   @map("website")
+  linkedinUrl              String?   @map("linkedin_url")
+  currentRole              String?   @map("current_role")
+  currentCompany           String?   @map("current_company")
+  bio                      String?   @map("bio") @db.Text
+  notificationPreferences  Json?     @map("notification_preferences")
+  createdAt                DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt                DateTime  @updatedAt @map("updated_at") @db.Timestamptz(3)
+  onboardingCompleted      Boolean   @default(false) @map("onboarding_completed")
+  onboardingCompletedAt    DateTime? @map("onboarding_completed_at") @db.Timestamptz(3)
+  onboardingInterests      Json?     @map("onboarding_interests")
+  dashboardTourCompleted   Boolean   @default(false) @map("dashboard_tour_completed")
+  dashboardTourCompletedAt DateTime? @map("dashboard_tour_completed_at") @db.Timestamptz(3)
+  dashboardTourStep        Int       @default(0) @map("dashboard_tour_step")
+  dashboardTourStartedAt   DateTime? @map("dashboard_tour_started_at") @db.Timestamptz(3)
+  /// Independent module-specific tour state. Runtime shape:
+  /// { [moduleId: string]: { completed: boolean; currentStep: number; completedAt?: string } }
+  moduleTourState          Json?     @map("module_tour_state")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("user_profiles")
+}
+
+enum OrganizationMemberStatus {
+  ACTIVE
+  INVITED
+  REMOVED
+}
+
+enum CreditTransactionType {
+  CREDIT
+  DEBIT
+  ADJUST
+  REFUND
+  TOP_UP
+}
+
+enum BillingModel {
+  INDIVIDUAL
+  POOLED
+}
+
+enum OverdraftPolicy {
+  SOFT
+  HARD
+}
+
+enum AlertType {
+  POOL_THRESHOLD
+  USER_ANOMALY
+  CONTRACT_EXPIRY
+  BURN_RATE
+  POOL_EXHAUSTED
+
+  @@map("alert_type")
+}
+
+enum AlertSeverity {
+  INFO
+  WARNING
+  CRITICAL
+
+  @@map("alert_severity")
+}
+
+enum AlertStatus {
+  ACTIVE
+  DISMISSED
+  RESOLVED
+
+  @@map("alert_status")
+}
+
+model CreditPool {
+  id              String          @id @default(cuid())
+  organizationId  String          @unique @map("organization_id")
+  creditsTotal    Int             @default(0) @map("credits_total")
+  creditsUsed     Int             @default(0) @map("credits_used")
+  bonusCredits    Int             @default(0) @map("bonus_credits")
+  overdraftPolicy OverdraftPolicy @default(SOFT) @map("overdraft_policy")
+  createdAt       DateTime        @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt       DateTime        @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  organization Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+
+  @@map("credit_pools")
+}
+
+model Organization {
+  id                              String                             @id @default(cuid())
+  name                            String
+  slug                            String                             @unique
+  /// Per-org free-form metadata. Owned by the better-auth organization
+  /// plugin — it writes a stringified `Record<string, unknown>` here on
+  /// create/update. Application code may also read/write, but should treat
+  /// the shape as opaque JSON.
+  metadata                        Json?
+  tokensMonthly                   Int                                @default(0) @map("tokens_monthly")
+  /// B2B contract pricing — what the customer is charged per Thorne Token.
+  /// Used by the cost dashboard to compute per-org margin %. Nullable so
+  /// pre-launch orgs without a signed contract surface "Revenue not set"
+  /// rather than a misleading $0. Decimal(10,6) handles fractional cent
+  /// rates (e.g. $0.0234 / token).
+  pricePerToken                   Decimal?                           @map("price_per_token") @db.Decimal(10, 6)
+  /// Total contract revenue in cents — what the customer paid for this
+  /// contract period. Canonical; pricePerToken is a derived display rate.
+  /// Nullable for the same reason as pricePerToken.
+  contractTotalCents              Int?                               @map("contract_total_cents")
+  tokenStartDate                  DateTime                           @map("token_start_date") @db.Timestamptz(3)
+  tokenEndDate                    DateTime?                          @map("token_end_date") @db.Timestamptz(3)
+  createdByUserId                 String?                            @map("created_by_user_id")
+  createdAt                       DateTime                           @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt                       DateTime                           @updatedAt @map("updated_at") @db.Timestamptz(3)
+  billingModel                    BillingModel                       @default(INDIVIDUAL) @map("billing_model")
+  timezone                        String                             @default("UTC") @map("timezone")
+  dailySessionLimits              Json?                              @map("daily_session_limits")
+  maxConcurrentSessions           Int                                @default(1) @map("max_concurrent_sessions")
+  createdByUser                   User?                              @relation("OrganizationCreatedByUser", fields: [createdByUserId], references: [id])
+  members                         OrganizationMember[]
+  invites                         UserInvite[]                       @relation("OrganizationInvites")
+  readyMadeWorkSimulationAccesses ReadyMadeWorkSimulationOrgAccess[]
+  CVAnalysisSession               CVAnalysisSession[]
+  speechCoachSessions             SpeechCoachSession[]
+  SimulationSession               SimulationSession[]
+  simulationWorkflowRunAccesses   SimulationWorkflowRunAccess[]
+  interviewSessions               InterviewSession[]
+  interactionConversationSessions InteractionConversationSession[]
+  creditPool                      CreditPool?
+  creditTransactions              CreditTransaction[]
+  usageAlerts                     UsageAlert[]
+  auditLogs                       AdminAuditLog[]
+  classes                         Class[]
+  curriculumSubscriptions         OrgCurriculumSubscription[]
+  pendingClassEnrollments         PendingClassEnrollment[]
+  loginSlug                       String?                            @unique @map("login_slug")
+  ssoConfigs                      SsoConfig[]
+  ssoDomains                      SsoDomain[]
+  adminOrganizationAssignments    AdminOrganizationAssignment[]
+
+  @@map("organizations")
+}
+
+model OrganizationMember {
+  id                            String                   @id @default(cuid())
+  organizationId                String                   @map("organization_id")
+  userId                        String?                  @map("user_id")
+  status                        OrganizationMemberStatus @default(ACTIVE)
+  joinedAt                      DateTime?                @map("joined_at") @db.Timestamptz(3)
+  invitedEmail                  String?                  @map("invited_email")
+  invitedByUserId               String?                  @map("invited_by_user_id")
+  fractionalUnits               Json?                    @map("fractional_units")
+  dailySessionLimitsOverride    Json?                    @map("daily_session_limits_override")
+  maxConcurrentSessionsOverride Int?                     @map("max_concurrent_sessions_override")
+  suspended                     Boolean                  @default(false) @map("suspended")
+  role                          OrganizationMemberRole   @default(STUDENT)
+  /// Per-org IDD (Intellectual & Developmental Disability) flag. Only
+  /// meaningful when role=STUDENT — a student can be IDD in one org and
+  /// not in another, so this lives on the membership rather than User.
+  /// Surfaced in the JWT for downstream view selection; mutating this
+  /// column triggers a session revoke so the next request re-issues a
+  /// JWT with the new value.
+  isIDD                         Boolean                  @default(false) @map("is_idd")
+  provisionedBy                 ProvisionSource          @default(MANUAL) @map("provisioned_by")
+  ssoRoleOverride               Boolean                  @default(false) @map("sso_role_override")
+  organization                  Organization             @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  user                          User?                    @relation("OrganizationMemberUser", fields: [userId], references: [id], onDelete: Cascade)
+  invitedByUser                 User?                    @relation("OrganizationMemberInvitedByUser", fields: [invitedByUserId], references: [id])
+  creditTransactions            CreditTransaction[]
+
+  @@unique([organizationId, userId])
+  @@unique([organizationId, invitedEmail])
+  @@map("organization_members")
+}
+
+model UsageAlert {
+  id             String        @id @default(cuid())
+  organizationId String        @map("organization_id")
+  userId         String?       @map("user_id")
+  alertType      AlertType     @map("alert_type")
+  severity       AlertSeverity @map("severity")
+  title          String
+  message        String
+  metadata       Json?
+  status         AlertStatus   @default(ACTIVE) @map("status")
+  createdAt      DateTime      @default(now()) @map("created_at") @db.Timestamptz(3)
+  dismissedAt    DateTime?     @map("dismissed_at") @db.Timestamptz(3)
+  dismissedBy    String?       @map("dismissed_by")
+  resolvedAt     DateTime?     @map("resolved_at") @db.Timestamptz(3)
+
+  organization Organization @relation(fields: [organizationId], references: [id])
+
+  @@index([organizationId, status])
+  @@index([organizationId, alertType])
+  @@map("usage_alerts")
+}
+
+/// Intentionally no FK relations — audit logs are immutable and must survive entity deletion.
+model AdminAuditLog {
+  id               String   @id @default(cuid())
+  adminId          String   @map("admin_id")
+  organizationId   String?  @map("organization_id")
+  action           String
+  target           String
+  details          Json?
+  // Denormalized human-readable fields (frozen at write time)
+  actorEmail       String?  @map("actor_email")
+  actorName        String?  @map("actor_name")
+  targetUserId     String?  @map("target_user_id")
+  targetUserEmail  String?  @map("target_user_email")
+  targetUserName   String?  @map("target_user_name")
+  organizationName String?  @map("organization_name")
+  actionLabel      String   @map("action_label")
+  summary          String
+  correlationId    String?  @map("correlation_id")
+  createdAt        DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  organization Organization? @relation(fields: [organizationId], references: [id])
+
+  @@index([organizationId, createdAt])
+  @@index([adminId, createdAt])
+  @@index([correlationId])
+  @@map("admin_audit_logs")
+}
+
+model CreditWallet {
+  id                String              @id @default(cuid())
+  userId            String              @map("scope_id")
+  creditsMonthly    Int                 @map("credits_monthly")
+  creditsUsed       Int                 @default(0) @map("credits_used")
+  bonusCredits      Int                 @default(0) @map("bonus_credits")
+  topUpBalanceCents Int                 @default(0) @map("top_up_balance_cents")
+  lastResetAt       DateTime            @default(now()) @map("last_reset_at") @db.Timestamptz(3)
+  nextResetAt       DateTime            @default(now()) @map("next_reset_at") @db.Timestamptz(3)
+  createdAt         DateTime            @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt         DateTime            @updatedAt @map("updated_at") @db.Timestamptz(3)
+  transactions      CreditTransaction[]
+
+  @@unique([userId])
+  @@map("credit_wallets")
+}
+
+model CreditTransaction {
+  id             String                @id @default(cuid())
+  // Invariant: exactly one of walletId or organizationId must be non-null.
+  // walletId is set for INDIVIDUAL billing; organizationId for POOLED billing.
+  walletId       String?               @map("wallet_id")
+  type           CreditTransactionType @map("transaction_type")
+  feature        String
+  amount         Int
+  description    String?
+  metadata       Json?
+  organizationId String?               @map("organization_id")
+  memberId       String?               @map("member_id")
+  poolSnapshot   Int?                  @map("pool_snapshot")
+  createdAt      DateTime              @default(now()) @map("created_at") @db.Timestamptz(3)
+  wallet         CreditWallet?         @relation(fields: [walletId], references: [id], onDelete: Cascade)
+  organization   Organization?         @relation(fields: [organizationId], references: [id])
+  member         OrganizationMember?   @relation(fields: [memberId], references: [id], onDelete: SetNull)
+
+  @@index([organizationId, createdAt])
+  @@index([memberId, createdAt])
+  @@map("credit_transactions")
+}
+
+// Core CV analysis session
+model CVAnalysisSession {
+  id             String    @id @default(cuid())
+  userId         String    @map("user_id")
+  organizationId String    @map("organization_id")
+  fileUrl        String    @map("file_url") // R2 bucket path (not signed URL)
+  fileName       String    @map("file_name")
+  fileSize       Int?      @map("file_size")
+  status         String    @default("pending") // pending, processing, completed, error
+  createdAt      DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt      DateTime  @updatedAt @map("updated_at") @db.Timestamptz(3)
+  completedAt    DateTime? @map("completed_at") @db.Timestamptz(3)
+  pdfHash        String?   @map("pdf_hash") // SHA-256 of PDF bytes for deduplication
+  targetRole     String?   @map("target_role")
+  targetFocus    String?   @map("target_focus")
+
+  // Relations
+  user         User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  organization Organization    @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  analysis     CVAnalysisData?
+
+  @@index([organizationId])
+  @@index([userId, organizationId, pdfHash, targetRole, targetFocus, status])
+  @@map("cv_analysis_sessions")
+}
+
+// Main analysis data storage - stores the full JSON response matching CVAnalysisResponse
+model CVAnalysisData {
+  id        String @id @default(cuid())
+  sessionId String @unique @map("session_id")
+
+  analysisData Json @map("analysis_data") // Full analysis result as JSON
+
+  // Quick access fields for common queries (extracted from JSON for performance)
+  overallScore    Float?  @map("overall_score")
+  progressStage   String? @map("progress_stage")
+  progressPercent Float?  @map("progress_percent")
+
+  // Metadata
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  // Relations  
+  session CVAnalysisSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+
+  @@map("cv_analysis_data")
+}
+
+model CVBuilderDraft {
+  id                String   @id @default(cuid())
+  userId            String   @map("user_id")
+  sessionId         String   @map("session_id")
+  templateId        String   @map("template_id")
+  title             String?
+  doc               Json
+  sectionCompletion Json     @map("section_completion")
+  createdAt         DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt         DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, sessionId])
+  @@index([userId, updatedAt])
+  @@map("cv_builder_drafts")
+}
+
+model SpeechCoachSession {
+  id             String    @id @default(cuid())
+  userId         String    @map("user_id")
+  organizationId String    @map("organization_id")
+  createdAt      DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+  endedAt        DateTime? @map("ended_at") @db.Timestamptz(3)
+  updatedAt      DateTime  @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  // Audio and transcript storage
+  audioFileUrl      String? @map("audio_file_url")
+  audioFileKey      String? @map("audio_file_key") // R2 key for the audio file
+  transcriptFileUrl String? @map("transcript_file_url")
+  transcriptFileKey String? @map("transcript_file_key") // R2 key for the transcript JSON
+
+  // Speech coach session metadata
+  script     String? @db.Text
+  cluster    String?
+  jobRole    String? @map("job_role")
+  started    Boolean @default(false)
+  transcript String? @db.Text
+
+  speechCoachAnalysis    SpeechCoachAnalysisData?
+  speechCoachTranscripts SpeechCoachSessionTranscript[]
+
+  // Session metadata
+  duration Int?    @map("duration") // Duration in seconds
+  title    String? @map("title") // Optional session title
+  summary  String? @map("summary") @db.Text // Optional session summary
+
+  // Presentation mode
+  presentationMode Boolean @default(false) @map("presentation_mode")
+  slideFileKey     String? @map("slide_file_key") // R2 key for uploaded slide deck
+  slideTimestamps  Json?   @map("slide_timestamps") // Array<{ slide_number, offset_ms }>
+
+  // Technical metadata
+  audioFormat String? @map("audio_format") // e.g., "audio/wav"
+  audioSize   Int?    @map("audio_size") // Size in bytes
+  sampleRate  Int?    @map("sample_rate") // e.g., 16000
+
+  // Relations
+  user         User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  organization Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+
+  @@index([organizationId])
+  @@map("speech_coach_sessions")
+}
+
+model SpeechCoachSessionTranscript {
+  id             String   @id @default(cuid())
+  sessionId      String   @map("session_id")
+  version        Int
+  transcript     String?  @db.Text
+  transcriptData Json?    @map("transcript_data")
+  isFinal        Boolean  @default(false) @map("is_final")
+  createdAt      DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt      DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  session SpeechCoachSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+
+  @@unique([sessionId, version])
+  @@index([sessionId, createdAt])
+  @@map("speech_coach_session_transcripts")
+}
+
+model SpeechCoachAnalysisData {
+  id        String @id @default(cuid())
+  sessionId String @unique @map("session_id")
+
+  analysisData Json @map("analysis_data")
+
+  progressStage   String? @map("progress_stage")
+  progressPercent Float?  @map("progress_percent")
+
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  session SpeechCoachSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+
+  @@map("speech_coach_analysis_data")
+}
+
+model SimulationSession {
+  id             String   @id @default(cuid())
+  userId         String   @map("user_id")
+  organizationId String   @map("organization_id")
+  cluster        String?
+  role           String?
+  name           String?
+  description    String?  @db.Text
+  goal           String?  @db.Text
+  overallScore   Float?   @map("overall_score")
+  createdAt      DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt      DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  user          User                     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  organization  Organization             @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  tasks         SimulationTask[]
+  generationJob SimulationGenerationJob?
+
+  @@index([organizationId])
+  @@map("simulation_sessions")
+}
+
+model SimulationTask {
+  id          String   @id @default(cuid())
+  sessionId   String   @map("session_id")
+  name        String?
+  description String?  @db.Text
+  goal        String?  @db.Text
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt   DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  session SimulationSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  scenes  SimulationScene[]
+
+  @@map("simulation_tasks")
+}
+
+model SimulationScene {
+  id          String              @id @default(cuid())
+  taskId      String              @map("task_id")
+  type        SimulationSceneType
+  title       String?
+  description String?             @db.Text
+  createdAt   DateTime            @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt   DateTime            @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  task                  SimulationTask                  @relation(fields: [taskId], references: [id], onDelete: Cascade)
+  choice                SimulationSceneChoice?
+  classify              SimulationSceneClassify?
+  interaction           SimulationSceneInteraction?
+  descriptionDocument   SimulationSceneDescription?
+  choiceStageResponses  SimulationChoiceStageResponse[] @relation("SceneChoiceStageResponses")
+  classifyPlacements    SimulationClassifyPlacement[]   @relation("SceneClassifyPlacements")
+  scores                SimulationSceneScore[]
+  progress              SimulationSceneProgress[]
+  interactionTurnScores InteractionTurnScore[]
+
+  @@map("simulation_scenes")
+}
+
+model SimulationSceneChoice {
+  id         String   @id @default(cuid())
+  sceneId    String   @unique @map("scene_id")
+  helpTip    String?  @map("help_tip")
+  rawContent Json?    @map("raw_content")
+  createdAt  DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt  DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  scene     SimulationScene                 @relation(fields: [sceneId], references: [id], onDelete: Cascade)
+  stages    SimulationChoiceStage[]
+  responses SimulationChoiceStageResponse[]
+
+  @@map("simulation_scene_choices")
+}
+
+model SimulationSceneClassify {
+  id                String   @id @default(cuid())
+  sceneId           String   @unique @map("scene_id")
+  helpTip           String?  @map("help_tip")
+  itemsHeading      String?  @map("items_heading")
+  submitTitle       String?  @map("submit_title")
+  emptyStateMessage String?  @map("empty_state_message")
+  rawContent        Json?    @map("raw_content")
+  createdAt         DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt         DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  scene      SimulationScene               @relation(fields: [sceneId], references: [id], onDelete: Cascade)
+  bins       SimulationClassifyBin[]
+  items      SimulationClassifyItem[]
+  placements SimulationClassifyPlacement[] @relation("ClassifyPlacements")
+
+  @@map("simulation_scene_classify")
+}
+
+model SimulationSceneDescription {
+  id        String   @id @default(cuid())
+  sceneId   String   @unique @map("scene_id")
+  markdown  String   @map("markdown") @db.Text
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  scene SimulationScene @relation(fields: [sceneId], references: [id], onDelete: Cascade)
+
+  @@map("simulation_scene_description")
+}
+
+model SimulationSceneScore {
+  id        String                     @id @default(cuid())
+  sceneId   String                     @map("scene_id")
+  userId    String                     @map("user_id")
+  score     Float
+  maxScore  Float                      @map("max_score")
+  status    SimulationSceneScoreStatus @default(pending)
+  breakdown Json?                      @map("breakdown")
+  error     String?                    @db.Text
+  createdAt DateTime                   @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime                   @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  scene SimulationScene @relation(fields: [sceneId], references: [id], onDelete: Cascade)
+  user  User            @relation("UserSceneScores", fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([sceneId, userId])
+  @@index([userId])
+  @@map("simulation_scene_scores")
+}
+
+model SimulationSceneProgress {
+  id          String    @id @default(cuid())
+  sceneId     String    @map("scene_id")
+  userId      String    @map("user_id")
+  completed   Boolean   @default(false)
+  completedAt DateTime? @map("completed_at") @db.Timestamptz(3)
+  createdAt   DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt   DateTime  @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  scene SimulationScene @relation(fields: [sceneId], references: [id], onDelete: Cascade)
+  user  User            @relation("UserSceneProgress", fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([sceneId, userId])
+  @@map("simulation_scene_progress")
+}
+
+model SimulationChoiceStage {
+  id          String                    @id @default(cuid())
+  choiceId    String                    @map("choice_id")
+  externalId  String                    @map("external_id")
+  order       Int
+  question    String                    @db.Text
+  allowUnsure Boolean                   @default(false) @map("allow_unsure")
+  mode        SimulationChoiceStageMode @default(single)
+  createdAt   DateTime                  @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt   DateTime                  @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  choice         SimulationSceneChoice                @relation(fields: [choiceId], references: [id], onDelete: Cascade)
+  options        SimulationChoiceOption[]
+  correctOptions SimulationChoiceStageCorrectOption[]
+  responses      SimulationChoiceStageResponse[]
+
+  @@unique([choiceId, externalId])
+  @@index([choiceId, order])
+  @@map("simulation_choice_stages")
+}
+
+model SimulationChoiceOption {
+  id         String   @id @default(cuid())
+  stageId    String   @map("stage_id")
+  externalId String   @map("external_id")
+  label      String   @db.Text
+  imageUrl   String?  @map("image_url") @db.Text
+  createdAt  DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt  DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  stage           SimulationChoiceStage                 @relation(fields: [stageId], references: [id], onDelete: Cascade)
+  correctStages   SimulationChoiceStageCorrectOption[]
+  responseOptions SimulationChoiceStageResponseOption[]
+
+  @@unique([stageId, externalId])
+  @@index([stageId])
+  @@map("simulation_choice_options")
+}
+
+model SimulationChoiceStageCorrectOption {
+  id        String   @id @default(cuid())
+  stageId   String   @map("stage_id")
+  optionId  String   @map("option_id")
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  stage  SimulationChoiceStage  @relation(fields: [stageId], references: [id], onDelete: Cascade)
+  option SimulationChoiceOption @relation(fields: [optionId], references: [id], onDelete: Cascade)
+
+  @@unique([stageId, optionId])
+  @@map("simulation_choice_stage_correct_options")
+}
+
+model SimulationChoiceStageResponse {
+  id        String   @id @default(cuid())
+  sceneId   String   @map("scene_id")
+  stageId   String   @map("stage_id")
+  choiceId  String   @map("choice_id")
+  userId    String   @map("user_id")
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  scene      SimulationScene                       @relation("SceneChoiceStageResponses", fields: [sceneId], references: [id], onDelete: Cascade)
+  stage      SimulationChoiceStage                 @relation(fields: [stageId], references: [id], onDelete: Cascade)
+  choice     SimulationSceneChoice                 @relation(fields: [choiceId], references: [id], onDelete: Cascade)
+  user       User                                  @relation("UserChoiceStageResponses", fields: [userId], references: [id], onDelete: Cascade)
+  selections SimulationChoiceStageResponseOption[]
+
+  @@unique([sceneId, stageId, userId])
+  @@index([userId])
+  @@map("simulation_choice_stage_responses")
+}
+
+model SimulationChoiceStageResponseOption {
+  id         String   @id @default(cuid())
+  responseId String   @map("response_id")
+  optionId   String   @map("option_id")
+  createdAt  DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  response SimulationChoiceStageResponse @relation(fields: [responseId], references: [id], onDelete: Cascade)
+  option   SimulationChoiceOption        @relation(fields: [optionId], references: [id], onDelete: Cascade)
+
+  @@unique([responseId, optionId])
+  @@map("simulation_choice_stage_response_options")
+}
+
+model SimulationClassifyBin {
+  id          String   @id @default(cuid())
+  classifyId  String   @map("classify_id")
+  externalId  String   @map("external_id")
+  order       Int
+  name        String
+  description String?  @db.Text
+  color       String?
+  bgColor     String?  @map("bg_color")
+  borderColor String?  @map("border_color")
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt   DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  classify   SimulationSceneClassify       @relation(fields: [classifyId], references: [id], onDelete: Cascade)
+  items      SimulationClassifyItem[]      @relation("ItemCorrectBin")
+  placements SimulationClassifyPlacement[]
+
+  @@unique([classifyId, externalId])
+  @@index([classifyId, order])
+  @@map("simulation_classify_bins")
+}
+
+model SimulationClassifyItem {
+  id           String   @id @default(cuid())
+  classifyId   String   @map("classify_id")
+  externalId   String   @map("external_id")
+  name         String
+  imageUrl     String?  @map("image_url") @db.Text
+  imageQuery   String?  @map("image_query")
+  correctBinId String?  @map("correct_bin_id")
+  createdAt    DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt    DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  classify   SimulationSceneClassify       @relation(fields: [classifyId], references: [id], onDelete: Cascade)
+  correctBin SimulationClassifyBin?        @relation("ItemCorrectBin", fields: [correctBinId], references: [id])
+  placements SimulationClassifyPlacement[]
+
+  @@unique([classifyId, externalId])
+  @@index([correctBinId])
+  @@map("simulation_classify_items")
+}
+
+model SimulationClassifyPlacement {
+  id         String   @id @default(cuid())
+  classifyId String   @map("classify_id")
+  sceneId    String   @map("scene_id")
+  itemId     String   @map("item_id")
+  binId      String?  @map("bin_id")
+  userId     String   @map("user_id")
+  createdAt  DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt  DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  classify SimulationSceneClassify @relation("ClassifyPlacements", fields: [classifyId], references: [id], onDelete: Cascade)
+  scene    SimulationScene         @relation("SceneClassifyPlacements", fields: [sceneId], references: [id], onDelete: Cascade)
+  item     SimulationClassifyItem  @relation(fields: [itemId], references: [id], onDelete: Cascade)
+  bin      SimulationClassifyBin?  @relation(fields: [binId], references: [id])
+  user     User                    @relation("UserClassifyPlacements", fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([classifyId, itemId, userId])
+  @@index([userId])
+  @@index([sceneId, userId])
+  @@map("simulation_classify_placements")
+}
+
+model SimulationSceneInteraction {
+  id              String   @id @default(cuid())
+  sceneId         String   @unique @map("scene_id")
+  personaName     String   @map("persona_name")
+  personaRole     String?  @map("persona_role")
+  personaStyle    String?  @map("persona_style")
+  briefingOpening String   @map("briefing_opening")
+  briefingSummary String?  @map("briefing_summary") @db.Text
+  briefingSetting String?  @map("briefing_setting")
+  difficulty      String?  @map("difficulty")
+  readingLevel    String?  @map("reading_level")
+  voiceId         String?  @map("voice_id")
+  voiceModelId    String?  @map("voice_model_id")
+  maxTurns        Int      @default(12) @map("max_turns")
+  maxDurationSec  Int      @default(480) @map("max_duration_sec")
+  createdAt       DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt       DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  scene         SimulationScene                  @relation(fields: [sceneId], references: [id], onDelete: Cascade)
+  objectives    InteractionObjective[]
+  rubricItems   InteractionRubricItem[]
+  agentProfiles InteractionAgentProfile[]
+  conversations InteractionConversationSession[]
+
+  @@map("simulation_scene_interactions")
+}
+
+model InteractionObjective {
+  id               String   @id @default(cuid())
+  interactionId    String   @map("interaction_id")
+  order            Int
+  label            String
+  description      String?  @db.Text
+  completionSignal String?  @map("completion_signal")
+  createdAt        DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt        DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  interaction SimulationSceneInteraction    @relation(fields: [interactionId], references: [id], onDelete: Cascade)
+  turns       InteractionConversationTurn[]
+
+  @@index([interactionId, order])
+  @@map("interaction_objectives")
+}
+
+model InteractionRubricItem {
+  id            String   @id @default(cuid())
+  interactionId String   @map("interaction_id")
+  key           String
+  weight        Int      @default(1)
+  description   String   @db.Text
+  createdAt     DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt     DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  interaction SimulationSceneInteraction         @relation(fields: [interactionId], references: [id], onDelete: Cascade)
+  turnScores  InteractionConversationTurnScore[]
+
+  @@index([interactionId, key])
+  @@map("interaction_rubric_items")
+}
+
+model InteractionAgentProfile {
+  id               String   @id @default(cuid())
+  interactionId    String   @map("interaction_id")
+  agentKey         String   @map("agent_key")
+  cluster          String?
+  role             String?
+  speechStyle      String?  @map("speech_style")
+  fallbackHints    String?  @map("fallback_hints") @db.Text
+  voiceId          String?  @map("voice_id")
+  voiceModelId     String?  @map("voice_model_id")
+  similarityHash   String?  @map("similarity_hash")
+  pineconeVectorId String?  @map("pinecone_vector_id")
+  createdAt        DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt        DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  interaction SimulationSceneInteraction       @relation(fields: [interactionId], references: [id], onDelete: Cascade)
+  sessions    InteractionConversationSession[]
+
+  @@unique([interactionId, agentKey])
+  @@map("interaction_agent_profiles")
+}
+
+model InteractionConversationSession {
+  id                   String    @id @default(cuid())
+  interactionId        String    @map("interaction_id")
+  agentProfileId       String?   @map("agent_profile_id")
+  userId               String    @map("user_id")
+  /// Organization id captured at session start for per-org cost attribution.
+  /// Nullable for backfill compatibility (pre-launch existing rows stay NULL).
+  /// New sessions populate from the requesting user's active organization
+  /// membership in apps/service voice worker. When all rows are populated
+  /// post-launch, flip this to NOT NULL in a follow-up migration.
+  organizationId       String?   @map("organization_id")
+  status               String
+  maxTurns             Int       @map("max_turns")
+  maxDurationSec       Int       @map("max_duration_sec")
+  startedAt            DateTime  @default(now()) @map("started_at") @db.Timestamptz(3)
+  endedAt              DateTime? @map("ended_at") @db.Timestamptz(3)
+  completionReason     String?   @map("completion_reason")
+  summary              String?   @db.Text
+  score                Int?      @map("score")
+  tokenCount           Int?      @map("token_count")
+  objectiveState       Json?     @map("objective_state")
+  resumeStateJson      Json?     @map("resume_state_json")
+  resumeStateUpdatedAt DateTime? @map("resume_state_updated_at") @db.Timestamptz(3)
+  createdAt            DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt            DateTime  @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  interaction  SimulationSceneInteraction    @relation(fields: [interactionId], references: [id], onDelete: Cascade)
+  agentProfile InteractionAgentProfile?      @relation(fields: [agentProfileId], references: [id])
+  // SetNull on org delete: keeps the historical session for cost-audit
+  // purposes (the cost_events ledger references session_id) even if the
+  // owning org is removed. Pre-launch this is moot; post-launch it's the
+  // correct stance for finance reconstruction.
+  organization Organization?                 @relation(fields: [organizationId], references: [id], onDelete: SetNull)
+  turns        InteractionConversationTurn[]
+  turnScores   InteractionTurnScore[]
+
+  @@index([interactionId, status])
+  @@index([organizationId])
+  @@map("interaction_conversation_sessions")
+}
+
+model InteractionConversationTurn {
+  id                    String   @id @default(cuid())
+  sessionId             String   @map("session_id")
+  objectiveId           String?  @map("objective_id")
+  speaker               String
+  sequence              Int
+  transcript            String?  @db.Text
+  transcriptConfidence  Float?   @map("transcript_confidence")
+  transcriptWordsKey    String?  @map("transcript_words_key")
+  transcriptWordsSha256 String?  @map("transcript_words_sha256")
+  audioUrl              String?  @map("audio_url")
+  voiceId               String?  @map("voice_id")
+  latencyMs             Int?     @map("latency_ms")
+  evaluationStatus      String?  @map("evaluation_status")
+  hintProvided          Boolean  @default(false) @map("hint_provided")
+  hintText              String?  @map("hint_text") @db.Text
+  hintItems             Json?    @map("hint_items")
+  createdAt             DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt             DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  session   InteractionConversationSession     @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  objective InteractionObjective?              @relation(fields: [objectiveId], references: [id])
+  scores    InteractionConversationTurnScore[]
+  turnScore InteractionTurnScore?
+
+  @@index([sessionId, sequence])
+  @@map("interaction_conversation_turns")
+}
+
+model InteractionConversationTurnScore {
+  id        String   @id @default(cuid())
+  turnId    String   @map("turn_id")
+  rubricId  String   @map("rubric_id")
+  score     Int
+  rationale String?  @db.Text
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  turn   InteractionConversationTurn @relation(fields: [turnId], references: [id], onDelete: Cascade)
+  rubric InteractionRubricItem       @relation(fields: [rubricId], references: [id], onDelete: Cascade)
+
+  @@unique([turnId, rubricId])
+  @@map("interaction_conversation_turn_scores")
+}
+
+model InteractionTurnScore {
+  id               String                     @id @default(cuid())
+  sceneId          String                     @map("scene_id")
+  userId           String                     @map("user_id")
+  conversationId   String                     @map("conversation_id")
+  turnId           String                     @unique @map("turn_id")
+  sequence         Int
+  status           InteractionTurnScoreStatus @default(queued)
+  attempts         Int                        @default(0)
+  llmScore         Float?                     @map("llm_score")
+  audioScore       Float?                     @map("audio_score")
+  finalScore       Float?                     @map("final_score")
+  rationale        String?                    @db.Text
+  focusObjectives  Json?                      @map("focus_objectives")
+  suggestions      Json?                      @map("suggestions")
+  objectiveContext Json?                      @map("objective_context")
+  audioAnalysis    Json?                      @map("audio_analysis")
+  error            String?                    @db.Text
+  startedAt        DateTime?                  @map("started_at") @db.Timestamptz(3)
+  completedAt      DateTime?                  @map("completed_at") @db.Timestamptz(3)
+  createdAt        DateTime                   @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt        DateTime                   @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  scene        SimulationScene                @relation(fields: [sceneId], references: [id], onDelete: Cascade)
+  user         User                           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  conversation InteractionConversationSession @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+  turn         InteractionConversationTurn    @relation(fields: [turnId], references: [id], onDelete: Cascade)
+
+  @@index([sceneId, userId, sequence])
+  @@index([conversationId])
+  @@index([userId])
+  @@index([status])
+  @@map("interaction_turn_scores")
+}
+
+enum SimulationChoiceStageMode {
+  single @map("single")
+  multi  @map("multi")
+}
+
+enum SimulationSceneType {
+  CHOICE      @map("choice")
+  CLASSIFY    @map("classify")
+  INTERACTION @map("interaction")
+  DESCRIPTION @map("description")
+}
+
+enum SimulationSceneScoreStatus {
+  pending   @map("pending")
+  running   @map("running")
+  completed @map("completed")
+  failed    @map("failed")
+}
+
+enum SimulationJobPhase {
+  idle      @map("idle")
+  session   @map("session")
+  tasks     @map("tasks")
+  scenes    @map("scenes")
+  completed @map("completed")
+  error     @map("error")
+}
+
+enum SimulationJobStatus {
+  idle      @map("idle")
+  running   @map("running")
+  completed @map("completed")
+  error     @map("error")
+}
+
+enum SimulationOwnershipScope {
+  GLOBAL @map("global")
+  TENANT @map("tenant")
+}
+
+enum SimulationVisibilityScope {
+  GLOBAL     @map("global")
+  TENANT     @map("tenant")
+  INDIVIDUAL @map("individual")
+}
+
+enum SimulationWorkflowResourceType {
+  SESSION             @map("session")
+  READY_MADE_TEMPLATE @map("ready_made_template")
+  GENERATION_JOB      @map("generation_job")
+}
+
+enum ReadyMadeWorkSimulationStatus {
+  ACTIVE   @map("active")
+  ARCHIVED @map("archived")
+}
+
+enum AdminWorkSimulationVisibilityMode {
+  ALL_ORGS      @map("all_orgs")
+  SELECTED_ORGS @map("selected_orgs")
+}
+
+enum AdminSimulationGenerationBatchStatus {
+  queued    @map("queued")
+  running   @map("running")
+  completed @map("completed")
+  failed    @map("failed")
+  partial   @map("partial")
+}
+
+enum AdminSimulationGenerationItemStatus {
+  queued    @map("queued")
+  running   @map("running")
+  completed @map("completed")
+  failed    @map("failed")
+  degraded  @map("degraded")
+}
+
+enum InteractionTurnScoreStatus {
+  queued    @map("queued")
+  running   @map("running")
+  completed @map("completed")
+  failed    @map("failed")
+}
+
+model SimulationGenerationJob {
+  id                    String              @id @default(cuid())
+  sessionId             String              @unique @map("session_id")
+  userId                String              @map("user_id")
+  phase                 SimulationJobPhase  @default(idle)
+  status                SimulationJobStatus @default(idle)
+  message               String?             @db.Text
+  error                 String?             @db.Text
+  attempt               Int                 @default(0)
+  state                 Json                @map("state")
+  references            Json                @map("references")
+  completionEmailSentAt DateTime?           @map("completion_email_sent_at") @db.Timestamptz(3)
+  completionEmailError  String?             @map("completion_email_error") @db.Text
+  createdAt             DateTime            @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt             DateTime            @updatedAt @map("updated_at") @db.Timestamptz(3)
+  completedAt           DateTime?           @map("completed_at") @db.Timestamptz(3)
+
+  session SimulationSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  user    User              @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("simulation_generation_jobs")
+}
+
+model SimulationWorkflowRunAccess {
+  id              String                         @id @default(cuid())
+  workflowId      String                         @map("workflow_id")
+  runId           String                         @map("run_id")
+  workflowName    String                         @map("workflow_name")
+  resourceType    SimulationWorkflowResourceType @map("resource_type")
+  resourceId      String                         @map("resource_id")
+  userId          String?                        @map("user_id")
+  organizationId  String?                        @map("organization_id")
+  ownershipScope  SimulationOwnershipScope       @default(TENANT) @map("ownership_scope")
+  visibilityScope SimulationVisibilityScope      @default(INDIVIDUAL) @map("visibility_scope")
+  createdAt       DateTime                       @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt       DateTime                       @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  user         User?         @relation(fields: [userId], references: [id], onDelete: SetNull)
+  organization Organization? @relation(fields: [organizationId], references: [id], onDelete: SetNull)
+
+  @@unique([workflowId, runId])
+  @@index([resourceType, resourceId])
+  @@index([userId])
+  @@index([organizationId])
+  @@map("simulation_workflow_run_access")
+}
+
+model ReadyMadeWorkSimulation {
+  id               String                            @id @default(cuid())
+  cluster          String
+  role             String
+  variantIndex     Int                               @default(1) @map("variant_index")
+  name             String?
+  description      String?                           @db.Text
+  goal             String?                           @db.Text
+  hasImage         Boolean                           @default(false) @map("has_image")
+  imageUrl         String?                           @map("image_url")
+  version          Int                               @default(1)
+  status           ReadyMadeWorkSimulationStatus     @default(ACTIVE)
+  visibilityMode   AdminWorkSimulationVisibilityMode @default(ALL_ORGS) @map("visibility_mode")
+  sourceModel      String?                           @map("source_model")
+  blueprint        Json
+  generatedAt      DateTime?                         @map("generated_at") @db.Timestamptz(3)
+  currentVersionId String?                           @unique @map("current_version_id")
+  createdAt        DateTime                          @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt        DateTime                          @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  versions             ReadyMadeWorkSimulationVersion[]
+  currentVersion       ReadyMadeWorkSimulationVersion?    @relation("ReadyMadeCurrentVersion", fields: [currentVersionId], references: [id], onDelete: SetNull)
+  organizationAccesses ReadyMadeWorkSimulationOrgAccess[]
+  generationItems      AdminSimulationGenerationItem[]
+
+  @@unique([cluster, role, variantIndex])
+  @@index([status, cluster])
+  @@index([cluster, role, status, variantIndex])
+  @@map("ready_made_work_simulations")
+}
+
+model ReadyMadeWorkSimulationOrgAccess {
+  id             String   @id @default(cuid())
+  readyMadeId    String   @map("ready_made_id")
+  organizationId String   @map("organization_id")
+  createdAt      DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt      DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  readyMade    ReadyMadeWorkSimulation @relation(fields: [readyMadeId], references: [id], onDelete: Cascade)
+  organization Organization            @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+
+  @@unique([readyMadeId, organizationId])
+  @@index([organizationId])
+  @@map("ready_made_work_simulation_org_access")
+}
+
+model AdminSimulationGenerationBatch {
+  id              String                               @id @default(cuid())
+  /// FK targets users(id). The owning admin is a User row with role="admin".
+  /// Column name `admin_id` is kept for backward compatibility; the relation
+  /// field is `admin` on the User.
+  adminId         String                               @map("admin_id")
+  status          AdminSimulationGenerationBatchStatus @default(queued)
+  visibilityMode  AdminWorkSimulationVisibilityMode    @default(ALL_ORGS) @map("visibility_mode")
+  organizationIds Json                                 @map("organization_ids")
+  rows            Json                                 @map("rows")
+  totalItems      Int                                  @default(0) @map("total_items")
+  completedItems  Int                                  @default(0) @map("completed_items")
+  failedItems     Int                                  @default(0) @map("failed_items")
+  progressPercent Float                                @default(0) @map("progress_percent")
+  startedAt       DateTime?                            @map("started_at") @db.Timestamptz(3)
+  completedAt     DateTime?                            @map("completed_at") @db.Timestamptz(3)
+  createdAt       DateTime                             @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt       DateTime                             @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  admin User                            @relation(fields: [adminId], references: [id], onDelete: Cascade)
+  items AdminSimulationGenerationItem[]
+
+  @@index([adminId, createdAt])
+  @@map("admin_simulation_generation_batches")
+}
+
+model AdminSimulationGenerationItem {
+  id              String                              @id @default(cuid())
+  batchId         String                              @map("batch_id")
+  cluster         String
+  role            String
+  taskCount       Int                                 @default(3) @map("task_count")
+  status          AdminSimulationGenerationItemStatus @default(queued)
+  progressPercent Float                               @default(0) @map("progress_percent")
+  templateId      String?                             @map("template_id")
+  workflowId      String?                             @map("workflow_id")
+  runId           String?                             @map("run_id")
+  message         String?                             @db.Text
+  error           String?                             @db.Text
+  startedAt       DateTime?                           @map("started_at") @db.Timestamptz(3)
+  completedAt     DateTime?                           @map("completed_at") @db.Timestamptz(3)
+  createdAt       DateTime                            @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt       DateTime                            @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  batch    AdminSimulationGenerationBatch @relation(fields: [batchId], references: [id], onDelete: Cascade)
+  template ReadyMadeWorkSimulation?       @relation(fields: [templateId], references: [id], onDelete: SetNull)
+
+  @@unique([workflowId, runId])
+  @@index([batchId, status])
+  @@index([cluster, role])
+  @@map("admin_simulation_generation_items")
+}
+
+model ReadyMadeWorkSimulationVersion {
+  id            String    @id @default(cuid())
+  readyMadeId   String    @map("ready_made_id")
+  version       Int
+  schemaVersion Int       @default(1) @map("schema_version")
+  payload       Json
+  checksum      String?
+  sourceModel   String?   @map("source_model")
+  generatedAt   DateTime? @map("generated_at") @db.Timestamptz(3)
+  createdAt     DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  readyMade  ReadyMadeWorkSimulation  @relation(fields: [readyMadeId], references: [id], onDelete: Cascade)
+  currentFor ReadyMadeWorkSimulation? @relation("ReadyMadeCurrentVersion")
+
+  @@unique([readyMadeId, version])
+  @@index([readyMadeId, createdAt])
+  @@map("ready_made_work_simulation_versions")
+}
+
+model InterviewSession {
+  id             String          @id @default(cuid())
+  userId         String          @map("user_id")
+  organizationId String?         @map("organization_id")
+  agentId        String?         @map("agent_id")
+  conversationId String?         @map("conversation_id")
+  status         InterviewStatus @default(created)
+  metadata       Json?           @map("metadata")
+  startedAt      DateTime?       @map("started_at") @db.Timestamptz(3)
+  endedAt        DateTime?       @map("ended_at") @db.Timestamptz(3)
+  createdAt      DateTime        @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt      DateTime        @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  user          User                    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  organization  Organization?           @relation(fields: [organizationId], references: [id])
+  transcripts   InterviewTranscript[]
+  webhookEvents InterviewWebhookEvent[]
+  scores        InterviewSessionScore[]
+
+  @@index([userId])
+  @@index([organizationId])
+  @@index([conversationId])
+  @@map("interview_sessions")
+}
+
+model InterviewTranscript {
+  id        String        @id @default(cuid())
+  sessionId String        @map("session_id")
+  role      InterviewRole @map("role")
+  text      String        @db.Text
+  offsetMs  Int?          @map("offset_ms")
+  turn      Int?          @map("turn")
+  createdAt DateTime      @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  session InterviewSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+
+  @@index([sessionId, createdAt])
+  @@map("interview_transcripts")
+}
+
+model InterviewWebhookEvent {
+  id        String   @id @default(cuid())
+  sessionId String   @map("session_id")
+  payload   Json     @map("payload")
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  session InterviewSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+
+  @@index([sessionId, createdAt])
+  @@map("interview_webhook_events")
+}
+
+model InterviewSessionScore {
+  id                           String   @id @default(cuid())
+  sessionId                    String   @map("session_id")
+  conversationId               String?  @map("conversation_id")
+  agentId                      String?  @map("agent_id")
+  question                     String   @db.Text
+  answer                       String   @db.Text
+  contentScore                 Float?   @map("content_score")
+  contentComments              String?  @map("content_comments") @db.Text
+  technicalDepthScore          Float?   @map("technical_depth_score")
+  technicalDepthComments       String?  @map("technical_depth_comments") @db.Text
+  behavioralStructureScore     Float?   @map("behavioral_structure_score")
+  behavioralStructureComments  String?  @map("behavioral_structure_comments") @db.Text
+  seniorityScore               Float?   @map("seniority_signal_score")
+  seniorityComments            String?  @map("seniority_signal_comments") @db.Text
+  concisenessScore             Float?   @map("conciseness_score")
+  concisenessComments          String?  @map("conciseness_comments") @db.Text
+  relevanceScore               Float?   @map("relevance_score")
+  relevanceComments            String?  @map("relevance_comments") @db.Text
+  communicationClarityScore    Float?   @map("communication_clarity_score")
+  communicationClarityComments String?  @map("communication_clarity_comments") @db.Text
+  confidenceScore              Float?   @map("confidence_tone_score")
+  confidenceComments           String?  @map("confidence_tone_comments") @db.Text
+  createdAt                    DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  session InterviewSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+
+  @@index([sessionId, createdAt])
+  @@index([conversationId])
+  @@map("interview_session_scores")
+}
+
+enum InterviewRole {
+  user   @map("user")
+  ai     @map("ai")
+  system @map("system")
+}
+
+enum InterviewStatus {
+  created   @map("created")
+  active    @map("active")
+  completed @map("completed")
+  errored   @map("errored")
+}
+
+// ─── Curriculum Enums ─────────────────────────────────────
+
+enum OrganizationMemberRole {
+  STUDENT
+  TEACHER
+  ORG_ADMIN
+}
+
+enum CurriculumModelType {
+  FOUR_WEEK
+  SIX_WEEK
+  NINE_WEEK
+  FIFTY_TWO_WEEK
+  ONE_SEMESTER
+  TWO_SEMESTER
+}
+
+enum CurriculumToolType {
+  NONE
+  CV_ANALYSIS
+  CV_BUILDER
+  AI_INTERVIEW
+  SPEECH_COACH
+  WORK_SIMULATION
+  ALL
+}
+
+enum CurriculumProgressStatus {
+  NOT_STARTED
+  IN_PROGRESS
+  COMPLETED
+}
+
+enum DocScope {
+  MASTER
+  ORG
+  CLASS
+}
+
+enum UpdateKind {
+  HUMAN
+  AI_INLINE
+  AI_ELEMENT
+  AI_WHOLESALE
+  SYSTEM
+}
+
+enum BranchStatus {
+  OPEN
+  MERGED
+  ABANDONED
+}
+
+enum ToolSessionStatus {
+  LAUNCHED
+  IN_PROGRESS
+  COMPLETED
+  ABANDONED
+}
+
+enum PortfolioItemType {
+  JOURNAL_ENTRY
+  CAREER_PLAN
+  CV_DRAFT
+  SPEECH_RECORDING
+  INTERVIEW_TRANSCRIPT
+  SIMULATION_DEBRIEF
+  SELF_ASSESSMENT
+  CUSTOM
+}
+
+// ─── SSO / SAML / SCIM Enums ────────────────────────────────
+
+enum SsoProvider {
+  GOOGLE_OIDC
+  MICROSOFT_OIDC
+  OKTA_OIDC
+  GENERIC_SAML
+  CLEVER
+  CLASSLINK
+}
+
+enum SsoProtocol {
+  OIDC
+  SAML
+}
+
+enum ProvisioningMode {
+  AUTO_PROVISION
+  INVITE_REQUIRED
+}
+
+enum DomainStatus {
+  PENDING
+  VERIFIED
+  FAILED
+  EXPIRED
+}
+
+enum MappingOperator {
+  EQUALS
+  CONTAINS
+  STARTS_WITH
+  REGEX
+}
+
+enum ActorType {
+  USER
+  ORG_ADMIN
+  SYSTEM_ADMIN
+  SCIM
+  SYSTEM
+}
+
+enum ProvisionSource {
+  MANUAL
+  INVITE
+  SSO_AUTO
+  SCIM
+  CLEVER
+  CLASSLINK
+}
+
+enum SsoAuditEvent {
+  SSO_CONFIG_CREATED
+  SSO_CONFIG_UPDATED
+  SSO_CONFIG_ENABLED
+  SSO_CONFIG_DISABLED
+  DOMAIN_VERIFICATION_INITIATED
+  DOMAIN_VERIFIED
+  DOMAIN_VERIFICATION_FAILED
+  DOMAIN_REMOVED
+  CERT_UPLOADED
+  CERT_ROTATED
+  CERT_EXPIRED_WARNING
+  CERT_AUTO_ROTATED
+  SSO_LOGIN_SUCCESS
+  SSO_LOGIN_FAILED
+  SSO_LOGOUT
+  PASSWORD_LOGIN_BLOCKED
+  BREAK_GLASS_ACTIVATED
+  BREAK_GLASS_DEACTIVATED
+  IDENTITY_LINKED
+  IDENTITY_UNLINKED
+  ACCOUNT_MIGRATED
+  USER_AUTO_PROVISIONED
+  USER_DEPROVISIONED
+  ROLE_MAPPED_FROM_IDP
+  ROLE_MANUALLY_OVERRIDDEN
+  SCIM_USER_CREATED
+  SCIM_USER_UPDATED
+  SCIM_USER_DEACTIVATED
+  SCIM_GROUP_CREATED
+  SCIM_GROUP_UPDATED
+  SCIM_GROUP_DELETED
+  SCIM_SYNC_COMPLETED
+  TOKEN_REVOKED
+  TOKEN_REUSE_DETECTED
+  REFRESH_TOKEN_ROTATED
+  CERT_EXPIRING_SOON
+  BACKCHANNEL_LOGOUT_RECEIVED
+  BACKCHANNEL_LOGOUT_PROCESSED
+  BACKCHANNEL_LOGOUT_FAILED
+  EMAIL_RECONCILIATION_SUCCESS
+  EMAIL_RECONCILIATION_COLLISION
+  AUDIT_REPORT_GENERATED
+  AUDIT_REPORT_EXPORTED
+  AUTH_LOGIN_SUCCESS
+  AUTH_LOGIN_FAILED
+  AUTH_SIGNUP_SUCCESS
+  AUTH_LOGOUT_SUCCESS
+  BREAK_GLASS_USED
+  AUTH_REFRESH_SUCCESS
+  AUTH_REFRESH_FAILED
+  AUTH_PASSWORD_RESET_REQUESTED
+  AUTH_PASSWORD_RESET_COMPLETED
+  AUTH_PASSWORD_RESET_SSO_BLOCKED
+  AUTH_LOGIN_SSO_REQUIRED_REJECTED
+  // Added by audit_human_readable_split (2026-04-27)
+  EMAIL_VERIFIED
+  SSO_CONFIG_DELETED
+  SSO_TEST_CONNECTION
+  SSO_DOMAIN_ADDED
+  SSO_DOMAIN_VERIFIED
+  SSO_DOMAIN_VERIFICATION_FAILED
+  SSO_DOMAIN_REMOVED
+  SSO_CERT_EXPIRY_WARNING
+  SSO_CERT_ROTATED
+  EMAIL_RECONCILED
+  SCIM_TOKEN_CREATED
+  SCIM_TOKEN_ROTATED
+  SCIM_TOKEN_REVOKED
+  ROLE_MAPPED_MANUALLY_OVERRIDDEN
+  MEMBER_INVITED
+  MEMBER_INVITE_REVOKED
+  MEMBER_INVITE_ACCEPTED
+  MEMBER_ROLE_CHANGED
+  MEMBER_IDD_CHANGED
+  MEMBER_REMOVED
+  MEMBER_BANNED
+  MEMBER_UNBANNED
+  MEMBER_PROMOTED
+  MEMBER_DEMOTED
+  CLASS_CREATED
+  CLASS_UPDATED
+  CLASS_ARCHIVED
+  CLASS_TEACHER_ASSIGNED
+  STUDENT_ENROLLED
+  STUDENT_UNENROLLED
+  STUDENT_ENROLLED_BULK
+  JOIN_CODE_GENERATED
+  JOIN_CODE_REVOKED
+  CURRICULUM_PUBLISHED
+  SETTINGS_UPDATED
+  SUBSCRIPTION_CHANGED
+  TENANT_CREATED
+  TENANT_UPDATED
+  TENANT_SUSPENDED
+  TENANT_UPDATED_BY_PLATFORM
+  MEMBER_CAP_UPDATED
+  CONTRACT_RENEWED
+  POOL_CONFIG_UPDATED
+  ADMIN_INVITE_CREATED
+  ADMIN_INVITE_REVOKED
+  ADMIN_INVITE_ACCEPTED
+  ADMIN_ROLE_CHANGED
+  ADMIN_STATUS_CHANGED
+  ORG_AUDIT_VIEWED
+  ORG_AUDIT_VIEWED_BY_PLATFORM
+}
+
+// ─── Ownership Models ─────────────────────────────────────
+
+model Class {
+  id             String    @id @default(cuid())
+  name           String
+  description    String?
+  grade          Int?
+  organizationId String    @map("organization_id")
+  teacherId      String    @map("teacher_id")
+  isActive       Boolean   @default(true) @map("is_active")
+  startsAt       DateTime? @map("starts_at") @db.Timestamptz(3)
+  createdAt      DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt      DateTime  @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  organization    Organization            @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  teacher         User                    @relation("ClassTeacher", fields: [teacherId], references: [id])
+  curriculum      ClassCurriculum?
+  enrollments            ClassEnrollment[]
+  pendingEnrollments     PendingClassEnrollment[]
+  lessonProgress  StudentLessonProgress[]
+  quizSubmissions StudentQuizSubmission[]
+  testSubmissions StudentTestSubmission[]
+  peerReviews     PeerReviewAssignment[]
+  inviteCodes     ClassInviteCode[]
+  announcements   ClassAnnouncement[]
+
+  @@index([organizationId])
+  @@index([teacherId])
+  @@map("classes")
+}
+
+model ClassAnnouncement {
+  id        String   @id @default(cuid())
+  classId   String   @map("class_id")
+  authorId  String   @map("author_id")
+  title     String
+  content   String   @db.Text
+  isPinned  Boolean  @default(false) @map("is_pinned")
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  class  Class @relation(fields: [classId], references: [id], onDelete: Cascade)
+  author User  @relation("ClassAnnouncementAuthor", fields: [authorId], references: [id], onDelete: Cascade)
+
+  @@index([classId])
+  @@index([authorId])
+  @@index([classId, isPinned, createdAt])
+  @@map("class_announcements")
+}
+
+enum NotificationType {
+  ANNOUNCEMENT
+  QUIZ_SCORED
+  TEST_SCORED
+  LESSON_COMPLETED
+  DUE_DATE_APPROACHING
+  OVERDUE
+  STUDENT_ENROLLED
+  MEMBER_INVITED
+  PEER_REVIEW_FEEDBACK_RECEIVED
+  ALL_REVIEWS_COMPLETED
+
+  @@map("notification_type")
+}
+
+model Notification {
+  id          String           @id @default(cuid())
+  userId      String           @map("user_id")
+  type        NotificationType
+  title       String
+  message     String           @db.Text
+  metadata    Json?
+  isRead      Boolean          @default(false) @map("is_read")
+  readAt      DateTime?        @map("read_at") @db.Timestamptz(3)
+  externalKey String?          @map("external_key")
+  createdAt   DateTime         @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, externalKey])
+  @@index([userId, isRead, createdAt])
+  @@map("notifications")
+}
+
+model ClassEnrollment {
+  id         String   @id @default(cuid())
+  classId    String   @map("class_id")
+  studentId  String   @map("student_id")
+  enrolledAt DateTime @default(now()) @map("enrolled_at") @db.Timestamptz(3)
+  isActive   Boolean  @default(true) @map("is_active")
+
+  class   Class @relation(fields: [classId], references: [id], onDelete: Cascade)
+  student User  @relation("ClassStudent", fields: [studentId], references: [id])
+
+  @@unique([classId, studentId])
+  @@index([studentId])
+  @@map("class_enrollments")
+}
+
+model ClassInviteCode {
+  id        String    @id @default(cuid())
+  classId   String    @map("class_id")
+  code      String    @unique
+  isActive  Boolean   @default(true) @map("is_active")
+  expiresAt DateTime? @map("expires_at") @db.Timestamptz(3)
+  maxUses   Int?      @map("max_uses")
+  usedCount Int       @default(0) @map("used_count")
+  createdAt DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  class Class @relation(fields: [classId], references: [id], onDelete: Cascade)
+
+  @@index([classId])
+  @@map("class_invite_codes")
+}
+
+model PendingClassEnrollment {
+  id             String   @id @default(cuid())
+  classId        String   @map("class_id")
+  invitedEmail   String   @map("invited_email")
+  organizationId String   @map("organization_id")
+  createdAt      DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  class        Class        @relation(fields: [classId], references: [id], onDelete: Cascade)
+  organization Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+
+  @@unique([classId, invitedEmail])
+  @@index([invitedEmail])
+  @@map("pending_class_enrollments")
+}
+
+// ─── TEKS Standards ───────────────────────────────────────
+
+model TeksStandard {
+  id          String   @id @default(cuid())
+  code        String   @unique
+  chapter     String
+  section     String
+  description String
+  gradeLevel  String?  @map("grade_level")
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  lessons        CurriculumLesson[]
+  questions      CurriculumQuestion[]
+  classLessons   ClassCurriculumLesson[]
+  classQuestions ClassCurriculumQuestion[]
+
+  @@map("teks_standards")
+}
+
+// ─── Curriculum Template (Master Data) ────────────────────
+
+model CurriculumTemplate {
+  id          String              @id @default(cuid())
+  name        String
+  slug        String              @unique
+  description String?
+  modelType   CurriculumModelType @map("model_type")
+  totalWeeks  Int                 @map("total_weeks")
+  daysPerWeek Int                 @default(2) @map("days_per_week")
+  familySlug  String              @default("36-weeks") @map("family_slug")
+  iddMode     Boolean             @default(false) @map("idd_mode")
+  isPublished Boolean             @default(false) @map("is_published")
+  createdAt   DateTime            @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt   DateTime            @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  units            CurriculumUnit[]
+  classCurricula   ClassCurriculum[]
+  orgSubscriptions OrgCurriculumSubscription[]
+
+  @@unique([familySlug, daysPerWeek, iddMode])
+  @@map("curriculum_templates")
+}
+
+model OrgCurriculumSubscription {
+  id             String   @id @default(cuid())
+  organizationId String   @map("organization_id")
+  templateId     String   @map("template_id")
+  subscribedAt   DateTime @default(now()) @map("subscribed_at") @db.Timestamptz(3)
+
+  organization Organization       @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  template     CurriculumTemplate @relation(fields: [templateId], references: [id], onDelete: Cascade)
+
+  @@unique([organizationId, templateId])
+  @@index([organizationId])
+  @@index([templateId])
+  @@map("org_curriculum_subscriptions")
+}
+
+model CurriculumUnit {
+  id              String              @id @default(cuid())
+  templateId      String              @map("template_id")
+  name            String
+  description     String?
+  order           Int
+  toolType        CurriculumToolType? @map("tool_type")
+  teksCode        String?             @map("teks_code")
+  teksDescription String?             @map("teks_description")
+  createdAt       DateTime            @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt       DateTime            @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  template   CurriculumTemplate    @relation(fields: [templateId], references: [id], onDelete: Cascade)
+  weeks      CurriculumWeek[]
+  classUnits ClassCurriculumUnit[]
+
+  @@unique([templateId, order])
+  @@map("curriculum_units")
+}
+
+model CurriculumWeek {
+  id          String   @id @default(cuid())
+  unitId      String   @map("unit_id")
+  weekNumber  Int      @map("week_number")
+  title       String
+  description String?
+  order       Int
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt   DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  unit       CurriculumUnit        @relation(fields: [unitId], references: [id], onDelete: Cascade)
+  lessons    CurriculumLesson[]
+  quizzes    CurriculumQuiz[]
+  tests      CurriculumTest[]
+  classWeeks ClassCurriculumWeek[]
+
+  @@unique([unitId, weekNumber])
+  @@unique([unitId, order])
+  @@map("curriculum_weeks")
+}
+
+model CurriculumLesson {
+  id                   String    @id @default(cuid())
+  docId                String?   @unique @map("doc_id")
+  weekId               String    @map("week_id")
+  title                String
+  objective            String?
+  order                Int
+  grade                Int
+  version              Int       @default(1)
+  toolActivityConfig   Json?     @map("tool_activity_config")
+  reflectionPrompt     String?   @map("reflection_prompt")
+  durationMinutes      Int       @default(50) @map("duration_minutes")
+  videoDurationMinutes Int       @default(0) @map("video_duration_minutes")
+  vocabulary           String[]
+  teksCode             String?   @map("teks_code")
+  teksObjective        String?   @map("teks_objective")
+  teksStandardId       String?   @map("teks_standard_id")
+  isEdited             Boolean   @default(false) @map("is_edited")
+  archivedAt           DateTime? @map("archived_at") @db.Timestamptz(3)
+  createdAt            DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt            DateTime  @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  week         CurriculumWeek          @relation(fields: [weekId], references: [id], onDelete: Cascade)
+  teksStandard TeksStandard?           @relation(fields: [teksStandardId], references: [id])
+  classLessons ClassCurriculumLesson[]
+  videoBlocks  LessonVideoBlock[]
+
+  @@unique([weekId, order, grade, version])
+  @@map("curriculum_lessons")
+}
+
+model CurriculumQuiz {
+  id         String    @id @default(cuid())
+  weekId     String    @map("week_id")
+  grade      Int
+  title      String
+  version    Int       @default(1)
+  isDefault  Boolean   @default(true) @map("is_default")
+  archivedAt DateTime? @map("archived_at") @db.Timestamptz(3)
+  createdAt  DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt  DateTime  @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  week         CurriculumWeek        @relation(fields: [weekId], references: [id], onDelete: Cascade)
+  questions    CurriculumQuestion[]
+  classQuizzes ClassCurriculumQuiz[]
+
+  @@unique([weekId, version, grade])
+  @@map("curriculum_quizzes")
+}
+
+model CurriculumTest {
+  id               String    @id @default(cuid())
+  weekId           String    @map("week_id")
+  grade            Int
+  title            String
+  version          Int       @default(1)
+  isDefault        Boolean   @default(true) @map("is_default")
+  questionCount    Int       @default(20) @map("question_count")
+  passingScore     Int       @default(70) @map("passing_score")
+  maxAttempts      Int       @default(3) @map("max_attempts")
+  timeLimitMinutes Int?      @map("time_limit_minutes")
+  archivedAt       DateTime? @map("archived_at") @db.Timestamptz(3)
+  createdAt        DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt        DateTime  @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  week       CurriculumWeek        @relation(fields: [weekId], references: [id], onDelete: Cascade)
+  questions  CurriculumQuestion[]
+  classTests ClassCurriculumTest[]
+
+  @@unique([weekId, version, grade])
+  @@map("curriculum_tests")
+}
+
+model CurriculumQuestion {
+  id               String   @id @default(cuid())
+  quizId           String?  @map("quiz_id")
+  testId           String?  @map("test_id")
+  questionText     String   @map("question_text")
+  options          Json
+  explanation      String?
+  order            Int
+  teksCode         String?  @map("teks_code")
+  teksStandardId   String?  @map("teks_standard_id")
+  imageUrl         String?  @map("image_url")
+  imageDescription String?  @map("image_description")
+  createdAt        DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt        DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  quiz           CurriculumQuiz?           @relation(fields: [quizId], references: [id], onDelete: Cascade)
+  test           CurriculumTest?           @relation(fields: [testId], references: [id], onDelete: Cascade)
+  teksStandard   TeksStandard?             @relation(fields: [teksStandardId], references: [id])
+  classQuestions ClassCurriculumQuestion[]
+
+  @@map("curriculum_questions")
+}
+
+// ─── Class-Scoped Copies (Teacher-Editable) ───────────────
+
+model ClassCurriculum {
+  id         String   @id @default(cuid())
+  classId    String   @unique @map("class_id")
+  templateId String   @map("template_id")
+  name       String
+  isActive   Boolean  @default(true) @map("is_active")
+  createdAt  DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt  DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  class    Class                 @relation(fields: [classId], references: [id], onDelete: Cascade)
+  template CurriculumTemplate    @relation(fields: [templateId], references: [id])
+  units    ClassCurriculumUnit[]
+
+  @@index([templateId])
+  @@map("class_curricula")
+}
+
+model ClassCurriculumUnit {
+  id                String              @id @default(cuid())
+  classCurriculumId String              @map("class_curriculum_id")
+  sourceUnitId      String              @map("source_unit_id")
+  name              String
+  description       String?
+  order             Int
+  toolType          CurriculumToolType? @map("tool_type")
+  teksCode          String?             @map("teks_code")
+  teksDescription   String?             @map("teks_description")
+  createdAt         DateTime            @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt         DateTime            @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  classCurriculum ClassCurriculum       @relation(fields: [classCurriculumId], references: [id], onDelete: Cascade)
+  sourceUnit      CurriculumUnit        @relation(fields: [sourceUnitId], references: [id])
+  weeks           ClassCurriculumWeek[]
+
+  @@unique([classCurriculumId, sourceUnitId])
+  @@unique([classCurriculumId, order])
+  @@map("class_curriculum_units")
+}
+
+model ClassCurriculumWeek {
+  id           String    @id @default(cuid())
+  classUnitId  String    @map("class_unit_id")
+  sourceWeekId String    @map("source_week_id")
+  weekNumber   Int       @map("week_number")
+  title        String
+  description  String?
+  order        Int
+  /// Teacher-set pacing deadline for this curriculum week (student overdue UX).
+  dueDate      DateTime? @map("due_date") @db.Timestamptz(3)
+  createdAt    DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt    DateTime  @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  classUnit  ClassCurriculumUnit     @relation(fields: [classUnitId], references: [id], onDelete: Cascade)
+  sourceWeek CurriculumWeek          @relation(fields: [sourceWeekId], references: [id])
+  lessons    ClassCurriculumLesson[]
+  quiz       ClassCurriculumQuiz?
+  test       ClassCurriculumTest?
+
+  @@unique([classUnitId, sourceWeekId])
+  @@unique([classUnitId, order])
+  @@map("class_curriculum_weeks")
+}
+
+model ClassCurriculumLesson {
+  id                   String   @id @default(cuid())
+  docId                String?  @unique @map("doc_id")
+  classWeekId          String   @map("class_week_id")
+  sourceLessonId       String   @map("source_lesson_id")
+  title                String
+  objective            String?
+  order                Int
+  toolActivityConfig   Json?    @map("tool_activity_config")
+  reflectionPrompt     String?  @map("reflection_prompt")
+  durationMinutes      Int      @default(50) @map("duration_minutes")
+  videoDurationMinutes Int      @default(0) @map("video_duration_minutes")
+  vocabulary           String[]
+  teksCode             String?  @map("teks_code")
+  teksObjective        String?  @map("teks_objective")
+  teksStandardId       String?  @map("teks_standard_id")
+  createdAt            DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt            DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  classWeek    ClassCurriculumWeek     @relation(fields: [classWeekId], references: [id], onDelete: Cascade)
+  sourceLesson CurriculumLesson        @relation(fields: [sourceLessonId], references: [id])
+  teksStandard TeksStandard?           @relation(fields: [teksStandardId], references: [id])
+  progress     StudentLessonProgress[]
+  peerReviews  PeerReviewAssignment[]
+
+  @@unique([classWeekId, sourceLessonId])
+  @@unique([classWeekId, order])
+  @@map("class_curriculum_lessons")
+}
+
+model ClassCurriculumQuiz {
+  id           String   @id @default(cuid())
+  classWeekId  String   @unique @map("class_week_id")
+  sourceQuizId String   @map("source_quiz_id")
+  title        String
+  createdAt    DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt    DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  classWeek   ClassCurriculumWeek       @relation(fields: [classWeekId], references: [id], onDelete: Cascade)
+  sourceQuiz  CurriculumQuiz            @relation(fields: [sourceQuizId], references: [id])
+  questions   ClassCurriculumQuestion[]
+  submissions StudentQuizSubmission[]
+
+  @@map("class_curriculum_quizzes")
+}
+
+model ClassCurriculumTest {
+  id            String   @id @default(cuid())
+  classWeekId   String   @unique @map("class_week_id")
+  sourceTestId  String   @map("source_test_id")
+  title         String
+  questionCount Int      @default(20) @map("question_count")
+  passingScore  Int      @default(70) @map("passing_score")
+  maxAttempts   Int      @default(3) @map("max_attempts")
+  createdAt     DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt     DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  classWeek   ClassCurriculumWeek       @relation(fields: [classWeekId], references: [id], onDelete: Cascade)
+  sourceTest  CurriculumTest            @relation(fields: [sourceTestId], references: [id])
+  questions   ClassCurriculumQuestion[]
+  submissions StudentTestSubmission[]
+
+  @@map("class_curriculum_tests")
+}
+
+model ClassCurriculumQuestion {
+  id               String   @id @default(cuid())
+  classQuizId      String?  @map("class_quiz_id")
+  classTestId      String?  @map("class_test_id")
+  sourceQuestionId String   @map("source_question_id")
+  questionText     String   @map("question_text")
+  options          Json
+  explanation      String?
+  order            Int
+  teksCode         String?  @map("teks_code")
+  teksStandardId   String?  @map("teks_standard_id")
+  imageUrl         String?  @map("image_url")
+  imageDescription String?  @map("image_description")
+  createdAt        DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt        DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  classQuiz      ClassCurriculumQuiz? @relation(fields: [classQuizId], references: [id], onDelete: Cascade)
+  classTest      ClassCurriculumTest? @relation(fields: [classTestId], references: [id], onDelete: Cascade)
+  sourceQuestion CurriculumQuestion   @relation(fields: [sourceQuestionId], references: [id])
+  teksStandard   TeksStandard?        @relation(fields: [teksStandardId], references: [id])
+
+  @@index([classQuizId])
+  @@index([classTestId])
+  @@map("class_curriculum_questions")
+}
+
+// ─── Student Progress & Submissions ───────────────────────
+
+model StudentLessonProgress {
+  id            String                   @id @default(cuid())
+  userId        String                   @map("user_id")
+  classId       String                   @map("class_id")
+  classLessonId String                   @map("class_lesson_id")
+  status        CurriculumProgressStatus @default(NOT_STARTED)
+  startedAt     DateTime?                @map("started_at") @db.Timestamptz(3)
+  completedAt   DateTime?                @map("completed_at") @db.Timestamptz(3)
+  reflection    String?
+  toolSessionId String?                  @map("tool_session_id")
+  createdAt     DateTime                 @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt     DateTime                 @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  user         User                    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  class        Class                   @relation(fields: [classId], references: [id], onDelete: Cascade)
+  classLesson  ClassCurriculumLesson   @relation(fields: [classLessonId], references: [id], onDelete: Cascade)
+  workspace    StudentLessonWorkspace?
+  toolSessions LessonToolSession[]
+
+  @@unique([userId, classLessonId])
+  @@index([classId])
+  @@map("student_lesson_progress")
+}
+
+model StudentQuizSubmission {
+  id          String   @id @default(cuid())
+  userId      String   @map("user_id")
+  classId     String   @map("class_id")
+  classQuizId String   @map("class_quiz_id")
+  answers     Json
+  score       Float
+  submittedAt DateTime @default(now()) @map("submitted_at") @db.Timestamptz(3)
+
+  user      User                @relation(fields: [userId], references: [id], onDelete: Cascade)
+  class     Class               @relation(fields: [classId], references: [id], onDelete: Cascade)
+  classQuiz ClassCurriculumQuiz @relation(fields: [classQuizId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([classId])
+  @@map("student_quiz_submissions")
+}
+
+model StudentTestSubmission {
+  id            String   @id @default(cuid())
+  userId        String   @map("user_id")
+  classId       String   @map("class_id")
+  classTestId   String   @map("class_test_id")
+  answers       Json
+  score         Float
+  passed        Boolean
+  attemptNumber Int      @map("attempt_number")
+  submittedAt   DateTime @default(now()) @map("submitted_at") @db.Timestamptz(3)
+
+  user      User                @relation(fields: [userId], references: [id], onDelete: Cascade)
+  class     Class               @relation(fields: [classId], references: [id], onDelete: Cascade)
+  classTest ClassCurriculumTest @relation(fields: [classTestId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, classTestId, attemptNumber])
+  @@index([userId])
+  @@index([classId])
+  @@map("student_test_submissions")
+}
+
+// ─── Student Workspace & Tool Sessions ────────────────────
+
+model StudentLessonWorkspace {
+  id               String @id @default(cuid())
+  studentId        String @map("student_id")
+  lessonProgressId String @unique @map("lesson_progress_id")
+
+  // Embedded widget data (JSON columns)
+  // journalContent  — lesson-level reflection (one blob, used when there is
+  //                   no per-activity journal step).
+  // activityJournals — per-step journals keyed by stepKey
+  //                    (e.g. {"plate-step-1": [...PlateValue], ...}).
+  //                    Added so each in-lesson journal activity persists its
+  //                    own entry separately and teachers can see each one.
+  journalContent      Json? @map("journal_content")
+  activityJournals    Json? @map("activity_journals")
+  assessmentResponses Json? @map("assessment_responses")
+  goalPlanData        Json? @map("goal_plan_data")
+  activitySteps       Json? @map("activity_steps")
+  careerSearchHistory Json? @map("career_search_history")
+  financialPlanData   Json? @map("financial_plan_data")
+
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  student        User                  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  lessonProgress StudentLessonProgress @relation(fields: [lessonProgressId], references: [id], onDelete: Cascade)
+
+  @@index([studentId])
+  @@map("student_lesson_workspaces")
+}
+
+model LessonToolSession {
+  id               String             @id @default(cuid())
+  lessonProgressId String             @map("lesson_progress_id")
+  toolType         CurriculumToolType @map("tool_type")
+
+  // Polymorphic reference to the tool's session
+  cvSessionId        String? @map("cv_session_id")
+  speechSessionId    String? @map("speech_session_id")
+  interviewSessionId String? @map("interview_session_id")
+  simulationRunId    String? @map("simulation_run_id")
+
+  status      ToolSessionStatus @default(LAUNCHED)
+  score       Float?
+  completedAt DateTime?         @map("completed_at") @db.Timestamptz(3)
+
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  lessonProgress StudentLessonProgress @relation(fields: [lessonProgressId], references: [id], onDelete: Cascade)
+
+  @@unique([lessonProgressId, toolType, speechSessionId])
+  @@index([lessonProgressId])
+  @@map("lesson_tool_sessions")
+}
+
+// ─── Career Data Cache ────────────────────────────────────
+
+model CareerData {
+  id                    String   @id @default(cuid())
+  onetCode              String?  @unique @map("onet_code")
+  blsCode               String?  @map("bls_code")
+  title                 String
+  description           String   @db.Text
+  cluster               String
+  medianSalary          Int?     @map("median_salary")
+  salaryRange           Json?    @map("salary_range")
+  growthOutlook         String?  @map("growth_outlook")
+  growthPercent         Float?   @map("growth_percent")
+  educationTypical      String?  @map("education_typical")
+  educationRequirements Json?    @map("education_requirements")
+  keySkills             String[] @map("key_skills")
+  skillImportance       Json?    @map("skill_importance")
+  educationDist         Json?    @map("education_dist")
+  employment            Int?     @map("employment")
+  dayInTheLife          String?  @map("day_in_the_life") @db.Text
+  texasSpecific         Json?    @map("texas_specific")
+
+  lastSyncedAt DateTime @default(now()) @map("last_synced_at") @db.Timestamptz(3)
+  createdAt    DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt    DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  @@index([cluster])
+  @@index([title])
+  @@map("career_data")
+}
+
+// ─── Peer Review & Portfolio ──────────────────────────────
+
+model PeerReviewAssignment {
+  id         String @id @default(cuid())
+  classId    String @map("class_id")
+  lessonId   String @map("lesson_id")
+  reviewerId String @map("reviewer_id")
+  revieweeId String @map("reviewee_id")
+
+  sharedItemType String    @map("shared_item_type")
+  feedback       Json?
+  submittedAt    DateTime? @map("submitted_at") @db.Timestamptz(3)
+
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  class    Class                 @relation(fields: [classId], references: [id], onDelete: Cascade)
+  lesson   ClassCurriculumLesson @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+  reviewer User                  @relation("PeerReviewsAsReviewer", fields: [reviewerId], references: [id], onDelete: Cascade)
+  reviewee User                  @relation("PeerReviewsAsReviewee", fields: [revieweeId], references: [id], onDelete: Cascade)
+
+  @@unique([classId, lessonId, reviewerId, revieweeId])
+  @@map("peer_review_assignments")
+}
+
+model StudentPortfolioItem {
+  id          String            @id @default(cuid())
+  studentId   String            @map("student_id")
+  itemType    PortfolioItemType @map("item_type")
+  title       String
+  description String?
+
+  // Source reference (polymorphic)
+  lessonId           String? @map("lesson_id")
+  cvSessionId        String? @map("cv_session_id")
+  speechSessionId    String? @map("speech_session_id")
+  interviewSessionId String? @map("interview_session_id")
+  simulationRunId    String? @map("simulation_run_id")
+
+  content  Json?
+  featured Boolean @default(false)
+
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  student User @relation(fields: [studentId], references: [id], onDelete: Cascade)
+
+  @@map("student_portfolio_items")
+}
+
+// ─── SSO / SAML / SCIM Models ───────────────────────────────
+
+/// SsoConfig is the source of truth for @better-auth/sso. The
+/// `oidcConfig`/`samlConfig` JSON-text columns are computed from the scalar
+/// columns and `SsoCertificate` rows in the apps/web admin write path;
+/// @better-auth/sso reads them directly.
+///
+/// Field-remap to @better-auth/sso (see `apps/auth/src/lib/better-auth.ts`):
+///   - `id`              → providerId       (the provider id IS the SsoConfig id)
+///   - `organizationId`  → organizationId
+///   - `samlConfig`      → samlConfig       (JSON string, written by admin path)
+///   - `oidcConfig`      → oidcConfig       (JSON string, written by admin path)
+///   - `createdByUserId` → userId           (creator audit trail)
+///   - `primaryDomain`   → domain           (denormalized from first SsoDomain)
+///   - `issuerUrl`       → issuer           (NULL fallback to placeholder for SAML)
+model SsoConfig {
+  id                    String                 @id @default(cuid())
+  organizationId        String                 @map("organization_id")
+  provider              SsoProvider
+  protocol              SsoProtocol
+  clientId              String?                @map("client_id")
+  clientSecret          String?                @map("client_secret")
+  issuerUrl             String?                @map("issuer_url")
+  idpEntityId           String?                @map("idp_entity_id")
+  idpSsoUrl             String?                @map("idp_sso_url")
+  idpSloUrl             String?                @map("idp_slo_url")
+  idpMetadataUrl        String?                @map("idp_metadata_url")
+  provisioningMode      ProvisioningMode       @map("provisioning_mode")
+  passwordFallback      Boolean                @default(true) @map("password_fallback")
+  defaultRole           OrganizationMemberRole @default(STUDENT) @map("default_role")
+  sessionTtlHours       Int                    @default(24) @map("session_ttl_hours")
+  enforceSSO            Boolean                @default(false) @map("enforce_sso")
+  enabled               Boolean                @default(false)
+  verifiedAt            DateTime?              @map("verified_at") @db.Timestamptz(3)
+  breakGlassActiveUntil DateTime?              @map("break_glass_active_until") @db.Timestamptz(3)
+  breakGlassActivatedBy String?                @map("break_glass_activated_by")
+  /// @better-auth/sso compatibility columns. Written by the admin upsert
+  /// path; read directly by the plugin via the field remap.
+  oidcConfig            String?                @map("oidc_config") @db.Text
+  samlConfig            String?                @map("saml_config") @db.Text
+  /// `userId` per the plugin's required column. Set on create from the
+  /// session of the admin doing the write; nullable in storage.
+  createdByUserId       String?                @map("created_by_user_id")
+  /// `domain` per the plugin. Synced from the first verified SsoDomain row.
+  primaryDomain         String?                @map("primary_domain")
+  createdAt             DateTime               @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt             DateTime               @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  organization Organization     @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  certificates SsoCertificate[]
+  roleMappings SsoRoleMapping[]
+  domainLinks  SsoDomain[]
+
+  @@unique([organizationId, provider])
+  @@index([primaryDomain])
+  @@map("sso_configs")
+}
+
+model SsoDomain {
+  id                 String       @id @default(cuid())
+  domain             String       @unique
+  ssoConfigId        String       @map("sso_config_id")
+  organizationId     String       @map("organization_id")
+  verificationToken  String       @unique @map("verification_token")
+  verificationStatus DomainStatus @default(PENDING) @map("verification_status")
+  verifiedAt         DateTime?    @map("verified_at") @db.Timestamptz(3)
+  lastCheckedAt      DateTime?    @map("last_checked_at") @db.Timestamptz(3)
+  createdAt          DateTime     @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  ssoConfig    SsoConfig    @relation(fields: [ssoConfigId], references: [id], onDelete: Cascade)
+  organization Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+
+  @@index([organizationId, domain])
+  @@map("sso_domains")
+}
+
+model SsoCertificate {
+  id          String    @id @default(cuid())
+  ssoConfigId String    @map("sso_config_id")
+  x509Cert    String    @map("x509_cert") @db.Text
+  fingerprint String
+  isPrimary   Boolean   @default(true) @map("is_primary")
+  expiresAt   DateTime  @map("expires_at") @db.Timestamptz(3)
+  rotatedAt   DateTime? @map("rotated_at") @db.Timestamptz(3)
+  createdAt   DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  ssoConfig SsoConfig @relation(fields: [ssoConfigId], references: [id], onDelete: Cascade)
+
+  @@index([ssoConfigId])
+  @@map("sso_certificates")
+}
+
+model SsoIdentity {
+  id             String      @id @default(cuid())
+  userId         String      @map("user_id")
+  provider       SsoProvider
+  providerUserId String      @map("provider_user_id")
+  email          String
+  attributes     Json?
+  linkedAt       DateTime    @default(now()) @map("linked_at") @db.Timestamptz(3)
+  lastLoginAt    DateTime?   @map("last_login_at") @db.Timestamptz(3)
+  /// Last session identifier seen from the IdP at login.
+  /// - OIDC: the ``sid`` claim from the id_token (when the IdP emits it, e.g.
+  ///   Microsoft Entra, Okta OIDC).
+  /// - SAML: the ``SessionIndex`` from the authn response.
+  /// Used to resolve identity on back-channel logout tokens that carry
+  /// ``sid`` but no ``sub`` (spec-allowed per OIDC Back-Channel Logout 1.0
+  /// §2.4). Last-writer-wins: a concurrent second login overwrites the
+  /// prior value. That is acceptable because ``processIdpSlo`` revokes ALL
+  /// refresh tokens for the resolved user — we intentionally do not do
+  /// per-session revocation here, so the last known sid is enough to
+  /// resolve the identity and nuke every session.
+  sessionIndex   String?     @map("session_index")
+
+  user          User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  refreshTokens RefreshToken[]
+
+  @@unique([provider, providerUserId])
+  /// Prevents two identities from the same provider claiming the same email.
+  /// Without this, ambiguous account resolution during login is possible if
+  /// two different IdP users share an email (rare but possible with merges).
+  @@unique([provider, email])
+  @@index([userId])
+  /// Lookup index for back-channel logout with ``sid``-only tokens. Scoped
+  /// by ``provider`` because sid values are only unique within an IdP — two
+  /// different IdPs could emit the same opaque string.
+  @@index([provider, sessionIndex])
+  @@map("sso_identities")
+}
+
+model SsoRoleMapping {
+  id          String                 @id @default(cuid())
+  ssoConfigId String                 @map("sso_config_id")
+  attribute   String
+  operator    MappingOperator
+  value       String
+  role        OrganizationMemberRole
+  priority    Int                    @default(0)
+
+  ssoConfig SsoConfig @relation(fields: [ssoConfigId], references: [id], onDelete: Cascade)
+
+  @@index([ssoConfigId])
+  @@map("sso_role_mappings")
+}
+
+model RefreshToken {
+  id            String    @id @default(cuid())
+  userId        String    @map("user_id")
+  tokenHash     String    @unique @map("token_hash")
+  familyId      String    @map("family_id")
+  ssoIdentityId String?   @map("sso_identity_id")
+  userAgent     String?   @map("user_agent")
+  ipAddress     String?   @map("ip_address")
+  expiresAt     DateTime  @map("expires_at") @db.Timestamptz(3)
+  revokedAt     DateTime? @map("revoked_at") @db.Timestamptz(3)
+  revokedReason String?   @map("revoked_reason")
+  createdAt     DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  user        User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  ssoIdentity SsoIdentity? @relation(fields: [ssoIdentityId], references: [id], onDelete: SetNull)
+
+  @@index([userId])
+  @@index([familyId])
+  @@index([expiresAt])
+  @@map("refresh_tokens")
+}
+
+model TokenRevocation {
+  id        String   @id @default(cuid())
+  jti       String   @unique
+  userId    String   @map("user_id")
+  expiresAt DateTime @map("expires_at") @db.Timestamptz(3)
+  reason    String
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  @@index([expiresAt])
+  @@map("token_revocations")
+}
+
+/// Storage for @better-auth/scim. The plugin writes one row per SCIM
+/// provider connection (typically per IdP); `providerId` matches the
+/// corresponding @better-auth/sso provider (i.e. SsoConfig.id).
+///
+/// `scimToken` storage mode is configured via the plugin option
+/// (`storeSCIMToken: "hashed"` in our config) — the column holds the
+/// SHA-256 hex digest, not the raw token. `userId` is set when
+/// `providerOwnership.enabled = true` (our config) — bound to the admin
+/// who minted the token for audit-trail.
+model ScimProvider {
+  id             String   @id @default(cuid())
+  providerId     String   @unique @map("provider_id")
+  scimToken      String   @unique @map("scim_token")
+  organizationId String?  @map("organization_id")
+  userId         String?  @map("user_id")
+  createdAt      DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt      DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  @@index([organizationId])
+  @@index([userId])
+  @@map("scim_providers")
+}
+
+/// Intentionally no FK relations — audit logs are immutable and must survive entity deletion.
+model OrganizationAuditLog {
+  id               String        @id @default(cuid())
+  organizationId   String?       @map("organization_id")
+  userId           String?       @map("user_id")
+  actorId          String?       @map("actor_id")
+  actorType        ActorType     @map("actor_type")
+  event            SsoAuditEvent
+  category         String
+  previousState    Json?         @map("previous_state")
+  newState         Json?         @map("new_state")
+  ipAddress        String?       @map("ip_address")
+  userAgent        String?       @map("user_agent")
+  metadata         Json?
+  // Denormalized human-readable fields (frozen at write time)
+  actorEmail       String?       @map("actor_email")
+  actorName        String?       @map("actor_name")
+  targetUserId     String?       @map("target_user_id")
+  targetUserEmail  String?       @map("target_user_email")
+  targetUserName   String?       @map("target_user_name")
+  organizationName String?       @map("organization_name")
+  actionLabel      String        @map("action_label")
+  summary          String
+  correlationId    String?       @map("correlation_id")
+  createdAt        DateTime      @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  @@index([organizationId, createdAt])
+  @@index([organizationId, category, createdAt])
+  @@index([userId, createdAt])
+  @@index([event, createdAt])
+  @@index([correlationId])
+  @@map("organization_audit_logs")
+}
+
+model CurriculumDoc {
+  id                String   @id @default(cuid())
+  scope             DocScope
+  targetType        String   @map("target_type")
+  targetId          String   @map("target_id")
+  parentDocId       String?  @map("parent_doc_id")
+  parentStateVector Bytes?   @map("parent_state_vector")
+  latestStateVector Bytes    @map("latest_state_vector")
+  latestContentHash String   @map("latest_content_hash")
+  createdAt         DateTime @default(now()) @map("created_at")
+  updatedAt         DateTime @updatedAt @map("updated_at")
+
+  parent      CurriculumDoc?          @relation("DocLineage", fields: [parentDocId], references: [id], onDelete: SetNull)
+  children    CurriculumDoc[]         @relation("DocLineage")
+  updates     CurriculumDocUpdate[]
+  snapshots   CurriculumDocSnapshot[]
+  versions    CurriculumDocVersion[]
+  branches    CurriculumDocBranch[]
+  videoBlocks LessonVideoBlock[]
+
+  @@unique([scope, targetType, targetId])
+  @@index([parentDocId])
+  @@index([targetType, targetId])
+  @@map("curriculum_docs")
+}
+
+model CurriculumDocUpdate {
+  id        String     @id @default(cuid())
+  docId     String     @map("doc_id")
+  branchId  String?    @map("branch_id")
+  update    Bytes
+  kind      UpdateKind
+  authorId  String?    @map("author_id")
+  summary   String?
+  createdAt DateTime   @default(now()) @map("created_at")
+
+  doc    CurriculumDoc        @relation(fields: [docId], references: [id], onDelete: Cascade)
+  branch CurriculumDocBranch? @relation(fields: [branchId], references: [id], onDelete: SetNull)
+
+  @@index([docId, branchId, createdAt])
+  @@map("curriculum_doc_updates")
+}
+
+model CurriculumDocSnapshot {
+  id           String   @id @default(cuid())
+  docId        String   @map("doc_id")
+  branchId     String?  @map("branch_id")
+  stateVector  Bytes    @map("state_vector")
+  snapshotBlob Bytes    @map("snapshot_blob")
+  contentHash  String   @map("content_hash")
+  createdAt    DateTime @default(now()) @map("created_at")
+
+  doc CurriculumDoc @relation(fields: [docId], references: [id], onDelete: Cascade)
+
+  @@index([docId, branchId, createdAt])
+  @@map("curriculum_doc_snapshots")
+}
+
+model CurriculumDocVersion {
+  id          String   @id @default(cuid())
+  docId       String   @map("doc_id")
+  branchId    String?  @map("branch_id")
+  name        String
+  stateVector Bytes    @map("state_vector")
+  authorId    String?  @map("author_id")
+  summary     String?
+  createdAt   DateTime @default(now()) @map("created_at")
+
+  doc CurriculumDoc @relation(fields: [docId], references: [id], onDelete: Cascade)
+
+  @@unique([docId, branchId, name])
+  @@index([docId, branchId])
+  @@map("curriculum_doc_versions")
+}
+
+model CurriculumDocBranch {
+  id              String       @id @default(cuid())
+  docId           String       @map("doc_id")
+  name            String
+  parentBranchId  String?      @map("parent_branch_id")
+  forkedAtVersion String?      @map("forked_at_version")
+  mergedIntoId    String?      @map("merged_into_id")
+  mergedAt        DateTime?    @map("merged_at")
+  status          BranchStatus
+  createdAt       DateTime     @default(now()) @map("created_at")
+
+  doc     CurriculumDoc         @relation(fields: [docId], references: [id], onDelete: Cascade)
+  updates CurriculumDocUpdate[]
+
+  @@unique([docId, name])
+  @@index([docId, status])
+  @@map("curriculum_doc_branches")
+}
+
+model CurriculumDocIntegrityAlert {
+  id           String    @id @default(cuid())
+  docId        String    @map("doc_id")
+  branchId     String?   @map("branch_id")
+  expectedHash String    @map("expected_hash")
+  actualHash   String    @map("actual_hash")
+  updateCount  Int       @map("update_count")
+  checkedAt    DateTime  @default(now()) @map("checked_at")
+  resolvedAt   DateTime? @map("resolved_at")
+  resolvedBy   String?   @map("resolved_by")
+  resolvedNote String?   @map("resolved_note")
+
+  @@index([docId, resolvedAt])
+  @@index([checkedAt])
+  @@map("curriculum_doc_integrity_alerts")
+}
+
+/// better-auth-owned session table. Source of truth for refresh/logout.
+model Session {
+  id                   String   @id
+  token                String   @unique
+  userId               String   @map("user_id")
+  expiresAt            DateTime @map("expires_at") @db.Timestamptz(3)
+  ipAddress            String?  @map("ip_address")
+  userAgent            String?  @map("user_agent")
+  activeOrganizationId String?  @map("active_organization_id")
+  impersonatedBy       String?  @map("impersonated_by")
+  createdAt            DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt            DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  @@index([userId])
+  @@index([expiresAt])
+  @@map("sessions")
+}
+
+/// better-auth-owned linked-credential table (one row per OAuth/SSO link
+/// or per password credential).
+model Account {
+  id                    String    @id
+  accountId             String    @map("account_id")
+  providerId            String    @map("provider_id")
+  userId                String    @map("user_id")
+  accessToken           String?   @map("access_token")
+  refreshToken          String?   @map("refresh_token")
+  idToken               String?   @map("id_token")
+  accessTokenExpiresAt  DateTime? @map("access_token_expires_at") @db.Timestamptz(3)
+  refreshTokenExpiresAt DateTime? @map("refresh_token_expires_at") @db.Timestamptz(3)
+  scope                 String?
+  password              String?
+  createdAt             DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt             DateTime  @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  @@unique([providerId, accountId])
+  @@index([userId])
+  @@map("accounts")
+}
+
+/// better-auth-owned ephemeral verification storage (email-verification
+/// tokens, SAML session pointers, etc.).
+model Verification {
+  id         String   @id
+  identifier String
+  value      String
+  expiresAt  DateTime @map("expires_at") @db.Timestamptz(3)
+  createdAt  DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt  DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  @@index([identifier])
+  @@map("verifications")
+}
+
+/// better-auth JWT plugin signing-key storage (RS256 key pairs for the
+/// JWKS endpoint).
+model Jwks {
+  id         String   @id
+  publicKey  String   @map("public_key")
+  privateKey String   @map("private_key")
+  createdAt  DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  @@map("jwks")
+}
+
+/// better-auth organization-plugin invitation table. Kept distinct from
+/// `UserInvite` so the admin-created invite flow (token redemption via
+/// /api/auth/invite, FK on createdByUserId, revokedAt/redeemedAt
+/// nullable-timestamp semantics) is not perturbed by better-auth's
+/// pending|accepted|rejected|canceled status column and User-FK inviterId
+/// contract.
+model Invitation {
+  id             String   @id
+  organizationId String   @map("organization_id")
+  email          String
+  role           String
+  status         String   @default("pending")
+  expiresAt      DateTime @map("expires_at") @db.Timestamptz(3)
+  inviterId      String   @map("inviter_id")
+  createdAt      DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  @@index([organizationId])
+  @@index([email])
+  @@index([inviterId])
+  @@map("invitations")
+}
+
+/// Provider-agnostic cost ledger. Every billable third-party call (LLM,
+/// voice, embedding, image-gen, future pay-per-use APIs) writes one row.
+/// Companion to OTel metrics: OTel = real-time observability with short
+/// retention, CostEvent = forever Postgres history for finance/MRR/audit.
+///
+/// PII-FREE BY POLICY. Only IDs (organization_id, user_id, source_id) and
+/// usage counters. No emails, names, prompts, or transcript content.
+///
+/// Postgres-partitioned monthly by `occurred_at` (see migration). PK is
+/// composite (id, occurred_at) because Postgres requires partition key
+/// in PK. Inserts are fire-and-forget from app code (Node + Python).
+model CostEvent {
+  id                 String   @default(cuid())
+  occurredAt         DateTime @map("occurred_at") @db.Timestamptz(3)
+  organizationId     String?  @map("organization_id")
+  userId             String?  @map("user_id")
+  /// Coarse bucket: llm | voice | tts | stt | webrtc | embedding | image_gen | api
+  serviceType        String   @map("service_type")
+  /// Vendor: openai | anthropic | elevenlabs | elevenlabs_agent | deepgram | livekit | fal | recraft | ...
+  provider           String
+  /// Vendor-specific model id where applicable (gpt-5, claude-sonnet-4-6, eleven-multilingual-v2, recraft-v3, ...).
+  model              String?
+  /// Internal taxonomy slug: interview.scoring, work_sim.scene.interaction.llm, curriculum.lesson, ...
+  /// Drives "cost per feature" rollups in the admin dashboard.
+  sourceModule       String   @map("source_module")
+  /// DB entity that triggered the cost (interview_session, simulation_session, curriculum_doc, ...).
+  /// No FK — keeps the ledger decoupled from CRUD churn; join at query time.
+  sourceType         String?  @map("source_type")
+  sourceId           String?  @map("source_id")
+  /// Billing axis: input_tokens | output_tokens | total_tokens | seconds | minutes | characters | requests | images | bytes
+  unitPrimaryType    String   @map("unit_primary_type")
+  unitPrimaryCount   Decimal  @map("unit_primary_count") @db.Decimal(20, 6)
+  /// Optional secondary axis for two-axis billing (e.g. output tokens when primary is input tokens).
+  unitSecondaryType  String?  @map("unit_secondary_type")
+  unitSecondaryCount Decimal? @map("unit_secondary_count") @db.Decimal(20, 6)
+  /// For per-call billed APIs. Defaults 1; batch emitters can roll up.
+  requestCount       Int      @default(1) @map("request_count")
+  /// Computed at emit time using the versioned pricing table. Captured here
+  /// so retroactive rate changes don't rewrite history.
+  usdAmount          Decimal  @map("usd_amount") @db.Decimal(18, 8)
+  /// Identifier of the pricing entry used (effectiveFrom date). Lets
+  /// auditors re-price retroactively without losing the original number.
+  pricingVersion     String   @map("pricing_version")
+  /// Geo-priced services (e.g. AWS regions) tag here. Null for global APIs.
+  region             String?
+  /// production | staging | dev | preview — segments dashboards by env.
+  environment        String?
+  /// Free-form additional context. MUST NOT contain PII. OK: finish_reason,
+  /// endpoint, batch_size, retry_attempt. Not OK: prompts, transcripts, names.
+  metadata           Json?
+  createdAt          DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  @@id([id, occurredAt])
+  @@index([organizationId, occurredAt])
+  @@index([userId, occurredAt])
+  @@index([provider, occurredAt])
+  @@index([sourceModule, occurredAt])
+  @@index([serviceType, occurredAt])
+  @@index([sourceType, sourceId])
+  @@index([occurredAt])
+  @@map("cost_events")
+}
+
+model CurriculumVideoCache {
+  id          String   @id @default(cuid())
+  queryHash   String   @unique @map("query_hash")
+  query       String
+  grade       Int
+  iddMode     Boolean  @map("idd_mode")
+  videoId     String   @map("video_id")
+  title       String
+  channelId   String   @map("channel_id")
+  channelName String   @map("channel_name")
+  durationSec Int      @map("duration_sec")
+  hasCaptions Boolean  @map("has_captions")
+  pickedAt    DateTime @default(now()) @map("picked_at") @db.Timestamptz(3)
+
+  @@index([videoId])
+  @@map("curriculum_video_caches")
+}
+
+model LessonVideoBlock {
+  id          String   @id @default(cuid())
+  lessonId    String   @map("lesson_id")
+  docId       String   @map("doc_id")
+  plateNodeId String   @map("plate_node_id")
+  videoId     String   @map("video_id")
+  title       String
+  channelId   String   @map("channel_id")
+  channelName String   @map("channel_name")
+  durationSec Int      @map("duration_sec")
+  /// Poly-shaped:
+  ///   - `"auto:v1"` (or other `auto:*` tag) for selector-picked videos,
+  ///   - a `User.id` for manual picks from the replace-video dialog.
+  /// Intentionally NOT a FK because the auto-tag form can't satisfy one.
+  /// Indexed for the "find my manual picks" admin query.
+  pickedBy    String   @map("picked_by")
+  pickedAt    DateTime @default(now()) @map("picked_at") @db.Timestamptz(3)
+  isAvailable Boolean  @default(true) @map("is_available")
+
+  lesson CurriculumLesson @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+  doc    CurriculumDoc    @relation(fields: [docId], references: [id], onDelete: Cascade)
+
+  @@unique([docId, plateNodeId])
+  @@index([lessonId])
+  @@index([videoId])
+  @@index([pickedBy])
+  @@map("lesson_video_blocks")
+}

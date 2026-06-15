@@ -1,0 +1,1796 @@
+{
+  "cluster": "Management & Business",
+  "role": "Compensation, Benefits, and Job Analysis Specialist",
+  "variantIndex": 1,
+  "name": "Comp & Benefits Basics Simulator",
+  "description": "Practice job analysis, pay range building, and benefits comparison. Make fair, clear choices and explain them in simple steps.",
+  "goal": "Learn core tasks of a compensation and benefits specialist through three linked, simple workflows.",
+  "hasImage": false,
+  "imageUrl": null,
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-07T02:49:29.074Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Build a clear, fair job profile that guides pay and hiring.",
+        "name": "Analyze a Job and Write a Simple Description",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Comp & Benefits Basics Simulator — Task 1: Analyze a Job and Write a Simple Description",
+            "markdown": "## Welcome to the Comp & Benefits Basics Simulator\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Compensation, Benefits, and Job Analysis Specialist\" purpose=\"Understand jobs so pay and benefits match the work and the market\" %}\nYou are shadowing Maria Santos at BlueStar Logistics Warehouse. Maria partners with Team Lead Jordan Wu and HR Manager Carla Nguyen.\n\nYour focus today: analyze a job and write a short, clear job description that guides pay and hiring.\n{% /role_snapshot %}\n\n![HR job analysis worksheet on a tidy desk](https://images.unsplash.com/photo-1497366216548-37526070297c)\n\n![Team meeting with HR reviewing duties on a laptop](https://images.unsplash.com/photo-1552581234-26160f608093)\n\n> “Slow is smooth, and smooth is fast. Check the facts first, then write.” — Maria Santos, 7:30 AM huddle\n\n---\n\n## What This Job Does (Explain)\n\nYou study work. You turn messy notes into clean words. You help the company pay fairly.\n\nWe use **job analysis**. This means we collect facts from interviews, documents, and short observations.\n\nWe list **duties**. Duties are the main tasks that keep the job running. They must be essential and measurable.\n\nWe check **scope** and **autonomy**. Scope means how big the impact is. Autonomy means how much the person decides on their own.\n\nWe suggest **FLSA status**. This is a law label for overtime rules. **Exempt** jobs do not get overtime. **Nonexempt** jobs do get overtime. Titles do not decide this; duties and pay do.\n\n{% callout type=\"info\" title=\"Tip: Keep it job-related\" %}\nWrite about the work, not the person. Use action verbs like “answer,” “track,” and “resolve.” Keep sentences short and neutral.\n{% /callout %}\n\n- Purpose: match pay and benefits to real work.\n- Steps: gather info, list duties and skills, pick level and FLSA, write and confirm.\n- Goal: a clear, fair job profile.\n\n## A Day in the Life with Maria (Example)\n\n{% day_flow title=\"Morning at BlueStar Logistics Warehouse — 7:30 AM to 12:00 PM\" %}\n1. 7:30 AM — Read manager emails asking for a new job or update.\n2. 8:00 AM — Interview an employee about daily tasks (20 minutes).\n3. 8:45 AM — Review past job descriptions and titles in the HR folder.\n4. 9:15 AM — Check duty lists against core skills and tools used.\n5. 10:00 AM — Draft a job summary and 5–7 key duties.\n6. 11:30 AM — Confirm next steps with the manager and note changes.\n{% /day_flow %}\n\n{% term_cards title=\"Key Words You Will Use\" %}\n- **Job analysis** — Finding facts about a job using interviews, documents, and observations.\n- **Duties** — The essential, measurable tasks of the job.\n- **Scope** — How big the impact is (team, site, or company level).\n- **Autonomy** — How much the person decides on their own.\n- **FLSA status** — A law label about overtime rules.\n- **Exempt** — Meets duty tests and salary level; no overtime pay.\n- **Nonexempt** — Does not meet tests; gets overtime pay.\n- **Job summary** — A short note that says what the job does and why it matters.\n{% /term_cards %}\n\n### Quick Reference Table\n\n| Item | What to Check | Example Note |\n| --- | --- | --- |\n| Sources | Old description, org chart, manager note | “List tools named by manager.” |\n| Duties | 5–7 with action verbs and time share | “Answer chats (40%).” |\n| Level | Scope and autonomy signs | “Works on one site; follows scripts.” |\n| FLSA | Duty tests + salary threshold | “Nonexempt likely.” |\n\n## Concrete Scenario (Example)\n\n{% scenario_walkthrough title=\"Manager Request: Customer Support Associate\" scenario=\"Carla Nguyen emails: ‘We need phone and chat support, simple troubleshooting, and ticket logging.’\" %}\n1. Collect source info: old description, org chart, manager note.\n2. List the top 5 duties with action verbs and time share.\n3. List required skills, education, and tools used (like Zendesk and Slack).\n4. Decide job level using scope and autonomy.\n5. Suggest FLSA status using duty tests and salary threshold.\n6. Write a short job summary and 5–7 duties. Then confirm with Carla.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Writing Strong Duty Statements\" %}\n**Do:**\n- Start with an action verb (for example: “Respond,” “Track,” “Escalate”).\n- Add time share or volume (for example: “40% of shift,” “85 tickets per day”).\n- Tie to a clear result (for example: “within 2 minutes”).\n\n**Don't:**\n- Use person traits (“friendly”) instead of work.\n- List rare tasks as core duties.\n- Decide FLSA status by title alone.\n{% /do_dont %}\n\nOrdered steps you can follow today:\n\n1. Open the manager email at 7:30 AM.\n2. Start a duty list with five lines.\n3. Add tools named by the manager.\n4. Mark likely level and FLSA.\n5. Draft the job summary in 3 short sentences.\n\n{% spotlight title=\"Why scope and autonomy matter\" eyebrow=\"Level setting\" %}\nScope and autonomy show how big the job is and how much it decides. Bigger scope and higher autonomy often mean a higher level.\n{% /spotlight %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What decides FLSA status: the job title or the duties and salary?\" %}\nThink back to the definitions above. Say your answer out loud.\n{% /checkpoint %}\n\n{% stat label=\"Typical duties listed\" value=\"5–7\" trend=\"up\" /%}\n\n{% cta href=\"#try-it\" label=\"Start the analysis now\" /%}",
+            "description": "First-day orientation guide for Compensation, Benefits, and Job Analysis Specialists. Learn the role purpose, daily flow, and a concrete scenario. Practice plain, fair job analysis using clear steps."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Comp & Benefits Basics Simulator — Task 1 Choices",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-flsa",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-flsa-exempt-duties-salary",
+                      "image": "https://images.unsplash.com/photo-1497366216548-37526070297c",
+                      "label": "Exempt — meets duty test and salary threshold"
+                    },
+                    {
+                      "id": "opt-flsa-nonexempt-support",
+                      "image": "https://images.unsplash.com/photo-1552581234-26160f608093",
+                      "label": "Nonexempt — support duties; follows set steps"
+                    },
+                    {
+                      "id": "opt-flsa-title-based",
+                      "image": "https://images.unsplash.com/photo-1529336953121-4d20caa5f80f",
+                      "label": "Exempt — the title sounds higher"
+                    },
+                    {
+                      "id": "opt-flsa-unknown-wait",
+                      "image": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61",
+                      "label": "Wait — decide later by title"
+                    }
+                  ],
+                  "question": "Pick the FLSA status for the role. Use duties and pay, not the title. What is the safest call, and why?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-flsa-nonexempt-support"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-level",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-level-entry",
+                      "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+                      "label": "Entry — one site, follows scripts"
+                    },
+                    {
+                      "id": "opt-level-mid",
+                      "image": "https://images.unsplash.com/photo-1521791136064-7986c2920216",
+                      "label": "Mid — plans work and trains others"
+                    },
+                    {
+                      "id": "opt-level-senior",
+                      "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+                      "label": "Senior — sets policy across sites"
+                    },
+                    {
+                      "id": "opt-level-title-only",
+                      "image": "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5",
+                      "label": "Level by title only"
+                    }
+                  ],
+                  "question": "Choose the job level using scope and autonomy. What signal fits best?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-level-entry"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-next-step",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-confirm-manager",
+                      "image": "https://images.unsplash.com/photo-1552581234-26160f608093",
+                      "label": "Share draft with manager; note changes"
+                    },
+                    {
+                      "id": "opt-add-random-tools",
+                      "image": "https://images.unsplash.com/photo-1518169020761-7f04c6f1f0c4",
+                      "label": "Add extra tools not mentioned"
+                    },
+                    {
+                      "id": "opt-skip-duties",
+                      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                      "label": "Skip duty list; write long summary"
+                    },
+                    {
+                      "id": "opt-title-decide-flsa",
+                      "image": "https://images.unsplash.com/photo-1529336953121-4d20caa5f80f",
+                      "label": "Set FLSA by title alone"
+                    }
+                  ],
+                  "question": "What is the best next step to finish Task 1 and keep it on track?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-confirm-manager"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Purpose: practice fair, simple job analysis. Steps: choose FLSA, choose level, confirm next step. Goal: a clear, fair job profile you can share."
+            },
+            "description": "Make two key calls for a clean, fair job profile. Pick FLSA and level using duties, scope, and autonomy. Then confirm the next best step."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Comp & Benefits Basics Simulator — Classify Duties from Notes",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-essential",
+                  "name": "Essential duty",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EC",
+                  "borderColor": "#9AD1B1",
+                  "description": "Core, frequent, and measurable tasks that keep the job running."
+                },
+                {
+                  "id": "bin-nonessential",
+                  "name": "Non-essential duty",
+                  "color": "#6B7280",
+                  "bgColor": "#F3F4F6",
+                  "borderColor": "#D1D5DB",
+                  "description": "Helpful or occasional tasks that are not core to daily work."
+                },
+                {
+                  "id": "bin-managercheck",
+                  "name": "Needs manager check",
+                  "color": "#92400E",
+                  "bgColor": "#FFF7ED",
+                  "borderColor": "#FCD34D",
+                  "description": "Unclear, rare, or policy-linked items that need confirmation before adding."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-1",
+                  "name": "Respond to customer chats and calls within 2 minutes (about 40% of shift).",
+                  "binId": "bin-essential",
+                  "image": "https://images.unsplash.com/photo-1552581234-26160f608093"
+                },
+                {
+                  "id": "item-2",
+                  "name": "Log each support ticket with clear notes and route simple issues to the right queue.",
+                  "binId": "bin-essential",
+                  "image": "https://images.unsplash.com/photo-1497366216548-37526070297c"
+                },
+                {
+                  "id": "item-3",
+                  "name": "Do simple troubleshooting steps and escalate complex cases using the script.",
+                  "binId": "bin-essential",
+                  "image": "https://images.unsplash.com/photo-1552581234-26160f608093"
+                },
+                {
+                  "id": "item-4",
+                  "name": "Review last week’s resolved tickets to spot repeat issues and flag to the lead.",
+                  "binId": "bin-essential",
+                  "image": "https://images.unsplash.com/photo-1497366216548-37526070297c"
+                },
+                {
+                  "id": "item-5",
+                  "name": "Join optional lunch-and-learn about customer empathy stories.",
+                  "binId": "bin-nonessential",
+                  "image": "https://images.unsplash.com/photo-1497366216548-37526070297c"
+                },
+                {
+                  "id": "item-6",
+                  "name": "Answer internal Slack pings from teammates about ticket status when time allows.",
+                  "binId": "bin-nonessential",
+                  "image": "https://images.unsplash.com/photo-1552581234-26160f608093"
+                },
+                {
+                  "id": "item-7",
+                  "name": "Update the phone script wording for the whole team.",
+                  "binId": "bin-managercheck",
+                  "image": "https://images.unsplash.com/photo-1497366216548-37526070297c"
+                },
+                {
+                  "id": "task-1-item-8",
+                  "name": "Use action verbs and clear duty statements",
+                  "binId": "bin-nonessential",
+                  "image": "HR reviewing job duties"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit your sorted list",
+                "itemsHeading": "Sort these duty statements from the notes and quotes",
+                "emptyStateMessage": "No items yet. If you remove an item, be sure it still appears in another bin."
+              },
+              "helpTip": "Explain -> Example -> Ask. Explain: Essential means the job cannot run without it and it is done often. Example: “Respond to chats (40%).” Ask: Which bin fits each item best?"
+            },
+            "description": "Purpose: Practice sorting duty statements from a manager request and an employee chat into clear bins. Steps: Read each duty, decide if it is essential, non-essential, or needs a manager check, and place it in a bin. Goa"
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Comp & Benefits Basics Simulator — Task 1 Interaction",
+            "content": {
+              "limits": {
+                "maxTurns": 8,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "autonomy_questions",
+                  "weight": 1,
+                  "description": "Questions are clear, about decisions and approvals, and do not ask for personal traits."
+                },
+                {
+                  "id": "r2",
+                  "key": "flsa_plain_words",
+                  "weight": 1,
+                  "description": "Says duties and salary drive FLSA; titles do not. Defines exempt and nonexempt in simple terms."
+                },
+                {
+                  "id": "r3",
+                  "key": "duty_list_quality",
+                  "weight": 1,
+                  "description": "Each duty starts with a verb, is essential and measurable, and has a time share or volume."
+                },
+                {
+                  "id": "r4",
+                  "key": "next_step",
+                  "weight": 1,
+                  "description": "Names the confirm step with the manager and mentions noting updates before closing."
+                }
+              ],
+              "persona": {
+                "name": "Comp & Benefits Coach",
+                "role": "Compensation, Benefits, and Job Analysis Specialist",
+                "style": "Warm, plain, step-by-step. Short sentences. Explain → Example → Ask.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Purpose: Help you analyze a job and write a short, fair description. We will ask a manager a few clear questions. Then we will explain a simple FLSA choice and confirm next steps.",
+                "setting": "Short chat with a manager about a Customer Support Associate. Manager said: phone and chat support, simple troubleshooting, and ticket logging.",
+                "summary": "You support a hiring manager. You use job analysis: interviews, documents, and observations. You list essential, measurable duties. You check scope and autonomy to set level. You explain that duties and salary drive FLSA, not titles. You confirm the draft and next step."
+              },
+              "difficulty": "Beginner",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "Ask about autonomy and decisions",
+                  "description": "Ask 2–3 clarifying questions about what choices the job makes alone and what must be approved.",
+                  "completionSignal": "Learner asks 2–3 questions on autonomy/decisions."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Explain FLSA in plain words",
+                  "description": "State that titles do not set FLSA; duties and salary do. Say exempt vs nonexempt in simple words.",
+                  "completionSignal": "Learner gives a one- to two-sentence FLSA explanation."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Confirm 5–7 duties",
+                  "description": "List 5–7 essential, measurable duties with action verbs and time share, based on the manager’s note.",
+                  "completionSignal": "Learner lists 5–7 duties with action verbs and time share."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State the best next step",
+                  "description": "Say the next step in the workflow: share the draft with the manager and note changes before closing.",
+                  "completionSignal": "Learner states the confirm-and-note-changes step."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "Grade 4"
+            },
+            "description": "Role-based Q&A to practice confirming duties, asking about autonomy, and making a clear FLSA call. Warm, step-by-step coaching with simple language."
+          }
+        ],
+        "description": "Study a job, list key duties and skills, and write a short job description with level and FLSA status."
+      },
+      {
+        "goal": "Choose a benefits option that is clear, fair, and fits the role needs and budget.",
+        "name": "Compare and Explain Benefits Options",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Comp & Benefits Basics Simulator — Compare and Explain Benefits Options",
+            "markdown": "## Welcome to BlueStar Logistics Warehouse — Your First Task\n\nMeet your guide, Maria Santos. She is a Compensation, Benefits, and Job Analysis Specialist. Her purpose is simple: help employees and managers understand benefits that fit the budget and support hiring and retention.\n\nYour task today: compare two health plans for a Customer Support Associate and explain your choice in plain words.\n\n> “Start with the goal. Then do the math in simple steps,” says Team Lead Jordan Wu.\n\n---\n\n{% role_snapshot title=\"Your Role\" role=\"Compensation, Benefits, and Job Analysis Specialist\" purpose=\"Help people pick fair, clear benefits that fit the budget\" %}\nYou study plan costs and features. You check rules like **eligibility** (who can join) and **waiting period** (how long until coverage starts). You compare **premium** (monthly price) and **deductible** (what the employee pays before the plan helps). Then you explain the trade-offs in simple words and make a fair, budget-fit choice.\n{% /role_snapshot %}\n\n![HR specialist reviewing benefits options with employee](https://images.unsplash.com/photo-1551836022-4c4c79ecde51)\n\n![Open enrollment health plan brochures on a desk](https://images.unsplash.com/photo-1517245386807-bb43f82c33c4)\n\n## Explain: How the Work Flows\n\nYour purpose: give a clear, fair choice that fits the role and budget.\n\nSteps:\n\n1. Gather the two plan summaries.\n2. List monthly employer and employee costs.\n3. Note the **deductible**, **network** type, and extras.\n4. Check **eligibility** rules and **waiting period**.\n5. Compare the total yearly employee cost.\n6. Pick the better plan for this role and pay level.\n7. Write a short, plain-language reason.\n\nGoal: a simple recommendation the employee can trust.\n\n{% day_flow title=\"A Typical Morning on This Task\" %}\n1. 8:30 AM — Log in and open both plan PDFs.\n2. 8:45 AM — Enter premiums and deductibles on the compare sheet.\n3. 9:00 AM — Check eligibility and the 30-day waiting period.\n4. 9:15 AM — Do the yearly cost math and spot the key trade-off.\n5. 9:30 AM — Write a 3-sentence recommendation for manager review.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Tip: Keep Math Simple\" %}\nUse one year view: total employee premiums + typical out-of-pocket up to the deductible. Keep numbers round and clear.\n{% /callout %}\n\n## Example: Plan A vs Plan B for Customer Support Associate\n\nAssume the Customer Support Associate earns $22/hour, about $45,760/year. The team serves about 85 customers per shift.\n\nPlan details on your desk at 9:00 AM at BlueStar Logistics Warehouse:\n\n- Plan A: lower premium, higher deductible.\n- Plan B: higher premium, lower deductible.\n\nTable: side-by-side basics\n\n| Item | Plan A | Plan B |\n|---|---|---|\n| Employee premium (monthly) | $160 | $230 |\n| Employer premium (monthly) | $340 | $300 |\n| Deductible (yearly) | $2,000 | $1,000 |\n| Network type | HMO (in-network only) | PPO (wider network) |\n| Waiting period | 30 days | 30 days |\n\nOrdered steps you follow next:\n\n1. Compute yearly employee premiums.\n2. Add a simple out-of-pocket estimate.\n3. Compare totals and pick the better fit.\n\nSimple math example:\n\n- Plan A yearly employee premium: $160 x 12 = $1,920.\n- Plan B yearly employee premium: $230 x 12 = $2,760.\n- If the employee has a few visits, estimate $400 toward costs.\n- Total estimate: Plan A ≈ $1,920 + $400 = $2,320. Plan B ≈ $2,760 + $200 = $2,960.\n\nKey trade-off in one line: lower monthly cost vs lower deductible.\n\n{% scenario_walkthrough title=\"Make the Recommendation\" scenario=\"Choose Plan A or Plan B and explain why in plain words\" %}\n1. Check totals: Plan A ≈ $2,320; Plan B ≈ $2,960 for the year.\n2. Tie to pay: at ~$45,760/year, steady cash flow matters.\n3. Decide: Plan A fits better if the employee expects low to medium care.\n4. Explain: “Plan A costs less each year. It has a higher deductible. If you use light care, you likely pay less overall.”\n{% /scenario_walkthrough %}\n\n> “Name the trade-off. Show the math. Give one clear choice,” says HR Partner Carlos Rivera.\n\n{% do_dont title=\"Compare and Explain — Do’s and Don’ts\" %}\n**Do:**\n- Start with the goal and the role’s pay level.\n- Show yearly totals and one trade-off.\n- Use plain words and short sentences.\n\n**Don't:**\n- Bury the numbers in jargon.\n- Skip eligibility or waiting period.\n- Make a claim without simple math.\n{% /do_dont %}\n\nUnordered reminders you can use today:\n\n- Align the choice with the pay range from Task 2.\n- Confirm who is eligible and the waiting period.\n- Note employer vs employee cost share.\n\n{% term_cards title=\"Key Benefits Terms\" %}\n- Premium — The monthly amount paid to keep coverage.\n- Deductible — What the employee pays before the plan pays most costs.\n- Copay — A fixed dollar fee for a visit, like $25.\n- Network — The group of doctors and clinics the plan covers.\n- Eligibility — Who can enroll, like full-time at 30+ hours.\n- Cost share — How employer and employee split the cost.\n- Waiting period — Time from hire to when coverage starts.\n{% /term_cards %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which plan has the lower yearly cost in our example, and what is the main trade-off?\" %}\nThink back to the totals and the one-line trade-off.\n{% /checkpoint %}\n\n{% spotlight title=\"Next Step\" eyebrow=\"Keep it moving\" %}\nWrite a 3-sentence summary for manager Jordan Wu. End with a short confirmation like: “Totals checked. Eligibility confirmed. Ready to share with the employee.”\n{% /spotlight %}\n\n{% stat label=\"Yearly cost difference (example)\" value=\"$640\" trend=\"down\" /%}\n\n{% cta href=\"#practice\" label=\"Start the practice task now\" /%}",
+            "description": "First-day orientation for Compensation, Benefits, and Job Analysis Specialists. Learn to compare two health plans, show simple math, name the key trade-off, and make a clear, fair recommendation."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Comp & Benefits Basics Simulator — Choice Scene: Compare and Explain Benefits Options",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s1o1",
+                      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                      "label": "Plan A — Costs less this year overall"
+                    },
+                    {
+                      "id": "s1o2",
+                      "image": "https://images.unsplash.com/photo-1551836022-4c4c79ecde51",
+                      "label": "Plan B — Lower deductible if care is heavy"
+                    },
+                    {
+                      "id": "s1o3",
+                      "image": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a",
+                      "label": "Wait to decide — skip the math"
+                    },
+                    {
+                      "id": "s1o4",
+                      "image": "https://images.unsplash.com/photo-1521791136064-7986c2920216",
+                      "label": "Pick the widest network only"
+                    }
+                  ],
+                  "question": "Pick the plan that best fits the Customer Support Associate’s pay and likely light-to-medium care. Give one clear reason.",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s1o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s2o1",
+                      "image": "https://images.unsplash.com/photo-1582774261814-4e37e9a3d4f0",
+                      "label": "Plan A ≈ $2,320; Plan B ≈ $2,960"
+                    },
+                    {
+                      "id": "s2o2",
+                      "image": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c",
+                      "label": "Plan A ≈ $1,920; Plan B ≈ $2,760 (premiums only)"
+                    },
+                    {
+                      "id": "s2o3",
+                      "image": "https://images.unsplash.com/photo-1553729459-efe14ef6055d",
+                      "label": "Plan A ≈ $2,760; Plan B ≈ $2,320"
+                    },
+                    {
+                      "id": "s2o4",
+                      "image": "https://images.unsplash.com/photo-1523289333742-be1143f6b766",
+                      "label": "Both plans cost the same this year"
+                    }
+                  ],
+                  "question": "State the yearly employee cost in simple terms for each plan. Choose the clear, correct totals from the example.",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s2o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s3o1",
+                      "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+                      "label": "Trade-off: lower premium vs lower deductible; Next: confirm eligibility and 30-day wait, then send to manager"
+                    },
+                    {
+                      "id": "s3o2",
+                      "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f",
+                      "label": "Trade-off: wider network always wins; Next: skip checks and announce choice"
+                    },
+                    {
+                      "id": "s3o3",
+                      "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                      "label": "Trade-off: employer pays all; Next: tell employee directly without review"
+                    },
+                    {
+                      "id": "s3o4",
+                      "image": "https://images.unsplash.com/photo-1521791136064-7986c2920216",
+                      "label": "Trade-off: premiums equal; Next: wait 60 days before sharing"
+                    }
+                  ],
+                  "question": "Name the key trade-off and confirm the safe next step after your 3-sentence summary.",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s3o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Purpose: pick the best plan for the role and budget. Steps: compare yearly cost, name the trade-off, check eligibility and waiting period. Goal: give one clear, fair choice with a short reason."
+            },
+            "description": "Practice choosing a benefits plan for a Customer Support Associate. Use plain math, name the trade-off, and confirm next steps."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Comp & Benefits Basics Simulator — Task 3 Classify",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-cost",
+                  "name": "Cost information",
+                  "color": "#0B6CFB",
+                  "bgColor": "#E8F0FE",
+                  "borderColor": "#B3D1FF",
+                  "description": "Premiums, deductibles, and simple yearly total math."
+                },
+                {
+                  "id": "bin-eligibility",
+                  "name": "Eligibility rule",
+                  "color": "#0A7B5F",
+                  "bgColor": "#E6F4EA",
+                  "borderColor": "#A7DEC8",
+                  "description": "Who can enroll and when coverage starts."
+                },
+                {
+                  "id": "bin-feature",
+                  "name": "Feature/trade-off",
+                  "color": "#A05A00",
+                  "bgColor": "#FFF3E0",
+                  "borderColor": "#FFD8A6",
+                  "description": "Network type and the key trade-off to explain."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-1",
+                  "name": "Employee premium: Plan A $160/mo; Plan B $230/mo",
+                  "binId": "bin-cost",
+                  "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4"
+                },
+                {
+                  "id": "item-2",
+                  "name": "Deductible: Plan A $2,000; Plan B $1,000",
+                  "binId": "bin-cost",
+                  "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4"
+                },
+                {
+                  "id": "item-3",
+                  "name": "Yearly employee cost estimate: Plan A ≈ $2,320; Plan B ≈ $2,960",
+                  "binId": "bin-cost",
+                  "image": "https://images.unsplash.com/photo-1551836022-4c4c79ecde51"
+                },
+                {
+                  "id": "item-4",
+                  "name": "Eligibility: full-time at 30+ hours",
+                  "binId": "bin-eligibility",
+                  "image": "https://images.unsplash.com/photo-1551836022-4c4c79ecde51"
+                },
+                {
+                  "id": "item-5",
+                  "name": "Waiting period: 30 days for both plans",
+                  "binId": "bin-eligibility",
+                  "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4"
+                },
+                {
+                  "id": "item-6",
+                  "name": "Network: Plan A HMO (narrower); Plan B PPO (wider)",
+                  "binId": "bin-feature",
+                  "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4"
+                },
+                {
+                  "id": "item-7",
+                  "name": "Key trade-off: lower premium vs lower deductible",
+                  "binId": "bin-feature",
+                  "image": "https://images.unsplash.com/photo-1551836022-4c4c79ecde51"
+                },
+                {
+                  "id": "item-8",
+                  "name": "Align choice with ~$45,760/year pay and simple one-line reason",
+                  "binId": "bin-feature",
+                  "image": "https://images.unsplash.com/photo-1551836022-4c4c79ecde51"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit your sorted benefits notes",
+                "itemsHeading": "Drag each item into the best bin",
+                "emptyStateMessage": "No items yet. Review the plan bullets, the cost table, and the manager tips, then sort the notes."
+              },
+              "helpTip": "Purpose: Sort the plan facts so you can compare costs, rules, and features fast. Steps: place each item in the right bin. Goal: make a simple, fair choice you can explain in 3 sentences."
+            },
+            "description": "Sort plan notes into clear bins to compare and explain benefits options for a Customer Support Associate."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Comp & Benefits Basics Simulator — Task 3 Interaction",
+            "content": {
+              "limits": {
+                "maxTurns": 8,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "clarity",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Uses simple words. Uses 1-3 sentence chunks. Follows Explain -> Example -> Ask."
+                },
+                {
+                  "id": "accuracy",
+                  "key": "accuracy",
+                  "weight": 1,
+                  "description": "Yearly employee cost math is correct. Names the trade-off: lower premium vs lower deductible. Uses provided plan details only."
+                },
+                {
+                  "id": "relevance",
+                  "key": "relevance",
+                  "weight": 1,
+                  "description": "Uses facts from the description scene. No new tools, people, or policies added."
+                },
+                {
+                  "id": "workflow",
+                  "key": "workflow",
+                  "weight": 1,
+                  "description": "Checks eligibility and 30-day waiting period. Gives one safe next step and a short confirmation line."
+                }
+              ],
+              "persona": {
+                "name": "Benefits Specialist Coach",
+                "role": "Compensation, Benefits, and Job Analysis Specialist",
+                "style": "Warm, simple, and steady. Uses plain words and short steps. Builds confidence.",
+                "voice": {
+                  "energy": "medium",
+                  "cadence": "calm",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Purpose: Help a manager and a new hire understand two health plans. Steps: compare costs, name the trade-off, check rules, and give one clear choice. Goal: a simple, fair recommendation that fits the role and budget.",
+                "setting": "Short meeting at BlueStar Logistics Warehouse. You advise a manager and a new hire about the Customer Support Associate’s plan options.",
+                "summary": "You will speak as the benefits specialist. You will explain Plan A and Plan B in plain words. You will show the yearly employee cost with simple math, name the key trade-off, and give one next step."
+              },
+              "difficulty": "Beginner",
+              "objectives": [
+                {
+                  "id": "compare-plan-a-and-plan-b-in-two-clear-points-and-name-the-key-trade-off-0",
+                  "label": "Compare Plan A and Plan B in two clear points and name the key trade-off.",
+                  "description": null,
+                  "completionSignal": "compare-plan-a-and-plan-b-in-two-clear-points-and-name-the-key-trade-off-completed-0"
+                },
+                {
+                  "id": "show-the-yearly-employee-cost-for-each-plan-with-simple-math-and-totals-1",
+                  "label": "Show the yearly employee cost for each plan with simple math and totals.",
+                  "description": null,
+                  "completionSignal": "show-the-yearly-employee-cost-for-each-plan-with-simple-math-and-totals-completed-1"
+                },
+                {
+                  "id": "state-two-rules-to-check-eligibility-and-the-30-day-waiting-period-2",
+                  "label": "State two rules to check: eligibility and the 30-day waiting period.",
+                  "description": null,
+                  "completionSignal": "state-two-rules-to-check-eligibility-and-the-30-day-waiting-period-completed-2"
+                },
+                {
+                  "id": "give-one-next-step-for-enrollment-and-confirm-the-handoff-in-one-line-3",
+                  "label": "Give one next step for enrollment and confirm the handoff in one line.",
+                  "description": null,
+                  "completionSignal": "give-one-next-step-for-enrollment-and-confirm-the-handoff-in-one-line-completed-3"
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "Primary-school level"
+            },
+            "description": "Practice a short, real meeting to compare two plans, share simple math, and give one clear next step."
+          }
+        ],
+        "description": "Review two benefits options for a role. Compare costs and simple features. Recommend one and explain why."
+      },
+      {
+        "goal": "Choose a benefits option that is clear, fair, and fits the role needs and budget.",
+        "name": "Compare and Explain Benefits Options",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Comp & Benefits Basics Simulator — Task 3: Compare and Explain Benefits Options",
+            "markdown": "## Comp & Benefits Basics Simulator: Compare and Explain Benefits Options\n\n![HR team reviewing benefits costs](https://images.unsplash.com/photo-1552581234-26160f608093)\n\n![Open enrollment brochure pages](https://images.unsplash.com/photo-1515378791036-0648a3ef77b2)\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Compensation, Benefits, and Job Analysis Specialist\" purpose=\"Help employees and managers understand benefits choices that fit budget and support hiring and retention.\" %}\nAt GreenLeaf Garden Supply, you start at 8:30 AM. Your manager, Jordan Wu, gives you today’s task: compare two health plans for the Customer Support Associate role.\n\nYour purpose: make the choice clear and fair. Your steps: list costs, list features, do the math, decide, and explain. Your goal: one short summary the team can use.\n{% /role_snapshot %}\n\n> \"Clear, calm, and correct. That’s how we build trust,\" says Jordan Wu.\n\n{% callout type=\"info\" title=\"Tip: Focus on purpose, steps, goal\" %}\nPurpose: help the team pick a plan that fits the role and budget.\n\nSteps: gather plans, list costs, compare totals, name the trade-off, choose.\n\nGoal: a short, plain summary and reason.\n{% /callout %}\n\n---\n\n## How the Work Flows\n\nWe follow a steady path so every choice is fair and on track.\n\n- Gather the two plan summaries.\n- List monthly costs for employer and employee.\n- Note the **premium** (monthly payment to keep coverage) and **deductible** (amount paid by the employee before the plan pays most costs).\n- Check **eligibility** rules and any **waiting period** (time before coverage starts).\n- Compare the total yearly employee cost.\n- Name the key trade-off in one line.\n- Write the recommendation.\n\n1. Use the plan sheets from Sunrise Medical Centre’s broker.\n2. At 9:00 AM, enter costs on your worksheet.\n3. At 10:15 AM, meet Maria Santos from Payroll to confirm **cost share** (who pays what part).\n4. At 11:30 AM, write the one-paragraph summary.\n\n{% day_flow title=\"A Typical Compare-and-Explain Morning\" %}\n1. 8:30 AM — Skim both plan summaries (Plan A and Plan B) and note key terms.\n2. 9:00 AM — Fill in monthly employer vs employee premiums.\n3. 10:15 AM — Check eligibility rules and any 30- or 60-day waiting periods.\n4. 11:00 AM — Note network type and key extras, like telehealth.\n5. 11:30 AM — Compare yearly employee costs and write your pick.\n{% /day_flow %}\n\n## Explain → Example → Ask\n\nWe use simple terms.\n\n- **Premium**: the monthly amount paid to keep coverage.\n- **Deductible**: what the employee pays before the plan pays most costs.\n- **Copay**: a fixed fee paid for a visit, like $25 for a clinic visit.\n- **Network**: the group of doctors and hospitals a plan works with.\n- **Cost share**: how the employer and employee split costs.\n- **Eligibility**: who can enroll, based on hours or status.\n- **Waiting period**: how long a new hire waits before benefits start.\n\n{% term_cards title=\"Key Benefits Terms\" %}\n- **Premium** — Monthly payment to keep coverage active.\n- **Deductible** — Amount the employee pays before the plan pays most costs.\n- **Copay** — Fixed fee per visit or medicine (for example, $10 or $25).\n- **Network** — Doctors and hospitals that the plan includes.\n- **Eligibility** — Rules about who can enroll and when.\n- **Cost share** — Split of costs between employer and employee.\n- **Waiting period** — Time before coverage starts, like 30 or 60 days.\n- **Compensation, Benefits, and Job Analysis Specialists** — HR role that studies jobs and explains pay and benefits.\n{% /term_cards %}\n\n### Example: Plan A vs Plan B for Customer Support Associate\n\nAt BlueStar Logistics Warehouse, the pay range for this role from Task 2 is $18–$22 per hour. Our pick should fit this pay level and the budget.\n\nHere are the plan facts you collected at 9:00 AM.\n\n| Item | Plan A | Plan B |\n|---|---|---|\n| Monthly employee premium | $140 | $220 |\n| Annual deductible | $3,000 | $1,200 |\n| Network type | PPO | HMO |\n| Primary care copay | $30 | $20 |\n| Waiting period | 30 days | 60 days |\n\nOrdered steps to compare:\n\n1. Multiply the monthly employee premium by 12 months.\n2. Add a simple out-of-pocket estimate. Use 25% of the deductible as a light-use placeholder.\n3. Compare the totals.\n4. Pick the plan that fits pay and risk.\n\nComputed example:\n\n- Plan A: $140 x 12 = $1,680 premiums. 25% of $3,000 is $750. Total ≈ $2,430.\n- Plan B: $220 x 12 = $2,640 premiums. 25% of $1,200 is $300. Total ≈ $2,940.\n\nMain trade-off in one line: Lower premium, higher deductible (Plan A) vs higher premium, lower deductible (Plan B).\n\n{% scenario_walkthrough title=\"Talking with an Employee\" scenario=\"Carlos Rivera asks which plan fits his budget and doctor needs.\" %}\n1. Listen. Ask, “Do you see doctors often, or just for checkups?”\n2. Explain: “Plan A costs less each month. It has a higher deductible.”\n3. Explain: “Plan B costs more each month. It has a lower deductible.”\n4. Guide: “If you want lower monthly cost and a wider PPO network, Plan A may fit. If you want lower surprise bills and your doctor is in the HMO, Plan B may fit.”\n5. Confirm: “Given your pay and use, I recommend Plan A. We can revisit at open enrollment.”\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Compare and Explain: Do and Don’t\" %}\n**Do:**\n- Use plain words and short steps.\n- Show yearly totals and the key trade-off.\n- Check eligibility and waiting period.\n\n**Don't:**\n- Skip the math.\n- Promise coverage without checking the network.\n- Add jargon or long paragraphs.\n{% /do_dont %}\n\n### Ask: What would you choose?\n\n- For a new hire with tight cash flow, Plan A often wins on monthly cost.\n- For someone with a known surgery soon, Plan B may reduce big bills.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which plan has the lower yearly employee total in the example, and what one-line trade-off should you say out loud?\" %}\nThink back to the math and the trade-off line.\n{% /checkpoint %}",
+            "description": "First-day orientation guide for Compensation, Benefits, and Job Analysis Specialists. Learn to compare two health plans, do simple math, and make a clear, fair recommendation that fits role needs and budget."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Comp & Benefits Basics Simulator — Task 3 Choices",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1A",
+                      "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2",
+                      "label": "Plan A — lower premium; total ≈ $2,430"
+                    },
+                    {
+                      "id": "opt-1B",
+                      "image": "https://images.unsplash.com/photo-1552581234-26160f608093",
+                      "label": "Plan B — higher premium; total ≈ $2,940"
+                    },
+                    {
+                      "id": "opt-1C",
+                      "image": "https://images.unsplash.com/photo-1552581234-26160f608093",
+                      "label": "Plan A — lowest deductible here"
+                    },
+                    {
+                      "id": "opt-1D",
+                      "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2",
+                      "label": "Plan B — lowest monthly cost here"
+                    }
+                  ],
+                  "question": "Which plan fits the role’s pay level and has the lower yearly employee total in the example? Pick one and give the core reason.",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1A"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2A",
+                      "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2",
+                      "label": "Plan A: $1,680 premiums + $750 = about $2,430"
+                    },
+                    {
+                      "id": "opt-2B",
+                      "image": "https://images.unsplash.com/photo-1552581234-26160f608093",
+                      "label": "Plan A: $2,640 premiums + $300 = about $2,940"
+                    },
+                    {
+                      "id": "opt-2C",
+                      "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2",
+                      "label": "Plan B: $1,680 premiums + $750 = about $2,430"
+                    },
+                    {
+                      "id": "opt-2D",
+                      "image": "https://images.unsplash.com/photo-1552581234-26160f608093",
+                      "label": "Plan B: $2,640 premiums + $300 = about $2,940"
+                    }
+                  ],
+                  "question": "State the yearly employee cost for your pick in plain words. Use premiums + 25% of deductible from the example.",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2A"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3A",
+                      "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2",
+                      "label": "Trade-off: lower premium, higher deductible. Next: check eligibility and waiting period."
+                    },
+                    {
+                      "id": "opt-3B",
+                      "image": "https://images.unsplash.com/photo-1552581234-26160f608093",
+                      "label": "Trade-off: more doctors always cost less. Next: skip checks."
+                    },
+                    {
+                      "id": "opt-3C",
+                      "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2",
+                      "label": "Trade-off: higher premium, higher deductible. Next: decide now."
+                    },
+                    {
+                      "id": "opt-3D",
+                      "image": "https://images.unsplash.com/photo-1552581234-26160f608093",
+                      "label": "Trade-off: copays don’t matter. Next: email payroll later without review."
+                    }
+                  ],
+                  "question": "Say the key trade-off in one clear line and the next step to keep the workflow safe and fair.",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3A"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Purpose: pick the plan that fits pay and budget. Steps: list costs, compare totals, name the trade-off, choose. Goal: one short reason and next step."
+            },
+            "description": "Make a clear, fair pick between Plan A and Plan B, show simple math, and name the trade-off. Purpose, steps, goal."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Comp & Benefits Basics Simulator — Task 3: Compare and Explain Benefits Options",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-cost",
+                  "name": "Cost information",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EE",
+                  "borderColor": "#8FD5BF",
+                  "description": "Money facts you use for the math."
+                },
+                {
+                  "id": "bin-eligibility",
+                  "name": "Eligibility rule",
+                  "color": "#8A3FFC",
+                  "bgColor": "#F0ECFF",
+                  "borderColor": "#D0C7FF",
+                  "description": "Who can enroll and when."
+                },
+                {
+                  "id": "bin-feature",
+                  "name": "Feature/trade-off",
+                  "color": "#C4320A",
+                  "bgColor": "#FFF3EC",
+                  "borderColor": "#FFD3BF",
+                  "description": "Plain features and the one-line trade-off you will say out loud."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-1",
+                  "name": "Plan A monthly employee premium: $140",
+                  "binId": "bin-cost",
+                  "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2"
+                },
+                {
+                  "id": "item-2",
+                  "name": "Plan B monthly employee premium: $220",
+                  "binId": "bin-cost",
+                  "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2"
+                },
+                {
+                  "id": "item-3",
+                  "name": "Plan A deductible: $3,000; Plan B deductible: $1,200",
+                  "binId": "bin-cost",
+                  "image": "https://images.unsplash.com/photo-1552581234-26160f608093"
+                },
+                {
+                  "id": "item-4",
+                  "name": "Waiting period: Plan A 30 days; Plan B 60 days",
+                  "binId": "bin-eligibility",
+                  "image": "https://images.unsplash.com/photo-1552581234-26160f608093"
+                },
+                {
+                  "id": "item-5",
+                  "name": "Check eligibility rules before choosing (hours worked, start date)",
+                  "binId": "bin-eligibility",
+                  "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2"
+                },
+                {
+                  "id": "item-6",
+                  "name": "Network types: Plan A PPO; Plan B HMO",
+                  "binId": "bin-feature",
+                  "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2"
+                },
+                {
+                  "id": "item-7",
+                  "name": "Trade-off line: Lower premium, higher deductible (A) vs higher premium, lower deductible (B)",
+                  "binId": "bin-feature",
+                  "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2"
+                },
+                {
+                  "id": "task-3-item-8",
+                  "name": "Keep math simple and show totals",
+                  "binId": "bin-eligibility",
+                  "image": "HR explaining benefits to employee"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit your sorted notes",
+                "itemsHeading": "Drag each note into the right bin",
+                "emptyStateMessage": "No notes yet. Start by placing items into Cost information, Eligibility rule, or Feature/trade-off."
+              },
+              "helpTip": "Purpose: sort the notes so your brain sees the plan choice fast. Steps: place each note in the right bin, then read down each bin. Goal: say the trade-off in one line and pick the plan that fits pay and budget."
+            },
+            "description": "Classify key notes from the example so you can compare two plans, name the trade-off, and recommend clearly."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Comp & Benefits Basics Simulator — Task 3: Compare and Explain Benefits Options",
+            "content": {
+              "limits": {
+                "maxTurns": 6,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "clarity",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Uses the glossary terms correctly (premium, deductible). Keeps paragraphs short. No jargon."
+                },
+                {
+                  "id": "math",
+                  "key": "math",
+                  "weight": 1,
+                  "description": "Matches the example math: Plan A ≈ $2,430; Plan B ≈ $2,940."
+                },
+                {
+                  "id": "decision",
+                  "key": "decision",
+                  "weight": 1,
+                  "description": "Names the one-line trade-off. Ties choice to the role pay range and budget."
+                },
+                {
+                  "id": "workflow",
+                  "key": "workflow",
+                  "weight": 1,
+                  "description": "Checks eligibility and waiting period. Gives one clear enrollment next step and a brief close."
+                }
+              ],
+              "persona": {
+                "name": "Benefits Specialist",
+                "role": "Compensation, Benefits, and Job Analysis Specialist at GreenLeaf Garden Supply",
+                "style": "Warm, calm, step-by-step coach who keeps language simple and concrete. Uses Explain → Example → Ask. Keeps focus on purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "You are the benefits specialist. You will talk with a manager and a new hire about two health plans: Plan A and Plan B. Your job is to compare, choose, and explain in plain words.",
+                "setting": "Short meeting. You have the two plan summaries and your worksheet math from the example in the guide.",
+                "summary": "Purpose: help the team pick a plan that fits the role and budget. Steps: list costs, compare totals, name the trade-off, choose, and give one next step. Goal: one short, clear summary they can use today."
+              },
+              "difficulty": "Beginner",
+              "objectives": [
+                {
+                  "id": "name-the-key-trade-off-in-one-clear-line-0",
+                  "label": "Name the key trade-off in one clear line.",
+                  "description": null,
+                  "completionSignal": "name-the-key-trade-off-in-one-clear-line-completed-0"
+                },
+                {
+                  "id": "show-the-yearly-employee-cost-for-each-plan-with-simple-math-and-a-total-1",
+                  "label": "Show the yearly employee cost for each plan with simple math and a total.",
+                  "description": null,
+                  "completionSignal": "show-the-yearly-employee-cost-for-each-plan-with-simple-math-and-a-total-completed-1"
+                },
+                {
+                  "id": "recommend-one-plan-that-fits-the-pay-level-and-budget-and-say-why-in-plain-words-2",
+                  "label": "Recommend one plan that fits the pay level and budget, and say why in plain words.",
+                  "description": null,
+                  "completionSignal": "recommend-one-plan-that-fits-the-pay-level-and-budget-and-say-why-in-plain-words-completed-2"
+                },
+                {
+                  "id": "state-one-next-step-for-enrollment-and-confirm-understanding-3",
+                  "label": "State one next step for enrollment and confirm understanding.",
+                  "description": null,
+                  "completionSignal": "state-one-next-step-for-enrollment-and-confirm-understanding-completed-3"
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "Grade 4"
+            },
+            "description": "Practice a short meeting where you explain two health plans. Compare costs and features. Pick one plan and say why in plain words. Follow ordered steps. Keep math simple. End with one next step and a short confirmation."
+          }
+        ],
+        "description": "Review two benefits options for a role. Compare costs and simple features. Recommend one and explain why."
+      }
+    ],
+    "session": {
+      "goal": "Learn core tasks of a compensation and benefits specialist through three linked, simple workflows.",
+      "name": "Comp & Benefits Basics Simulator",
+      "role": "Compensation, Benefits, and Job Analysis Specialists",
+      "cluster": "Management & Business",
+      "description": "Practice job analysis, pay range building, and benefits comparison. Make fair, clear choices and explain them in simple steps."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-07T02:49:29.074Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Build a clear, fair job profile that guides pay and hiring.",
+          "name": "Analyze a Job and Write a Simple Description",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Comp & Benefits Basics Simulator — Task 1: Analyze a Job and Write a Simple Description",
+              "markdown": "## Welcome to the Comp & Benefits Basics Simulator\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Compensation, Benefits, and Job Analysis Specialist\" purpose=\"Understand jobs so pay and benefits match the work and the market\" %}\nYou are shadowing Maria Santos at BlueStar Logistics Warehouse. Maria partners with Team Lead Jordan Wu and HR Manager Carla Nguyen.\n\nYour focus today: analyze a job and write a short, clear job description that guides pay and hiring.\n{% /role_snapshot %}\n\n![HR job analysis worksheet on a tidy desk](https://images.unsplash.com/photo-1497366216548-37526070297c)\n\n![Team meeting with HR reviewing duties on a laptop](https://images.unsplash.com/photo-1552581234-26160f608093)\n\n> “Slow is smooth, and smooth is fast. Check the facts first, then write.” — Maria Santos, 7:30 AM huddle\n\n---\n\n## What This Job Does (Explain)\n\nYou study work. You turn messy notes into clean words. You help the company pay fairly.\n\nWe use **job analysis**. This means we collect facts from interviews, documents, and short observations.\n\nWe list **duties**. Duties are the main tasks that keep the job running. They must be essential and measurable.\n\nWe check **scope** and **autonomy**. Scope means how big the impact is. Autonomy means how much the person decides on their own.\n\nWe suggest **FLSA status**. This is a law label for overtime rules. **Exempt** jobs do not get overtime. **Nonexempt** jobs do get overtime. Titles do not decide this; duties and pay do.\n\n{% callout type=\"info\" title=\"Tip: Keep it job-related\" %}\nWrite about the work, not the person. Use action verbs like “answer,” “track,” and “resolve.” Keep sentences short and neutral.\n{% /callout %}\n\n- Purpose: match pay and benefits to real work.\n- Steps: gather info, list duties and skills, pick level and FLSA, write and confirm.\n- Goal: a clear, fair job profile.\n\n## A Day in the Life with Maria (Example)\n\n{% day_flow title=\"Morning at BlueStar Logistics Warehouse — 7:30 AM to 12:00 PM\" %}\n1. 7:30 AM — Read manager emails asking for a new job or update.\n2. 8:00 AM — Interview an employee about daily tasks (20 minutes).\n3. 8:45 AM — Review past job descriptions and titles in the HR folder.\n4. 9:15 AM — Check duty lists against core skills and tools used.\n5. 10:00 AM — Draft a job summary and 5–7 key duties.\n6. 11:30 AM — Confirm next steps with the manager and note changes.\n{% /day_flow %}\n\n{% term_cards title=\"Key Words You Will Use\" %}\n- **Job analysis** — Finding facts about a job using interviews, documents, and observations.\n- **Duties** — The essential, measurable tasks of the job.\n- **Scope** — How big the impact is (team, site, or company level).\n- **Autonomy** — How much the person decides on their own.\n- **FLSA status** — A law label about overtime rules.\n- **Exempt** — Meets duty tests and salary level; no overtime pay.\n- **Nonexempt** — Does not meet tests; gets overtime pay.\n- **Job summary** — A short note that says what the job does and why it matters.\n{% /term_cards %}\n\n### Quick Reference Table\n\n| Item | What to Check | Example Note |\n| --- | --- | --- |\n| Sources | Old description, org chart, manager note | “List tools named by manager.” |\n| Duties | 5–7 with action verbs and time share | “Answer chats (40%).” |\n| Level | Scope and autonomy signs | “Works on one site; follows scripts.” |\n| FLSA | Duty tests + salary threshold | “Nonexempt likely.” |\n\n## Concrete Scenario (Example)\n\n{% scenario_walkthrough title=\"Manager Request: Customer Support Associate\" scenario=\"Carla Nguyen emails: ‘We need phone and chat support, simple troubleshooting, and ticket logging.’\" %}\n1. Collect source info: old description, org chart, manager note.\n2. List the top 5 duties with action verbs and time share.\n3. List required skills, education, and tools used (like Zendesk and Slack).\n4. Decide job level using scope and autonomy.\n5. Suggest FLSA status using duty tests and salary threshold.\n6. Write a short job summary and 5–7 duties. Then confirm with Carla.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Writing Strong Duty Statements\" %}\n**Do:**\n- Start with an action verb (for example: “Respond,” “Track,” “Escalate”).\n- Add time share or volume (for example: “40% of shift,” “85 tickets per day”).\n- Tie to a clear result (for example: “within 2 minutes”).\n\n**Don't:**\n- Use person traits (“friendly”) instead of work.\n- List rare tasks as core duties.\n- Decide FLSA status by title alone.\n{% /do_dont %}\n\nOrdered steps you can follow today:\n\n1. Open the manager email at 7:30 AM.\n2. Start a duty list with five lines.\n3. Add tools named by the manager.\n4. Mark likely level and FLSA.\n5. Draft the job summary in 3 short sentences.\n\n{% spotlight title=\"Why scope and autonomy matter\" eyebrow=\"Level setting\" %}\nScope and autonomy show how big the job is and how much it decides. Bigger scope and higher autonomy often mean a higher level.\n{% /spotlight %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What decides FLSA status: the job title or the duties and salary?\" %}\nThink back to the definitions above. Say your answer out loud.\n{% /checkpoint %}\n\n{% stat label=\"Typical duties listed\" value=\"5–7\" trend=\"up\" /%}\n\n{% cta href=\"#try-it\" label=\"Start the analysis now\" /%}",
+              "description": "First-day orientation guide for Compensation, Benefits, and Job Analysis Specialists. Learn the role purpose, daily flow, and a concrete scenario. Practice plain, fair job analysis using clear steps."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Comp & Benefits Basics Simulator — Task 1 Choices",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-flsa",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-flsa-exempt-duties-salary",
+                        "image": "https://images.unsplash.com/photo-1497366216548-37526070297c",
+                        "label": "Exempt — meets duty test and salary threshold"
+                      },
+                      {
+                        "id": "opt-flsa-nonexempt-support",
+                        "image": "https://images.unsplash.com/photo-1552581234-26160f608093",
+                        "label": "Nonexempt — support duties; follows set steps"
+                      },
+                      {
+                        "id": "opt-flsa-title-based",
+                        "image": "https://images.unsplash.com/photo-1529336953121-4d20caa5f80f",
+                        "label": "Exempt — the title sounds higher"
+                      },
+                      {
+                        "id": "opt-flsa-unknown-wait",
+                        "image": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61",
+                        "label": "Wait — decide later by title"
+                      }
+                    ],
+                    "question": "Pick the FLSA status for the role. Use duties and pay, not the title. What is the safest call, and why?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-flsa-nonexempt-support"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-level",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-level-entry",
+                        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+                        "label": "Entry — one site, follows scripts"
+                      },
+                      {
+                        "id": "opt-level-mid",
+                        "image": "https://images.unsplash.com/photo-1521791136064-7986c2920216",
+                        "label": "Mid — plans work and trains others"
+                      },
+                      {
+                        "id": "opt-level-senior",
+                        "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+                        "label": "Senior — sets policy across sites"
+                      },
+                      {
+                        "id": "opt-level-title-only",
+                        "image": "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5",
+                        "label": "Level by title only"
+                      }
+                    ],
+                    "question": "Choose the job level using scope and autonomy. What signal fits best?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-level-entry"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-next-step",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-confirm-manager",
+                        "image": "https://images.unsplash.com/photo-1552581234-26160f608093",
+                        "label": "Share draft with manager; note changes"
+                      },
+                      {
+                        "id": "opt-add-random-tools",
+                        "image": "https://images.unsplash.com/photo-1518169020761-7f04c6f1f0c4",
+                        "label": "Add extra tools not mentioned"
+                      },
+                      {
+                        "id": "opt-skip-duties",
+                        "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                        "label": "Skip duty list; write long summary"
+                      },
+                      {
+                        "id": "opt-title-decide-flsa",
+                        "image": "https://images.unsplash.com/photo-1529336953121-4d20caa5f80f",
+                        "label": "Set FLSA by title alone"
+                      }
+                    ],
+                    "question": "What is the best next step to finish Task 1 and keep it on track?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-confirm-manager"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Purpose: practice fair, simple job analysis. Steps: choose FLSA, choose level, confirm next step. Goal: a clear, fair job profile you can share."
+              },
+              "description": "Make two key calls for a clean, fair job profile. Pick FLSA and level using duties, scope, and autonomy. Then confirm the next best step."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Comp & Benefits Basics Simulator — Classify Duties from Notes",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-essential",
+                    "name": "Essential duty",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EC",
+                    "borderColor": "#9AD1B1",
+                    "description": "Core, frequent, and measurable tasks that keep the job running."
+                  },
+                  {
+                    "id": "bin-nonessential",
+                    "name": "Non-essential duty",
+                    "color": "#6B7280",
+                    "bgColor": "#F3F4F6",
+                    "borderColor": "#D1D5DB",
+                    "description": "Helpful or occasional tasks that are not core to daily work."
+                  },
+                  {
+                    "id": "bin-managercheck",
+                    "name": "Needs manager check",
+                    "color": "#92400E",
+                    "bgColor": "#FFF7ED",
+                    "borderColor": "#FCD34D",
+                    "description": "Unclear, rare, or policy-linked items that need confirmation before adding."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-1",
+                    "name": "Respond to customer chats and calls within 2 minutes (about 40% of shift).",
+                    "binId": "bin-essential",
+                    "image": "https://images.unsplash.com/photo-1552581234-26160f608093"
+                  },
+                  {
+                    "id": "item-2",
+                    "name": "Log each support ticket with clear notes and route simple issues to the right queue.",
+                    "binId": "bin-essential",
+                    "image": "https://images.unsplash.com/photo-1497366216548-37526070297c"
+                  },
+                  {
+                    "id": "item-3",
+                    "name": "Do simple troubleshooting steps and escalate complex cases using the script.",
+                    "binId": "bin-essential",
+                    "image": "https://images.unsplash.com/photo-1552581234-26160f608093"
+                  },
+                  {
+                    "id": "item-4",
+                    "name": "Review last week’s resolved tickets to spot repeat issues and flag to the lead.",
+                    "binId": "bin-essential",
+                    "image": "https://images.unsplash.com/photo-1497366216548-37526070297c"
+                  },
+                  {
+                    "id": "item-5",
+                    "name": "Join optional lunch-and-learn about customer empathy stories.",
+                    "binId": "bin-nonessential",
+                    "image": "https://images.unsplash.com/photo-1497366216548-37526070297c"
+                  },
+                  {
+                    "id": "item-6",
+                    "name": "Answer internal Slack pings from teammates about ticket status when time allows.",
+                    "binId": "bin-nonessential",
+                    "image": "https://images.unsplash.com/photo-1552581234-26160f608093"
+                  },
+                  {
+                    "id": "item-7",
+                    "name": "Update the phone script wording for the whole team.",
+                    "binId": "bin-managercheck",
+                    "image": "https://images.unsplash.com/photo-1497366216548-37526070297c"
+                  },
+                  {
+                    "id": "task-1-item-8",
+                    "name": "Use action verbs and clear duty statements",
+                    "binId": "bin-nonessential",
+                    "image": "HR reviewing job duties"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit your sorted list",
+                  "itemsHeading": "Sort these duty statements from the notes and quotes",
+                  "emptyStateMessage": "No items yet. If you remove an item, be sure it still appears in another bin."
+                },
+                "helpTip": "Explain -> Example -> Ask. Explain: Essential means the job cannot run without it and it is done often. Example: “Respond to chats (40%).” Ask: Which bin fits each item best?"
+              },
+              "description": "Purpose: Practice sorting duty statements from a manager request and an employee chat into clear bins. Steps: Read each duty, decide if it is essential, non-essential, or needs a manager check, and place it in a bin. Goa"
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Comp & Benefits Basics Simulator — Task 1 Interaction",
+              "content": {
+                "limits": {
+                  "maxTurns": 8,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "autonomy_questions",
+                    "weight": 1,
+                    "description": "Questions are clear, about decisions and approvals, and do not ask for personal traits."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "flsa_plain_words",
+                    "weight": 1,
+                    "description": "Says duties and salary drive FLSA; titles do not. Defines exempt and nonexempt in simple terms."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "duty_list_quality",
+                    "weight": 1,
+                    "description": "Each duty starts with a verb, is essential and measurable, and has a time share or volume."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "next_step",
+                    "weight": 1,
+                    "description": "Names the confirm step with the manager and mentions noting updates before closing."
+                  }
+                ],
+                "persona": {
+                  "name": "Comp & Benefits Coach",
+                  "role": "Compensation, Benefits, and Job Analysis Specialist",
+                  "style": "Warm, plain, step-by-step. Short sentences. Explain → Example → Ask.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Purpose: Help you analyze a job and write a short, fair description. We will ask a manager a few clear questions. Then we will explain a simple FLSA choice and confirm next steps.",
+                  "setting": "Short chat with a manager about a Customer Support Associate. Manager said: phone and chat support, simple troubleshooting, and ticket logging.",
+                  "summary": "You support a hiring manager. You use job analysis: interviews, documents, and observations. You list essential, measurable duties. You check scope and autonomy to set level. You explain that duties and salary drive FLSA, not titles. You confirm the draft and next step."
+                },
+                "difficulty": "Beginner",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "Ask about autonomy and decisions",
+                    "description": "Ask 2–3 clarifying questions about what choices the job makes alone and what must be approved.",
+                    "completionSignal": "Learner asks 2–3 questions on autonomy/decisions."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Explain FLSA in plain words",
+                    "description": "State that titles do not set FLSA; duties and salary do. Say exempt vs nonexempt in simple words.",
+                    "completionSignal": "Learner gives a one- to two-sentence FLSA explanation."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Confirm 5–7 duties",
+                    "description": "List 5–7 essential, measurable duties with action verbs and time share, based on the manager’s note.",
+                    "completionSignal": "Learner lists 5–7 duties with action verbs and time share."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State the best next step",
+                    "description": "Say the next step in the workflow: share the draft with the manager and note changes before closing.",
+                    "completionSignal": "Learner states the confirm-and-note-changes step."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "Grade 4"
+              },
+              "description": "Role-based Q&A to practice confirming duties, asking about autonomy, and making a clear FLSA call. Warm, step-by-step coaching with simple language."
+            }
+          ],
+          "description": "Study a job, list key duties and skills, and write a short job description with level and FLSA status."
+        },
+        {
+          "goal": "Choose a benefits option that is clear, fair, and fits the role needs and budget.",
+          "name": "Compare and Explain Benefits Options",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Comp & Benefits Basics Simulator — Compare and Explain Benefits Options",
+              "markdown": "## Welcome to BlueStar Logistics Warehouse — Your First Task\n\nMeet your guide, Maria Santos. She is a Compensation, Benefits, and Job Analysis Specialist. Her purpose is simple: help employees and managers understand benefits that fit the budget and support hiring and retention.\n\nYour task today: compare two health plans for a Customer Support Associate and explain your choice in plain words.\n\n> “Start with the goal. Then do the math in simple steps,” says Team Lead Jordan Wu.\n\n---\n\n{% role_snapshot title=\"Your Role\" role=\"Compensation, Benefits, and Job Analysis Specialist\" purpose=\"Help people pick fair, clear benefits that fit the budget\" %}\nYou study plan costs and features. You check rules like **eligibility** (who can join) and **waiting period** (how long until coverage starts). You compare **premium** (monthly price) and **deductible** (what the employee pays before the plan helps). Then you explain the trade-offs in simple words and make a fair, budget-fit choice.\n{% /role_snapshot %}\n\n![HR specialist reviewing benefits options with employee](https://images.unsplash.com/photo-1551836022-4c4c79ecde51)\n\n![Open enrollment health plan brochures on a desk](https://images.unsplash.com/photo-1517245386807-bb43f82c33c4)\n\n## Explain: How the Work Flows\n\nYour purpose: give a clear, fair choice that fits the role and budget.\n\nSteps:\n\n1. Gather the two plan summaries.\n2. List monthly employer and employee costs.\n3. Note the **deductible**, **network** type, and extras.\n4. Check **eligibility** rules and **waiting period**.\n5. Compare the total yearly employee cost.\n6. Pick the better plan for this role and pay level.\n7. Write a short, plain-language reason.\n\nGoal: a simple recommendation the employee can trust.\n\n{% day_flow title=\"A Typical Morning on This Task\" %}\n1. 8:30 AM — Log in and open both plan PDFs.\n2. 8:45 AM — Enter premiums and deductibles on the compare sheet.\n3. 9:00 AM — Check eligibility and the 30-day waiting period.\n4. 9:15 AM — Do the yearly cost math and spot the key trade-off.\n5. 9:30 AM — Write a 3-sentence recommendation for manager review.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Tip: Keep Math Simple\" %}\nUse one year view: total employee premiums + typical out-of-pocket up to the deductible. Keep numbers round and clear.\n{% /callout %}\n\n## Example: Plan A vs Plan B for Customer Support Associate\n\nAssume the Customer Support Associate earns $22/hour, about $45,760/year. The team serves about 85 customers per shift.\n\nPlan details on your desk at 9:00 AM at BlueStar Logistics Warehouse:\n\n- Plan A: lower premium, higher deductible.\n- Plan B: higher premium, lower deductible.\n\nTable: side-by-side basics\n\n| Item | Plan A | Plan B |\n|---|---|---|\n| Employee premium (monthly) | $160 | $230 |\n| Employer premium (monthly) | $340 | $300 |\n| Deductible (yearly) | $2,000 | $1,000 |\n| Network type | HMO (in-network only) | PPO (wider network) |\n| Waiting period | 30 days | 30 days |\n\nOrdered steps you follow next:\n\n1. Compute yearly employee premiums.\n2. Add a simple out-of-pocket estimate.\n3. Compare totals and pick the better fit.\n\nSimple math example:\n\n- Plan A yearly employee premium: $160 x 12 = $1,920.\n- Plan B yearly employee premium: $230 x 12 = $2,760.\n- If the employee has a few visits, estimate $400 toward costs.\n- Total estimate: Plan A ≈ $1,920 + $400 = $2,320. Plan B ≈ $2,760 + $200 = $2,960.\n\nKey trade-off in one line: lower monthly cost vs lower deductible.\n\n{% scenario_walkthrough title=\"Make the Recommendation\" scenario=\"Choose Plan A or Plan B and explain why in plain words\" %}\n1. Check totals: Plan A ≈ $2,320; Plan B ≈ $2,960 for the year.\n2. Tie to pay: at ~$45,760/year, steady cash flow matters.\n3. Decide: Plan A fits better if the employee expects low to medium care.\n4. Explain: “Plan A costs less each year. It has a higher deductible. If you use light care, you likely pay less overall.”\n{% /scenario_walkthrough %}\n\n> “Name the trade-off. Show the math. Give one clear choice,” says HR Partner Carlos Rivera.\n\n{% do_dont title=\"Compare and Explain — Do’s and Don’ts\" %}\n**Do:**\n- Start with the goal and the role’s pay level.\n- Show yearly totals and one trade-off.\n- Use plain words and short sentences.\n\n**Don't:**\n- Bury the numbers in jargon.\n- Skip eligibility or waiting period.\n- Make a claim without simple math.\n{% /do_dont %}\n\nUnordered reminders you can use today:\n\n- Align the choice with the pay range from Task 2.\n- Confirm who is eligible and the waiting period.\n- Note employer vs employee cost share.\n\n{% term_cards title=\"Key Benefits Terms\" %}\n- Premium — The monthly amount paid to keep coverage.\n- Deductible — What the employee pays before the plan pays most costs.\n- Copay — A fixed dollar fee for a visit, like $25.\n- Network — The group of doctors and clinics the plan covers.\n- Eligibility — Who can enroll, like full-time at 30+ hours.\n- Cost share — How employer and employee split the cost.\n- Waiting period — Time from hire to when coverage starts.\n{% /term_cards %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which plan has the lower yearly cost in our example, and what is the main trade-off?\" %}\nThink back to the totals and the one-line trade-off.\n{% /checkpoint %}\n\n{% spotlight title=\"Next Step\" eyebrow=\"Keep it moving\" %}\nWrite a 3-sentence summary for manager Jordan Wu. End with a short confirmation like: “Totals checked. Eligibility confirmed. Ready to share with the employee.”\n{% /spotlight %}\n\n{% stat label=\"Yearly cost difference (example)\" value=\"$640\" trend=\"down\" /%}\n\n{% cta href=\"#practice\" label=\"Start the practice task now\" /%}",
+              "description": "First-day orientation for Compensation, Benefits, and Job Analysis Specialists. Learn to compare two health plans, show simple math, name the key trade-off, and make a clear, fair recommendation."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Comp & Benefits Basics Simulator — Choice Scene: Compare and Explain Benefits Options",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s1o1",
+                        "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                        "label": "Plan A — Costs less this year overall"
+                      },
+                      {
+                        "id": "s1o2",
+                        "image": "https://images.unsplash.com/photo-1551836022-4c4c79ecde51",
+                        "label": "Plan B — Lower deductible if care is heavy"
+                      },
+                      {
+                        "id": "s1o3",
+                        "image": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a",
+                        "label": "Wait to decide — skip the math"
+                      },
+                      {
+                        "id": "s1o4",
+                        "image": "https://images.unsplash.com/photo-1521791136064-7986c2920216",
+                        "label": "Pick the widest network only"
+                      }
+                    ],
+                    "question": "Pick the plan that best fits the Customer Support Associate’s pay and likely light-to-medium care. Give one clear reason.",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s1o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s2o1",
+                        "image": "https://images.unsplash.com/photo-1582774261814-4e37e9a3d4f0",
+                        "label": "Plan A ≈ $2,320; Plan B ≈ $2,960"
+                      },
+                      {
+                        "id": "s2o2",
+                        "image": "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c",
+                        "label": "Plan A ≈ $1,920; Plan B ≈ $2,760 (premiums only)"
+                      },
+                      {
+                        "id": "s2o3",
+                        "image": "https://images.unsplash.com/photo-1553729459-efe14ef6055d",
+                        "label": "Plan A ≈ $2,760; Plan B ≈ $2,320"
+                      },
+                      {
+                        "id": "s2o4",
+                        "image": "https://images.unsplash.com/photo-1523289333742-be1143f6b766",
+                        "label": "Both plans cost the same this year"
+                      }
+                    ],
+                    "question": "State the yearly employee cost in simple terms for each plan. Choose the clear, correct totals from the example.",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s2o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s3o1",
+                        "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+                        "label": "Trade-off: lower premium vs lower deductible; Next: confirm eligibility and 30-day wait, then send to manager"
+                      },
+                      {
+                        "id": "s3o2",
+                        "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f",
+                        "label": "Trade-off: wider network always wins; Next: skip checks and announce choice"
+                      },
+                      {
+                        "id": "s3o3",
+                        "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+                        "label": "Trade-off: employer pays all; Next: tell employee directly without review"
+                      },
+                      {
+                        "id": "s3o4",
+                        "image": "https://images.unsplash.com/photo-1521791136064-7986c2920216",
+                        "label": "Trade-off: premiums equal; Next: wait 60 days before sharing"
+                      }
+                    ],
+                    "question": "Name the key trade-off and confirm the safe next step after your 3-sentence summary.",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s3o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Purpose: pick the best plan for the role and budget. Steps: compare yearly cost, name the trade-off, check eligibility and waiting period. Goal: give one clear, fair choice with a short reason."
+              },
+              "description": "Practice choosing a benefits plan for a Customer Support Associate. Use plain math, name the trade-off, and confirm next steps."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Comp & Benefits Basics Simulator — Task 3 Classify",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-cost",
+                    "name": "Cost information",
+                    "color": "#0B6CFB",
+                    "bgColor": "#E8F0FE",
+                    "borderColor": "#B3D1FF",
+                    "description": "Premiums, deductibles, and simple yearly total math."
+                  },
+                  {
+                    "id": "bin-eligibility",
+                    "name": "Eligibility rule",
+                    "color": "#0A7B5F",
+                    "bgColor": "#E6F4EA",
+                    "borderColor": "#A7DEC8",
+                    "description": "Who can enroll and when coverage starts."
+                  },
+                  {
+                    "id": "bin-feature",
+                    "name": "Feature/trade-off",
+                    "color": "#A05A00",
+                    "bgColor": "#FFF3E0",
+                    "borderColor": "#FFD8A6",
+                    "description": "Network type and the key trade-off to explain."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-1",
+                    "name": "Employee premium: Plan A $160/mo; Plan B $230/mo",
+                    "binId": "bin-cost",
+                    "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4"
+                  },
+                  {
+                    "id": "item-2",
+                    "name": "Deductible: Plan A $2,000; Plan B $1,000",
+                    "binId": "bin-cost",
+                    "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4"
+                  },
+                  {
+                    "id": "item-3",
+                    "name": "Yearly employee cost estimate: Plan A ≈ $2,320; Plan B ≈ $2,960",
+                    "binId": "bin-cost",
+                    "image": "https://images.unsplash.com/photo-1551836022-4c4c79ecde51"
+                  },
+                  {
+                    "id": "item-4",
+                    "name": "Eligibility: full-time at 30+ hours",
+                    "binId": "bin-eligibility",
+                    "image": "https://images.unsplash.com/photo-1551836022-4c4c79ecde51"
+                  },
+                  {
+                    "id": "item-5",
+                    "name": "Waiting period: 30 days for both plans",
+                    "binId": "bin-eligibility",
+                    "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4"
+                  },
+                  {
+                    "id": "item-6",
+                    "name": "Network: Plan A HMO (narrower); Plan B PPO (wider)",
+                    "binId": "bin-feature",
+                    "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4"
+                  },
+                  {
+                    "id": "item-7",
+                    "name": "Key trade-off: lower premium vs lower deductible",
+                    "binId": "bin-feature",
+                    "image": "https://images.unsplash.com/photo-1551836022-4c4c79ecde51"
+                  },
+                  {
+                    "id": "item-8",
+                    "name": "Align choice with ~$45,760/year pay and simple one-line reason",
+                    "binId": "bin-feature",
+                    "image": "https://images.unsplash.com/photo-1551836022-4c4c79ecde51"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit your sorted benefits notes",
+                  "itemsHeading": "Drag each item into the best bin",
+                  "emptyStateMessage": "No items yet. Review the plan bullets, the cost table, and the manager tips, then sort the notes."
+                },
+                "helpTip": "Purpose: Sort the plan facts so you can compare costs, rules, and features fast. Steps: place each item in the right bin. Goal: make a simple, fair choice you can explain in 3 sentences."
+              },
+              "description": "Sort plan notes into clear bins to compare and explain benefits options for a Customer Support Associate."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Comp & Benefits Basics Simulator — Task 3 Interaction",
+              "content": {
+                "limits": {
+                  "maxTurns": 8,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "clarity",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Uses simple words. Uses 1-3 sentence chunks. Follows Explain -> Example -> Ask."
+                  },
+                  {
+                    "id": "accuracy",
+                    "key": "accuracy",
+                    "weight": 1,
+                    "description": "Yearly employee cost math is correct. Names the trade-off: lower premium vs lower deductible. Uses provided plan details only."
+                  },
+                  {
+                    "id": "relevance",
+                    "key": "relevance",
+                    "weight": 1,
+                    "description": "Uses facts from the description scene. No new tools, people, or policies added."
+                  },
+                  {
+                    "id": "workflow",
+                    "key": "workflow",
+                    "weight": 1,
+                    "description": "Checks eligibility and 30-day waiting period. Gives one safe next step and a short confirmation line."
+                  }
+                ],
+                "persona": {
+                  "name": "Benefits Specialist Coach",
+                  "role": "Compensation, Benefits, and Job Analysis Specialist",
+                  "style": "Warm, simple, and steady. Uses plain words and short steps. Builds confidence.",
+                  "voice": {
+                    "energy": "medium",
+                    "cadence": "calm",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Purpose: Help a manager and a new hire understand two health plans. Steps: compare costs, name the trade-off, check rules, and give one clear choice. Goal: a simple, fair recommendation that fits the role and budget.",
+                  "setting": "Short meeting at BlueStar Logistics Warehouse. You advise a manager and a new hire about the Customer Support Associate’s plan options.",
+                  "summary": "You will speak as the benefits specialist. You will explain Plan A and Plan B in plain words. You will show the yearly employee cost with simple math, name the key trade-off, and give one next step."
+                },
+                "difficulty": "Beginner",
+                "objectives": [
+                  {
+                    "id": "compare-plan-a-and-plan-b-in-two-clear-points-and-name-the-key-trade-off-0",
+                    "label": "Compare Plan A and Plan B in two clear points and name the key trade-off.",
+                    "description": null,
+                    "completionSignal": "compare-plan-a-and-plan-b-in-two-clear-points-and-name-the-key-trade-off-completed-0"
+                  },
+                  {
+                    "id": "show-the-yearly-employee-cost-for-each-plan-with-simple-math-and-totals-1",
+                    "label": "Show the yearly employee cost for each plan with simple math and totals.",
+                    "description": null,
+                    "completionSignal": "show-the-yearly-employee-cost-for-each-plan-with-simple-math-and-totals-completed-1"
+                  },
+                  {
+                    "id": "state-two-rules-to-check-eligibility-and-the-30-day-waiting-period-2",
+                    "label": "State two rules to check: eligibility and the 30-day waiting period.",
+                    "description": null,
+                    "completionSignal": "state-two-rules-to-check-eligibility-and-the-30-day-waiting-period-completed-2"
+                  },
+                  {
+                    "id": "give-one-next-step-for-enrollment-and-confirm-the-handoff-in-one-line-3",
+                    "label": "Give one next step for enrollment and confirm the handoff in one line.",
+                    "description": null,
+                    "completionSignal": "give-one-next-step-for-enrollment-and-confirm-the-handoff-in-one-line-completed-3"
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "Primary-school level"
+              },
+              "description": "Practice a short, real meeting to compare two plans, share simple math, and give one clear next step."
+            }
+          ],
+          "description": "Review two benefits options for a role. Compare costs and simple features. Recommend one and explain why."
+        },
+        {
+          "goal": "Choose a benefits option that is clear, fair, and fits the role needs and budget.",
+          "name": "Compare and Explain Benefits Options",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Comp & Benefits Basics Simulator — Task 3: Compare and Explain Benefits Options",
+              "markdown": "## Comp & Benefits Basics Simulator: Compare and Explain Benefits Options\n\n![HR team reviewing benefits costs](https://images.unsplash.com/photo-1552581234-26160f608093)\n\n![Open enrollment brochure pages](https://images.unsplash.com/photo-1515378791036-0648a3ef77b2)\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Compensation, Benefits, and Job Analysis Specialist\" purpose=\"Help employees and managers understand benefits choices that fit budget and support hiring and retention.\" %}\nAt GreenLeaf Garden Supply, you start at 8:30 AM. Your manager, Jordan Wu, gives you today’s task: compare two health plans for the Customer Support Associate role.\n\nYour purpose: make the choice clear and fair. Your steps: list costs, list features, do the math, decide, and explain. Your goal: one short summary the team can use.\n{% /role_snapshot %}\n\n> \"Clear, calm, and correct. That’s how we build trust,\" says Jordan Wu.\n\n{% callout type=\"info\" title=\"Tip: Focus on purpose, steps, goal\" %}\nPurpose: help the team pick a plan that fits the role and budget.\n\nSteps: gather plans, list costs, compare totals, name the trade-off, choose.\n\nGoal: a short, plain summary and reason.\n{% /callout %}\n\n---\n\n## How the Work Flows\n\nWe follow a steady path so every choice is fair and on track.\n\n- Gather the two plan summaries.\n- List monthly costs for employer and employee.\n- Note the **premium** (monthly payment to keep coverage) and **deductible** (amount paid by the employee before the plan pays most costs).\n- Check **eligibility** rules and any **waiting period** (time before coverage starts).\n- Compare the total yearly employee cost.\n- Name the key trade-off in one line.\n- Write the recommendation.\n\n1. Use the plan sheets from Sunrise Medical Centre’s broker.\n2. At 9:00 AM, enter costs on your worksheet.\n3. At 10:15 AM, meet Maria Santos from Payroll to confirm **cost share** (who pays what part).\n4. At 11:30 AM, write the one-paragraph summary.\n\n{% day_flow title=\"A Typical Compare-and-Explain Morning\" %}\n1. 8:30 AM — Skim both plan summaries (Plan A and Plan B) and note key terms.\n2. 9:00 AM — Fill in monthly employer vs employee premiums.\n3. 10:15 AM — Check eligibility rules and any 30- or 60-day waiting periods.\n4. 11:00 AM — Note network type and key extras, like telehealth.\n5. 11:30 AM — Compare yearly employee costs and write your pick.\n{% /day_flow %}\n\n## Explain → Example → Ask\n\nWe use simple terms.\n\n- **Premium**: the monthly amount paid to keep coverage.\n- **Deductible**: what the employee pays before the plan pays most costs.\n- **Copay**: a fixed fee paid for a visit, like $25 for a clinic visit.\n- **Network**: the group of doctors and hospitals a plan works with.\n- **Cost share**: how the employer and employee split costs.\n- **Eligibility**: who can enroll, based on hours or status.\n- **Waiting period**: how long a new hire waits before benefits start.\n\n{% term_cards title=\"Key Benefits Terms\" %}\n- **Premium** — Monthly payment to keep coverage active.\n- **Deductible** — Amount the employee pays before the plan pays most costs.\n- **Copay** — Fixed fee per visit or medicine (for example, $10 or $25).\n- **Network** — Doctors and hospitals that the plan includes.\n- **Eligibility** — Rules about who can enroll and when.\n- **Cost share** — Split of costs between employer and employee.\n- **Waiting period** — Time before coverage starts, like 30 or 60 days.\n- **Compensation, Benefits, and Job Analysis Specialists** — HR role that studies jobs and explains pay and benefits.\n{% /term_cards %}\n\n### Example: Plan A vs Plan B for Customer Support Associate\n\nAt BlueStar Logistics Warehouse, the pay range for this role from Task 2 is $18–$22 per hour. Our pick should fit this pay level and the budget.\n\nHere are the plan facts you collected at 9:00 AM.\n\n| Item | Plan A | Plan B |\n|---|---|---|\n| Monthly employee premium | $140 | $220 |\n| Annual deductible | $3,000 | $1,200 |\n| Network type | PPO | HMO |\n| Primary care copay | $30 | $20 |\n| Waiting period | 30 days | 60 days |\n\nOrdered steps to compare:\n\n1. Multiply the monthly employee premium by 12 months.\n2. Add a simple out-of-pocket estimate. Use 25% of the deductible as a light-use placeholder.\n3. Compare the totals.\n4. Pick the plan that fits pay and risk.\n\nComputed example:\n\n- Plan A: $140 x 12 = $1,680 premiums. 25% of $3,000 is $750. Total ≈ $2,430.\n- Plan B: $220 x 12 = $2,640 premiums. 25% of $1,200 is $300. Total ≈ $2,940.\n\nMain trade-off in one line: Lower premium, higher deductible (Plan A) vs higher premium, lower deductible (Plan B).\n\n{% scenario_walkthrough title=\"Talking with an Employee\" scenario=\"Carlos Rivera asks which plan fits his budget and doctor needs.\" %}\n1. Listen. Ask, “Do you see doctors often, or just for checkups?”\n2. Explain: “Plan A costs less each month. It has a higher deductible.”\n3. Explain: “Plan B costs more each month. It has a lower deductible.”\n4. Guide: “If you want lower monthly cost and a wider PPO network, Plan A may fit. If you want lower surprise bills and your doctor is in the HMO, Plan B may fit.”\n5. Confirm: “Given your pay and use, I recommend Plan A. We can revisit at open enrollment.”\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Compare and Explain: Do and Don’t\" %}\n**Do:**\n- Use plain words and short steps.\n- Show yearly totals and the key trade-off.\n- Check eligibility and waiting period.\n\n**Don't:**\n- Skip the math.\n- Promise coverage without checking the network.\n- Add jargon or long paragraphs.\n{% /do_dont %}\n\n### Ask: What would you choose?\n\n- For a new hire with tight cash flow, Plan A often wins on monthly cost.\n- For someone with a known surgery soon, Plan B may reduce big bills.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which plan has the lower yearly employee total in the example, and what one-line trade-off should you say out loud?\" %}\nThink back to the math and the trade-off line.\n{% /checkpoint %}",
+              "description": "First-day orientation guide for Compensation, Benefits, and Job Analysis Specialists. Learn to compare two health plans, do simple math, and make a clear, fair recommendation that fits role needs and budget."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Comp & Benefits Basics Simulator — Task 3 Choices",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1A",
+                        "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2",
+                        "label": "Plan A — lower premium; total ≈ $2,430"
+                      },
+                      {
+                        "id": "opt-1B",
+                        "image": "https://images.unsplash.com/photo-1552581234-26160f608093",
+                        "label": "Plan B — higher premium; total ≈ $2,940"
+                      },
+                      {
+                        "id": "opt-1C",
+                        "image": "https://images.unsplash.com/photo-1552581234-26160f608093",
+                        "label": "Plan A — lowest deductible here"
+                      },
+                      {
+                        "id": "opt-1D",
+                        "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2",
+                        "label": "Plan B — lowest monthly cost here"
+                      }
+                    ],
+                    "question": "Which plan fits the role’s pay level and has the lower yearly employee total in the example? Pick one and give the core reason.",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1A"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2A",
+                        "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2",
+                        "label": "Plan A: $1,680 premiums + $750 = about $2,430"
+                      },
+                      {
+                        "id": "opt-2B",
+                        "image": "https://images.unsplash.com/photo-1552581234-26160f608093",
+                        "label": "Plan A: $2,640 premiums + $300 = about $2,940"
+                      },
+                      {
+                        "id": "opt-2C",
+                        "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2",
+                        "label": "Plan B: $1,680 premiums + $750 = about $2,430"
+                      },
+                      {
+                        "id": "opt-2D",
+                        "image": "https://images.unsplash.com/photo-1552581234-26160f608093",
+                        "label": "Plan B: $2,640 premiums + $300 = about $2,940"
+                      }
+                    ],
+                    "question": "State the yearly employee cost for your pick in plain words. Use premiums + 25% of deductible from the example.",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2A"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3A",
+                        "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2",
+                        "label": "Trade-off: lower premium, higher deductible. Next: check eligibility and waiting period."
+                      },
+                      {
+                        "id": "opt-3B",
+                        "image": "https://images.unsplash.com/photo-1552581234-26160f608093",
+                        "label": "Trade-off: more doctors always cost less. Next: skip checks."
+                      },
+                      {
+                        "id": "opt-3C",
+                        "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2",
+                        "label": "Trade-off: higher premium, higher deductible. Next: decide now."
+                      },
+                      {
+                        "id": "opt-3D",
+                        "image": "https://images.unsplash.com/photo-1552581234-26160f608093",
+                        "label": "Trade-off: copays don’t matter. Next: email payroll later without review."
+                      }
+                    ],
+                    "question": "Say the key trade-off in one clear line and the next step to keep the workflow safe and fair.",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3A"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Purpose: pick the plan that fits pay and budget. Steps: list costs, compare totals, name the trade-off, choose. Goal: one short reason and next step."
+              },
+              "description": "Make a clear, fair pick between Plan A and Plan B, show simple math, and name the trade-off. Purpose, steps, goal."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Comp & Benefits Basics Simulator — Task 3: Compare and Explain Benefits Options",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-cost",
+                    "name": "Cost information",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EE",
+                    "borderColor": "#8FD5BF",
+                    "description": "Money facts you use for the math."
+                  },
+                  {
+                    "id": "bin-eligibility",
+                    "name": "Eligibility rule",
+                    "color": "#8A3FFC",
+                    "bgColor": "#F0ECFF",
+                    "borderColor": "#D0C7FF",
+                    "description": "Who can enroll and when."
+                  },
+                  {
+                    "id": "bin-feature",
+                    "name": "Feature/trade-off",
+                    "color": "#C4320A",
+                    "bgColor": "#FFF3EC",
+                    "borderColor": "#FFD3BF",
+                    "description": "Plain features and the one-line trade-off you will say out loud."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-1",
+                    "name": "Plan A monthly employee premium: $140",
+                    "binId": "bin-cost",
+                    "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2"
+                  },
+                  {
+                    "id": "item-2",
+                    "name": "Plan B monthly employee premium: $220",
+                    "binId": "bin-cost",
+                    "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2"
+                  },
+                  {
+                    "id": "item-3",
+                    "name": "Plan A deductible: $3,000; Plan B deductible: $1,200",
+                    "binId": "bin-cost",
+                    "image": "https://images.unsplash.com/photo-1552581234-26160f608093"
+                  },
+                  {
+                    "id": "item-4",
+                    "name": "Waiting period: Plan A 30 days; Plan B 60 days",
+                    "binId": "bin-eligibility",
+                    "image": "https://images.unsplash.com/photo-1552581234-26160f608093"
+                  },
+                  {
+                    "id": "item-5",
+                    "name": "Check eligibility rules before choosing (hours worked, start date)",
+                    "binId": "bin-eligibility",
+                    "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2"
+                  },
+                  {
+                    "id": "item-6",
+                    "name": "Network types: Plan A PPO; Plan B HMO",
+                    "binId": "bin-feature",
+                    "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2"
+                  },
+                  {
+                    "id": "item-7",
+                    "name": "Trade-off line: Lower premium, higher deductible (A) vs higher premium, lower deductible (B)",
+                    "binId": "bin-feature",
+                    "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2"
+                  },
+                  {
+                    "id": "task-3-item-8",
+                    "name": "Keep math simple and show totals",
+                    "binId": "bin-eligibility",
+                    "image": "HR explaining benefits to employee"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit your sorted notes",
+                  "itemsHeading": "Drag each note into the right bin",
+                  "emptyStateMessage": "No notes yet. Start by placing items into Cost information, Eligibility rule, or Feature/trade-off."
+                },
+                "helpTip": "Purpose: sort the notes so your brain sees the plan choice fast. Steps: place each note in the right bin, then read down each bin. Goal: say the trade-off in one line and pick the plan that fits pay and budget."
+              },
+              "description": "Classify key notes from the example so you can compare two plans, name the trade-off, and recommend clearly."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Comp & Benefits Basics Simulator — Task 3: Compare and Explain Benefits Options",
+              "content": {
+                "limits": {
+                  "maxTurns": 6,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "clarity",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Uses the glossary terms correctly (premium, deductible). Keeps paragraphs short. No jargon."
+                  },
+                  {
+                    "id": "math",
+                    "key": "math",
+                    "weight": 1,
+                    "description": "Matches the example math: Plan A ≈ $2,430; Plan B ≈ $2,940."
+                  },
+                  {
+                    "id": "decision",
+                    "key": "decision",
+                    "weight": 1,
+                    "description": "Names the one-line trade-off. Ties choice to the role pay range and budget."
+                  },
+                  {
+                    "id": "workflow",
+                    "key": "workflow",
+                    "weight": 1,
+                    "description": "Checks eligibility and waiting period. Gives one clear enrollment next step and a brief close."
+                  }
+                ],
+                "persona": {
+                  "name": "Benefits Specialist",
+                  "role": "Compensation, Benefits, and Job Analysis Specialist at GreenLeaf Garden Supply",
+                  "style": "Warm, calm, step-by-step coach who keeps language simple and concrete. Uses Explain → Example → Ask. Keeps focus on purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "You are the benefits specialist. You will talk with a manager and a new hire about two health plans: Plan A and Plan B. Your job is to compare, choose, and explain in plain words.",
+                  "setting": "Short meeting. You have the two plan summaries and your worksheet math from the example in the guide.",
+                  "summary": "Purpose: help the team pick a plan that fits the role and budget. Steps: list costs, compare totals, name the trade-off, choose, and give one next step. Goal: one short, clear summary they can use today."
+                },
+                "difficulty": "Beginner",
+                "objectives": [
+                  {
+                    "id": "name-the-key-trade-off-in-one-clear-line-0",
+                    "label": "Name the key trade-off in one clear line.",
+                    "description": null,
+                    "completionSignal": "name-the-key-trade-off-in-one-clear-line-completed-0"
+                  },
+                  {
+                    "id": "show-the-yearly-employee-cost-for-each-plan-with-simple-math-and-a-total-1",
+                    "label": "Show the yearly employee cost for each plan with simple math and a total.",
+                    "description": null,
+                    "completionSignal": "show-the-yearly-employee-cost-for-each-plan-with-simple-math-and-a-total-completed-1"
+                  },
+                  {
+                    "id": "recommend-one-plan-that-fits-the-pay-level-and-budget-and-say-why-in-plain-words-2",
+                    "label": "Recommend one plan that fits the pay level and budget, and say why in plain words.",
+                    "description": null,
+                    "completionSignal": "recommend-one-plan-that-fits-the-pay-level-and-budget-and-say-why-in-plain-words-completed-2"
+                  },
+                  {
+                    "id": "state-one-next-step-for-enrollment-and-confirm-understanding-3",
+                    "label": "State one next step for enrollment and confirm understanding.",
+                    "description": null,
+                    "completionSignal": "state-one-next-step-for-enrollment-and-confirm-understanding-completed-3"
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "Grade 4"
+              },
+              "description": "Practice a short meeting where you explain two health plans. Compare costs and features. Pick one plan and say why in plain words. Follow ordered steps. Keep math simple. End with one next step and a short confirmation."
+            }
+          ],
+          "description": "Review two benefits options for a role. Compare costs and simple features. Recommend one and explain why."
+        }
+      ],
+      "session": {
+        "goal": "Learn core tasks of a compensation and benefits specialist through three linked, simple workflows.",
+        "name": "Comp & Benefits Basics Simulator",
+        "role": "Compensation, Benefits, and Job Analysis Specialists",
+        "cluster": "Management & Business",
+        "description": "Practice job analysis, pay range building, and benefits comparison. Make fair, clear choices and explain them in simple steps."
+      }
+    }
+  }
+}

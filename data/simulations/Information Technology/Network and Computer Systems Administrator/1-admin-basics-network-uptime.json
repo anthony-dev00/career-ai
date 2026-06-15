@@ -1,0 +1,1846 @@
+{
+  "cluster": "Information Technology",
+  "role": "Network and Computer Systems Administrator",
+  "variantIndex": 1,
+  "name": "Admin Basics: Network Uptime",
+  "description": "You practice daily checks, incident triage, and safe change steps to keep services up.",
+  "goal": "Build confidence in core admin routines: health checks, incident handling, and change control.",
+  "hasImage": true,
+  "imageUrl": "https://krgroup.com/wp-content/uploads/2021/07/pexels-anthony-shkraba-7163354-300x200.jpg",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T17:57:59.243Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Run a simple morning checklist. Spot issues early. Log clear notes.",
+        "name": "Morning Health Checks",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Admin Basics: Network Uptime — Morning Health Checks",
+            "markdown": "# Admin Basics: Network Uptime — Morning Health Checks\n\n{% stat label=\"Session length (minutes)\" value=\"15\" trend=\"up\" /%}\n\n## Welcome to BlueStar Logistics Warehouse IT\n\n{% role_snapshot title=\"Your Role\" role=\"Network and Computer Systems Administrator\" purpose=\"Keep core services up through daily checks, clear notes, and fast action.\" %}\nYou work at BlueStar Logistics Warehouse in Building 2.\nYou report to Team Lead Jordan Wu.\nYou partner with Senior Administrator Priya Desai.\n{% /role_snapshot %}\n\nYou do morning health checks to prevent outages.\nHealthy systems keep people working.\nYou follow the same order every day.\n\n---\n\n## Why These Checks Matter\n\nA green status means a service is healthy right now.\nYou still log the check for tracking.\nYou act fast when a risk appears.\n\n{% term_cards title=\"Key Admin Terms\" %}\n- **Network and Computer Systems Administrators** — People who keep servers and networks running.\n- **AD** — Active Directory. A service that manages user logins and permissions.\n- **DNS** — Domain Name System. A service that translates names like portal to IP numbers.\n- **DHCP** — Dynamic Host Configuration Protocol. A service that gives devices IP addresses.\n- **VPN** — Virtual Private Network. A secure tunnel for remote users to reach systems.\n- **Backup** — A saved copy of data used to restore files if lost.\n- **SLA** — Service Level Agreement. A promised response or fix time in hours.\n- **priority** — The level of importance for a task or ticket.\n{% /term_cards %}\n\n{% spotlight title=\"Today's Goal\" eyebrow=\"Morning Health Checks\" %}\nRun the checklist, spot issues early, and log clear notes with timestamps.\n{% /spotlight %}\n\n## The Daily Order\n\n{% day_flow title=\"A Typical Morning Sequence\" %}\n1. 08:00 — Open the monitoring dashboard.\n2. 08:02 — Check AD status first.\n3. 08:04 — Check DNS and DHCP status.\n4. 08:06 — Check VPN gateway status.\n5. 08:08 — Open the Backup report for last night.\n6. 08:10 — Scan the ticket queue by SLA.\n7. 08:12 — Log findings and plan next steps.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Green Means Log and Move On\" %}\nA green status needs no fix now, but you still record it.\nWrite the time, service name, and \"green\" in your note.\nUse 24-hour time like 08:04.\n{% /callout %}\n\n## Example Dashboard Checks\n\nYou check AD first because identity blocks many services.\nIf AD is down, many logins fail at once.\nYou move to DNS and DHCP next.\n\nYou confirm DNS answers quickly.\nYou confirm DHCP has at least 20 free leases.\nYou then check the VPN gateway for active sessions.\n\nYou open the Backup report.\nYou look for \"Success\" and the size, like 120 GB.\nYou note any \"Failure\" count.\n\n---\n\n## Scenario: 08:00 AM Health Checks\n\n{% scenario_walkthrough title=\"Walkthrough\" scenario=\"It is 08:00. You open the dashboard and run checks.\" %}\n1. Open the dashboard and read AD. If green, log: \"08:02 AD green.\"\n2. Check DNS and DHCP. Log: \"08:04 DNS green. 08:04 DHCP green, 28 free leases.\"\n3. Check VPN gateway. Log: \"08:06 VPN green, 46 active sessions.\"\n4. Open Backup report. Log: \"08:08 Backup success: 1 job, 0 failures, 118 GB.\"\n5. Sort tickets by SLA and impact. Pick top 3 items. Write a short plan.\n{% /scenario_walkthrough %}\n\n### What to Log in Tickets\n\n- Write a clear title like \"Morning Health Checks 08:12.\"\n- Add one timestamp for each check.\n- Link any incident ticket to related alerts or dashboards.\n\n{% do_dont title=\"Change Control During Checks\" %}\n**Do:**\n- Follow the same order daily.\n- Log every check with a time.\n- Escalate if a critical service is down for more than 5 minutes.\n\n**Don't:**\n- Make changes without a change record.\n- Skip Backup review.\n- Reorder steps without a reason.\n{% /do_dont %}\n\n## Explain → Example → Ask\n\nYou use SLA to plan work.\nHigher priority and shorter SLA come first.\nThis keeps service reliable.\n\nExample: Two tickets wait.\nOne SLA is 4 hours.\nOne SLA is 1 hour. You pick the 1 hour first.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What does a green status mean right now?\" %}\n{% /checkpoint %}\n\n{% cta href=\"#next-section\" label=\"Start Your First Checklist\" /%}",
+            "description": "Day 1 handbook page for Network and Computer Systems Administrators at BlueStar Logistics Warehouse. You learn why checks matter, what to verify, the order of steps, what to log, and when to escalate. Includes terms, a t"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz — Morning Health Checks",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://business-docs.co.uk/wp-content/uploads/2021/06/BDUK76RAIDARProjectCrisisDashboardandLog06-324x215.png",
+                      "label": "You check AD status first."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://www.cyberciti.biz/media/new/faq/2018/07/The-ping-Command-examples.png",
+                      "label": "You check VPN before AD."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://images.unsplash.com/photo-1758691736934-e5d6d0c7f875?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwyfHx0ZWFtJTIwbGVhZGVyJTIwcG9ydHJhaXQlMjBpbGx1c3RyYXRpb24lMjBidXNpbmVzcyUyMHdvcmtwbGFjZXxlbnwwfHx8fDE3NzI5MTQzNTR8MA&ixlib=rb-4.1.0&q=80&w=400",
+                      "label": "You let the Help Desk check AD."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://blog.sqlauthority.com/i/c/apexrecovery/apexrecovery23.png",
+                      "label": "You start with Backup at 08:00."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://myvisualmanagement.co.uk/wp-content/uploads/2022/06/Red-green-status-dial-gallery.jpg",
+                      "label": "You skip AD if green yesterday."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://myvisualmanagement.co.uk/wp-content/uploads/2022/06/Red-green-status-dial-gallery.jpg",
+                      "label": "Green means healthy now. You still log it."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://rebelsguidetopm.com/wp-content/uploads/2024/05/how-to-use-rag-status-on-projects-800x1200.webp",
+                      "label": "Green means fixed yesterday. Ignore it."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://carbondesignsystem.com/static/b18a92ff89969ce7e25bb8b4720b22a8/3cbba/status-icon-sizes.png",
+                      "label": "Green means low priority next week."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://www.ionos.com/digitalguide/fileadmin/_processed_/0/8/csm_ping-befehl-EN-2_5406003bfd.webp",
+                      "label": "Green means restart the service now."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://cdn.prod.website-files.com/672a2330dd600f5a3d004b98/67c7ef987574b6ed5bc9bacf_67c7a5437ca54973ed08062b-1741154304115.jpg",
+                      "label": "You escalate after 5 minutes down."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://www.shutterstock.com/image-vector/stopwatch-icon-15-minutes-time-260nw-2165437247.jpg",
+                      "label": "You wait 30 minutes before escalate."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://carbondesignsystem.com/static/da104ef59783adcac39ca0ad54c8aa27/6e9cd/status-outlines.png",
+                      "label": "You never escalate green alerts."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://images.peopleimages.com/picture/202304/2684876-business-woman-portrait-smile-and-leadership-for-meeting-planning-or-teamwork-collaboration-at-the-office.-happy-and-confident-female-leader-or-manager-smiling-with-arms-crossed-for-team-management-fit_148_148.jpg",
+                      "label": "Only Priya can escalate ever."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Read each option. Pick the exact match."
+            },
+            "description": "Quick recall check. You use what you just read. Aim for 90%+."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Morning Health Checks vs Planning Actions",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-checks",
+                  "name": "Core service checks",
+                  "color": "#0B7",
+                  "bgColor": "#E6FFF5",
+                  "borderColor": "#0B7",
+                  "description": "You verify service health now and log the result."
+                },
+                {
+                  "id": "bin-planning",
+                  "name": "Planning and notes",
+                  "color": "#06C",
+                  "bgColor": "#E8F3FF",
+                  "borderColor": "#06C",
+                  "description": "You plan work and write clear notes with times."
+                },
+                {
+                  "id": "task-1-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-ad",
+                  "name": "AD status",
+                  "binId": "bin-checks",
+                  "image": "https://www.onepager.com/howto/rag_status_microsoft_project/rag_status_microsoft_project7-NEW.png"
+                },
+                {
+                  "id": "item-dns",
+                  "name": "DNS status",
+                  "binId": "bin-checks",
+                  "image": "https://cdn.prod.website-files.com/607f739c92f9cf647516b37b/66c35292b5e3cfcb972f9392_66bac20696be286aef846708_RAG%20Status%20Dashboard.avif"
+                },
+                {
+                  "id": "item-dhcp",
+                  "name": "DHCP free leases",
+                  "binId": "bin-checks",
+                  "image": "https://images.ctfassets.net/xwxknivhjv1b/5sh8YgRqHAQaVdQCsIikNI/62ceedbf375e75ce92fd61e3ec8f2c51/dhcp_lease_2.png?q=80&w=1000&h=750&fm=png&fl=png8"
+                },
+                {
+                  "id": "item-vpn",
+                  "name": "VPN gateway status",
+                  "binId": "bin-checks",
+                  "image": "https://www.redhat.com/rhdc/managed-files/sysadmin/2021-04/Screen%20Shot%2021-04-20%20at%207.09.46%20AM.png"
+                },
+                {
+                  "id": "item-backup",
+                  "name": "Backup report",
+                  "binId": "bin-checks",
+                  "image": "https://cdn.dribbble.com/userupload/11583585/file/still-f3c36cf88cacde44698488a8774c6b07.png?format=webp&resize=400x300&vertical=center"
+                },
+                {
+                  "id": "item-sla",
+                  "name": "Sort ticket queue by SLA",
+                  "binId": "bin-planning",
+                  "image": "https://cdn1-public.infotech.com/blueprints/Improve-Service-Desk-Ticket-Queue-Management/sample-queue-structure.png"
+                },
+                {
+                  "id": "item-timestamps",
+                  "name": "Add timestamps to notes",
+                  "binId": "bin-planning",
+                  "image": "https://clockify.me/help/wp-content/uploads/2021/05/Export-CSV-audit-log-1024x529.png"
+                },
+                {
+                  "id": "item-plan3",
+                  "name": "Write plan: top three items",
+                  "binId": "bin-planning",
+                  "image": "https://www.activtrak.com/wp-content/uploads/2021/01/2021-01-04-11.png"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items yet. Items will load in a moment."
+              },
+              "helpTip": "Why: This keeps services up. What: Sort items into checks or planning. How: Drag each item into the best bin."
+            },
+            "description": "You practice the daily flow. You sort each item. You build speed and confidence."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Admin Basics: Network Uptime — Practice Chat: Morning Health Checks",
+            "content": {
+              "limits": {
+                "maxTurns": 10,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "order",
+                  "weight": 1,
+                  "description": "Learner gives the exact order. Minor wording is fine. Sequence must match."
+                },
+                {
+                  "id": "r2",
+                  "key": "green_timestamp",
+                  "weight": 1,
+                  "description": "Includes service name, the word green, and 24-hour time."
+                },
+                {
+                  "id": "r3",
+                  "key": "escalate",
+                  "weight": 1,
+                  "description": "Mentions critical service and five-minute window."
+                },
+                {
+                  "id": "r4",
+                  "key": "next_step",
+                  "weight": 1,
+                  "description": "Says to scan the ticket queue by SLA after Backup review."
+                }
+              ],
+              "persona": {
+                "name": "Team Lead Jordan Wu",
+                "role": "Team Lead, BlueStar Logistics Warehouse IT",
+                "style": "Friendly, calm coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use support-first wording: purpose, steps, goal. Keep sentences short. Keep tone warm and practical.",
+                "voice": {
+                  "energy": "warm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Morning. Quick check-in on your health checks update. Start with the order you use.",
+                "setting": "BlueStar Logistics Warehouse IT chat at 08:05. You have the handbook open in the side panel.",
+                "summary": "You are the junior systems admin on morning shift. You send a short update to Team Lead Jordan Wu. You follow the daily order from the handbook. You share one green status with a timestamp. You state when you escalate a critical outage. You choose the best next step for checks."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the check order from AD to Backup.",
+                  "description": "Say the order: **AD**, **DNS** and **DHCP**, **VPN**, **Backup**.",
+                  "completionSignal": "Learner lists the sequence correctly."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Report one green status with a timestamp.",
+                  "description": "Share any single service marked green with a 24-hour time, like 08:04.",
+                  "completionSignal": "Learner posts a correct green status line with time."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State when you escalate a critical outage.",
+                  "description": "Say you escalate if a critical service is down more than five minutes.",
+                  "completionSignal": "Learner states the five-minute escalation rule."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for morning health checks.",
+                  "description": "Pick the next step from the sequence after Backup: sort tickets by **SLA**.",
+                  "completionSignal": "Learner states to scan the ticket queue by SLA."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short practice chat with a friendly coworker to reinforce the morning checks order, logging, and escalation timing."
+          }
+        ],
+        "description": "You learn and practice daily service checks that prevent outages."
+      },
+      {
+        "goal": "Stabilize service fast. Communicate clearly. Log facts, not guesses.",
+        "name": "Incident Triage: Network Down",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Admin Basics: Network Uptime — Day 1 Orientation",
+            "markdown": "## Admin Basics: Network Uptime — Day 1 Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Network and Computer Systems Administrator\" purpose=\"Restore service fast during incidents and keep clear records\" %}\nYou work at Northbridge Tech Hub. You support office and lab teams.\nYour lead is Priya Nair, Network Lead. Your partner is Alex Chen, Help Desk Supervisor.\nYou protect uptime and share clear updates.\n{% /role_snapshot %}\n\n{% stat label=\"Status update cadence\" value=\"Every 15 minutes\" trend=\"up\" /%}\n\n### Why this matters\n\nIncidents stop work and cost time. You reduce impact and stress.\nYou restore service and keep users informed.\nYou write notes others can trust.\n\n---\n\n## Key Terms You Will Use\n\n{% term_cards title=\"Network Triage Terms\" %}\n- **Incident** — an unplanned service outage.\n- **Scope** — what is impacted.\n- **Ping** — a test that checks reachability.\n- **Traceroute** — a path test.\n- **DNS** — Domain Name System. It turns names into IP addresses.\n- **ETA** — Estimated Time of Arrival. When users can expect the next update or fix.\n- **Priority** — the level of impact and urgency.\n- **Handoff** — a clear transfer of work with status and next steps.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Your Goal During Incident Triage: Network Down\" %}\nStabilize service fast. Communicate clearly. Log facts, not guesses.\nAcknowledge alerts within 2 minutes. Post updates every 15 minutes during impact.\nAvoid risky changes until you know the scope.\n{% /callout %}\n\n## A Typical Incident Moment\n\nAt 10:15, monitoring alerts say “Office Net Down.” Multiple users lose email.\nYou see a high-priority ticket in the queue. The ticket links to the alert.\nYou focus on fast, safe checks.\n\n{% day_flow title=\"Fast Timeline for the First 30 Minutes\" %}\n1. 10:15 — Acknowledge the alert in the monitoring tool within 2 minutes.\n2. 10:17 — Open or update the incident ticket with the first timestamp.\n3. 10:18 — Test reachability with ping to the gateway first.\n4. 10:20 — Run traceroute to find where the path fails.\n5. 10:23 — Check switch uplink status and errors on the core switch.\n6. 10:25 — If allowed, move traffic to the backup link as a temporary fix.\n7. 10:28 — Post a status update with scope and next ETA at 10:43.\n8. 10:30 — Escalate to Priya Nair if backbone links fail.\n{% /day_flow %}\n\n### Tools You Use\n\nYou use the monitoring dashboard and the ticketing system.\nYou use ping and traceroute on your laptop.\nYou check switch ports on the network console.\n\n---\n\n## Step-by-Step: Triage “Network Down”\n\n{% scenario_walkthrough title=\"Stabilize and Communicate\" scenario=\"At 10:15, Office Net Down alert. Users cannot reach email.\" %}\n1. Acknowledge the alert in 2 minutes. Add the 10:15 timestamp in the ticket.\n2. Define scope in plain language. Example: “Email and web down for 42 office users.”\n3. Test reachability. Ping the gateway 4 times and note loss or delay.\n4. Map the path. Run traceroute to the email host and note the first fail hop.\n5. Check hardware. Review switch uplink status and error counts on the core switch.\n6. Apply a safe temporary fix if approved. Move traffic to the backup uplink.\n7. Communicate. Post status with scope, action, and the next update time.\n{% /scenario_walkthrough %}\n\n### Example\n\nYou ping the gateway and see packet loss.\nYou find the core switch uplink is down. The backup link is healthy at 1 Gbps.\nYou move traffic to the backup link and service returns in 6 minutes.\n\n{% do_dont title=\"During Triage\" %}\n**Do:**\n- State only what you observe.\n- Time-stamp each action, like 10:17 and 10:23.\n- Link the alert to the incident ticket.\n\n**Don't:**\n- Guess at causes.\n- Change many settings at once.\n- Promise an ETA without a stable plan.\n{% /do_dont %}\n\n### How Decisions Are Made\n\nYou set priority by scope and urgency.\nYou escalate to Priya Nair if a backbone link fails or risk is high.\nYou handoff to Alex Chen with notes and times when service is stable.\n\n### What to Record\n\nRecord the first timestamp and each test result.\nInclude ping results, traceroute hop, and switch port status.\nClose the ticket only after a user confirms service works.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What do you ping first during scope checks?\" %}\nThink about the test order you learned.\n{% /checkpoint %}\n\n### Support Examples\n\n- Ping count: 4 pings to the gateway.\n- Status update frequency: every 15 minutes during impact.\n- Acknowledge time: within 2 minutes.\n- Backup uplink speed: 1 Gbps.\n\n{% spotlight title=\"Stay Focused\" eyebrow=\"Main Goal First\" %}\nFocus on the main goal before extra details. Stabilize, communicate, and document.\nThen seek root cause with the team.\n{% /spotlight %}",
+            "description": "Day 1 handbook page for Network and Computer Systems Administrators on incident triage when the network is down. Covers purpose, tools, terms, daily flow, step-by-step triage, decisions, documentation, and communication"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Incident Triage — Network Down",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://www.activtrak.com/wp-content/uploads/2021/01/2021-01-04-11.png",
+                      "label": "Acknowledge the alert within 2 minutes."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://statusgator.com/blog/wp-content/uploads/2023/08/github-status.png",
+                      "label": "Acknowledge the alert after 15 minutes."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://d1eipm3vz40hy0.cloudfront.net/ProProfs-Help-Desk-optimized.jpg",
+                      "label": "Only Help Desk acknowledges alerts."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://phoenixnap.com/kb/wp-content/uploads/2021/08/traceroute-with-In-options.png",
+                      "label": "Acknowledge after traceroute completes."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq",
+                      "label": "Skip acknowledgment during backbone failures."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://www.cyberciti.biz/media/new/faq/2018/07/The-ping-Command-examples.png",
+                      "label": "Ping the gateway first."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2023/11/3-8.png?q=50&fit=crop&w=646&dpr=1.5",
+                      "label": "Run traceroute before any ping."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://pollackpeacebuilding.com/wp-content/uploads/2024/08/workplace-conflict-scenario.jpg",
+                      "label": "Ask users to reboot first."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://signoz.io/img/guides/2024/07/docker-logs-location-Untitled.webp",
+                      "label": "Check DNS first for every outage."
+                    },
+                    {
+                      "id": "opt-2e",
+                      "image": "https://community.cisco.com/t5/image/serverpage/image-id/195331i793B567C9F3ABB75/image-size/medium?v=v2&px=400",
+                      "label": "Change switch settings before tests."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://statusgator.com/blog/wp-content/uploads/2023/08/Quickbase-screenshot.png",
+                      "label": "Post updates every 15 minutes during impact."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://pmitools.net/wp-content/uploads/2024/05/status-update-email-template-min-scaled.jpg",
+                      "label": "Post updates once per hour."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://cdn.prod.website-files.com/65eead4fb17e4a53aebb2a91/68d4b35eaacae45c3a543b67_Incident%20Response%20Communication%20Plans%20Internal,%20External%20&%20Status%20Updates%20(6).jpg",
+                      "label": "Post updates only after service returns."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq",
+                      "label": "Skip updates during backbone failures."
+                    },
+                    {
+                      "id": "opt-3e",
+                      "image": "https://storage.googleapis.com/cdn-website-bolddesk/2025/05/91b9077f-agent-ticket-queue-management.webp",
+                      "label": "Post updates only to the ticket."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Tip: Look for exact words in the side panel. Match the wording."
+            },
+            "description": "You check key steps and timing. Answer by recalling one clear fact from the page. You can look at the side panel anytime."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort What You Saw vs What You Did",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-observation",
+                  "name": "Observation",
+                  "color": "#1f78b4",
+                  "bgColor": "#e8f2fb",
+                  "borderColor": "#1f78b4",
+                  "description": "Observation means what you saw or measured during triage."
+                },
+                {
+                  "id": "bin-action",
+                  "name": "Action",
+                  "color": "#33a02c",
+                  "bgColor": "#eaf7ea",
+                  "borderColor": "#33a02c",
+                  "description": "Action means what you did as a step during triage."
+                },
+                {
+                  "id": "task-2-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-ack",
+                  "name": "Acknowledge the alert in 2 minutes.",
+                  "binId": "bin-action",
+                  "image": "https://www.activtrak.com/wp-content/uploads/2021/01/2021-01-04-11.png"
+                },
+                {
+                  "id": "item-timestamp",
+                  "name": "Add the 10:15 timestamp in the ticket.",
+                  "binId": "bin-action",
+                  "image": "https://cdn.airops.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTY4NTQxMTQsInB1ciI6ImJsb2JfaWQifX0=--6da84ed906274080df4de9ec9c152cecb7c74323/https---www.atlassian.com-software-jira-service-management_1759934751.png"
+                },
+                {
+                  "id": "item-ping",
+                  "name": "Ping the gateway first.",
+                  "binId": "bin-action",
+                  "image": "https://www.cyberciti.biz/media/new/faq/2018/07/The-ping-Command-examples.png"
+                },
+                {
+                  "id": "item-tr",
+                  "name": "Run traceroute to find the first fail hop.",
+                  "binId": "bin-action",
+                  "image": "https://www.computerperformance.co.uk/wp-content/uploads/2018/10/Windows-Traceroute-2.png"
+                },
+                {
+                  "id": "item-uplinkcheck",
+                  "name": "Check switch uplink status and errors.",
+                  "binId": "bin-action",
+                  "image": "https://community.cisco.com/t5/image/serverpage/image-id/195327iD1F96092C1573916/image-size/medium?v=v2&px=400"
+                },
+                {
+                  "id": "item-packetloss",
+                  "name": "You see packet loss on the gateway ping.",
+                  "binId": "bin-observation",
+                  "image": "https://www.cyberciti.biz/media/new/faq/2018/07/The-ping-Command-examples.png"
+                },
+                {
+                  "id": "item-uplinkdown",
+                  "name": "The core switch uplink is down.",
+                  "binId": "bin-observation",
+                  "image": "https://community.cisco.com/t5/image/serverpage/image-id/195331i793B567C9F3ABB75/image-size/medium?v=v2&px=400"
+                },
+                {
+                  "id": "item-update15",
+                  "name": "Post a status update every 15 minutes during impact.",
+                  "binId": "bin-action",
+                  "image": "https://cdn.vectorstock.com/i/500p/41/28/15-minutes-stopwatch-hand-icon-vector-42614128.jpg"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit your sorting",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "You sort by meaning. Observation is what you saw. Action is what you did."
+            },
+            "description": "You build triage confidence. You sort clear statements. You match each item to Observation or Action."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Admin Basics: Network Uptime — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 10,
+                "maxDurationSec": 360
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "timing",
+                  "weight": 1,
+                  "description": "Says acknowledge within 2 minutes and posts updates every 15 minutes if mentioned."
+                },
+                {
+                  "id": "r2",
+                  "key": "order",
+                  "weight": 1,
+                  "description": "Says ping gateway first, then traceroute to find the fail hop."
+                },
+                {
+                  "id": "r3",
+                  "key": "scope",
+                  "weight": 1,
+                  "description": "States scope in plain language without guesses."
+                },
+                {
+                  "id": "r4",
+                  "key": "nextstep",
+                  "weight": 1,
+                  "description": "Says to check switch uplink status/errors and use backup uplink if allowed."
+                }
+              ],
+              "persona": {
+                "name": "Junior Admin",
+                "role": "Network and Computer Systems Administrator",
+                "style": "Warm and steady. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Use support-first wording: purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "moderate",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Floor Supervisor: Hey. Office net looks down. I need the quick plan. What do you do first, and when?",
+                "setting": "You chat with the Floor Supervisor during an outage report. The description is open in the side panel.",
+                "summary": "You are the Junior Admin. You respond to a report of a network down. You follow the taught order. You keep times. You give simple, clear updates."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-steps-time",
+                  "label": "Explain the first two triage steps with times.",
+                  "description": "Say you acknowledge the alert within 2 minutes, then record the first timestamp in the ticket.",
+                  "completionSignal": "Learner states: acknowledge within 2 minutes; record first timestamp in ticket."
+                },
+                {
+                  "id": "obj-ping-trace",
+                  "label": "State the ping then traceroute order.",
+                  "description": "Say you ping the gateway first, then run traceroute to find the fail hop.",
+                  "completionSignal": "Learner states: ping gateway first; then traceroute to find fail hop."
+                },
+                {
+                  "id": "obj-scope-plain",
+                  "label": "Give a plain-language scope update.",
+                  "description": "State scope in plain language, like what is impacted for users.",
+                  "completionSignal": "Learner gives a plain-language scope statement."
+                },
+                {
+                  "id": "obj-best-next-step",
+                  "label": "Best next step for incident triage: network down.",
+                  "description": "Say you check switch uplink status and errors, and avoid risky changes. If allowed, move traffic to the backup uplink as a safe temporary fix.",
+                  "completionSignal": "Learner states: check switch uplink status/errors; safe backup uplink if allowed."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short role‑play to practice fast incident triage steps for a network down event."
+          }
+        ],
+        "description": "You learn and practice fast triage steps for a network incident."
+      },
+      {
+        "goal": "Plan a change, reduce risk, and verify service after the patch.",
+        "name": "Safe Change: Patch a Server",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Admin Basics: Network Uptime — Safe Change: Patch a Server",
+            "markdown": "## Admin Basics: Network Uptime — Safe Change: Patch a Server\n\n{% role_snapshot title=\"Your Role\" role=\"Network and Computer Systems Administrators\" purpose=\"Apply patches with low risk and verify service\" %}\nYou work at NorthBridge IT Services.\nYou keep systems up and safe.\nYou report to Team Lead Jordan Wu.\nYou partner with Senior Engineer Priya Desai.\nYour goal is steady uptime and clear records.\n{% /role_snapshot %}\n\nPatching matters because it fixes security issues and bugs.\nThis protects users and data.\nYou use a safe change flow to reduce risk.\n\n---\n\n## Key Terms for This Task\n\n{% term_cards title=\"Words You Use Today\" %}\n- **Change record** — a ticket for planned work. It includes purpose, risk, and backout.\n- **Maintenance window** — scheduled time for change. It has start and end times.\n- **Snapshot** — a point-in-time copy. It lets you roll back fast.\n- **Staging** — test environment. You try changes here before production.\n- **Priority** — the level of impact or urgency. It guides what happens first.\n- **Handoff** — a short update to the next shift. It lists status and next step.\n- **Next step** — the very next clear action. It keeps work moving.\n{% /term_cards %}\n\n{% stat label=\"Target uptime\" value=\"99.9%\" trend=\"up\" /%}\n\n---\n\n## A Typical Safe Change Day\n\n{% day_flow title=\"Today’s Flow for Patching\" %}\n1. 08:30 — Review monitoring and tickets for 15 minutes.\n2. 08:45 — Draft the change record with purpose and risk.\n3. 09:00 — Request approvals and pick a maintenance window.\n4. 16:00 — Send user notice for Friday 19:00–20:00.\n5. 19:00 — Start the window. Take a snapshot.\n6. 19:10 — Patch staging first. Verify for 10 minutes.\n7. 19:25 — Patch production. Verify shares and DNS.\n8. 19:50 — Attach evidence. Update results and close.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Concrete Details You Must Track\" %}\nWrite exact times like 19:00 and 20:00.\nNote server names like FileServer01.\nRecord counts like 4 patches installed.\nSave 2 screenshots and 1 log file.\nAdd the ticket ID and who approved.\n{% /callout %}\n\n## Explain → Example → Ask\n\nYou create the change record before any production patch.\nYou include purpose, risk, and backout steps.\nYou get approval and schedule a maintenance window.\n\nExample: You plan to patch FileServer01.\nYou choose Friday 19:00–20:00 to avoid work hours.\nYou notify users at least 24 hours before.\n\nAsk: What comes before patching production?\nAnswer: You patch staging first, then verify.\n\n---\n\n## Scenario Walkthrough: Patch FileServer01 Safely\n\n{% scenario_walkthrough title=\"Follow These Steps\" scenario=\"You patch FileServer01 during an approved window.\" %}\n1. Create the **Change record** with purpose, risk, and backout steps.\n2. Schedule a **Maintenance window** and get approval from Jordan Wu.\n3. Take a **Snapshot** or backup at 18:55. Confirm it completes.\n4. Patch **Staging** first at 19:10. Log results.\n5. Patch production at 19:25. Verify shares and DNS by 19:40.\n{% /scenario_walkthrough %}\n\nAfter patching, you verify key services and logs.\nYou check that shares open in 2 tries or less.\nYou confirm DNS resolves in under 1 second.\n\nAttach evidence to the change.\nAdd 3 screenshots of versions and a 200-line log snippet.\nWrite the result and the timestamp 19:50.\n\nUpdate handoff notes for the night team.\nState status, risk, and the next step.\nClose the change if all checks pass.\n\n{% do_dont title=\"Do and Don't for Safe Change\" %}\n**Do:**\n- Create an approved change before touching production.\n- Take a snapshot or backup before patching.\n- Patch staging first and verify.\n\n**Don't:**\n- Patch production without approval.\n- Skip the backup or snapshot step.\n- Close the change without evidence.\n{% /do_dont %}\n\n{% spotlight title=\"Why Staging First?\" eyebrow=\"Risk Control\" %}\nStaging catches problems early.\nYou protect users and uptime.\nYou keep impact low.\n{% /spotlight %}\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What must exist before any production patch?\" %}\nThink about the safe flow and approvals.\n{% /checkpoint %}\n\nImages:\n\n- Change record example: https://cdn.airops.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTY4NTQxMTQsInB1ciI6ImJsb2JfaWQifX0=--6da84ed906274080df4de9ec9c152cecb7c74323/https---www.atlassian.com-software-jira-service-management_1759934751.png\n\n- Snapshot manager view: https://xopero.com/blog/wp-content/uploads/2025/11/4-vmware-snapshot-technology-using-snapshot-manager-1024x640.png",
+            "description": "Day 1 orientation for Network and Computer Systems Administrators at NorthBridge IT Services. You learn safe change steps to patch a server with low risk, clear approvals, backups, staging-first testing, and post-change"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Admin Basics: Network Uptime — Pop Quiz",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "image": "https://www.proprofsdesk.com/blog/wp-content/uploads/2025/09/Ticketing-system-user-request.png",
+                      "label": "You create a change record before production."
+                    },
+                    {
+                      "id": "opt2",
+                      "image": "https://alexkitchens.net/assets/images/posts/pull-request-process/comment-blockings.svg",
+                      "label": "You patch production, then request approval."
+                    },
+                    {
+                      "id": "opt3",
+                      "image": "https://alexkitchens.net/assets/images/posts/pull-request-process/slack-discussion.svg",
+                      "label": "You ask the sales team for approval."
+                    },
+                    {
+                      "id": "opt4",
+                      "image": "https://www.proprofsdesk.com/blog/wp-content/uploads/2024/11/Dashboard.png",
+                      "label": "You skip the change if risk is low."
+                    },
+                    {
+                      "id": "opt5",
+                      "image": "https://www.helpwire.app/blog/wp-content/uploads/2024/12/zendesk_interface.png",
+                      "label": "You only log changes after a failure."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "image": "https://xopero.com/blog/wp-content/uploads/2025/11/4-vmware-snapshot-technology-using-snapshot-manager-1024x640.png",
+                      "label": "Snapshot happens at 18:55 before patch."
+                    },
+                    {
+                      "id": "opt2",
+                      "image": "https://xopero.com/blog/wp-content/uploads/2025/11/5-vmware-snapshot-technology-restoring-snapshot-1024x366.png",
+                      "label": "Snapshot happens after production verifies."
+                    },
+                    {
+                      "id": "opt3",
+                      "image": "https://docs.harvesterhci.io/assets/images/restore-vm-snapshot-82e23610c43dcd363db52d7f39d159bd.png",
+                      "label": "Backup is only for staging servers."
+                    },
+                    {
+                      "id": "opt4",
+                      "image": "https://xopero.com/blog/wp-content/uploads/2025/11/2-vmware-snapshot-technology-naming-and-describing-snapshot.png",
+                      "label": "You take two snapshots at 19:40."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "image": "https://oroinc.com/b2b-ecommerce/wp-content/uploads/sites/3/2019/05/Software-environments.png?x70520",
+                      "label": "You patch staging before production."
+                    },
+                    {
+                      "id": "opt2",
+                      "image": "https://flatirons.com/static/29a6e2132dba94118ff622f18777647f/bf828/5-2.webp",
+                      "label": "You patch production first to save time."
+                    },
+                    {
+                      "id": "opt3",
+                      "image": "https://assets.northflank.com/staging_env_95ca6c42e7.png?auto=avif&quality=100&width=937",
+                      "label": "You skip staging if uptime is high."
+                    },
+                    {
+                      "id": "opt4",
+                      "image": "https://www.nakivo.com/blog/wp-content/uploads/2021/08/11.-Specifying-permissions-for-a-Scale-Out-File-Server-used-with-Hyper-V.webp",
+                      "label": "You test only DNS, not shares."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can look at the side panel. Read each option slowly."
+            },
+            "description": "You check simple facts from the Safe Change flow. You can use the side panel."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Safe Change Steps: Before vs During/After Window",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-before",
+                  "name": "Before window",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EE",
+                  "borderColor": "#0B6E4F",
+                  "description": "You finish planning and prep before the maintenance window starts."
+                },
+                {
+                  "id": "bin-duringafter",
+                  "name": "During/After window",
+                  "color": "#1E4BDC",
+                  "bgColor": "#ECF1FF",
+                  "borderColor": "#1E4BDC",
+                  "description": "You do work during the window and wrap up after."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#6B7280",
+                  "bgColor": "#F3F4F6",
+                  "borderColor": "#6B7280",
+                  "description": "Use this if an item does not clearly match the other bins."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-change-record",
+                  "name": "Change record",
+                  "binId": "bin-before",
+                  "image": "https://cdn.airops.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTY4NTQxMTQsInB1ciI6ImJsb2JfaWQifX0=--6da84ed906274080df4de9ec9c152cecb7c74323/https---www.atlassian.com-software-jira-service-management_1759934751.png"
+                },
+                {
+                  "id": "item-maint-window",
+                  "name": "Maintenance window",
+                  "binId": "bin-before",
+                  "image": "https://imgix.datadoghq.com/img/blog/on-call-rotations/datadog-on-call-schedule.png?auto=compress,format&cs=origin&lossless=true&fit=max&q=75&w=&h=&dpr=1"
+                },
+                {
+                  "id": "item-snapshot-1855",
+                  "name": "Snapshot at 18:55",
+                  "binId": "bin-before",
+                  "image": "https://xopero.com/blog/wp-content/uploads/2025/11/4-vmware-snapshot-technology-using-snapshot-manager-1024x640.png"
+                },
+                {
+                  "id": "item-patch-staging-1910",
+                  "name": "Patch staging at 19:10",
+                  "binId": "bin-duringafter",
+                  "image": "https://assets.northflank.com/staging_env_95ca6c42e7.png?auto=avif&quality=100&width=937"
+                },
+                {
+                  "id": "item-patch-production-1925",
+                  "name": "Patch production at 19:25",
+                  "binId": "bin-duringafter",
+                  "image": "https://media.gettyimages.com/id/182710787/photo/server-room.jpg?s=612x612&w=0&k=20&c=zOJ3PoWqa6dUvfOjkYeZvCuf593NPneHB__s6g5oekw="
+                },
+                {
+                  "id": "item-verify-shares-dns-1940",
+                  "name": "Verify shares and DNS by 19:40",
+                  "binId": "bin-duringafter",
+                  "image": "https://activedirectorypro.com/wp-content/uploads/2022/12/nslookup-command-domain-controller-1.webp"
+                },
+                {
+                  "id": "item-attach-evidence-1950",
+                  "name": "Attach 3 screenshots and 1 log",
+                  "binId": "bin-duringafter",
+                  "image": "https://user-images.githubusercontent.com/2526486/75874431-55363d00-5e1a-11ea-886a-f6c47c9adfba.png"
+                },
+                {
+                  "id": "task-3-item-8",
+                  "name": "Why change records matter",
+                  "binId": "bin-duringafter",
+                  "image": "maintenance window calendar"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items yet. Drag items here."
+              },
+              "helpTip": "This keeps uptime at 99.9%. Sort steps by when you do them. Use exact terms from the panel."
+            },
+            "description": "You sort steps for a safe server patch. You use the description panel to help. Your goal is correct order by time and clear records."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Admin Basics: Network Uptime — Practice: Safe Change Patch Brief",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "accuracy",
+                  "weight": 1,
+                  "description": "Gives the exact fact or timing from the scene."
+                },
+                {
+                  "id": "r2",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Responds to prompts and improves with coaching."
+                },
+                {
+                  "id": "r3",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Keeps answers simple and on-topic."
+                },
+                {
+                  "id": "r4",
+                  "key": "completion",
+                  "weight": 1,
+                  "description": "Provides the needed item for each objective."
+                }
+              ],
+              "persona": {
+                "name": "Team Lead Jordan Wu",
+                "role": "Team Lead, NorthBridge IT Services",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps and clear checks. Celebrate small wins.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey. Quick patch plan check-in. I want the basics first.",
+                "setting": "Short call before the Friday maintenance window at NorthBridge IT Services.",
+                "summary": "You are the junior admin. You brief Jordan Wu on your safe change plan to patch FileServer01. You share purpose and risk, backup timing, staging-first, and one post-change check."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the change record purpose and risk.",
+                  "description": "Say that a **Change record** means a ticket for planned work. It includes purpose and risk.",
+                  "completionSignal": "Learner states change record is a ticket for planned work and mentions purpose and risk."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Name when you take the Snapshot or backup.",
+                  "description": "Say you take the **Snapshot** at 18:55 before patching.",
+                  "completionSignal": "Learner says snapshot at 18:55."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State that you patch staging before production.",
+                  "description": "Say you patch **Staging** first to reduce risk, then production.",
+                  "completionSignal": "Learner says staging first, then production."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "List one post-change verification step.",
+                  "description": "Say you verify shares or DNS after patching.",
+                  "completionSignal": "Learner names shares or DNS verification."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "You brief your Team Lead on your server patch plan. You recall key facts to keep risk low and uptime high."
+          }
+        ],
+        "description": "You learn and practice safe change steps to patch a server."
+      }
+    ],
+    "session": {
+      "goal": "Build confidence in core admin routines: health checks, incident handling, and change control.",
+      "name": "Admin Basics: Network Uptime",
+      "role": "Network and Computer Systems Administrators",
+      "cluster": "Information Technology",
+      "description": "You practice daily checks, incident triage, and safe change steps to keep services up."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T17:57:59.243Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Run a simple morning checklist. Spot issues early. Log clear notes.",
+          "name": "Morning Health Checks",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Admin Basics: Network Uptime — Morning Health Checks",
+              "markdown": "# Admin Basics: Network Uptime — Morning Health Checks\n\n{% stat label=\"Session length (minutes)\" value=\"15\" trend=\"up\" /%}\n\n## Welcome to BlueStar Logistics Warehouse IT\n\n{% role_snapshot title=\"Your Role\" role=\"Network and Computer Systems Administrator\" purpose=\"Keep core services up through daily checks, clear notes, and fast action.\" %}\nYou work at BlueStar Logistics Warehouse in Building 2.\nYou report to Team Lead Jordan Wu.\nYou partner with Senior Administrator Priya Desai.\n{% /role_snapshot %}\n\nYou do morning health checks to prevent outages.\nHealthy systems keep people working.\nYou follow the same order every day.\n\n---\n\n## Why These Checks Matter\n\nA green status means a service is healthy right now.\nYou still log the check for tracking.\nYou act fast when a risk appears.\n\n{% term_cards title=\"Key Admin Terms\" %}\n- **Network and Computer Systems Administrators** — People who keep servers and networks running.\n- **AD** — Active Directory. A service that manages user logins and permissions.\n- **DNS** — Domain Name System. A service that translates names like portal to IP numbers.\n- **DHCP** — Dynamic Host Configuration Protocol. A service that gives devices IP addresses.\n- **VPN** — Virtual Private Network. A secure tunnel for remote users to reach systems.\n- **Backup** — A saved copy of data used to restore files if lost.\n- **SLA** — Service Level Agreement. A promised response or fix time in hours.\n- **priority** — The level of importance for a task or ticket.\n{% /term_cards %}\n\n{% spotlight title=\"Today's Goal\" eyebrow=\"Morning Health Checks\" %}\nRun the checklist, spot issues early, and log clear notes with timestamps.\n{% /spotlight %}\n\n## The Daily Order\n\n{% day_flow title=\"A Typical Morning Sequence\" %}\n1. 08:00 — Open the monitoring dashboard.\n2. 08:02 — Check AD status first.\n3. 08:04 — Check DNS and DHCP status.\n4. 08:06 — Check VPN gateway status.\n5. 08:08 — Open the Backup report for last night.\n6. 08:10 — Scan the ticket queue by SLA.\n7. 08:12 — Log findings and plan next steps.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Green Means Log and Move On\" %}\nA green status needs no fix now, but you still record it.\nWrite the time, service name, and \"green\" in your note.\nUse 24-hour time like 08:04.\n{% /callout %}\n\n## Example Dashboard Checks\n\nYou check AD first because identity blocks many services.\nIf AD is down, many logins fail at once.\nYou move to DNS and DHCP next.\n\nYou confirm DNS answers quickly.\nYou confirm DHCP has at least 20 free leases.\nYou then check the VPN gateway for active sessions.\n\nYou open the Backup report.\nYou look for \"Success\" and the size, like 120 GB.\nYou note any \"Failure\" count.\n\n---\n\n## Scenario: 08:00 AM Health Checks\n\n{% scenario_walkthrough title=\"Walkthrough\" scenario=\"It is 08:00. You open the dashboard and run checks.\" %}\n1. Open the dashboard and read AD. If green, log: \"08:02 AD green.\"\n2. Check DNS and DHCP. Log: \"08:04 DNS green. 08:04 DHCP green, 28 free leases.\"\n3. Check VPN gateway. Log: \"08:06 VPN green, 46 active sessions.\"\n4. Open Backup report. Log: \"08:08 Backup success: 1 job, 0 failures, 118 GB.\"\n5. Sort tickets by SLA and impact. Pick top 3 items. Write a short plan.\n{% /scenario_walkthrough %}\n\n### What to Log in Tickets\n\n- Write a clear title like \"Morning Health Checks 08:12.\"\n- Add one timestamp for each check.\n- Link any incident ticket to related alerts or dashboards.\n\n{% do_dont title=\"Change Control During Checks\" %}\n**Do:**\n- Follow the same order daily.\n- Log every check with a time.\n- Escalate if a critical service is down for more than 5 minutes.\n\n**Don't:**\n- Make changes without a change record.\n- Skip Backup review.\n- Reorder steps without a reason.\n{% /do_dont %}\n\n## Explain → Example → Ask\n\nYou use SLA to plan work.\nHigher priority and shorter SLA come first.\nThis keeps service reliable.\n\nExample: Two tickets wait.\nOne SLA is 4 hours.\nOne SLA is 1 hour. You pick the 1 hour first.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What does a green status mean right now?\" %}\n{% /checkpoint %}\n\n{% cta href=\"#next-section\" label=\"Start Your First Checklist\" /%}",
+              "description": "Day 1 handbook page for Network and Computer Systems Administrators at BlueStar Logistics Warehouse. You learn why checks matter, what to verify, the order of steps, what to log, and when to escalate. Includes terms, a t"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz — Morning Health Checks",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://business-docs.co.uk/wp-content/uploads/2021/06/BDUK76RAIDARProjectCrisisDashboardandLog06-324x215.png",
+                        "label": "You check AD status first."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://www.cyberciti.biz/media/new/faq/2018/07/The-ping-Command-examples.png",
+                        "label": "You check VPN before AD."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://images.unsplash.com/photo-1758691736934-e5d6d0c7f875?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwyfHx0ZWFtJTIwbGVhZGVyJTIwcG9ydHJhaXQlMjBpbGx1c3RyYXRpb24lMjBidXNpbmVzcyUyMHdvcmtwbGFjZXxlbnwwfHx8fDE3NzI5MTQzNTR8MA&ixlib=rb-4.1.0&q=80&w=400",
+                        "label": "You let the Help Desk check AD."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://blog.sqlauthority.com/i/c/apexrecovery/apexrecovery23.png",
+                        "label": "You start with Backup at 08:00."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://myvisualmanagement.co.uk/wp-content/uploads/2022/06/Red-green-status-dial-gallery.jpg",
+                        "label": "You skip AD if green yesterday."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://myvisualmanagement.co.uk/wp-content/uploads/2022/06/Red-green-status-dial-gallery.jpg",
+                        "label": "Green means healthy now. You still log it."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://rebelsguidetopm.com/wp-content/uploads/2024/05/how-to-use-rag-status-on-projects-800x1200.webp",
+                        "label": "Green means fixed yesterday. Ignore it."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://carbondesignsystem.com/static/b18a92ff89969ce7e25bb8b4720b22a8/3cbba/status-icon-sizes.png",
+                        "label": "Green means low priority next week."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://www.ionos.com/digitalguide/fileadmin/_processed_/0/8/csm_ping-befehl-EN-2_5406003bfd.webp",
+                        "label": "Green means restart the service now."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://cdn.prod.website-files.com/672a2330dd600f5a3d004b98/67c7ef987574b6ed5bc9bacf_67c7a5437ca54973ed08062b-1741154304115.jpg",
+                        "label": "You escalate after 5 minutes down."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://www.shutterstock.com/image-vector/stopwatch-icon-15-minutes-time-260nw-2165437247.jpg",
+                        "label": "You wait 30 minutes before escalate."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://carbondesignsystem.com/static/da104ef59783adcac39ca0ad54c8aa27/6e9cd/status-outlines.png",
+                        "label": "You never escalate green alerts."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://images.peopleimages.com/picture/202304/2684876-business-woman-portrait-smile-and-leadership-for-meeting-planning-or-teamwork-collaboration-at-the-office.-happy-and-confident-female-leader-or-manager-smiling-with-arms-crossed-for-team-management-fit_148_148.jpg",
+                        "label": "Only Priya can escalate ever."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Read each option. Pick the exact match."
+              },
+              "description": "Quick recall check. You use what you just read. Aim for 90%+."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Morning Health Checks vs Planning Actions",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-checks",
+                    "name": "Core service checks",
+                    "color": "#0B7",
+                    "bgColor": "#E6FFF5",
+                    "borderColor": "#0B7",
+                    "description": "You verify service health now and log the result."
+                  },
+                  {
+                    "id": "bin-planning",
+                    "name": "Planning and notes",
+                    "color": "#06C",
+                    "bgColor": "#E8F3FF",
+                    "borderColor": "#06C",
+                    "description": "You plan work and write clear notes with times."
+                  },
+                  {
+                    "id": "task-1-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-ad",
+                    "name": "AD status",
+                    "binId": "bin-checks",
+                    "image": "https://www.onepager.com/howto/rag_status_microsoft_project/rag_status_microsoft_project7-NEW.png"
+                  },
+                  {
+                    "id": "item-dns",
+                    "name": "DNS status",
+                    "binId": "bin-checks",
+                    "image": "https://cdn.prod.website-files.com/607f739c92f9cf647516b37b/66c35292b5e3cfcb972f9392_66bac20696be286aef846708_RAG%20Status%20Dashboard.avif"
+                  },
+                  {
+                    "id": "item-dhcp",
+                    "name": "DHCP free leases",
+                    "binId": "bin-checks",
+                    "image": "https://images.ctfassets.net/xwxknivhjv1b/5sh8YgRqHAQaVdQCsIikNI/62ceedbf375e75ce92fd61e3ec8f2c51/dhcp_lease_2.png?q=80&w=1000&h=750&fm=png&fl=png8"
+                  },
+                  {
+                    "id": "item-vpn",
+                    "name": "VPN gateway status",
+                    "binId": "bin-checks",
+                    "image": "https://www.redhat.com/rhdc/managed-files/sysadmin/2021-04/Screen%20Shot%2021-04-20%20at%207.09.46%20AM.png"
+                  },
+                  {
+                    "id": "item-backup",
+                    "name": "Backup report",
+                    "binId": "bin-checks",
+                    "image": "https://cdn.dribbble.com/userupload/11583585/file/still-f3c36cf88cacde44698488a8774c6b07.png?format=webp&resize=400x300&vertical=center"
+                  },
+                  {
+                    "id": "item-sla",
+                    "name": "Sort ticket queue by SLA",
+                    "binId": "bin-planning",
+                    "image": "https://cdn1-public.infotech.com/blueprints/Improve-Service-Desk-Ticket-Queue-Management/sample-queue-structure.png"
+                  },
+                  {
+                    "id": "item-timestamps",
+                    "name": "Add timestamps to notes",
+                    "binId": "bin-planning",
+                    "image": "https://clockify.me/help/wp-content/uploads/2021/05/Export-CSV-audit-log-1024x529.png"
+                  },
+                  {
+                    "id": "item-plan3",
+                    "name": "Write plan: top three items",
+                    "binId": "bin-planning",
+                    "image": "https://www.activtrak.com/wp-content/uploads/2021/01/2021-01-04-11.png"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items yet. Items will load in a moment."
+                },
+                "helpTip": "Why: This keeps services up. What: Sort items into checks or planning. How: Drag each item into the best bin."
+              },
+              "description": "You practice the daily flow. You sort each item. You build speed and confidence."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Admin Basics: Network Uptime — Practice Chat: Morning Health Checks",
+              "content": {
+                "limits": {
+                  "maxTurns": 10,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "order",
+                    "weight": 1,
+                    "description": "Learner gives the exact order. Minor wording is fine. Sequence must match."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "green_timestamp",
+                    "weight": 1,
+                    "description": "Includes service name, the word green, and 24-hour time."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "escalate",
+                    "weight": 1,
+                    "description": "Mentions critical service and five-minute window."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "next_step",
+                    "weight": 1,
+                    "description": "Says to scan the ticket queue by SLA after Backup review."
+                  }
+                ],
+                "persona": {
+                  "name": "Team Lead Jordan Wu",
+                  "role": "Team Lead, BlueStar Logistics Warehouse IT",
+                  "style": "Friendly, calm coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use support-first wording: purpose, steps, goal. Keep sentences short. Keep tone warm and practical.",
+                  "voice": {
+                    "energy": "warm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Morning. Quick check-in on your health checks update. Start with the order you use.",
+                  "setting": "BlueStar Logistics Warehouse IT chat at 08:05. You have the handbook open in the side panel.",
+                  "summary": "You are the junior systems admin on morning shift. You send a short update to Team Lead Jordan Wu. You follow the daily order from the handbook. You share one green status with a timestamp. You state when you escalate a critical outage. You choose the best next step for checks."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the check order from AD to Backup.",
+                    "description": "Say the order: **AD**, **DNS** and **DHCP**, **VPN**, **Backup**.",
+                    "completionSignal": "Learner lists the sequence correctly."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Report one green status with a timestamp.",
+                    "description": "Share any single service marked green with a 24-hour time, like 08:04.",
+                    "completionSignal": "Learner posts a correct green status line with time."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State when you escalate a critical outage.",
+                    "description": "Say you escalate if a critical service is down more than five minutes.",
+                    "completionSignal": "Learner states the five-minute escalation rule."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for morning health checks.",
+                    "description": "Pick the next step from the sequence after Backup: sort tickets by **SLA**.",
+                    "completionSignal": "Learner states to scan the ticket queue by SLA."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short practice chat with a friendly coworker to reinforce the morning checks order, logging, and escalation timing."
+            }
+          ],
+          "description": "You learn and practice daily service checks that prevent outages."
+        },
+        {
+          "goal": "Stabilize service fast. Communicate clearly. Log facts, not guesses.",
+          "name": "Incident Triage: Network Down",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Admin Basics: Network Uptime — Day 1 Orientation",
+              "markdown": "## Admin Basics: Network Uptime — Day 1 Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Network and Computer Systems Administrator\" purpose=\"Restore service fast during incidents and keep clear records\" %}\nYou work at Northbridge Tech Hub. You support office and lab teams.\nYour lead is Priya Nair, Network Lead. Your partner is Alex Chen, Help Desk Supervisor.\nYou protect uptime and share clear updates.\n{% /role_snapshot %}\n\n{% stat label=\"Status update cadence\" value=\"Every 15 minutes\" trend=\"up\" /%}\n\n### Why this matters\n\nIncidents stop work and cost time. You reduce impact and stress.\nYou restore service and keep users informed.\nYou write notes others can trust.\n\n---\n\n## Key Terms You Will Use\n\n{% term_cards title=\"Network Triage Terms\" %}\n- **Incident** — an unplanned service outage.\n- **Scope** — what is impacted.\n- **Ping** — a test that checks reachability.\n- **Traceroute** — a path test.\n- **DNS** — Domain Name System. It turns names into IP addresses.\n- **ETA** — Estimated Time of Arrival. When users can expect the next update or fix.\n- **Priority** — the level of impact and urgency.\n- **Handoff** — a clear transfer of work with status and next steps.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Your Goal During Incident Triage: Network Down\" %}\nStabilize service fast. Communicate clearly. Log facts, not guesses.\nAcknowledge alerts within 2 minutes. Post updates every 15 minutes during impact.\nAvoid risky changes until you know the scope.\n{% /callout %}\n\n## A Typical Incident Moment\n\nAt 10:15, monitoring alerts say “Office Net Down.” Multiple users lose email.\nYou see a high-priority ticket in the queue. The ticket links to the alert.\nYou focus on fast, safe checks.\n\n{% day_flow title=\"Fast Timeline for the First 30 Minutes\" %}\n1. 10:15 — Acknowledge the alert in the monitoring tool within 2 minutes.\n2. 10:17 — Open or update the incident ticket with the first timestamp.\n3. 10:18 — Test reachability with ping to the gateway first.\n4. 10:20 — Run traceroute to find where the path fails.\n5. 10:23 — Check switch uplink status and errors on the core switch.\n6. 10:25 — If allowed, move traffic to the backup link as a temporary fix.\n7. 10:28 — Post a status update with scope and next ETA at 10:43.\n8. 10:30 — Escalate to Priya Nair if backbone links fail.\n{% /day_flow %}\n\n### Tools You Use\n\nYou use the monitoring dashboard and the ticketing system.\nYou use ping and traceroute on your laptop.\nYou check switch ports on the network console.\n\n---\n\n## Step-by-Step: Triage “Network Down”\n\n{% scenario_walkthrough title=\"Stabilize and Communicate\" scenario=\"At 10:15, Office Net Down alert. Users cannot reach email.\" %}\n1. Acknowledge the alert in 2 minutes. Add the 10:15 timestamp in the ticket.\n2. Define scope in plain language. Example: “Email and web down for 42 office users.”\n3. Test reachability. Ping the gateway 4 times and note loss or delay.\n4. Map the path. Run traceroute to the email host and note the first fail hop.\n5. Check hardware. Review switch uplink status and error counts on the core switch.\n6. Apply a safe temporary fix if approved. Move traffic to the backup uplink.\n7. Communicate. Post status with scope, action, and the next update time.\n{% /scenario_walkthrough %}\n\n### Example\n\nYou ping the gateway and see packet loss.\nYou find the core switch uplink is down. The backup link is healthy at 1 Gbps.\nYou move traffic to the backup link and service returns in 6 minutes.\n\n{% do_dont title=\"During Triage\" %}\n**Do:**\n- State only what you observe.\n- Time-stamp each action, like 10:17 and 10:23.\n- Link the alert to the incident ticket.\n\n**Don't:**\n- Guess at causes.\n- Change many settings at once.\n- Promise an ETA without a stable plan.\n{% /do_dont %}\n\n### How Decisions Are Made\n\nYou set priority by scope and urgency.\nYou escalate to Priya Nair if a backbone link fails or risk is high.\nYou handoff to Alex Chen with notes and times when service is stable.\n\n### What to Record\n\nRecord the first timestamp and each test result.\nInclude ping results, traceroute hop, and switch port status.\nClose the ticket only after a user confirms service works.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What do you ping first during scope checks?\" %}\nThink about the test order you learned.\n{% /checkpoint %}\n\n### Support Examples\n\n- Ping count: 4 pings to the gateway.\n- Status update frequency: every 15 minutes during impact.\n- Acknowledge time: within 2 minutes.\n- Backup uplink speed: 1 Gbps.\n\n{% spotlight title=\"Stay Focused\" eyebrow=\"Main Goal First\" %}\nFocus on the main goal before extra details. Stabilize, communicate, and document.\nThen seek root cause with the team.\n{% /spotlight %}",
+              "description": "Day 1 handbook page for Network and Computer Systems Administrators on incident triage when the network is down. Covers purpose, tools, terms, daily flow, step-by-step triage, decisions, documentation, and communication"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Incident Triage — Network Down",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://www.activtrak.com/wp-content/uploads/2021/01/2021-01-04-11.png",
+                        "label": "Acknowledge the alert within 2 minutes."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://statusgator.com/blog/wp-content/uploads/2023/08/github-status.png",
+                        "label": "Acknowledge the alert after 15 minutes."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://d1eipm3vz40hy0.cloudfront.net/ProProfs-Help-Desk-optimized.jpg",
+                        "label": "Only Help Desk acknowledges alerts."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://phoenixnap.com/kb/wp-content/uploads/2021/08/traceroute-with-In-options.png",
+                        "label": "Acknowledge after traceroute completes."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq",
+                        "label": "Skip acknowledgment during backbone failures."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://www.cyberciti.biz/media/new/faq/2018/07/The-ping-Command-examples.png",
+                        "label": "Ping the gateway first."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2023/11/3-8.png?q=50&fit=crop&w=646&dpr=1.5",
+                        "label": "Run traceroute before any ping."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://pollackpeacebuilding.com/wp-content/uploads/2024/08/workplace-conflict-scenario.jpg",
+                        "label": "Ask users to reboot first."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://signoz.io/img/guides/2024/07/docker-logs-location-Untitled.webp",
+                        "label": "Check DNS first for every outage."
+                      },
+                      {
+                        "id": "opt-2e",
+                        "image": "https://community.cisco.com/t5/image/serverpage/image-id/195331i793B567C9F3ABB75/image-size/medium?v=v2&px=400",
+                        "label": "Change switch settings before tests."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://statusgator.com/blog/wp-content/uploads/2023/08/Quickbase-screenshot.png",
+                        "label": "Post updates every 15 minutes during impact."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://pmitools.net/wp-content/uploads/2024/05/status-update-email-template-min-scaled.jpg",
+                        "label": "Post updates once per hour."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://cdn.prod.website-files.com/65eead4fb17e4a53aebb2a91/68d4b35eaacae45c3a543b67_Incident%20Response%20Communication%20Plans%20Internal,%20External%20&%20Status%20Updates%20(6).jpg",
+                        "label": "Post updates only after service returns."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://plane.so/_next/image?url=/api/media/file/Escalation%20levels%20and%20roles%20in%20a%20project.webp&w=3840&q=75&dpl=dpl_AEAsrQKBYPLKG1Kq2ojCuQqbTpeq",
+                        "label": "Skip updates during backbone failures."
+                      },
+                      {
+                        "id": "opt-3e",
+                        "image": "https://storage.googleapis.com/cdn-website-bolddesk/2025/05/91b9077f-agent-ticket-queue-management.webp",
+                        "label": "Post updates only to the ticket."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Tip: Look for exact words in the side panel. Match the wording."
+              },
+              "description": "You check key steps and timing. Answer by recalling one clear fact from the page. You can look at the side panel anytime."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort What You Saw vs What You Did",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-observation",
+                    "name": "Observation",
+                    "color": "#1f78b4",
+                    "bgColor": "#e8f2fb",
+                    "borderColor": "#1f78b4",
+                    "description": "Observation means what you saw or measured during triage."
+                  },
+                  {
+                    "id": "bin-action",
+                    "name": "Action",
+                    "color": "#33a02c",
+                    "bgColor": "#eaf7ea",
+                    "borderColor": "#33a02c",
+                    "description": "Action means what you did as a step during triage."
+                  },
+                  {
+                    "id": "task-2-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-ack",
+                    "name": "Acknowledge the alert in 2 minutes.",
+                    "binId": "bin-action",
+                    "image": "https://www.activtrak.com/wp-content/uploads/2021/01/2021-01-04-11.png"
+                  },
+                  {
+                    "id": "item-timestamp",
+                    "name": "Add the 10:15 timestamp in the ticket.",
+                    "binId": "bin-action",
+                    "image": "https://cdn.airops.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTY4NTQxMTQsInB1ciI6ImJsb2JfaWQifX0=--6da84ed906274080df4de9ec9c152cecb7c74323/https---www.atlassian.com-software-jira-service-management_1759934751.png"
+                  },
+                  {
+                    "id": "item-ping",
+                    "name": "Ping the gateway first.",
+                    "binId": "bin-action",
+                    "image": "https://www.cyberciti.biz/media/new/faq/2018/07/The-ping-Command-examples.png"
+                  },
+                  {
+                    "id": "item-tr",
+                    "name": "Run traceroute to find the first fail hop.",
+                    "binId": "bin-action",
+                    "image": "https://www.computerperformance.co.uk/wp-content/uploads/2018/10/Windows-Traceroute-2.png"
+                  },
+                  {
+                    "id": "item-uplinkcheck",
+                    "name": "Check switch uplink status and errors.",
+                    "binId": "bin-action",
+                    "image": "https://community.cisco.com/t5/image/serverpage/image-id/195327iD1F96092C1573916/image-size/medium?v=v2&px=400"
+                  },
+                  {
+                    "id": "item-packetloss",
+                    "name": "You see packet loss on the gateway ping.",
+                    "binId": "bin-observation",
+                    "image": "https://www.cyberciti.biz/media/new/faq/2018/07/The-ping-Command-examples.png"
+                  },
+                  {
+                    "id": "item-uplinkdown",
+                    "name": "The core switch uplink is down.",
+                    "binId": "bin-observation",
+                    "image": "https://community.cisco.com/t5/image/serverpage/image-id/195331i793B567C9F3ABB75/image-size/medium?v=v2&px=400"
+                  },
+                  {
+                    "id": "item-update15",
+                    "name": "Post a status update every 15 minutes during impact.",
+                    "binId": "bin-action",
+                    "image": "https://cdn.vectorstock.com/i/500p/41/28/15-minutes-stopwatch-hand-icon-vector-42614128.jpg"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit your sorting",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "You sort by meaning. Observation is what you saw. Action is what you did."
+              },
+              "description": "You build triage confidence. You sort clear statements. You match each item to Observation or Action."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Admin Basics: Network Uptime — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 10,
+                  "maxDurationSec": 360
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "timing",
+                    "weight": 1,
+                    "description": "Says acknowledge within 2 minutes and posts updates every 15 minutes if mentioned."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "order",
+                    "weight": 1,
+                    "description": "Says ping gateway first, then traceroute to find the fail hop."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "scope",
+                    "weight": 1,
+                    "description": "States scope in plain language without guesses."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "nextstep",
+                    "weight": 1,
+                    "description": "Says to check switch uplink status/errors and use backup uplink if allowed."
+                  }
+                ],
+                "persona": {
+                  "name": "Junior Admin",
+                  "role": "Network and Computer Systems Administrator",
+                  "style": "Warm and steady. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Use support-first wording: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "moderate",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Floor Supervisor: Hey. Office net looks down. I need the quick plan. What do you do first, and when?",
+                  "setting": "You chat with the Floor Supervisor during an outage report. The description is open in the side panel.",
+                  "summary": "You are the Junior Admin. You respond to a report of a network down. You follow the taught order. You keep times. You give simple, clear updates."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-steps-time",
+                    "label": "Explain the first two triage steps with times.",
+                    "description": "Say you acknowledge the alert within 2 minutes, then record the first timestamp in the ticket.",
+                    "completionSignal": "Learner states: acknowledge within 2 minutes; record first timestamp in ticket."
+                  },
+                  {
+                    "id": "obj-ping-trace",
+                    "label": "State the ping then traceroute order.",
+                    "description": "Say you ping the gateway first, then run traceroute to find the fail hop.",
+                    "completionSignal": "Learner states: ping gateway first; then traceroute to find fail hop."
+                  },
+                  {
+                    "id": "obj-scope-plain",
+                    "label": "Give a plain-language scope update.",
+                    "description": "State scope in plain language, like what is impacted for users.",
+                    "completionSignal": "Learner gives a plain-language scope statement."
+                  },
+                  {
+                    "id": "obj-best-next-step",
+                    "label": "Best next step for incident triage: network down.",
+                    "description": "Say you check switch uplink status and errors, and avoid risky changes. If allowed, move traffic to the backup uplink as a safe temporary fix.",
+                    "completionSignal": "Learner states: check switch uplink status/errors; safe backup uplink if allowed."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short role‑play to practice fast incident triage steps for a network down event."
+            }
+          ],
+          "description": "You learn and practice fast triage steps for a network incident."
+        },
+        {
+          "goal": "Plan a change, reduce risk, and verify service after the patch.",
+          "name": "Safe Change: Patch a Server",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Admin Basics: Network Uptime — Safe Change: Patch a Server",
+              "markdown": "## Admin Basics: Network Uptime — Safe Change: Patch a Server\n\n{% role_snapshot title=\"Your Role\" role=\"Network and Computer Systems Administrators\" purpose=\"Apply patches with low risk and verify service\" %}\nYou work at NorthBridge IT Services.\nYou keep systems up and safe.\nYou report to Team Lead Jordan Wu.\nYou partner with Senior Engineer Priya Desai.\nYour goal is steady uptime and clear records.\n{% /role_snapshot %}\n\nPatching matters because it fixes security issues and bugs.\nThis protects users and data.\nYou use a safe change flow to reduce risk.\n\n---\n\n## Key Terms for This Task\n\n{% term_cards title=\"Words You Use Today\" %}\n- **Change record** — a ticket for planned work. It includes purpose, risk, and backout.\n- **Maintenance window** — scheduled time for change. It has start and end times.\n- **Snapshot** — a point-in-time copy. It lets you roll back fast.\n- **Staging** — test environment. You try changes here before production.\n- **Priority** — the level of impact or urgency. It guides what happens first.\n- **Handoff** — a short update to the next shift. It lists status and next step.\n- **Next step** — the very next clear action. It keeps work moving.\n{% /term_cards %}\n\n{% stat label=\"Target uptime\" value=\"99.9%\" trend=\"up\" /%}\n\n---\n\n## A Typical Safe Change Day\n\n{% day_flow title=\"Today’s Flow for Patching\" %}\n1. 08:30 — Review monitoring and tickets for 15 minutes.\n2. 08:45 — Draft the change record with purpose and risk.\n3. 09:00 — Request approvals and pick a maintenance window.\n4. 16:00 — Send user notice for Friday 19:00–20:00.\n5. 19:00 — Start the window. Take a snapshot.\n6. 19:10 — Patch staging first. Verify for 10 minutes.\n7. 19:25 — Patch production. Verify shares and DNS.\n8. 19:50 — Attach evidence. Update results and close.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Concrete Details You Must Track\" %}\nWrite exact times like 19:00 and 20:00.\nNote server names like FileServer01.\nRecord counts like 4 patches installed.\nSave 2 screenshots and 1 log file.\nAdd the ticket ID and who approved.\n{% /callout %}\n\n## Explain → Example → Ask\n\nYou create the change record before any production patch.\nYou include purpose, risk, and backout steps.\nYou get approval and schedule a maintenance window.\n\nExample: You plan to patch FileServer01.\nYou choose Friday 19:00–20:00 to avoid work hours.\nYou notify users at least 24 hours before.\n\nAsk: What comes before patching production?\nAnswer: You patch staging first, then verify.\n\n---\n\n## Scenario Walkthrough: Patch FileServer01 Safely\n\n{% scenario_walkthrough title=\"Follow These Steps\" scenario=\"You patch FileServer01 during an approved window.\" %}\n1. Create the **Change record** with purpose, risk, and backout steps.\n2. Schedule a **Maintenance window** and get approval from Jordan Wu.\n3. Take a **Snapshot** or backup at 18:55. Confirm it completes.\n4. Patch **Staging** first at 19:10. Log results.\n5. Patch production at 19:25. Verify shares and DNS by 19:40.\n{% /scenario_walkthrough %}\n\nAfter patching, you verify key services and logs.\nYou check that shares open in 2 tries or less.\nYou confirm DNS resolves in under 1 second.\n\nAttach evidence to the change.\nAdd 3 screenshots of versions and a 200-line log snippet.\nWrite the result and the timestamp 19:50.\n\nUpdate handoff notes for the night team.\nState status, risk, and the next step.\nClose the change if all checks pass.\n\n{% do_dont title=\"Do and Don't for Safe Change\" %}\n**Do:**\n- Create an approved change before touching production.\n- Take a snapshot or backup before patching.\n- Patch staging first and verify.\n\n**Don't:**\n- Patch production without approval.\n- Skip the backup or snapshot step.\n- Close the change without evidence.\n{% /do_dont %}\n\n{% spotlight title=\"Why Staging First?\" eyebrow=\"Risk Control\" %}\nStaging catches problems early.\nYou protect users and uptime.\nYou keep impact low.\n{% /spotlight %}\n\n## Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What must exist before any production patch?\" %}\nThink about the safe flow and approvals.\n{% /checkpoint %}\n\nImages:\n\n- Change record example: https://cdn.airops.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTY4NTQxMTQsInB1ciI6ImJsb2JfaWQifX0=--6da84ed906274080df4de9ec9c152cecb7c74323/https---www.atlassian.com-software-jira-service-management_1759934751.png\n\n- Snapshot manager view: https://xopero.com/blog/wp-content/uploads/2025/11/4-vmware-snapshot-technology-using-snapshot-manager-1024x640.png",
+              "description": "Day 1 orientation for Network and Computer Systems Administrators at NorthBridge IT Services. You learn safe change steps to patch a server with low risk, clear approvals, backups, staging-first testing, and post-change"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Admin Basics: Network Uptime — Pop Quiz",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt1",
+                        "image": "https://www.proprofsdesk.com/blog/wp-content/uploads/2025/09/Ticketing-system-user-request.png",
+                        "label": "You create a change record before production."
+                      },
+                      {
+                        "id": "opt2",
+                        "image": "https://alexkitchens.net/assets/images/posts/pull-request-process/comment-blockings.svg",
+                        "label": "You patch production, then request approval."
+                      },
+                      {
+                        "id": "opt3",
+                        "image": "https://alexkitchens.net/assets/images/posts/pull-request-process/slack-discussion.svg",
+                        "label": "You ask the sales team for approval."
+                      },
+                      {
+                        "id": "opt4",
+                        "image": "https://www.proprofsdesk.com/blog/wp-content/uploads/2024/11/Dashboard.png",
+                        "label": "You skip the change if risk is low."
+                      },
+                      {
+                        "id": "opt5",
+                        "image": "https://www.helpwire.app/blog/wp-content/uploads/2024/12/zendesk_interface.png",
+                        "label": "You only log changes after a failure."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt1",
+                        "image": "https://xopero.com/blog/wp-content/uploads/2025/11/4-vmware-snapshot-technology-using-snapshot-manager-1024x640.png",
+                        "label": "Snapshot happens at 18:55 before patch."
+                      },
+                      {
+                        "id": "opt2",
+                        "image": "https://xopero.com/blog/wp-content/uploads/2025/11/5-vmware-snapshot-technology-restoring-snapshot-1024x366.png",
+                        "label": "Snapshot happens after production verifies."
+                      },
+                      {
+                        "id": "opt3",
+                        "image": "https://docs.harvesterhci.io/assets/images/restore-vm-snapshot-82e23610c43dcd363db52d7f39d159bd.png",
+                        "label": "Backup is only for staging servers."
+                      },
+                      {
+                        "id": "opt4",
+                        "image": "https://xopero.com/blog/wp-content/uploads/2025/11/2-vmware-snapshot-technology-naming-and-describing-snapshot.png",
+                        "label": "You take two snapshots at 19:40."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt1",
+                        "image": "https://oroinc.com/b2b-ecommerce/wp-content/uploads/sites/3/2019/05/Software-environments.png?x70520",
+                        "label": "You patch staging before production."
+                      },
+                      {
+                        "id": "opt2",
+                        "image": "https://flatirons.com/static/29a6e2132dba94118ff622f18777647f/bf828/5-2.webp",
+                        "label": "You patch production first to save time."
+                      },
+                      {
+                        "id": "opt3",
+                        "image": "https://assets.northflank.com/staging_env_95ca6c42e7.png?auto=avif&quality=100&width=937",
+                        "label": "You skip staging if uptime is high."
+                      },
+                      {
+                        "id": "opt4",
+                        "image": "https://www.nakivo.com/blog/wp-content/uploads/2021/08/11.-Specifying-permissions-for-a-Scale-Out-File-Server-used-with-Hyper-V.webp",
+                        "label": "You test only DNS, not shares."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can look at the side panel. Read each option slowly."
+              },
+              "description": "You check simple facts from the Safe Change flow. You can use the side panel."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Safe Change Steps: Before vs During/After Window",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-before",
+                    "name": "Before window",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EE",
+                    "borderColor": "#0B6E4F",
+                    "description": "You finish planning and prep before the maintenance window starts."
+                  },
+                  {
+                    "id": "bin-duringafter",
+                    "name": "During/After window",
+                    "color": "#1E4BDC",
+                    "bgColor": "#ECF1FF",
+                    "borderColor": "#1E4BDC",
+                    "description": "You do work during the window and wrap up after."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#6B7280",
+                    "bgColor": "#F3F4F6",
+                    "borderColor": "#6B7280",
+                    "description": "Use this if an item does not clearly match the other bins."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-change-record",
+                    "name": "Change record",
+                    "binId": "bin-before",
+                    "image": "https://cdn.airops.com/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTY4NTQxMTQsInB1ciI6ImJsb2JfaWQifX0=--6da84ed906274080df4de9ec9c152cecb7c74323/https---www.atlassian.com-software-jira-service-management_1759934751.png"
+                  },
+                  {
+                    "id": "item-maint-window",
+                    "name": "Maintenance window",
+                    "binId": "bin-before",
+                    "image": "https://imgix.datadoghq.com/img/blog/on-call-rotations/datadog-on-call-schedule.png?auto=compress,format&cs=origin&lossless=true&fit=max&q=75&w=&h=&dpr=1"
+                  },
+                  {
+                    "id": "item-snapshot-1855",
+                    "name": "Snapshot at 18:55",
+                    "binId": "bin-before",
+                    "image": "https://xopero.com/blog/wp-content/uploads/2025/11/4-vmware-snapshot-technology-using-snapshot-manager-1024x640.png"
+                  },
+                  {
+                    "id": "item-patch-staging-1910",
+                    "name": "Patch staging at 19:10",
+                    "binId": "bin-duringafter",
+                    "image": "https://assets.northflank.com/staging_env_95ca6c42e7.png?auto=avif&quality=100&width=937"
+                  },
+                  {
+                    "id": "item-patch-production-1925",
+                    "name": "Patch production at 19:25",
+                    "binId": "bin-duringafter",
+                    "image": "https://media.gettyimages.com/id/182710787/photo/server-room.jpg?s=612x612&w=0&k=20&c=zOJ3PoWqa6dUvfOjkYeZvCuf593NPneHB__s6g5oekw="
+                  },
+                  {
+                    "id": "item-verify-shares-dns-1940",
+                    "name": "Verify shares and DNS by 19:40",
+                    "binId": "bin-duringafter",
+                    "image": "https://activedirectorypro.com/wp-content/uploads/2022/12/nslookup-command-domain-controller-1.webp"
+                  },
+                  {
+                    "id": "item-attach-evidence-1950",
+                    "name": "Attach 3 screenshots and 1 log",
+                    "binId": "bin-duringafter",
+                    "image": "https://user-images.githubusercontent.com/2526486/75874431-55363d00-5e1a-11ea-886a-f6c47c9adfba.png"
+                  },
+                  {
+                    "id": "task-3-item-8",
+                    "name": "Why change records matter",
+                    "binId": "bin-duringafter",
+                    "image": "maintenance window calendar"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items yet. Drag items here."
+                },
+                "helpTip": "This keeps uptime at 99.9%. Sort steps by when you do them. Use exact terms from the panel."
+              },
+              "description": "You sort steps for a safe server patch. You use the description panel to help. Your goal is correct order by time and clear records."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Admin Basics: Network Uptime — Practice: Safe Change Patch Brief",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "accuracy",
+                    "weight": 1,
+                    "description": "Gives the exact fact or timing from the scene."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Responds to prompts and improves with coaching."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Keeps answers simple and on-topic."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "completion",
+                    "weight": 1,
+                    "description": "Provides the needed item for each objective."
+                  }
+                ],
+                "persona": {
+                  "name": "Team Lead Jordan Wu",
+                  "role": "Team Lead, NorthBridge IT Services",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps and clear checks. Celebrate small wins.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey. Quick patch plan check-in. I want the basics first.",
+                  "setting": "Short call before the Friday maintenance window at NorthBridge IT Services.",
+                  "summary": "You are the junior admin. You brief Jordan Wu on your safe change plan to patch FileServer01. You share purpose and risk, backup timing, staging-first, and one post-change check."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the change record purpose and risk.",
+                    "description": "Say that a **Change record** means a ticket for planned work. It includes purpose and risk.",
+                    "completionSignal": "Learner states change record is a ticket for planned work and mentions purpose and risk."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Name when you take the Snapshot or backup.",
+                    "description": "Say you take the **Snapshot** at 18:55 before patching.",
+                    "completionSignal": "Learner says snapshot at 18:55."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State that you patch staging before production.",
+                    "description": "Say you patch **Staging** first to reduce risk, then production.",
+                    "completionSignal": "Learner says staging first, then production."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "List one post-change verification step.",
+                    "description": "Say you verify shares or DNS after patching.",
+                    "completionSignal": "Learner names shares or DNS verification."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "You brief your Team Lead on your server patch plan. You recall key facts to keep risk low and uptime high."
+            }
+          ],
+          "description": "You learn and practice safe change steps to patch a server."
+        }
+      ],
+      "session": {
+        "goal": "Build confidence in core admin routines: health checks, incident handling, and change control.",
+        "name": "Admin Basics: Network Uptime",
+        "role": "Network and Computer Systems Administrators",
+        "cluster": "Information Technology",
+        "description": "You practice daily checks, incident triage, and safe change steps to keep services up."
+      }
+    }
+  }
+}

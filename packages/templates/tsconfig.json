@@ -1,0 +1,20 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "declaration": true,
+    "declarationMap": true,
+    "emitDeclarationOnly": false,
+    "baseUrl": ".",
+    "lib": ["ES2022", "DOM"],
+    "outDir": "dist",
+    "jsx": "react-jsx",
+    "types": ["node"],
+    "paths": {
+      "@thorneai/types/cv": ["../types/dist/cv/index.d.ts"],
+      "@thorneai/types/*": ["../types/dist/*"]
+    }
+  },
+  "include": ["**/*.ts", "**/*.tsx"],
+  "exclude": ["node_modules", "dist"]
+}

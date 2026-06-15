@@ -1,0 +1,106 @@
+# OpenTelemetry Collector pipeline.
+#
+# Receives OTLP from all apps over Dokploy's internal Docker network.
+# Processes (redact PII, enrich resource attrs, batch) and fans out to backends.
+#
+# Today: all signals to Better Stack.
+# Future: SigNoz on ClickHouse — see README.md for cutover steps.
+
+receivers:
+  otlp:
+    protocols:
+      http:
+        endpoint: 0.0.0.0:4318
+      grpc:
+        endpoint: 0.0.0.0:4317
+
+processors:
+  # PII / sensitive-attribute redactor. Expand by incident — start narrow.
+  attributes/redact:
+    actions:
+      - key: http.request.body
+        action: delete
+      - key: http.response.body
+        action: delete
+      - key: db.statement
+        action: delete            # never export raw SQL with bound values
+
+  # Resource enrichment — every signal gets these attrs.
+  resource:
+    attributes:
+      # `action: insert` only sets this attr when the SDK didn't already emit
+      # it. Apps tag their own spans via `deployment.environment.name=NODE_ENV`
+      # in initTracing/init_tracing, so this is mostly a fallback for signals
+      # that arrive un-tagged (collector self-telemetry, future services).
+      # `:-unknown` default keeps the pipeline working even when ENVIRONMENT
+      # is missing — surfaces as a flood of `environment=unknown` rather than
+      # silent emptiness.
+      #
+      # ENVIRONMENT is read from Infisical at runtime (see Dockerfile —
+      # `infisical run --path=/infra/otel-collector` injects every secret in
+      # that path into the process env before exec'ing the collector binary).
+      # Same Infisical convention as every app in the monorepo.
+      - key: deployment.environment.name
+        value: ${env:ENVIRONMENT:-unknown}
+        action: insert
+      - key: service.namespace
+        value: thorneai
+        action: insert
+
+  # 5s batching reduces egress without adding noticeable latency to dashboards.
+  batch:
+    timeout: 5s
+    send_batch_size: 1024
+    send_batch_max_size: 2048
+
+  # Drop OTel SDK self-telemetry from ourselves — keep the loop closed.
+  filter/drop_self:
+    error_mode: ignore
+    traces:
+      span:
+        - 'attributes["service.name"] == "otel-collector"'
+
+exporters:
+  # Single OpenTelemetry source in Better Stack accepts all three signal
+  # types (logs, traces, metrics) on the same token. The Collector appends
+  # /v1/logs, /v1/traces, /v1/metrics to this base endpoint per pipeline.
+  # If you ever want to split sources per signal (e.g. separate quotas or
+  # retention), create three sources in Better Stack and split this back
+  # into otlphttp/betterstack_{logs,traces,metrics} with per-signal tokens.
+  otlphttp/betterstack:
+    # Each Better Stack source has a per-region ingesting host shown in its
+    # Configure → Ingesting tab (e.g. s1234567.eu-nbg-2.betterstackdata.com).
+    # The token alone is the auth, but the host routes to the right cluster.
+    # Default falls back to the generic global endpoint, which works for
+    # most sources but isn't guaranteed long-term — set the per-source host
+    # explicitly via Infisical to avoid surprises.
+    endpoint: https://${env:BETTERSTACK_INGESTING_HOST:-in-otel.logs.betterstack.com}
+    headers:
+      Authorization: "Bearer ${env:BETTERSTACK_TOKEN}"
+    compression: gzip
+
+  # Local stdout dump — invaluable for debugging Collector itself.
+  # Toggle via DEBUG_EXPORTER=1 (set in Dokploy when triaging issues).
+  debug:
+    verbosity: basic
+
+service:
+  pipelines:
+    logs:
+      receivers: [otlp]
+      processors: [filter/drop_self, attributes/redact, resource, batch]
+      exporters: [otlphttp/betterstack]
+
+    traces:
+      receivers: [otlp]
+      processors: [filter/drop_self, attributes/redact, resource, batch]
+      exporters: [otlphttp/betterstack]
+
+    metrics:
+      receivers: [otlp]
+      processors: [resource, batch]      # metrics don't carry PII typically
+      exporters: [otlphttp/betterstack]
+
+  telemetry:
+    logs:
+      level: info

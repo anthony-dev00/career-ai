@@ -1,0 +1,1782 @@
+{
+  "cluster": "Management & Business",
+  "role": "Logistician",
+  "variantIndex": 2,
+  "name": "Logistics: Plan, Ship, Update",
+  "description": "You plan daily shipments, choose carriers, and give clear ETA updates. You use TMS, WMS, and simple rules to keep orders on time.",
+  "goal": "Build confidence with daily logistics planning, carrier choices, and clear status communication.",
+  "hasImage": false,
+  "imageUrl": null,
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-07T20:14:51.214Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Learn simple carrier choice rules. Practice safe, on-time selections in the **TMS**.",
+        "name": "Carrier and Mode Choice Basics",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Carrier and Mode Choice Basics — RiverCity Outdoor Gear",
+            "markdown": "## Carrier and Mode Choice Basics at RiverCity Outdoor Gear\n\n{% stat label=\"Session\" value=\"Logistics: Plan, Ship, Update\" /%}\n\nYou work as a **Logisticians** means a planner who moves orders on time and on budget. You serve customers and protect cost. You make clear choices in the **TMS**.\n\nAt RiverCity Outdoor Gear in Columbus, you plan daily shipments. You support the warehouse team on Dock 4. You help orders leave by 3:00 PM.\n\nYou report to Team Lead **Jordan Wu**. You also work with Customer Service Rep **Mina Patel**. You share updates by 10:00 AM and 2:00 PM.\n\n---\n\n## Why this task matters\n\nOn-time in full keeps trust. **OTIF** means every item arrives by the due date. Cost control keeps prices steady.\n\nYou choose a carrier and mode that meet the due date. You use approved lanes, not new ones. You keep a clean record in the **TMS**.\n\n{% spotlight title=\"Your north star\" eyebrow=\"Goal first\" %}\nMeet the due date at the lowest cost using approved lanes.\n{% /spotlight %}\n\n---\n\n## Your role and tools\n\n{% role_snapshot title=\"Your Role\" role=\"Logistician\" purpose=\"Pick the right carrier and mode\" %}\nYou balance service and cost on each order. You look at the due date, weight, and cube. You choose a mode, book a dock time, and save the booking.\n{% /role_snapshot %}\n\n{% term_cards title=\"Key Logistics Terms\" %}\n- **TMS** — Transportation Management System. The software where you plan and book.\n- **WMS** — Warehouse Management System. The software that shows inventory and dock schedules.\n- **Lane** — A fixed route with an approved carrier and **rate**.\n- **Rate** — The price for moving freight on a lane.\n- **LTL** — Less Than Truckload. A shared truck for small pallet counts.\n- **FTL** — Full Truckload. One full trailer for one shipper.\n- **Accessorial** — An extra service, like liftgate or appointment.\n- **Booking reference** — The confirmation number you get after you book.\n- **OTIF** — On-Time In Full. Delivery by the due date with all items.\n- **Priority** — The order importance level set by your team.\n{% /term_cards %}\n\n---\n\n## How the work flows\n\nYou start in the **TMS** at 8:30 AM. You review orders for the next 2 days. You check due dates and priority.\n\nYou open the approved **lane** for each order. You compare the **rate** and transit time. You select the best fit.\n\n{% day_flow title=\"A Typical Morning Flow\" %}\n1. 8:30 — Log in to the **TMS** and open today’s orders.\n2. 8:40 — Check due date, weight in kg, and cube in m³.\n3. 8:50 — Pick **LTL** for 1–6 pallets if it meets the due date.\n4. 9:00 — Pick **FTL** for 20–26 pallets or tight windows.\n5. 9:10 — Book a pickup on Dock 4 between 1:00 and 2:00 PM.\n6. 9:20 — Add needed **accessorial** items and save the **booking reference**.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Numbers to remember\" %}\n- Dock 4 pickup window today is 1:00–2:00 PM.\n- Orders should leave by 3:00 PM.\n- Share updates at 10:00 AM and 2:00 PM.\n- Check the cooler? Not needed here. Check weight and cube instead.\n{% /callout %}\n\n---\n\n## Scenario: 4 pallets due tomorrow\n\nYou have a 4-pallet order due tomorrow. The approved **LTL** lane meets the due date. **FTL** is faster but costs more.\n\n{% scenario_walkthrough title=\"Choose the mode and book\" scenario=\"4 pallets, due tomorrow, Dock 4 available 1:00–2:00 PM\" %}\n1. Open the order and the approved **lane** profile in the **TMS**.\n2. Check the due date and **OTIF** need for tomorrow by 5:00 PM.\n3. Check weight, 1,200 kg total, and cube, 3.6 m³ total.\n4. Select **LTL** since 4 pallets meet the due date at a lower **rate**.\n5. Book pickup on Dock 4 for 1:30 PM.\n6. Add **accessorial**: liftgate and appointment if listed on the order.\n7. Confirm and save the **booking reference** in the shipment record.\n8. Send the **booking reference** to **Mina Patel** in Customer Service.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Use only approved lanes\" %}\n**Do:**\n- Use the approved **lane** and lowest **rate** that meets time.\n- Confirm the dock pickup time before you finalize.\n- Save and share the **booking reference**.\n\n**Don't:**\n- Switch carriers outside approved lanes without approval.\n- Book two carriers on the same order.\n- Skip adding needed **accessorial** items.\n{% /do_dont %}\n\n---\n\n## Quick check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What pickup window do you use for Dock 4 today?\" %}\nAnswer using the numbers you just read.\n{% /checkpoint %}\n\n{% cta href=\"#practice\" label=\"Practice the steps in the TMS\" /%}",
+            "description": "Day 1 Orientation Handbook page for a Logistician choosing carriers and modes using TMS, focused on approved lanes, OTIF, cost balance, dock booking, and clear handoffs."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Carrier and Mode Choice Basics",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "image": "https://images.unsplash.com/photo-1685119166946-d4050647b0e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "Dock 4 pickup is 1:00–2:00 PM."
+                    },
+                    {
+                      "id": "opt2",
+                      "image": "https://images.unsplash.com/photo-1685119166946-d4050647b0e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "Dock 4 pickup is 2:00–5:00 PM."
+                    },
+                    {
+                      "id": "opt3",
+                      "image": "https://images.unsplash.com/photo-1685119166946-d4050647b0e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "Security sets pickup times."
+                    },
+                    {
+                      "id": "opt4",
+                      "image": "https://images.unsplash.com/photo-1685119166946-d4050647b0e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "Pickup has no time window."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "image": "https://images.unsplash.com/photo-1758518730523-c9f6336ebdae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "You report to Jordan Wu."
+                    },
+                    {
+                      "id": "opt2",
+                      "image": "https://images.unsplash.com/photo-1758518730523-c9f6336ebdae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "You report to Mina Patel."
+                    },
+                    {
+                      "id": "opt3",
+                      "image": "https://images.unsplash.com/photo-1758518730523-c9f6336ebdae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "You report to Warehouse Security."
+                    },
+                    {
+                      "id": "opt4",
+                      "image": "https://images.unsplash.com/photo-1758518730523-c9f6336ebdae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "You report to the carrier rep."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "image": "https://images.unsplash.com/photo-1739204618173-3e89def7140f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "LTL is for 1–6 pallets."
+                    },
+                    {
+                      "id": "opt2",
+                      "image": "https://images.unsplash.com/photo-1739204618173-3e89def7140f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "LTL is for 20–26 pallets."
+                    },
+                    {
+                      "id": "opt3",
+                      "image": "https://images.unsplash.com/photo-1739204618173-3e89def7140f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "LTL means full trailer only."
+                    },
+                    {
+                      "id": "opt4",
+                      "image": "https://images.unsplash.com/photo-1739204618173-3e89def7140f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "LTL has no pallet limits."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Read the side panel. Pick the exact match."
+            },
+            "description": "You check one fact per question. You use the side panel."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Carrier and Mode Actions",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_approved",
+                  "name": "Approved Actions",
+                  "color": "#136f63",
+                  "bgColor": "#E6F4F1",
+                  "borderColor": "#136f63",
+                  "description": "Actions you use that follow approved lanes, mode rules, and clear handoffs."
+                },
+                {
+                  "id": "bin_not_ok",
+                  "name": "Not Approved Actions",
+                  "color": "#A12D2F",
+                  "bgColor": "#FBECEC",
+                  "borderColor": "#A12D2F",
+                  "description": "Actions you avoid because they break lane rules or create risk."
+                },
+                {
+                  "id": "bin_best_fit",
+                  "name": "Best fit",
+                  "color": "#2F5DA1",
+                  "bgColor": "#ECF2FB",
+                  "borderColor": "#2F5DA1",
+                  "description": "Actions that best match the lane and mode rules taught here."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_lane_rule",
+                  "name": "Use only approved lanes.",
+                  "binId": "bin_approved",
+                  "image": "https://images.unsplash.com/photo-1768796373907-418e59aee549?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHxhcHByb3ZlZCUyMGNhcnJpZXIlMjBsYW5lJTIwcm91dGUlMjBsb2dpc3RpY3MlMjBpbiUyMHdvcmtwbGFjZSUyMHN1cHBseSUyMGNoYWlufGVufDB8fHx8MTc3MjkxNDM1N3ww&ixlib=rb-4.1.0&q=80&w=400"
+                },
+                {
+                  "id": "item_ltl_rule",
+                  "name": "Pick LTL for 1–6 pallets if it meets the due date.",
+                  "binId": "bin_best_fit",
+                  "image": "mode selection flowchart"
+                },
+                {
+                  "id": "item_ftl_rule",
+                  "name": "Pick FTL for 20–26 pallets or tight windows.",
+                  "binId": "bin_best_fit",
+                  "image": "https://images.unsplash.com/photo-1725781535657-29d825bc7824?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHxmdWxsJTIwdHJ1Y2tsb2FkJTIwc2VtaSUyMHRyYWlsZXIlMjBpbiUyMHdhcmVob3VzZSUyMG9yJTIwdHJhbnNwb3J0YXRpb24lMjBzZXR0aW5nfGVufDB8fHx8MTc3MjkxNDM1N3ww&ixlib=rb-4.1.0&q=80&w=400"
+                },
+                {
+                  "id": "item_confirm_dock",
+                  "name": "Confirm the dock pickup time before you finalize the booking.",
+                  "binId": "bin_approved",
+                  "image": "https://images.unsplash.com/photo-1696976004140-3d547f62667b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHx3YXJlaG91c2UlMjBkb2NrJTIwcGlja3VwJTIwdHJ1Y2slMjBsb2FkaW5nJTIwYXJlYXxlbnwwfHx8fDE3NzI5MTQzNTh8MA&ixlib=rb-4.1.0&q=80&w=400"
+                },
+                {
+                  "id": "item_accessorials",
+                  "name": "Add needed accessorial items during booking.",
+                  "binId": "bin_approved",
+                  "image": "bill of lading example"
+                },
+                {
+                  "id": "item_booking_ref",
+                  "name": "Save and share the booking reference.",
+                  "binId": "bin_approved",
+                  "image": "https://images.unsplash.com/photo-1770013413878-2530e2c3d82b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHxXb3JrcGxhY2UlMjBib29raW5nJTIwY29uZmlybWF0aW9uJTIwbnVtYmVyJTIwbG9naXN0aWNzfGVufDB8fHx8MTc3MjkxNDM1N3ww&ixlib=rb-4.1.0&q=80&w=400"
+                },
+                {
+                  "id": "item_switch_carrier",
+                  "name": "Switch carriers outside approved lanes without approval.",
+                  "binId": "bin_not_ok",
+                  "image": "https://images.unsplash.com/photo-1643185178233-b95c0fcfb95f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHxUcmFuc3BvcnRhdGlvbiUyMG1hbmFnZW1lbnQlMjBzeXN0ZW0lMjBzaGlwbWVudCUyMGJvb2tpbmclMjBkYXNoYm9hcmR8ZW58MHx8fHwxNzcyOTE0MzU3fDA&ixlib=rb-4.1.0&q=80&w=400"
+                },
+                {
+                  "id": "item_duplicate",
+                  "name": "Avoid duplicate bookings on the same order.",
+                  "binId": "bin_approved",
+                  "image": "https://images.unsplash.com/photo-1666101043112-01000e1ff6c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHxDdXN0b21lciUyMHNlcnZpY2UlMjByZXByZXNlbnRhdGl2ZSUyMGNvbW11bmljYXRpb24lMjBpbiUyMG9mZmljZXxlbnwwfHx8fDE3NzI5MTQzNTd8MA&ixlib=rb-4.1.0&q=80&w=400"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each action into the correct bin.",
+                "emptyStateMessage": "Drag items into bins to start."
+              },
+              "helpTip": "Goal: Meet the due date at the lowest cost using approved lanes. Read each action. Place it in the right bin."
+            },
+            "description": "You sort actions by what is approved. This builds safe, on-time habits. You practice simple lane and mode rules in the **TMS**."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice Conversation: Carrier and Mode Choice Basics",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 360
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "accuracy",
+                  "weight": 1,
+                  "description": "Says the exact window 1:00–2:00 PM. Says LTL is for 1–6 pallets. Names Mina Patel and booking reference."
+                },
+                {
+                  "id": "r2",
+                  "key": "steps",
+                  "weight": 1,
+                  "description": "Confirms dock time before finalize. Saves and shares the booking reference. Uses approved lane and lowest rate."
+                },
+                {
+                  "id": "r3",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Uses short, clear answers. Accepts gentle prompts. Minor wording issues still earn credit."
+                }
+              ],
+              "persona": {
+                "name": "Carrier Rep",
+                "role": "Approved Lane Carrier Representative",
+                "style": "Warm, patient, and clear. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hi, this is the carrier rep for your approved lane. Sounds like a due-tomorrow order with four pallets. Let’s make sure the mode, dock time, and handoff are right.",
+                "setting": "Phone call between the logistician and the carrier rep. The learner sees the description scene in a side panel.",
+                "summary": "You are the logistician at RiverCity Outdoor Gear. You plan a due-tomorrow shipment for four pallets. You choose **LTL** if it meets the due date at the lowest cost. You confirm Dock 4 time before you finalize. You save and share the **booking reference** with Customer Service."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj1",
+                  "label": "State why LTL fits",
+                  "description": "State why **LTL** meets the due date and size for the four pallets.",
+                  "completionSignal": "The learner says LTL is for 1–6 pallets and meets the due date at lower cost."
+                },
+                {
+                  "id": "obj2",
+                  "label": "Confirm dock pickup time",
+                  "description": "Confirm the Dock 4 pickup time window before finalizing.",
+                  "completionSignal": "The learner states Dock 4 pickup is 1:00–2:00 PM and selects a time."
+                },
+                {
+                  "id": "obj3",
+                  "label": "Share booking reference",
+                  "description": "Share the saved **booking reference** with Customer Service.",
+                  "completionSignal": "The learner says they save the booking reference and send it to Mina Patel."
+                },
+                {
+                  "id": "obj4",
+                  "label": "Best next step",
+                  "description": "State the best next step for carrier and mode choice basics.",
+                  "completionSignal": "The learner says to use the approved lane and lowest rate, then update at 10:00 AM or 2:00 PM."
+                }
+              ],
+              "rubricMeta": {
+                "count": 3
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Friendly role-play to practice carrier and mode choice for an LTL pickup due tomorrow."
+          }
+        ],
+        "description": "You choose a carrier and mode from approved lanes. You balance OTIF and cost. You book the right appointment."
+      },
+      {
+        "goal": "Learn simple carrier choice rules. Practice safe, on-time selections in the **TMS**.",
+        "name": "Carrier and Mode Choice Basics",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Carrier and Mode Choice Basics — Riverbend Distribution Center",
+            "markdown": "## Carrier and Mode Choice Basics at Riverbend Distribution Center\n\nYou work as a **Logistician** means a planner who moves orders on time. Your workplace is Riverbend Distribution Center in Columbus, Ohio. You use the **TMS** means Transportation Management System to plan and book shipments.\n\n{% role_snapshot title=\"Your Role\" role=\"Junior Logistician\" purpose=\"Pick the right carrier and mode to meet OTIF at the lowest cost\" %}\nYou report to Operations Manager Priya Nair. You partner with Customer Service Lead Marcus Bell.\n\nYour goal is simple. You meet due dates and control cost. You use approved lanes only.\n{% /role_snapshot %}\n\n{% stat label=\"OTIF Target\" value=\"95%\" trend=\"up\" /%}\n\n---\n\n## Why this task matters\n\nOn-time delivery protects customer trust. You aim for **OTIF** means On Time In Full at 95% or higher. You also protect budget by choosing the lowest cost that still meets the due date.\n\nYou decide the **mode** means the type of transport and the carrier. Your choice affects pickup times, transit days, and fees.\n\n---\n\n## Key tools and terms\n\nYou work in the **TMS** to view lanes, rates, and schedules. You also read the WMS notes for dock times and pallet counts.\n\n{% term_cards title=\"Key Logistics Terms\" %}\n- **Lane** — A fixed route with an approved carrier and **rate**.\n- **LTL** — Less-Than-Truckload. A shared trailer for small pallet counts.\n- **FTL** — Full Truckload. A full trailer for large loads or tight times.\n- **Accessorial** — An extra service like liftgate or appointment fee.\n- **Rate** — The price the carrier charges for the lane and mode.\n- **Booking reference** — The confirmation number you save and share.\n- **Priority** — The rule that due date comes before cost when time is tight.\n{% /term_cards %}\n\n---\n\n## A typical morning flow\n\n{% day_flow title=\"Morning Planning at Riverbend\" %}\n1. 08:30 — Open the TMS and your order queue.\n2. 08:40 — Check due dates and OTIF risks for the next 48 hours.\n3. 08:55 — Review approved lanes and compare rates.\n4. 09:10 — Book pickup windows that fit dock capacity.\n5. 09:30 — Send booking references to Customer Service.\n{% /day_flow %}\n\nYou handle about 12 outbound orders before lunch. The cooler at Door 4 holds 6 pallets. The dry dock at Door 2 holds 20 pallets.\n\n{% callout type=\"info\" title=\"Use only approved lanes\" %}\nYou do not switch carriers outside approved lanes without approval from Priya Nair. Ask before you change.\n{% /callout %}\n\n---\n\n## Decision rules you use\n\nYou meet the due date at the lowest cost. If both modes meet time, choose the cheaper mode. If time is tight, choose the faster mode.\n\nYou check weight and cube to fit the mode. LTL is best for 1 to 6 pallets. FTL fits 20 to 26 pallets.\n\nYou confirm the dock pickup time before you finalize. You add required accessorial items during booking.\n\n---\n\n## Scenario: 4 pallets due tomorrow\n\nOrder 7842 has 4 pallets. It weighs 1,800 lb and cubes 140 cu ft. Delivery is due by 17:00 tomorrow.\n\nThe approved LTL lane shows 1-day transit at $240. The FTL lane shows 1-day transit at $900.\n\n{% scenario_walkthrough title=\"Choose and Book the Right Option\" scenario=\"A 4-pallet order due by 17:00 tomorrow\" %}\n1. Check the due date and OTIF need in the TMS.\n2. Check weight and cube for mode fit.\n3. Pick the lowest-cost option that still meets the due date.\n4. Book a pickup time on the dock schedule between 10:00 and 12:00.\n5. Add any accessorials listed, like liftgate or appointment.\n6. Confirm the booking and save the rate and booking reference.\n7. Send the booking reference to Customer Service Lead Marcus Bell.\n{% /scenario_walkthrough %}\n\nIn this case, choose the approved LTL lane. It meets the due date and costs less.\n\n---\n\n## Do and don't\n\n{% do_dont title=\"Safe, On-Time Selections\" %}\n**Do:**\n- Use approved lanes and saved rates.\n- Confirm dock time before you finalize.\n- Save the booking reference in the shipment record.\n\n**Don't:**\n- Create duplicate bookings on the same order.\n- Skip accessorials when they are required.\n- Delay sending the booking reference to Customer Service.\n{% /do_dont %}\n\n---\n\n## Quick check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What mode do you choose for 4 pallets due tomorrow if LTL meets time?\" %}\nAnswer using the rules above.\n{% /checkpoint %}\n\nYou close the loop after you send the reference. You keep notes on any service risk in the TMS at the time you book.",
+            "description": "Day 1 orientation handbook page for Junior Logistician choosing carriers and modes using TMS. Focus on approved lanes, OTIF, cost, dock time, and clear handoffs."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Carrier and Mode Choice Basics",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-otif-95",
+                      "image": "https://images.unsplash.com/photo-1766066014237-00645c74e9c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "OTIF target is 95% or higher."
+                    },
+                    {
+                      "id": "opt-otif-85",
+                      "image": "https://images.unsplash.com/photo-1758691737278-3af15b37af48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "OTIF target is 85% or higher."
+                    },
+                    {
+                      "id": "opt-otif-warehouse",
+                      "image": "https://images.unsplash.com/photo-1672552226669-f6c3041972ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "Warehouse sets OTIF per dock lead."
+                    },
+                    {
+                      "id": "opt-otif-fabricated1",
+                      "image": "https://images.unsplash.com/photo-1708596718852-5aa3947ccdf5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "OTIF only tracks full pallets."
+                    },
+                    {
+                      "id": "opt-otif-fabricated2",
+                      "image": "https://images.unsplash.com/photo-1700431449171-f76f36146473?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "OTIF changes daily by carrier."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-otif-95"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-approve-priya",
+                      "image": "https://images.unsplash.com/photo-1766066014237-00645c74e9c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "Priya Nair approves lane changes."
+                    },
+                    {
+                      "id": "opt-approve-self",
+                      "image": "https://images.unsplash.com/photo-1761853448290-790fa53a2910?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "You switch lanes without approval."
+                    },
+                    {
+                      "id": "opt-approve-cs",
+                      "image": "https://images.unsplash.com/photo-1758691737207-e75821e080cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "Customer Service approves lanes."
+                    },
+                    {
+                      "id": "opt-approve-finance",
+                      "image": "https://images.unsplash.com/photo-1581374820583-317d45555a82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "Finance sets carrier changes daily."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-approve-priya"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-ltl-1-6",
+                      "image": "https://images.unsplash.com/photo-1672552226669-f6c3041972ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "LTL fits 1 to 6 pallets."
+                    },
+                    {
+                      "id": "opt-ltl-20-26",
+                      "image": "https://images.unsplash.com/photo-1725781535657-29d825bc7824?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "LTL fits 20 to 26 pallets."
+                    },
+                    {
+                      "id": "opt-ltl-office",
+                      "image": "https://images.unsplash.com/photo-1758691737246-95bf8f09a997?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "Office team assigns LTL size."
+                    },
+                    {
+                      "id": "opt-ltl-7-12",
+                      "image": "https://images.unsplash.com/photo-1708596718852-5aa3947ccdf5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "LTL fits 7 to 12 pallets."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-ltl-1-6"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can open the handbook panel if you need it."
+            },
+            "description": "You check one fact per question. You use warm recall. You build confidence."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort: Carrier and Mode Choice Basics",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_approved",
+                  "name": "Approved Actions",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EA",
+                  "borderColor": "#0B6E4F",
+                  "description": "These actions follow approved lanes, time, and cost rules."
+                },
+                {
+                  "id": "bin_notapproved",
+                  "name": "Not Approved Actions",
+                  "color": "#9B1C1C",
+                  "bgColor": "#FDECEC",
+                  "borderColor": "#9B1C1C",
+                  "description": "These actions break the lane, time, or handoff rules."
+                },
+                {
+                  "id": "bin_bestfit",
+                  "name": "Best fit",
+                  "color": "#1E429F",
+                  "bgColor": "#E8EEFD",
+                  "borderColor": "#1E429F",
+                  "description": "These actions match the 4‑pallet scenario and cost rule."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_use_approved_lanes",
+                  "name": "Use only approved lanes",
+                  "binId": "bin_approved",
+                  "image": "https://images.unsplash.com/photo-1718564168675-035cadb16692?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400"
+                },
+                {
+                  "id": "item_confirm_dock_time",
+                  "name": "Confirm the dock pickup time before you finalize",
+                  "binId": "bin_approved",
+                  "image": "https://images.unsplash.com/photo-1664739219152-4fc844062ba2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400"
+                },
+                {
+                  "id": "item_add_accessorials",
+                  "name": "Add required accessorial items during booking",
+                  "binId": "bin_approved",
+                  "image": "https://images.unsplash.com/photo-1708596718852-5aa3947ccdf5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400"
+                },
+                {
+                  "id": "item_share_reference_marcus",
+                  "name": "Share the booking reference with Customer Service Lead Marcus Bell",
+                  "binId": "bin_approved",
+                  "image": "https://images.unsplash.com/photo-1588560205109-71567fd30186?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400"
+                },
+                {
+                  "id": "item_duplicate_booking",
+                  "name": "Create duplicate bookings on the same order",
+                  "binId": "bin_notapproved",
+                  "image": "https://images.unsplash.com/photo-1758351507026-71ad3645cb43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400"
+                },
+                {
+                  "id": "item_switch_lanes_no_approval",
+                  "name": "Switch carriers outside approved lanes without Priya Nair",
+                  "binId": "bin_notapproved",
+                  "image": "https://images.unsplash.com/photo-1736117703151-8c56ab8c0d9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400"
+                },
+                {
+                  "id": "item_pick_LTL_4_pallets",
+                  "name": "Choose the approved LTL lane for 4 pallets due tomorrow",
+                  "binId": "bin_bestfit",
+                  "image": "https://images.unsplash.com/photo-1536607278842-2e762f290252?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400"
+                },
+                {
+                  "id": "item_meet_due_date_lowest_cost",
+                  "name": "Meet the due date at the lowest cost using approved lanes",
+                  "binId": "bin_bestfit",
+                  "image": "https://images.unsplash.com/photo-1717700299591-470e043edc9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each action into the right bin.",
+                "emptyStateMessage": "No items yet. Drag items into bins."
+              },
+              "helpTip": "You follow the rules. Use only approved lanes. Meet the due date at the lowest cost."
+            },
+            "description": "You sort actions by what you should do in the TMS. This builds safe and on-time habits."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Logistics: Plan, Ship, Update — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 10,
+                "maxDurationSec": 240
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "recall_fit",
+                  "weight": 1,
+                  "description": "Learner links size and due date to LTL correctly."
+                },
+                {
+                  "id": "r2",
+                  "key": "dock_time",
+                  "weight": 1,
+                  "description": "Learner confirms dock time before finalize."
+                },
+                {
+                  "id": "r3",
+                  "key": "handoff",
+                  "weight": 1,
+                  "description": "Learner says they will share the number with Marcus Bell."
+                },
+                {
+                  "id": "r4",
+                  "key": "next_step",
+                  "weight": 1,
+                  "description": "Learner states safe, on-time next action."
+                }
+              ],
+              "persona": {
+                "name": "Marcus Bell",
+                "role": "Customer Service Lead",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea at a time.",
+                "voice": {
+                  "energy": "warm",
+                  "cadence": "steady",
+                  "modelId": "eleven_turbo_v2_5",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, quick check before we book Order 7842. It is due tomorrow by 17:00. Let’s make sure you pick the right mode and share the right details.",
+                "setting": "Phone call with Marcus Bell. You are the Logistician. You confirm an **LTL** pickup for a 4‑pallet order due tomorrow.",
+                "summary": "You work at Riverbend Distribution Center. You plan shipments in the **TMS** means Transportation Management System. You keep **OTIF** at 95% or higher. You use approved lanes. You confirm dock time before you finalize. You save and share the **booking reference**."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State why LTL fits Order 7842",
+                  "description": "Say that **LTL** meets the due date and size for 4 pallets.",
+                  "completionSignal": "Learner says LTL fits 1–6 pallets and meets 1‑day transit due date."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Confirm dock pickup time",
+                  "description": "State the booked dock pickup window before finalizing.",
+                  "completionSignal": "Learner states 10:00–12:00 pickup window."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Share booking reference",
+                  "description": "Say you will save and share the **booking reference** with Customer Service.",
+                  "completionSignal": "Learner says they will send the booking reference to Marcus Bell."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step",
+                  "description": "State the next safe step for carrier and mode basics.",
+                  "completionSignal": "Learner says use approved lanes and add required **accessorial** items during booking."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Role-play a quick carrier confirmation and handoff using TMS rules. Short, friendly coaching to recall key facts from the description."
+          }
+        ],
+        "description": "You choose a carrier and mode from approved lanes. You balance OTIF and cost. You book the right appointment."
+      },
+      {
+        "goal": "Learn simple carrier choice rules. Practice safe, on-time selections in the **TMS**.",
+        "name": "Carrier and Mode Choice Basics",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Carrier and Mode Choice Basics — RiverCity Outdoor Gear",
+            "markdown": "## Carrier and Mode Choice Basics at RiverCity Outdoor Gear\n\n{% stat label=\"Session\" value=\"Logistics: Plan, Ship, Update\" /%}\n\nYou work as a **Logisticians** means a planner who moves orders on time and on budget. You serve customers and protect cost. You make clear choices in the **TMS**.\n\nAt RiverCity Outdoor Gear in Columbus, you plan daily shipments. You support the warehouse team on Dock 4. You help orders leave by 3:00 PM.\n\nYou report to Team Lead **Jordan Wu**. You also work with Customer Service Rep **Mina Patel**. You share updates by 10:00 AM and 2:00 PM.\n\n---\n\n## Why this task matters\n\nOn-time in full keeps trust. **OTIF** means every item arrives by the due date. Cost control keeps prices steady.\n\nYou choose a carrier and mode that meet the due date. You use approved lanes, not new ones. You keep a clean record in the **TMS**.\n\n{% spotlight title=\"Your north star\" eyebrow=\"Goal first\" %}\nMeet the due date at the lowest cost using approved lanes.\n{% /spotlight %}\n\n---\n\n## Your role and tools\n\n{% role_snapshot title=\"Your Role\" role=\"Logistician\" purpose=\"Pick the right carrier and mode\" %}\nYou balance service and cost on each order. You look at the due date, weight, and cube. You choose a mode, book a dock time, and save the booking.\n{% /role_snapshot %}\n\n{% term_cards title=\"Key Logistics Terms\" %}\n- **TMS** — Transportation Management System. The software where you plan and book.\n- **WMS** — Warehouse Management System. The software that shows inventory and dock schedules.\n- **Lane** — A fixed route with an approved carrier and **rate**.\n- **Rate** — The price for moving freight on a lane.\n- **LTL** — Less Than Truckload. A shared truck for small pallet counts.\n- **FTL** — Full Truckload. One full trailer for one shipper.\n- **Accessorial** — An extra service, like liftgate or appointment.\n- **Booking reference** — The confirmation number you get after you book.\n- **OTIF** — On-Time In Full. Delivery by the due date with all items.\n- **Priority** — The order importance level set by your team.\n{% /term_cards %}\n\n---\n\n## How the work flows\n\nYou start in the **TMS** at 8:30 AM. You review orders for the next 2 days. You check due dates and priority.\n\nYou open the approved **lane** for each order. You compare the **rate** and transit time. You select the best fit.\n\n{% day_flow title=\"A Typical Morning Flow\" %}\n1. 8:30 — Log in to the **TMS** and open today’s orders.\n2. 8:40 — Check due date, weight in kg, and cube in m³.\n3. 8:50 — Pick **LTL** for 1–6 pallets if it meets the due date.\n4. 9:00 — Pick **FTL** for 20–26 pallets or tight windows.\n5. 9:10 — Book a pickup on Dock 4 between 1:00 and 2:00 PM.\n6. 9:20 — Add needed **accessorial** items and save the **booking reference**.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Numbers to remember\" %}\n- Dock 4 pickup window today is 1:00–2:00 PM.\n- Orders should leave by 3:00 PM.\n- Share updates at 10:00 AM and 2:00 PM.\n- Check the cooler? Not needed here. Check weight and cube instead.\n{% /callout %}\n\n---\n\n## Scenario: 4 pallets due tomorrow\n\nYou have a 4-pallet order due tomorrow. The approved **LTL** lane meets the due date. **FTL** is faster but costs more.\n\n{% scenario_walkthrough title=\"Choose the mode and book\" scenario=\"4 pallets, due tomorrow, Dock 4 available 1:00–2:00 PM\" %}\n1. Open the order and the approved **lane** profile in the **TMS**.\n2. Check the due date and **OTIF** need for tomorrow by 5:00 PM.\n3. Check weight, 1,200 kg total, and cube, 3.6 m³ total.\n4. Select **LTL** since 4 pallets meet the due date at a lower **rate**.\n5. Book pickup on Dock 4 for 1:30 PM.\n6. Add **accessorial**: liftgate and appointment if listed on the order.\n7. Confirm and save the **booking reference** in the shipment record.\n8. Send the **booking reference** to **Mina Patel** in Customer Service.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Use only approved lanes\" %}\n**Do:**\n- Use the approved **lane** and lowest **rate** that meets time.\n- Confirm the dock pickup time before you finalize.\n- Save and share the **booking reference**.\n\n**Don't:**\n- Switch carriers outside approved lanes without approval.\n- Book two carriers on the same order.\n- Skip adding needed **accessorial** items.\n{% /do_dont %}\n\n---\n\n## Quick check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What pickup window do you use for Dock 4 today?\" %}\nAnswer using the numbers you just read.\n{% /checkpoint %}\n\n{% cta href=\"#practice\" label=\"Practice the steps in the TMS\" /%}",
+            "description": "Day 1 Orientation Handbook page for a Logistician choosing carriers and modes using TMS, focused on approved lanes, OTIF, cost balance, dock booking, and clear handoffs."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Carrier and Mode Choice Basics",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "image": "https://images.unsplash.com/photo-1685119166946-d4050647b0e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "Dock 4 pickup is 1:00–2:00 PM."
+                    },
+                    {
+                      "id": "opt2",
+                      "image": "https://images.unsplash.com/photo-1685119166946-d4050647b0e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "Dock 4 pickup is 2:00–5:00 PM."
+                    },
+                    {
+                      "id": "opt3",
+                      "image": "https://images.unsplash.com/photo-1685119166946-d4050647b0e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "Security sets pickup times."
+                    },
+                    {
+                      "id": "opt4",
+                      "image": "https://images.unsplash.com/photo-1685119166946-d4050647b0e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "Pickup has no time window."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "image": "https://images.unsplash.com/photo-1758518730523-c9f6336ebdae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "You report to Jordan Wu."
+                    },
+                    {
+                      "id": "opt2",
+                      "image": "https://images.unsplash.com/photo-1758518730523-c9f6336ebdae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "You report to Mina Patel."
+                    },
+                    {
+                      "id": "opt3",
+                      "image": "https://images.unsplash.com/photo-1758518730523-c9f6336ebdae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "You report to Warehouse Security."
+                    },
+                    {
+                      "id": "opt4",
+                      "image": "https://images.unsplash.com/photo-1758518730523-c9f6336ebdae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "You report to the carrier rep."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt1",
+                      "image": "https://images.unsplash.com/photo-1739204618173-3e89def7140f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "LTL is for 1–6 pallets."
+                    },
+                    {
+                      "id": "opt2",
+                      "image": "https://images.unsplash.com/photo-1739204618173-3e89def7140f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "LTL is for 20–26 pallets."
+                    },
+                    {
+                      "id": "opt3",
+                      "image": "https://images.unsplash.com/photo-1739204618173-3e89def7140f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "LTL means full trailer only."
+                    },
+                    {
+                      "id": "opt4",
+                      "image": "https://images.unsplash.com/photo-1739204618173-3e89def7140f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                      "label": "LTL has no pallet limits."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Read the side panel. Pick the exact match."
+            },
+            "description": "You check one fact per question. You use the side panel."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Carrier and Mode Actions",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_approved",
+                  "name": "Approved Actions",
+                  "color": "#136f63",
+                  "bgColor": "#E6F4F1",
+                  "borderColor": "#136f63",
+                  "description": "Actions you use that follow approved lanes, mode rules, and clear handoffs."
+                },
+                {
+                  "id": "bin_not_ok",
+                  "name": "Not Approved Actions",
+                  "color": "#A12D2F",
+                  "bgColor": "#FBECEC",
+                  "borderColor": "#A12D2F",
+                  "description": "Actions you avoid because they break lane rules or create risk."
+                },
+                {
+                  "id": "bin_best_fit",
+                  "name": "Best fit",
+                  "color": "#2F5DA1",
+                  "bgColor": "#ECF2FB",
+                  "borderColor": "#2F5DA1",
+                  "description": "Actions that best match the lane and mode rules taught here."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_lane_rule",
+                  "name": "Use only approved lanes.",
+                  "binId": "bin_approved",
+                  "image": "https://images.unsplash.com/photo-1768796373907-418e59aee549?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHxhcHByb3ZlZCUyMGNhcnJpZXIlMjBsYW5lJTIwcm91dGUlMjBsb2dpc3RpY3MlMjBpbiUyMHdvcmtwbGFjZSUyMHN1cHBseSUyMGNoYWlufGVufDB8fHx8MTc3MjkxNDM1N3ww&ixlib=rb-4.1.0&q=80&w=400"
+                },
+                {
+                  "id": "item_ltl_rule",
+                  "name": "Pick LTL for 1–6 pallets if it meets the due date.",
+                  "binId": "bin_best_fit",
+                  "image": "mode selection flowchart"
+                },
+                {
+                  "id": "item_ftl_rule",
+                  "name": "Pick FTL for 20–26 pallets or tight windows.",
+                  "binId": "bin_best_fit",
+                  "image": "https://images.unsplash.com/photo-1725781535657-29d825bc7824?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHxmdWxsJTIwdHJ1Y2tsb2FkJTIwc2VtaSUyMHRyYWlsZXIlMjBpbiUyMHdhcmVob3VzZSUyMG9yJTIwdHJhbnNwb3J0YXRpb24lMjBzZXR0aW5nfGVufDB8fHx8MTc3MjkxNDM1N3ww&ixlib=rb-4.1.0&q=80&w=400"
+                },
+                {
+                  "id": "item_confirm_dock",
+                  "name": "Confirm the dock pickup time before you finalize the booking.",
+                  "binId": "bin_approved",
+                  "image": "https://images.unsplash.com/photo-1696976004140-3d547f62667b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHx3YXJlaG91c2UlMjBkb2NrJTIwcGlja3VwJTIwdHJ1Y2slMjBsb2FkaW5nJTIwYXJlYXxlbnwwfHx8fDE3NzI5MTQzNTh8MA&ixlib=rb-4.1.0&q=80&w=400"
+                },
+                {
+                  "id": "item_accessorials",
+                  "name": "Add needed accessorial items during booking.",
+                  "binId": "bin_approved",
+                  "image": "bill of lading example"
+                },
+                {
+                  "id": "item_booking_ref",
+                  "name": "Save and share the booking reference.",
+                  "binId": "bin_approved",
+                  "image": "https://images.unsplash.com/photo-1770013413878-2530e2c3d82b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHxXb3JrcGxhY2UlMjBib29raW5nJTIwY29uZmlybWF0aW9uJTIwbnVtYmVyJTIwbG9naXN0aWNzfGVufDB8fHx8MTc3MjkxNDM1N3ww&ixlib=rb-4.1.0&q=80&w=400"
+                },
+                {
+                  "id": "item_switch_carrier",
+                  "name": "Switch carriers outside approved lanes without approval.",
+                  "binId": "bin_not_ok",
+                  "image": "https://images.unsplash.com/photo-1643185178233-b95c0fcfb95f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHxUcmFuc3BvcnRhdGlvbiUyMG1hbmFnZW1lbnQlMjBzeXN0ZW0lMjBzaGlwbWVudCUyMGJvb2tpbmclMjBkYXNoYm9hcmR8ZW58MHx8fHwxNzcyOTE0MzU3fDA&ixlib=rb-4.1.0&q=80&w=400"
+                },
+                {
+                  "id": "item_duplicate",
+                  "name": "Avoid duplicate bookings on the same order.",
+                  "binId": "bin_approved",
+                  "image": "https://images.unsplash.com/photo-1666101043112-01000e1ff6c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHxDdXN0b21lciUyMHNlcnZpY2UlMjByZXByZXNlbnRhdGl2ZSUyMGNvbW11bmljYXRpb24lMjBpbiUyMG9mZmljZXxlbnwwfHx8fDE3NzI5MTQzNTd8MA&ixlib=rb-4.1.0&q=80&w=400"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each action into the correct bin.",
+                "emptyStateMessage": "Drag items into bins to start."
+              },
+              "helpTip": "Goal: Meet the due date at the lowest cost using approved lanes. Read each action. Place it in the right bin."
+            },
+            "description": "You sort actions by what is approved. This builds safe, on-time habits. You practice simple lane and mode rules in the **TMS**."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice Conversation: Carrier and Mode Choice Basics",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 360
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "accuracy",
+                  "weight": 1,
+                  "description": "Says the exact window 1:00–2:00 PM. Says LTL is for 1–6 pallets. Names Mina Patel and booking reference."
+                },
+                {
+                  "id": "r2",
+                  "key": "steps",
+                  "weight": 1,
+                  "description": "Confirms dock time before finalize. Saves and shares the booking reference. Uses approved lane and lowest rate."
+                },
+                {
+                  "id": "r3",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Uses short, clear answers. Accepts gentle prompts. Minor wording issues still earn credit."
+                }
+              ],
+              "persona": {
+                "name": "Carrier Rep",
+                "role": "Approved Lane Carrier Representative",
+                "style": "Warm, patient, and clear. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hi, this is the carrier rep for your approved lane. Sounds like a due-tomorrow order with four pallets. Let’s make sure the mode, dock time, and handoff are right.",
+                "setting": "Phone call between the logistician and the carrier rep. The learner sees the description scene in a side panel.",
+                "summary": "You are the logistician at RiverCity Outdoor Gear. You plan a due-tomorrow shipment for four pallets. You choose **LTL** if it meets the due date at the lowest cost. You confirm Dock 4 time before you finalize. You save and share the **booking reference** with Customer Service."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj1",
+                  "label": "State why LTL fits",
+                  "description": "State why **LTL** meets the due date and size for the four pallets.",
+                  "completionSignal": "The learner says LTL is for 1–6 pallets and meets the due date at lower cost."
+                },
+                {
+                  "id": "obj2",
+                  "label": "Confirm dock pickup time",
+                  "description": "Confirm the Dock 4 pickup time window before finalizing.",
+                  "completionSignal": "The learner states Dock 4 pickup is 1:00–2:00 PM and selects a time."
+                },
+                {
+                  "id": "obj3",
+                  "label": "Share booking reference",
+                  "description": "Share the saved **booking reference** with Customer Service.",
+                  "completionSignal": "The learner says they save the booking reference and send it to Mina Patel."
+                },
+                {
+                  "id": "obj4",
+                  "label": "Best next step",
+                  "description": "State the best next step for carrier and mode choice basics.",
+                  "completionSignal": "The learner says to use the approved lane and lowest rate, then update at 10:00 AM or 2:00 PM."
+                }
+              ],
+              "rubricMeta": {
+                "count": 3
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Friendly role-play to practice carrier and mode choice for an LTL pickup due tomorrow."
+          }
+        ],
+        "description": "You choose a carrier and mode from approved lanes. You balance OTIF and cost. You book the right appointment."
+      }
+    ],
+    "session": {
+      "goal": "Build confidence with daily logistics planning, carrier choices, and clear status communication.",
+      "name": "Logistics: Plan, Ship, Update",
+      "role": "Logisticians",
+      "cluster": "Management & Business",
+      "description": "You plan daily shipments, choose carriers, and give clear ETA updates. You use TMS, WMS, and simple rules to keep orders on time."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-07T20:14:51.214Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Learn simple carrier choice rules. Practice safe, on-time selections in the **TMS**.",
+          "name": "Carrier and Mode Choice Basics",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Carrier and Mode Choice Basics — RiverCity Outdoor Gear",
+              "markdown": "## Carrier and Mode Choice Basics at RiverCity Outdoor Gear\n\n{% stat label=\"Session\" value=\"Logistics: Plan, Ship, Update\" /%}\n\nYou work as a **Logisticians** means a planner who moves orders on time and on budget. You serve customers and protect cost. You make clear choices in the **TMS**.\n\nAt RiverCity Outdoor Gear in Columbus, you plan daily shipments. You support the warehouse team on Dock 4. You help orders leave by 3:00 PM.\n\nYou report to Team Lead **Jordan Wu**. You also work with Customer Service Rep **Mina Patel**. You share updates by 10:00 AM and 2:00 PM.\n\n---\n\n## Why this task matters\n\nOn-time in full keeps trust. **OTIF** means every item arrives by the due date. Cost control keeps prices steady.\n\nYou choose a carrier and mode that meet the due date. You use approved lanes, not new ones. You keep a clean record in the **TMS**.\n\n{% spotlight title=\"Your north star\" eyebrow=\"Goal first\" %}\nMeet the due date at the lowest cost using approved lanes.\n{% /spotlight %}\n\n---\n\n## Your role and tools\n\n{% role_snapshot title=\"Your Role\" role=\"Logistician\" purpose=\"Pick the right carrier and mode\" %}\nYou balance service and cost on each order. You look at the due date, weight, and cube. You choose a mode, book a dock time, and save the booking.\n{% /role_snapshot %}\n\n{% term_cards title=\"Key Logistics Terms\" %}\n- **TMS** — Transportation Management System. The software where you plan and book.\n- **WMS** — Warehouse Management System. The software that shows inventory and dock schedules.\n- **Lane** — A fixed route with an approved carrier and **rate**.\n- **Rate** — The price for moving freight on a lane.\n- **LTL** — Less Than Truckload. A shared truck for small pallet counts.\n- **FTL** — Full Truckload. One full trailer for one shipper.\n- **Accessorial** — An extra service, like liftgate or appointment.\n- **Booking reference** — The confirmation number you get after you book.\n- **OTIF** — On-Time In Full. Delivery by the due date with all items.\n- **Priority** — The order importance level set by your team.\n{% /term_cards %}\n\n---\n\n## How the work flows\n\nYou start in the **TMS** at 8:30 AM. You review orders for the next 2 days. You check due dates and priority.\n\nYou open the approved **lane** for each order. You compare the **rate** and transit time. You select the best fit.\n\n{% day_flow title=\"A Typical Morning Flow\" %}\n1. 8:30 — Log in to the **TMS** and open today’s orders.\n2. 8:40 — Check due date, weight in kg, and cube in m³.\n3. 8:50 — Pick **LTL** for 1–6 pallets if it meets the due date.\n4. 9:00 — Pick **FTL** for 20–26 pallets or tight windows.\n5. 9:10 — Book a pickup on Dock 4 between 1:00 and 2:00 PM.\n6. 9:20 — Add needed **accessorial** items and save the **booking reference**.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Numbers to remember\" %}\n- Dock 4 pickup window today is 1:00–2:00 PM.\n- Orders should leave by 3:00 PM.\n- Share updates at 10:00 AM and 2:00 PM.\n- Check the cooler? Not needed here. Check weight and cube instead.\n{% /callout %}\n\n---\n\n## Scenario: 4 pallets due tomorrow\n\nYou have a 4-pallet order due tomorrow. The approved **LTL** lane meets the due date. **FTL** is faster but costs more.\n\n{% scenario_walkthrough title=\"Choose the mode and book\" scenario=\"4 pallets, due tomorrow, Dock 4 available 1:00–2:00 PM\" %}\n1. Open the order and the approved **lane** profile in the **TMS**.\n2. Check the due date and **OTIF** need for tomorrow by 5:00 PM.\n3. Check weight, 1,200 kg total, and cube, 3.6 m³ total.\n4. Select **LTL** since 4 pallets meet the due date at a lower **rate**.\n5. Book pickup on Dock 4 for 1:30 PM.\n6. Add **accessorial**: liftgate and appointment if listed on the order.\n7. Confirm and save the **booking reference** in the shipment record.\n8. Send the **booking reference** to **Mina Patel** in Customer Service.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Use only approved lanes\" %}\n**Do:**\n- Use the approved **lane** and lowest **rate** that meets time.\n- Confirm the dock pickup time before you finalize.\n- Save and share the **booking reference**.\n\n**Don't:**\n- Switch carriers outside approved lanes without approval.\n- Book two carriers on the same order.\n- Skip adding needed **accessorial** items.\n{% /do_dont %}\n\n---\n\n## Quick check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What pickup window do you use for Dock 4 today?\" %}\nAnswer using the numbers you just read.\n{% /checkpoint %}\n\n{% cta href=\"#practice\" label=\"Practice the steps in the TMS\" /%}",
+              "description": "Day 1 Orientation Handbook page for a Logistician choosing carriers and modes using TMS, focused on approved lanes, OTIF, cost balance, dock booking, and clear handoffs."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Carrier and Mode Choice Basics",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt1",
+                        "image": "https://images.unsplash.com/photo-1685119166946-d4050647b0e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "Dock 4 pickup is 1:00–2:00 PM."
+                      },
+                      {
+                        "id": "opt2",
+                        "image": "https://images.unsplash.com/photo-1685119166946-d4050647b0e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "Dock 4 pickup is 2:00–5:00 PM."
+                      },
+                      {
+                        "id": "opt3",
+                        "image": "https://images.unsplash.com/photo-1685119166946-d4050647b0e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "Security sets pickup times."
+                      },
+                      {
+                        "id": "opt4",
+                        "image": "https://images.unsplash.com/photo-1685119166946-d4050647b0e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "Pickup has no time window."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt1",
+                        "image": "https://images.unsplash.com/photo-1758518730523-c9f6336ebdae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "You report to Jordan Wu."
+                      },
+                      {
+                        "id": "opt2",
+                        "image": "https://images.unsplash.com/photo-1758518730523-c9f6336ebdae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "You report to Mina Patel."
+                      },
+                      {
+                        "id": "opt3",
+                        "image": "https://images.unsplash.com/photo-1758518730523-c9f6336ebdae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "You report to Warehouse Security."
+                      },
+                      {
+                        "id": "opt4",
+                        "image": "https://images.unsplash.com/photo-1758518730523-c9f6336ebdae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "You report to the carrier rep."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt1",
+                        "image": "https://images.unsplash.com/photo-1739204618173-3e89def7140f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "LTL is for 1–6 pallets."
+                      },
+                      {
+                        "id": "opt2",
+                        "image": "https://images.unsplash.com/photo-1739204618173-3e89def7140f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "LTL is for 20–26 pallets."
+                      },
+                      {
+                        "id": "opt3",
+                        "image": "https://images.unsplash.com/photo-1739204618173-3e89def7140f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "LTL means full trailer only."
+                      },
+                      {
+                        "id": "opt4",
+                        "image": "https://images.unsplash.com/photo-1739204618173-3e89def7140f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "LTL has no pallet limits."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Read the side panel. Pick the exact match."
+              },
+              "description": "You check one fact per question. You use the side panel."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Carrier and Mode Actions",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_approved",
+                    "name": "Approved Actions",
+                    "color": "#136f63",
+                    "bgColor": "#E6F4F1",
+                    "borderColor": "#136f63",
+                    "description": "Actions you use that follow approved lanes, mode rules, and clear handoffs."
+                  },
+                  {
+                    "id": "bin_not_ok",
+                    "name": "Not Approved Actions",
+                    "color": "#A12D2F",
+                    "bgColor": "#FBECEC",
+                    "borderColor": "#A12D2F",
+                    "description": "Actions you avoid because they break lane rules or create risk."
+                  },
+                  {
+                    "id": "bin_best_fit",
+                    "name": "Best fit",
+                    "color": "#2F5DA1",
+                    "bgColor": "#ECF2FB",
+                    "borderColor": "#2F5DA1",
+                    "description": "Actions that best match the lane and mode rules taught here."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_lane_rule",
+                    "name": "Use only approved lanes.",
+                    "binId": "bin_approved",
+                    "image": "https://images.unsplash.com/photo-1768796373907-418e59aee549?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHxhcHByb3ZlZCUyMGNhcnJpZXIlMjBsYW5lJTIwcm91dGUlMjBsb2dpc3RpY3MlMjBpbiUyMHdvcmtwbGFjZSUyMHN1cHBseSUyMGNoYWlufGVufDB8fHx8MTc3MjkxNDM1N3ww&ixlib=rb-4.1.0&q=80&w=400"
+                  },
+                  {
+                    "id": "item_ltl_rule",
+                    "name": "Pick LTL for 1–6 pallets if it meets the due date.",
+                    "binId": "bin_best_fit",
+                    "image": "mode selection flowchart"
+                  },
+                  {
+                    "id": "item_ftl_rule",
+                    "name": "Pick FTL for 20–26 pallets or tight windows.",
+                    "binId": "bin_best_fit",
+                    "image": "https://images.unsplash.com/photo-1725781535657-29d825bc7824?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHxmdWxsJTIwdHJ1Y2tsb2FkJTIwc2VtaSUyMHRyYWlsZXIlMjBpbiUyMHdhcmVob3VzZSUyMG9yJTIwdHJhbnNwb3J0YXRpb24lMjBzZXR0aW5nfGVufDB8fHx8MTc3MjkxNDM1N3ww&ixlib=rb-4.1.0&q=80&w=400"
+                  },
+                  {
+                    "id": "item_confirm_dock",
+                    "name": "Confirm the dock pickup time before you finalize the booking.",
+                    "binId": "bin_approved",
+                    "image": "https://images.unsplash.com/photo-1696976004140-3d547f62667b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHx3YXJlaG91c2UlMjBkb2NrJTIwcGlja3VwJTIwdHJ1Y2slMjBsb2FkaW5nJTIwYXJlYXxlbnwwfHx8fDE3NzI5MTQzNTh8MA&ixlib=rb-4.1.0&q=80&w=400"
+                  },
+                  {
+                    "id": "item_accessorials",
+                    "name": "Add needed accessorial items during booking.",
+                    "binId": "bin_approved",
+                    "image": "bill of lading example"
+                  },
+                  {
+                    "id": "item_booking_ref",
+                    "name": "Save and share the booking reference.",
+                    "binId": "bin_approved",
+                    "image": "https://images.unsplash.com/photo-1770013413878-2530e2c3d82b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHxXb3JrcGxhY2UlMjBib29raW5nJTIwY29uZmlybWF0aW9uJTIwbnVtYmVyJTIwbG9naXN0aWNzfGVufDB8fHx8MTc3MjkxNDM1N3ww&ixlib=rb-4.1.0&q=80&w=400"
+                  },
+                  {
+                    "id": "item_switch_carrier",
+                    "name": "Switch carriers outside approved lanes without approval.",
+                    "binId": "bin_not_ok",
+                    "image": "https://images.unsplash.com/photo-1643185178233-b95c0fcfb95f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHxUcmFuc3BvcnRhdGlvbiUyMG1hbmFnZW1lbnQlMjBzeXN0ZW0lMjBzaGlwbWVudCUyMGJvb2tpbmclMjBkYXNoYm9hcmR8ZW58MHx8fHwxNzcyOTE0MzU3fDA&ixlib=rb-4.1.0&q=80&w=400"
+                  },
+                  {
+                    "id": "item_duplicate",
+                    "name": "Avoid duplicate bookings on the same order.",
+                    "binId": "bin_approved",
+                    "image": "https://images.unsplash.com/photo-1666101043112-01000e1ff6c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHxDdXN0b21lciUyMHNlcnZpY2UlMjByZXByZXNlbnRhdGl2ZSUyMGNvbW11bmljYXRpb24lMjBpbiUyMG9mZmljZXxlbnwwfHx8fDE3NzI5MTQzNTd8MA&ixlib=rb-4.1.0&q=80&w=400"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each action into the correct bin.",
+                  "emptyStateMessage": "Drag items into bins to start."
+                },
+                "helpTip": "Goal: Meet the due date at the lowest cost using approved lanes. Read each action. Place it in the right bin."
+              },
+              "description": "You sort actions by what is approved. This builds safe, on-time habits. You practice simple lane and mode rules in the **TMS**."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice Conversation: Carrier and Mode Choice Basics",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 360
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "accuracy",
+                    "weight": 1,
+                    "description": "Says the exact window 1:00–2:00 PM. Says LTL is for 1–6 pallets. Names Mina Patel and booking reference."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "steps",
+                    "weight": 1,
+                    "description": "Confirms dock time before finalize. Saves and shares the booking reference. Uses approved lane and lowest rate."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Uses short, clear answers. Accepts gentle prompts. Minor wording issues still earn credit."
+                  }
+                ],
+                "persona": {
+                  "name": "Carrier Rep",
+                  "role": "Approved Lane Carrier Representative",
+                  "style": "Warm, patient, and clear. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hi, this is the carrier rep for your approved lane. Sounds like a due-tomorrow order with four pallets. Let’s make sure the mode, dock time, and handoff are right.",
+                  "setting": "Phone call between the logistician and the carrier rep. The learner sees the description scene in a side panel.",
+                  "summary": "You are the logistician at RiverCity Outdoor Gear. You plan a due-tomorrow shipment for four pallets. You choose **LTL** if it meets the due date at the lowest cost. You confirm Dock 4 time before you finalize. You save and share the **booking reference** with Customer Service."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj1",
+                    "label": "State why LTL fits",
+                    "description": "State why **LTL** meets the due date and size for the four pallets.",
+                    "completionSignal": "The learner says LTL is for 1–6 pallets and meets the due date at lower cost."
+                  },
+                  {
+                    "id": "obj2",
+                    "label": "Confirm dock pickup time",
+                    "description": "Confirm the Dock 4 pickup time window before finalizing.",
+                    "completionSignal": "The learner states Dock 4 pickup is 1:00–2:00 PM and selects a time."
+                  },
+                  {
+                    "id": "obj3",
+                    "label": "Share booking reference",
+                    "description": "Share the saved **booking reference** with Customer Service.",
+                    "completionSignal": "The learner says they save the booking reference and send it to Mina Patel."
+                  },
+                  {
+                    "id": "obj4",
+                    "label": "Best next step",
+                    "description": "State the best next step for carrier and mode choice basics.",
+                    "completionSignal": "The learner says to use the approved lane and lowest rate, then update at 10:00 AM or 2:00 PM."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 3
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Friendly role-play to practice carrier and mode choice for an LTL pickup due tomorrow."
+            }
+          ],
+          "description": "You choose a carrier and mode from approved lanes. You balance OTIF and cost. You book the right appointment."
+        },
+        {
+          "goal": "Learn simple carrier choice rules. Practice safe, on-time selections in the **TMS**.",
+          "name": "Carrier and Mode Choice Basics",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Carrier and Mode Choice Basics — Riverbend Distribution Center",
+              "markdown": "## Carrier and Mode Choice Basics at Riverbend Distribution Center\n\nYou work as a **Logistician** means a planner who moves orders on time. Your workplace is Riverbend Distribution Center in Columbus, Ohio. You use the **TMS** means Transportation Management System to plan and book shipments.\n\n{% role_snapshot title=\"Your Role\" role=\"Junior Logistician\" purpose=\"Pick the right carrier and mode to meet OTIF at the lowest cost\" %}\nYou report to Operations Manager Priya Nair. You partner with Customer Service Lead Marcus Bell.\n\nYour goal is simple. You meet due dates and control cost. You use approved lanes only.\n{% /role_snapshot %}\n\n{% stat label=\"OTIF Target\" value=\"95%\" trend=\"up\" /%}\n\n---\n\n## Why this task matters\n\nOn-time delivery protects customer trust. You aim for **OTIF** means On Time In Full at 95% or higher. You also protect budget by choosing the lowest cost that still meets the due date.\n\nYou decide the **mode** means the type of transport and the carrier. Your choice affects pickup times, transit days, and fees.\n\n---\n\n## Key tools and terms\n\nYou work in the **TMS** to view lanes, rates, and schedules. You also read the WMS notes for dock times and pallet counts.\n\n{% term_cards title=\"Key Logistics Terms\" %}\n- **Lane** — A fixed route with an approved carrier and **rate**.\n- **LTL** — Less-Than-Truckload. A shared trailer for small pallet counts.\n- **FTL** — Full Truckload. A full trailer for large loads or tight times.\n- **Accessorial** — An extra service like liftgate or appointment fee.\n- **Rate** — The price the carrier charges for the lane and mode.\n- **Booking reference** — The confirmation number you save and share.\n- **Priority** — The rule that due date comes before cost when time is tight.\n{% /term_cards %}\n\n---\n\n## A typical morning flow\n\n{% day_flow title=\"Morning Planning at Riverbend\" %}\n1. 08:30 — Open the TMS and your order queue.\n2. 08:40 — Check due dates and OTIF risks for the next 48 hours.\n3. 08:55 — Review approved lanes and compare rates.\n4. 09:10 — Book pickup windows that fit dock capacity.\n5. 09:30 — Send booking references to Customer Service.\n{% /day_flow %}\n\nYou handle about 12 outbound orders before lunch. The cooler at Door 4 holds 6 pallets. The dry dock at Door 2 holds 20 pallets.\n\n{% callout type=\"info\" title=\"Use only approved lanes\" %}\nYou do not switch carriers outside approved lanes without approval from Priya Nair. Ask before you change.\n{% /callout %}\n\n---\n\n## Decision rules you use\n\nYou meet the due date at the lowest cost. If both modes meet time, choose the cheaper mode. If time is tight, choose the faster mode.\n\nYou check weight and cube to fit the mode. LTL is best for 1 to 6 pallets. FTL fits 20 to 26 pallets.\n\nYou confirm the dock pickup time before you finalize. You add required accessorial items during booking.\n\n---\n\n## Scenario: 4 pallets due tomorrow\n\nOrder 7842 has 4 pallets. It weighs 1,800 lb and cubes 140 cu ft. Delivery is due by 17:00 tomorrow.\n\nThe approved LTL lane shows 1-day transit at $240. The FTL lane shows 1-day transit at $900.\n\n{% scenario_walkthrough title=\"Choose and Book the Right Option\" scenario=\"A 4-pallet order due by 17:00 tomorrow\" %}\n1. Check the due date and OTIF need in the TMS.\n2. Check weight and cube for mode fit.\n3. Pick the lowest-cost option that still meets the due date.\n4. Book a pickup time on the dock schedule between 10:00 and 12:00.\n5. Add any accessorials listed, like liftgate or appointment.\n6. Confirm the booking and save the rate and booking reference.\n7. Send the booking reference to Customer Service Lead Marcus Bell.\n{% /scenario_walkthrough %}\n\nIn this case, choose the approved LTL lane. It meets the due date and costs less.\n\n---\n\n## Do and don't\n\n{% do_dont title=\"Safe, On-Time Selections\" %}\n**Do:**\n- Use approved lanes and saved rates.\n- Confirm dock time before you finalize.\n- Save the booking reference in the shipment record.\n\n**Don't:**\n- Create duplicate bookings on the same order.\n- Skip accessorials when they are required.\n- Delay sending the booking reference to Customer Service.\n{% /do_dont %}\n\n---\n\n## Quick check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What mode do you choose for 4 pallets due tomorrow if LTL meets time?\" %}\nAnswer using the rules above.\n{% /checkpoint %}\n\nYou close the loop after you send the reference. You keep notes on any service risk in the TMS at the time you book.",
+              "description": "Day 1 orientation handbook page for Junior Logistician choosing carriers and modes using TMS. Focus on approved lanes, OTIF, cost, dock time, and clear handoffs."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Carrier and Mode Choice Basics",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-otif-95",
+                        "image": "https://images.unsplash.com/photo-1766066014237-00645c74e9c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "OTIF target is 95% or higher."
+                      },
+                      {
+                        "id": "opt-otif-85",
+                        "image": "https://images.unsplash.com/photo-1758691737278-3af15b37af48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "OTIF target is 85% or higher."
+                      },
+                      {
+                        "id": "opt-otif-warehouse",
+                        "image": "https://images.unsplash.com/photo-1672552226669-f6c3041972ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "Warehouse sets OTIF per dock lead."
+                      },
+                      {
+                        "id": "opt-otif-fabricated1",
+                        "image": "https://images.unsplash.com/photo-1708596718852-5aa3947ccdf5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "OTIF only tracks full pallets."
+                      },
+                      {
+                        "id": "opt-otif-fabricated2",
+                        "image": "https://images.unsplash.com/photo-1700431449171-f76f36146473?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "OTIF changes daily by carrier."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-otif-95"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-approve-priya",
+                        "image": "https://images.unsplash.com/photo-1766066014237-00645c74e9c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "Priya Nair approves lane changes."
+                      },
+                      {
+                        "id": "opt-approve-self",
+                        "image": "https://images.unsplash.com/photo-1761853448290-790fa53a2910?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "You switch lanes without approval."
+                      },
+                      {
+                        "id": "opt-approve-cs",
+                        "image": "https://images.unsplash.com/photo-1758691737207-e75821e080cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "Customer Service approves lanes."
+                      },
+                      {
+                        "id": "opt-approve-finance",
+                        "image": "https://images.unsplash.com/photo-1581374820583-317d45555a82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "Finance sets carrier changes daily."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-approve-priya"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-ltl-1-6",
+                        "image": "https://images.unsplash.com/photo-1672552226669-f6c3041972ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "LTL fits 1 to 6 pallets."
+                      },
+                      {
+                        "id": "opt-ltl-20-26",
+                        "image": "https://images.unsplash.com/photo-1725781535657-29d825bc7824?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "LTL fits 20 to 26 pallets."
+                      },
+                      {
+                        "id": "opt-ltl-office",
+                        "image": "https://images.unsplash.com/photo-1758691737246-95bf8f09a997?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "Office team assigns LTL size."
+                      },
+                      {
+                        "id": "opt-ltl-7-12",
+                        "image": "https://images.unsplash.com/photo-1708596718852-5aa3947ccdf5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "LTL fits 7 to 12 pallets."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-ltl-1-6"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can open the handbook panel if you need it."
+              },
+              "description": "You check one fact per question. You use warm recall. You build confidence."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort: Carrier and Mode Choice Basics",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_approved",
+                    "name": "Approved Actions",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EA",
+                    "borderColor": "#0B6E4F",
+                    "description": "These actions follow approved lanes, time, and cost rules."
+                  },
+                  {
+                    "id": "bin_notapproved",
+                    "name": "Not Approved Actions",
+                    "color": "#9B1C1C",
+                    "bgColor": "#FDECEC",
+                    "borderColor": "#9B1C1C",
+                    "description": "These actions break the lane, time, or handoff rules."
+                  },
+                  {
+                    "id": "bin_bestfit",
+                    "name": "Best fit",
+                    "color": "#1E429F",
+                    "bgColor": "#E8EEFD",
+                    "borderColor": "#1E429F",
+                    "description": "These actions match the 4‑pallet scenario and cost rule."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_use_approved_lanes",
+                    "name": "Use only approved lanes",
+                    "binId": "bin_approved",
+                    "image": "https://images.unsplash.com/photo-1718564168675-035cadb16692?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400"
+                  },
+                  {
+                    "id": "item_confirm_dock_time",
+                    "name": "Confirm the dock pickup time before you finalize",
+                    "binId": "bin_approved",
+                    "image": "https://images.unsplash.com/photo-1664739219152-4fc844062ba2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400"
+                  },
+                  {
+                    "id": "item_add_accessorials",
+                    "name": "Add required accessorial items during booking",
+                    "binId": "bin_approved",
+                    "image": "https://images.unsplash.com/photo-1708596718852-5aa3947ccdf5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400"
+                  },
+                  {
+                    "id": "item_share_reference_marcus",
+                    "name": "Share the booking reference with Customer Service Lead Marcus Bell",
+                    "binId": "bin_approved",
+                    "image": "https://images.unsplash.com/photo-1588560205109-71567fd30186?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400"
+                  },
+                  {
+                    "id": "item_duplicate_booking",
+                    "name": "Create duplicate bookings on the same order",
+                    "binId": "bin_notapproved",
+                    "image": "https://images.unsplash.com/photo-1758351507026-71ad3645cb43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400"
+                  },
+                  {
+                    "id": "item_switch_lanes_no_approval",
+                    "name": "Switch carriers outside approved lanes without Priya Nair",
+                    "binId": "bin_notapproved",
+                    "image": "https://images.unsplash.com/photo-1736117703151-8c56ab8c0d9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400"
+                  },
+                  {
+                    "id": "item_pick_LTL_4_pallets",
+                    "name": "Choose the approved LTL lane for 4 pallets due tomorrow",
+                    "binId": "bin_bestfit",
+                    "image": "https://images.unsplash.com/photo-1536607278842-2e762f290252?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400"
+                  },
+                  {
+                    "id": "item_meet_due_date_lowest_cost",
+                    "name": "Meet the due date at the lowest cost using approved lanes",
+                    "binId": "bin_bestfit",
+                    "image": "https://images.unsplash.com/photo-1717700299591-470e043edc9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each action into the right bin.",
+                  "emptyStateMessage": "No items yet. Drag items into bins."
+                },
+                "helpTip": "You follow the rules. Use only approved lanes. Meet the due date at the lowest cost."
+              },
+              "description": "You sort actions by what you should do in the TMS. This builds safe and on-time habits."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Logistics: Plan, Ship, Update — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 10,
+                  "maxDurationSec": 240
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "recall_fit",
+                    "weight": 1,
+                    "description": "Learner links size and due date to LTL correctly."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "dock_time",
+                    "weight": 1,
+                    "description": "Learner confirms dock time before finalize."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "handoff",
+                    "weight": 1,
+                    "description": "Learner says they will share the number with Marcus Bell."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "next_step",
+                    "weight": 1,
+                    "description": "Learner states safe, on-time next action."
+                  }
+                ],
+                "persona": {
+                  "name": "Marcus Bell",
+                  "role": "Customer Service Lead",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea at a time.",
+                  "voice": {
+                    "energy": "warm",
+                    "cadence": "steady",
+                    "modelId": "eleven_turbo_v2_5",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, quick check before we book Order 7842. It is due tomorrow by 17:00. Let’s make sure you pick the right mode and share the right details.",
+                  "setting": "Phone call with Marcus Bell. You are the Logistician. You confirm an **LTL** pickup for a 4‑pallet order due tomorrow.",
+                  "summary": "You work at Riverbend Distribution Center. You plan shipments in the **TMS** means Transportation Management System. You keep **OTIF** at 95% or higher. You use approved lanes. You confirm dock time before you finalize. You save and share the **booking reference**."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State why LTL fits Order 7842",
+                    "description": "Say that **LTL** meets the due date and size for 4 pallets.",
+                    "completionSignal": "Learner says LTL fits 1–6 pallets and meets 1‑day transit due date."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Confirm dock pickup time",
+                    "description": "State the booked dock pickup window before finalizing.",
+                    "completionSignal": "Learner states 10:00–12:00 pickup window."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Share booking reference",
+                    "description": "Say you will save and share the **booking reference** with Customer Service.",
+                    "completionSignal": "Learner says they will send the booking reference to Marcus Bell."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step",
+                    "description": "State the next safe step for carrier and mode basics.",
+                    "completionSignal": "Learner says use approved lanes and add required **accessorial** items during booking."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Role-play a quick carrier confirmation and handoff using TMS rules. Short, friendly coaching to recall key facts from the description."
+            }
+          ],
+          "description": "You choose a carrier and mode from approved lanes. You balance OTIF and cost. You book the right appointment."
+        },
+        {
+          "goal": "Learn simple carrier choice rules. Practice safe, on-time selections in the **TMS**.",
+          "name": "Carrier and Mode Choice Basics",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Carrier and Mode Choice Basics — RiverCity Outdoor Gear",
+              "markdown": "## Carrier and Mode Choice Basics at RiverCity Outdoor Gear\n\n{% stat label=\"Session\" value=\"Logistics: Plan, Ship, Update\" /%}\n\nYou work as a **Logisticians** means a planner who moves orders on time and on budget. You serve customers and protect cost. You make clear choices in the **TMS**.\n\nAt RiverCity Outdoor Gear in Columbus, you plan daily shipments. You support the warehouse team on Dock 4. You help orders leave by 3:00 PM.\n\nYou report to Team Lead **Jordan Wu**. You also work with Customer Service Rep **Mina Patel**. You share updates by 10:00 AM and 2:00 PM.\n\n---\n\n## Why this task matters\n\nOn-time in full keeps trust. **OTIF** means every item arrives by the due date. Cost control keeps prices steady.\n\nYou choose a carrier and mode that meet the due date. You use approved lanes, not new ones. You keep a clean record in the **TMS**.\n\n{% spotlight title=\"Your north star\" eyebrow=\"Goal first\" %}\nMeet the due date at the lowest cost using approved lanes.\n{% /spotlight %}\n\n---\n\n## Your role and tools\n\n{% role_snapshot title=\"Your Role\" role=\"Logistician\" purpose=\"Pick the right carrier and mode\" %}\nYou balance service and cost on each order. You look at the due date, weight, and cube. You choose a mode, book a dock time, and save the booking.\n{% /role_snapshot %}\n\n{% term_cards title=\"Key Logistics Terms\" %}\n- **TMS** — Transportation Management System. The software where you plan and book.\n- **WMS** — Warehouse Management System. The software that shows inventory and dock schedules.\n- **Lane** — A fixed route with an approved carrier and **rate**.\n- **Rate** — The price for moving freight on a lane.\n- **LTL** — Less Than Truckload. A shared truck for small pallet counts.\n- **FTL** — Full Truckload. One full trailer for one shipper.\n- **Accessorial** — An extra service, like liftgate or appointment.\n- **Booking reference** — The confirmation number you get after you book.\n- **OTIF** — On-Time In Full. Delivery by the due date with all items.\n- **Priority** — The order importance level set by your team.\n{% /term_cards %}\n\n---\n\n## How the work flows\n\nYou start in the **TMS** at 8:30 AM. You review orders for the next 2 days. You check due dates and priority.\n\nYou open the approved **lane** for each order. You compare the **rate** and transit time. You select the best fit.\n\n{% day_flow title=\"A Typical Morning Flow\" %}\n1. 8:30 — Log in to the **TMS** and open today’s orders.\n2. 8:40 — Check due date, weight in kg, and cube in m³.\n3. 8:50 — Pick **LTL** for 1–6 pallets if it meets the due date.\n4. 9:00 — Pick **FTL** for 20–26 pallets or tight windows.\n5. 9:10 — Book a pickup on Dock 4 between 1:00 and 2:00 PM.\n6. 9:20 — Add needed **accessorial** items and save the **booking reference**.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Numbers to remember\" %}\n- Dock 4 pickup window today is 1:00–2:00 PM.\n- Orders should leave by 3:00 PM.\n- Share updates at 10:00 AM and 2:00 PM.\n- Check the cooler? Not needed here. Check weight and cube instead.\n{% /callout %}\n\n---\n\n## Scenario: 4 pallets due tomorrow\n\nYou have a 4-pallet order due tomorrow. The approved **LTL** lane meets the due date. **FTL** is faster but costs more.\n\n{% scenario_walkthrough title=\"Choose the mode and book\" scenario=\"4 pallets, due tomorrow, Dock 4 available 1:00–2:00 PM\" %}\n1. Open the order and the approved **lane** profile in the **TMS**.\n2. Check the due date and **OTIF** need for tomorrow by 5:00 PM.\n3. Check weight, 1,200 kg total, and cube, 3.6 m³ total.\n4. Select **LTL** since 4 pallets meet the due date at a lower **rate**.\n5. Book pickup on Dock 4 for 1:30 PM.\n6. Add **accessorial**: liftgate and appointment if listed on the order.\n7. Confirm and save the **booking reference** in the shipment record.\n8. Send the **booking reference** to **Mina Patel** in Customer Service.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Use only approved lanes\" %}\n**Do:**\n- Use the approved **lane** and lowest **rate** that meets time.\n- Confirm the dock pickup time before you finalize.\n- Save and share the **booking reference**.\n\n**Don't:**\n- Switch carriers outside approved lanes without approval.\n- Book two carriers on the same order.\n- Skip adding needed **accessorial** items.\n{% /do_dont %}\n\n---\n\n## Quick check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What pickup window do you use for Dock 4 today?\" %}\nAnswer using the numbers you just read.\n{% /checkpoint %}\n\n{% cta href=\"#practice\" label=\"Practice the steps in the TMS\" /%}",
+              "description": "Day 1 Orientation Handbook page for a Logistician choosing carriers and modes using TMS, focused on approved lanes, OTIF, cost balance, dock booking, and clear handoffs."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Carrier and Mode Choice Basics",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt1",
+                        "image": "https://images.unsplash.com/photo-1685119166946-d4050647b0e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "Dock 4 pickup is 1:00–2:00 PM."
+                      },
+                      {
+                        "id": "opt2",
+                        "image": "https://images.unsplash.com/photo-1685119166946-d4050647b0e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "Dock 4 pickup is 2:00–5:00 PM."
+                      },
+                      {
+                        "id": "opt3",
+                        "image": "https://images.unsplash.com/photo-1685119166946-d4050647b0e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "Security sets pickup times."
+                      },
+                      {
+                        "id": "opt4",
+                        "image": "https://images.unsplash.com/photo-1685119166946-d4050647b0e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "Pickup has no time window."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt1",
+                        "image": "https://images.unsplash.com/photo-1758518730523-c9f6336ebdae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "You report to Jordan Wu."
+                      },
+                      {
+                        "id": "opt2",
+                        "image": "https://images.unsplash.com/photo-1758518730523-c9f6336ebdae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "You report to Mina Patel."
+                      },
+                      {
+                        "id": "opt3",
+                        "image": "https://images.unsplash.com/photo-1758518730523-c9f6336ebdae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "You report to Warehouse Security."
+                      },
+                      {
+                        "id": "opt4",
+                        "image": "https://images.unsplash.com/photo-1758518730523-c9f6336ebdae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "You report to the carrier rep."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt1",
+                        "image": "https://images.unsplash.com/photo-1739204618173-3e89def7140f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "LTL is for 1–6 pallets."
+                      },
+                      {
+                        "id": "opt2",
+                        "image": "https://images.unsplash.com/photo-1739204618173-3e89def7140f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "LTL is for 20–26 pallets."
+                      },
+                      {
+                        "id": "opt3",
+                        "image": "https://images.unsplash.com/photo-1739204618173-3e89def7140f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "LTL means full trailer only."
+                      },
+                      {
+                        "id": "opt4",
+                        "image": "https://images.unsplash.com/photo-1739204618173-3e89def7140f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=400",
+                        "label": "LTL has no pallet limits."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Read the side panel. Pick the exact match."
+              },
+              "description": "You check one fact per question. You use the side panel."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Carrier and Mode Actions",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_approved",
+                    "name": "Approved Actions",
+                    "color": "#136f63",
+                    "bgColor": "#E6F4F1",
+                    "borderColor": "#136f63",
+                    "description": "Actions you use that follow approved lanes, mode rules, and clear handoffs."
+                  },
+                  {
+                    "id": "bin_not_ok",
+                    "name": "Not Approved Actions",
+                    "color": "#A12D2F",
+                    "bgColor": "#FBECEC",
+                    "borderColor": "#A12D2F",
+                    "description": "Actions you avoid because they break lane rules or create risk."
+                  },
+                  {
+                    "id": "bin_best_fit",
+                    "name": "Best fit",
+                    "color": "#2F5DA1",
+                    "bgColor": "#ECF2FB",
+                    "borderColor": "#2F5DA1",
+                    "description": "Actions that best match the lane and mode rules taught here."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_lane_rule",
+                    "name": "Use only approved lanes.",
+                    "binId": "bin_approved",
+                    "image": "https://images.unsplash.com/photo-1768796373907-418e59aee549?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHxhcHByb3ZlZCUyMGNhcnJpZXIlMjBsYW5lJTIwcm91dGUlMjBsb2dpc3RpY3MlMjBpbiUyMHdvcmtwbGFjZSUyMHN1cHBseSUyMGNoYWlufGVufDB8fHx8MTc3MjkxNDM1N3ww&ixlib=rb-4.1.0&q=80&w=400"
+                  },
+                  {
+                    "id": "item_ltl_rule",
+                    "name": "Pick LTL for 1–6 pallets if it meets the due date.",
+                    "binId": "bin_best_fit",
+                    "image": "mode selection flowchart"
+                  },
+                  {
+                    "id": "item_ftl_rule",
+                    "name": "Pick FTL for 20–26 pallets or tight windows.",
+                    "binId": "bin_best_fit",
+                    "image": "https://images.unsplash.com/photo-1725781535657-29d825bc7824?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHxmdWxsJTIwdHJ1Y2tsb2FkJTIwc2VtaSUyMHRyYWlsZXIlMjBpbiUyMHdhcmVob3VzZSUyMG9yJTIwdHJhbnNwb3J0YXRpb24lMjBzZXR0aW5nfGVufDB8fHx8MTc3MjkxNDM1N3ww&ixlib=rb-4.1.0&q=80&w=400"
+                  },
+                  {
+                    "id": "item_confirm_dock",
+                    "name": "Confirm the dock pickup time before you finalize the booking.",
+                    "binId": "bin_approved",
+                    "image": "https://images.unsplash.com/photo-1696976004140-3d547f62667b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHx3YXJlaG91c2UlMjBkb2NrJTIwcGlja3VwJTIwdHJ1Y2slMjBsb2FkaW5nJTIwYXJlYXxlbnwwfHx8fDE3NzI5MTQzNTh8MA&ixlib=rb-4.1.0&q=80&w=400"
+                  },
+                  {
+                    "id": "item_accessorials",
+                    "name": "Add needed accessorial items during booking.",
+                    "binId": "bin_approved",
+                    "image": "bill of lading example"
+                  },
+                  {
+                    "id": "item_booking_ref",
+                    "name": "Save and share the booking reference.",
+                    "binId": "bin_approved",
+                    "image": "https://images.unsplash.com/photo-1770013413878-2530e2c3d82b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHxXb3JrcGxhY2UlMjBib29raW5nJTIwY29uZmlybWF0aW9uJTIwbnVtYmVyJTIwbG9naXN0aWNzfGVufDB8fHx8MTc3MjkxNDM1N3ww&ixlib=rb-4.1.0&q=80&w=400"
+                  },
+                  {
+                    "id": "item_switch_carrier",
+                    "name": "Switch carriers outside approved lanes without approval.",
+                    "binId": "bin_not_ok",
+                    "image": "https://images.unsplash.com/photo-1643185178233-b95c0fcfb95f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHxUcmFuc3BvcnRhdGlvbiUyMG1hbmFnZW1lbnQlMjBzeXN0ZW0lMjBzaGlwbWVudCUyMGJvb2tpbmclMjBkYXNoYm9hcmR8ZW58MHx8fHwxNzcyOTE0MzU3fDA&ixlib=rb-4.1.0&q=80&w=400"
+                  },
+                  {
+                    "id": "item_duplicate",
+                    "name": "Avoid duplicate bookings on the same order.",
+                    "binId": "bin_approved",
+                    "image": "https://images.unsplash.com/photo-1666101043112-01000e1ff6c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHxDdXN0b21lciUyMHNlcnZpY2UlMjByZXByZXNlbnRhdGl2ZSUyMGNvbW11bmljYXRpb24lMjBpbiUyMG9mZmljZXxlbnwwfHx8fDE3NzI5MTQzNTd8MA&ixlib=rb-4.1.0&q=80&w=400"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each action into the correct bin.",
+                  "emptyStateMessage": "Drag items into bins to start."
+                },
+                "helpTip": "Goal: Meet the due date at the lowest cost using approved lanes. Read each action. Place it in the right bin."
+              },
+              "description": "You sort actions by what is approved. This builds safe, on-time habits. You practice simple lane and mode rules in the **TMS**."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice Conversation: Carrier and Mode Choice Basics",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 360
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "accuracy",
+                    "weight": 1,
+                    "description": "Says the exact window 1:00–2:00 PM. Says LTL is for 1–6 pallets. Names Mina Patel and booking reference."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "steps",
+                    "weight": 1,
+                    "description": "Confirms dock time before finalize. Saves and shares the booking reference. Uses approved lane and lowest rate."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Uses short, clear answers. Accepts gentle prompts. Minor wording issues still earn credit."
+                  }
+                ],
+                "persona": {
+                  "name": "Carrier Rep",
+                  "role": "Approved Lane Carrier Representative",
+                  "style": "Warm, patient, and clear. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hi, this is the carrier rep for your approved lane. Sounds like a due-tomorrow order with four pallets. Let’s make sure the mode, dock time, and handoff are right.",
+                  "setting": "Phone call between the logistician and the carrier rep. The learner sees the description scene in a side panel.",
+                  "summary": "You are the logistician at RiverCity Outdoor Gear. You plan a due-tomorrow shipment for four pallets. You choose **LTL** if it meets the due date at the lowest cost. You confirm Dock 4 time before you finalize. You save and share the **booking reference** with Customer Service."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj1",
+                    "label": "State why LTL fits",
+                    "description": "State why **LTL** meets the due date and size for the four pallets.",
+                    "completionSignal": "The learner says LTL is for 1–6 pallets and meets the due date at lower cost."
+                  },
+                  {
+                    "id": "obj2",
+                    "label": "Confirm dock pickup time",
+                    "description": "Confirm the Dock 4 pickup time window before finalizing.",
+                    "completionSignal": "The learner states Dock 4 pickup is 1:00–2:00 PM and selects a time."
+                  },
+                  {
+                    "id": "obj3",
+                    "label": "Share booking reference",
+                    "description": "Share the saved **booking reference** with Customer Service.",
+                    "completionSignal": "The learner says they save the booking reference and send it to Mina Patel."
+                  },
+                  {
+                    "id": "obj4",
+                    "label": "Best next step",
+                    "description": "State the best next step for carrier and mode choice basics.",
+                    "completionSignal": "The learner says to use the approved lane and lowest rate, then update at 10:00 AM or 2:00 PM."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 3
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Friendly role-play to practice carrier and mode choice for an LTL pickup due tomorrow."
+            }
+          ],
+          "description": "You choose a carrier and mode from approved lanes. You balance OTIF and cost. You book the right appointment."
+        }
+      ],
+      "session": {
+        "goal": "Build confidence with daily logistics planning, carrier choices, and clear status communication.",
+        "name": "Logistics: Plan, Ship, Update",
+        "role": "Logisticians",
+        "cluster": "Management & Business",
+        "description": "You plan daily shipments, choose carriers, and give clear ETA updates. You use TMS, WMS, and simple rules to keep orders on time."
+      }
+    }
+  }
+}

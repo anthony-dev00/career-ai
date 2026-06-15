@@ -1,0 +1,1824 @@
+{
+  "cluster": "Production & Manufacturing",
+  "role": "CNC Machinist/Programmers",
+  "variantIndex": 1,
+  "name": "CNC Mill Basics: Safe Setup to First Part",
+  "description": "You practice CNC mill safety, setup, program prove-out, first-article checks, and clear shop talk.",
+  "goal": "Help you run a safe CNC mill setup and complete a first good part.",
+  "hasImage": true,
+  "imageUrl": "https://images.squarespace-cdn.com/content/v1/672aad763d1b140e7bfe7b9a/3a87ed85-e512-43f8-83c2-9c55954e769c/Untitled-25-OCC.jpg",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T18:20:23.942Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "You complete a safe pre-flight and load correct program data.",
+        "name": "Safety, Prints, and Setup Pre-Flight",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "CNC Mill Basics: Safe Setup to First Part",
+            "markdown": "## CNC Mill Basics at Riverbend Precision Works\n\n{% role_snapshot title=\"Your Role\" role=\"CNC Machinist/Programmer\" purpose=\"Prepare the CNC mill for a safe, accurate run\" %}\nYou work at Riverbend Precision Works in Bay 3.\nYou report to Team Lead Carlos Rivera.\nQuality Tech Maya Patel checks your first part.\n{% /role_snapshot %}\n\nYou focus on safety, accuracy, and speed.\nThis keeps people safe and parts correct.\nYou follow a clear pre-flight before any cutting.\n\n---\n\n## Why This Pre-Flight Matters\n\nA safe pre-flight prevents injury and scrap.\nIt also protects the machine.\nIt gives you confidence before you press Cycle Start.\n\n{% term_cards title=\"Key Shop Terms\" %}\n- **PPE** — personal protective equipment. Safety glasses, gloves, and hearing protection.\n- **Traveler** — the job packet with steps and records.\n- **Work offset** — the X, Y, Z zero for the part.\n- **Coolant concentration** — percent of coolant in water.\n- **Program revision** — the released version of code.\n- **Lot number** — the material batch ID.\n{% /term_cards %}\n\n---\n\n## What You Handle Today\n\nYou run Job 1245, Rev C.\nThe material is 6061-T6 aluminum.\nYou load program 1245C.MIN and tools T1 to T6.\n\n{% stat label=\"Primary offset\" value=\"G54\" /%}\n\n{% stat label=\"Tool count\" value=\"6\" /%}\n\n{% stat label=\"Shift start\" value=\"07:00\" /%}\n\n{% stat label=\"Coolant target\" value=\"8%\" /%}\n\n{% callout type=\"info\" title=\"People to Know\" %}\nTeam Lead Carlos Rivera guides priority and safety.\nQuality Tech Maya Patel approves first-article.\nAsk them when documents or results do not match.\n{% /callout %}\n\n---\n\n## How Work Flows: Start to First Good Part\n\n{% day_flow title=\"A Typical Pre-Flight Flow\" %}\n1. 07:00 — Put on PPE and clear the area.\n2. 07:05 — Review the traveler, print, and program revision.\n3. 07:10 — Verify material grade and lot number.\n4. 07:15 — Load and measure tools T1–T6 and label each tool.\n5. 07:25 — Mount and torque the vise or fixture.\n6. 07:35 — Set G54 work offset with the probe.\n7. 07:45 — Check coolant level and concentration.\n8. 07:50 — Load program 1245C.MIN and verify Rev C.\n{% /day_flow %}\n\n{% spotlight title=\"Decision Rule\" eyebrow=\"Stop and escalate\" %}\nYou stop and escalate to Carlos Rivera if the print and program revisions do not match.\nYou also stop if the material grade or lot number is wrong.\nDo not cut until these match the traveler.\n{% /spotlight %}\n\n---\n\n## Step-by-Step: Safety, Prints, and Setup Pre-Flight\n\n{% scenario_walkthrough title=\"Pre-Flight Procedure\" scenario=\"Job 1245, Rev C, 6061-T6, Program 1245C.MIN, Tools T1–T6, G54 left-front top\" %}\n1. Wear PPE and clear chips within 1 meter of the mill.\n2. Review the traveler, print, and program revision. Confirm all say Rev C.\n3. Verify material 6061-T6 and record the lot number on the traveler.\n4. Load tools T1–T6. Measure length on the tool setter. Label number, length, purpose.\n5. Mount the vise. Torque to 45 N·m as listed on the setup sheet.\n6. Set the G54 work offset on the left-front top using the probe. Verify X, Y, Z.\n7. Check coolant level and coolant concentration with a refractometer. Adjust to 8% if needed.\n8. Load 1245C.MIN. Verify the program revision on the control shows Rev C.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Pre-Flight Discipline\" %}\n**Do:**\n- Wear PPE before any machine step.\n- Confirm traveler, print, and program revision all match.\n- Label every tool with number, length, and purpose.\n\n**Don't:**\n- Bypass the probe step for G54.\n- Cut with unknown material or lot number.\n- Ignore a low coolant concentration below 6%.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Clean and Safe Area\" %}\nKeep floors dry and clear.\nKeep guards closed when the spindle turns.\nUse Feed Hold during checks.\n{% /callout %}\n\n---\n\n## Example and Quick Check\n\nExample: You see Rev B on the control and Rev C on the print.\nYou stop the machine and call Carlos Rivera.\nYou do not press Cycle Start.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What offset do you set for the first setup on this job?\" %}\nAnswer: G54 on the left-front top.\n{% /checkpoint %}",
+            "description": "Day 1 Orientation Handbook page for CNC Machinists/Programmers on Safety, Prints, and Setup Pre-Flight at Riverbend Precision Works. Covers PPE, traveler and program revision checks, material and lot verification, tool l"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Safety, Prints, and Setup Pre-Flight",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-g54",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                      "label": "Set primary work offset G54."
+                    },
+                    {
+                      "id": "opt-g55",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/UltimaxWide.jpg",
+                      "label": "Set primary work offset G55."
+                    },
+                    {
+                      "id": "opt-lathe",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg",
+                      "label": "Use turret offsets on a lathe."
+                    },
+                    {
+                      "id": "opt-manual-zero",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                      "label": "Skip probe and set zeros by eye."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-g54"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1245cmin",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                      "label": "Load program 1245C.MIN."
+                    },
+                    {
+                      "id": "opt-1245bmin",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                      "label": "Load program 1245B.MIN."
+                    },
+                    {
+                      "id": "opt-cam-file",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/UltimaxWide.jpg",
+                      "label": "Load the CAM project file."
+                    },
+                    {
+                      "id": "opt-usb-scan",
+                      "image": "https://www.codeware.com/wp-content/uploads/2023/01/shop-traveler-documents.webp",
+                      "label": "Scan traveler barcode only."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1245cmin"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-carlos",
+                      "image": "https://valota.live/wp-content/uploads/valotalive-digital-tier-board-tier-1-meeting-manufacturing-2.jpg",
+                      "label": "Escalate to Carlos Rivera for mismatch."
+                    },
+                    {
+                      "id": "opt-maya",
+                      "image": "https://www.verisurf.com/wp-content/uploads/2023/09/first-article-inspection-FAI_hdr.jpg",
+                      "label": "Escalate to Maya Patel for mismatch."
+                    },
+                    {
+                      "id": "opt-fix-self",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/UltimaxWide.jpg",
+                      "label": "Fix the code yourself and run."
+                    },
+                    {
+                      "id": "opt-wait-shift",
+                      "image": "https://www.media4math.com/sites/default/files/library_asset/images/MathClipArt--ClockFace--920.png",
+                      "label": "Wait until next shift to ask."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-carlos"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Read each option. Pick the one that matches the text exactly."
+            },
+            "description": "Quick check to lock in key steps. You can peek at the panel."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Pre-Flight Steps: Safety vs Documents",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_safety",
+                  "name": "Pre-flight Safety",
+                  "color": "#0F766E",
+                  "bgColor": "#ECFDF5",
+                  "borderColor": "#99F6E4",
+                  "description": "Safety actions you do to protect people and the machine before any cutting."
+                },
+                {
+                  "id": "bin_docs",
+                  "name": "Setup Data Control",
+                  "color": "#1D4ED8",
+                  "bgColor": "#EFF6FF",
+                  "borderColor": "#93C5FD",
+                  "description": "Document and revision actions you do to confirm the correct job data."
+                },
+                {
+                  "id": "task-1-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_ppe",
+                  "name": "PPE",
+                  "binId": "bin_safety",
+                  "image": "https://thumbs.dreamstime.com/b/safety-glasses-eye-protection-36916905.jpg"
+                },
+                {
+                  "id": "item_coolant",
+                  "name": "Coolant concentration",
+                  "binId": "bin_safety",
+                  "image": "https://www.misco.com/wp-content/uploads/2020/07/Tools-2B.png"
+                },
+                {
+                  "id": "item_vise_torque",
+                  "name": "Torque the vise to 45 N·m",
+                  "binId": "bin_safety",
+                  "image": "https://www.michelli.com/wp-content/uploads/2019/05/torque-wrench-with-thumb.jpg"
+                },
+                {
+                  "id": "item_traveler_print_rev",
+                  "name": "Traveler, print, and program revision match Rev C",
+                  "binId": "bin_docs",
+                  "image": "https://rewo.io/wp-content/uploads/2020/01/SWI-comp.png"
+                },
+                {
+                  "id": "item_program_file",
+                  "name": "Load 1245C.MIN and verify Rev C",
+                  "binId": "bin_docs",
+                  "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg"
+                },
+                {
+                  "id": "item_material_lot",
+                  "name": "Record 6061-T6 material and lot number",
+                  "binId": "bin_docs",
+                  "image": "https://www.stlouistag.com/cmss_files/photogallery/small/Inspection_Tags/FAA_Inspection_Tags/image14111.jpg"
+                },
+                {
+                  "id": "item_escalate",
+                  "name": "Stop and escalate to Carlos Rivera when documents do not match",
+                  "binId": "bin_docs",
+                  "image": "https://cdn.winsightmedia.com/platform/files/public/fsd/carlos-rivera.jpg"
+                },
+                {
+                  "id": "item_tools_label",
+                  "name": "Load and label tools T1–T6 with number, length, and purpose",
+                  "binId": "bin_safety",
+                  "image": "https://cdn.globalso.com/cnjcdrill/integral-steel-pipe6-300x300.jpg"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit Sort",
+                "itemsHeading": "Drag each item into the correct bin",
+                "emptyStateMessage": "No items yet. Start by dragging an item."
+              },
+              "helpTip": "You use the description panel as your guide. Read the bin descriptions first. Then drag each item once."
+            },
+            "description": "You sort each item into the correct bin. This builds safe habits. You use the exact terms from your reference panel."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "CNC Mill Basics: Safe Setup to First Part — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "You attempt an answer. You accept gentle guidance if needed."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy",
+                  "weight": 1,
+                  "description": "You recall the exact fact from the reference panel."
+                },
+                {
+                  "id": "r3",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "You give short, clear answers using the same terms."
+                }
+              ],
+              "persona": {
+                "name": "CNC Setup Machinist",
+                "role": "CNC Machinist/Programmer",
+                "style": "Friendly coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line. Support-first: why, what, how.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, Quality asked why you paused Job 1245. Let’s walk it quick. We will hit safety, prints, and setup pre-flight.",
+                "setting": "Bay 3 at Riverbend Precision Works. You stand by the CNC mill. The reference panel is open.",
+                "summary": "You explain one reason you delayed the job. You share key pre-flight facts. You confirm the correct offset step."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State that you stop and escalate on a revision mismatch.",
+                  "description": "You say you stop and escalate to Carlos Rivera when revisions do not match.",
+                  "completionSignal": "Learner says they stop and escalate to Carlos Rivera."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State that you verify material lot number before cutting.",
+                  "description": "You say you verify 6061-T6 and record the lot number before cutting.",
+                  "completionSignal": "Learner says verify 6061-T6 and record the lot number."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State that you set G54 using the probe for zeros.",
+                  "description": "You say you set G54 on the left-front top using the probe for X, Y, Z.",
+                  "completionSignal": "Learner says set G54 with the probe."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for safety, prints, and setup pre-flight.",
+                  "description": "You name the next safe pre-flight step based on the flow.",
+                  "completionSignal": "Learner states a correct next step from the flow."
+                }
+              ],
+              "rubricMeta": {
+                "count": 3
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "You practice a short chat with a friendly coworker about why you delayed Job 1245 and what safe pre-flight steps you follow. You recall key facts from the reference panel."
+          }
+        ],
+        "description": "You learn safety checks, print and traveler review, tool prep, and offset setup."
+      },
+      {
+        "goal": "You prevent crashes and confirm size before production.",
+        "name": "Dry-Run, Single-Block, and First Article",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "CNC Mill Basics: Safe Setup to First Part",
+            "markdown": "## CNC Mill Basics: Safe Setup to First Part\n\nAt BlueStar Precision Machine Shop, you run a CNC mill safely.\nYour goal is a first good part, then steady production.\nYou prevent crashes and scrap.\n\n{% role_snapshot title=\"Your Role\" role=\"CNC Machinist/Programmer\" purpose=\"You make the first part safe and correct.\" %}\nYou work with Production Lead Carlos Rivera and Quality Tech Maya Singh.\nYou follow prints, setup sheets, and programs each shift.\nYou use dry-run, single-block, and a first article to prove safety.\n{% /role_snapshot %}\n\n{% stat label=\"Program Number\" value=\"1245C.MIN\" /%}\n\n---\n\n## Why These Controls Matter\n\nCrashes hurt tools and waste time.\nThese controls slow motion and show problems early.\nYou stay in control at every step.\n\n**Dry-run** means running the program without cutting.\nYou lift the tool above the stock by 2 mm to 5 mm.\nYou watch toolpaths and clearance moves.\n\n**Single-block** means the control runs one line at a time.\nYou press Cycle Start for each block.\nYou see each move before the next move.\n\n**Rapid override** means a speed limit on rapid moves.\nSet it to 5% for first pass checks.\nThis gives you time to react.\n\n**Feed hold** means a pause button for motion.\nKeep your hand on it during prove-out.\nUse it any time a move looks unsafe.\n\n**First article** means the first part you inspect and approve.\nIt is your gate before production.\nYou do not run batches until it passes.\n\n{% term_cards title=\"Key Shop Terms\" %}\n- **Dry-run** — Running the program without cutting to check paths.\n- **Single-block** — The control runs one line at a time.\n- **Rapid override** — A speed limit on rapid moves.\n- **Feed hold** — A pause button for motion.\n- **First article** — The first part you inspect and approve.\n- **Priority** — The job order you follow when choices exist.\n- **Handoff** — Passing clean info to the next person or team.\n{% /term_cards %}\n\n---\n\n## Example: Prove-Out with Program 1245C.MIN\n\nProgram 1245C.MIN uses T1 face mill, T2 drill, and T3 end mill.\nYou confirm tools match the setup sheet.\nYou stand at the control with focus.\n\n{% day_flow title=\"A Typical Prove-Out Timeline\" %}\n1. 08:00 — Load 1245C.MIN and check offsets G54.\n2. 08:05 — Turn on dry-run and single-block.\n3. 08:06 — Set rapid override to 5% and feed to 25%.\n4. 08:07 — Air cut 3 mm above the stock.\n5. 08:15 — Review paths and clearance at tool changes.\n6. 08:20 — Make first light cuts with 0.5 mm depth.\n7. 08:35 — Measure features and record.\n8. 08:45 — Call quality for approval.\n{% /day_flow %}\n\n{% scenario_walkthrough title=\"Step-by-Step: Dry-Run and First Article\" scenario=\"You prove out 1245C.MIN with T1, T2, T3, then run a first article.\" %}\n1. Turn on dry-run and single-block for the first pass.\n2. Set rapid override to 5% and keep hand on feed hold.\n3. Step each block. Watch tool changes and retractions.\n4. Cut air 3 mm above the part to confirm paths.\n5. Make light first cuts at 0.5 mm depth of cut.\n{% /scenario_walkthrough %}\n\n{% callout type=\"info\" title=\"Watch These Moves Closely\" %}\nLook for Z clearance at least 2 mm above clamps.\nCheck retracts after drilling and facing.\nStop if coolant hides the path.\n{% /callout %}\n\n## Measure, Record, and Approve\n\nYou measure key features from the sheet.\nUse calipers for lengths and diameters to 0.01 mm.\nRecord results before you ask for approval.\n\nYou show the part to Quality Tech Maya Singh.\nYou provide the first-article sheet with 8 filled lines.\nYou wait for approval before production.\n\nIf a feature is out of tolerance, you stop.\nYou tell Production Lead Carlos Rivera at once.\nYou make a small wear offset only if approved.\n\n{% do_dont title=\"Prove-Out Behaviors\" %}\n**Do:**\n- Use dry-run and single-block on the first pass.\n- Set rapid override low at 5%.\n- Keep your hand on feed hold.\n\n**Don't:**\n- Skip air cuts above the stock.\n- Increase speed during prove-out.\n- Start production before approval.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What rapid override percent do you set during the first pass?\" %}\nAnswer using the timeline or steps above.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"Practice the button sequence\" /%}",
+            "description": "Day 1 orientation for CNC Machinists/Programmers on dry-run, single-block, and first article at BlueStar Precision Machine Shop."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Dry-Run, Single-Block, and First Article",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-rapid",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-rapid-5",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                      "label": "Set rapid override to 5%."
+                    },
+                    {
+                      "id": "opt-rapid-50",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                      "label": "Set rapid override to 50%."
+                    },
+                    {
+                      "id": "opt-rapid-inspector",
+                      "image": "https://www.verisurf.com/wp-content/uploads/2023/10/cmm-fai-haas_R1.jpg",
+                      "label": "The inspector sets your rapid override."
+                    },
+                    {
+                      "id": "opt-rapid-auto",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                      "label": "Leave rapid override on auto speed."
+                    },
+                    {
+                      "id": "opt-rapid-25",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/UltimaxWide.jpg",
+                      "label": "Match rapid to 25% feed rate."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-rapid-5"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-aircut",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-air-3",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg",
+                      "label": "Air cut 3 mm above the stock."
+                    },
+                    {
+                      "id": "opt-air-0",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                      "label": "Air cut at 0 mm above the stock."
+                    },
+                    {
+                      "id": "opt-air-cmm",
+                      "image": "https://www.verisurf.com/wp-content/uploads/2023/09/first-article-inspection-FAI_hdr.jpg",
+                      "label": "Air cut is done in the CMM room."
+                    },
+                    {
+                      "id": "opt-air-10",
+                      "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2024/12/custom-setup-sheet-app.jpg",
+                      "label": "Air cut 10 mm above the stock."
+                    },
+                    {
+                      "id": "opt-air-skip",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                      "label": "Skip air cuts during prove-out."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-air-3"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-controls",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-controls-drsb",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg",
+                      "label": "Turn on dry-run and single-block."
+                    },
+                    {
+                      "id": "opt-controls-opposite",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                      "label": "Turn off dry-run for the first pass."
+                    },
+                    {
+                      "id": "opt-controls-coolant",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/UltimaxWide.jpg",
+                      "label": "Only turn on coolant and lights."
+                    },
+                    {
+                      "id": "opt-controls-qa",
+                      "image": "https://www.verisurf.com/wp-content/uploads/2023/10/cmm-fai-haas_R1.jpg",
+                      "label": "Quality turns on your first-pass controls."
+                    },
+                    {
+                      "id": "opt-controls-rapidonly",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                      "label": "Only lower rapid override, nothing else."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-controls-drsb"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can view the description panel while you answer. Read each option. Pick the one that matches the words you saw."
+            },
+            "description": "You check key safety steps. You recall exact settings and steps. You build confidence to run a safe first part."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Prove-Out Controls vs Inspection Actions",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_controls",
+                  "name": "Prove-Out Controls",
+                  "color": "#0B6AFF",
+                  "bgColor": "#E7F0FF",
+                  "borderColor": "#0B6AFF",
+                  "description": "Machine control steps you use during prove-out to keep motion safe."
+                },
+                {
+                  "id": "bin_inspection",
+                  "name": "Inspection Actions",
+                  "color": "#10B981",
+                  "bgColor": "#E8FBF3",
+                  "borderColor": "#10B981",
+                  "description": "Measurement and approval steps you use for the first article."
+                },
+                {
+                  "id": "task-2-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_dryrun",
+                  "name": "Dry-run",
+                  "binId": "bin_controls",
+                  "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg"
+                },
+                {
+                  "id": "item_singleblock",
+                  "name": "Single-block",
+                  "binId": "bin_controls",
+                  "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg"
+                },
+                {
+                  "id": "item_rapidoverride5",
+                  "name": "Rapid override 5% first pass",
+                  "binId": "bin_controls",
+                  "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg"
+                },
+                {
+                  "id": "item_feedhold",
+                  "name": "Feed hold pause ready hand",
+                  "binId": "bin_controls",
+                  "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg"
+                },
+                {
+                  "id": "item_aircut3mm",
+                  "name": "Air cut 3 mm above stock",
+                  "binId": "bin_controls",
+                  "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg"
+                },
+                {
+                  "id": "item_lightcuts05",
+                  "name": "Light cuts 0.5 mm depth",
+                  "binId": "bin_controls",
+                  "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg"
+                },
+                {
+                  "id": "item_measurecalipers",
+                  "name": "Measure with calipers to 0.01 mm",
+                  "binId": "bin_inspection",
+                  "image": "https://www.mitutoyo.co.jp/images/about-metrology/knowledge/img-knowledge02-2x.jpg"
+                },
+                {
+                  "id": "item_recordbeforeapproval",
+                  "name": "Record results before approval",
+                  "binId": "bin_inspection",
+                  "image": "https://www.intouch-quality.com/hs-fs/hubfs/img/post_body_images/first%20article%20calibration%20sm.jpg?width=400&name=first%20article%20calibration%20sm.jpg"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my answers",
+                "itemsHeading": "Drag each item to the right bin",
+                "emptyStateMessage": "No items yet. Items will appear here."
+              },
+              "helpTip": "Why: This prevents crashes and bad parts. What: Sort each item into the correct bin. How: Drag each item into the matching bin using the description panel."
+            },
+            "description": "You sort items into machine control steps or measurement steps. This helps you run safe prove-out and complete a first good part."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "CNC Mill Basics: Safe Setup to First Part — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 480
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner attempts an answer before hints."
+                },
+                {
+                  "id": "r2",
+                  "key": "recall_core",
+                  "weight": 1,
+                  "description": "Learner states terms and numbers from the description, like 5% and 3 mm."
+                },
+                {
+                  "id": "r3",
+                  "key": "sequence",
+                  "weight": 1,
+                  "description": "Learner states actions in the described order."
+                },
+                {
+                  "id": "r4",
+                  "key": "safety",
+                  "weight": 1,
+                  "description": "Learner chooses stop-and-escalate or wait-for-approval when needed."
+                }
+              ],
+              "persona": {
+                "name": "Carlos Rivera",
+                "role": "Production Lead",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Use support-first wording: purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_monolingual_v1",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey. Quick check on Program 1245C.MIN. Tell me how you proved it out.",
+                "setting": "Shop floor at the CNC mill during prove-out. Carlos Rivera asks simple questions. You can see the description panel.",
+                "summary": "You are the CNC machinist proving out 1245C.MIN at BlueStar Precision Machine Shop. You used safe controls, checked paths, made light cuts, measured, recorded, and waited for approval."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State dry-run and single-block used first pass",
+                  "description": "State you used dry-run and single-block on the first pass.",
+                  "completionSignal": "Learner says they used dry-run and single-block on the first pass."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State rapid override and feed hold use",
+                  "description": "State you set rapid override low to 5% and kept hand on feed hold.",
+                  "completionSignal": "Learner says rapid override 5% and used feed hold."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State record and wait for approval",
+                  "description": "State you recorded results and waited for quality approval before production.",
+                  "completionSignal": "Learner says they recorded results and waited for approval."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for dry-run, single-block, and first article",
+                  "description": "Choose the best next step that matches the described flow.",
+                  "completionSignal": "Learner picks the correct next step from the flow."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short role-play to recall safe prove-out steps and first-article flow for Program 1245C.MIN at BlueStar Precision Machine Shop."
+          }
+        ],
+        "description": "You prove out the program with dry-run and single-block, then run a first article."
+      },
+      {
+        "goal": "You hold size in production without unsafe changes.",
+        "name": "In-Process Checks and Tool Offsets",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "CNC Mill Basics: Safe Setup to First Part — In-Process Checks and Tool Offsets",
+            "markdown": "# CNC Mill Basics: Safe Setup to First Part\n\n{% role_snapshot title=\"Your Role\" role=\"CNC Machinists/Programmers\" purpose=\"You keep parts within tolerance during production.\" %}\nYou work at NorthRiver Precision Machining. You support safe, steady production.\n\nYou report to Production Supervisor Maria Lopez. You partner with Quality Tech Daniel Price.\n{% /role_snapshot %}\n\n{% stat label=\"Session length (minutes)\" value=\"20\" trend=\"up\" /%}\n\n## Why This Task Matters\n\nYou protect quality during the run. You hold size without unsafe changes.\n\nThis prevents scrap and delays. It keeps customers on schedule.\n\nThe goal is a first good part, then repeatable parts.\n\n---\n\n## Key Terms You Use Today\n\nIn this task, you use simple, exact words.\n\n- **Tool wear offset** means a small size correction value.\n- **Tolerance** means the allowed size range.\n- **SPC** means statistical process control chart.\n- **Shift log** means the record of changes this shift.\n- **Priority** means the order you handle work.\n- **Handoff** means how you pass work and notes to the next person.\n- **Next step** means the very next action you take.\n\n{% term_cards title=\"Shop Terms\" %}\n- **Tool wear offset** — A number you enter to adjust final size slightly.\n- **Tolerance** — The high and low size limits from the print.\n- **SPC** — A chart where you record sizes over time.\n- **Shift log** — A page where you note changes and reasons.\n{% /term_cards %}\n\n## What Happens During a Run\n\nYou follow the control plan. You measure features at the required interval.\n\nYou compare every reading to the tolerance on the print.\n\nYou apply small offset changes within allowed limits. You replace worn tools on time.\n\n{% day_flow title=\"A Typical 4-hour Block\" %}\n1. 00:00 — Run a cycle. Unload and load parts.\n2. 00:10 — Measure key features. Log sizes on the SPC sheet.\n3. 01:00 — Re-check size. Verify the next part after any offset change.\n4. 02:00 — Check tool life. Replace any tool at its limit.\n5. 03:50 — Update the shift log. Prepare a clean handoff.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Clean Measuring\" %}\nKeep micrometers clean and zeroed. Wipe anvils. Close gently to zero before use.\n{% /callout %}\n\n## How Decisions Are Made\n\nStart with the goal. Hold size inside tolerance.\n\nUse facts from the print, control plan, and SPC. Do not guess.\n\nDo not change the program without approval from Maria Lopez.\n\n---\n\n## Example: In-Process Checks and Tool Offsets\n\nOperation 20 needs a diameter of 12.00 ±0.02 mm.\n\nYour micrometer reads 12.03 mm on the last part.\n\nWear compensation is allowed ±0.05 mm on the traveler.\n\n{% scenario_walkthrough title=\"Reduce an Oversize Diameter\" scenario=\"Diameter target is 12.00 mm. Reading is 12.03 mm, which is 0.01 mm over tolerance.\" %}\n1. Compare to tolerance. 12.03 mm is above 12.02 mm. It is out-of-tolerance.\n2. Choose direction. To reduce size on a milling tool, add negative wear.\n3. Enter a small change. Start with -0.01 mm tool wear offset.\n4. Run one part. Measure again. Record the result on the SPC sheet.\n5. If still large, add -0.01 mm again. Stay within ±0.05 mm total wear.\n{% /scenario_walkthrough %}\n\nExplain: You use the print and limits to choose the offset.\n\nExample: You enter -0.02 mm total if the first change is not enough.\n\nAsk: What is the limit for wear compensation in this example?\n\n{% do_dont title=\"What To Do / What NOT To Do\" %}\n**Do:**\n- Verify the next part after any offset change.\n- Record each offset change and the reason on the traveler.\n- Stop and escalate for repeated out-of-tolerance results.\n\n**Don't:**\n- Exceed the allowed wear offset limits.\n- Skip the SPC sheet or shift log.\n- Change the program without approval.\n{% /do_dont %}\n\n## When To Replace a Tool\n\nReplace a tool at its life limit or when it chips.\n\nExample: Replace the end mill at 120 minutes of cut time.\n\nAsk: What should you do after replacing a tool?\n\n{% spotlight title=\"Measurement Frequency\" eyebrow=\"Follow the plan\" %}\nMeasure at the set interval, such as every 10 parts or every 60 minutes.\nRecord times like 08:30, 09:30, 10:30 on the SPC sheet.\n{% /spotlight %}\n\n## Documentation Discipline\n\nUpdate the shift log before end-of-shift.\n\nLog measurements, offsets, tool changes, and reasons. Use clear times.\n\nPrepare a handoff to Daniel Price if Quality must review.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What offset direction reduces a milling diameter that is too large?\" %}\nAnswer: Add negative wear.\n{% /checkpoint %}\n\n{% callout type=\"warning\" title=\"Escalation Rule\" %}\nIf two parts in a row are out-of-tolerance, stop and call Maria Lopez.\nAlso call if total wear needed exceeds ±0.05 mm.\n{% /callout %}\n\n{% cta href=\"#next\" label=\"Practice the example now\" /%}",
+            "description": "Day 1 Orientation Handbook page for CNC Machinists/Programmers on in-process inspection, tool wear offsets, and tool life management to hold size safely during production."
+          },
+          {
+            "type": "CHOICE",
+            "title": "CNC Mill Basics: In-Process Checks and Tool Offsets — Pop Quiz",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                      "label": "Add negative wear to reduce size."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/UltimaxWide.jpg",
+                      "label": "Add positive wear to reduce size."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://www.sunstreamglobal.com/wp-content/uploads/2024/07/How-To-Maintain-Safety-Data-Sheets-At-Your-Workplace-1024x536.jpg",
+                      "label": "Ask Facilities to change coolant."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg",
+                      "label": "Change the program yourself."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://www.harveyperformance.com/wp-content/uploads/2018/06/Slaying-Stainless-Steel.jpg",
+                      "label": "Reverse spindle to shrink diameter."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                      "label": "Wear limit is ±0.05 mm."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                      "label": "Wear limit is ±0.5 mm."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://www.mitutoyo.co.jp/images/about-metrology/knowledge/img-knowledge02-2x.jpg",
+                      "label": "Quality sets no wear limit."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://www.acscatalog.com/v/vspfiles/photos/201101-COL-1.jpg",
+                      "label": "Use any offset if part is late."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://www.harveyperformance.com/wp-content/uploads/2018/07/helical-tool-in-holder-1.jpg",
+                      "label": "Replace tool at life limit or chip."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://www.harveyperformance.com/wp-content/uploads/2021/05/lathe_in_action-1400x932.jpg",
+                      "label": "Only replace after three bad parts."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg",
+                      "label": "Program a slower feed yourself."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://www.shiftforce.com/hubfs/ShiftForce%20Hotel%20Manager%20Logbook%201.jpg",
+                      "label": "Wait for next shift to decide."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Look for exact words from the handbook."
+            },
+            "description": "You check recall of safe offset changes, tool life, and documentation. Read each item. Pick the one correct answer."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Actions: Offsets vs Inspection",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-offset",
+                  "name": "Offset Adjustments",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E6F4EE",
+                  "borderColor": "#0B6E4F",
+                  "description": "Actions where you change a **tool wear offset** or replace a tool. Stay within limits."
+                },
+                {
+                  "id": "bin-inspect",
+                  "name": "Inspection and Records",
+                  "color": "#1D4ED8",
+                  "bgColor": "#EAF2FF",
+                  "borderColor": "#1D4ED8",
+                  "description": "Actions where you measure, compare to **tolerance**, or record on **SPC** or logs."
+                },
+                {
+                  "id": "task-3-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-negative-wear",
+                  "name": "Add negative wear to reduce size",
+                  "binId": "bin-offset",
+                  "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg"
+                },
+                {
+                  "id": "item-verify-next-part",
+                  "name": "Verify the next part after any offset change",
+                  "binId": "bin-inspect",
+                  "image": "https://www.mitutoyo.co.jp/images/about-metrology/knowledge/img-knowledge02-2x.jpg"
+                },
+                {
+                  "id": "item-record-traveler",
+                  "name": "Record each offset change and reason on the traveler",
+                  "binId": "bin-inspect",
+                  "image": "https://www.codeware.com/wp-content/uploads/2023/01/shop-traveler-documents.webp"
+                },
+                {
+                  "id": "item-replace-tool",
+                  "name": "Replace a tool at its life limit or if it chips",
+                  "binId": "bin-offset",
+                  "image": "https://hexagon.com/-/media/project/one-web/master-site/mi/visi/machining-3d/visi_machining_3d_horizontal_card.jpg?h=900&iar=0&w=1040&hash=8AA09C17526F2E8B2130D795CE943274"
+                },
+                {
+                  "id": "item-compare-tolerance",
+                  "name": "Compare the measurement to the tolerance on the print",
+                  "binId": "bin-inspect",
+                  "image": "https://www.mitutoyo.co.jp/public/cms-assets/about-metrology/knowledge/image/calipers/calipersimage12.png"
+                },
+                {
+                  "id": "item-keep-spc-current",
+                  "name": "Keep the SPC sheet current during the run",
+                  "binId": "bin-inspect",
+                  "image": "https://uploads-ssl.webflow.com/61707f20e62bba6903703196/61782b92d3a3b00a29983cb6_suppliers-evaluation-worksheet-in-excel-963344.png"
+                },
+                {
+                  "id": "item-stay-within-limit",
+                  "name": "Stay within ±0.05 mm total wear compensation",
+                  "binId": "bin-offset",
+                  "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg"
+                },
+                {
+                  "id": "task-3-item-8",
+                  "name": "Measurement frequency",
+                  "binId": "bin-inspect",
+                  "image": "Micrometer measuring part diameter"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each action into the correct bin.",
+                "emptyStateMessage": "No items yet. Drag items into bins."
+              },
+              "helpTip": "You will sort each action. Read the bin descriptions first."
+            },
+            "description": "You sort actions into two clear bins. This builds safe habits fast."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice Chat: Op 20 Oversize Fix and Checks",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "correct_direction",
+                  "weight": 1,
+                  "description": "Gives the correct offset direction to reduce an oversize milling diameter."
+                },
+                {
+                  "id": "r2",
+                  "key": "verify_next",
+                  "weight": 1,
+                  "description": "States they verified the next part after the offset change."
+                },
+                {
+                  "id": "r3",
+                  "key": "document",
+                  "weight": 1,
+                  "description": "States they recorded the change on the traveler and updated the shift log."
+                },
+                {
+                  "id": "r4",
+                  "key": "next_step",
+                  "weight": 1,
+                  "description": "Says to keep measuring at the interval, compare to tolerance, and record on the SPC sheet."
+                }
+              ],
+              "persona": {
+                "name": "Quality Tech Daniel Price",
+                "role": "Quality Tech",
+                "style": "Friendly, clear, and patient. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Use support-first wording: purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, I saw Op 20 was a little big earlier. I want to understand your fix and your checks.",
+                "setting": "NorthRiver Precision Machining. CNC mill running Op 20. You have the handbook open in the side panel.",
+                "summary": "You chat with Daniel Price from Quality. You explain how you corrected an oversize diameter at Operation 20. You confirm follow-up checks and records. You keep language short and clear."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj1",
+                  "label": "State you used a negative wear offset to reduce size.",
+                  "description": "You tell Daniel you used a negative wear offset to reduce an oversize diameter.",
+                  "completionSignal": "Learner says they added negative wear or a negative tool wear offset."
+                },
+                {
+                  "id": "obj2",
+                  "label": "State you verified the next part after the change.",
+                  "description": "You tell Daniel you measured the very next part after the offset change.",
+                  "completionSignal": "Learner says they verified the next part after the change."
+                },
+                {
+                  "id": "obj3",
+                  "label": "State you recorded the change on the traveler and shift log.",
+                  "description": "You tell Daniel you wrote the offset change and reason on the traveler and updated the shift log before end-of-shift.",
+                  "completionSignal": "Learner says they recorded on the traveler and updated the shift log."
+                },
+                {
+                  "id": "obj4",
+                  "label": "Best next step for in-process checks and tool offsets.",
+                  "description": "You say the next step is to keep measuring at the required interval and compare to the tolerance on the print, recording sizes on the SPC sheet.",
+                  "completionSignal": "Learner states the next step is to follow the control plan interval, compare to tolerance, and record on the SPC sheet."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "A short coaching chat with a supportive coworker. You recall key steps for in-process checks, tool wear offsets, and documentation at NorthRiver Precision Machining."
+          }
+        ],
+        "description": "You run in-process inspection, apply tool wear offsets, and manage tool life."
+      }
+    ],
+    "session": {
+      "goal": "Help you run a safe CNC mill setup and complete a first good part.",
+      "name": "CNC Mill Basics: Safe Setup to First Part",
+      "role": "CNC Machinists/Programmers",
+      "cluster": "Production & Manufacturing",
+      "description": "You practice CNC mill safety, setup, program prove-out, first-article checks, and clear shop talk."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T18:20:23.942Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "You complete a safe pre-flight and load correct program data.",
+          "name": "Safety, Prints, and Setup Pre-Flight",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "CNC Mill Basics: Safe Setup to First Part",
+              "markdown": "## CNC Mill Basics at Riverbend Precision Works\n\n{% role_snapshot title=\"Your Role\" role=\"CNC Machinist/Programmer\" purpose=\"Prepare the CNC mill for a safe, accurate run\" %}\nYou work at Riverbend Precision Works in Bay 3.\nYou report to Team Lead Carlos Rivera.\nQuality Tech Maya Patel checks your first part.\n{% /role_snapshot %}\n\nYou focus on safety, accuracy, and speed.\nThis keeps people safe and parts correct.\nYou follow a clear pre-flight before any cutting.\n\n---\n\n## Why This Pre-Flight Matters\n\nA safe pre-flight prevents injury and scrap.\nIt also protects the machine.\nIt gives you confidence before you press Cycle Start.\n\n{% term_cards title=\"Key Shop Terms\" %}\n- **PPE** — personal protective equipment. Safety glasses, gloves, and hearing protection.\n- **Traveler** — the job packet with steps and records.\n- **Work offset** — the X, Y, Z zero for the part.\n- **Coolant concentration** — percent of coolant in water.\n- **Program revision** — the released version of code.\n- **Lot number** — the material batch ID.\n{% /term_cards %}\n\n---\n\n## What You Handle Today\n\nYou run Job 1245, Rev C.\nThe material is 6061-T6 aluminum.\nYou load program 1245C.MIN and tools T1 to T6.\n\n{% stat label=\"Primary offset\" value=\"G54\" /%}\n\n{% stat label=\"Tool count\" value=\"6\" /%}\n\n{% stat label=\"Shift start\" value=\"07:00\" /%}\n\n{% stat label=\"Coolant target\" value=\"8%\" /%}\n\n{% callout type=\"info\" title=\"People to Know\" %}\nTeam Lead Carlos Rivera guides priority and safety.\nQuality Tech Maya Patel approves first-article.\nAsk them when documents or results do not match.\n{% /callout %}\n\n---\n\n## How Work Flows: Start to First Good Part\n\n{% day_flow title=\"A Typical Pre-Flight Flow\" %}\n1. 07:00 — Put on PPE and clear the area.\n2. 07:05 — Review the traveler, print, and program revision.\n3. 07:10 — Verify material grade and lot number.\n4. 07:15 — Load and measure tools T1–T6 and label each tool.\n5. 07:25 — Mount and torque the vise or fixture.\n6. 07:35 — Set G54 work offset with the probe.\n7. 07:45 — Check coolant level and concentration.\n8. 07:50 — Load program 1245C.MIN and verify Rev C.\n{% /day_flow %}\n\n{% spotlight title=\"Decision Rule\" eyebrow=\"Stop and escalate\" %}\nYou stop and escalate to Carlos Rivera if the print and program revisions do not match.\nYou also stop if the material grade or lot number is wrong.\nDo not cut until these match the traveler.\n{% /spotlight %}\n\n---\n\n## Step-by-Step: Safety, Prints, and Setup Pre-Flight\n\n{% scenario_walkthrough title=\"Pre-Flight Procedure\" scenario=\"Job 1245, Rev C, 6061-T6, Program 1245C.MIN, Tools T1–T6, G54 left-front top\" %}\n1. Wear PPE and clear chips within 1 meter of the mill.\n2. Review the traveler, print, and program revision. Confirm all say Rev C.\n3. Verify material 6061-T6 and record the lot number on the traveler.\n4. Load tools T1–T6. Measure length on the tool setter. Label number, length, purpose.\n5. Mount the vise. Torque to 45 N·m as listed on the setup sheet.\n6. Set the G54 work offset on the left-front top using the probe. Verify X, Y, Z.\n7. Check coolant level and coolant concentration with a refractometer. Adjust to 8% if needed.\n8. Load 1245C.MIN. Verify the program revision on the control shows Rev C.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Pre-Flight Discipline\" %}\n**Do:**\n- Wear PPE before any machine step.\n- Confirm traveler, print, and program revision all match.\n- Label every tool with number, length, and purpose.\n\n**Don't:**\n- Bypass the probe step for G54.\n- Cut with unknown material or lot number.\n- Ignore a low coolant concentration below 6%.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Clean and Safe Area\" %}\nKeep floors dry and clear.\nKeep guards closed when the spindle turns.\nUse Feed Hold during checks.\n{% /callout %}\n\n---\n\n## Example and Quick Check\n\nExample: You see Rev B on the control and Rev C on the print.\nYou stop the machine and call Carlos Rivera.\nYou do not press Cycle Start.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What offset do you set for the first setup on this job?\" %}\nAnswer: G54 on the left-front top.\n{% /checkpoint %}",
+              "description": "Day 1 Orientation Handbook page for CNC Machinists/Programmers on Safety, Prints, and Setup Pre-Flight at Riverbend Precision Works. Covers PPE, traveler and program revision checks, material and lot verification, tool l"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Safety, Prints, and Setup Pre-Flight",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-g54",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                        "label": "Set primary work offset G54."
+                      },
+                      {
+                        "id": "opt-g55",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/UltimaxWide.jpg",
+                        "label": "Set primary work offset G55."
+                      },
+                      {
+                        "id": "opt-lathe",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg",
+                        "label": "Use turret offsets on a lathe."
+                      },
+                      {
+                        "id": "opt-manual-zero",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                        "label": "Skip probe and set zeros by eye."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-g54"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1245cmin",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                        "label": "Load program 1245C.MIN."
+                      },
+                      {
+                        "id": "opt-1245bmin",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                        "label": "Load program 1245B.MIN."
+                      },
+                      {
+                        "id": "opt-cam-file",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/UltimaxWide.jpg",
+                        "label": "Load the CAM project file."
+                      },
+                      {
+                        "id": "opt-usb-scan",
+                        "image": "https://www.codeware.com/wp-content/uploads/2023/01/shop-traveler-documents.webp",
+                        "label": "Scan traveler barcode only."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1245cmin"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-carlos",
+                        "image": "https://valota.live/wp-content/uploads/valotalive-digital-tier-board-tier-1-meeting-manufacturing-2.jpg",
+                        "label": "Escalate to Carlos Rivera for mismatch."
+                      },
+                      {
+                        "id": "opt-maya",
+                        "image": "https://www.verisurf.com/wp-content/uploads/2023/09/first-article-inspection-FAI_hdr.jpg",
+                        "label": "Escalate to Maya Patel for mismatch."
+                      },
+                      {
+                        "id": "opt-fix-self",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/UltimaxWide.jpg",
+                        "label": "Fix the code yourself and run."
+                      },
+                      {
+                        "id": "opt-wait-shift",
+                        "image": "https://www.media4math.com/sites/default/files/library_asset/images/MathClipArt--ClockFace--920.png",
+                        "label": "Wait until next shift to ask."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-carlos"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Read each option. Pick the one that matches the text exactly."
+              },
+              "description": "Quick check to lock in key steps. You can peek at the panel."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Pre-Flight Steps: Safety vs Documents",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_safety",
+                    "name": "Pre-flight Safety",
+                    "color": "#0F766E",
+                    "bgColor": "#ECFDF5",
+                    "borderColor": "#99F6E4",
+                    "description": "Safety actions you do to protect people and the machine before any cutting."
+                  },
+                  {
+                    "id": "bin_docs",
+                    "name": "Setup Data Control",
+                    "color": "#1D4ED8",
+                    "bgColor": "#EFF6FF",
+                    "borderColor": "#93C5FD",
+                    "description": "Document and revision actions you do to confirm the correct job data."
+                  },
+                  {
+                    "id": "task-1-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_ppe",
+                    "name": "PPE",
+                    "binId": "bin_safety",
+                    "image": "https://thumbs.dreamstime.com/b/safety-glasses-eye-protection-36916905.jpg"
+                  },
+                  {
+                    "id": "item_coolant",
+                    "name": "Coolant concentration",
+                    "binId": "bin_safety",
+                    "image": "https://www.misco.com/wp-content/uploads/2020/07/Tools-2B.png"
+                  },
+                  {
+                    "id": "item_vise_torque",
+                    "name": "Torque the vise to 45 N·m",
+                    "binId": "bin_safety",
+                    "image": "https://www.michelli.com/wp-content/uploads/2019/05/torque-wrench-with-thumb.jpg"
+                  },
+                  {
+                    "id": "item_traveler_print_rev",
+                    "name": "Traveler, print, and program revision match Rev C",
+                    "binId": "bin_docs",
+                    "image": "https://rewo.io/wp-content/uploads/2020/01/SWI-comp.png"
+                  },
+                  {
+                    "id": "item_program_file",
+                    "name": "Load 1245C.MIN and verify Rev C",
+                    "binId": "bin_docs",
+                    "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg"
+                  },
+                  {
+                    "id": "item_material_lot",
+                    "name": "Record 6061-T6 material and lot number",
+                    "binId": "bin_docs",
+                    "image": "https://www.stlouistag.com/cmss_files/photogallery/small/Inspection_Tags/FAA_Inspection_Tags/image14111.jpg"
+                  },
+                  {
+                    "id": "item_escalate",
+                    "name": "Stop and escalate to Carlos Rivera when documents do not match",
+                    "binId": "bin_docs",
+                    "image": "https://cdn.winsightmedia.com/platform/files/public/fsd/carlos-rivera.jpg"
+                  },
+                  {
+                    "id": "item_tools_label",
+                    "name": "Load and label tools T1–T6 with number, length, and purpose",
+                    "binId": "bin_safety",
+                    "image": "https://cdn.globalso.com/cnjcdrill/integral-steel-pipe6-300x300.jpg"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit Sort",
+                  "itemsHeading": "Drag each item into the correct bin",
+                  "emptyStateMessage": "No items yet. Start by dragging an item."
+                },
+                "helpTip": "You use the description panel as your guide. Read the bin descriptions first. Then drag each item once."
+              },
+              "description": "You sort each item into the correct bin. This builds safe habits. You use the exact terms from your reference panel."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "CNC Mill Basics: Safe Setup to First Part — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "You attempt an answer. You accept gentle guidance if needed."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy",
+                    "weight": 1,
+                    "description": "You recall the exact fact from the reference panel."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "You give short, clear answers using the same terms."
+                  }
+                ],
+                "persona": {
+                  "name": "CNC Setup Machinist",
+                  "role": "CNC Machinist/Programmer",
+                  "style": "Friendly coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line. Support-first: why, what, how.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, Quality asked why you paused Job 1245. Let’s walk it quick. We will hit safety, prints, and setup pre-flight.",
+                  "setting": "Bay 3 at Riverbend Precision Works. You stand by the CNC mill. The reference panel is open.",
+                  "summary": "You explain one reason you delayed the job. You share key pre-flight facts. You confirm the correct offset step."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State that you stop and escalate on a revision mismatch.",
+                    "description": "You say you stop and escalate to Carlos Rivera when revisions do not match.",
+                    "completionSignal": "Learner says they stop and escalate to Carlos Rivera."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State that you verify material lot number before cutting.",
+                    "description": "You say you verify 6061-T6 and record the lot number before cutting.",
+                    "completionSignal": "Learner says verify 6061-T6 and record the lot number."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State that you set G54 using the probe for zeros.",
+                    "description": "You say you set G54 on the left-front top using the probe for X, Y, Z.",
+                    "completionSignal": "Learner says set G54 with the probe."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for safety, prints, and setup pre-flight.",
+                    "description": "You name the next safe pre-flight step based on the flow.",
+                    "completionSignal": "Learner states a correct next step from the flow."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 3
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "You practice a short chat with a friendly coworker about why you delayed Job 1245 and what safe pre-flight steps you follow. You recall key facts from the reference panel."
+            }
+          ],
+          "description": "You learn safety checks, print and traveler review, tool prep, and offset setup."
+        },
+        {
+          "goal": "You prevent crashes and confirm size before production.",
+          "name": "Dry-Run, Single-Block, and First Article",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "CNC Mill Basics: Safe Setup to First Part",
+              "markdown": "## CNC Mill Basics: Safe Setup to First Part\n\nAt BlueStar Precision Machine Shop, you run a CNC mill safely.\nYour goal is a first good part, then steady production.\nYou prevent crashes and scrap.\n\n{% role_snapshot title=\"Your Role\" role=\"CNC Machinist/Programmer\" purpose=\"You make the first part safe and correct.\" %}\nYou work with Production Lead Carlos Rivera and Quality Tech Maya Singh.\nYou follow prints, setup sheets, and programs each shift.\nYou use dry-run, single-block, and a first article to prove safety.\n{% /role_snapshot %}\n\n{% stat label=\"Program Number\" value=\"1245C.MIN\" /%}\n\n---\n\n## Why These Controls Matter\n\nCrashes hurt tools and waste time.\nThese controls slow motion and show problems early.\nYou stay in control at every step.\n\n**Dry-run** means running the program without cutting.\nYou lift the tool above the stock by 2 mm to 5 mm.\nYou watch toolpaths and clearance moves.\n\n**Single-block** means the control runs one line at a time.\nYou press Cycle Start for each block.\nYou see each move before the next move.\n\n**Rapid override** means a speed limit on rapid moves.\nSet it to 5% for first pass checks.\nThis gives you time to react.\n\n**Feed hold** means a pause button for motion.\nKeep your hand on it during prove-out.\nUse it any time a move looks unsafe.\n\n**First article** means the first part you inspect and approve.\nIt is your gate before production.\nYou do not run batches until it passes.\n\n{% term_cards title=\"Key Shop Terms\" %}\n- **Dry-run** — Running the program without cutting to check paths.\n- **Single-block** — The control runs one line at a time.\n- **Rapid override** — A speed limit on rapid moves.\n- **Feed hold** — A pause button for motion.\n- **First article** — The first part you inspect and approve.\n- **Priority** — The job order you follow when choices exist.\n- **Handoff** — Passing clean info to the next person or team.\n{% /term_cards %}\n\n---\n\n## Example: Prove-Out with Program 1245C.MIN\n\nProgram 1245C.MIN uses T1 face mill, T2 drill, and T3 end mill.\nYou confirm tools match the setup sheet.\nYou stand at the control with focus.\n\n{% day_flow title=\"A Typical Prove-Out Timeline\" %}\n1. 08:00 — Load 1245C.MIN and check offsets G54.\n2. 08:05 — Turn on dry-run and single-block.\n3. 08:06 — Set rapid override to 5% and feed to 25%.\n4. 08:07 — Air cut 3 mm above the stock.\n5. 08:15 — Review paths and clearance at tool changes.\n6. 08:20 — Make first light cuts with 0.5 mm depth.\n7. 08:35 — Measure features and record.\n8. 08:45 — Call quality for approval.\n{% /day_flow %}\n\n{% scenario_walkthrough title=\"Step-by-Step: Dry-Run and First Article\" scenario=\"You prove out 1245C.MIN with T1, T2, T3, then run a first article.\" %}\n1. Turn on dry-run and single-block for the first pass.\n2. Set rapid override to 5% and keep hand on feed hold.\n3. Step each block. Watch tool changes and retractions.\n4. Cut air 3 mm above the part to confirm paths.\n5. Make light first cuts at 0.5 mm depth of cut.\n{% /scenario_walkthrough %}\n\n{% callout type=\"info\" title=\"Watch These Moves Closely\" %}\nLook for Z clearance at least 2 mm above clamps.\nCheck retracts after drilling and facing.\nStop if coolant hides the path.\n{% /callout %}\n\n## Measure, Record, and Approve\n\nYou measure key features from the sheet.\nUse calipers for lengths and diameters to 0.01 mm.\nRecord results before you ask for approval.\n\nYou show the part to Quality Tech Maya Singh.\nYou provide the first-article sheet with 8 filled lines.\nYou wait for approval before production.\n\nIf a feature is out of tolerance, you stop.\nYou tell Production Lead Carlos Rivera at once.\nYou make a small wear offset only if approved.\n\n{% do_dont title=\"Prove-Out Behaviors\" %}\n**Do:**\n- Use dry-run and single-block on the first pass.\n- Set rapid override low at 5%.\n- Keep your hand on feed hold.\n\n**Don't:**\n- Skip air cuts above the stock.\n- Increase speed during prove-out.\n- Start production before approval.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What rapid override percent do you set during the first pass?\" %}\nAnswer using the timeline or steps above.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"Practice the button sequence\" /%}",
+              "description": "Day 1 orientation for CNC Machinists/Programmers on dry-run, single-block, and first article at BlueStar Precision Machine Shop."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Dry-Run, Single-Block, and First Article",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-rapid",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-rapid-5",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                        "label": "Set rapid override to 5%."
+                      },
+                      {
+                        "id": "opt-rapid-50",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                        "label": "Set rapid override to 50%."
+                      },
+                      {
+                        "id": "opt-rapid-inspector",
+                        "image": "https://www.verisurf.com/wp-content/uploads/2023/10/cmm-fai-haas_R1.jpg",
+                        "label": "The inspector sets your rapid override."
+                      },
+                      {
+                        "id": "opt-rapid-auto",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                        "label": "Leave rapid override on auto speed."
+                      },
+                      {
+                        "id": "opt-rapid-25",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/UltimaxWide.jpg",
+                        "label": "Match rapid to 25% feed rate."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-rapid-5"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-aircut",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-air-3",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg",
+                        "label": "Air cut 3 mm above the stock."
+                      },
+                      {
+                        "id": "opt-air-0",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                        "label": "Air cut at 0 mm above the stock."
+                      },
+                      {
+                        "id": "opt-air-cmm",
+                        "image": "https://www.verisurf.com/wp-content/uploads/2023/09/first-article-inspection-FAI_hdr.jpg",
+                        "label": "Air cut is done in the CMM room."
+                      },
+                      {
+                        "id": "opt-air-10",
+                        "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2024/12/custom-setup-sheet-app.jpg",
+                        "label": "Air cut 10 mm above the stock."
+                      },
+                      {
+                        "id": "opt-air-skip",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                        "label": "Skip air cuts during prove-out."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-air-3"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-controls",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-controls-drsb",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg",
+                        "label": "Turn on dry-run and single-block."
+                      },
+                      {
+                        "id": "opt-controls-opposite",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                        "label": "Turn off dry-run for the first pass."
+                      },
+                      {
+                        "id": "opt-controls-coolant",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/UltimaxWide.jpg",
+                        "label": "Only turn on coolant and lights."
+                      },
+                      {
+                        "id": "opt-controls-qa",
+                        "image": "https://www.verisurf.com/wp-content/uploads/2023/10/cmm-fai-haas_R1.jpg",
+                        "label": "Quality turns on your first-pass controls."
+                      },
+                      {
+                        "id": "opt-controls-rapidonly",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                        "label": "Only lower rapid override, nothing else."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-controls-drsb"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can view the description panel while you answer. Read each option. Pick the one that matches the words you saw."
+              },
+              "description": "You check key safety steps. You recall exact settings and steps. You build confidence to run a safe first part."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Prove-Out Controls vs Inspection Actions",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_controls",
+                    "name": "Prove-Out Controls",
+                    "color": "#0B6AFF",
+                    "bgColor": "#E7F0FF",
+                    "borderColor": "#0B6AFF",
+                    "description": "Machine control steps you use during prove-out to keep motion safe."
+                  },
+                  {
+                    "id": "bin_inspection",
+                    "name": "Inspection Actions",
+                    "color": "#10B981",
+                    "bgColor": "#E8FBF3",
+                    "borderColor": "#10B981",
+                    "description": "Measurement and approval steps you use for the first article."
+                  },
+                  {
+                    "id": "task-2-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_dryrun",
+                    "name": "Dry-run",
+                    "binId": "bin_controls",
+                    "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg"
+                  },
+                  {
+                    "id": "item_singleblock",
+                    "name": "Single-block",
+                    "binId": "bin_controls",
+                    "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg"
+                  },
+                  {
+                    "id": "item_rapidoverride5",
+                    "name": "Rapid override 5% first pass",
+                    "binId": "bin_controls",
+                    "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg"
+                  },
+                  {
+                    "id": "item_feedhold",
+                    "name": "Feed hold pause ready hand",
+                    "binId": "bin_controls",
+                    "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg"
+                  },
+                  {
+                    "id": "item_aircut3mm",
+                    "name": "Air cut 3 mm above stock",
+                    "binId": "bin_controls",
+                    "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg"
+                  },
+                  {
+                    "id": "item_lightcuts05",
+                    "name": "Light cuts 0.5 mm depth",
+                    "binId": "bin_controls",
+                    "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg"
+                  },
+                  {
+                    "id": "item_measurecalipers",
+                    "name": "Measure with calipers to 0.01 mm",
+                    "binId": "bin_inspection",
+                    "image": "https://www.mitutoyo.co.jp/images/about-metrology/knowledge/img-knowledge02-2x.jpg"
+                  },
+                  {
+                    "id": "item_recordbeforeapproval",
+                    "name": "Record results before approval",
+                    "binId": "bin_inspection",
+                    "image": "https://www.intouch-quality.com/hs-fs/hubfs/img/post_body_images/first%20article%20calibration%20sm.jpg?width=400&name=first%20article%20calibration%20sm.jpg"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my answers",
+                  "itemsHeading": "Drag each item to the right bin",
+                  "emptyStateMessage": "No items yet. Items will appear here."
+                },
+                "helpTip": "Why: This prevents crashes and bad parts. What: Sort each item into the correct bin. How: Drag each item into the matching bin using the description panel."
+              },
+              "description": "You sort items into machine control steps or measurement steps. This helps you run safe prove-out and complete a first good part."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "CNC Mill Basics: Safe Setup to First Part — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 480
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner attempts an answer before hints."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "recall_core",
+                    "weight": 1,
+                    "description": "Learner states terms and numbers from the description, like 5% and 3 mm."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "sequence",
+                    "weight": 1,
+                    "description": "Learner states actions in the described order."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "safety",
+                    "weight": 1,
+                    "description": "Learner chooses stop-and-escalate or wait-for-approval when needed."
+                  }
+                ],
+                "persona": {
+                  "name": "Carlos Rivera",
+                  "role": "Production Lead",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Use support-first wording: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_monolingual_v1",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey. Quick check on Program 1245C.MIN. Tell me how you proved it out.",
+                  "setting": "Shop floor at the CNC mill during prove-out. Carlos Rivera asks simple questions. You can see the description panel.",
+                  "summary": "You are the CNC machinist proving out 1245C.MIN at BlueStar Precision Machine Shop. You used safe controls, checked paths, made light cuts, measured, recorded, and waited for approval."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State dry-run and single-block used first pass",
+                    "description": "State you used dry-run and single-block on the first pass.",
+                    "completionSignal": "Learner says they used dry-run and single-block on the first pass."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State rapid override and feed hold use",
+                    "description": "State you set rapid override low to 5% and kept hand on feed hold.",
+                    "completionSignal": "Learner says rapid override 5% and used feed hold."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State record and wait for approval",
+                    "description": "State you recorded results and waited for quality approval before production.",
+                    "completionSignal": "Learner says they recorded results and waited for approval."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for dry-run, single-block, and first article",
+                    "description": "Choose the best next step that matches the described flow.",
+                    "completionSignal": "Learner picks the correct next step from the flow."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short role-play to recall safe prove-out steps and first-article flow for Program 1245C.MIN at BlueStar Precision Machine Shop."
+            }
+          ],
+          "description": "You prove out the program with dry-run and single-block, then run a first article."
+        },
+        {
+          "goal": "You hold size in production without unsafe changes.",
+          "name": "In-Process Checks and Tool Offsets",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "CNC Mill Basics: Safe Setup to First Part — In-Process Checks and Tool Offsets",
+              "markdown": "# CNC Mill Basics: Safe Setup to First Part\n\n{% role_snapshot title=\"Your Role\" role=\"CNC Machinists/Programmers\" purpose=\"You keep parts within tolerance during production.\" %}\nYou work at NorthRiver Precision Machining. You support safe, steady production.\n\nYou report to Production Supervisor Maria Lopez. You partner with Quality Tech Daniel Price.\n{% /role_snapshot %}\n\n{% stat label=\"Session length (minutes)\" value=\"20\" trend=\"up\" /%}\n\n## Why This Task Matters\n\nYou protect quality during the run. You hold size without unsafe changes.\n\nThis prevents scrap and delays. It keeps customers on schedule.\n\nThe goal is a first good part, then repeatable parts.\n\n---\n\n## Key Terms You Use Today\n\nIn this task, you use simple, exact words.\n\n- **Tool wear offset** means a small size correction value.\n- **Tolerance** means the allowed size range.\n- **SPC** means statistical process control chart.\n- **Shift log** means the record of changes this shift.\n- **Priority** means the order you handle work.\n- **Handoff** means how you pass work and notes to the next person.\n- **Next step** means the very next action you take.\n\n{% term_cards title=\"Shop Terms\" %}\n- **Tool wear offset** — A number you enter to adjust final size slightly.\n- **Tolerance** — The high and low size limits from the print.\n- **SPC** — A chart where you record sizes over time.\n- **Shift log** — A page where you note changes and reasons.\n{% /term_cards %}\n\n## What Happens During a Run\n\nYou follow the control plan. You measure features at the required interval.\n\nYou compare every reading to the tolerance on the print.\n\nYou apply small offset changes within allowed limits. You replace worn tools on time.\n\n{% day_flow title=\"A Typical 4-hour Block\" %}\n1. 00:00 — Run a cycle. Unload and load parts.\n2. 00:10 — Measure key features. Log sizes on the SPC sheet.\n3. 01:00 — Re-check size. Verify the next part after any offset change.\n4. 02:00 — Check tool life. Replace any tool at its limit.\n5. 03:50 — Update the shift log. Prepare a clean handoff.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Clean Measuring\" %}\nKeep micrometers clean and zeroed. Wipe anvils. Close gently to zero before use.\n{% /callout %}\n\n## How Decisions Are Made\n\nStart with the goal. Hold size inside tolerance.\n\nUse facts from the print, control plan, and SPC. Do not guess.\n\nDo not change the program without approval from Maria Lopez.\n\n---\n\n## Example: In-Process Checks and Tool Offsets\n\nOperation 20 needs a diameter of 12.00 ±0.02 mm.\n\nYour micrometer reads 12.03 mm on the last part.\n\nWear compensation is allowed ±0.05 mm on the traveler.\n\n{% scenario_walkthrough title=\"Reduce an Oversize Diameter\" scenario=\"Diameter target is 12.00 mm. Reading is 12.03 mm, which is 0.01 mm over tolerance.\" %}\n1. Compare to tolerance. 12.03 mm is above 12.02 mm. It is out-of-tolerance.\n2. Choose direction. To reduce size on a milling tool, add negative wear.\n3. Enter a small change. Start with -0.01 mm tool wear offset.\n4. Run one part. Measure again. Record the result on the SPC sheet.\n5. If still large, add -0.01 mm again. Stay within ±0.05 mm total wear.\n{% /scenario_walkthrough %}\n\nExplain: You use the print and limits to choose the offset.\n\nExample: You enter -0.02 mm total if the first change is not enough.\n\nAsk: What is the limit for wear compensation in this example?\n\n{% do_dont title=\"What To Do / What NOT To Do\" %}\n**Do:**\n- Verify the next part after any offset change.\n- Record each offset change and the reason on the traveler.\n- Stop and escalate for repeated out-of-tolerance results.\n\n**Don't:**\n- Exceed the allowed wear offset limits.\n- Skip the SPC sheet or shift log.\n- Change the program without approval.\n{% /do_dont %}\n\n## When To Replace a Tool\n\nReplace a tool at its life limit or when it chips.\n\nExample: Replace the end mill at 120 minutes of cut time.\n\nAsk: What should you do after replacing a tool?\n\n{% spotlight title=\"Measurement Frequency\" eyebrow=\"Follow the plan\" %}\nMeasure at the set interval, such as every 10 parts or every 60 minutes.\nRecord times like 08:30, 09:30, 10:30 on the SPC sheet.\n{% /spotlight %}\n\n## Documentation Discipline\n\nUpdate the shift log before end-of-shift.\n\nLog measurements, offsets, tool changes, and reasons. Use clear times.\n\nPrepare a handoff to Daniel Price if Quality must review.\n\n{% checkpoint title=\"Quick Check\" prompt=\"What offset direction reduces a milling diameter that is too large?\" %}\nAnswer: Add negative wear.\n{% /checkpoint %}\n\n{% callout type=\"warning\" title=\"Escalation Rule\" %}\nIf two parts in a row are out-of-tolerance, stop and call Maria Lopez.\nAlso call if total wear needed exceeds ±0.05 mm.\n{% /callout %}\n\n{% cta href=\"#next\" label=\"Practice the example now\" /%}",
+              "description": "Day 1 Orientation Handbook page for CNC Machinists/Programmers on in-process inspection, tool wear offsets, and tool life management to hold size safely during production."
+            },
+            {
+              "type": "CHOICE",
+              "title": "CNC Mill Basics: In-Process Checks and Tool Offsets — Pop Quiz",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                        "label": "Add negative wear to reduce size."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/UltimaxWide.jpg",
+                        "label": "Add positive wear to reduce size."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://www.sunstreamglobal.com/wp-content/uploads/2024/07/How-To-Maintain-Safety-Data-Sheets-At-Your-Workplace-1024x536.jpg",
+                        "label": "Ask Facilities to change coolant."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg",
+                        "label": "Change the program yourself."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://www.harveyperformance.com/wp-content/uploads/2018/06/Slaying-Stainless-Steel.jpg",
+                        "label": "Reverse spindle to shrink diameter."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                        "label": "Wear limit is ±0.05 mm."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                        "label": "Wear limit is ±0.5 mm."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://www.mitutoyo.co.jp/images/about-metrology/knowledge/img-knowledge02-2x.jpg",
+                        "label": "Quality sets no wear limit."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://www.acscatalog.com/v/vspfiles/photos/201101-COL-1.jpg",
+                        "label": "Use any offset if part is late."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://www.harveyperformance.com/wp-content/uploads/2018/07/helical-tool-in-holder-1.jpg",
+                        "label": "Replace tool at life limit or chip."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://www.harveyperformance.com/wp-content/uploads/2021/05/lathe_in_action-1400x932.jpg",
+                        "label": "Only replace after three bad parts."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg",
+                        "label": "Program a slower feed yourself."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://www.shiftforce.com/hubfs/ShiftForce%20Hotel%20Manager%20Logbook%201.jpg",
+                        "label": "Wait for next shift to decide."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Look for exact words from the handbook."
+              },
+              "description": "You check recall of safe offset changes, tool life, and documentation. Read each item. Pick the one correct answer."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Actions: Offsets vs Inspection",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-offset",
+                    "name": "Offset Adjustments",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E6F4EE",
+                    "borderColor": "#0B6E4F",
+                    "description": "Actions where you change a **tool wear offset** or replace a tool. Stay within limits."
+                  },
+                  {
+                    "id": "bin-inspect",
+                    "name": "Inspection and Records",
+                    "color": "#1D4ED8",
+                    "bgColor": "#EAF2FF",
+                    "borderColor": "#1D4ED8",
+                    "description": "Actions where you measure, compare to **tolerance**, or record on **SPC** or logs."
+                  },
+                  {
+                    "id": "task-3-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-negative-wear",
+                    "name": "Add negative wear to reduce size",
+                    "binId": "bin-offset",
+                    "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg"
+                  },
+                  {
+                    "id": "item-verify-next-part",
+                    "name": "Verify the next part after any offset change",
+                    "binId": "bin-inspect",
+                    "image": "https://www.mitutoyo.co.jp/images/about-metrology/knowledge/img-knowledge02-2x.jpg"
+                  },
+                  {
+                    "id": "item-record-traveler",
+                    "name": "Record each offset change and reason on the traveler",
+                    "binId": "bin-inspect",
+                    "image": "https://www.codeware.com/wp-content/uploads/2023/01/shop-traveler-documents.webp"
+                  },
+                  {
+                    "id": "item-replace-tool",
+                    "name": "Replace a tool at its life limit or if it chips",
+                    "binId": "bin-offset",
+                    "image": "https://hexagon.com/-/media/project/one-web/master-site/mi/visi/machining-3d/visi_machining_3d_horizontal_card.jpg?h=900&iar=0&w=1040&hash=8AA09C17526F2E8B2130D795CE943274"
+                  },
+                  {
+                    "id": "item-compare-tolerance",
+                    "name": "Compare the measurement to the tolerance on the print",
+                    "binId": "bin-inspect",
+                    "image": "https://www.mitutoyo.co.jp/public/cms-assets/about-metrology/knowledge/image/calipers/calipersimage12.png"
+                  },
+                  {
+                    "id": "item-keep-spc-current",
+                    "name": "Keep the SPC sheet current during the run",
+                    "binId": "bin-inspect",
+                    "image": "https://uploads-ssl.webflow.com/61707f20e62bba6903703196/61782b92d3a3b00a29983cb6_suppliers-evaluation-worksheet-in-excel-963344.png"
+                  },
+                  {
+                    "id": "item-stay-within-limit",
+                    "name": "Stay within ±0.05 mm total wear compensation",
+                    "binId": "bin-offset",
+                    "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg"
+                  },
+                  {
+                    "id": "task-3-item-8",
+                    "name": "Measurement frequency",
+                    "binId": "bin-inspect",
+                    "image": "Micrometer measuring part diameter"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each action into the correct bin.",
+                  "emptyStateMessage": "No items yet. Drag items into bins."
+                },
+                "helpTip": "You will sort each action. Read the bin descriptions first."
+              },
+              "description": "You sort actions into two clear bins. This builds safe habits fast."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice Chat: Op 20 Oversize Fix and Checks",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "correct_direction",
+                    "weight": 1,
+                    "description": "Gives the correct offset direction to reduce an oversize milling diameter."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "verify_next",
+                    "weight": 1,
+                    "description": "States they verified the next part after the offset change."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "document",
+                    "weight": 1,
+                    "description": "States they recorded the change on the traveler and updated the shift log."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "next_step",
+                    "weight": 1,
+                    "description": "Says to keep measuring at the interval, compare to tolerance, and record on the SPC sheet."
+                  }
+                ],
+                "persona": {
+                  "name": "Quality Tech Daniel Price",
+                  "role": "Quality Tech",
+                  "style": "Friendly, clear, and patient. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Use support-first wording: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, I saw Op 20 was a little big earlier. I want to understand your fix and your checks.",
+                  "setting": "NorthRiver Precision Machining. CNC mill running Op 20. You have the handbook open in the side panel.",
+                  "summary": "You chat with Daniel Price from Quality. You explain how you corrected an oversize diameter at Operation 20. You confirm follow-up checks and records. You keep language short and clear."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj1",
+                    "label": "State you used a negative wear offset to reduce size.",
+                    "description": "You tell Daniel you used a negative wear offset to reduce an oversize diameter.",
+                    "completionSignal": "Learner says they added negative wear or a negative tool wear offset."
+                  },
+                  {
+                    "id": "obj2",
+                    "label": "State you verified the next part after the change.",
+                    "description": "You tell Daniel you measured the very next part after the offset change.",
+                    "completionSignal": "Learner says they verified the next part after the change."
+                  },
+                  {
+                    "id": "obj3",
+                    "label": "State you recorded the change on the traveler and shift log.",
+                    "description": "You tell Daniel you wrote the offset change and reason on the traveler and updated the shift log before end-of-shift.",
+                    "completionSignal": "Learner says they recorded on the traveler and updated the shift log."
+                  },
+                  {
+                    "id": "obj4",
+                    "label": "Best next step for in-process checks and tool offsets.",
+                    "description": "You say the next step is to keep measuring at the required interval and compare to the tolerance on the print, recording sizes on the SPC sheet.",
+                    "completionSignal": "Learner states the next step is to follow the control plan interval, compare to tolerance, and record on the SPC sheet."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "A short coaching chat with a supportive coworker. You recall key steps for in-process checks, tool wear offsets, and documentation at NorthRiver Precision Machining."
+            }
+          ],
+          "description": "You run in-process inspection, apply tool wear offsets, and manage tool life."
+        }
+      ],
+      "session": {
+        "goal": "Help you run a safe CNC mill setup and complete a first good part.",
+        "name": "CNC Mill Basics: Safe Setup to First Part",
+        "role": "CNC Machinists/Programmers",
+        "cluster": "Production & Manufacturing",
+        "description": "You practice CNC mill safety, setup, program prove-out, first-article checks, and clear shop talk."
+      }
+    }
+  }
+}

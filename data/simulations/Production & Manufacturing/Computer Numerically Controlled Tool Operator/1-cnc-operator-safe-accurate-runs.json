@@ -1,0 +1,1880 @@
+{
+  "cluster": "Production & Manufacturing",
+  "role": "Computer Numerically Controlled Tool Operator",
+  "variantIndex": 1,
+  "name": "CNC Operator: Safe, Accurate Runs",
+  "description": "You will set up, run, and check a CNC job. You will read, recall, sort, and practice key steps.",
+  "goal": "Help you run a CNC part safely, meet spec, and report clearly.",
+  "hasImage": true,
+  "imageUrl": "https://cdn.shopify.com/s/files/1/0217/1112/6600/files/cta-guide-to-operating-cnc-machine-safely.jpg?v=1672921193",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T18:20:46.275Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Start the shift safe and ready. Prevent mistakes before the first cut.",
+        "name": "Start-of-Shift Safety and Setup",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "CNC Operator: Safe, Accurate Runs — Day 1 Orientation",
+            "markdown": "## CNC Operator: Start-of-Shift Safety and Setup at Riverbend Precision Works\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Numerically Controlled Tool Operator\" purpose=\"Start each shift safe and ready before any cutting\" %}\nYou work at Riverbend Precision Works in Cell 3.\nYou report to Production Lead Maria Chen.\nQuality Inspector Diego Alvarez checks first-piece results.\n{% /role_snapshot %}\n\nYou prevent injuries and scrap.\nYou do safety checks first.\nYou prepare the machine and tools so parts meet spec.\n\n{% spotlight title=\"Why this matters\" eyebrow=\"Safety and quality first\" %}\nOne missed check can damage tools and parts.\nThese steps protect people, machines, and orders.\nThey also save time and cost.\n{% /spotlight %}\n\n---\n\n## Key Terms You Use Today\n\nYou see these words on screens and papers.\nYou use them in order.\nRead them now.\n\n{% term_cards title=\"Start-of-Shift Vocabulary\" %}\n- **PPE** — personal protective equipment. Safety gear like glasses, gloves, and steel-toe shoes.\n- **Setup sheet** — the step list for setup. It shows tools, fixtures, and notes.\n- **Released program** — approved code you can run. It matches the current print revision.\n- **Work order** — the job record with due times. It lists part number and quantities.\n- **Work offset** — the part zero location like G54. The machine uses this to position.\n- **Single-block** — run one line at a time. You advance the program safely.\n{% /term_cards %}\n\n{% stat label=\"Shift length\" value=\"8 hours\" /%} {% stat label=\"Stand-up time\" value=\"10 minutes\" /%} {% stat label=\"Dry run feed\" value=\"25%\" /%} {% stat label=\"Due time today\" value=\"14:00\" /%}\n\n---\n\n## Your Morning Flow\n\n{% day_flow title=\"A Typical Start (First 30 Minutes)\" %}\n1. 06:55 — Arrive and put on PPE.\n2. 07:00 — Join stand-up for 10 minutes with Maria Chen.\n3. 07:12 — Open the work order and print for the job.\n4. 07:15 — Check guards, door interlocks, and the emergency stop.\n5. 07:18 — Verify coolant is above the MIN line and lubrication shows green.\n6. 07:22 — Stage tools and fixtures by the setup sheet.\n7. 07:26 — Load the released program and confirm the revision.\n8. 07:28 — Confirm work offsets are approved and unchanged.\n9. 07:30 — Do a single-block dry run if this is a first run or revision change.\n10. 07:32 — Record checks in the log.\n{% /day_flow %}\n\n![CNC emergency stop button](https://www.rowse-automation.co.uk/static/images/blog/posts/YuAVYORBq1Oky6h9.jpg)\n\n---\n\n## Example Job: OP10 on Part 10234-AX, Rev C\n\nYou start OP10 today.\nThe due time is 14:00.\nThe work order shows 24 pieces for Cell 3.\n\nThe material is 6061-T6 aluminum at 12 mm thickness.\nYou confirm the print is Rev C.\nYou match the program to Rev C.\n\n{% callout type=\"info\" title=\"Safety rule\" %}\nYou wear PPE before entering the cell.\nYou confirm guards and the emergency stop work.\nYou do not bypass interlocks.\n{% /callout %}\n\n{% scenario_walkthrough title=\"Start-of-Shift Safety and Setup\" scenario=\"You must prove readiness before cutting\" %}\n1. Check PPE and machine guards. Test the emergency stop for a firm click.\n2. Verify coolant and lubrication levels. Minimum coolant is the MIN line; lube must be green.\n3. Confirm the correct work order and print revision. Match 10234-AX, Rev C.\n4. Stage the right tools and fixtures by the setup sheet. Count 8 tools and 2 vises.\n5. Load the released program into the controller. Confirm the file name ends with _RevC.\n6. Confirm work offsets are not changed without approval. Check G54 X, Y, Z values on screen.\n7. Perform a dry run with single-block if first run or after changes. Set feed at 25%.\n8. Record checks in the log. Write time 07:32 and your initials.\n{% /scenario_walkthrough %}\n\n---\n\n## Decisions You Make\n\nYou stop and escalate to Maria Chen if items are missing.\nYou escalate to Diego Alvarez if the print or program revision does not match.\nYou never change a work offset without approval.\n\n{% do_dont title=\"What to Do and What NOT to Do\" %}\n**Do:**\n- Wear PPE and test the emergency stop.\n- Use the setup sheet to stage only listed tools and fixtures.\n- Load only the released program that matches Rev C.\n- Run a single-block dry run on first runs or after changes.\n\n**Don't:**\n- Bypass door interlocks or safety guards.\n- Change the work offset without approval.\n- Start cutting before logging your checks.\n- Ignore a missing tool or drawing.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What feed setting do you use during the single-block dry run?\" %}\nAnswer from this page alone.\n{% /checkpoint %}\n\n---\n\n## Clear Handoff Notes\n\nYou document start-of-shift checks in the log at 07:32.\nYou include part 10234-AX, Rev C, and 24 pieces due by 14:00.\nYou note coolant above MIN and lube green.",
+            "description": "Start-of-Shift Safety and Setup for a CNC Operator at Riverbend Precision Works. Safety first, then setup, program control, dry run, and clear documentation. Learn terms, steps, decisions, and a real example you will fol"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Start-of-Shift Safety and Setup",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                      "label": "Dry run feed is 25%."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/UltimaxWide.jpg",
+                      "label": "Dry run feed is 100%."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://valota.live/wp-content/uploads/valotalive-digital-tier-board-tier-1-meeting-manufacturing-2.jpg",
+                      "label": "The supervisor is the Plant CEO."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg",
+                      "label": "Dry run uses rapid-only moves."
+                    },
+                    {
+                      "id": "opt-e",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                      "label": "Skip dry run on first runs."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                      "label": "Load only the released program for Rev C."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/UltimaxWide.jpg",
+                      "label": "Load any program that looks similar."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/WorkOffsetHaas.jpg",
+                      "label": "Change G54 without approval."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://www.codeware.com/wp-content/uploads/2023/01/shop-traveler-documents.webp",
+                      "label": "Ask Shipping to pick the program."
+                    },
+                    {
+                      "id": "opt-e",
+                      "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                      "label": "Match program to Rev B for speed."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://www.pdffiller.com/preview/0/17/17629/large.png",
+                      "label": "You log checks at 07:32."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://www.azumuta.com/wp-content/uploads/2025/01/Blog_manufacturing_traveler-1.png",
+                      "label": "You log checks at 09:00."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://www.verisurf.com/wp-content/uploads/2023/09/first-article-inspection-FAI_hdr.jpg",
+                      "label": "Diego Alvarez leads production."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://www.ise-erp.com/wp-content/uploads/2022/04/work-instructions-220408.jpg",
+                      "label": "You skip logging if busy."
+                    },
+                    {
+                      "id": "opt-e",
+                      "image": "https://www.itcinfotech.com/wp-content/uploads/2022/05/digital-work-instructions-brochure-banner-2-1-1024x308.png",
+                      "label": "You log after cutting starts."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Tip: Read the side panel. Look for exact words and numbers."
+            },
+            "description": "You check safety first. You control the program and revision. You confirm dry run rules. Answer by recalling one fact from the page. You can view the side panel."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Start-of-Shift Actions: Safety vs Program/Documents",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-safety",
+                  "name": "Safety checks",
+                  "color": "#0B7",
+                  "bgColor": "#E8FFF6",
+                  "borderColor": "#0B7",
+                  "description": "Actions that protect people and machines before any cutting."
+                },
+                {
+                  "id": "bin-program",
+                  "name": "Program and documents",
+                  "color": "#06C",
+                  "bgColor": "#E9F3FF",
+                  "borderColor": "#06C",
+                  "description": "Actions that control the job details, files, and records."
+                },
+                {
+                  "id": "task-1-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-1",
+                  "name": "PPE",
+                  "binId": "bin-safety",
+                  "image": "https://thumbs.dreamstime.com/b/safety-glasses-eye-protection-36916905.jpg"
+                },
+                {
+                  "id": "item-2",
+                  "name": "Emergency stop",
+                  "binId": "bin-safety",
+                  "image": "https://www.rowse-automation.co.uk/static/images/blog/posts/YuAVYORBq1Oky6h9.jpg"
+                },
+                {
+                  "id": "item-3",
+                  "name": "Coolant above the MIN line",
+                  "binId": "bin-safety",
+                  "image": "https://www.evanshalshaw.com/-/media/evanshalshaw/blog/how-to-check-brake-fluid/brake-fluid-1280x720px-levels.jpg?h=720&w=1280&rev=14e3abed7ff641a095cc6d12343c06e7&hash=953E429CC886C8346700E4D34BCFF8EE"
+                },
+                {
+                  "id": "item-4",
+                  "name": "Setup sheet",
+                  "binId": "bin-program",
+                  "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2025/02/Setup-Sheets-Traditions-vs-Digital.webp?fit=1024,817&ssl=1"
+                },
+                {
+                  "id": "item-5",
+                  "name": "Released program",
+                  "binId": "bin-program",
+                  "image": "http://www.manufacturinget.org/wp-content/uploads/2011/12/example1-232x300.png"
+                },
+                {
+                  "id": "item-6",
+                  "name": "Work order",
+                  "binId": "bin-program",
+                  "image": "https://www.freshbooks.com/_next/image?url=https://www.freshbooks.com/media/2025/10/how-purchase-orders-work.jpg&w=1080&q=75"
+                },
+                {
+                  "id": "item-7",
+                  "name": "Work offset G54",
+                  "binId": "bin-program",
+                  "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg"
+                },
+                {
+                  "id": "item-8",
+                  "name": "Single-block dry run at 25% feed",
+                  "binId": "bin-program",
+                  "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag these items",
+                "emptyStateMessage": "All sorted. Nice work."
+              },
+              "helpTip": "This keeps you safe and accurate. Sort safety checks first. Then sort program and document tasks."
+            },
+            "description": "You build safe habits first. Then you set the job details. Drag each item into the right bin. Goal: You sort safety checks apart from program and document tasks."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "CNC Operator: Safe, Accurate Runs — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "You respond to each prompt. You try even if unsure."
+                },
+                {
+                  "id": "r2",
+                  "key": "fact_ppe",
+                  "weight": 1,
+                  "description": "You state you wear PPE before entering the cell."
+                },
+                {
+                  "id": "r3",
+                  "key": "fact_fluids",
+                  "weight": 1,
+                  "description": "You state coolant above MIN and lubrication green."
+                },
+                {
+                  "id": "r4",
+                  "key": "fact_program",
+                  "weight": 1,
+                  "description": "You state the released program matches Rev C."
+                },
+                {
+                  "id": "r5",
+                  "key": "fact_dryrun",
+                  "weight": 1,
+                  "description": "You state single-block dry run at 25% feed."
+                }
+              ],
+              "persona": {
+                "name": "Production Lead Maria Chen",
+                "role": "Production Lead at Riverbend Precision Works",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use support-first order: purpose, steps, goal. Short sentences. One idea per line.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Morning. Quick hand check for OP10 Part 10234-AX Rev C in Cell 3. I need four simple confirmations.",
+                "setting": "Shop floor by Cell 3 at Riverbend Precision Works. You speak with Maria Chen before first cut.",
+                "summary": "You confirm safety, fluids, program, and dry run. We keep people safe. We prevent mistakes. We stay on schedule for 24 pieces due at 14:00."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State you wear PPE before entering the cell.",
+                  "description": "You clearly say you wear PPE before you enter the cell.",
+                  "completionSignal": "Learner states they wear PPE before entering the cell."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Confirm you checked coolant and lubrication levels.",
+                  "description": "You say coolant is above MIN and lubrication shows green.",
+                  "completionSignal": "Learner states coolant above MIN and lube green."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Confirm you loaded the released program for Rev C.",
+                  "description": "You say you loaded the released program that matches Rev C.",
+                  "completionSignal": "Learner states released program loaded for Rev C."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State you did a single-block dry run for a first run.",
+                  "description": "You say you ran single-block at the dry run feed setting.",
+                  "completionSignal": "Learner states single-block dry run at 25% feed."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Role-play with the Production Lead to confirm start-of-shift safety and setup for OP10 Part 10234-AX Rev C in Cell 3."
+          }
+        ],
+        "description": "You will prepare the CNC and work area. You will do safety checks, review the job, and stage tools and material."
+      },
+      {
+        "goal": "Catch problems early. Keep parts within tolerance and document checks.",
+        "name": "First-Article and In-Process Inspection",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "CNC Operator: Safe, Accurate Runs — First-Article and In-Process Inspection",
+            "markdown": "## CNC Operator: First-Article and In-Process Inspection at NorthRiver Precision\n\n{% stat label=\"Session length\" value=\"3-5 minutes\" trend=\"up\" /%}\n\nYou work at NorthRiver Precision in Cell 3.\nYou report to Shift Lead Carlos Rivera.\nQuality Engineer Maya Patel supports your checks.\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Numerically Controlled Tool Operator\" purpose=\"Confirm the first part meets the print and keep the run stable\" %}\nYou protect customers and the team.\nYou catch problems early and avoid scrap.\nYou record clear facts so others trust your work.\n{% /role_snapshot %}\n\n---\n\n## Why this task matters\n\nBad parts risk safety and cost money.\nYou stop defects before they move forward.\nYou keep parts within limits and document proof.\n\n{% term_cards title=\"Key Terms for This Task\" %}\n- **First-article** — The first checked part before full run.\n- **Tolerance** — The allowed size range on the print.\n- **Wear offset** — A small size correction in the controller.\n- **Control plan** — The check list and frequency for this job.\n- **Actual** — The number you measured, not pass/fail.\n- **Out-of-tolerance** — The size is outside the allowed range.\n{% /term_cards %}\n\n## What you measure today\n\nJob 10234-AX runs on the Haas mill in Cell 3.\nThe print shows Ø10.00 mm ±0.02 and length 25.00 mm ±0.05.\nYou measure only the listed features.\n\n{% callout type=\"info\" title=\"Use the right tool\" %}\nYou use calipers for outside length.\nYou use micrometers for precise diameters.\nClean parts before any measurement.\n{% /callout %}\n\n{% spotlight title=\"Record actual numbers\" eyebrow=\"Accuracy first\" %}\nWrite 10.01 mm, not \"OK.\"\nYour sheet must show real values for traceability.\nRecord during the check, not later.\n{% /spotlight %}\n\n## How the work flows\n\n{% day_flow title=\"A Typical First-Article Moment\" %}\n1. 08:00 - Cut the first-article part and stop the machine.\n2. 08:05 - Deburr edges and clean with alcohol and a lint-free wipe.\n3. 08:10 - Measure diameter with a micrometer and length with calipers.\n4. 08:15 - Compare each actual to the tolerance range on the print.\n5. 08:20 - Record values on the check sheet and decide next action.\n{% /day_flow %}\n\n{% scenario_walkthrough title=\"First-Article of 10234-AX\" scenario=\"Features: Ø10.00 mm ±0.02 and length 25.00 mm ±0.05\" %}\n1. Stop after the first cut and remove the part.\n2. Deburr edges and wipe the measurement surfaces clean.\n3. Measure the Ø10.00 mm with a micrometer to two decimals.\n4. Measure the 25.00 mm length with digital calipers.\n5. Compare actuals to the tolerance ranges: 9.98-10.02 mm and 24.95-25.05 mm.\n6. Record numbers on the in-process check sheet for Job 10234-AX.\n7. Adjust wear offsets in steps of 0.01 mm if a size trends small or large.\n8. Set the in-process check interval from the control plan, such as every 5 parts.\n9. Escalate to Quality Engineer Maya Patel if any result is out-of-tolerance.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Run/Adjust/Stop Decisions\" %}\n**Do:**\n- Stop and measure the first-article before full production.\n- Record actual numbers like 10.00 mm and 25.02 mm.\n- Make small wear offset changes, for example 0.01 mm.\n- Follow the control plan frequency, such as every 5 parts.\n\n**Don't:**\n- Continue production with an out-of-tolerance part.\n- Write only pass/fail on the sheet.\n- Skip cleaning before measuring.\n- Change programs without approval.\n{% /do_dont %}\n\n## Who decides and when to escalate\n\nYou decide small wear offset moves within limits.\nYou escalate any out-of-tolerance to Carlos Rivera or Maya Patel.\nYou keep the first-article record with the job traveler.\n\n{% callout type=\"warning\" title=\"Keep numbers straight\" %}\nThe diameter range is 9.98-10.02 mm.\nThe length range is 24.95-25.05 mm.\nUse one measuring tool per feature.\n{% /callout %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What tool do you use for the Ø10.00 mm diameter?\" %}\nAnswer: micrometer.\n{% /checkpoint %}\n\n{% cta href=\"#next-section\" label=\"I am ready to try a check\" /%}",
+            "description": "Day 1 orientation handbook page for CNC operators on first-article and in-process inspection at NorthRiver Precision."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: First-Article and In-Process Inspection",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://www.advantive.com/wp-content/uploads/2023/03/Factory-Worker.jpg",
+                      "label": "You report to Carlos Rivera."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://www.advantive.com/wp-content/uploads/2023/03/Engineers-in-steel-factory.jpg",
+                      "label": "You report to a sales manager."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://res.cloudinary.com/jerrick/image/upload/d_642250b563292b35f27461a7.png,f_jpg,fl_progressive,q_auto,w_1024/69630a0829ba44001d08ac18.jpg",
+                      "label": "You report to a customer."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://www.advantive.com/wp-content/uploads/2023/03/Engineer-tablet-plant-floor.jpg",
+                      "label": "You report to HR only."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://www.mitutoyo.co.jp/images/about-metrology/knowledge/img-knowledge02-2x.jpg",
+                      "label": "Use micrometer for Ø10.00 mm."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://www.mitutoyo.co.jp/public/cms-assets/about-metrology/knowledge/image/calipers/calipersimage08.png",
+                      "label": "Use calipers for Ø10.00 mm."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://4dtechnology.com/wp-content/uploads/2022/08/Burr_measurement_on_blade-cropped.jpg",
+                      "label": "Use tape measure for Ø10.00 mm."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://d2vvqscadf4c1f.cloudfront.net/G68maDd2QrqItOTpMuvq_od%20measurement%20with%20caliper.jpg",
+                      "label": "Use height gauge for Ø10.00 mm."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://www.intouch-quality.com/hs-fs/hubfs/img/Landing_image/essentials_of_qc_checklist/essentials_of_qc_checklist_image.png?width=311&height=476&name=essentials_of_qc_checklist_image.png",
+                      "label": "Diameter range: 9.98–10.02 mm."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://cdn.prod.website-files.com/65afd8dc16873da38e2b5ecb/693b1f8f685bac73fe474d3d_Manufacturing%20Plant%20Checklists%20_%20FEATURE.webp",
+                      "label": "Diameter range: 9.95–10.05 mm."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://cxplanner.com/images/frontpage/mockups/iPhone-iPad-checklists-for-cx-qa-and-qc-w1280.png",
+                      "label": "Length range: 9.98–10.02 mm."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://k31baooert.onrocket.site/wp-content/uploads/2024/08/Production-Quality-Control-Checklist-for-Manufacturing-300x300.jpeg",
+                      "label": "No ranges. Use pass/fail only."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Read each fact. Choose the one correct answer."
+            },
+            "description": "You check key facts. You build confidence."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Actions: Measure Now vs. Record or Escalate",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-measure",
+                  "name": "Measure now",
+                  "color": "#0B7",
+                  "bgColor": "#E8FFF6",
+                  "borderColor": "#0B7",
+                  "description": "Actions you do right away to measure and compare sizes."
+                },
+                {
+                  "id": "bin-record",
+                  "name": "Record or escalate",
+                  "color": "#06C",
+                  "bgColor": "#EAF4FF",
+                  "borderColor": "#06C",
+                  "description": "Actions you do to document results or escalate problems."
+                },
+                {
+                  "id": "task-2-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-micrometer-diameter",
+                  "name": "Measure the Ø10.00 mm with a micrometer",
+                  "binId": "bin-measure",
+                  "image": "https://www.mitutoyo.co.jp/public/cms-assets/about-metrology/knowledge/image/calipers/calipersimage08.png"
+                },
+                {
+                  "id": "item-calipers-length",
+                  "name": "Measure the 25.00 mm length with digital calipers",
+                  "binId": "bin-measure",
+                  "image": "https://www.mitutoyo.co.jp/public/cms-assets/about-metrology/knowledge/image/calipers/calipersimage08.png"
+                },
+                {
+                  "id": "item-compare-tolerance",
+                  "name": "Compare each actual to the tolerance range on the print",
+                  "binId": "bin-measure",
+                  "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg"
+                },
+                {
+                  "id": "item-record-checksheet",
+                  "name": "Record numbers on the in-process check sheet for Job 10234-AX",
+                  "binId": "bin-record",
+                  "image": "https://www.intouch-quality.com/hs-fs/hubfs/img/post_body_images/david%20performing%20the%20carton%20drop%20test_SM.jpg?width=300&name=david%20performing%20the%20carton%20drop%20test_SM.jpg"
+                },
+                {
+                  "id": "item-set-interval",
+                  "name": "Set the in-process check interval from the control plan",
+                  "binId": "bin-record",
+                  "image": "https://rewo.io/wp-content/uploads/2020/01/SWI-comp.png"
+                },
+                {
+                  "id": "item-adjust-wear-offset",
+                  "name": "Adjust wear offsets in steps of 0.01 mm if size trends",
+                  "binId": "bin-record",
+                  "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg"
+                },
+                {
+                  "id": "item-escalate-oot",
+                  "name": "Escalate to Quality Engineer Maya Patel if out-of-tolerance",
+                  "binId": "bin-record",
+                  "image": "https://www.qualitymag.com/ext/resources/Issues/2016/September/cut-cost/QM0916-FT4-Management-p1FT-CutCost.jpg?height=168&t=1472050120&width=275"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Measure the listed features only.",
+                  "binId": "bin-record",
+                  "image": "Micrometer measuring diameter"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit your sorting",
+                "itemsHeading": "Drag each item to the right bin",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "You use the description panel. You place each item in the correct bin."
+            },
+            "description": "You keep parts within tolerance. You sort each action into the right bin. You practice the quick choice you make on the floor."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "CNC Operator: Safe, Accurate Runs — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 14,
+                "maxDurationSec": 360
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner makes a clear attempt on each step."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_facts",
+                  "weight": 1,
+                  "description": "States correct numbers, tools, names, or ranges from the scene."
+                },
+                {
+                  "id": "r3",
+                  "key": "process",
+                  "weight": 1,
+                  "description": "Follows the control plan, wear offset rule, and escalation rule."
+                },
+                {
+                  "id": "r4",
+                  "key": "clarity_simple",
+                  "weight": 1,
+                  "description": "Keeps answers simple and direct."
+                }
+              ],
+              "persona": {
+                "name": "Quality Tech",
+                "role": "Quality Tech at NorthRiver Precision, working with Cell 3",
+                "style": "Friendly, patient coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line. Confidence-building tone.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, I just joined after your first-article on Job 10234-AX. I will ask what you measured and what you will do next.",
+                "setting": "NorthRiver Precision, Cell 3. Haas mill. Job 10234-AX features: Ø10.00 mm ±0.02. Length 25.00 mm ±0.05.",
+                "summary": "You measured the first part. You cleaned it first. You used the right tools. You compared your actual numbers to the tolerance range. You recorded actual numbers on the check sheet. You plan checks by the control plan. You adjust a wear offset in 0.01 mm steps only if size drifts. You escalate any out-of-tolerance to Quality Engineer Maya Patel. You do not keep running with a bad part."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "Report the actual diameter and tolerance status",
+                  "description": "State the actual diameter you measured and if it is within the 9.98-10.02 mm range.",
+                  "completionSignal": "Learner says a number for diameter and states in or out of tolerance."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State you recorded actual numbers on the check sheet",
+                  "description": "Confirm you wrote real values, not pass/fail, on the in-process check sheet.",
+                  "completionSignal": "Learner says they recorded actual numbers on the check sheet."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State you will adjust a wear offset only if size drifts",
+                  "description": "Confirm you adjust the wear offset in 0.01 mm steps when size trends.",
+                  "completionSignal": "Learner says they adjust a wear offset by 0.01 mm only if size drifts."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State you will escalate to QA if out-of-tolerance",
+                  "description": "Confirm you stop and escalate to Quality Engineer Maya Patel for any out-of-tolerance result.",
+                  "completionSignal": "Learner says they will stop and escalate to Maya Patel if out-of-tolerance."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "A short coaching chat with Quality after your first-article. You recall key facts and next steps."
+          }
+        ],
+        "description": "You will measure the first part and set in-process checks. You will record results and decide to run, adjust, or stop."
+      },
+      {
+        "goal": "Keep flow steady. Report status clearly for the next operator.",
+        "name": "Running the Job and Handoff",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "CNC Operator: Safe, Accurate Runs — Day 1 Orientation",
+            "markdown": "## CNC Operator: Safe, Accurate Runs — Day 1 Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Numerically Controlled Tool Operators\" purpose=\"Keep the machine cycling, meet spec, and hand off clearly\" %}\nYou work at SilverBolt Precision Machining in Cell A3.\nYou report to Production Supervisor Maya Patel.\nYou partner with Quality Tech Luis Gomez.\n{% /role_snapshot %}\n\n{% spotlight title=\"Why this task matters\" eyebrow=\"Purpose first\" %}\nYou keep flow steady and safe.\nYou protect parts and tools.\nYou set up the next shift for success.\n{% /spotlight %}\n\n---\n\n## Key Terms You Use Today\n\n{% term_cards title=\"Job Terms\" %}\n- **MES** — Manufacturing Execution System. The screen where you record counts and stops.\n- **Andon** — The help signal for issues beyond your control.\n- **Tool life limit** — The planned change point for a tool, in minutes or parts.\n- **Downtime code** — The reason label you choose when the machine stops.\n- **Handoff checklist** — The list you complete to transfer the job at shift end.\n- **Priority** — The job order you follow when two tasks compete.\n- **Handoff** — The shift-to-shift transfer with notes, counts, and status.\n{% /term_cards %}\n\n## What You Do During the Run\n\nYou start the cycle and watch spindle load and chip flow.\nYou check the setup sheet for the **Tool life limit** numbers.\nYou record good parts, scrap, and stops in **MES**.\n\nYou segregate and tag any suspect parts.\nYou use **Andon** for repeat faults or leaks.\nYou keep the area clean and safe.\n\n{% day_flow title=\"A Typical 4-Hour Block\" %}\n1. 0:00 — Start cycle and watch load for 2 minutes.\n2. 0:15 — Record first 10 parts in MES.\n3. 1:30 — Replace Tool 3 at its 90-part life limit.\n4. 2:00 — Log a 10-minute jam with downtime code 104.\n5. 3:45 — Empty chip bin when it reaches 75% full.\n6. 4:00 — Update counts and prepare the handoff checklist.\n{% /day_flow %}\n\n{% stat label=\"Target parts per hour\" value=\"30\" trend=\"up\" /%}\n\n---\n\n## Example: Running OP10 and Handoff\n\nYou run OP10 for 3 hours on Machine A3-02.\nYou track 85 good parts and 3 scrap parts.\nYou keep coolant at 6% concentration.\n\n{% scenario_walkthrough title=\"Start, Monitor, and Record\" scenario=\"You run OP10, replace Tool 3, and prepare notes.\" %}\n1. Start cycle. Watch spindle load stay under 60% for the first 2 minutes.\n2. Check chip flow. Chips should evacuate every 20 seconds.\n3. Open MES. Record each part. Tap scrap when a defect appears.\n4. Replace Tool 3 at the Tool life limit. Confirm the 90-part limit on the setup sheet.\n5. If a jam lasts over 5 minutes, stop and log downtime code 104.\n{% /scenario_walkthrough %}\n\n{% callout type=\"info\" title=\"Escalate the right way\" %}\nUse **Andon** when faults repeat 3 times in 30 minutes, or you see a leak.\nDo not keep running with repeat faults.\nCall Production Supervisor Maya Patel after you trigger Andon.\n{% /callout %}\n\n## Clean, Restock, and Handoff\n\nClean during natural waits.\nWipe doors, clear chips, and stack finished totes.\nEmpty the chip bin when it is 75% full.\n\nOnly refill coolant with approval from Production Supervisor Maya Patel.\nSegregate suspect parts in a red tote and add a tag.\nPlace the tote on the Hold shelf.\n\nComplete the **Handoff checklist**.\nInclude counts, scrap, downtime codes, and last tool offsets used.\nKeep notes short and factual.\n\n{% do_dont title=\"Good Handoff Notes\" %}\n**Do:**\n- Write: \"A3-02 OP10. 85 good, 3 scrap. Jam 10 min, code 104. Tool 3 new.\"\n- Add last offsets: \"T3 wear -0.02 mm.\"\n- State any holds: \"1 red tote on Hold shelf.\"\n\n**Don't:**\n- Write long stories or feelings.\n- Skip downtime codes.\n- Leave suspect parts mixed with good parts.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"When do you replace Tool 3 in this run?\" %}\nYou replace Tool 3 at the 90-part Tool life limit.\n{% /checkpoint %}\n\n## Ask Yourself Before You Clock Out\n\n- Did you update **MES** with counts, scrap, and downtime codes?\n- Did you trigger **Andon** for repeat faults or leaks?\n- Did you finish the **Handoff checklist** with clear numbers?",
+            "description": "Day 1 handbook for CNC operators running steady production, tracking counts and downtime, and completing a clear handoff."
+          },
+          {
+            "type": "CHOICE",
+            "title": "CNC Operator: Safe, Accurate Runs — Quick Pop Quiz",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://screencloud.com/_next/image?url=https://images.prismic.io/screencloud/aIY_AlGsbswqTUdo_maufacturingdashboard1.jpg?auto=format,compress&w=3840&q=50",
+                      "label": "Target is 30 parts per hour."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://u38502865.p.clickup-attachments.com/u38502865/62da6868-3945-40b4-ab83-ecdea94c1719/KPI.png",
+                      "label": "Target is 20 parts per hour."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://www.magneticconcepts.com/Data/dailyproductionschedulewhiteboard1.jpg?AutoCrop=1&CropHeight=1200&CropWidth=1200&Height=1200&Padding=1&Quality=50&Resize=Auto&Revision=BD0&Timestamp=wkxsmW&Width=1200",
+                      "label": "Target is set by Shipping daily."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://cdn.prod.website-files.com/68c039af16041b843d671453/690b8ee7ddb8796571585895_Blog_Top6KPIs.avif",
+                      "label": "Target changes each hour automatically."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://screencloud.com/_next/image?url=https://images.prismic.io/screencloud/aIY_AlGsbswqTUdo_maufacturingdashboard1.jpg?auto=format,compress&w=3840&q=50",
+                      "label": "Target is 60 parts per hour."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://cncmakers.com/uploads/100665/Tool%20life%20management%20with%20CNC%20macro.jpg",
+                      "label": "Tool 3 life limit is 90 parts."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://www.machinemetrics.com/hs-fs/hubfs/BC%20Machining%20Short%20Form%20Case%20Study%20Meta%20Image*-1.png?width=750&name=BC%20Machining%20Short%20Form%20Case%20Study%20Meta%20Image*-1.png",
+                      "label": "Tool 3 life limit is 120 parts."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://jlcpcb.com//msgCustomerMessage/downloadMessageFile?fileUploadAccessId=01d560f783fc4ff28b8187231fe0bc68",
+                      "label": "You replace after failure, not at limit."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://www.caroneng.com/wp-content/uploads/Tool-RFID-Data_Caron-Engineering_Web.jpg",
+                      "label": "Quality sets tool life each hour."
+                    },
+                    {
+                      "id": "opt-2e",
+                      "image": "https://d2n4wb9orp1vta.cloudfront.net/cms/AllWorld_MediumRectangle_MMS.png;maxWidth=300;quality=90",
+                      "label": "Only Tool 1 has a life limit."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://oxmaint.com/industries/facility-management/manage-post-2k26/uploads/planned-maintenance-shutdown-strategy-for-facility-operations.png",
+                      "label": "Use downtime code 104 for a jam."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://deltawye.com/wp-content/uploads/2026/01/Industrial-electrical-panel-upgrade.jpg",
+                      "label": "Use downtime code 220 for a jam."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://eilitetech.com/wp-content/uploads/2025/12/Common-VFD-Fault-Codes-and-Their-Meanings.png",
+                      "label": "Only Maintenance logs jam codes."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://eilitetech.com/wp-content/uploads/2026/01/Understanding-Variable-Frequency-Drive.png",
+                      "label": "You skip codes under 10 minutes."
+                    },
+                    {
+                      "id": "opt-3e",
+                      "image": "https://eilitetech.com/wp-content/uploads/2025/12/Introduction-to-Variable-Frequency-Drive-VFD.png",
+                      "label": "Use 104 only for leaks."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Read each question. Pick the exact match."
+            },
+            "description": "You check key facts. You build confidence. You show you are ready."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Actions: During the Run vs End-of-Shift Handoff",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_run",
+                  "name": "During the run",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E7F6EF",
+                  "borderColor": "#0B6E4F",
+                  "description": "Actions you do while the machine is cycling and you track production."
+                },
+                {
+                  "id": "bin_handoff",
+                  "name": "End-of-shift handoff",
+                  "color": "#1F4E79",
+                  "bgColor": "#EAF2FB",
+                  "borderColor": "#1F4E79",
+                  "description": "Actions you complete at shift end to transfer the job."
+                },
+                {
+                  "id": "bin_bestfit",
+                  "name": "Best fit",
+                  "color": "#6B6B6B",
+                  "bgColor": "#F4F4F4",
+                  "borderColor": "#6B6B6B",
+                  "description": "Use only if you feel unsure. Then re-check the panel and move it."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_mes_counts",
+                  "name": "Record good parts, scrap, and stops in **MES**",
+                  "binId": "bin_run",
+                  "image": "https://www.northwindts.com/wp-content/uploads/2023/10/MES-Bakery-Dashboard-Mixer.png"
+                },
+                {
+                  "id": "item_downtime_104",
+                  "name": "Log a jam with downtime code 104",
+                  "binId": "bin_run",
+                  "image": "https://jochamp.com/wp-content/uploads/2024/08/Control-Quality-Jam-Manufacturing-Process.png"
+                },
+                {
+                  "id": "item_tool3_limit",
+                  "name": "Replace Tool 3 at the 90-part **Tool life limit**",
+                  "binId": "bin_run",
+                  "image": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/5if1cT2luope2ryJJ2odeq/en-US/nx-cad-cam-3-axis-milling-b-tc-1200x600.jpg?auto=format,compress&fit=crop&crop=faces,edges&w=1280&h=720&q=60"
+                },
+                {
+                  "id": "item_andon_repeat",
+                  "name": "Use **Andon** for repeat faults or leaks",
+                  "binId": "bin_run",
+                  "image": "https://www.versacall.com/wp-content/uploads/2026/02/Andon-systems-in-manufacturing.webp"
+                },
+                {
+                  "id": "item_chip_bin_75",
+                  "name": "Empty the chip bin at 75% full",
+                  "binId": "bin_run",
+                  "image": "https://m.media-amazon.com/images/I/91ZlBByhm8L.jpg"
+                },
+                {
+                  "id": "item_handoff_checklist",
+                  "name": "Complete the **Handoff checklist** with counts, codes, and last offsets used",
+                  "binId": "bin_handoff",
+                  "image": "https://www.intouch-quality.com/hs-fs/hubfs/img/post_body_images/david%20performing%20the%20carton%20drop%20test_SM.jpg?width=300&name=david%20performing%20the%20carton%20drop%20test_SM.jpg"
+                },
+                {
+                  "id": "item_suspect_red_tote",
+                  "name": "Segregate suspect parts in a red tote and add a tag",
+                  "binId": "bin_run",
+                  "image": "https://assets.wfcdn.com/im/83213279/resize-h400-w400^compr-r85/1812/181243670/Sterilite+Durable+Rugged+Industrial+Tote+with+Red+Latches.jpg"
+                },
+                {
+                  "id": "task-3-item-8",
+                  "name": "Keep cycle health steady.",
+                  "binId": "bin_handoff",
+                  "image": "Downtime reason code screen"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit sorting",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "Drag items into bins to continue."
+              },
+              "helpTip": "Tip: Use the description panel. Match exact terms to the right time."
+            },
+            "description": "You keep flow steady. You sort actions into the right time. You build confidence for a clear handoff."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "CNC Operator: Safe, Accurate Runs — Practice Conversation",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner makes a clear attempt on each item."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_counts",
+                  "weight": 1,
+                  "description": "Mentions totals and uses downtime code 104 for a jam."
+                },
+                {
+                  "id": "r3",
+                  "key": "tool_life",
+                  "weight": 1,
+                  "description": "Says Tool 3 was replaced at 90 parts."
+                },
+                {
+                  "id": "r4",
+                  "key": "quality_handling",
+                  "weight": 1,
+                  "description": "Says suspect parts are in a red tote with a tag on the Hold shelf."
+                },
+                {
+                  "id": "r5",
+                  "key": "handoff_offsets",
+                  "weight": 1,
+                  "description": "States last offsets are included in the Handoff checklist."
+                }
+              ],
+              "persona": {
+                "name": "Incoming Operator",
+                "role": "Incoming operator at shift change",
+                "style": "Friendly, calm coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                "voice": {
+                  "energy": "low",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, quick handoff for Cell A3. I start now. I need your short update.",
+                "setting": "You are the outgoing CNC Operator in Cell A3 at SilverBolt Precision Machining. You report to Production Supervisor Maya Patel. You partner with Quality Tech Luis Gomez.",
+                "summary": "Why: This keeps flow steady and safe. What: Share counts, any scrap, and one downtime code from **MES**. How: Say totals, the tool you changed, any suspect parts, and last offsets in the **Handoff checklist**."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State totals and a downtime code",
+                  "description": "State total good parts, scrap, and one downtime code from **MES**.",
+                  "completionSignal": "Great. I have the counts and the code."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State the replaced tool at life limit",
+                  "description": "State which tool you replaced at its **Tool life limit** of 90 parts.",
+                  "completionSignal": "Got it. Tool change noted."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Confirm suspect parts handling",
+                  "description": "State any suspect parts are segregated and tagged.",
+                  "completionSignal": "Thanks. Suspect parts are handled right."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Confirm last offsets recorded",
+                  "description": "State the last offsets used are in the **Handoff checklist**.",
+                  "completionSignal": "Perfect. Offsets are in the checklist."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Role-play a quick handoff at SilverBolt Precision Machining, Cell A3. You give a clear status so the incoming operator can start smoothly."
+          }
+        ],
+        "description": "You will run steady production, track counts and downtime, and hand off at shift end."
+      }
+    ],
+    "session": {
+      "goal": "Help you run a CNC part safely, meet spec, and report clearly.",
+      "name": "CNC Operator: Safe, Accurate Runs",
+      "role": "Computer Numerically Controlled Tool Operators",
+      "cluster": "Production & Manufacturing",
+      "description": "You will set up, run, and check a CNC job. You will read, recall, sort, and practice key steps."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T18:20:46.275Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Start the shift safe and ready. Prevent mistakes before the first cut.",
+          "name": "Start-of-Shift Safety and Setup",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "CNC Operator: Safe, Accurate Runs — Day 1 Orientation",
+              "markdown": "## CNC Operator: Start-of-Shift Safety and Setup at Riverbend Precision Works\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Numerically Controlled Tool Operator\" purpose=\"Start each shift safe and ready before any cutting\" %}\nYou work at Riverbend Precision Works in Cell 3.\nYou report to Production Lead Maria Chen.\nQuality Inspector Diego Alvarez checks first-piece results.\n{% /role_snapshot %}\n\nYou prevent injuries and scrap.\nYou do safety checks first.\nYou prepare the machine and tools so parts meet spec.\n\n{% spotlight title=\"Why this matters\" eyebrow=\"Safety and quality first\" %}\nOne missed check can damage tools and parts.\nThese steps protect people, machines, and orders.\nThey also save time and cost.\n{% /spotlight %}\n\n---\n\n## Key Terms You Use Today\n\nYou see these words on screens and papers.\nYou use them in order.\nRead them now.\n\n{% term_cards title=\"Start-of-Shift Vocabulary\" %}\n- **PPE** — personal protective equipment. Safety gear like glasses, gloves, and steel-toe shoes.\n- **Setup sheet** — the step list for setup. It shows tools, fixtures, and notes.\n- **Released program** — approved code you can run. It matches the current print revision.\n- **Work order** — the job record with due times. It lists part number and quantities.\n- **Work offset** — the part zero location like G54. The machine uses this to position.\n- **Single-block** — run one line at a time. You advance the program safely.\n{% /term_cards %}\n\n{% stat label=\"Shift length\" value=\"8 hours\" /%} {% stat label=\"Stand-up time\" value=\"10 minutes\" /%} {% stat label=\"Dry run feed\" value=\"25%\" /%} {% stat label=\"Due time today\" value=\"14:00\" /%}\n\n---\n\n## Your Morning Flow\n\n{% day_flow title=\"A Typical Start (First 30 Minutes)\" %}\n1. 06:55 — Arrive and put on PPE.\n2. 07:00 — Join stand-up for 10 minutes with Maria Chen.\n3. 07:12 — Open the work order and print for the job.\n4. 07:15 — Check guards, door interlocks, and the emergency stop.\n5. 07:18 — Verify coolant is above the MIN line and lubrication shows green.\n6. 07:22 — Stage tools and fixtures by the setup sheet.\n7. 07:26 — Load the released program and confirm the revision.\n8. 07:28 — Confirm work offsets are approved and unchanged.\n9. 07:30 — Do a single-block dry run if this is a first run or revision change.\n10. 07:32 — Record checks in the log.\n{% /day_flow %}\n\n![CNC emergency stop button](https://www.rowse-automation.co.uk/static/images/blog/posts/YuAVYORBq1Oky6h9.jpg)\n\n---\n\n## Example Job: OP10 on Part 10234-AX, Rev C\n\nYou start OP10 today.\nThe due time is 14:00.\nThe work order shows 24 pieces for Cell 3.\n\nThe material is 6061-T6 aluminum at 12 mm thickness.\nYou confirm the print is Rev C.\nYou match the program to Rev C.\n\n{% callout type=\"info\" title=\"Safety rule\" %}\nYou wear PPE before entering the cell.\nYou confirm guards and the emergency stop work.\nYou do not bypass interlocks.\n{% /callout %}\n\n{% scenario_walkthrough title=\"Start-of-Shift Safety and Setup\" scenario=\"You must prove readiness before cutting\" %}\n1. Check PPE and machine guards. Test the emergency stop for a firm click.\n2. Verify coolant and lubrication levels. Minimum coolant is the MIN line; lube must be green.\n3. Confirm the correct work order and print revision. Match 10234-AX, Rev C.\n4. Stage the right tools and fixtures by the setup sheet. Count 8 tools and 2 vises.\n5. Load the released program into the controller. Confirm the file name ends with _RevC.\n6. Confirm work offsets are not changed without approval. Check G54 X, Y, Z values on screen.\n7. Perform a dry run with single-block if first run or after changes. Set feed at 25%.\n8. Record checks in the log. Write time 07:32 and your initials.\n{% /scenario_walkthrough %}\n\n---\n\n## Decisions You Make\n\nYou stop and escalate to Maria Chen if items are missing.\nYou escalate to Diego Alvarez if the print or program revision does not match.\nYou never change a work offset without approval.\n\n{% do_dont title=\"What to Do and What NOT to Do\" %}\n**Do:**\n- Wear PPE and test the emergency stop.\n- Use the setup sheet to stage only listed tools and fixtures.\n- Load only the released program that matches Rev C.\n- Run a single-block dry run on first runs or after changes.\n\n**Don't:**\n- Bypass door interlocks or safety guards.\n- Change the work offset without approval.\n- Start cutting before logging your checks.\n- Ignore a missing tool or drawing.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What feed setting do you use during the single-block dry run?\" %}\nAnswer from this page alone.\n{% /checkpoint %}\n\n---\n\n## Clear Handoff Notes\n\nYou document start-of-shift checks in the log at 07:32.\nYou include part 10234-AX, Rev C, and 24 pieces due by 14:00.\nYou note coolant above MIN and lube green.",
+              "description": "Start-of-Shift Safety and Setup for a CNC Operator at Riverbend Precision Works. Safety first, then setup, program control, dry run, and clear documentation. Learn terms, steps, decisions, and a real example you will fol"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Start-of-Shift Safety and Setup",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                        "label": "Dry run feed is 25%."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/UltimaxWide.jpg",
+                        "label": "Dry run feed is 100%."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://valota.live/wp-content/uploads/valotalive-digital-tier-board-tier-1-meeting-manufacturing-2.jpg",
+                        "label": "The supervisor is the Plant CEO."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg",
+                        "label": "Dry run uses rapid-only moves."
+                      },
+                      {
+                        "id": "opt-e",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                        "label": "Skip dry run on first runs."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg",
+                        "label": "Load only the released program for Rev C."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/UltimaxWide.jpg",
+                        "label": "Load any program that looks similar."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://www.cnctrainingcentre.com/wp-content/uploads/2017/03/WorkOffsetHaas.jpg",
+                        "label": "Change G54 without approval."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://www.codeware.com/wp-content/uploads/2023/01/shop-traveler-documents.webp",
+                        "label": "Ask Shipping to pick the program."
+                      },
+                      {
+                        "id": "opt-e",
+                        "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg",
+                        "label": "Match program to Rev B for speed."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://www.pdffiller.com/preview/0/17/17629/large.png",
+                        "label": "You log checks at 07:32."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://www.azumuta.com/wp-content/uploads/2025/01/Blog_manufacturing_traveler-1.png",
+                        "label": "You log checks at 09:00."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://www.verisurf.com/wp-content/uploads/2023/09/first-article-inspection-FAI_hdr.jpg",
+                        "label": "Diego Alvarez leads production."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://www.ise-erp.com/wp-content/uploads/2022/04/work-instructions-220408.jpg",
+                        "label": "You skip logging if busy."
+                      },
+                      {
+                        "id": "opt-e",
+                        "image": "https://www.itcinfotech.com/wp-content/uploads/2022/05/digital-work-instructions-brochure-banner-2-1-1024x308.png",
+                        "label": "You log after cutting starts."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Tip: Read the side panel. Look for exact words and numbers."
+              },
+              "description": "You check safety first. You control the program and revision. You confirm dry run rules. Answer by recalling one fact from the page. You can view the side panel."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Start-of-Shift Actions: Safety vs Program/Documents",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-safety",
+                    "name": "Safety checks",
+                    "color": "#0B7",
+                    "bgColor": "#E8FFF6",
+                    "borderColor": "#0B7",
+                    "description": "Actions that protect people and machines before any cutting."
+                  },
+                  {
+                    "id": "bin-program",
+                    "name": "Program and documents",
+                    "color": "#06C",
+                    "bgColor": "#E9F3FF",
+                    "borderColor": "#06C",
+                    "description": "Actions that control the job details, files, and records."
+                  },
+                  {
+                    "id": "task-1-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-1",
+                    "name": "PPE",
+                    "binId": "bin-safety",
+                    "image": "https://thumbs.dreamstime.com/b/safety-glasses-eye-protection-36916905.jpg"
+                  },
+                  {
+                    "id": "item-2",
+                    "name": "Emergency stop",
+                    "binId": "bin-safety",
+                    "image": "https://www.rowse-automation.co.uk/static/images/blog/posts/YuAVYORBq1Oky6h9.jpg"
+                  },
+                  {
+                    "id": "item-3",
+                    "name": "Coolant above the MIN line",
+                    "binId": "bin-safety",
+                    "image": "https://www.evanshalshaw.com/-/media/evanshalshaw/blog/how-to-check-brake-fluid/brake-fluid-1280x720px-levels.jpg?h=720&w=1280&rev=14e3abed7ff641a095cc6d12343c06e7&hash=953E429CC886C8346700E4D34BCFF8EE"
+                  },
+                  {
+                    "id": "item-4",
+                    "name": "Setup sheet",
+                    "binId": "bin-program",
+                    "image": "https://i0.wp.com/zuggocustomapps.com/wp-content/uploads/2025/02/Setup-Sheets-Traditions-vs-Digital.webp?fit=1024,817&ssl=1"
+                  },
+                  {
+                    "id": "item-5",
+                    "name": "Released program",
+                    "binId": "bin-program",
+                    "image": "http://www.manufacturinget.org/wp-content/uploads/2011/12/example1-232x300.png"
+                  },
+                  {
+                    "id": "item-6",
+                    "name": "Work order",
+                    "binId": "bin-program",
+                    "image": "https://www.freshbooks.com/_next/image?url=https://www.freshbooks.com/media/2025/10/how-purchase-orders-work.jpg&w=1080&q=75"
+                  },
+                  {
+                    "id": "item-7",
+                    "name": "Work offset G54",
+                    "binId": "bin-program",
+                    "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/Fanuc.jpg"
+                  },
+                  {
+                    "id": "item-8",
+                    "name": "Single-block dry run at 25% feed",
+                    "binId": "bin-program",
+                    "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/SeickelMillPanel.jpg"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag these items",
+                  "emptyStateMessage": "All sorted. Nice work."
+                },
+                "helpTip": "This keeps you safe and accurate. Sort safety checks first. Then sort program and document tasks."
+              },
+              "description": "You build safe habits first. Then you set the job details. Drag each item into the right bin. Goal: You sort safety checks apart from program and document tasks."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "CNC Operator: Safe, Accurate Runs — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "You respond to each prompt. You try even if unsure."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "fact_ppe",
+                    "weight": 1,
+                    "description": "You state you wear PPE before entering the cell."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "fact_fluids",
+                    "weight": 1,
+                    "description": "You state coolant above MIN and lubrication green."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "fact_program",
+                    "weight": 1,
+                    "description": "You state the released program matches Rev C."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "fact_dryrun",
+                    "weight": 1,
+                    "description": "You state single-block dry run at 25% feed."
+                  }
+                ],
+                "persona": {
+                  "name": "Production Lead Maria Chen",
+                  "role": "Production Lead at Riverbend Precision Works",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use support-first order: purpose, steps, goal. Short sentences. One idea per line.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Morning. Quick hand check for OP10 Part 10234-AX Rev C in Cell 3. I need four simple confirmations.",
+                  "setting": "Shop floor by Cell 3 at Riverbend Precision Works. You speak with Maria Chen before first cut.",
+                  "summary": "You confirm safety, fluids, program, and dry run. We keep people safe. We prevent mistakes. We stay on schedule for 24 pieces due at 14:00."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State you wear PPE before entering the cell.",
+                    "description": "You clearly say you wear PPE before you enter the cell.",
+                    "completionSignal": "Learner states they wear PPE before entering the cell."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Confirm you checked coolant and lubrication levels.",
+                    "description": "You say coolant is above MIN and lubrication shows green.",
+                    "completionSignal": "Learner states coolant above MIN and lube green."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Confirm you loaded the released program for Rev C.",
+                    "description": "You say you loaded the released program that matches Rev C.",
+                    "completionSignal": "Learner states released program loaded for Rev C."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State you did a single-block dry run for a first run.",
+                    "description": "You say you ran single-block at the dry run feed setting.",
+                    "completionSignal": "Learner states single-block dry run at 25% feed."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Role-play with the Production Lead to confirm start-of-shift safety and setup for OP10 Part 10234-AX Rev C in Cell 3."
+            }
+          ],
+          "description": "You will prepare the CNC and work area. You will do safety checks, review the job, and stage tools and material."
+        },
+        {
+          "goal": "Catch problems early. Keep parts within tolerance and document checks.",
+          "name": "First-Article and In-Process Inspection",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "CNC Operator: Safe, Accurate Runs — First-Article and In-Process Inspection",
+              "markdown": "## CNC Operator: First-Article and In-Process Inspection at NorthRiver Precision\n\n{% stat label=\"Session length\" value=\"3-5 minutes\" trend=\"up\" /%}\n\nYou work at NorthRiver Precision in Cell 3.\nYou report to Shift Lead Carlos Rivera.\nQuality Engineer Maya Patel supports your checks.\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Numerically Controlled Tool Operator\" purpose=\"Confirm the first part meets the print and keep the run stable\" %}\nYou protect customers and the team.\nYou catch problems early and avoid scrap.\nYou record clear facts so others trust your work.\n{% /role_snapshot %}\n\n---\n\n## Why this task matters\n\nBad parts risk safety and cost money.\nYou stop defects before they move forward.\nYou keep parts within limits and document proof.\n\n{% term_cards title=\"Key Terms for This Task\" %}\n- **First-article** — The first checked part before full run.\n- **Tolerance** — The allowed size range on the print.\n- **Wear offset** — A small size correction in the controller.\n- **Control plan** — The check list and frequency for this job.\n- **Actual** — The number you measured, not pass/fail.\n- **Out-of-tolerance** — The size is outside the allowed range.\n{% /term_cards %}\n\n## What you measure today\n\nJob 10234-AX runs on the Haas mill in Cell 3.\nThe print shows Ø10.00 mm ±0.02 and length 25.00 mm ±0.05.\nYou measure only the listed features.\n\n{% callout type=\"info\" title=\"Use the right tool\" %}\nYou use calipers for outside length.\nYou use micrometers for precise diameters.\nClean parts before any measurement.\n{% /callout %}\n\n{% spotlight title=\"Record actual numbers\" eyebrow=\"Accuracy first\" %}\nWrite 10.01 mm, not \"OK.\"\nYour sheet must show real values for traceability.\nRecord during the check, not later.\n{% /spotlight %}\n\n## How the work flows\n\n{% day_flow title=\"A Typical First-Article Moment\" %}\n1. 08:00 - Cut the first-article part and stop the machine.\n2. 08:05 - Deburr edges and clean with alcohol and a lint-free wipe.\n3. 08:10 - Measure diameter with a micrometer and length with calipers.\n4. 08:15 - Compare each actual to the tolerance range on the print.\n5. 08:20 - Record values on the check sheet and decide next action.\n{% /day_flow %}\n\n{% scenario_walkthrough title=\"First-Article of 10234-AX\" scenario=\"Features: Ø10.00 mm ±0.02 and length 25.00 mm ±0.05\" %}\n1. Stop after the first cut and remove the part.\n2. Deburr edges and wipe the measurement surfaces clean.\n3. Measure the Ø10.00 mm with a micrometer to two decimals.\n4. Measure the 25.00 mm length with digital calipers.\n5. Compare actuals to the tolerance ranges: 9.98-10.02 mm and 24.95-25.05 mm.\n6. Record numbers on the in-process check sheet for Job 10234-AX.\n7. Adjust wear offsets in steps of 0.01 mm if a size trends small or large.\n8. Set the in-process check interval from the control plan, such as every 5 parts.\n9. Escalate to Quality Engineer Maya Patel if any result is out-of-tolerance.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Run/Adjust/Stop Decisions\" %}\n**Do:**\n- Stop and measure the first-article before full production.\n- Record actual numbers like 10.00 mm and 25.02 mm.\n- Make small wear offset changes, for example 0.01 mm.\n- Follow the control plan frequency, such as every 5 parts.\n\n**Don't:**\n- Continue production with an out-of-tolerance part.\n- Write only pass/fail on the sheet.\n- Skip cleaning before measuring.\n- Change programs without approval.\n{% /do_dont %}\n\n## Who decides and when to escalate\n\nYou decide small wear offset moves within limits.\nYou escalate any out-of-tolerance to Carlos Rivera or Maya Patel.\nYou keep the first-article record with the job traveler.\n\n{% callout type=\"warning\" title=\"Keep numbers straight\" %}\nThe diameter range is 9.98-10.02 mm.\nThe length range is 24.95-25.05 mm.\nUse one measuring tool per feature.\n{% /callout %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"What tool do you use for the Ø10.00 mm diameter?\" %}\nAnswer: micrometer.\n{% /checkpoint %}\n\n{% cta href=\"#next-section\" label=\"I am ready to try a check\" /%}",
+              "description": "Day 1 orientation handbook page for CNC operators on first-article and in-process inspection at NorthRiver Precision."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: First-Article and In-Process Inspection",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://www.advantive.com/wp-content/uploads/2023/03/Factory-Worker.jpg",
+                        "label": "You report to Carlos Rivera."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://www.advantive.com/wp-content/uploads/2023/03/Engineers-in-steel-factory.jpg",
+                        "label": "You report to a sales manager."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://res.cloudinary.com/jerrick/image/upload/d_642250b563292b35f27461a7.png,f_jpg,fl_progressive,q_auto,w_1024/69630a0829ba44001d08ac18.jpg",
+                        "label": "You report to a customer."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://www.advantive.com/wp-content/uploads/2023/03/Engineer-tablet-plant-floor.jpg",
+                        "label": "You report to HR only."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://www.mitutoyo.co.jp/images/about-metrology/knowledge/img-knowledge02-2x.jpg",
+                        "label": "Use micrometer for Ø10.00 mm."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://www.mitutoyo.co.jp/public/cms-assets/about-metrology/knowledge/image/calipers/calipersimage08.png",
+                        "label": "Use calipers for Ø10.00 mm."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://4dtechnology.com/wp-content/uploads/2022/08/Burr_measurement_on_blade-cropped.jpg",
+                        "label": "Use tape measure for Ø10.00 mm."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://d2vvqscadf4c1f.cloudfront.net/G68maDd2QrqItOTpMuvq_od%20measurement%20with%20caliper.jpg",
+                        "label": "Use height gauge for Ø10.00 mm."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://www.intouch-quality.com/hs-fs/hubfs/img/Landing_image/essentials_of_qc_checklist/essentials_of_qc_checklist_image.png?width=311&height=476&name=essentials_of_qc_checklist_image.png",
+                        "label": "Diameter range: 9.98–10.02 mm."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://cdn.prod.website-files.com/65afd8dc16873da38e2b5ecb/693b1f8f685bac73fe474d3d_Manufacturing%20Plant%20Checklists%20_%20FEATURE.webp",
+                        "label": "Diameter range: 9.95–10.05 mm."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://cxplanner.com/images/frontpage/mockups/iPhone-iPad-checklists-for-cx-qa-and-qc-w1280.png",
+                        "label": "Length range: 9.98–10.02 mm."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://k31baooert.onrocket.site/wp-content/uploads/2024/08/Production-Quality-Control-Checklist-for-Manufacturing-300x300.jpeg",
+                        "label": "No ranges. Use pass/fail only."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Read each fact. Choose the one correct answer."
+              },
+              "description": "You check key facts. You build confidence."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Actions: Measure Now vs. Record or Escalate",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-measure",
+                    "name": "Measure now",
+                    "color": "#0B7",
+                    "bgColor": "#E8FFF6",
+                    "borderColor": "#0B7",
+                    "description": "Actions you do right away to measure and compare sizes."
+                  },
+                  {
+                    "id": "bin-record",
+                    "name": "Record or escalate",
+                    "color": "#06C",
+                    "bgColor": "#EAF4FF",
+                    "borderColor": "#06C",
+                    "description": "Actions you do to document results or escalate problems."
+                  },
+                  {
+                    "id": "task-2-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-micrometer-diameter",
+                    "name": "Measure the Ø10.00 mm with a micrometer",
+                    "binId": "bin-measure",
+                    "image": "https://www.mitutoyo.co.jp/public/cms-assets/about-metrology/knowledge/image/calipers/calipersimage08.png"
+                  },
+                  {
+                    "id": "item-calipers-length",
+                    "name": "Measure the 25.00 mm length with digital calipers",
+                    "binId": "bin-measure",
+                    "image": "https://www.mitutoyo.co.jp/public/cms-assets/about-metrology/knowledge/image/calipers/calipersimage08.png"
+                  },
+                  {
+                    "id": "item-compare-tolerance",
+                    "name": "Compare each actual to the tolerance range on the print",
+                    "binId": "bin-measure",
+                    "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg"
+                  },
+                  {
+                    "id": "item-record-checksheet",
+                    "name": "Record numbers on the in-process check sheet for Job 10234-AX",
+                    "binId": "bin-record",
+                    "image": "https://www.intouch-quality.com/hs-fs/hubfs/img/post_body_images/david%20performing%20the%20carton%20drop%20test_SM.jpg?width=300&name=david%20performing%20the%20carton%20drop%20test_SM.jpg"
+                  },
+                  {
+                    "id": "item-set-interval",
+                    "name": "Set the in-process check interval from the control plan",
+                    "binId": "bin-record",
+                    "image": "https://rewo.io/wp-content/uploads/2020/01/SWI-comp.png"
+                  },
+                  {
+                    "id": "item-adjust-wear-offset",
+                    "name": "Adjust wear offsets in steps of 0.01 mm if size trends",
+                    "binId": "bin-record",
+                    "image": "https://www.cnccookbook.com/wp-content/uploads/2021/05/CentroidMillPendant.jpg"
+                  },
+                  {
+                    "id": "item-escalate-oot",
+                    "name": "Escalate to Quality Engineer Maya Patel if out-of-tolerance",
+                    "binId": "bin-record",
+                    "image": "https://www.qualitymag.com/ext/resources/Issues/2016/September/cut-cost/QM0916-FT4-Management-p1FT-CutCost.jpg?height=168&t=1472050120&width=275"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Measure the listed features only.",
+                    "binId": "bin-record",
+                    "image": "Micrometer measuring diameter"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit your sorting",
+                  "itemsHeading": "Drag each item to the right bin",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "You use the description panel. You place each item in the correct bin."
+              },
+              "description": "You keep parts within tolerance. You sort each action into the right bin. You practice the quick choice you make on the floor."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "CNC Operator: Safe, Accurate Runs — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 14,
+                  "maxDurationSec": 360
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner makes a clear attempt on each step."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_facts",
+                    "weight": 1,
+                    "description": "States correct numbers, tools, names, or ranges from the scene."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "process",
+                    "weight": 1,
+                    "description": "Follows the control plan, wear offset rule, and escalation rule."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "clarity_simple",
+                    "weight": 1,
+                    "description": "Keeps answers simple and direct."
+                  }
+                ],
+                "persona": {
+                  "name": "Quality Tech",
+                  "role": "Quality Tech at NorthRiver Precision, working with Cell 3",
+                  "style": "Friendly, patient coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line. Confidence-building tone.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, I just joined after your first-article on Job 10234-AX. I will ask what you measured and what you will do next.",
+                  "setting": "NorthRiver Precision, Cell 3. Haas mill. Job 10234-AX features: Ø10.00 mm ±0.02. Length 25.00 mm ±0.05.",
+                  "summary": "You measured the first part. You cleaned it first. You used the right tools. You compared your actual numbers to the tolerance range. You recorded actual numbers on the check sheet. You plan checks by the control plan. You adjust a wear offset in 0.01 mm steps only if size drifts. You escalate any out-of-tolerance to Quality Engineer Maya Patel. You do not keep running with a bad part."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "Report the actual diameter and tolerance status",
+                    "description": "State the actual diameter you measured and if it is within the 9.98-10.02 mm range.",
+                    "completionSignal": "Learner says a number for diameter and states in or out of tolerance."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State you recorded actual numbers on the check sheet",
+                    "description": "Confirm you wrote real values, not pass/fail, on the in-process check sheet.",
+                    "completionSignal": "Learner says they recorded actual numbers on the check sheet."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State you will adjust a wear offset only if size drifts",
+                    "description": "Confirm you adjust the wear offset in 0.01 mm steps when size trends.",
+                    "completionSignal": "Learner says they adjust a wear offset by 0.01 mm only if size drifts."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State you will escalate to QA if out-of-tolerance",
+                    "description": "Confirm you stop and escalate to Quality Engineer Maya Patel for any out-of-tolerance result.",
+                    "completionSignal": "Learner says they will stop and escalate to Maya Patel if out-of-tolerance."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "A short coaching chat with Quality after your first-article. You recall key facts and next steps."
+            }
+          ],
+          "description": "You will measure the first part and set in-process checks. You will record results and decide to run, adjust, or stop."
+        },
+        {
+          "goal": "Keep flow steady. Report status clearly for the next operator.",
+          "name": "Running the Job and Handoff",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "CNC Operator: Safe, Accurate Runs — Day 1 Orientation",
+              "markdown": "## CNC Operator: Safe, Accurate Runs — Day 1 Orientation\n\n{% role_snapshot title=\"Your Role\" role=\"Computer Numerically Controlled Tool Operators\" purpose=\"Keep the machine cycling, meet spec, and hand off clearly\" %}\nYou work at SilverBolt Precision Machining in Cell A3.\nYou report to Production Supervisor Maya Patel.\nYou partner with Quality Tech Luis Gomez.\n{% /role_snapshot %}\n\n{% spotlight title=\"Why this task matters\" eyebrow=\"Purpose first\" %}\nYou keep flow steady and safe.\nYou protect parts and tools.\nYou set up the next shift for success.\n{% /spotlight %}\n\n---\n\n## Key Terms You Use Today\n\n{% term_cards title=\"Job Terms\" %}\n- **MES** — Manufacturing Execution System. The screen where you record counts and stops.\n- **Andon** — The help signal for issues beyond your control.\n- **Tool life limit** — The planned change point for a tool, in minutes or parts.\n- **Downtime code** — The reason label you choose when the machine stops.\n- **Handoff checklist** — The list you complete to transfer the job at shift end.\n- **Priority** — The job order you follow when two tasks compete.\n- **Handoff** — The shift-to-shift transfer with notes, counts, and status.\n{% /term_cards %}\n\n## What You Do During the Run\n\nYou start the cycle and watch spindle load and chip flow.\nYou check the setup sheet for the **Tool life limit** numbers.\nYou record good parts, scrap, and stops in **MES**.\n\nYou segregate and tag any suspect parts.\nYou use **Andon** for repeat faults or leaks.\nYou keep the area clean and safe.\n\n{% day_flow title=\"A Typical 4-Hour Block\" %}\n1. 0:00 — Start cycle and watch load for 2 minutes.\n2. 0:15 — Record first 10 parts in MES.\n3. 1:30 — Replace Tool 3 at its 90-part life limit.\n4. 2:00 — Log a 10-minute jam with downtime code 104.\n5. 3:45 — Empty chip bin when it reaches 75% full.\n6. 4:00 — Update counts and prepare the handoff checklist.\n{% /day_flow %}\n\n{% stat label=\"Target parts per hour\" value=\"30\" trend=\"up\" /%}\n\n---\n\n## Example: Running OP10 and Handoff\n\nYou run OP10 for 3 hours on Machine A3-02.\nYou track 85 good parts and 3 scrap parts.\nYou keep coolant at 6% concentration.\n\n{% scenario_walkthrough title=\"Start, Monitor, and Record\" scenario=\"You run OP10, replace Tool 3, and prepare notes.\" %}\n1. Start cycle. Watch spindle load stay under 60% for the first 2 minutes.\n2. Check chip flow. Chips should evacuate every 20 seconds.\n3. Open MES. Record each part. Tap scrap when a defect appears.\n4. Replace Tool 3 at the Tool life limit. Confirm the 90-part limit on the setup sheet.\n5. If a jam lasts over 5 minutes, stop and log downtime code 104.\n{% /scenario_walkthrough %}\n\n{% callout type=\"info\" title=\"Escalate the right way\" %}\nUse **Andon** when faults repeat 3 times in 30 minutes, or you see a leak.\nDo not keep running with repeat faults.\nCall Production Supervisor Maya Patel after you trigger Andon.\n{% /callout %}\n\n## Clean, Restock, and Handoff\n\nClean during natural waits.\nWipe doors, clear chips, and stack finished totes.\nEmpty the chip bin when it is 75% full.\n\nOnly refill coolant with approval from Production Supervisor Maya Patel.\nSegregate suspect parts in a red tote and add a tag.\nPlace the tote on the Hold shelf.\n\nComplete the **Handoff checklist**.\nInclude counts, scrap, downtime codes, and last tool offsets used.\nKeep notes short and factual.\n\n{% do_dont title=\"Good Handoff Notes\" %}\n**Do:**\n- Write: \"A3-02 OP10. 85 good, 3 scrap. Jam 10 min, code 104. Tool 3 new.\"\n- Add last offsets: \"T3 wear -0.02 mm.\"\n- State any holds: \"1 red tote on Hold shelf.\"\n\n**Don't:**\n- Write long stories or feelings.\n- Skip downtime codes.\n- Leave suspect parts mixed with good parts.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"When do you replace Tool 3 in this run?\" %}\nYou replace Tool 3 at the 90-part Tool life limit.\n{% /checkpoint %}\n\n## Ask Yourself Before You Clock Out\n\n- Did you update **MES** with counts, scrap, and downtime codes?\n- Did you trigger **Andon** for repeat faults or leaks?\n- Did you finish the **Handoff checklist** with clear numbers?",
+              "description": "Day 1 handbook for CNC operators running steady production, tracking counts and downtime, and completing a clear handoff."
+            },
+            {
+              "type": "CHOICE",
+              "title": "CNC Operator: Safe, Accurate Runs — Quick Pop Quiz",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://screencloud.com/_next/image?url=https://images.prismic.io/screencloud/aIY_AlGsbswqTUdo_maufacturingdashboard1.jpg?auto=format,compress&w=3840&q=50",
+                        "label": "Target is 30 parts per hour."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://u38502865.p.clickup-attachments.com/u38502865/62da6868-3945-40b4-ab83-ecdea94c1719/KPI.png",
+                        "label": "Target is 20 parts per hour."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://www.magneticconcepts.com/Data/dailyproductionschedulewhiteboard1.jpg?AutoCrop=1&CropHeight=1200&CropWidth=1200&Height=1200&Padding=1&Quality=50&Resize=Auto&Revision=BD0&Timestamp=wkxsmW&Width=1200",
+                        "label": "Target is set by Shipping daily."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://cdn.prod.website-files.com/68c039af16041b843d671453/690b8ee7ddb8796571585895_Blog_Top6KPIs.avif",
+                        "label": "Target changes each hour automatically."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://screencloud.com/_next/image?url=https://images.prismic.io/screencloud/aIY_AlGsbswqTUdo_maufacturingdashboard1.jpg?auto=format,compress&w=3840&q=50",
+                        "label": "Target is 60 parts per hour."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://cncmakers.com/uploads/100665/Tool%20life%20management%20with%20CNC%20macro.jpg",
+                        "label": "Tool 3 life limit is 90 parts."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://www.machinemetrics.com/hs-fs/hubfs/BC%20Machining%20Short%20Form%20Case%20Study%20Meta%20Image*-1.png?width=750&name=BC%20Machining%20Short%20Form%20Case%20Study%20Meta%20Image*-1.png",
+                        "label": "Tool 3 life limit is 120 parts."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://jlcpcb.com//msgCustomerMessage/downloadMessageFile?fileUploadAccessId=01d560f783fc4ff28b8187231fe0bc68",
+                        "label": "You replace after failure, not at limit."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://www.caroneng.com/wp-content/uploads/Tool-RFID-Data_Caron-Engineering_Web.jpg",
+                        "label": "Quality sets tool life each hour."
+                      },
+                      {
+                        "id": "opt-2e",
+                        "image": "https://d2n4wb9orp1vta.cloudfront.net/cms/AllWorld_MediumRectangle_MMS.png;maxWidth=300;quality=90",
+                        "label": "Only Tool 1 has a life limit."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://oxmaint.com/industries/facility-management/manage-post-2k26/uploads/planned-maintenance-shutdown-strategy-for-facility-operations.png",
+                        "label": "Use downtime code 104 for a jam."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://deltawye.com/wp-content/uploads/2026/01/Industrial-electrical-panel-upgrade.jpg",
+                        "label": "Use downtime code 220 for a jam."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://eilitetech.com/wp-content/uploads/2025/12/Common-VFD-Fault-Codes-and-Their-Meanings.png",
+                        "label": "Only Maintenance logs jam codes."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://eilitetech.com/wp-content/uploads/2026/01/Understanding-Variable-Frequency-Drive.png",
+                        "label": "You skip codes under 10 minutes."
+                      },
+                      {
+                        "id": "opt-3e",
+                        "image": "https://eilitetech.com/wp-content/uploads/2025/12/Introduction-to-Variable-Frequency-Drive-VFD.png",
+                        "label": "Use 104 only for leaks."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Read each question. Pick the exact match."
+              },
+              "description": "You check key facts. You build confidence. You show you are ready."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Actions: During the Run vs End-of-Shift Handoff",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_run",
+                    "name": "During the run",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E7F6EF",
+                    "borderColor": "#0B6E4F",
+                    "description": "Actions you do while the machine is cycling and you track production."
+                  },
+                  {
+                    "id": "bin_handoff",
+                    "name": "End-of-shift handoff",
+                    "color": "#1F4E79",
+                    "bgColor": "#EAF2FB",
+                    "borderColor": "#1F4E79",
+                    "description": "Actions you complete at shift end to transfer the job."
+                  },
+                  {
+                    "id": "bin_bestfit",
+                    "name": "Best fit",
+                    "color": "#6B6B6B",
+                    "bgColor": "#F4F4F4",
+                    "borderColor": "#6B6B6B",
+                    "description": "Use only if you feel unsure. Then re-check the panel and move it."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_mes_counts",
+                    "name": "Record good parts, scrap, and stops in **MES**",
+                    "binId": "bin_run",
+                    "image": "https://www.northwindts.com/wp-content/uploads/2023/10/MES-Bakery-Dashboard-Mixer.png"
+                  },
+                  {
+                    "id": "item_downtime_104",
+                    "name": "Log a jam with downtime code 104",
+                    "binId": "bin_run",
+                    "image": "https://jochamp.com/wp-content/uploads/2024/08/Control-Quality-Jam-Manufacturing-Process.png"
+                  },
+                  {
+                    "id": "item_tool3_limit",
+                    "name": "Replace Tool 3 at the 90-part **Tool life limit**",
+                    "binId": "bin_run",
+                    "image": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/5if1cT2luope2ryJJ2odeq/en-US/nx-cad-cam-3-axis-milling-b-tc-1200x600.jpg?auto=format,compress&fit=crop&crop=faces,edges&w=1280&h=720&q=60"
+                  },
+                  {
+                    "id": "item_andon_repeat",
+                    "name": "Use **Andon** for repeat faults or leaks",
+                    "binId": "bin_run",
+                    "image": "https://www.versacall.com/wp-content/uploads/2026/02/Andon-systems-in-manufacturing.webp"
+                  },
+                  {
+                    "id": "item_chip_bin_75",
+                    "name": "Empty the chip bin at 75% full",
+                    "binId": "bin_run",
+                    "image": "https://m.media-amazon.com/images/I/91ZlBByhm8L.jpg"
+                  },
+                  {
+                    "id": "item_handoff_checklist",
+                    "name": "Complete the **Handoff checklist** with counts, codes, and last offsets used",
+                    "binId": "bin_handoff",
+                    "image": "https://www.intouch-quality.com/hs-fs/hubfs/img/post_body_images/david%20performing%20the%20carton%20drop%20test_SM.jpg?width=300&name=david%20performing%20the%20carton%20drop%20test_SM.jpg"
+                  },
+                  {
+                    "id": "item_suspect_red_tote",
+                    "name": "Segregate suspect parts in a red tote and add a tag",
+                    "binId": "bin_run",
+                    "image": "https://assets.wfcdn.com/im/83213279/resize-h400-w400^compr-r85/1812/181243670/Sterilite+Durable+Rugged+Industrial+Tote+with+Red+Latches.jpg"
+                  },
+                  {
+                    "id": "task-3-item-8",
+                    "name": "Keep cycle health steady.",
+                    "binId": "bin_handoff",
+                    "image": "Downtime reason code screen"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit sorting",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "Drag items into bins to continue."
+                },
+                "helpTip": "Tip: Use the description panel. Match exact terms to the right time."
+              },
+              "description": "You keep flow steady. You sort actions into the right time. You build confidence for a clear handoff."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "CNC Operator: Safe, Accurate Runs — Practice Conversation",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner makes a clear attempt on each item."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_counts",
+                    "weight": 1,
+                    "description": "Mentions totals and uses downtime code 104 for a jam."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "tool_life",
+                    "weight": 1,
+                    "description": "Says Tool 3 was replaced at 90 parts."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "quality_handling",
+                    "weight": 1,
+                    "description": "Says suspect parts are in a red tote with a tag on the Hold shelf."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "handoff_offsets",
+                    "weight": 1,
+                    "description": "States last offsets are included in the Handoff checklist."
+                  }
+                ],
+                "persona": {
+                  "name": "Incoming Operator",
+                  "role": "Incoming operator at shift change",
+                  "style": "Friendly, calm coworker. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer.",
+                  "voice": {
+                    "energy": "low",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, quick handoff for Cell A3. I start now. I need your short update.",
+                  "setting": "You are the outgoing CNC Operator in Cell A3 at SilverBolt Precision Machining. You report to Production Supervisor Maya Patel. You partner with Quality Tech Luis Gomez.",
+                  "summary": "Why: This keeps flow steady and safe. What: Share counts, any scrap, and one downtime code from **MES**. How: Say totals, the tool you changed, any suspect parts, and last offsets in the **Handoff checklist**."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State totals and a downtime code",
+                    "description": "State total good parts, scrap, and one downtime code from **MES**.",
+                    "completionSignal": "Great. I have the counts and the code."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State the replaced tool at life limit",
+                    "description": "State which tool you replaced at its **Tool life limit** of 90 parts.",
+                    "completionSignal": "Got it. Tool change noted."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Confirm suspect parts handling",
+                    "description": "State any suspect parts are segregated and tagged.",
+                    "completionSignal": "Thanks. Suspect parts are handled right."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Confirm last offsets recorded",
+                    "description": "State the last offsets used are in the **Handoff checklist**.",
+                    "completionSignal": "Perfect. Offsets are in the checklist."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Role-play a quick handoff at SilverBolt Precision Machining, Cell A3. You give a clear status so the incoming operator can start smoothly."
+            }
+          ],
+          "description": "You will run steady production, track counts and downtime, and hand off at shift end."
+        }
+      ],
+      "session": {
+        "goal": "Help you run a CNC part safely, meet spec, and report clearly.",
+        "name": "CNC Operator: Safe, Accurate Runs",
+        "role": "Computer Numerically Controlled Tool Operators",
+        "cluster": "Production & Manufacturing",
+        "description": "You will set up, run, and check a CNC job. You will read, recall, sort, and practice key steps."
+      }
+    }
+  }
+}

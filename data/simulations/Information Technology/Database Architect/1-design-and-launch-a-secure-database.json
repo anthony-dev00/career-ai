@@ -1,0 +1,1868 @@
+{
+  "cluster": "Information Technology",
+  "role": "Database Architect",
+  "variantIndex": 1,
+  "name": "Design and Launch a Secure Database",
+  "description": "You plan a schema, set access, and release a safe, fast database. You practice clear steps, simple checks, and calm talk with teammates.",
+  "goal": "Build confidence designing a basic schema, setting security, and planning a safe release.",
+  "hasImage": true,
+  "imageUrl": "https://assets.qwikresume.com/resume-samples/pdf/screenshots/lead-database-administrator-1586496399-pdf.jpg",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T17:56:23.666Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Create a clear logical model that supports app reads and writes.",
+        "name": "Plan the Data Model",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Design and Launch a Secure Database: Day 1 Orientation",
+            "markdown": "## Design and Launch a Secure Database: Day 1 Orientation\n\nWelcome to BlueStar Logistics Warehouse IT. You serve the app team today.\n\nYour role is Database Architect. You design data so the app stays fast and safe.\n\n{% role_snapshot title=\"Your Role\" role=\"Database Architect\" purpose=\"Design the data model for clear, fast, and safe app data\" %}\nYou work with Product Manager Maria Chen and DBA Lead David Ortiz.\nYou translate business words into tables and links.\nYou keep names clear and rules simple so others build with confidence.\n{% /role_snapshot %}\n\n---\n\n## Why this task matters\n\nThe Orders app must read and write data without errors.\nA clear model prevents duplicates and update issues.\nA shared plan also prevents rework and delays.\n\n{% term_cards title=\"Key Data Modeling Terms\" %}\n- **ERD** — Entity Relationship Diagram. A picture of tables and their links.\n- **Primary key** — A unique row ID. It never repeats in a table.\n- **Foreign key** — A link to another table. It enforces valid connections.\n- **3NF** — Third Normal Form. A rule to remove repeating groups and extra copies.\n- **Priority** — The order you do work. High priority tasks come first.\n- **Handoff** — A clear transfer of work. You give the next person what they need.\n- **Next step** — The very next action. It moves the plan forward.\n- **Database Architects** — People who design and govern data models and standards.\n{% /term_cards %}\n\n{% spotlight title=\"Your One-Sentence Goal\" eyebrow=\"Stay focused\" %}\nPlan the Data Model so the Orders app stores and finds data fast and safe.\n{% /spotlight %}\n\n## What you build today\n\nYou design a small Orders app with Users, Orders, and OrderItems.\nA User has many Orders. An Order has many OrderItems.\nEach table needs one primary key.\n\n- Users: user_id, name, email.\n- Orders: order_id, user_id, order_date, status.\n- OrderItems: order_item_id, order_id, product_id, quantity, item_price.\n\nYou store item_price on OrderItems to keep price history.\nYou do not store the same data in two tables.\nYou name tables and columns with clear, consistent words.\n\n{% stat label=\"Entities today\" value=\"3\" /%} {% stat label=\"Keys to choose\" value=\"3\" /%} {% stat label=\"Index targets\" value=\"2+\" /%} {% stat label=\"Draft ERD time\" value=\"20 min\" /%}\n\n---\n\n## How the work flows\n\n{% day_flow title=\"A Typical 4-Hour Design Block\" %}\n1. 09:00 — Define the business goal in 1 sentence.\n2. 09:15 — List entities and main attributes.\n3. 10:00 — Choose a primary key for each table.\n4. 10:20 — Define relationships with foreign keys.\n5. 10:40 — Apply 3NF where it helps clarity.\n6. 11:00 — Note common queries to guide indexes.\n7. 11:20 — Draw a simple ERD to share.\n8. 11:40 — Write a short data dictionary.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Indexing tip\" %}\nIndex frequent filter columns. For example, Orders.user_id and Orders.order_date.\nStart with 2 indexes and measure reads after release.\n{% /callout %}\n\n{% scenario_walkthrough title=\"Design the Data Model\" scenario=\"Small Orders app with Users, Orders, and OrderItems\" %}\n1. Write the business goal: \"Track Users, Orders, and OrderItems for fast, safe reads and writes.\"\n2. List entities and attributes. Add item_price on OrderItems for history.\n3. Pick keys. Use order_id, user_id, and order_item_id as primary keys.\n4. Define links. Orders.user_id is a foreign key to Users.user_id. OrderItems.order_id is a foreign key to Orders.order_id.\n5. Normalize with 3NF. Remove repeating groups and extra copies of data.\n{% /scenario_walkthrough %}\n\n### Example\n\nMaria Chen asks for today’s priority in 1 sentence.\nYou say: \"Design clear keys and links for Users, Orders, and OrderItems.\"\nYou write it at the top of the ERD.\n\n### Decisions you make\n\nChoose stable primary keys. Use a surrogate key if no natural key is stable.\nPlan simple indexes for the most common queries.\nDocument decisions in plain words.\n\n{% do_dont title=\"Modeling Habits\" %}\n**Do:**\n- Use one primary key per table.\n- Use foreign keys to enforce links.\n- Apply 3NF to avoid duplicates.\n- Write the ERD before you write DDL.\n\n**Don't:**\n- Store the same data in two tables.\n- Skip indexes on frequent filters.\n- Change names mid-project.\n- Release without a data dictionary.\n{% /do_dont %}\n\n## Ask: Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What column stores price history for each ordered item?\" %}\nThink about the OrderItems table.\n{% /checkpoint %}\n\n{% callout type=\"warning\" title=\"Safe release reminder\" %}\nSchedule a release window of 60 minutes. Share a backout plan with David Ortiz 24 hours before.\n{% /callout %}\n\n{% cta href=\"#next-section\" label=\"Next: Sketch the ERD\" /%}",
+            "description": "Day 1 Handbook for Database Architects at BlueStar Logistics Warehouse IT. Learn the goal, terms, workflow, and a clear step-by-step to plan the data model for a small Orders app. Includes roles, decisions, numbers, and"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Quick Pop Quiz: Plan the Data Model",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://conceptboard.com/app/uploads/resized/2025/06/project_management_teams_working_hybrid_1536x1500px-100x0-c-center.jpg",
+                      "label": "Workplace is BlueStar Logistics Warehouse IT."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://images.ctfassets.net/73b3jhb6il6n/3tJTuaLcy8KL9kZpDDIMn8/2e5df5f02bf9ff42efb3a196470fc663/image-1__1_.png",
+                      "label": "Workplace is GreenField Banking HQ."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://standuply.com/blog/wp-content/uploads/2022/01/21248463-1.jpg",
+                      "label": "Workplace is a hospital ER."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://dijitalfarm.com/wp-content/uploads/2023/03/admin-ajax.php-17.jpeg",
+                      "label": "Workplace is a retail store floor."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://www.freshbooks.com/_next/image?url=https://www.freshbooks.com/media/2025/10/how-purchase-orders-work.jpg&w=1080&q=75",
+                      "label": "You store item_price on OrderItems."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://learnsql.com/blog/sql-joins/01-sql-joins-initial-tables.png",
+                      "label": "You store item_price on Orders."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://p7.hiclipart.com/preview/891/821/76/database-server-computer-icons-clip-art-sql-server-save-icon-format-thumbnail.jpg",
+                      "label": "You store item_price on Users."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://codingsight.com/wp-content/uploads/2020/10/image-97.png",
+                      "label": "You keep price history in a separate Prices table."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://dbschema.com/blog/tutorials/what-is-a-foreign-key/foreign-key-relationship.png",
+                      "label": "Orders.user_id links to Users.user_id."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://docs.cloud.google.com/static/spanner/docs/images/foreign-keys-example.svg",
+                      "label": "Orders.user_id links to OrderItems.order_id."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://learnsql.com/blog/why-use-primary-key-foreign-key/3.png",
+                      "label": "Orders.email links to Users.email."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://blog.devart.com/wp-content/uploads/2024/04/table.png",
+                      "label": "Users.user_id links to Orders.order_date."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You got this. Read the question. Match the exact fact you saw."
+            },
+            "description": "You check key facts from the Day 1 Orientation. Read each item. Pick the one correct answer. You can look at the side panel anytime."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Columns: Primary keys vs Foreign keys",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_pk",
+                  "name": "Primary keys",
+                  "color": "#0B5FFF",
+                  "bgColor": "#E7F0FF",
+                  "borderColor": "#0B5FFF",
+                  "description": "A **Primary key** means a unique row ID that never repeats."
+                },
+                {
+                  "id": "bin_fk",
+                  "name": "Foreign keys",
+                  "color": "#10B981",
+                  "bgColor": "#E9FBF3",
+                  "borderColor": "#10B981",
+                  "description": "A **Foreign key** means a link to another table that enforces a valid connection."
+                },
+                {
+                  "id": "bin_bestfit",
+                  "name": "Best fit: not a key",
+                  "color": "#A855F7",
+                  "bgColor": "#F5ECFF",
+                  "borderColor": "#A855F7",
+                  "description": "Columns that are not keys. They hold details like dates or prices."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_order_id",
+                  "name": "order_id",
+                  "binId": "bin_pk",
+                  "image": "https://synder.com/blog/wp-content/uploads/sites/5/2023/05/how_purchase_orders_work-1024x668.png"
+                },
+                {
+                  "id": "item_user_id",
+                  "name": "user_id",
+                  "binId": "bin_fk",
+                  "image": "https://usersinsights.com/wp/wp-content/uploads/2018/04/wordpress-user-meta-database-table.png"
+                },
+                {
+                  "id": "item_order_item_id",
+                  "name": "order_item_id",
+                  "binId": "bin_pk",
+                  "image": "https://us1.discourse-cdn.com/flex020/uploads/codewithmosh/optimized/2X/5/5e9a92b89f93e43b356b94ce8206191580876611_2_690x306.jpeg"
+                },
+                {
+                  "id": "item_orderitems_order_id",
+                  "name": "OrderItems.order_id",
+                  "binId": "bin_fk",
+                  "image": "https://blog.devart.com/wp-content/uploads/2024/04/mysql-foreign-keys-1.png"
+                },
+                {
+                  "id": "item_orders_user_id",
+                  "name": "Orders.user_id",
+                  "binId": "bin_fk",
+                  "image": "https://blog.devart.com/wp-content/uploads/2024/04/mysql-foreign-keys-1.png"
+                },
+                {
+                  "id": "item_order_date",
+                  "name": "order_date",
+                  "binId": "bin_bestfit",
+                  "image": "https://www.w3resource.com/w3r_images/sql-exercise-formatting-output-result-5.gif"
+                },
+                {
+                  "id": "item_item_price",
+                  "name": "item_price",
+                  "binId": "bin_bestfit",
+                  "image": "https://us1.discourse-cdn.com/flex020/uploads/codewithmosh/optimized/2X/5/5e9a92b89f93e43b356b94ce8206191580876611_2_690x306.jpeg"
+                },
+                {
+                  "id": "task-1-item-8",
+                  "name": "Keep names clear and consistent.",
+                  "binId": "bin_fk",
+                  "image": "database primary key diagram"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each column to the right bin",
+                "emptyStateMessage": "Start sorting. You got this."
+              },
+              "helpTip": "You use the description panel. Match each column to its bin. Aim for clear, simple choices."
+            },
+            "description": "You sort real column names from the Orders app. This builds your schema confidence."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice Chat: Plan the Data Model",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner responds and adjusts with gentle prompts."
+                },
+                {
+                  "id": "r2",
+                  "key": "pk",
+                  "weight": 1,
+                  "description": "States one primary key per table as a rule."
+                },
+                {
+                  "id": "r3",
+                  "key": "fk",
+                  "weight": 1,
+                  "description": "Says Orders.user_id → Users.user_id and OrderItems.order_id → Orders.order_id."
+                },
+                {
+                  "id": "r4",
+                  "key": "3nf",
+                  "weight": 1,
+                  "description": "Says 3NF removes repeating groups and extra copies."
+                },
+                {
+                  "id": "r5",
+                  "key": "index",
+                  "weight": 1,
+                  "description": "Names Orders.user_id or Orders.order_date as an index target."
+                }
+              ],
+              "persona": {
+                "name": "David Ortiz",
+                "role": "DBA Lead",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per step.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey. Quick review before we share the **ERD**. I will ask about keys, links, and one index.",
+                "setting": "Design review for the Orders app with Product Manager Maria Chen and DBA Lead David Ortiz.",
+                "summary": "You are the Database Architect for BlueStar Logistics Warehouse IT. The Orders app has Users, Orders, and OrderItems. Each table has one **Primary key**. **Foreign key** links enforce valid connections. You apply **3NF** to remove repeating groups and extra copies. You index Orders.user_id and Orders.order_date."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State one primary key per table",
+                  "description": "Say that each table has one primary key.",
+                  "completionSignal": "Learner states: Each table has one primary key."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Name the two foreign keys",
+                  "description": "Name Orders.user_id to Users.user_id and OrderItems.order_id to Orders.order_id.",
+                  "completionSignal": "Learner states both foreign keys correctly."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Explain 3NF purpose",
+                  "description": "Explain that **3NF** removes repeating groups and extra copies.",
+                  "completionSignal": "Learner states the 3NF rule in plain words."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Name one index",
+                  "description": "Name an index on Orders.user_id or Orders.order_date.",
+                  "completionSignal": "Learner names either index target."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Friendly coaching chat for Database Architects at BlueStar Logistics Warehouse IT. You recall key facts about the Orders app data model."
+          }
+        ],
+        "description": "You design entities, keys, and relationships for a small app. You keep it simple, fast, and clear."
+      },
+      {
+        "goal": "Define simple, safe access and protection for the model you built.",
+        "name": "Secure Access and Data",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Design and Launch a Secure Database — Secure Access and Data",
+            "markdown": "## Welcome to Secure Access and Data at Riverbend Retail\n\nYou work as a Database Architect at Riverbend Retail.\nYou protect customer data and keep the Orders app fast.\nYour choices set safe rules for who sees and changes data.\n\n{% role_snapshot title=\"Your Role\" role=\"Database Architect\" purpose=\"Design safe access and protect sensitive data\" %}\nYou report to Security Lead Priya Nair.\nYou partner with DevOps Engineer Marcus Lee.\nYou focus on simple rules that teams can follow.\n{% /role_snapshot %}\n\n---\n\n## Why this task matters\n\nYou prevent data leaks and mistakes.\nYou limit access using **least privilege** means minimum needed access.\nYou keep data safe with **encryption at rest** means stored data is encrypted and **encryption in transit** means network data is encrypted.\n\n{% stat label=\"Daily Orders\" value=\"1200\" trend=\"up\" /%}\n\nLarge numbers mean higher risk.\nClear rules lower that risk.\nYou use roles, not direct user grants.\n\n{% spotlight title=\"Main Goal\" eyebrow=\"Stay focused\" %}\nSecure Access and Data goal: Define simple access and protection for your model.\nYou keep sensitive columns safe and still support the app.\nYou follow one clear sequence from start to finish.\n{% /spotlight %}\n\n## Key terms\n\n{% term_cards title=\"Security Terms\" %}\n- **Least privilege** — Minimum needed access.\n- **Encryption at rest** — Stored data is encrypted.\n- **Encryption in transit** — Network data is encrypted.\n- **Masking** — Hiding part of a column.\n- **Database Architects** — People who design and guard data structures.\n- **Priority** — The most important task now.\n- **Handoff** — Passing clear notes to the next teammate.\n- **Next step** — The very next action in the sequence.\n{% /term_cards %}\n\n---\n\n## The Orders app and data classes\n\nYou secure the Orders app tables.\nYou protect user email and card token.\nYou classify each column as public, internal, or sensitive.\n\n- Public data is safe to share inside the company.\n- Internal data is for teams who need it to work.\n- Sensitive data needs strict control and logging.\n\nUser email is sensitive data.\nCard token is sensitive and must be masked for analysts.\nYou log every select on these columns.\n\n{% callout type=\"info\" title=\"Numbers you use today\" %}\n- App role needs read and write on 2 tables: Orders and OrderItems.\n- Analyst role reads 1 masked view with 10 columns.\n- You enforce TLS 1.2 or higher for network encryption.\n- You schedule access review every 90 days.\n{% /callout %}\n\n## A simple daily flow\n\n{% day_flow title=\"Morning checklist at 9:00 AM\" %}\n1. Confirm encryption at rest is enabled.\n2. Confirm require encryption in transit is on.\n3. Check audit logs for 20 random events.\n4. Review any failed logins in the last 24 hours.\n5. Note priorities and handoffs by 9:30 AM.\n{% /day_flow %}\n\n---\n\n## Step-by-step: Secure the Orders app\n\n{% scenario_walkthrough title=\"Protect emails and card tokens\" scenario=\"Allow safe reads for analysts and full access for the app\" %}\n1. Classify columns as public, internal, or sensitive.\n2. Create roles: app, analyst, and admin.\n3. Grant least privilege to each role.\n4. Enable encryption at rest and in transit.\n5. Mask sensitive columns for analysts.\n6. Log access to sensitive data.\n7. Schedule quarterly access reviews.\n{% /scenario_walkthrough %}\n\n### Role grants you set\n\n- App role: read and write on Orders and OrderItems.\n- Analyst role: read-only on a masked view.\n- Admin role: manage roles and grants, not use data.\n\n{% do_dont title=\"Keep rules simple\" %}\n**Do:**\n- Use roles, not direct user grants.\n- Log selects on sensitive columns.\n- Review access every 90 days.\n\n**Don't:**\n- Expose card token in raw tables to analysts.\n- Give write access to the analyst role.\n- Skip encryption settings.\n{% /do_dont %}\n\n## Example: Mask the card token\n\nYou create a view for analysts.\nYou mask the middle 8 digits of the card token.\nYou show only the last 4 digits.\n\nThis supports analysis without risk.\nIt keeps user trust.\nIt follows least privilege.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which role manages roles and grants, not data?\" %}\nAnswer this to confirm you understand roles.\n{% /checkpoint %}\n\n---\n\n## How decisions are made\n\nYou say the priority and the next step first.\nYou state the goal in one sentence.\nYou write a short handoff to Marcus Lee by 5:00 PM.\n\nYou double-check numbers.\nYou confirm 2 roles changed and 1 view updated.\nYou log the change ID for audits.\n\n{% cta href=\"#practice\" label=\"Continue to practice steps\" /%}",
+            "description": "Day 1 Orientation Handbook page for Database Architects securing the Orders app at Riverbend Retail. Focus on least privilege, roles, encryption, masking, logging, and reviews. Includes clear steps, examples, and a quick"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz — Secure Access and Data",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://images.peopleimages.com/picture/202304/2684876-business-woman-portrait-smile-and-leadership-for-meeting-planning-or-teamwork-collaboration-at-the-office.-happy-and-confident-female-leader-or-manager-smiling-with-arms-crossed-for-team-management-fit_148_148.jpg",
+                      "label": "Priya Nair is your manager."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://images.unsplash.com/photo-1758630737361-ca7532fb5e7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHx0ZWFtJTIwbGVhZGVyJTIwcG9ydHJhaXQlMjBpbGx1c3RyYXRpb24lMjBidXNpbmVzcyUyMHdvcmtwbGFjZXxlbnwwfHx8fDE3NzI5MTQzNTR8MA&ixlib=rb-4.1.0&q=80&w=400",
+                      "label": "Marcus Lee is your manager."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://moldstud.com/_next/image?url=https://moldstud.com/uploads/images/how-to-implement-role-based-access-control-in-databases-a-step-by-step.webp?w=1216&h=912&w=3840&q=75",
+                      "label": "You give direct user grants."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://cdnwebsite.databox.com/wp-content/uploads/2023/11/30094738/HS-for-CS-1000x554.png",
+                      "label": "Analyst writes to Orders."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://cdn.prod.website-files.com/676a9690ef4ec151a69571ff/67997cadf9ba1b7ef79ee440_45531.avif",
+                      "label": "Daily Orders is 300."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://p7.hiclipart.com/preview/891/821/76/database-server-computer-icons-clip-art-sql-server-save-icon-format-thumbnail.jpg",
+                      "label": "Mask the card token for analysts."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://img.icons8.com/external-outline-black-m-oki-orlando/1200/external-null-database-outline-outline-black-m-oki-orlando.jpg",
+                      "label": "Show full card token to analysts."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://images.examples.com/wp-content/uploads/2018/08/How-to-Write-a-Data-Analysis-Report.png",
+                      "label": "User email is public data."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://cdnwebsite.databox.com/wp-content/uploads/2023/11/30094738/HS-for-CS-1000x554.png",
+                      "label": "Analyst role edits OrderItems."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://www.cybertec-postgresql.com/wp-content/uploads/2024/02/Blogbild_Screenshot-mit-Logo_Zeichenflache-1-1-scaled.jpg",
+                      "label": "Mask the shipping city for all users."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://moldstud.com/uploads/images/how-to-implement-role-based-access-control-in-databases-a-step-by-step-rf6bto3c.webp",
+                      "label": "App role reads and writes Orders."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://icon-library.com/images/null-icon/null-icon-21.jpg",
+                      "label": "App role is read-only on Orders."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://cdn.iconscout.com/icon/premium/png-256-thumb/work-10332149-8421617.png?f=webp&w=128",
+                      "label": "Admin role edits data rows."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://help.uillinois.edu/TDPortal/Images/Viewer?fileName=8d6fc4ac-afbb-4b66-a0c2-15f841d1aed6.png",
+                      "label": "Give users direct grants."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://cdnwebsite.databox.com/wp-content/uploads/2023/11/30094738/HS-for-CS-1000x554.png",
+                      "label": "Analyst writes monthly summaries."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Look for exact words from the page."
+            },
+            "description": "You check quick facts from the handbook. You use simple recall. You build confidence with clear wins."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Orders App Columns: Sensitive or Non-sensitive",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_sensitive",
+                  "name": "Sensitive columns",
+                  "color": "#8B1E3F",
+                  "bgColor": "#FDECEF",
+                  "borderColor": "#E5AEC2",
+                  "description": "These columns need strict control, masking, logging, and tight access."
+                },
+                {
+                  "id": "bin_nonsensitive",
+                  "name": "Non-sensitive columns",
+                  "color": "#1E6F5C",
+                  "bgColor": "#E9F7F1",
+                  "borderColor": "#A9DCCB",
+                  "description": "These columns do not need masking and have standard access."
+                },
+                {
+                  "id": "bin_bestfit",
+                  "name": "Best fit",
+                  "color": "#2E5AAC",
+                  "bgColor": "#EAF1FE",
+                  "borderColor": "#B9CDFB",
+                  "description": "You choose the best fit if a column is not listed above."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_user_email",
+                  "name": "User email",
+                  "binId": "bin_sensitive",
+                  "image": "https://cdn.extendoffice.com/images/stories/doc-outlook/doc-mark-email-as-private/doc-mark-email-as-private-4.1.png"
+                },
+                {
+                  "id": "item_card_token",
+                  "name": "Card token",
+                  "binId": "bin_sensitive",
+                  "image": "https://cdn.prod.website-files.com/61b258bb599d1716501d9290/653aa9aeb53e57ba8fa82e32_Mask%20Credit%20card%20number_Banner_20-10-23.webp"
+                },
+                {
+                  "id": "item_orders_table_name",
+                  "name": "Orders table name",
+                  "binId": "bin_nonsensitive",
+                  "image": "https://images.ctfassets.net/00voh0j35590/174aQuVktxmYMgoEP4sUsj/adb42dd2494ef66edcab3a4286d2b1af/database-schema-example-diagram.jpg"
+                },
+                {
+                  "id": "item_orderitems_table_name",
+                  "name": "OrderItems table name",
+                  "binId": "bin_nonsensitive",
+                  "image": "https://www.ovaledge.com/hs-fs/hubfs/Best%20practices%20learned%20from%20real%20data%20dictionary%20examples.png?width=1024&height=569&name=Best%20practices%20learned%20from%20real%20data%20dictionary%20examples.png"
+                },
+                {
+                  "id": "item_masked_view_column_last4",
+                  "name": "Masked view last 4 digits",
+                  "binId": "bin_nonsensitive",
+                  "image": "https://solidgate.com/_next/image/?url=https://fa7cda2cubg8rqr9.public.blob.vercel-storage.com/Payment_tokenization_2554725f2d.png&w=3840&q=100"
+                },
+                {
+                  "id": "item_select_logs_on_sensitive",
+                  "name": "Select logs on sensitive columns",
+                  "binId": "bin_bestfit",
+                  "image": "https://cdn.iconscout.com/icon/premium/png-256-thumb/duplicate-data-storage-icon-svg-download-png-3822756.png?f=webp&w=128"
+                },
+                {
+                  "id": "task-2-item-7",
+                  "name": "Follow least privilege.",
+                  "binId": "bin_sensitive",
+                  "image": "role-based access control diagram"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Use roles, not direct user grants.",
+                  "binId": "bin_nonsensitive",
+                  "image": "database encryption at rest icon"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each column into the right bin.",
+                "emptyStateMessage": "Drag items into bins to begin."
+              },
+              "helpTip": "You keep data safe. Sort each column. Aim for least privilege."
+            },
+            "description": "You protect data. You sort columns. You practice clear choices."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice: Secure Access and Data — Quick Role Play",
+            "content": {
+              "limits": {
+                "maxTurns": 16,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Responds to each coach prompt within 2-3 turns."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_terms",
+                  "weight": 1,
+                  "description": "Says the exact terms: **least privilege**, **masking**, **encryption at rest**, **encryption in transit**."
+                },
+                {
+                  "id": "r3",
+                  "key": "accuracy_facts",
+                  "weight": 1,
+                  "description": "Names user email and card token as sensitive. Mentions masked view for analysts. Confirms both encryption types."
+                },
+                {
+                  "id": "r4",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Uses short sentences. Stays on one idea per turn."
+                }
+              ],
+              "persona": {
+                "name": "Database Architect",
+                "role": "Database Architect at Riverbend Retail",
+                "style": "Warm and calm. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps and repeat key terms.",
+                "voice": {
+                  "energy": "low",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "SAz9YHcvj6GT2YYXdXww"
+                }
+              },
+              "briefing": {
+                "opening": "Hey team. Quick sync on access and protection for the Orders app.",
+                "setting": "You are the Database Architect. The analyst and app developer ask what they can access and how sensitive data is protected.",
+                "summary": "You explain the access plan. You state **least privilege** means minimum needed access. You list sensitive columns. You explain **masking** means hiding part of a column for analysts. You confirm **encryption at rest** and **encryption in transit**."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State least privilege as the rule.",
+                  "description": "Say that **least privilege** means minimum needed access.",
+                  "completionSignal": "Learner states the term and meaning."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Name which columns are sensitive.",
+                  "description": "Say user email is sensitive. Say card token is sensitive.",
+                  "completionSignal": "Learner names user email and card token as sensitive."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Explain masking for the analyst role.",
+                  "description": "Say the analyst role reads a masked view where the card token is masked.",
+                  "completionSignal": "Learner mentions masked view and masked card token for analysts."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Confirm encryption at rest and in transit.",
+                  "description": "Say storage uses **encryption at rest**. Say all connections require **encryption in transit**.",
+                  "completionSignal": "Learner confirms both encryption types are required."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Friendly coaching chat to recall key facts about roles, least privilege, masking, and encryption for the Orders app at Riverbend Retail."
+          }
+        ],
+        "description": "You plan roles, least privilege, and encryption. You protect user and order data."
+      },
+      {
+        "goal": "Create a simple, safe release plan for schema changes.",
+        "name": "Plan a Safe Release",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Plan a Safe Release at NorthBridge Retail",
+            "markdown": "## Plan a Safe Release at NorthBridge Retail\n\n{% role_snapshot title=\"Your Role\" role=\"Database Architect\" purpose=\"Design secure schemas and release changes safely\" %}\nYou work at NorthBridge Retail. You help the team keep data fast and safe.\nYou report to Team Lead Priya Nandakumar. You partner with Dev Manager Carlos Rivera.\n{% /role_snapshot %}\n\nThis page helps you plan a safe release. You protect uptime and data.\nYou follow clear steps. You keep a calm, steady process.\n\n{% stat label=\"Goal Today\" value=\"Create a safe release plan\" trend=\"up\" /%}\n\n---\n\n## Why this matters\n\nA safe release prevents downtime. Customers can shop without errors.\nYou reduce risk by planning, testing, and watching results.\nYou always keep a way to undo.\n\n**Backward compatible** means old code still works. New changes do not break it.\n**Rollback** means undo a change safely. You return the database to the last good state.\n**RTO** means time to restore service. You set a target like 15 minutes.\n**RPO** means data you can lose. You set a limit like 5 minutes.\n\n{% callout type=\"info\" title=\"Key rule\" %}\nPlan a Safe Release follows a clear sequence. Do not skip steps.\nHave a go/no-go checkpoint before deploy. Stop and rollback if checks fail.\n{% /callout %}\n\n## Your shift moment: add an index and a column\n\nYou update the Orders table. You add a new index and a column.\nYou must keep the app working during the change.\nThe app makes about 85 Orders reads per minute.\n\n- Add a non-blocking index on Orders(user_id, created_at).\n- Add a nullable column shipped_at with a default of NULL.\n\n{% term_cards title=\"Key Terms\" %}\n- **Database Architects** — People who plan schemas and safe releases.\n- **priority** — The order you do work, based on risk and value.\n- **handoff** — A clear summary when you pass work to the next person.\n- **next step** — The very next action you take.\n- **POS** — Point of Sale. The screen where you ring up orders.\n{% /term_cards %}\n\n## How work flows\n\nYou write, test, schedule, release, verify, monitor, and document.\nYou use the staging database first. You run checks before and after.\nYou notify teams 24 hours before the window.\n\n{% day_flow title=\"A Typical Release Window\" %}\n1. 18:00 — Start change freeze. Confirm backup settings.\n2. 19:00 — Take a full backup. Record the size in GB.\n3. 19:10 — Run migration in staging. Run read and write tests.\n4. 20:00 — Go/No-Go with Priya Nandakumar and Carlos Rivera.\n5. 20:05 — Deploy to production. Run health checks for 10 minutes.\n6. 20:20 — Monitor errors and latency. Watch p95 under 300 ms.\n7. 21:00 — Document results. Update ERD and change log.\n{% /day_flow %}\n\n{% scenario_walkthrough title=\"Safe Release Procedure\" scenario=\"Add an index and a column to Orders without breaking the app\" %}\n1. Write backward-compatible DDL. Use CREATE INDEX CONCURRENTLY and add a nullable column.\n2. Create a rollback script. DROP the index and remove the column safely.\n3. Test in staging. Run selects and inserts for 200 rows.\n4. Schedule the release window. Send notice 24 hours before 20:00.\n5. Back up before release. Confirm backup completes in under 10 minutes.\n6. Deploy, then verify. Check p95 latency under 300 ms and zero error spikes.\n7. Monitor for 30 minutes. Keep error rate under 1%.\n8. Document results. Update ERD and add timings to the change log.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"What to do / What NOT to do\" %}\n**Do:**\n- Use backward-compatible DDL first.\n- Prepare a tested rollback script.\n- Notify teams and set a go/no-go.\n\n**Don't:**\n- Block writes during business hours.\n- Skip the backup step.\n- Deploy without health checks.\n{% /do_dont %}\n\n## Decisions you make\n\nYou choose the **priority** for steps. Safety comes first.\nYou set **RTO** to 15 minutes and **RPO** to 5 minutes.\nYou choose the **next step** based on checks.\n\nYou plan the **handoff**. You write who owns after-care.\nYou write contact times: 20:00 to 21:00.\nYou store notes in the change log.\n\n{% checkpoint title=\"Quick Check\" prompt=\"When do you run health checks in the window above?\" %}\nLook at the timeline. Pick the minute mark shown.\n{% /checkpoint %}\n\n---\n\n## Example: clear handoff note\n\nFrom: Database Architect to On-Call DBA.\nWindow: 20:00-21:00. RTO 15 minutes. RPO 5 minutes.\nNext step if errors rise above 1% for 5 minutes: rollback.",
+            "description": "Day 1 Orientation Handbook page for Database Architects: plan migrations, tests, backups, verification, monitoring, and rollback with clear steps, simple checks, and calm team communication."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Quick Pop Quiz: Plan a Safe Release",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://assets.iwgplc.com/image/upload/c_fill,f_auto,q_auto,w_768,h_325,g_auto:subject//v1756298340/WebsiteImagery/Gallery/HO_6.jpg",
+                      "label": "You work at NorthBridge Retail."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://assets.iwgplc.com/image/upload/c_fill,f_auto,q_auto,w_768,h_400,g_auto:subject//v1756295306/WebsiteImagery/Gallery/FFO_11.jpg",
+                      "label": "You work at SouthBridge Market."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://cdn.prod.website-files.com/636bbf9c519296f08f480299/65bc10f5aaf58d8af25c0dbd_blog%20-%20inline%201%20-%20best%20practices%20for%20tech%20office%20design.webp",
+                      "label": "You test the POS screens."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://cdn.iconscout.com/icon/premium/png-256-thumb/duplicate-folder-icon-svg-download-png-11051615.png",
+                      "label": "You deploy without a backup."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://trackjs.com/assets/images/blog/2023/frontend-error-monitoring-tools/sentry.png",
+                      "label": "You skip health checks."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://www.groovypost.com/wp-content/uploads/2021/04/clock-calendar-schedule-featured.jpg",
+                      "label": "Go/No-Go happens at 20:00."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://officesnapshots.com/wp-content/uploads/2020/07/clockwork-time-coworking-offices-st-petersburg-6-700x525.jpg",
+                      "label": "Go/No-Go happens at 18:00."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://stackify.com/wp-content/uploads/2018/03/monitoring-error-rates-1.png",
+                      "label": "Health checks run 5 minutes total."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://i0.wp.com/office365itpros.com/wp-content/uploads/2019/04/Outlook-End-Meeting-Early-Option.jpg?resize=838,683&ssl=1",
+                      "label": "Teams get notice 2 hours before."
+                    },
+                    {
+                      "id": "opt-2e",
+                      "image": "https://officesnapshots.com/wp-content/uploads/2020/07/clockwork-time-coworking-offices-st-petersburg-700x467.jpg",
+                      "label": "Deploy starts at 20:30."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://www.techtarget.com/rms/onlineimages/disaster_recovery-rto_rpo_explained_mobile.png",
+                      "label": "RTO target is 15 minutes."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://infrascale.wpenginepowered.com/wp-content/uploads/Infrascale_Understanding_RPO-1-1030x579.png",
+                      "label": "RTO means data you can lose."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://cdn.iconscout.com/icon/premium/png-256-thumb/copy-data-icon-svg-download-png-1834692.png",
+                      "label": "Rollback means keep the change."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://www.groovypost.com/wp-content/uploads/2021/04/clock-calendar-schedule-featured.jpg",
+                      "label": "Notify teams 24 minutes before."
+                    },
+                    {
+                      "id": "opt-3e",
+                      "image": "https://www.nops.io/wp-content/uploads/2023/03/AppDynamics-Cloud-Observability-and-Application-Performance-Management.png",
+                      "label": "Test 2,000 rows in staging."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Read each fact. Pick the match."
+            },
+            "description": "You check simple facts from the page. You build confidence."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Plan a Safe Release: Sort the Steps",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_pre",
+                  "name": "Pre-release steps",
+                  "color": "#0B7285",
+                  "bgColor": "#E6FAFF",
+                  "borderColor": "#0B7285",
+                  "description": "Steps you do before the 20:00 deploy to reduce risk and get ready."
+                },
+                {
+                  "id": "bin_post",
+                  "name": "Post-release steps",
+                  "color": "#2B8A3E",
+                  "bgColor": "#E9F7EF",
+                  "borderColor": "#2B8A3E",
+                  "description": "Steps you do after 20:00 deploy to verify, monitor, and wrap up."
+                },
+                {
+                  "id": "bin_bestfit",
+                  "name": "Best fit",
+                  "color": "#8E44AD",
+                  "bgColor": "#F5E6FF",
+                  "borderColor": "#8E44AD",
+                  "description": "Use this only if you feel stuck. Then try again with support."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_backup_under_10",
+                  "name": "Take a full backup before release and confirm it completes in under 10 minutes.",
+                  "binId": "bin_pre",
+                  "image": "https://cdn.iconscout.com/icon/premium/png-256-thumb/database-mirroring-icon-svg-download-png-8940783.png?f=webp&w=128"
+                },
+                {
+                  "id": "item_notify_24h",
+                  "name": "Notify teams 24 hours before the 20:00 release window.",
+                  "binId": "bin_pre",
+                  "image": "https://burst.shopifycdn.com/photos/office-team-business-meeting.jpg?width=1000&format=pjpg&exif=0&iptc=0"
+                },
+                {
+                  "id": "item_test_staging_200",
+                  "name": "Test DDL and queries in staging with 200 rows before production.",
+                  "binId": "bin_pre",
+                  "image": "https://media.designrush.com/articles/741270/conversions/Staging-Environment-Software-Testing-in-Staging-Explained-details.jpg"
+                },
+                {
+                  "id": "item_go_nogo_2000",
+                  "name": "Have a go/no-go checkpoint at 20:00 before deploy.",
+                  "binId": "bin_pre",
+                  "image": "https://mpugwp.wpengine.com/wp-content/uploads/2024/06/project-phase-gates-1024x580.png"
+                },
+                {
+                  "id": "item_health_checks_2005",
+                  "name": "Run health checks for 10 minutes starting at 20:05.",
+                  "binId": "bin_post",
+                  "image": "https://www.nops.io/wp-content/uploads/2023/03/AppDynamics-Cloud-Observability-and-Application-Performance-Management.png"
+                },
+                {
+                  "id": "item_monitor_p95_err",
+                  "name": "Monitor for 30 minutes and keep error rate under 1%. Watch p95 under 300 ms.",
+                  "binId": "bin_post",
+                  "image": "https://www.manageengine.com/network-monitoring/faq/images/95th-percentile-graph.jpg"
+                },
+                {
+                  "id": "item_document_erd",
+                  "name": "Document results, update the ERD, and write timings in the change log.",
+                  "binId": "bin_post",
+                  "image": "https://www.softactivity.com/wp-content/uploads/webapp-dashboard-v12-338x208.jpg"
+                },
+                {
+                  "id": "task-3-item-8",
+                  "name": "Backward compatibility first.",
+                  "binId": "bin_post",
+                  "image": "blue green deployment concept database"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check My Sort",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items left to sort."
+              },
+              "helpTip": "You use facts from the page. You sort each step by when you do it."
+            },
+            "description": "You build a safe release plan. You sort steps before deploy and after deploy. You get quick practice and build confidence."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Practice Conversation: Plan a Safe Release",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Makes a clear attempt for each item. Short, direct lines."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy",
+                  "weight": 1,
+                  "description": "Uses numbers and rules from the description. No new facts."
+                },
+                {
+                  "id": "r3",
+                  "key": "correction",
+                  "weight": 1,
+                  "description": "Listens to cues like time or numbers. Then gives the correct item."
+                },
+                {
+                  "id": "r4",
+                  "key": "completion",
+                  "weight": 1,
+                  "description": "Shares the needed fact or action for each objective."
+                }
+              ],
+              "persona": {
+                "name": "Database Architect",
+                "role": "Database Architect at NorthBridge Retail",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use support-first wording: purpose, steps, goal. Keep sentences short. One idea per line.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey team, I will walk through the safe release. I will share backup, deploy, checks, and what we do if something fails.",
+                "setting": "A 20:00 release call with Team Lead Priya Nandakumar and Dev Manager Carlos Rivera. You state steps and checks from the plan.",
+                "summary": "You lead the release plan for NorthBridge Retail. You explain backup, a backward-compatible change, the rollback rule, and a post-release monitor check. Keep it clear and calm."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State backup happens before deploy.",
+                  "description": "Say that you take a full backup before release and confirm it completes in under 10 minutes.",
+                  "completionSignal": "Learner says: Take a full backup before release, under 10 minutes."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Name one backward-compatible change example.",
+                  "description": "Give one example from the plan: add a nullable column with default NULL, or CREATE INDEX CONCURRENTLY.",
+                  "completionSignal": "Learner says one example of a backward-compatible change from the scene."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State stop and rollback if checks fail.",
+                  "description": "Say the rule: stop and **Rollback** if checks fail during verification.",
+                  "completionSignal": "Learner states to stop and rollback if checks fail."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Explain one post-release monitor check.",
+                  "description": "Name one check: p95 latency under 300 ms, or error rate under 1%, or monitor for 30 minutes.",
+                  "completionSignal": "Learner states one specific monitor target or duration."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Role-play a short release call. You share the safe release plan and key checks. You use clear steps and simple words."
+          }
+        ],
+        "description": "You plan migrations, tests, and rollback. You protect uptime and data."
+      }
+    ],
+    "session": {
+      "goal": "Build confidence designing a basic schema, setting security, and planning a safe release.",
+      "name": "Design and Launch a Secure Database",
+      "role": "Database Architects",
+      "cluster": "Information Technology",
+      "description": "You plan a schema, set access, and release a safe, fast database. You practice clear steps, simple checks, and calm talk with teammates."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T17:56:23.666Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Create a clear logical model that supports app reads and writes.",
+          "name": "Plan the Data Model",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Design and Launch a Secure Database: Day 1 Orientation",
+              "markdown": "## Design and Launch a Secure Database: Day 1 Orientation\n\nWelcome to BlueStar Logistics Warehouse IT. You serve the app team today.\n\nYour role is Database Architect. You design data so the app stays fast and safe.\n\n{% role_snapshot title=\"Your Role\" role=\"Database Architect\" purpose=\"Design the data model for clear, fast, and safe app data\" %}\nYou work with Product Manager Maria Chen and DBA Lead David Ortiz.\nYou translate business words into tables and links.\nYou keep names clear and rules simple so others build with confidence.\n{% /role_snapshot %}\n\n---\n\n## Why this task matters\n\nThe Orders app must read and write data without errors.\nA clear model prevents duplicates and update issues.\nA shared plan also prevents rework and delays.\n\n{% term_cards title=\"Key Data Modeling Terms\" %}\n- **ERD** — Entity Relationship Diagram. A picture of tables and their links.\n- **Primary key** — A unique row ID. It never repeats in a table.\n- **Foreign key** — A link to another table. It enforces valid connections.\n- **3NF** — Third Normal Form. A rule to remove repeating groups and extra copies.\n- **Priority** — The order you do work. High priority tasks come first.\n- **Handoff** — A clear transfer of work. You give the next person what they need.\n- **Next step** — The very next action. It moves the plan forward.\n- **Database Architects** — People who design and govern data models and standards.\n{% /term_cards %}\n\n{% spotlight title=\"Your One-Sentence Goal\" eyebrow=\"Stay focused\" %}\nPlan the Data Model so the Orders app stores and finds data fast and safe.\n{% /spotlight %}\n\n## What you build today\n\nYou design a small Orders app with Users, Orders, and OrderItems.\nA User has many Orders. An Order has many OrderItems.\nEach table needs one primary key.\n\n- Users: user_id, name, email.\n- Orders: order_id, user_id, order_date, status.\n- OrderItems: order_item_id, order_id, product_id, quantity, item_price.\n\nYou store item_price on OrderItems to keep price history.\nYou do not store the same data in two tables.\nYou name tables and columns with clear, consistent words.\n\n{% stat label=\"Entities today\" value=\"3\" /%} {% stat label=\"Keys to choose\" value=\"3\" /%} {% stat label=\"Index targets\" value=\"2+\" /%} {% stat label=\"Draft ERD time\" value=\"20 min\" /%}\n\n---\n\n## How the work flows\n\n{% day_flow title=\"A Typical 4-Hour Design Block\" %}\n1. 09:00 — Define the business goal in 1 sentence.\n2. 09:15 — List entities and main attributes.\n3. 10:00 — Choose a primary key for each table.\n4. 10:20 — Define relationships with foreign keys.\n5. 10:40 — Apply 3NF where it helps clarity.\n6. 11:00 — Note common queries to guide indexes.\n7. 11:20 — Draw a simple ERD to share.\n8. 11:40 — Write a short data dictionary.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Indexing tip\" %}\nIndex frequent filter columns. For example, Orders.user_id and Orders.order_date.\nStart with 2 indexes and measure reads after release.\n{% /callout %}\n\n{% scenario_walkthrough title=\"Design the Data Model\" scenario=\"Small Orders app with Users, Orders, and OrderItems\" %}\n1. Write the business goal: \"Track Users, Orders, and OrderItems for fast, safe reads and writes.\"\n2. List entities and attributes. Add item_price on OrderItems for history.\n3. Pick keys. Use order_id, user_id, and order_item_id as primary keys.\n4. Define links. Orders.user_id is a foreign key to Users.user_id. OrderItems.order_id is a foreign key to Orders.order_id.\n5. Normalize with 3NF. Remove repeating groups and extra copies of data.\n{% /scenario_walkthrough %}\n\n### Example\n\nMaria Chen asks for today’s priority in 1 sentence.\nYou say: \"Design clear keys and links for Users, Orders, and OrderItems.\"\nYou write it at the top of the ERD.\n\n### Decisions you make\n\nChoose stable primary keys. Use a surrogate key if no natural key is stable.\nPlan simple indexes for the most common queries.\nDocument decisions in plain words.\n\n{% do_dont title=\"Modeling Habits\" %}\n**Do:**\n- Use one primary key per table.\n- Use foreign keys to enforce links.\n- Apply 3NF to avoid duplicates.\n- Write the ERD before you write DDL.\n\n**Don't:**\n- Store the same data in two tables.\n- Skip indexes on frequent filters.\n- Change names mid-project.\n- Release without a data dictionary.\n{% /do_dont %}\n\n## Ask: Quick Check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What column stores price history for each ordered item?\" %}\nThink about the OrderItems table.\n{% /checkpoint %}\n\n{% callout type=\"warning\" title=\"Safe release reminder\" %}\nSchedule a release window of 60 minutes. Share a backout plan with David Ortiz 24 hours before.\n{% /callout %}\n\n{% cta href=\"#next-section\" label=\"Next: Sketch the ERD\" /%}",
+              "description": "Day 1 Handbook for Database Architects at BlueStar Logistics Warehouse IT. Learn the goal, terms, workflow, and a clear step-by-step to plan the data model for a small Orders app. Includes roles, decisions, numbers, and"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Quick Pop Quiz: Plan the Data Model",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://conceptboard.com/app/uploads/resized/2025/06/project_management_teams_working_hybrid_1536x1500px-100x0-c-center.jpg",
+                        "label": "Workplace is BlueStar Logistics Warehouse IT."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://images.ctfassets.net/73b3jhb6il6n/3tJTuaLcy8KL9kZpDDIMn8/2e5df5f02bf9ff42efb3a196470fc663/image-1__1_.png",
+                        "label": "Workplace is GreenField Banking HQ."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://standuply.com/blog/wp-content/uploads/2022/01/21248463-1.jpg",
+                        "label": "Workplace is a hospital ER."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://dijitalfarm.com/wp-content/uploads/2023/03/admin-ajax.php-17.jpeg",
+                        "label": "Workplace is a retail store floor."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://www.freshbooks.com/_next/image?url=https://www.freshbooks.com/media/2025/10/how-purchase-orders-work.jpg&w=1080&q=75",
+                        "label": "You store item_price on OrderItems."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://learnsql.com/blog/sql-joins/01-sql-joins-initial-tables.png",
+                        "label": "You store item_price on Orders."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://p7.hiclipart.com/preview/891/821/76/database-server-computer-icons-clip-art-sql-server-save-icon-format-thumbnail.jpg",
+                        "label": "You store item_price on Users."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://codingsight.com/wp-content/uploads/2020/10/image-97.png",
+                        "label": "You keep price history in a separate Prices table."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://dbschema.com/blog/tutorials/what-is-a-foreign-key/foreign-key-relationship.png",
+                        "label": "Orders.user_id links to Users.user_id."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://docs.cloud.google.com/static/spanner/docs/images/foreign-keys-example.svg",
+                        "label": "Orders.user_id links to OrderItems.order_id."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://learnsql.com/blog/why-use-primary-key-foreign-key/3.png",
+                        "label": "Orders.email links to Users.email."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://blog.devart.com/wp-content/uploads/2024/04/table.png",
+                        "label": "Users.user_id links to Orders.order_date."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You got this. Read the question. Match the exact fact you saw."
+              },
+              "description": "You check key facts from the Day 1 Orientation. Read each item. Pick the one correct answer. You can look at the side panel anytime."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Columns: Primary keys vs Foreign keys",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_pk",
+                    "name": "Primary keys",
+                    "color": "#0B5FFF",
+                    "bgColor": "#E7F0FF",
+                    "borderColor": "#0B5FFF",
+                    "description": "A **Primary key** means a unique row ID that never repeats."
+                  },
+                  {
+                    "id": "bin_fk",
+                    "name": "Foreign keys",
+                    "color": "#10B981",
+                    "bgColor": "#E9FBF3",
+                    "borderColor": "#10B981",
+                    "description": "A **Foreign key** means a link to another table that enforces a valid connection."
+                  },
+                  {
+                    "id": "bin_bestfit",
+                    "name": "Best fit: not a key",
+                    "color": "#A855F7",
+                    "bgColor": "#F5ECFF",
+                    "borderColor": "#A855F7",
+                    "description": "Columns that are not keys. They hold details like dates or prices."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_order_id",
+                    "name": "order_id",
+                    "binId": "bin_pk",
+                    "image": "https://synder.com/blog/wp-content/uploads/sites/5/2023/05/how_purchase_orders_work-1024x668.png"
+                  },
+                  {
+                    "id": "item_user_id",
+                    "name": "user_id",
+                    "binId": "bin_fk",
+                    "image": "https://usersinsights.com/wp/wp-content/uploads/2018/04/wordpress-user-meta-database-table.png"
+                  },
+                  {
+                    "id": "item_order_item_id",
+                    "name": "order_item_id",
+                    "binId": "bin_pk",
+                    "image": "https://us1.discourse-cdn.com/flex020/uploads/codewithmosh/optimized/2X/5/5e9a92b89f93e43b356b94ce8206191580876611_2_690x306.jpeg"
+                  },
+                  {
+                    "id": "item_orderitems_order_id",
+                    "name": "OrderItems.order_id",
+                    "binId": "bin_fk",
+                    "image": "https://blog.devart.com/wp-content/uploads/2024/04/mysql-foreign-keys-1.png"
+                  },
+                  {
+                    "id": "item_orders_user_id",
+                    "name": "Orders.user_id",
+                    "binId": "bin_fk",
+                    "image": "https://blog.devart.com/wp-content/uploads/2024/04/mysql-foreign-keys-1.png"
+                  },
+                  {
+                    "id": "item_order_date",
+                    "name": "order_date",
+                    "binId": "bin_bestfit",
+                    "image": "https://www.w3resource.com/w3r_images/sql-exercise-formatting-output-result-5.gif"
+                  },
+                  {
+                    "id": "item_item_price",
+                    "name": "item_price",
+                    "binId": "bin_bestfit",
+                    "image": "https://us1.discourse-cdn.com/flex020/uploads/codewithmosh/optimized/2X/5/5e9a92b89f93e43b356b94ce8206191580876611_2_690x306.jpeg"
+                  },
+                  {
+                    "id": "task-1-item-8",
+                    "name": "Keep names clear and consistent.",
+                    "binId": "bin_fk",
+                    "image": "database primary key diagram"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each column to the right bin",
+                  "emptyStateMessage": "Start sorting. You got this."
+                },
+                "helpTip": "You use the description panel. Match each column to its bin. Aim for clear, simple choices."
+              },
+              "description": "You sort real column names from the Orders app. This builds your schema confidence."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice Chat: Plan the Data Model",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner responds and adjusts with gentle prompts."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "pk",
+                    "weight": 1,
+                    "description": "States one primary key per table as a rule."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "fk",
+                    "weight": 1,
+                    "description": "Says Orders.user_id → Users.user_id and OrderItems.order_id → Orders.order_id."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "3nf",
+                    "weight": 1,
+                    "description": "Says 3NF removes repeating groups and extra copies."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "index",
+                    "weight": 1,
+                    "description": "Names Orders.user_id or Orders.order_date as an index target."
+                  }
+                ],
+                "persona": {
+                  "name": "David Ortiz",
+                  "role": "DBA Lead",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per step.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey. Quick review before we share the **ERD**. I will ask about keys, links, and one index.",
+                  "setting": "Design review for the Orders app with Product Manager Maria Chen and DBA Lead David Ortiz.",
+                  "summary": "You are the Database Architect for BlueStar Logistics Warehouse IT. The Orders app has Users, Orders, and OrderItems. Each table has one **Primary key**. **Foreign key** links enforce valid connections. You apply **3NF** to remove repeating groups and extra copies. You index Orders.user_id and Orders.order_date."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State one primary key per table",
+                    "description": "Say that each table has one primary key.",
+                    "completionSignal": "Learner states: Each table has one primary key."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Name the two foreign keys",
+                    "description": "Name Orders.user_id to Users.user_id and OrderItems.order_id to Orders.order_id.",
+                    "completionSignal": "Learner states both foreign keys correctly."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Explain 3NF purpose",
+                    "description": "Explain that **3NF** removes repeating groups and extra copies.",
+                    "completionSignal": "Learner states the 3NF rule in plain words."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Name one index",
+                    "description": "Name an index on Orders.user_id or Orders.order_date.",
+                    "completionSignal": "Learner names either index target."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Friendly coaching chat for Database Architects at BlueStar Logistics Warehouse IT. You recall key facts about the Orders app data model."
+            }
+          ],
+          "description": "You design entities, keys, and relationships for a small app. You keep it simple, fast, and clear."
+        },
+        {
+          "goal": "Define simple, safe access and protection for the model you built.",
+          "name": "Secure Access and Data",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Design and Launch a Secure Database — Secure Access and Data",
+              "markdown": "## Welcome to Secure Access and Data at Riverbend Retail\n\nYou work as a Database Architect at Riverbend Retail.\nYou protect customer data and keep the Orders app fast.\nYour choices set safe rules for who sees and changes data.\n\n{% role_snapshot title=\"Your Role\" role=\"Database Architect\" purpose=\"Design safe access and protect sensitive data\" %}\nYou report to Security Lead Priya Nair.\nYou partner with DevOps Engineer Marcus Lee.\nYou focus on simple rules that teams can follow.\n{% /role_snapshot %}\n\n---\n\n## Why this task matters\n\nYou prevent data leaks and mistakes.\nYou limit access using **least privilege** means minimum needed access.\nYou keep data safe with **encryption at rest** means stored data is encrypted and **encryption in transit** means network data is encrypted.\n\n{% stat label=\"Daily Orders\" value=\"1200\" trend=\"up\" /%}\n\nLarge numbers mean higher risk.\nClear rules lower that risk.\nYou use roles, not direct user grants.\n\n{% spotlight title=\"Main Goal\" eyebrow=\"Stay focused\" %}\nSecure Access and Data goal: Define simple access and protection for your model.\nYou keep sensitive columns safe and still support the app.\nYou follow one clear sequence from start to finish.\n{% /spotlight %}\n\n## Key terms\n\n{% term_cards title=\"Security Terms\" %}\n- **Least privilege** — Minimum needed access.\n- **Encryption at rest** — Stored data is encrypted.\n- **Encryption in transit** — Network data is encrypted.\n- **Masking** — Hiding part of a column.\n- **Database Architects** — People who design and guard data structures.\n- **Priority** — The most important task now.\n- **Handoff** — Passing clear notes to the next teammate.\n- **Next step** — The very next action in the sequence.\n{% /term_cards %}\n\n---\n\n## The Orders app and data classes\n\nYou secure the Orders app tables.\nYou protect user email and card token.\nYou classify each column as public, internal, or sensitive.\n\n- Public data is safe to share inside the company.\n- Internal data is for teams who need it to work.\n- Sensitive data needs strict control and logging.\n\nUser email is sensitive data.\nCard token is sensitive and must be masked for analysts.\nYou log every select on these columns.\n\n{% callout type=\"info\" title=\"Numbers you use today\" %}\n- App role needs read and write on 2 tables: Orders and OrderItems.\n- Analyst role reads 1 masked view with 10 columns.\n- You enforce TLS 1.2 or higher for network encryption.\n- You schedule access review every 90 days.\n{% /callout %}\n\n## A simple daily flow\n\n{% day_flow title=\"Morning checklist at 9:00 AM\" %}\n1. Confirm encryption at rest is enabled.\n2. Confirm require encryption in transit is on.\n3. Check audit logs for 20 random events.\n4. Review any failed logins in the last 24 hours.\n5. Note priorities and handoffs by 9:30 AM.\n{% /day_flow %}\n\n---\n\n## Step-by-step: Secure the Orders app\n\n{% scenario_walkthrough title=\"Protect emails and card tokens\" scenario=\"Allow safe reads for analysts and full access for the app\" %}\n1. Classify columns as public, internal, or sensitive.\n2. Create roles: app, analyst, and admin.\n3. Grant least privilege to each role.\n4. Enable encryption at rest and in transit.\n5. Mask sensitive columns for analysts.\n6. Log access to sensitive data.\n7. Schedule quarterly access reviews.\n{% /scenario_walkthrough %}\n\n### Role grants you set\n\n- App role: read and write on Orders and OrderItems.\n- Analyst role: read-only on a masked view.\n- Admin role: manage roles and grants, not use data.\n\n{% do_dont title=\"Keep rules simple\" %}\n**Do:**\n- Use roles, not direct user grants.\n- Log selects on sensitive columns.\n- Review access every 90 days.\n\n**Don't:**\n- Expose card token in raw tables to analysts.\n- Give write access to the analyst role.\n- Skip encryption settings.\n{% /do_dont %}\n\n## Example: Mask the card token\n\nYou create a view for analysts.\nYou mask the middle 8 digits of the card token.\nYou show only the last 4 digits.\n\nThis supports analysis without risk.\nIt keeps user trust.\nIt follows least privilege.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Which role manages roles and grants, not data?\" %}\nAnswer this to confirm you understand roles.\n{% /checkpoint %}\n\n---\n\n## How decisions are made\n\nYou say the priority and the next step first.\nYou state the goal in one sentence.\nYou write a short handoff to Marcus Lee by 5:00 PM.\n\nYou double-check numbers.\nYou confirm 2 roles changed and 1 view updated.\nYou log the change ID for audits.\n\n{% cta href=\"#practice\" label=\"Continue to practice steps\" /%}",
+              "description": "Day 1 Orientation Handbook page for Database Architects securing the Orders app at Riverbend Retail. Focus on least privilege, roles, encryption, masking, logging, and reviews. Includes clear steps, examples, and a quick"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz — Secure Access and Data",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://images.peopleimages.com/picture/202304/2684876-business-woman-portrait-smile-and-leadership-for-meeting-planning-or-teamwork-collaboration-at-the-office.-happy-and-confident-female-leader-or-manager-smiling-with-arms-crossed-for-team-management-fit_148_148.jpg",
+                        "label": "Priya Nair is your manager."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://images.unsplash.com/photo-1758630737361-ca7532fb5e7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NzIyMzZ8MHwxfHNlYXJjaHwxfHx0ZWFtJTIwbGVhZGVyJTIwcG9ydHJhaXQlMjBpbGx1c3RyYXRpb24lMjBidXNpbmVzcyUyMHdvcmtwbGFjZXxlbnwwfHx8fDE3NzI5MTQzNTR8MA&ixlib=rb-4.1.0&q=80&w=400",
+                        "label": "Marcus Lee is your manager."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://moldstud.com/_next/image?url=https://moldstud.com/uploads/images/how-to-implement-role-based-access-control-in-databases-a-step-by-step.webp?w=1216&h=912&w=3840&q=75",
+                        "label": "You give direct user grants."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://cdnwebsite.databox.com/wp-content/uploads/2023/11/30094738/HS-for-CS-1000x554.png",
+                        "label": "Analyst writes to Orders."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://cdn.prod.website-files.com/676a9690ef4ec151a69571ff/67997cadf9ba1b7ef79ee440_45531.avif",
+                        "label": "Daily Orders is 300."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://p7.hiclipart.com/preview/891/821/76/database-server-computer-icons-clip-art-sql-server-save-icon-format-thumbnail.jpg",
+                        "label": "Mask the card token for analysts."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://img.icons8.com/external-outline-black-m-oki-orlando/1200/external-null-database-outline-outline-black-m-oki-orlando.jpg",
+                        "label": "Show full card token to analysts."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://images.examples.com/wp-content/uploads/2018/08/How-to-Write-a-Data-Analysis-Report.png",
+                        "label": "User email is public data."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://cdnwebsite.databox.com/wp-content/uploads/2023/11/30094738/HS-for-CS-1000x554.png",
+                        "label": "Analyst role edits OrderItems."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://www.cybertec-postgresql.com/wp-content/uploads/2024/02/Blogbild_Screenshot-mit-Logo_Zeichenflache-1-1-scaled.jpg",
+                        "label": "Mask the shipping city for all users."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://moldstud.com/uploads/images/how-to-implement-role-based-access-control-in-databases-a-step-by-step-rf6bto3c.webp",
+                        "label": "App role reads and writes Orders."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://icon-library.com/images/null-icon/null-icon-21.jpg",
+                        "label": "App role is read-only on Orders."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://cdn.iconscout.com/icon/premium/png-256-thumb/work-10332149-8421617.png?f=webp&w=128",
+                        "label": "Admin role edits data rows."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://help.uillinois.edu/TDPortal/Images/Viewer?fileName=8d6fc4ac-afbb-4b66-a0c2-15f841d1aed6.png",
+                        "label": "Give users direct grants."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://cdnwebsite.databox.com/wp-content/uploads/2023/11/30094738/HS-for-CS-1000x554.png",
+                        "label": "Analyst writes monthly summaries."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Look for exact words from the page."
+              },
+              "description": "You check quick facts from the handbook. You use simple recall. You build confidence with clear wins."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Orders App Columns: Sensitive or Non-sensitive",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_sensitive",
+                    "name": "Sensitive columns",
+                    "color": "#8B1E3F",
+                    "bgColor": "#FDECEF",
+                    "borderColor": "#E5AEC2",
+                    "description": "These columns need strict control, masking, logging, and tight access."
+                  },
+                  {
+                    "id": "bin_nonsensitive",
+                    "name": "Non-sensitive columns",
+                    "color": "#1E6F5C",
+                    "bgColor": "#E9F7F1",
+                    "borderColor": "#A9DCCB",
+                    "description": "These columns do not need masking and have standard access."
+                  },
+                  {
+                    "id": "bin_bestfit",
+                    "name": "Best fit",
+                    "color": "#2E5AAC",
+                    "bgColor": "#EAF1FE",
+                    "borderColor": "#B9CDFB",
+                    "description": "You choose the best fit if a column is not listed above."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_user_email",
+                    "name": "User email",
+                    "binId": "bin_sensitive",
+                    "image": "https://cdn.extendoffice.com/images/stories/doc-outlook/doc-mark-email-as-private/doc-mark-email-as-private-4.1.png"
+                  },
+                  {
+                    "id": "item_card_token",
+                    "name": "Card token",
+                    "binId": "bin_sensitive",
+                    "image": "https://cdn.prod.website-files.com/61b258bb599d1716501d9290/653aa9aeb53e57ba8fa82e32_Mask%20Credit%20card%20number_Banner_20-10-23.webp"
+                  },
+                  {
+                    "id": "item_orders_table_name",
+                    "name": "Orders table name",
+                    "binId": "bin_nonsensitive",
+                    "image": "https://images.ctfassets.net/00voh0j35590/174aQuVktxmYMgoEP4sUsj/adb42dd2494ef66edcab3a4286d2b1af/database-schema-example-diagram.jpg"
+                  },
+                  {
+                    "id": "item_orderitems_table_name",
+                    "name": "OrderItems table name",
+                    "binId": "bin_nonsensitive",
+                    "image": "https://www.ovaledge.com/hs-fs/hubfs/Best%20practices%20learned%20from%20real%20data%20dictionary%20examples.png?width=1024&height=569&name=Best%20practices%20learned%20from%20real%20data%20dictionary%20examples.png"
+                  },
+                  {
+                    "id": "item_masked_view_column_last4",
+                    "name": "Masked view last 4 digits",
+                    "binId": "bin_nonsensitive",
+                    "image": "https://solidgate.com/_next/image/?url=https://fa7cda2cubg8rqr9.public.blob.vercel-storage.com/Payment_tokenization_2554725f2d.png&w=3840&q=100"
+                  },
+                  {
+                    "id": "item_select_logs_on_sensitive",
+                    "name": "Select logs on sensitive columns",
+                    "binId": "bin_bestfit",
+                    "image": "https://cdn.iconscout.com/icon/premium/png-256-thumb/duplicate-data-storage-icon-svg-download-png-3822756.png?f=webp&w=128"
+                  },
+                  {
+                    "id": "task-2-item-7",
+                    "name": "Follow least privilege.",
+                    "binId": "bin_sensitive",
+                    "image": "role-based access control diagram"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Use roles, not direct user grants.",
+                    "binId": "bin_nonsensitive",
+                    "image": "database encryption at rest icon"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each column into the right bin.",
+                  "emptyStateMessage": "Drag items into bins to begin."
+                },
+                "helpTip": "You keep data safe. Sort each column. Aim for least privilege."
+              },
+              "description": "You protect data. You sort columns. You practice clear choices."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice: Secure Access and Data — Quick Role Play",
+              "content": {
+                "limits": {
+                  "maxTurns": 16,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Responds to each coach prompt within 2-3 turns."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_terms",
+                    "weight": 1,
+                    "description": "Says the exact terms: **least privilege**, **masking**, **encryption at rest**, **encryption in transit**."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "accuracy_facts",
+                    "weight": 1,
+                    "description": "Names user email and card token as sensitive. Mentions masked view for analysts. Confirms both encryption types."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Uses short sentences. Stays on one idea per turn."
+                  }
+                ],
+                "persona": {
+                  "name": "Database Architect",
+                  "role": "Database Architect at Riverbend Retail",
+                  "style": "Warm and calm. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps and repeat key terms.",
+                  "voice": {
+                    "energy": "low",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "SAz9YHcvj6GT2YYXdXww"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey team. Quick sync on access and protection for the Orders app.",
+                  "setting": "You are the Database Architect. The analyst and app developer ask what they can access and how sensitive data is protected.",
+                  "summary": "You explain the access plan. You state **least privilege** means minimum needed access. You list sensitive columns. You explain **masking** means hiding part of a column for analysts. You confirm **encryption at rest** and **encryption in transit**."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State least privilege as the rule.",
+                    "description": "Say that **least privilege** means minimum needed access.",
+                    "completionSignal": "Learner states the term and meaning."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Name which columns are sensitive.",
+                    "description": "Say user email is sensitive. Say card token is sensitive.",
+                    "completionSignal": "Learner names user email and card token as sensitive."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Explain masking for the analyst role.",
+                    "description": "Say the analyst role reads a masked view where the card token is masked.",
+                    "completionSignal": "Learner mentions masked view and masked card token for analysts."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Confirm encryption at rest and in transit.",
+                    "description": "Say storage uses **encryption at rest**. Say all connections require **encryption in transit**.",
+                    "completionSignal": "Learner confirms both encryption types are required."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Friendly coaching chat to recall key facts about roles, least privilege, masking, and encryption for the Orders app at Riverbend Retail."
+            }
+          ],
+          "description": "You plan roles, least privilege, and encryption. You protect user and order data."
+        },
+        {
+          "goal": "Create a simple, safe release plan for schema changes.",
+          "name": "Plan a Safe Release",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Plan a Safe Release at NorthBridge Retail",
+              "markdown": "## Plan a Safe Release at NorthBridge Retail\n\n{% role_snapshot title=\"Your Role\" role=\"Database Architect\" purpose=\"Design secure schemas and release changes safely\" %}\nYou work at NorthBridge Retail. You help the team keep data fast and safe.\nYou report to Team Lead Priya Nandakumar. You partner with Dev Manager Carlos Rivera.\n{% /role_snapshot %}\n\nThis page helps you plan a safe release. You protect uptime and data.\nYou follow clear steps. You keep a calm, steady process.\n\n{% stat label=\"Goal Today\" value=\"Create a safe release plan\" trend=\"up\" /%}\n\n---\n\n## Why this matters\n\nA safe release prevents downtime. Customers can shop without errors.\nYou reduce risk by planning, testing, and watching results.\nYou always keep a way to undo.\n\n**Backward compatible** means old code still works. New changes do not break it.\n**Rollback** means undo a change safely. You return the database to the last good state.\n**RTO** means time to restore service. You set a target like 15 minutes.\n**RPO** means data you can lose. You set a limit like 5 minutes.\n\n{% callout type=\"info\" title=\"Key rule\" %}\nPlan a Safe Release follows a clear sequence. Do not skip steps.\nHave a go/no-go checkpoint before deploy. Stop and rollback if checks fail.\n{% /callout %}\n\n## Your shift moment: add an index and a column\n\nYou update the Orders table. You add a new index and a column.\nYou must keep the app working during the change.\nThe app makes about 85 Orders reads per minute.\n\n- Add a non-blocking index on Orders(user_id, created_at).\n- Add a nullable column shipped_at with a default of NULL.\n\n{% term_cards title=\"Key Terms\" %}\n- **Database Architects** — People who plan schemas and safe releases.\n- **priority** — The order you do work, based on risk and value.\n- **handoff** — A clear summary when you pass work to the next person.\n- **next step** — The very next action you take.\n- **POS** — Point of Sale. The screen where you ring up orders.\n{% /term_cards %}\n\n## How work flows\n\nYou write, test, schedule, release, verify, monitor, and document.\nYou use the staging database first. You run checks before and after.\nYou notify teams 24 hours before the window.\n\n{% day_flow title=\"A Typical Release Window\" %}\n1. 18:00 — Start change freeze. Confirm backup settings.\n2. 19:00 — Take a full backup. Record the size in GB.\n3. 19:10 — Run migration in staging. Run read and write tests.\n4. 20:00 — Go/No-Go with Priya Nandakumar and Carlos Rivera.\n5. 20:05 — Deploy to production. Run health checks for 10 minutes.\n6. 20:20 — Monitor errors and latency. Watch p95 under 300 ms.\n7. 21:00 — Document results. Update ERD and change log.\n{% /day_flow %}\n\n{% scenario_walkthrough title=\"Safe Release Procedure\" scenario=\"Add an index and a column to Orders without breaking the app\" %}\n1. Write backward-compatible DDL. Use CREATE INDEX CONCURRENTLY and add a nullable column.\n2. Create a rollback script. DROP the index and remove the column safely.\n3. Test in staging. Run selects and inserts for 200 rows.\n4. Schedule the release window. Send notice 24 hours before 20:00.\n5. Back up before release. Confirm backup completes in under 10 minutes.\n6. Deploy, then verify. Check p95 latency under 300 ms and zero error spikes.\n7. Monitor for 30 minutes. Keep error rate under 1%.\n8. Document results. Update ERD and add timings to the change log.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"What to do / What NOT to do\" %}\n**Do:**\n- Use backward-compatible DDL first.\n- Prepare a tested rollback script.\n- Notify teams and set a go/no-go.\n\n**Don't:**\n- Block writes during business hours.\n- Skip the backup step.\n- Deploy without health checks.\n{% /do_dont %}\n\n## Decisions you make\n\nYou choose the **priority** for steps. Safety comes first.\nYou set **RTO** to 15 minutes and **RPO** to 5 minutes.\nYou choose the **next step** based on checks.\n\nYou plan the **handoff**. You write who owns after-care.\nYou write contact times: 20:00 to 21:00.\nYou store notes in the change log.\n\n{% checkpoint title=\"Quick Check\" prompt=\"When do you run health checks in the window above?\" %}\nLook at the timeline. Pick the minute mark shown.\n{% /checkpoint %}\n\n---\n\n## Example: clear handoff note\n\nFrom: Database Architect to On-Call DBA.\nWindow: 20:00-21:00. RTO 15 minutes. RPO 5 minutes.\nNext step if errors rise above 1% for 5 minutes: rollback.",
+              "description": "Day 1 Orientation Handbook page for Database Architects: plan migrations, tests, backups, verification, monitoring, and rollback with clear steps, simple checks, and calm team communication."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Quick Pop Quiz: Plan a Safe Release",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://assets.iwgplc.com/image/upload/c_fill,f_auto,q_auto,w_768,h_325,g_auto:subject//v1756298340/WebsiteImagery/Gallery/HO_6.jpg",
+                        "label": "You work at NorthBridge Retail."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://assets.iwgplc.com/image/upload/c_fill,f_auto,q_auto,w_768,h_400,g_auto:subject//v1756295306/WebsiteImagery/Gallery/FFO_11.jpg",
+                        "label": "You work at SouthBridge Market."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://cdn.prod.website-files.com/636bbf9c519296f08f480299/65bc10f5aaf58d8af25c0dbd_blog%20-%20inline%201%20-%20best%20practices%20for%20tech%20office%20design.webp",
+                        "label": "You test the POS screens."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://cdn.iconscout.com/icon/premium/png-256-thumb/duplicate-folder-icon-svg-download-png-11051615.png",
+                        "label": "You deploy without a backup."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://trackjs.com/assets/images/blog/2023/frontend-error-monitoring-tools/sentry.png",
+                        "label": "You skip health checks."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://www.groovypost.com/wp-content/uploads/2021/04/clock-calendar-schedule-featured.jpg",
+                        "label": "Go/No-Go happens at 20:00."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://officesnapshots.com/wp-content/uploads/2020/07/clockwork-time-coworking-offices-st-petersburg-6-700x525.jpg",
+                        "label": "Go/No-Go happens at 18:00."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://stackify.com/wp-content/uploads/2018/03/monitoring-error-rates-1.png",
+                        "label": "Health checks run 5 minutes total."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://i0.wp.com/office365itpros.com/wp-content/uploads/2019/04/Outlook-End-Meeting-Early-Option.jpg?resize=838,683&ssl=1",
+                        "label": "Teams get notice 2 hours before."
+                      },
+                      {
+                        "id": "opt-2e",
+                        "image": "https://officesnapshots.com/wp-content/uploads/2020/07/clockwork-time-coworking-offices-st-petersburg-700x467.jpg",
+                        "label": "Deploy starts at 20:30."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://www.techtarget.com/rms/onlineimages/disaster_recovery-rto_rpo_explained_mobile.png",
+                        "label": "RTO target is 15 minutes."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://infrascale.wpenginepowered.com/wp-content/uploads/Infrascale_Understanding_RPO-1-1030x579.png",
+                        "label": "RTO means data you can lose."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://cdn.iconscout.com/icon/premium/png-256-thumb/copy-data-icon-svg-download-png-1834692.png",
+                        "label": "Rollback means keep the change."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://www.groovypost.com/wp-content/uploads/2021/04/clock-calendar-schedule-featured.jpg",
+                        "label": "Notify teams 24 minutes before."
+                      },
+                      {
+                        "id": "opt-3e",
+                        "image": "https://www.nops.io/wp-content/uploads/2023/03/AppDynamics-Cloud-Observability-and-Application-Performance-Management.png",
+                        "label": "Test 2,000 rows in staging."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Read each fact. Pick the match."
+              },
+              "description": "You check simple facts from the page. You build confidence."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Plan a Safe Release: Sort the Steps",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_pre",
+                    "name": "Pre-release steps",
+                    "color": "#0B7285",
+                    "bgColor": "#E6FAFF",
+                    "borderColor": "#0B7285",
+                    "description": "Steps you do before the 20:00 deploy to reduce risk and get ready."
+                  },
+                  {
+                    "id": "bin_post",
+                    "name": "Post-release steps",
+                    "color": "#2B8A3E",
+                    "bgColor": "#E9F7EF",
+                    "borderColor": "#2B8A3E",
+                    "description": "Steps you do after 20:00 deploy to verify, monitor, and wrap up."
+                  },
+                  {
+                    "id": "bin_bestfit",
+                    "name": "Best fit",
+                    "color": "#8E44AD",
+                    "bgColor": "#F5E6FF",
+                    "borderColor": "#8E44AD",
+                    "description": "Use this only if you feel stuck. Then try again with support."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_backup_under_10",
+                    "name": "Take a full backup before release and confirm it completes in under 10 minutes.",
+                    "binId": "bin_pre",
+                    "image": "https://cdn.iconscout.com/icon/premium/png-256-thumb/database-mirroring-icon-svg-download-png-8940783.png?f=webp&w=128"
+                  },
+                  {
+                    "id": "item_notify_24h",
+                    "name": "Notify teams 24 hours before the 20:00 release window.",
+                    "binId": "bin_pre",
+                    "image": "https://burst.shopifycdn.com/photos/office-team-business-meeting.jpg?width=1000&format=pjpg&exif=0&iptc=0"
+                  },
+                  {
+                    "id": "item_test_staging_200",
+                    "name": "Test DDL and queries in staging with 200 rows before production.",
+                    "binId": "bin_pre",
+                    "image": "https://media.designrush.com/articles/741270/conversions/Staging-Environment-Software-Testing-in-Staging-Explained-details.jpg"
+                  },
+                  {
+                    "id": "item_go_nogo_2000",
+                    "name": "Have a go/no-go checkpoint at 20:00 before deploy.",
+                    "binId": "bin_pre",
+                    "image": "https://mpugwp.wpengine.com/wp-content/uploads/2024/06/project-phase-gates-1024x580.png"
+                  },
+                  {
+                    "id": "item_health_checks_2005",
+                    "name": "Run health checks for 10 minutes starting at 20:05.",
+                    "binId": "bin_post",
+                    "image": "https://www.nops.io/wp-content/uploads/2023/03/AppDynamics-Cloud-Observability-and-Application-Performance-Management.png"
+                  },
+                  {
+                    "id": "item_monitor_p95_err",
+                    "name": "Monitor for 30 minutes and keep error rate under 1%. Watch p95 under 300 ms.",
+                    "binId": "bin_post",
+                    "image": "https://www.manageengine.com/network-monitoring/faq/images/95th-percentile-graph.jpg"
+                  },
+                  {
+                    "id": "item_document_erd",
+                    "name": "Document results, update the ERD, and write timings in the change log.",
+                    "binId": "bin_post",
+                    "image": "https://www.softactivity.com/wp-content/uploads/webapp-dashboard-v12-338x208.jpg"
+                  },
+                  {
+                    "id": "task-3-item-8",
+                    "name": "Backward compatibility first.",
+                    "binId": "bin_post",
+                    "image": "blue green deployment concept database"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check My Sort",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items left to sort."
+                },
+                "helpTip": "You use facts from the page. You sort each step by when you do it."
+              },
+              "description": "You build a safe release plan. You sort steps before deploy and after deploy. You get quick practice and build confidence."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Practice Conversation: Plan a Safe Release",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Makes a clear attempt for each item. Short, direct lines."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy",
+                    "weight": 1,
+                    "description": "Uses numbers and rules from the description. No new facts."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "correction",
+                    "weight": 1,
+                    "description": "Listens to cues like time or numbers. Then gives the correct item."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "completion",
+                    "weight": 1,
+                    "description": "Shares the needed fact or action for each objective."
+                  }
+                ],
+                "persona": {
+                  "name": "Database Architect",
+                  "role": "Database Architect at NorthBridge Retail",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use support-first wording: purpose, steps, goal. Keep sentences short. One idea per line.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey team, I will walk through the safe release. I will share backup, deploy, checks, and what we do if something fails.",
+                  "setting": "A 20:00 release call with Team Lead Priya Nandakumar and Dev Manager Carlos Rivera. You state steps and checks from the plan.",
+                  "summary": "You lead the release plan for NorthBridge Retail. You explain backup, a backward-compatible change, the rollback rule, and a post-release monitor check. Keep it clear and calm."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State backup happens before deploy.",
+                    "description": "Say that you take a full backup before release and confirm it completes in under 10 minutes.",
+                    "completionSignal": "Learner says: Take a full backup before release, under 10 minutes."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Name one backward-compatible change example.",
+                    "description": "Give one example from the plan: add a nullable column with default NULL, or CREATE INDEX CONCURRENTLY.",
+                    "completionSignal": "Learner says one example of a backward-compatible change from the scene."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State stop and rollback if checks fail.",
+                    "description": "Say the rule: stop and **Rollback** if checks fail during verification.",
+                    "completionSignal": "Learner states to stop and rollback if checks fail."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Explain one post-release monitor check.",
+                    "description": "Name one check: p95 latency under 300 ms, or error rate under 1%, or monitor for 30 minutes.",
+                    "completionSignal": "Learner states one specific monitor target or duration."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Role-play a short release call. You share the safe release plan and key checks. You use clear steps and simple words."
+            }
+          ],
+          "description": "You plan migrations, tests, and rollback. You protect uptime and data."
+        }
+      ],
+      "session": {
+        "goal": "Build confidence designing a basic schema, setting security, and planning a safe release.",
+        "name": "Design and Launch a Secure Database",
+        "role": "Database Architects",
+        "cluster": "Information Technology",
+        "description": "You plan a schema, set access, and release a safe, fast database. You practice clear steps, simple checks, and calm talk with teammates."
+      }
+    }
+  }
+}

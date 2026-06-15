@@ -1,0 +1,1898 @@
+{
+  "cluster": "Information Technology",
+  "role": "Software Quality Assurance Analyst and Tester",
+  "variantIndex": 1,
+  "name": "QA Basics: Read → Test → Report",
+  "description": "You practice core QA work: read stories, design tests, report defects, and talk with teammates.",
+  "goal": "Build entry-level QA skills for stories, tests, defects, and release talk.",
+  "hasImage": true,
+  "imageUrl": "https://www.rasmussen.edu/images/rasmussenlibraries/blogs/school-of-technology/what-does-a-qa-analyst-do.jpg?sfvrsn=bafefed2_1",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T17:58:38.576Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Run manual tests and report defects with steps, expected, and actual.",
+        "name": "Execute tests and log defects",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "QA Basics: Read → Test → Report",
+            "markdown": "## QA Basics: Read → Test → Report at NorthBridge Apps\n\n{% stat label=\"Session Length (minutes)\" value=\"20\" trend=\"up\" /%}\n\nYou start as a **Software Quality Assurance Analysts and Testers**. This role finds problems.\n\nYou work at NorthBridge Apps in the QA room on Floor 3.\n\nYou help users by finding issues before release.\n\n{% role_snapshot title=\"Your Role\" role=\"Junior QA Tester\" purpose=\"Run tests and report defects so they get fixed\" %}\nYou report to Team Lead Priya Shah.\n\nYou also work with Developer Marcus Lee.\n\nYou focus on clear steps, clear evidence, and clear reports.\n{% /role_snapshot %}\n\n---\n\n## Why this task matters\n\nBad issues block users. You protect users.\n\nThis task proves if a story is ready.\n\nYou run tests, capture proof, and write a helpful report.\n\n{% term_cards title=\"Key QA Terms\" %}\n- **Test run** — means a group of test executions you perform now.\n- **Defect** — means a problem in the product.\n- **Steps to reproduce** — means actions to see the defect every time.\n- **Expected result** — means what should happen based on the story.\n- **Actual result** — means what did happen during the test.\n- **Severity** — means how bad the impact is on the user.\n- **Environment** — means where you test, like staging or production.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Use the right place\" %}\nYou test on staging, not production. Use the Staging environment only for this task.\n{% /callout %}\n\n## Your shift flow\n\nYou test story QA-102 on staging today.\n\nYou start at 9:00 AM and end at 11:00 AM.\n\nAim to finish 1 test run with 12 test cases.\n\n{% day_flow title=\"Two-Hour Test Window\" %}\n1. 9:00 AM — Open the test run for QA-102 in the tracker.\n2. 9:10 AM — Read expected results for the first 4 test cases.\n3. 9:20 AM — Execute steps exactly. Mark pass or fail right away.\n4. 10:00 AM — Capture 2 to 4 screenshots for any fails.\n5. 10:30 AM — Write defect reports for each fail.\n6. 10:50 AM — Link each defect to QA-102 and the failed test case.\n7. 11:00 AM — Message Priya Shah with a short status.\n{% /day_flow %}\n\n---\n\n## Explain → Example → Ask: Execute tests and log defects\n\nYou follow steps in order. This keeps results accurate.\n\nYou compare expected vs actual. You mark pass or fail.\n\nYou attach clear proof. You report with facts only.\n\n{% scenario_walkthrough title=\"Testing QA-102: Invalid token message shows wrong text\" scenario=\"Staging reset link shows the wrong error for an invalid token.\" %}\n1. Open the test run for QA-102 in the tracker.\n2. Follow the test case steps exactly, in order.\n3. Compare the expected result and the actual result.\n4. If a step fails, take a screenshot and save the time, like 10:22.\n5. Open a defect and add steps to reproduce, expected, actual, and environment.\n{% /scenario_walkthrough %}\n\nExample:\n\n- Expected result: The page shows \"Token expired. Request a new link.\" in 1 second.\n\n- Actual result: The page shows \"Unknown error\" after 3 seconds.\n\nAsk:\n\n- What do you mark for this test case? You mark fail.\n\n{% do_dont title=\"Defect reporting\" %}\n**Do:**\n- Keep the defect title short, under 60 characters.\n- Set severity by user impact. Use High if users cannot reset.\n- Link the defect to QA-102 and the failed test case.\n\n**Don't:**\n- Do not include personal data in screenshots.\n- Do not guess causes. Report facts only.\n- Do not leave out the environment name.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Evidence that helps\" %}\nAdd at least 1 screenshot and, if possible, a log snippet with a timestamp.\n\nName files like QA-102_reset_error_2026-03-09_10-22.png.\n{% /callout %}\n\n## Decision rules you use\n\nYou set **Severity** by user impact, not team workload.\n\nUse Low, Medium, or High. For blocked access, choose High.\n\nAlways record the **Environment** name, like Staging.\n\n---\n\n## Retest and close\n\nAfter a fix, you retest on staging.\n\nYou repeat the steps to reproduce.\n\nIf the expected result shows, you close the defect with new proof.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Where do you test QA-102 for this task?\" %}\nAnswer from the page above in one word.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"Start the QA-102 test run now\" /%}",
+            "description": "Day 1 Orientation Handbook page for Junior QA Tester at NorthBridge Apps: Execute tests and log defects."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Execute tests and log defects",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://assets.northflank.com/staging_env_95ca6c42e7.png?auto=avif&quality=100&width=937",
+                      "label": "You test QA-102 on Staging."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://oroinc.com/b2b-ecommerce/wp-content/uploads/sites/3/2019/05/Software-environments.png?x70520",
+                      "label": "You test QA-102 on Production."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://media.designrush.com/articles/82932/conversions/top-SaaS-companies-preview.jpg",
+                      "label": "You deploy code to Staging today."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://testsigma.com/blog/wp-content/uploads/environment.jpg?format=webp&w=3840&q=75",
+                      "label": "You test QA-102 on Development."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://flatirons.com/static/29a6e2132dba94118ff622f18777647f/bf828/5-2.webp",
+                      "label": "You test QA-201 on Staging."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-6",
+                      "image": "https://cloud.githubusercontent.com/assets/5386897/12100134/d7c3e83c-b2e1-11e5-91bf-ce3d09d99e7f.png",
+                      "label": "You compare expected vs actual to mark pass or fail."
+                    },
+                    {
+                      "id": "opt-7",
+                      "image": "https://www.slideteam.net/media/catalog/product/cache/330x186/s/e/security_software_testing_analysis_approach_icon_slide01.jpg",
+                      "label": "You mark pass if steps feel right."
+                    },
+                    {
+                      "id": "opt-8",
+                      "image": "https://www.rasmussen.edu/images/rasmussenlibraries/blogs/school-of-technology/what-does-a-qa-analyst-do.jpg?sfvrsn=bafefed2_1",
+                      "label": "You mark fail after dev review."
+                    },
+                    {
+                      "id": "opt-9",
+                      "image": "https://i.sstatic.net/oTCKw8IA.png",
+                      "label": "You compare logs only to decide."
+                    },
+                    {
+                      "id": "opt-10",
+                      "image": "https://cloud.githubusercontent.com/assets/5386897/12099935/934af3d6-b2e0-11e5-817c-abf465a29134.png",
+                      "label": "You decide by how long it takes."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-6"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-11",
+                      "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-874-pub-jira-2c6382a4-7cc0-4eaa-b914-732b7624f156-screenshot-1722423264.png",
+                      "label": "A defect includes steps, expected, actual, and environment."
+                    },
+                    {
+                      "id": "opt-12",
+                      "image": "https://cdn.prod.website-files.com/5c932c8d4bd22c7d96b8ac28/66239a990210e3a584e3d9a0_screen%20recording%20issue%20reporting%20tool.webp",
+                      "label": "A defect includes guesses about root cause."
+                    },
+                    {
+                      "id": "opt-13",
+                      "image": "https://userback.io/wp-content/uploads/2024/12/Bug-tracking-contextual-reports.png",
+                      "label": "A defect skips the environment name."
+                    },
+                    {
+                      "id": "opt-14",
+                      "image": "https://process.filestackapi.com/output=format:png/resize=height:750/WvevGBwhQcmP1Ym0d6Pw",
+                      "label": "A defect lists team workload for severity."
+                    },
+                    {
+                      "id": "opt-15",
+                      "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-877-pub-servicenow-screenshot-1722423281.png",
+                      "label": "A defect needs a video only."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-11"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Look for exact words from the page."
+            },
+            "description": "You check one fact per question. Read carefully. You can do this."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort defect report fields: required vs optional",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-required",
+                  "name": "Required in defect report",
+                  "color": "#0B6EF0",
+                  "bgColor": "#E8F1FF",
+                  "borderColor": "#0B6EF0",
+                  "description": "These fields must be in every defect report you write."
+                },
+                {
+                  "id": "bin-optional",
+                  "name": "Optional or nice-to-have",
+                  "color": "#5C6A70",
+                  "bgColor": "#F4F6F6",
+                  "borderColor": "#5C6A70",
+                  "description": "These help, but they are not always required."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#7A49A5",
+                  "bgColor": "#F3ECFA",
+                  "borderColor": "#7A49A5",
+                  "description": "This item fits better in another bin. Place it where it belongs."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-steps",
+                  "name": "Steps to reproduce",
+                  "binId": "bin-required",
+                  "image": "https://en.training.qatestlab.com/wp-content/uploads/2021/11/How-to-write-steps-to-reproduce-the-bug-.jpg"
+                },
+                {
+                  "id": "item-expected",
+                  "name": "Expected result",
+                  "binId": "bin-required",
+                  "image": "https://blog.testlodge.com/wp-content/uploads/2019/07/what-is-happy-path-testing-815x428.jpg"
+                },
+                {
+                  "id": "item-actual",
+                  "name": "Actual result",
+                  "binId": "bin-required",
+                  "image": "https://thumbs.dreamstime.com/b/sqa-software-quality-assurance-concept-verifying-software-meets-required-quality-standards-user-customer-s-needs-279042280.jpg"
+                },
+                {
+                  "id": "item-environment",
+                  "name": "Environment",
+                  "binId": "bin-required",
+                  "image": "https://media.designrush.com/articles/741270/conversions/Staging-Environment-Software-Testing-in-Staging-Explained-details.jpg"
+                },
+                {
+                  "id": "item-severity",
+                  "name": "Severity",
+                  "binId": "bin-optional",
+                  "image": "https://runframe.io/images/articles/incident-severity-levels/incident-severity-levels-og.webp"
+                },
+                {
+                  "id": "item-screenshot",
+                  "name": "Screenshot",
+                  "binId": "bin-optional",
+                  "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-874-pub-jira-2c6382a4-7cc0-4eaa-b914-732b7624f156-screenshot-1722423264.png"
+                },
+                {
+                  "id": "item-timestamp",
+                  "name": "Timestamp",
+                  "binId": "bin-optional",
+                  "image": "https://user-images.githubusercontent.com/2526486/75874431-55363d00-5e1a-11ea-886a-f6c47c9adfba.png"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Follow steps exactly.",
+                  "binId": "bin-optional",
+                  "image": "test run dashboard pass fail"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into a bin",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "You keep users safe. Sort each item where it belongs. Use the side panel for help."
+            },
+            "description": "You build strong QA habits. Sort fields into the right bin. This helps you write complete defect reports."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "QA Basics: Read → Test → Report — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Makes a clear attempt on each turn."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy",
+                  "weight": 1,
+                  "description": "Gives the exact fact from the description with the same terms."
+                },
+                {
+                  "id": "r3",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Uses short sentences and the given terms like **Severity** and Staging."
+                },
+                {
+                  "id": "r4",
+                  "key": "correction",
+                  "weight": 1,
+                  "description": "Adjusts answer after a friendly prompt."
+                }
+              ],
+              "persona": {
+                "name": "Marcus Lee",
+                "role": "Developer at NorthBridge Apps",
+                "style": "Friendly teammate. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line. Support-first: purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, thanks for the ping about the invalid token error on QA-102. Quick check first. Which environment do you test this on?",
+                "setting": "Chat window between you and Marcus during today’s 9:00 AM to 11:00 AM test window.",
+                "summary": "You are a QA tester at NorthBridge Apps. You message Developer Marcus Lee about the invalid token error on Staging for story QA-102. You confirm what you include in the defect and why. You keep each answer short and clear."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State testing environment",
+                  "description": "State that testing happens on Staging, not production.",
+                  "completionSignal": "Learner says: “Staging” or “I test on Staging.”"
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State defect completeness",
+                  "description": "State that the defect report includes **steps to reproduce**.",
+                  "completionSignal": "Learner says: “I include steps to reproduce.”"
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State severity rule",
+                  "description": "State that **Severity** reflects user impact.",
+                  "completionSignal": "Learner says: “Severity is set by user impact.”"
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State traceability links",
+                  "description": "State that the defect links to QA-102 and the failing test case.",
+                  "completionSignal": "Learner says: “I link to QA-102 and the failed test case.”"
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "You practice a short QA handoff chat with Developer Marcus Lee about the invalid token error on Staging. You recall key facts from the description. You state the right details in simple steps."
+          }
+        ],
+        "description": "You run tests, capture evidence, and write clear defect reports."
+      },
+      {
+        "goal": "Run manual tests and report defects with steps, expected, and actual.",
+        "name": "Execute tests and log defects",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "QA Basics: Read → Test → Report",
+            "markdown": "## QA Basics: Read → Test → Report at NorthBridge Apps\n\n{% stat label=\"Session Length (minutes)\" value=\"20\" trend=\"up\" /%}\n\nYou start as a **Software Quality Assurance Analysts and Testers**. This role finds problems.\n\nYou work at NorthBridge Apps in the QA room on Floor 3.\n\nYou help users by finding issues before release.\n\n{% role_snapshot title=\"Your Role\" role=\"Junior QA Tester\" purpose=\"Run tests and report defects so they get fixed\" %}\nYou report to Team Lead Priya Shah.\n\nYou also work with Developer Marcus Lee.\n\nYou focus on clear steps, clear evidence, and clear reports.\n{% /role_snapshot %}\n\n---\n\n## Why this task matters\n\nBad issues block users. You protect users.\n\nThis task proves if a story is ready.\n\nYou run tests, capture proof, and write a helpful report.\n\n{% term_cards title=\"Key QA Terms\" %}\n- **Test run** — means a group of test executions you perform now.\n- **Defect** — means a problem in the product.\n- **Steps to reproduce** — means actions to see the defect every time.\n- **Expected result** — means what should happen based on the story.\n- **Actual result** — means what did happen during the test.\n- **Severity** — means how bad the impact is on the user.\n- **Environment** — means where you test, like staging or production.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Use the right place\" %}\nYou test on staging, not production. Use the Staging environment only for this task.\n{% /callout %}\n\n## Your shift flow\n\nYou test story QA-102 on staging today.\n\nYou start at 9:00 AM and end at 11:00 AM.\n\nAim to finish 1 test run with 12 test cases.\n\n{% day_flow title=\"Two-Hour Test Window\" %}\n1. 9:00 AM — Open the test run for QA-102 in the tracker.\n2. 9:10 AM — Read expected results for the first 4 test cases.\n3. 9:20 AM — Execute steps exactly. Mark pass or fail right away.\n4. 10:00 AM — Capture 2 to 4 screenshots for any fails.\n5. 10:30 AM — Write defect reports for each fail.\n6. 10:50 AM — Link each defect to QA-102 and the failed test case.\n7. 11:00 AM — Message Priya Shah with a short status.\n{% /day_flow %}\n\n---\n\n## Explain → Example → Ask: Execute tests and log defects\n\nYou follow steps in order. This keeps results accurate.\n\nYou compare expected vs actual. You mark pass or fail.\n\nYou attach clear proof. You report with facts only.\n\n{% scenario_walkthrough title=\"Testing QA-102: Invalid token message shows wrong text\" scenario=\"Staging reset link shows the wrong error for an invalid token.\" %}\n1. Open the test run for QA-102 in the tracker.\n2. Follow the test case steps exactly, in order.\n3. Compare the expected result and the actual result.\n4. If a step fails, take a screenshot and save the time, like 10:22.\n5. Open a defect and add steps to reproduce, expected, actual, and environment.\n{% /scenario_walkthrough %}\n\nExample:\n\n- Expected result: The page shows \"Token expired. Request a new link.\" in 1 second.\n\n- Actual result: The page shows \"Unknown error\" after 3 seconds.\n\nAsk:\n\n- What do you mark for this test case? You mark fail.\n\n{% do_dont title=\"Defect reporting\" %}\n**Do:**\n- Keep the defect title short, under 60 characters.\n- Set severity by user impact. Use High if users cannot reset.\n- Link the defect to QA-102 and the failed test case.\n\n**Don't:**\n- Do not include personal data in screenshots.\n- Do not guess causes. Report facts only.\n- Do not leave out the environment name.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Evidence that helps\" %}\nAdd at least 1 screenshot and, if possible, a log snippet with a timestamp.\n\nName files like QA-102_reset_error_2026-03-09_10-22.png.\n{% /callout %}\n\n## Decision rules you use\n\nYou set **Severity** by user impact, not team workload.\n\nUse Low, Medium, or High. For blocked access, choose High.\n\nAlways record the **Environment** name, like Staging.\n\n---\n\n## Retest and close\n\nAfter a fix, you retest on staging.\n\nYou repeat the steps to reproduce.\n\nIf the expected result shows, you close the defect with new proof.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Where do you test QA-102 for this task?\" %}\nAnswer from the page above in one word.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"Start the QA-102 test run now\" /%}",
+            "description": "Day 1 Orientation Handbook page for Junior QA Tester at NorthBridge Apps: Execute tests and log defects."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Execute tests and log defects",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1",
+                      "image": "https://assets.northflank.com/staging_env_95ca6c42e7.png?auto=avif&quality=100&width=937",
+                      "label": "You test QA-102 on Staging."
+                    },
+                    {
+                      "id": "opt-2",
+                      "image": "https://oroinc.com/b2b-ecommerce/wp-content/uploads/sites/3/2019/05/Software-environments.png?x70520",
+                      "label": "You test QA-102 on Production."
+                    },
+                    {
+                      "id": "opt-3",
+                      "image": "https://media.designrush.com/articles/82932/conversions/top-SaaS-companies-preview.jpg",
+                      "label": "You deploy code to Staging today."
+                    },
+                    {
+                      "id": "opt-4",
+                      "image": "https://testsigma.com/blog/wp-content/uploads/environment.jpg?format=webp&w=3840&q=75",
+                      "label": "You test QA-102 on Development."
+                    },
+                    {
+                      "id": "opt-5",
+                      "image": "https://flatirons.com/static/29a6e2132dba94118ff622f18777647f/bf828/5-2.webp",
+                      "label": "You test QA-201 on Staging."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-6",
+                      "image": "https://cloud.githubusercontent.com/assets/5386897/12100134/d7c3e83c-b2e1-11e5-91bf-ce3d09d99e7f.png",
+                      "label": "You compare expected vs actual to mark pass or fail."
+                    },
+                    {
+                      "id": "opt-7",
+                      "image": "https://www.slideteam.net/media/catalog/product/cache/330x186/s/e/security_software_testing_analysis_approach_icon_slide01.jpg",
+                      "label": "You mark pass if steps feel right."
+                    },
+                    {
+                      "id": "opt-8",
+                      "image": "https://www.rasmussen.edu/images/rasmussenlibraries/blogs/school-of-technology/what-does-a-qa-analyst-do.jpg?sfvrsn=bafefed2_1",
+                      "label": "You mark fail after dev review."
+                    },
+                    {
+                      "id": "opt-9",
+                      "image": "https://i.sstatic.net/oTCKw8IA.png",
+                      "label": "You compare logs only to decide."
+                    },
+                    {
+                      "id": "opt-10",
+                      "image": "https://cloud.githubusercontent.com/assets/5386897/12099935/934af3d6-b2e0-11e5-817c-abf465a29134.png",
+                      "label": "You decide by how long it takes."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-6"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-11",
+                      "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-874-pub-jira-2c6382a4-7cc0-4eaa-b914-732b7624f156-screenshot-1722423264.png",
+                      "label": "A defect includes steps, expected, actual, and environment."
+                    },
+                    {
+                      "id": "opt-12",
+                      "image": "https://cdn.prod.website-files.com/5c932c8d4bd22c7d96b8ac28/66239a990210e3a584e3d9a0_screen%20recording%20issue%20reporting%20tool.webp",
+                      "label": "A defect includes guesses about root cause."
+                    },
+                    {
+                      "id": "opt-13",
+                      "image": "https://userback.io/wp-content/uploads/2024/12/Bug-tracking-contextual-reports.png",
+                      "label": "A defect skips the environment name."
+                    },
+                    {
+                      "id": "opt-14",
+                      "image": "https://process.filestackapi.com/output=format:png/resize=height:750/WvevGBwhQcmP1Ym0d6Pw",
+                      "label": "A defect lists team workload for severity."
+                    },
+                    {
+                      "id": "opt-15",
+                      "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-877-pub-servicenow-screenshot-1722423281.png",
+                      "label": "A defect needs a video only."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-11"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Look for exact words from the page."
+            },
+            "description": "You check one fact per question. Read carefully. You can do this."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort defect report fields: required vs optional",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-required",
+                  "name": "Required in defect report",
+                  "color": "#0B6EF0",
+                  "bgColor": "#E8F1FF",
+                  "borderColor": "#0B6EF0",
+                  "description": "These fields must be in every defect report you write."
+                },
+                {
+                  "id": "bin-optional",
+                  "name": "Optional or nice-to-have",
+                  "color": "#5C6A70",
+                  "bgColor": "#F4F6F6",
+                  "borderColor": "#5C6A70",
+                  "description": "These help, but they are not always required."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#7A49A5",
+                  "bgColor": "#F3ECFA",
+                  "borderColor": "#7A49A5",
+                  "description": "This item fits better in another bin. Place it where it belongs."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-steps",
+                  "name": "Steps to reproduce",
+                  "binId": "bin-required",
+                  "image": "https://en.training.qatestlab.com/wp-content/uploads/2021/11/How-to-write-steps-to-reproduce-the-bug-.jpg"
+                },
+                {
+                  "id": "item-expected",
+                  "name": "Expected result",
+                  "binId": "bin-required",
+                  "image": "https://blog.testlodge.com/wp-content/uploads/2019/07/what-is-happy-path-testing-815x428.jpg"
+                },
+                {
+                  "id": "item-actual",
+                  "name": "Actual result",
+                  "binId": "bin-required",
+                  "image": "https://thumbs.dreamstime.com/b/sqa-software-quality-assurance-concept-verifying-software-meets-required-quality-standards-user-customer-s-needs-279042280.jpg"
+                },
+                {
+                  "id": "item-environment",
+                  "name": "Environment",
+                  "binId": "bin-required",
+                  "image": "https://media.designrush.com/articles/741270/conversions/Staging-Environment-Software-Testing-in-Staging-Explained-details.jpg"
+                },
+                {
+                  "id": "item-severity",
+                  "name": "Severity",
+                  "binId": "bin-optional",
+                  "image": "https://runframe.io/images/articles/incident-severity-levels/incident-severity-levels-og.webp"
+                },
+                {
+                  "id": "item-screenshot",
+                  "name": "Screenshot",
+                  "binId": "bin-optional",
+                  "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-874-pub-jira-2c6382a4-7cc0-4eaa-b914-732b7624f156-screenshot-1722423264.png"
+                },
+                {
+                  "id": "item-timestamp",
+                  "name": "Timestamp",
+                  "binId": "bin-optional",
+                  "image": "https://user-images.githubusercontent.com/2526486/75874431-55363d00-5e1a-11ea-886a-f6c47c9adfba.png"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Follow steps exactly.",
+                  "binId": "bin-optional",
+                  "image": "test run dashboard pass fail"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into a bin",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "You keep users safe. Sort each item where it belongs. Use the side panel for help."
+            },
+            "description": "You build strong QA habits. Sort fields into the right bin. This helps you write complete defect reports."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "QA Basics: Read → Test → Report — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Makes a clear attempt on each turn."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy",
+                  "weight": 1,
+                  "description": "Gives the exact fact from the description with the same terms."
+                },
+                {
+                  "id": "r3",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Uses short sentences and the given terms like **Severity** and Staging."
+                },
+                {
+                  "id": "r4",
+                  "key": "correction",
+                  "weight": 1,
+                  "description": "Adjusts answer after a friendly prompt."
+                }
+              ],
+              "persona": {
+                "name": "Marcus Lee",
+                "role": "Developer at NorthBridge Apps",
+                "style": "Friendly teammate. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line. Support-first: purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, thanks for the ping about the invalid token error on QA-102. Quick check first. Which environment do you test this on?",
+                "setting": "Chat window between you and Marcus during today’s 9:00 AM to 11:00 AM test window.",
+                "summary": "You are a QA tester at NorthBridge Apps. You message Developer Marcus Lee about the invalid token error on Staging for story QA-102. You confirm what you include in the defect and why. You keep each answer short and clear."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State testing environment",
+                  "description": "State that testing happens on Staging, not production.",
+                  "completionSignal": "Learner says: “Staging” or “I test on Staging.”"
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State defect completeness",
+                  "description": "State that the defect report includes **steps to reproduce**.",
+                  "completionSignal": "Learner says: “I include steps to reproduce.”"
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State severity rule",
+                  "description": "State that **Severity** reflects user impact.",
+                  "completionSignal": "Learner says: “Severity is set by user impact.”"
+                },
+                {
+                  "id": "obj-4",
+                  "label": "State traceability links",
+                  "description": "State that the defect links to QA-102 and the failing test case.",
+                  "completionSignal": "Learner says: “I link to QA-102 and the failed test case.”"
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "You practice a short QA handoff chat with Developer Marcus Lee about the invalid token error on Staging. You recall key facts from the description. You state the right details in simple steps."
+          }
+        ],
+        "description": "You run tests, capture evidence, and write clear defect reports."
+      },
+      {
+        "goal": "Choose high-value tests and report clear release risk and status.",
+        "name": "Plan regression and release readiness",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "QA Basics: Read → Test → Report",
+            "markdown": "## QA Basics: Read → Test → Report\n\n{% stat label=\"Session Goal\" value=\"Plan regression & readiness\" /%}\n\n{% role_snapshot title=\"Your Role\" role=\"Software Quality Assurance Analysts and Testers\" purpose=\"Protect releases by keeping key tests green and risks known\" %}\nYou work at NorthBridge Apps. You help release safe software.\n\nYou report to Team Lead Carlos Rivera. You partner with Product Manager Lina Shah.\n\nYou plan tests, read results, and share release status.\n{% /role_snapshot %}\n\n![CI pipeline dashboard](https://codefresh.io/docs/images/quick-start/quick-start-ci/unit-test-result.png)\n\n## Why this task matters\n\nCustomers trust working features. You keep core paths safe.\n\nYour goal is clear status and low risk before release.\n\n## Key terms for this task\n\n{% term_cards title=\"Words You Use Today\" %}\n- **Smoke test** — A fast check of core features.\n- **Regression suite** — Tests that guard old features.\n- **CI** — Continuous Integration. It runs tests on each change automatically.\n- **Flaky test** — A test that fails and passes with no code change.\n- **Go or no-go** — The release decision.\n- **Coverage** — How much is tested by your tests.\n- **Priority** — The order you handle work based on risk and impact.\n{% /term_cards %}\n\n---\n\n## Your day flow for regression and readiness\n\n{% day_flow title=\"A Typical 4-Hour Planning Block\" %}\n1. 09:00 — Read the sprint stories for 20 minutes.\n2. 09:20 — List changed areas in 10 minutes.\n3. 09:30 — Pick smoke tests in 15 minutes.\n4. 09:45 — Pick regression tests in 25 minutes.\n5. 10:10 — Add stable tests to CI in 10 minutes.\n6. 10:20 — Quarantine flaky tests in 5 minutes.\n7. 10:25 — Read the CI dashboard for 20 minutes.\n8. 10:45 — Write status in 15 minutes.\n9. 11:00 — Share go or no-go view in 10 minutes.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Stay focused on value\" %}\nChoose high-value tests first. Cover the most-used paths and highest risk.\n{% /callout %}\n\n## Explain → Example → Ask\n\nYou choose fast checks for core paths. These are smoke tests.\n\nYou keep past features safe. The regression suite does this.\n\nYou run stable tests on each change in CI.\n\n![Risk matrix](https://safetyculture.com/_next/image?url=https://images.ctfassets.net/ueprkma36dz5/3vxlopFqV8XnhRyR5Sb3GF/702b5e939d76885eb7852f62905e2f2c/5x5-Risk-Matrix-Report.png&w=1920&q=65)\n\n### Example: Release R12\n\nRelease R12 adds password reset and email change.\n\nOne UI test for email change is flaky.\n\nCI shows 24 tests pass, 1 fails, and 2 skip.\n\n{% scenario_walkthrough title=\"Plan regression and release readiness\" scenario=\"Release R12 adds password reset and email change. One flaky UI test exists.\" %}\n1. List changed areas: password reset, email change.\n2. Map each area to tests: pick 4 smoke tests and 12 regression tests.\n3. Add stable tests to CI. Do not block on the flaky UI test.\n4. Quarantine the flaky UI test. Open a fix ticket.\n5. Read CI: note pass, fail, and skipped counts.\n6. Write status: coverage, failures, and risks.\n7. Present go or no-go with reasons.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Using CI results for decisions\" %}\n**Do:**\n- Use only stable tests to block a release.\n- Quarantine flaky tests until fixed.\n- Link tests to stories for traceability.\n\n**Don't:**\n- Ignore a red failure in CI.\n- Add low-value tests before core paths.\n- Change test names without updating traceability.\n{% /do_dont %}\n\n### How to write a 4-line status\n\n- Coverage: 16 of 16 smoke tests pass. 12 of 20 regression tests run.\n- Failures: 1 failing API test on email change. 2 tests skipped.\n- Risks: Password reset has new flow. Email change UI test is flaky.\n- Decision: Go with caution. Watch email change after release.\n\n{% spotlight title=\"Traceability helps coverage\" eyebrow=\"Link tests to stories\" %}\nTraceability links tests to stories. You see what each story covers.\n\nUse story IDs in test names. Example: R12-PR-001.\n{% /spotlight %}\n\n## Quick check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What do you do with a flaky test before release?\" %}\nAnswer using the steps you learned.\n{% /checkpoint %}\n\n---\n\n## How decisions are made\n\nYou share facts. You list coverage, failures, and risks.\n\nCarlos Rivera leads the go or no-go talk. Lina Shah confirms product risk.\n\nOnly stable tests block a release. The team notes next steps in 5 minutes.\n\n{% cta href=\"#next\" label=\"You are ready to plan R12\" /%}",
+            "description": "Day 1 Orientation Handbook page for Software Quality Assurance Analysts and Testers planning regression and release readiness at NorthBridge Apps."
+          },
+          {
+            "type": "CHOICE",
+            "title": "QA Basics: Read → Test → Report — Pop Quiz",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://www.institutedata.com/wp-content/uploads/2023/04/team-manager.png",
+                      "label": "You report to Carlos Rivera."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://images.peopleimages.com/picture/202304/2684876-business-woman-portrait-smile-and-leadership-for-meeting-planning-or-teamwork-collaboration-at-the-office.-happy-and-confident-female-leader-or-manager-smiling-with-arms-crossed-for-team-management-fit_148_148.jpg",
+                      "label": "You report to Lina Shah."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://assets.iwgplc.com/image/upload/c_fill,f_auto,q_auto,w_768,h_325,g_auto:subject//v1756298340/WebsiteImagery/Gallery/HO_6.jpg",
+                      "label": "You report to Release Engineering."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://assets.iwgplc.com/image/upload/c_fill,f_auto,q_auto,w_768,h_400,g_auto:subject//v1756295306/WebsiteImagery/Gallery/FFO_11.jpg",
+                      "label": "You report to QA Vendor PM."
+                    },
+                    {
+                      "id": "opt-1e",
+                      "image": "https://www.ranorex.com/wp-content/uploads/2024/12/CI-CD-pipeline.png",
+                      "label": "You report to CI system."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://currents.dev/_next/image?url=/img/posts/what-is-a-flaky-test-and-how-to-fix-it/poster.png&w=3840&q=100",
+                      "label": "Quarantine the flaky test."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://preview.redd.it/from-fragile-to-agile-automating-the-fight-against-flaky-v0-nwa9734jm6ic1.png?width=926&format=png&auto=webp&s=38531f098f93451aa613f8798289b2e5762123b2",
+                      "label": "Block release with the flaky test."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://cdn.shopify.com/s/files/1/0765/7039/4943/files/decision_tree_3.webp?v=1759158907",
+                      "label": "Assign to Marketing team."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://storiesonboard.com/blog/wp-content/uploads/2023/05/acceptance-criteria-examples.png",
+                      "label": "Rename test for traceability only."
+                    },
+                    {
+                      "id": "opt-2e",
+                      "image": "https://media2.dev.to/dynamic/image/width=800,height=,fit=scale-down,gravity=auto,format=auto/https://dev-to-uploads.s3.amazonaws.com/uploads/articles/46ll8t32uvjjhrn34fxi.png",
+                      "label": "Delete the test from CI forever."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://cdn.prod.website-files.com/622642781cd7e96ac1f66807/69709ef52d123081c7362f5a_695b6c22cf885fc9a3ba1c8b_690325c7a8e79285af5229b3_6859922842d80f23fbb64d34_673e9d683f5066d8fceb115c_6398c081ca636f0fe6d89288_LqyMlwdHC-uGuD6BIF_OVKr_9llHkozvXQtIdw1GLzdrs-TE72k_VnHY5NfgzexgbsC81mP7n2ssUxNciQJxN0nRZjB5hr-iIalTNJUrdAOufinmgwX85GKiokdrAlkVmjifwV62eWGHn6ZLhFfIfdHMSIRguLzpeuxSGM54AZ8jpdAvcAwu-T0DIxjhaQ.png",
+                      "label": "CI runs tests on each change."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://www.xalt.de/wp-content/uploads/2021/06/xalt_no_blue_green_deployment.png",
+                      "label": "CI runs only at night."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://mpugwp.wpengine.com/wp-content/uploads/2024/06/project-phase-gates-1024x580.png",
+                      "label": "Design calls decide all runs."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://cloud.githubusercontent.com/assets/5386897/12099935/934af3d6-b2e0-11e5-817c-abf465a29134.png",
+                      "label": "Manual runs replace CI."
+                    },
+                    {
+                      "id": "opt-3e",
+                      "image": "https://blog.testlodge.com/wp-content/uploads/2019/07/what-is-happy-path-testing-815x428.jpg",
+                      "label": "Only UI tests run in CI."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Read once. Trust what you saw."
+            },
+            "description": "You check key facts. You build confidence. You get quick wins."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Test Ideas: Fast Core Checks vs Full Coverage Guards",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_smoke",
+                  "name": "Smoke tests",
+                  "color": "#FFFFFF",
+                  "bgColor": "#E6F7FF",
+                  "borderColor": "#69C0FF",
+                  "description": "Fast checks of core user paths that run quickly."
+                },
+                {
+                  "id": "bin_regression",
+                  "name": "Regression tests",
+                  "color": "#FFFFFF",
+                  "bgColor": "#F6FFED",
+                  "borderColor": "#95DE64",
+                  "description": "Tests that guard old features and keep past work safe."
+                },
+                {
+                  "id": "bin_bestfit",
+                  "name": "Best fit",
+                  "color": "#FFFFFF",
+                  "bgColor": "#FFF7E6",
+                  "borderColor": "#FFC069",
+                  "description": "Items that do not belong in Smoke tests or Regression tests."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_smoke_def",
+                  "name": "Smoke test",
+                  "binId": "bin_smoke",
+                  "image": "https://www.slideteam.net/media/catalog/product/cache/330x186/s/o/software_testing_colored_icon_in_powerpoint_pptx_png_and_editable_eps_format_slide01.jpg"
+                },
+                {
+                  "id": "item_regression_def",
+                  "name": "Regression suite",
+                  "binId": "bin_regression",
+                  "image": "https://www.ranorex.com/wp-content/uploads/2022/09/regression-testing-many-tc-few-resources@2x-1024x376.png"
+                },
+                {
+                  "id": "item_ci_runs",
+                  "name": "CI",
+                  "binId": "bin_bestfit",
+                  "image": "https://www.ranorex.com/wp-content/uploads/2024/12/CI-CD-pipeline.png"
+                },
+                {
+                  "id": "item_flaky",
+                  "name": "Flaky test",
+                  "binId": "bin_bestfit",
+                  "image": "https://cdn.iconscout.com/icon/premium/png-256-thumb/software-testing-icon-svg-download-png-7688314.png?f=webp&w=128"
+                },
+                {
+                  "id": "item_go_nogo",
+                  "name": "Go or no-go",
+                  "binId": "bin_bestfit",
+                  "image": "https://cdn.shopify.com/s/files/1/0765/7039/4943/files/decision_tree_3.webp?v=1759158907"
+                },
+                {
+                  "id": "item_coverage",
+                  "name": "Coverage",
+                  "binId": "bin_bestfit",
+                  "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-874-pub-jira-2c6382a4-7cc0-4eaa-b914-732b7624f156-screenshot-1722423264.png"
+                },
+                {
+                  "id": "item_smoke_core_paths",
+                  "name": "Smoke tests check core paths fast.",
+                  "binId": "bin_smoke",
+                  "image": "https://media2.dev.to/dynamic/image/width=800,height=,fit=scale-down,gravity=auto,format=auto/https://dev-to-uploads.s3.amazonaws.com/uploads/articles/46ll8t32uvjjhrn34fxi.png"
+                },
+                {
+                  "id": "task-3-item-8",
+                  "name": "Regression keeps past features safe.",
+                  "binId": "bin_regression",
+                  "image": "CI pipeline dashboard"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit your sorted list",
+                "itemsHeading": "Drag each item into the right bin.",
+                "emptyStateMessage": "No items yet. Drag items into bins."
+              },
+              "helpTip": "This keeps releases safe. Sort fast core checks into Smoke tests. Sort full coverage guards into Regression tests. Then place anything that does not fit into Best fit."
+            },
+            "description": "You plan tests for release R12. Sort each test idea into the right bin."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "QA Basics: Read → Test → Report — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner responds to each cue. Short answers are fine."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_stable_block",
+                  "weight": 1,
+                  "description": "States that only stable tests should block a release."
+                },
+                {
+                  "id": "r3",
+                  "key": "accuracy_flaky",
+                  "weight": 1,
+                  "description": "States that flaky tests go to quarantine until fixed."
+                },
+                {
+                  "id": "r4",
+                  "key": "accuracy_status_3",
+                  "weight": 1,
+                  "description": "States all three status items."
+                },
+                {
+                  "id": "r5",
+                  "key": "next_step",
+                  "weight": 1,
+                  "description": "Names the next step for release readiness."
+                }
+              ],
+              "persona": {
+                "name": "QA Tester",
+                "role": "Software Quality Assurance Analysts and Testers at NorthBridge Apps",
+                "style": "Friendly teammate. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Use support-first wording: purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, quick status before the go or no-go. I will ask a few short things. You can check the panel anytime.",
+                "setting": "Short release meeting at NorthBridge Apps. You give a fast update to teammates.",
+                "summary": "You plan tests and share release status for R12. You work with Carlos Rivera and Lina Shah. You use CI, smoke tests, and a regression suite. You handle flaky tests with quarantine."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State only stable tests block a release",
+                  "description": "Say that only stable tests should block a release.",
+                  "completionSignal": "Learner says: Only stable tests should block a release."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State flaky tests go to quarantine",
+                  "description": "Say that flaky tests go to quarantine until fixed.",
+                  "completionSignal": "Learner says: Flaky tests go to quarantine until fixed."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State the three status items",
+                  "description": "Say that status lists coverage, failures, and risks.",
+                  "completionSignal": "Learner lists: coverage, failures, and risks."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for plan regression and release readiness",
+                  "description": "Say the best next step now is to share go or no-go with reasons.",
+                  "completionSignal": "Learner states the next step: share go or no-go with reasons."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Plan a small regression suite and share clear release status for a go or no-go at NorthBridge Apps."
+          }
+        ],
+        "description": "You plan a small regression suite and share release status."
+      }
+    ],
+    "session": {
+      "goal": "Build entry-level QA skills for stories, tests, defects, and release talk.",
+      "name": "QA Basics: Read → Test → Report",
+      "role": "Software Quality Assurance Analysts and Testers",
+      "cluster": "Information Technology",
+      "description": "You practice core QA work: read stories, design tests, report defects, and talk with teammates."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T17:58:38.576Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Run manual tests and report defects with steps, expected, and actual.",
+          "name": "Execute tests and log defects",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "QA Basics: Read → Test → Report",
+              "markdown": "## QA Basics: Read → Test → Report at NorthBridge Apps\n\n{% stat label=\"Session Length (minutes)\" value=\"20\" trend=\"up\" /%}\n\nYou start as a **Software Quality Assurance Analysts and Testers**. This role finds problems.\n\nYou work at NorthBridge Apps in the QA room on Floor 3.\n\nYou help users by finding issues before release.\n\n{% role_snapshot title=\"Your Role\" role=\"Junior QA Tester\" purpose=\"Run tests and report defects so they get fixed\" %}\nYou report to Team Lead Priya Shah.\n\nYou also work with Developer Marcus Lee.\n\nYou focus on clear steps, clear evidence, and clear reports.\n{% /role_snapshot %}\n\n---\n\n## Why this task matters\n\nBad issues block users. You protect users.\n\nThis task proves if a story is ready.\n\nYou run tests, capture proof, and write a helpful report.\n\n{% term_cards title=\"Key QA Terms\" %}\n- **Test run** — means a group of test executions you perform now.\n- **Defect** — means a problem in the product.\n- **Steps to reproduce** — means actions to see the defect every time.\n- **Expected result** — means what should happen based on the story.\n- **Actual result** — means what did happen during the test.\n- **Severity** — means how bad the impact is on the user.\n- **Environment** — means where you test, like staging or production.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Use the right place\" %}\nYou test on staging, not production. Use the Staging environment only for this task.\n{% /callout %}\n\n## Your shift flow\n\nYou test story QA-102 on staging today.\n\nYou start at 9:00 AM and end at 11:00 AM.\n\nAim to finish 1 test run with 12 test cases.\n\n{% day_flow title=\"Two-Hour Test Window\" %}\n1. 9:00 AM — Open the test run for QA-102 in the tracker.\n2. 9:10 AM — Read expected results for the first 4 test cases.\n3. 9:20 AM — Execute steps exactly. Mark pass or fail right away.\n4. 10:00 AM — Capture 2 to 4 screenshots for any fails.\n5. 10:30 AM — Write defect reports for each fail.\n6. 10:50 AM — Link each defect to QA-102 and the failed test case.\n7. 11:00 AM — Message Priya Shah with a short status.\n{% /day_flow %}\n\n---\n\n## Explain → Example → Ask: Execute tests and log defects\n\nYou follow steps in order. This keeps results accurate.\n\nYou compare expected vs actual. You mark pass or fail.\n\nYou attach clear proof. You report with facts only.\n\n{% scenario_walkthrough title=\"Testing QA-102: Invalid token message shows wrong text\" scenario=\"Staging reset link shows the wrong error for an invalid token.\" %}\n1. Open the test run for QA-102 in the tracker.\n2. Follow the test case steps exactly, in order.\n3. Compare the expected result and the actual result.\n4. If a step fails, take a screenshot and save the time, like 10:22.\n5. Open a defect and add steps to reproduce, expected, actual, and environment.\n{% /scenario_walkthrough %}\n\nExample:\n\n- Expected result: The page shows \"Token expired. Request a new link.\" in 1 second.\n\n- Actual result: The page shows \"Unknown error\" after 3 seconds.\n\nAsk:\n\n- What do you mark for this test case? You mark fail.\n\n{% do_dont title=\"Defect reporting\" %}\n**Do:**\n- Keep the defect title short, under 60 characters.\n- Set severity by user impact. Use High if users cannot reset.\n- Link the defect to QA-102 and the failed test case.\n\n**Don't:**\n- Do not include personal data in screenshots.\n- Do not guess causes. Report facts only.\n- Do not leave out the environment name.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Evidence that helps\" %}\nAdd at least 1 screenshot and, if possible, a log snippet with a timestamp.\n\nName files like QA-102_reset_error_2026-03-09_10-22.png.\n{% /callout %}\n\n## Decision rules you use\n\nYou set **Severity** by user impact, not team workload.\n\nUse Low, Medium, or High. For blocked access, choose High.\n\nAlways record the **Environment** name, like Staging.\n\n---\n\n## Retest and close\n\nAfter a fix, you retest on staging.\n\nYou repeat the steps to reproduce.\n\nIf the expected result shows, you close the defect with new proof.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Where do you test QA-102 for this task?\" %}\nAnswer from the page above in one word.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"Start the QA-102 test run now\" /%}",
+              "description": "Day 1 Orientation Handbook page for Junior QA Tester at NorthBridge Apps: Execute tests and log defects."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Execute tests and log defects",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://assets.northflank.com/staging_env_95ca6c42e7.png?auto=avif&quality=100&width=937",
+                        "label": "You test QA-102 on Staging."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://oroinc.com/b2b-ecommerce/wp-content/uploads/sites/3/2019/05/Software-environments.png?x70520",
+                        "label": "You test QA-102 on Production."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://media.designrush.com/articles/82932/conversions/top-SaaS-companies-preview.jpg",
+                        "label": "You deploy code to Staging today."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://testsigma.com/blog/wp-content/uploads/environment.jpg?format=webp&w=3840&q=75",
+                        "label": "You test QA-102 on Development."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://flatirons.com/static/29a6e2132dba94118ff622f18777647f/bf828/5-2.webp",
+                        "label": "You test QA-201 on Staging."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-6",
+                        "image": "https://cloud.githubusercontent.com/assets/5386897/12100134/d7c3e83c-b2e1-11e5-91bf-ce3d09d99e7f.png",
+                        "label": "You compare expected vs actual to mark pass or fail."
+                      },
+                      {
+                        "id": "opt-7",
+                        "image": "https://www.slideteam.net/media/catalog/product/cache/330x186/s/e/security_software_testing_analysis_approach_icon_slide01.jpg",
+                        "label": "You mark pass if steps feel right."
+                      },
+                      {
+                        "id": "opt-8",
+                        "image": "https://www.rasmussen.edu/images/rasmussenlibraries/blogs/school-of-technology/what-does-a-qa-analyst-do.jpg?sfvrsn=bafefed2_1",
+                        "label": "You mark fail after dev review."
+                      },
+                      {
+                        "id": "opt-9",
+                        "image": "https://i.sstatic.net/oTCKw8IA.png",
+                        "label": "You compare logs only to decide."
+                      },
+                      {
+                        "id": "opt-10",
+                        "image": "https://cloud.githubusercontent.com/assets/5386897/12099935/934af3d6-b2e0-11e5-817c-abf465a29134.png",
+                        "label": "You decide by how long it takes."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-6"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-11",
+                        "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-874-pub-jira-2c6382a4-7cc0-4eaa-b914-732b7624f156-screenshot-1722423264.png",
+                        "label": "A defect includes steps, expected, actual, and environment."
+                      },
+                      {
+                        "id": "opt-12",
+                        "image": "https://cdn.prod.website-files.com/5c932c8d4bd22c7d96b8ac28/66239a990210e3a584e3d9a0_screen%20recording%20issue%20reporting%20tool.webp",
+                        "label": "A defect includes guesses about root cause."
+                      },
+                      {
+                        "id": "opt-13",
+                        "image": "https://userback.io/wp-content/uploads/2024/12/Bug-tracking-contextual-reports.png",
+                        "label": "A defect skips the environment name."
+                      },
+                      {
+                        "id": "opt-14",
+                        "image": "https://process.filestackapi.com/output=format:png/resize=height:750/WvevGBwhQcmP1Ym0d6Pw",
+                        "label": "A defect lists team workload for severity."
+                      },
+                      {
+                        "id": "opt-15",
+                        "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-877-pub-servicenow-screenshot-1722423281.png",
+                        "label": "A defect needs a video only."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-11"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Look for exact words from the page."
+              },
+              "description": "You check one fact per question. Read carefully. You can do this."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort defect report fields: required vs optional",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-required",
+                    "name": "Required in defect report",
+                    "color": "#0B6EF0",
+                    "bgColor": "#E8F1FF",
+                    "borderColor": "#0B6EF0",
+                    "description": "These fields must be in every defect report you write."
+                  },
+                  {
+                    "id": "bin-optional",
+                    "name": "Optional or nice-to-have",
+                    "color": "#5C6A70",
+                    "bgColor": "#F4F6F6",
+                    "borderColor": "#5C6A70",
+                    "description": "These help, but they are not always required."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#7A49A5",
+                    "bgColor": "#F3ECFA",
+                    "borderColor": "#7A49A5",
+                    "description": "This item fits better in another bin. Place it where it belongs."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-steps",
+                    "name": "Steps to reproduce",
+                    "binId": "bin-required",
+                    "image": "https://en.training.qatestlab.com/wp-content/uploads/2021/11/How-to-write-steps-to-reproduce-the-bug-.jpg"
+                  },
+                  {
+                    "id": "item-expected",
+                    "name": "Expected result",
+                    "binId": "bin-required",
+                    "image": "https://blog.testlodge.com/wp-content/uploads/2019/07/what-is-happy-path-testing-815x428.jpg"
+                  },
+                  {
+                    "id": "item-actual",
+                    "name": "Actual result",
+                    "binId": "bin-required",
+                    "image": "https://thumbs.dreamstime.com/b/sqa-software-quality-assurance-concept-verifying-software-meets-required-quality-standards-user-customer-s-needs-279042280.jpg"
+                  },
+                  {
+                    "id": "item-environment",
+                    "name": "Environment",
+                    "binId": "bin-required",
+                    "image": "https://media.designrush.com/articles/741270/conversions/Staging-Environment-Software-Testing-in-Staging-Explained-details.jpg"
+                  },
+                  {
+                    "id": "item-severity",
+                    "name": "Severity",
+                    "binId": "bin-optional",
+                    "image": "https://runframe.io/images/articles/incident-severity-levels/incident-severity-levels-og.webp"
+                  },
+                  {
+                    "id": "item-screenshot",
+                    "name": "Screenshot",
+                    "binId": "bin-optional",
+                    "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-874-pub-jira-2c6382a4-7cc0-4eaa-b914-732b7624f156-screenshot-1722423264.png"
+                  },
+                  {
+                    "id": "item-timestamp",
+                    "name": "Timestamp",
+                    "binId": "bin-optional",
+                    "image": "https://user-images.githubusercontent.com/2526486/75874431-55363d00-5e1a-11ea-886a-f6c47c9adfba.png"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Follow steps exactly.",
+                    "binId": "bin-optional",
+                    "image": "test run dashboard pass fail"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into a bin",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "You keep users safe. Sort each item where it belongs. Use the side panel for help."
+              },
+              "description": "You build strong QA habits. Sort fields into the right bin. This helps you write complete defect reports."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "QA Basics: Read → Test → Report — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Makes a clear attempt on each turn."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy",
+                    "weight": 1,
+                    "description": "Gives the exact fact from the description with the same terms."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Uses short sentences and the given terms like **Severity** and Staging."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "correction",
+                    "weight": 1,
+                    "description": "Adjusts answer after a friendly prompt."
+                  }
+                ],
+                "persona": {
+                  "name": "Marcus Lee",
+                  "role": "Developer at NorthBridge Apps",
+                  "style": "Friendly teammate. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line. Support-first: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, thanks for the ping about the invalid token error on QA-102. Quick check first. Which environment do you test this on?",
+                  "setting": "Chat window between you and Marcus during today’s 9:00 AM to 11:00 AM test window.",
+                  "summary": "You are a QA tester at NorthBridge Apps. You message Developer Marcus Lee about the invalid token error on Staging for story QA-102. You confirm what you include in the defect and why. You keep each answer short and clear."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State testing environment",
+                    "description": "State that testing happens on Staging, not production.",
+                    "completionSignal": "Learner says: “Staging” or “I test on Staging.”"
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State defect completeness",
+                    "description": "State that the defect report includes **steps to reproduce**.",
+                    "completionSignal": "Learner says: “I include steps to reproduce.”"
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State severity rule",
+                    "description": "State that **Severity** reflects user impact.",
+                    "completionSignal": "Learner says: “Severity is set by user impact.”"
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State traceability links",
+                    "description": "State that the defect links to QA-102 and the failing test case.",
+                    "completionSignal": "Learner says: “I link to QA-102 and the failed test case.”"
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "You practice a short QA handoff chat with Developer Marcus Lee about the invalid token error on Staging. You recall key facts from the description. You state the right details in simple steps."
+            }
+          ],
+          "description": "You run tests, capture evidence, and write clear defect reports."
+        },
+        {
+          "goal": "Run manual tests and report defects with steps, expected, and actual.",
+          "name": "Execute tests and log defects",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "QA Basics: Read → Test → Report",
+              "markdown": "## QA Basics: Read → Test → Report at NorthBridge Apps\n\n{% stat label=\"Session Length (minutes)\" value=\"20\" trend=\"up\" /%}\n\nYou start as a **Software Quality Assurance Analysts and Testers**. This role finds problems.\n\nYou work at NorthBridge Apps in the QA room on Floor 3.\n\nYou help users by finding issues before release.\n\n{% role_snapshot title=\"Your Role\" role=\"Junior QA Tester\" purpose=\"Run tests and report defects so they get fixed\" %}\nYou report to Team Lead Priya Shah.\n\nYou also work with Developer Marcus Lee.\n\nYou focus on clear steps, clear evidence, and clear reports.\n{% /role_snapshot %}\n\n---\n\n## Why this task matters\n\nBad issues block users. You protect users.\n\nThis task proves if a story is ready.\n\nYou run tests, capture proof, and write a helpful report.\n\n{% term_cards title=\"Key QA Terms\" %}\n- **Test run** — means a group of test executions you perform now.\n- **Defect** — means a problem in the product.\n- **Steps to reproduce** — means actions to see the defect every time.\n- **Expected result** — means what should happen based on the story.\n- **Actual result** — means what did happen during the test.\n- **Severity** — means how bad the impact is on the user.\n- **Environment** — means where you test, like staging or production.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Use the right place\" %}\nYou test on staging, not production. Use the Staging environment only for this task.\n{% /callout %}\n\n## Your shift flow\n\nYou test story QA-102 on staging today.\n\nYou start at 9:00 AM and end at 11:00 AM.\n\nAim to finish 1 test run with 12 test cases.\n\n{% day_flow title=\"Two-Hour Test Window\" %}\n1. 9:00 AM — Open the test run for QA-102 in the tracker.\n2. 9:10 AM — Read expected results for the first 4 test cases.\n3. 9:20 AM — Execute steps exactly. Mark pass or fail right away.\n4. 10:00 AM — Capture 2 to 4 screenshots for any fails.\n5. 10:30 AM — Write defect reports for each fail.\n6. 10:50 AM — Link each defect to QA-102 and the failed test case.\n7. 11:00 AM — Message Priya Shah with a short status.\n{% /day_flow %}\n\n---\n\n## Explain → Example → Ask: Execute tests and log defects\n\nYou follow steps in order. This keeps results accurate.\n\nYou compare expected vs actual. You mark pass or fail.\n\nYou attach clear proof. You report with facts only.\n\n{% scenario_walkthrough title=\"Testing QA-102: Invalid token message shows wrong text\" scenario=\"Staging reset link shows the wrong error for an invalid token.\" %}\n1. Open the test run for QA-102 in the tracker.\n2. Follow the test case steps exactly, in order.\n3. Compare the expected result and the actual result.\n4. If a step fails, take a screenshot and save the time, like 10:22.\n5. Open a defect and add steps to reproduce, expected, actual, and environment.\n{% /scenario_walkthrough %}\n\nExample:\n\n- Expected result: The page shows \"Token expired. Request a new link.\" in 1 second.\n\n- Actual result: The page shows \"Unknown error\" after 3 seconds.\n\nAsk:\n\n- What do you mark for this test case? You mark fail.\n\n{% do_dont title=\"Defect reporting\" %}\n**Do:**\n- Keep the defect title short, under 60 characters.\n- Set severity by user impact. Use High if users cannot reset.\n- Link the defect to QA-102 and the failed test case.\n\n**Don't:**\n- Do not include personal data in screenshots.\n- Do not guess causes. Report facts only.\n- Do not leave out the environment name.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Evidence that helps\" %}\nAdd at least 1 screenshot and, if possible, a log snippet with a timestamp.\n\nName files like QA-102_reset_error_2026-03-09_10-22.png.\n{% /callout %}\n\n## Decision rules you use\n\nYou set **Severity** by user impact, not team workload.\n\nUse Low, Medium, or High. For blocked access, choose High.\n\nAlways record the **Environment** name, like Staging.\n\n---\n\n## Retest and close\n\nAfter a fix, you retest on staging.\n\nYou repeat the steps to reproduce.\n\nIf the expected result shows, you close the defect with new proof.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Where do you test QA-102 for this task?\" %}\nAnswer from the page above in one word.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"Start the QA-102 test run now\" /%}",
+              "description": "Day 1 Orientation Handbook page for Junior QA Tester at NorthBridge Apps: Execute tests and log defects."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Execute tests and log defects",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1",
+                        "image": "https://assets.northflank.com/staging_env_95ca6c42e7.png?auto=avif&quality=100&width=937",
+                        "label": "You test QA-102 on Staging."
+                      },
+                      {
+                        "id": "opt-2",
+                        "image": "https://oroinc.com/b2b-ecommerce/wp-content/uploads/sites/3/2019/05/Software-environments.png?x70520",
+                        "label": "You test QA-102 on Production."
+                      },
+                      {
+                        "id": "opt-3",
+                        "image": "https://media.designrush.com/articles/82932/conversions/top-SaaS-companies-preview.jpg",
+                        "label": "You deploy code to Staging today."
+                      },
+                      {
+                        "id": "opt-4",
+                        "image": "https://testsigma.com/blog/wp-content/uploads/environment.jpg?format=webp&w=3840&q=75",
+                        "label": "You test QA-102 on Development."
+                      },
+                      {
+                        "id": "opt-5",
+                        "image": "https://flatirons.com/static/29a6e2132dba94118ff622f18777647f/bf828/5-2.webp",
+                        "label": "You test QA-201 on Staging."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-6",
+                        "image": "https://cloud.githubusercontent.com/assets/5386897/12100134/d7c3e83c-b2e1-11e5-91bf-ce3d09d99e7f.png",
+                        "label": "You compare expected vs actual to mark pass or fail."
+                      },
+                      {
+                        "id": "opt-7",
+                        "image": "https://www.slideteam.net/media/catalog/product/cache/330x186/s/e/security_software_testing_analysis_approach_icon_slide01.jpg",
+                        "label": "You mark pass if steps feel right."
+                      },
+                      {
+                        "id": "opt-8",
+                        "image": "https://www.rasmussen.edu/images/rasmussenlibraries/blogs/school-of-technology/what-does-a-qa-analyst-do.jpg?sfvrsn=bafefed2_1",
+                        "label": "You mark fail after dev review."
+                      },
+                      {
+                        "id": "opt-9",
+                        "image": "https://i.sstatic.net/oTCKw8IA.png",
+                        "label": "You compare logs only to decide."
+                      },
+                      {
+                        "id": "opt-10",
+                        "image": "https://cloud.githubusercontent.com/assets/5386897/12099935/934af3d6-b2e0-11e5-817c-abf465a29134.png",
+                        "label": "You decide by how long it takes."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-6"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-11",
+                        "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-874-pub-jira-2c6382a4-7cc0-4eaa-b914-732b7624f156-screenshot-1722423264.png",
+                        "label": "A defect includes steps, expected, actual, and environment."
+                      },
+                      {
+                        "id": "opt-12",
+                        "image": "https://cdn.prod.website-files.com/5c932c8d4bd22c7d96b8ac28/66239a990210e3a584e3d9a0_screen%20recording%20issue%20reporting%20tool.webp",
+                        "label": "A defect includes guesses about root cause."
+                      },
+                      {
+                        "id": "opt-13",
+                        "image": "https://userback.io/wp-content/uploads/2024/12/Bug-tracking-contextual-reports.png",
+                        "label": "A defect skips the environment name."
+                      },
+                      {
+                        "id": "opt-14",
+                        "image": "https://process.filestackapi.com/output=format:png/resize=height:750/WvevGBwhQcmP1Ym0d6Pw",
+                        "label": "A defect lists team workload for severity."
+                      },
+                      {
+                        "id": "opt-15",
+                        "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-877-pub-servicenow-screenshot-1722423281.png",
+                        "label": "A defect needs a video only."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-11"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Look for exact words from the page."
+              },
+              "description": "You check one fact per question. Read carefully. You can do this."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort defect report fields: required vs optional",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-required",
+                    "name": "Required in defect report",
+                    "color": "#0B6EF0",
+                    "bgColor": "#E8F1FF",
+                    "borderColor": "#0B6EF0",
+                    "description": "These fields must be in every defect report you write."
+                  },
+                  {
+                    "id": "bin-optional",
+                    "name": "Optional or nice-to-have",
+                    "color": "#5C6A70",
+                    "bgColor": "#F4F6F6",
+                    "borderColor": "#5C6A70",
+                    "description": "These help, but they are not always required."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#7A49A5",
+                    "bgColor": "#F3ECFA",
+                    "borderColor": "#7A49A5",
+                    "description": "This item fits better in another bin. Place it where it belongs."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-steps",
+                    "name": "Steps to reproduce",
+                    "binId": "bin-required",
+                    "image": "https://en.training.qatestlab.com/wp-content/uploads/2021/11/How-to-write-steps-to-reproduce-the-bug-.jpg"
+                  },
+                  {
+                    "id": "item-expected",
+                    "name": "Expected result",
+                    "binId": "bin-required",
+                    "image": "https://blog.testlodge.com/wp-content/uploads/2019/07/what-is-happy-path-testing-815x428.jpg"
+                  },
+                  {
+                    "id": "item-actual",
+                    "name": "Actual result",
+                    "binId": "bin-required",
+                    "image": "https://thumbs.dreamstime.com/b/sqa-software-quality-assurance-concept-verifying-software-meets-required-quality-standards-user-customer-s-needs-279042280.jpg"
+                  },
+                  {
+                    "id": "item-environment",
+                    "name": "Environment",
+                    "binId": "bin-required",
+                    "image": "https://media.designrush.com/articles/741270/conversions/Staging-Environment-Software-Testing-in-Staging-Explained-details.jpg"
+                  },
+                  {
+                    "id": "item-severity",
+                    "name": "Severity",
+                    "binId": "bin-optional",
+                    "image": "https://runframe.io/images/articles/incident-severity-levels/incident-severity-levels-og.webp"
+                  },
+                  {
+                    "id": "item-screenshot",
+                    "name": "Screenshot",
+                    "binId": "bin-optional",
+                    "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-874-pub-jira-2c6382a4-7cc0-4eaa-b914-732b7624f156-screenshot-1722423264.png"
+                  },
+                  {
+                    "id": "item-timestamp",
+                    "name": "Timestamp",
+                    "binId": "bin-optional",
+                    "image": "https://user-images.githubusercontent.com/2526486/75874431-55363d00-5e1a-11ea-886a-f6c47c9adfba.png"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Follow steps exactly.",
+                    "binId": "bin-optional",
+                    "image": "test run dashboard pass fail"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into a bin",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "You keep users safe. Sort each item where it belongs. Use the side panel for help."
+              },
+              "description": "You build strong QA habits. Sort fields into the right bin. This helps you write complete defect reports."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "QA Basics: Read → Test → Report — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Makes a clear attempt on each turn."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy",
+                    "weight": 1,
+                    "description": "Gives the exact fact from the description with the same terms."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Uses short sentences and the given terms like **Severity** and Staging."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "correction",
+                    "weight": 1,
+                    "description": "Adjusts answer after a friendly prompt."
+                  }
+                ],
+                "persona": {
+                  "name": "Marcus Lee",
+                  "role": "Developer at NorthBridge Apps",
+                  "style": "Friendly teammate. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. One idea per line. Support-first: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, thanks for the ping about the invalid token error on QA-102. Quick check first. Which environment do you test this on?",
+                  "setting": "Chat window between you and Marcus during today’s 9:00 AM to 11:00 AM test window.",
+                  "summary": "You are a QA tester at NorthBridge Apps. You message Developer Marcus Lee about the invalid token error on Staging for story QA-102. You confirm what you include in the defect and why. You keep each answer short and clear."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State testing environment",
+                    "description": "State that testing happens on Staging, not production.",
+                    "completionSignal": "Learner says: “Staging” or “I test on Staging.”"
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State defect completeness",
+                    "description": "State that the defect report includes **steps to reproduce**.",
+                    "completionSignal": "Learner says: “I include steps to reproduce.”"
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State severity rule",
+                    "description": "State that **Severity** reflects user impact.",
+                    "completionSignal": "Learner says: “Severity is set by user impact.”"
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "State traceability links",
+                    "description": "State that the defect links to QA-102 and the failing test case.",
+                    "completionSignal": "Learner says: “I link to QA-102 and the failed test case.”"
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "You practice a short QA handoff chat with Developer Marcus Lee about the invalid token error on Staging. You recall key facts from the description. You state the right details in simple steps."
+            }
+          ],
+          "description": "You run tests, capture evidence, and write clear defect reports."
+        },
+        {
+          "goal": "Choose high-value tests and report clear release risk and status.",
+          "name": "Plan regression and release readiness",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "QA Basics: Read → Test → Report",
+              "markdown": "## QA Basics: Read → Test → Report\n\n{% stat label=\"Session Goal\" value=\"Plan regression & readiness\" /%}\n\n{% role_snapshot title=\"Your Role\" role=\"Software Quality Assurance Analysts and Testers\" purpose=\"Protect releases by keeping key tests green and risks known\" %}\nYou work at NorthBridge Apps. You help release safe software.\n\nYou report to Team Lead Carlos Rivera. You partner with Product Manager Lina Shah.\n\nYou plan tests, read results, and share release status.\n{% /role_snapshot %}\n\n![CI pipeline dashboard](https://codefresh.io/docs/images/quick-start/quick-start-ci/unit-test-result.png)\n\n## Why this task matters\n\nCustomers trust working features. You keep core paths safe.\n\nYour goal is clear status and low risk before release.\n\n## Key terms for this task\n\n{% term_cards title=\"Words You Use Today\" %}\n- **Smoke test** — A fast check of core features.\n- **Regression suite** — Tests that guard old features.\n- **CI** — Continuous Integration. It runs tests on each change automatically.\n- **Flaky test** — A test that fails and passes with no code change.\n- **Go or no-go** — The release decision.\n- **Coverage** — How much is tested by your tests.\n- **Priority** — The order you handle work based on risk and impact.\n{% /term_cards %}\n\n---\n\n## Your day flow for regression and readiness\n\n{% day_flow title=\"A Typical 4-Hour Planning Block\" %}\n1. 09:00 — Read the sprint stories for 20 minutes.\n2. 09:20 — List changed areas in 10 minutes.\n3. 09:30 — Pick smoke tests in 15 minutes.\n4. 09:45 — Pick regression tests in 25 minutes.\n5. 10:10 — Add stable tests to CI in 10 minutes.\n6. 10:20 — Quarantine flaky tests in 5 minutes.\n7. 10:25 — Read the CI dashboard for 20 minutes.\n8. 10:45 — Write status in 15 minutes.\n9. 11:00 — Share go or no-go view in 10 minutes.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Stay focused on value\" %}\nChoose high-value tests first. Cover the most-used paths and highest risk.\n{% /callout %}\n\n## Explain → Example → Ask\n\nYou choose fast checks for core paths. These are smoke tests.\n\nYou keep past features safe. The regression suite does this.\n\nYou run stable tests on each change in CI.\n\n![Risk matrix](https://safetyculture.com/_next/image?url=https://images.ctfassets.net/ueprkma36dz5/3vxlopFqV8XnhRyR5Sb3GF/702b5e939d76885eb7852f62905e2f2c/5x5-Risk-Matrix-Report.png&w=1920&q=65)\n\n### Example: Release R12\n\nRelease R12 adds password reset and email change.\n\nOne UI test for email change is flaky.\n\nCI shows 24 tests pass, 1 fails, and 2 skip.\n\n{% scenario_walkthrough title=\"Plan regression and release readiness\" scenario=\"Release R12 adds password reset and email change. One flaky UI test exists.\" %}\n1. List changed areas: password reset, email change.\n2. Map each area to tests: pick 4 smoke tests and 12 regression tests.\n3. Add stable tests to CI. Do not block on the flaky UI test.\n4. Quarantine the flaky UI test. Open a fix ticket.\n5. Read CI: note pass, fail, and skipped counts.\n6. Write status: coverage, failures, and risks.\n7. Present go or no-go with reasons.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Using CI results for decisions\" %}\n**Do:**\n- Use only stable tests to block a release.\n- Quarantine flaky tests until fixed.\n- Link tests to stories for traceability.\n\n**Don't:**\n- Ignore a red failure in CI.\n- Add low-value tests before core paths.\n- Change test names without updating traceability.\n{% /do_dont %}\n\n### How to write a 4-line status\n\n- Coverage: 16 of 16 smoke tests pass. 12 of 20 regression tests run.\n- Failures: 1 failing API test on email change. 2 tests skipped.\n- Risks: Password reset has new flow. Email change UI test is flaky.\n- Decision: Go with caution. Watch email change after release.\n\n{% spotlight title=\"Traceability helps coverage\" eyebrow=\"Link tests to stories\" %}\nTraceability links tests to stories. You see what each story covers.\n\nUse story IDs in test names. Example: R12-PR-001.\n{% /spotlight %}\n\n## Quick check\n\n{% checkpoint title=\"Quick Check\" prompt=\"What do you do with a flaky test before release?\" %}\nAnswer using the steps you learned.\n{% /checkpoint %}\n\n---\n\n## How decisions are made\n\nYou share facts. You list coverage, failures, and risks.\n\nCarlos Rivera leads the go or no-go talk. Lina Shah confirms product risk.\n\nOnly stable tests block a release. The team notes next steps in 5 minutes.\n\n{% cta href=\"#next\" label=\"You are ready to plan R12\" /%}",
+              "description": "Day 1 Orientation Handbook page for Software Quality Assurance Analysts and Testers planning regression and release readiness at NorthBridge Apps."
+            },
+            {
+              "type": "CHOICE",
+              "title": "QA Basics: Read → Test → Report — Pop Quiz",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://www.institutedata.com/wp-content/uploads/2023/04/team-manager.png",
+                        "label": "You report to Carlos Rivera."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://images.peopleimages.com/picture/202304/2684876-business-woman-portrait-smile-and-leadership-for-meeting-planning-or-teamwork-collaboration-at-the-office.-happy-and-confident-female-leader-or-manager-smiling-with-arms-crossed-for-team-management-fit_148_148.jpg",
+                        "label": "You report to Lina Shah."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://assets.iwgplc.com/image/upload/c_fill,f_auto,q_auto,w_768,h_325,g_auto:subject//v1756298340/WebsiteImagery/Gallery/HO_6.jpg",
+                        "label": "You report to Release Engineering."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://assets.iwgplc.com/image/upload/c_fill,f_auto,q_auto,w_768,h_400,g_auto:subject//v1756295306/WebsiteImagery/Gallery/FFO_11.jpg",
+                        "label": "You report to QA Vendor PM."
+                      },
+                      {
+                        "id": "opt-1e",
+                        "image": "https://www.ranorex.com/wp-content/uploads/2024/12/CI-CD-pipeline.png",
+                        "label": "You report to CI system."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://currents.dev/_next/image?url=/img/posts/what-is-a-flaky-test-and-how-to-fix-it/poster.png&w=3840&q=100",
+                        "label": "Quarantine the flaky test."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://preview.redd.it/from-fragile-to-agile-automating-the-fight-against-flaky-v0-nwa9734jm6ic1.png?width=926&format=png&auto=webp&s=38531f098f93451aa613f8798289b2e5762123b2",
+                        "label": "Block release with the flaky test."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://cdn.shopify.com/s/files/1/0765/7039/4943/files/decision_tree_3.webp?v=1759158907",
+                        "label": "Assign to Marketing team."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://storiesonboard.com/blog/wp-content/uploads/2023/05/acceptance-criteria-examples.png",
+                        "label": "Rename test for traceability only."
+                      },
+                      {
+                        "id": "opt-2e",
+                        "image": "https://media2.dev.to/dynamic/image/width=800,height=,fit=scale-down,gravity=auto,format=auto/https://dev-to-uploads.s3.amazonaws.com/uploads/articles/46ll8t32uvjjhrn34fxi.png",
+                        "label": "Delete the test from CI forever."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://cdn.prod.website-files.com/622642781cd7e96ac1f66807/69709ef52d123081c7362f5a_695b6c22cf885fc9a3ba1c8b_690325c7a8e79285af5229b3_6859922842d80f23fbb64d34_673e9d683f5066d8fceb115c_6398c081ca636f0fe6d89288_LqyMlwdHC-uGuD6BIF_OVKr_9llHkozvXQtIdw1GLzdrs-TE72k_VnHY5NfgzexgbsC81mP7n2ssUxNciQJxN0nRZjB5hr-iIalTNJUrdAOufinmgwX85GKiokdrAlkVmjifwV62eWGHn6ZLhFfIfdHMSIRguLzpeuxSGM54AZ8jpdAvcAwu-T0DIxjhaQ.png",
+                        "label": "CI runs tests on each change."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://www.xalt.de/wp-content/uploads/2021/06/xalt_no_blue_green_deployment.png",
+                        "label": "CI runs only at night."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://mpugwp.wpengine.com/wp-content/uploads/2024/06/project-phase-gates-1024x580.png",
+                        "label": "Design calls decide all runs."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://cloud.githubusercontent.com/assets/5386897/12099935/934af3d6-b2e0-11e5-817c-abf465a29134.png",
+                        "label": "Manual runs replace CI."
+                      },
+                      {
+                        "id": "opt-3e",
+                        "image": "https://blog.testlodge.com/wp-content/uploads/2019/07/what-is-happy-path-testing-815x428.jpg",
+                        "label": "Only UI tests run in CI."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Read once. Trust what you saw."
+              },
+              "description": "You check key facts. You build confidence. You get quick wins."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Test Ideas: Fast Core Checks vs Full Coverage Guards",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_smoke",
+                    "name": "Smoke tests",
+                    "color": "#FFFFFF",
+                    "bgColor": "#E6F7FF",
+                    "borderColor": "#69C0FF",
+                    "description": "Fast checks of core user paths that run quickly."
+                  },
+                  {
+                    "id": "bin_regression",
+                    "name": "Regression tests",
+                    "color": "#FFFFFF",
+                    "bgColor": "#F6FFED",
+                    "borderColor": "#95DE64",
+                    "description": "Tests that guard old features and keep past work safe."
+                  },
+                  {
+                    "id": "bin_bestfit",
+                    "name": "Best fit",
+                    "color": "#FFFFFF",
+                    "bgColor": "#FFF7E6",
+                    "borderColor": "#FFC069",
+                    "description": "Items that do not belong in Smoke tests or Regression tests."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_smoke_def",
+                    "name": "Smoke test",
+                    "binId": "bin_smoke",
+                    "image": "https://www.slideteam.net/media/catalog/product/cache/330x186/s/o/software_testing_colored_icon_in_powerpoint_pptx_png_and_editable_eps_format_slide01.jpg"
+                  },
+                  {
+                    "id": "item_regression_def",
+                    "name": "Regression suite",
+                    "binId": "bin_regression",
+                    "image": "https://www.ranorex.com/wp-content/uploads/2022/09/regression-testing-many-tc-few-resources@2x-1024x376.png"
+                  },
+                  {
+                    "id": "item_ci_runs",
+                    "name": "CI",
+                    "binId": "bin_bestfit",
+                    "image": "https://www.ranorex.com/wp-content/uploads/2024/12/CI-CD-pipeline.png"
+                  },
+                  {
+                    "id": "item_flaky",
+                    "name": "Flaky test",
+                    "binId": "bin_bestfit",
+                    "image": "https://cdn.iconscout.com/icon/premium/png-256-thumb/software-testing-icon-svg-download-png-7688314.png?f=webp&w=128"
+                  },
+                  {
+                    "id": "item_go_nogo",
+                    "name": "Go or no-go",
+                    "binId": "bin_bestfit",
+                    "image": "https://cdn.shopify.com/s/files/1/0765/7039/4943/files/decision_tree_3.webp?v=1759158907"
+                  },
+                  {
+                    "id": "item_coverage",
+                    "name": "Coverage",
+                    "binId": "bin_bestfit",
+                    "image": "https://thectoclub.com/wp-content/cache/thectoclub.com/static/static.crozdesk.com/web-app-library-categories-providers-screenshots-002-510-874-pub-jira-2c6382a4-7cc0-4eaa-b914-732b7624f156-screenshot-1722423264.png"
+                  },
+                  {
+                    "id": "item_smoke_core_paths",
+                    "name": "Smoke tests check core paths fast.",
+                    "binId": "bin_smoke",
+                    "image": "https://media2.dev.to/dynamic/image/width=800,height=,fit=scale-down,gravity=auto,format=auto/https://dev-to-uploads.s3.amazonaws.com/uploads/articles/46ll8t32uvjjhrn34fxi.png"
+                  },
+                  {
+                    "id": "task-3-item-8",
+                    "name": "Regression keeps past features safe.",
+                    "binId": "bin_regression",
+                    "image": "CI pipeline dashboard"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit your sorted list",
+                  "itemsHeading": "Drag each item into the right bin.",
+                  "emptyStateMessage": "No items yet. Drag items into bins."
+                },
+                "helpTip": "This keeps releases safe. Sort fast core checks into Smoke tests. Sort full coverage guards into Regression tests. Then place anything that does not fit into Best fit."
+              },
+              "description": "You plan tests for release R12. Sort each test idea into the right bin."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "QA Basics: Read → Test → Report — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner responds to each cue. Short answers are fine."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_stable_block",
+                    "weight": 1,
+                    "description": "States that only stable tests should block a release."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "accuracy_flaky",
+                    "weight": 1,
+                    "description": "States that flaky tests go to quarantine until fixed."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "accuracy_status_3",
+                    "weight": 1,
+                    "description": "States all three status items."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "next_step",
+                    "weight": 1,
+                    "description": "Names the next step for release readiness."
+                  }
+                ],
+                "persona": {
+                  "name": "QA Tester",
+                  "role": "Software Quality Assurance Analysts and Testers at NorthBridge Apps",
+                  "style": "Friendly teammate. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short sentences. Use support-first wording: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, quick status before the go or no-go. I will ask a few short things. You can check the panel anytime.",
+                  "setting": "Short release meeting at NorthBridge Apps. You give a fast update to teammates.",
+                  "summary": "You plan tests and share release status for R12. You work with Carlos Rivera and Lina Shah. You use CI, smoke tests, and a regression suite. You handle flaky tests with quarantine."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State only stable tests block a release",
+                    "description": "Say that only stable tests should block a release.",
+                    "completionSignal": "Learner says: Only stable tests should block a release."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State flaky tests go to quarantine",
+                    "description": "Say that flaky tests go to quarantine until fixed.",
+                    "completionSignal": "Learner says: Flaky tests go to quarantine until fixed."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State the three status items",
+                    "description": "Say that status lists coverage, failures, and risks.",
+                    "completionSignal": "Learner lists: coverage, failures, and risks."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for plan regression and release readiness",
+                    "description": "Say the best next step now is to share go or no-go with reasons.",
+                    "completionSignal": "Learner states the next step: share go or no-go with reasons."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Plan a small regression suite and share clear release status for a go or no-go at NorthBridge Apps."
+            }
+          ],
+          "description": "You plan a small regression suite and share release status."
+        }
+      ],
+      "session": {
+        "goal": "Build entry-level QA skills for stories, tests, defects, and release talk.",
+        "name": "QA Basics: Read → Test → Report",
+        "role": "Software Quality Assurance Analysts and Testers",
+        "cluster": "Information Technology",
+        "description": "You practice core QA work: read stories, design tests, report defects, and talk with teammates."
+      }
+    }
+  }
+}

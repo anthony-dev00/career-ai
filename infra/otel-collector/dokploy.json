@@ -1,0 +1,24 @@
+{
+  "$schema": "https://dokploy.com/schemas/service.schema.json",
+  "name": "otel-collector",
+  "type": "docker",
+  "buildContext": ".",
+  "dockerfile": "Dockerfile",
+  "ports": [
+    { "internal": 4317, "exposed": false, "description": "OTLP gRPC — internal network only" },
+    { "internal": 4318, "exposed": false, "description": "OTLP HTTP — internal network only" }
+  ],
+  "env": {
+    "DEPLOY_ENV": "production",
+    "BETTERSTACK_LOGS_TOKEN": "<set-in-dokploy-ui>",
+    "BETTERSTACK_TRACES_TOKEN": "<set-in-dokploy-ui>",
+    "BETTERSTACK_METRICS_TOKEN": "<set-in-dokploy-ui>"
+  },
+  "healthcheck": {
+    "test": ["CMD", "wget", "-qO-", "http://localhost:13133/"],
+    "interval": "30s",
+    "timeout": "5s",
+    "retries": 3
+  },
+  "_comment": "If Dokploy doesn't accept this exact schema, adapt as needed. The values that matter: image build via Dockerfile, env vars wired from Dokploy secrets UI, OTLP ports on internal network only (not public)."
+}

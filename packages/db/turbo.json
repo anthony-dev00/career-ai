@@ -1,0 +1,12 @@
+{
+  "extends": ["//"],
+  "tasks": {
+    "build": {
+      "outputs": ["dist/**", "src/generated/**"]
+    },
+    "check-types": {
+      "dependsOn": ["build", "^build"],
+      "outputs": []
+    }
+  }
+}

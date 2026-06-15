@@ -1,0 +1,1820 @@
+{
+  "cluster": "Management & Business",
+  "role": "Medical and Health Services Manager",
+  "variantIndex": 1,
+  "name": "Run a Clinic: Health Services Manager",
+  "description": "Practice running a small clinic: schedule staff, manage supplies, handle patient flow, and report results. Learn clear steps and make simple, smart choices.",
+  "goal": "Help a learner manage a small outpatient clinic day: plan schedules, keep supplies ready, monitor patient flow, and share a short report.",
+  "hasImage": false,
+  "imageUrl": null,
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-07T02:22:15.961Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Make a clear daily plan so the clinic opens ready, with the right people in the right places.",
+        "name": "Plan the Day and Staff Schedule",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Run a Clinic: Health Services Manager — First-Day Guide",
+            "markdown": "## Run a Clinic: Health Services Manager — First-Day Guide\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Medical and Health Services Manager\" purpose=\"Plan people, rooms, and timing so patients move with less waiting.\" %}\nYou make sure the clinic runs smoothly today. You set the plan, guide the team, and fix small problems fast.\n\nYou report to Clinic Director Maria Santos at Sunrise Medical Centre. You work with Dr. Marcus Lee, Nurse Lead Aisha Khan, and Front Desk Lead Carlos Rivera.\n{% /role_snapshot %}\n\n![Clinic reception with a visible schedule board](https://images.unsplash.com/photo-1576091160399-112ba8d25d1d)\n\n![Manager reviewing a schedule on a laptop](https://images.unsplash.com/photo-1551292831-023188e78222)\n\n> \"Short plan. Clear roles. Smooth day.\"\n\n{% callout type=\"info\" title=\"Purpose → Steps → Goal\" %}\nPurpose: Make a simple, clear daily plan.\n\nSteps: Count demand, match staff to rooms and tasks, set breaks, note risks, share the plan, and set a check-in.\n\nGoal: Open ready at 7:30 AM with the right people in the right places.\n{% /callout %}\n\n---\n\n## What This Job Does (Explain)\n\nYour job is to spot busy times and prepare the team. Morning peaks on Mondays are common. Two closed rooms lower **capacity** (the total number of patients you can see at once). One nurse out slows room turnover.\n\nYou read today’s **census** (the count of people booked to come). You watch **throughput** (how fast people move from check-in to check-out). You protect **coverage** (having the right people on each spot). You guide **triage** (a quick sort to see who needs care first). You track **no-show rate** (how many do not arrive). You set **priority** (what must happen first).\n\n- You serve booked visits and walk-ins.\n- You keep breaks and lunches without losing coverage.\n- You post a one-page plan where all can see.\n\n1. Open the appointment list and count visits by hour.\n2. Check staff on shift for nurses, providers, and front desk.\n3. Match staff to rooms and tasks based on skills.\n\n## Day Flow (Example)\n\n{% day_flow title=\"A Typical Monday at Sunrise Medical Centre\" %}\n1. **7:15 AM** — Arrive, log in, open the schedule, and print the check-in list.\n2. **7:30 AM** — Huddle by the whiteboard. Share the plan for rooms, triage, and breaks.\n3. **9:45 AM** — Check wait times. Shift one MA to triage if the line grows.\n4. **12:00 PM** — Rooms 3 and 4 reopen after maintenance. Update assignments.\n5. **1:00 PM** — Walk-ins pick up (about 6 per hour). Keep one room ready for triage.\n6. **4:00 PM** — No-shows rise. Offer same-day slots to waiting callers.\n{% /day_flow %}\n\n## Concrete Scenario (Example)\n\n{% scenario_walkthrough title=\"Match Staff to Demand When Things Change\" scenario=\"It is Monday. 62 appointments are booked with a peak at 10–11 AM. One nurse called out. Two rooms are closed until noon. Walk-ins average 6 per hour in the afternoon.\" %}\n1. Count demand by hour. Mark 10–11 AM as the peak.\n2. List who is here. One nurse is out; flag a gap in room turnover.\n3. Assign rooms to providers first. Keep one room for triage until noon since two rooms are closed.\n4. Stagger breaks between 9:30–11:30 AM so coverage stays steady during the peak.\n5. Call Float MA Jordan Wu to cover 10:00 AM–1:00 PM. Post the update.\n{% /scenario_walkthrough %}\n\n## Quick Reference Table\n\n| Item | Number/Time | Why it matters |\n|---|---|---|\n| Appointments today | 62 | Sets baseline **census** |\n| Peak hour | 10–11 AM | Needs extra **coverage** |\n| Rooms closed | 2 until 12:00 PM | Cuts **capacity** |\n| Walk-ins | 6/hour after 1:00 PM | Adds variable demand |\n\n{% term_cards title=\"Key Clinic Terms\" %}\n- **Census** — Total number of patients booked for the day.\n- **Throughput** — How fast patients move from check-in to check-out.\n- **Coverage** — Having the right people in the right places at the right times.\n- **Triage** — A quick sort to see who needs care first.\n- **Capacity** — The maximum number of patients the clinic can handle at once.\n- **No-show rate** — The share of patients who do not arrive for visits.\n- **Priority** — The task that should happen before others.\n- **Medical and Health Services Managers** — People who plan and run daily clinic operations.\n{% /term_cards %}\n\n## Do This, Not That\n\n{% do_dont title=\"Plan the Day and Staff Schedule\" %}\n**Do:**\n- Count visits by hour before assigning people.\n- Post a one-page plan at the front desk and nurse station.\n- Stagger breaks so coverage stays steady.\n- Set a 12:30 PM check-in to adjust.\n\n**Don't:**\n- Start breaks during the 10–11 AM peak.\n- Leave triage unmanned when walk-ins rise.\n- Move people without telling the team.\n{% /do_dont %}\n\n## Your Turn (Ask)\n\n- What is today’s peak hour?\n- Who covers triage before noon?\n- When is the team check-in?\n\n{% checkpoint title=\"Quick Check\" prompt=\"What should you do first before assigning staff to rooms?\" %}\nThink about the steps above. Pick the first one.\n{% /checkpoint %}",
+            "description": "Plan the Day and Staff Schedule at Sunrise Medical Centre. Learn to forecast busy hours, match staff to rooms and tasks, set breaks, post a short plan, and run a clear huddle."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Run a Clinic: Health Services Manager — Plan the Day and Staff Schedule",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s1o1",
+                      "image": "https://images.unsplash.com/photo-1576765608622-067973a79f29",
+                      "label": "10–11 AM. Add triage and keep rooms covered."
+                    },
+                    {
+                      "id": "s1o2",
+                      "image": "https://images.unsplash.com/photo-1584467735871-b0f2d3b26f86",
+                      "label": "1–2 PM. Send two people to lunch."
+                    },
+                    {
+                      "id": "s1o3",
+                      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+                      "label": "4–5 PM. Cut staff early due to no-shows."
+                    },
+                    {
+                      "id": "s1o4",
+                      "image": "https://images.unsplash.com/photo-1512678080530-7760d81faba6",
+                      "label": "9–10 AM. Close triage to speed rooms."
+                    }
+                  ],
+                  "question": "Find the peak and set coverage. What is the busiest hour today, and what action should you take?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s1o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s2o1",
+                      "image": "https://images.unsplash.com/photo-1580281657527-47a4c1d0b4b8",
+                      "label": "Keep one room for triage; stagger breaks 9:30–11:30."
+                    },
+                    {
+                      "id": "s2o2",
+                      "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f",
+                      "label": "Book every room solid and start breaks at 10:00."
+                    },
+                    {
+                      "id": "s2o3",
+                      "image": "https://images.unsplash.com/photo-1526256262350-7da7584cf5eb",
+                      "label": "Hold all breaks until 12:30 and close triage."
+                    },
+                    {
+                      "id": "s2o4",
+                      "image": "https://images.unsplash.com/photo-1582750433449-648ed127bb54",
+                      "label": "Open walk-in slots in closed rooms."
+                    }
+                  ],
+                  "question": "Two rooms are closed until 12:00 PM. How do you adjust room use and breaks for the morning?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s2o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s3o1",
+                      "image": "https://images.unsplash.com/photo-1551076805-e1869033e561",
+                      "label": "Call Float MA Jordan Wu 10 AM–1 PM; post the one-page plan at front desk and nurse station."
+                    },
+                    {
+                      "id": "s3o2",
+                      "image": "https://images.unsplash.com/photo-1526256262350-7da7584cf5eb",
+                      "label": "Skip backup; ask the team to move faster."
+                    },
+                    {
+                      "id": "s3o3",
+                      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+                      "label": "Delay openings until noon."
+                    },
+                    {
+                      "id": "s3o4",
+                      "image": "https://images.unsplash.com/photo-1532634726-8b9fb99825c7",
+                      "label": "Do a long meeting at 9:45 instead of a 7:30 huddle."
+                    }
+                  ],
+                  "question": "One nurse is out. What is your backup and communication plan?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s3o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Explain → Example → Ask. Use the facts: 62 appointments; 10–11 AM peak; 2 rooms closed until 12 PM; 1 nurse out; walk-ins ~6/hour after 1 PM; 7:30 AM huddle; 12:30 PM check-in; keep one room for triage during busy times; stagger breaks; post a one-page plan at front desk and nurse station."
+            },
+            "description": "Purpose: Make a simple, clear daily plan for today. Steps: Check the busiest hour, set room and triage coverage, stagger breaks, and set a backup for the missing nurse. Goal: Open ready at 7:30 AM with the right people i"
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Classify the Daily Plan: Plan the Day and Staff Schedule",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin1",
+                  "name": "Staffing risk",
+                  "color": "#B22222",
+                  "bgColor": "#FDECEC",
+                  "borderColor": "#F5A3A3",
+                  "description": "Items that could hurt coverage or slow room turnover."
+                },
+                {
+                  "id": "bin2",
+                  "name": "Peak hour",
+                  "color": "#D2691E",
+                  "bgColor": "#FFF2E6",
+                  "borderColor": "#F8C58A",
+                  "description": "Items set to protect the 10–11 AM rush and other busy times."
+                },
+                {
+                  "id": "bin3",
+                  "name": "Best fit",
+                  "color": "#2E8B57",
+                  "bgColor": "#E9F7F0",
+                  "borderColor": "#98D1B2",
+                  "description": "Simple choices that match people to rooms and tasks well."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item1",
+                  "name": "Mark 10–11 AM as peak and add triage coverage",
+                  "binId": "bin2",
+                  "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d"
+                },
+                {
+                  "id": "item2",
+                  "name": "Two rooms closed until 12:00 PM — cut capacity note",
+                  "binId": "bin1",
+                  "image": "https://images.unsplash.com/photo-1551292831-023188e78222"
+                },
+                {
+                  "id": "item3",
+                  "name": "One nurse out — slower room turnover risk",
+                  "binId": "bin1",
+                  "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d"
+                },
+                {
+                  "id": "item4",
+                  "name": "Keep one room for triage during busy times",
+                  "binId": "bin2",
+                  "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d"
+                },
+                {
+                  "id": "item5",
+                  "name": "Stagger breaks 9:30–11:30 AM to protect coverage",
+                  "binId": "bin3",
+                  "image": "https://images.unsplash.com/photo-1551292831-023188e78222"
+                },
+                {
+                  "id": "item6",
+                  "name": "Call Float MA Jordan Wu 10:00 AM–1:00 PM as backup",
+                  "binId": "bin3",
+                  "image": "https://images.unsplash.com/photo-1551292831-023188e78222"
+                },
+                {
+                  "id": "item7",
+                  "name": "7:30 AM huddle: share rooms, triage, breaks, risks",
+                  "binId": "bin3",
+                  "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d"
+                },
+                {
+                  "id": "item8",
+                  "name": "Post one-page plan at front desk and nurse station",
+                  "binId": "bin3",
+                  "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit Your Sort",
+                "itemsHeading": "Plan Items to Classify",
+                "emptyStateMessage": "No items yet. Review the daily plan steps first."
+              },
+              "helpTip": "Purpose: Sort the plan so the team opens ready. Steps: Read each item, choose the best bin, and think why. Goal: Spot risks, protect coverage, and keep flow steady."
+            },
+            "description": "Sort parts of today’s clinic plan into clear bins. This helps you see risks, peak times, and best-fit choices before the day starts."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Run a Clinic: Health Services Manager — Interaction Scene (Task 1)",
+            "content": {
+              "limits": {
+                "maxTurns": 8,
+                "maxDurationSec": 480
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "forecast_linked_to_action",
+                  "weight": 1,
+                  "description": "Identifies 10–11 AM as peak and adds a clear coverage action (e.g., keep triage room staffed, stagger breaks)."
+                },
+                {
+                  "id": "r2",
+                  "key": "capacity_constraints",
+                  "weight": 1,
+                  "description": "States two rooms are closed until noon and adjusts assignments or throughput expectations."
+                },
+                {
+                  "id": "r3",
+                  "key": "gap_coverage",
+                  "weight": 1,
+                  "description": "Names a float/backup for 10:00 AM–1:00 PM to offset one nurse out and later walk-ins."
+                },
+                {
+                  "id": "r4",
+                  "key": "communication_cadence",
+                  "weight": 1,
+                  "description": "Confirms a 7:30 AM huddle with roles and risks, and a 12:30 PM check-in to adjust."
+                }
+              ],
+              "persona": {
+                "name": "Clinic Manager",
+                "role": "Medical and Health Services Manager leading the morning huddle",
+                "style": "Warm, plain, step-by-step coach. Short sentences. Support-first: purpose, steps, goal.",
+                "voice": {
+                  "energy": "steady, encouraging",
+                  "cadence": "even and calm",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Purpose: Set a simple plan so the clinic opens ready at 7:30 AM. Steps: Confirm peak hour, match staff to rooms and tasks, set breaks, pick a backup, and set a 12:30 PM check-in. Goal: Smooth patient flow all day.",
+                "setting": "Scenario: You lead a short 7:30 AM huddle by the whiteboard to confirm roles and peak-hour coverage. You will explain, give a quick example, then ask a question the team can answer from today’s facts.",
+                "summary": "It is Monday at Sunrise Medical Centre. There are 62 appointments with a 10–11 AM peak. Two rooms are closed until 12:00 PM. One nurse is out. Walk-ins average 6 per hour after 1:00 PM. No-shows are higher after 4:00 PM. We will keep one room for triage during busy times, stagger breaks, and post a one-page plan at the front desk and nurse station."
+              },
+              "difficulty": "Beginner-friendly, job-realistic Q&A with coaching pattern Explain → Example → Ask",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State today’s goal",
+                  "description": "Say the day’s goal: smooth patient flow with safe triage and clear roles.",
+                  "completionSignal": "Learner states: “Smooth patient flow with clear roles.”"
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Confirm role coverage",
+                  "description": "Confirm who covers triage and rooms during the 10–11 AM peak and before noon when two rooms are closed.",
+                  "completionSignal": "Learner names triage coverage and room assignments for peak and pre-noon."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Set a backup",
+                  "description": "Name a backup plan because one nurse is out and walk-ins rise later.",
+                  "completionSignal": "Learner identifies a float/backup to cover gaps 10:00 AM–1:00 PM."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Schedule a check-in",
+                  "description": "Set a midday 12:30 PM check-in to adjust the plan.",
+                  "completionSignal": "Learner confirms 12:30 PM team check-in."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "Primary-school level"
+            },
+            "description": "Practice a 5-minute morning huddle. Set clear roles, cover peak hours, pick a backup, and set a midday check-in using only the provided clinic facts."
+          }
+        ],
+        "description": "Set the clinic schedule for today. Match staff to shifts, rooms, and patient demand. Spot risks early and make a simple plan."
+      },
+      {
+        "goal": "Make a clear daily plan so the clinic opens ready, with the right people in the right places.",
+        "name": "Plan the Day and Staff Schedule",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Run a Clinic: Health Services Manager — First-Day Guide",
+            "markdown": "## Run a Clinic: Health Services Manager — First-Day Guide\n\n![Clinic front desk with schedule board](https://images.unsplash.com/photo-1580281657527-47e291cde3c7)\n\n![Manager reviewing a clinic schedule on laptop](https://images.unsplash.com/photo-1556157382-97eda2d62296)\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Medical and Health Services Manager at Sunrise Medical Centre\" purpose=\"Plan people, rooms, and timing so patients move with less waiting.\" %}\nYou are working with Team Lead Jordan Wu. Today, you help the clinic open ready at 7:30 AM. You guide the plan and keep it clear.\n\nYou will check today’s list, match staff to rooms, and share a short plan. You will adjust if things change.\n{% /role_snapshot %}\n\n> \"Simple plan. Right people. Right place. Right time.\"\n\n{% callout type=\"info\" title=\"Why this job matters\" %}\nYour plan keeps care moving. A clear plan protects safety, time, and mood. It lowers stress for patients and staff.\n{% /callout %}\n\n---\n\n## What the job does (Explain)\n\nAs a **Medical and Health Services Manager** (the person who guides daily clinic work), you look ahead and set the day. You watch the **census** (how many patients are here or booked) and the **capacity** (how much the clinic can handle at once).\n\nYou keep steady **coverage** (enough people in the right spots). You watch **throughput** (how fast patients move from check-in to check-out). You plan for **triage** (quick check to see who needs care first). You also track the **no-show rate** (how many do not arrive) so you can fill gaps.\n\nOutside the tags, here is a quick ordered list of your main actions:\n\n1. Review the appointment list and forecast walk-ins.\n2. Check who is on shift and who is out.\n3. Match rooms and staff, then set breaks and backups.\n\nAnd a short unordered list of what success looks like:\n\n- Wait times under 20 minutes by mid-morning.\n- Rooms used well with safe turnover.\n- Everyone knows their task and backup.\n\n{% day_flow title=\"A Typical Monday Flow at Sunrise Medical Centre\" %}\n1. **7:15 AM** — Arrive, open the appointment list, count visits by hour.\n2. **7:25 AM** — Check the staff roster: providers, nurses, front desk.\n3. **7:35 AM** — Assign rooms and tasks; set break times.\n4. **7:45 AM** — Share the plan in a 5-minute huddle in the break room.\n5. **12:00 PM** — Midday check-in; adjust for delays or walk-ins.\n6. **4:30 PM** — Review no-shows and close-out notes for tomorrow.\n{% /day_flow %}\n\n## Today’s task: Plan the Day and Staff Schedule (Example)\n\nIt is Monday. 62 appointments are booked. The busiest hour is 10:00–11:00 AM. One nurse called out. Two exam rooms are closed for maintenance until noon. Walk-ins average 6 per hour after lunch.\n\nAt Sunrise Medical Centre, here are the people on shift:\n\n- Dr. Marcus Lee (provider) — Room-ready at 8:00 AM.\n- Physician Assistant Maria Santos — Can float between Rooms 3 and 4.\n- Nurse Carlos Rivera — Lead triage from 7:30 AM.\n- Front Desk: Aisha Khan and Daniel Cho — Use the Clover POS system for copays and check-in.\n- Team Lead Jordan Wu — Supports the huddle and room assignments.\n\nHere is a small comparison table you can use while planning.\n\n| Item | Normal Day | Today (Monday) |\n| --- | --- | --- |\n| Booked visits | 48 | 62 |\n| Open rooms by 8:00 AM | 6 | 4 (2 closed until noon) |\n| Nurses available | 3 | 2 (1 called out) |\n| Walk-ins per hour (PM) | 3 | 6 |\n\n{% scenario_walkthrough title=\"Balance a Busy Hour\" scenario=\"10–11 AM peak with two rooms closed and one nurse out.\" %}\n1. Count demand: 62 booked; expect 5–7 walk-ins after lunch. Peak is 10–11 AM.\n2. Protect **triage**: Assign Carlos Rivera to triage full-time 9–11 AM to keep flow steady.\n3. Stagger starts: Put new patients on the half-hour; follow-ups on the hour to smooth **throughput**.\n4. Use a float: Ask Maria Santos to float and prep rooms so turnover stays safe and fast.\n5. Set a backup: Ask Team Lead Jordan Wu to cover front desk for Aisha’s 10:15 AM break so **coverage** stays even.\n{% /scenario_walkthrough %}\n\n{% term_cards title=\"Key Clinic Terms\" %}\n- **Census** — How many patients are scheduled or present now.\n- **Throughput** — How fast people move from check-in to check-out.\n- **Coverage** — Having enough staff in key spots at the same time.\n- **Triage** — A quick first look to sort who needs care first.\n- **Capacity** — The most patients the clinic can safely handle at once.\n- **No-show rate** — The share of patients who do not arrive for visits.\n- **Priority** — What task or patient type should be done first.\n{% /term_cards %}\n\n{% do_dont title=\"Plan Smart, Share Clear\" %}\n**Do:**\n- Post a one-page plan with times, rooms, and contacts.\n- Set breaks so only one key role is out at a time.\n- Confirm assignments out loud in the huddle.\n\n**Don't:**\n- Leave triage uncovered during peak.\n- Put all breaks in the same 30 minutes.\n- Hide the plan in a private email.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"It is 9:50 AM and the lobby fills. What is your FIRST step to protect flow?\" %}\nThink back to the walkthrough. Say the step in your own words.\n{% /checkpoint %}\n\n{% spotlight title=\"Keep it Short and Visible\" eyebrow=\"Tip\" %}\nYour plan should fit on one page. Include peak hour, room map, who covers triage, break times, backups, and a 12:00 PM check-in.\n{% /spotlight %}\n\n{% callout type=\"warning\" title=\"Room Safety First\" %}\nTwo rooms are closed until noon for maintenance. Do not open them early. Keep supplies between **2°C and 4°C** in the vaccine fridge. Note any low stock and reorder before 2:00 PM.\n{% /callout %}\n\nHere is the clear sequence you will use today:\n\n1. Open the appointment list; count visits by hour.\n2. Check staff on shift; note any call-outs.\n3. Match staff to rooms and tasks; set break times.\n4. Note gaps; arrange a short-term fix (float, overtime, or shift swap).\n5. Write a one-page plan; post it by the front desk.\n6. Huddle at 7:45 AM; set a 12:00 PM check-in.\n\n{% stat label=\"Today’s booked visits\" value=\"62\" trend=\"up\" /%}\n\n{% cta href=\"#start\" label=\"Start Planning Now\" /%}",
+            "description": "A warm, plain-language orientation for a neurodiverse high-school learner to plan the day and staff schedule at a small outpatient clinic. Includes role intro, day flow, concrete scenario, vocabulary, do/don’t, and a kno"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Run a Clinic: Health Services Manager — Choice Scene",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s1o1",
+                      "image": "https://images.unsplash.com/photo-1586773860418-d37222d8fce3",
+                      "label": "Keep triage covered full-time 9–11 AM"
+                    },
+                    {
+                      "id": "s1o2",
+                      "image": "https://images.unsplash.com/photo-1584988299603-5a420a6f8f37",
+                      "label": "Open the closed rooms early to add spots"
+                    },
+                    {
+                      "id": "s1o3",
+                      "image": "https://images.unsplash.com/photo-1580281657527-47e291cde3c7",
+                      "label": "Pause front desk check-ins to slow flow"
+                    },
+                    {
+                      "id": "s1o4",
+                      "image": "https://images.unsplash.com/photo-1518558408-3c6b0b3b2a0b",
+                      "label": "Move all breaks to 10:00 AM"
+                    }
+                  ],
+                  "question": "Explain → Example → Ask: It is Monday. Peak is 10–11 AM. Two rooms are closed until noon. One nurse called out. What should you protect first during 10–11 AM?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s1o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s2o1",
+                      "image": "https://images.unsplash.com/photo-1556157382-97eda2d62296",
+                      "label": "Use fewer rooms; stagger starts to smooth flow"
+                    },
+                    {
+                      "id": "s2o2",
+                      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+                      "label": "Keep normal schedule; double-book the peak"
+                    },
+                    {
+                      "id": "s2o3",
+                      "image": "https://images.unsplash.com/photo-1584988299603-5a420a6f8f37",
+                      "label": "Send patients to closed rooms for quick vitals"
+                    },
+                    {
+                      "id": "s2o4",
+                      "image": "https://images.unsplash.com/photo-1582719478442-40ff3f2b23b4",
+                      "label": "Skip room turnover steps to go faster"
+                    }
+                  ],
+                  "question": "Explain → Example → Ask: Two exam rooms are closed until noon. How do you adjust capacity and assignments for the morning?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s2o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "s3o1",
+                      "image": "https://images.unsplash.com/photo-1580281657527-47e291cde3c7",
+                      "label": "Ask the PA to float and prep rooms"
+                    },
+                    {
+                      "id": "s3o2",
+                      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+                      "label": "Leave triage empty and hope for fewer visits"
+                    },
+                    {
+                      "id": "s3o3",
+                      "image": "https://images.unsplash.com/photo-1556157382-97eda2d62296",
+                      "label": "Have Team Lead cover a front desk break"
+                    },
+                    {
+                      "id": "s3o4",
+                      "image": "https://images.unsplash.com/photo-1517487881594-2787fef5ebf7",
+                      "label": "Cancel the 12:00 PM check-in"
+                    }
+                  ],
+                  "question": "Explain → Example → Ask: One nurse called out. What is a short-term backup so coverage stays steady?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "s3o1"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use anchors: Monday peak 10–11 AM; two rooms closed until noon; one nurse called out; 12:00 PM check-in; protect triage during peak."
+            },
+            "description": "Plan the Day and Staff Schedule. Make smart picks for peak coverage, breaks, and a nurse backup. Purpose: Set a clear plan for a busy Monday. Steps: read each stage, pick one best option. Goal: open ready with the right"
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Classify: Plan the Day and Staff Schedule",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_staffing_risk",
+                  "name": "Staffing risk",
+                  "color": "#B00020",
+                  "bgColor": "#FDECEA",
+                  "borderColor": "#F5C6CB",
+                  "description": "Gaps that can slow throughput or reduce coverage today."
+                },
+                {
+                  "id": "bin_low_risk",
+                  "name": "Low risk",
+                  "color": "#0F5132",
+                  "bgColor": "#E9F7EF",
+                  "borderColor": "#BADBCC",
+                  "description": "Items that look covered and stable for today."
+                },
+                {
+                  "id": "bin_peak_hour",
+                  "name": "Peak hour",
+                  "color": "#664D03",
+                  "bgColor": "#FFF3CD",
+                  "borderColor": "#FFECB5",
+                  "description": "Items that protect flow from 10–11 AM."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_peak_triage_protect",
+                  "name": "Protect triage coverage 9–11 AM (Carlos stays in triage)",
+                  "binId": "bin_peak_hour",
+                  "image": "https://images.unsplash.com/photo-1556157382-97eda2d62296"
+                },
+                {
+                  "id": "item_rooms_closed_until_noon",
+                  "name": "Two exam rooms closed until noon for maintenance",
+                  "binId": "bin_staffing_risk",
+                  "image": "https://images.unsplash.com/photo-1580281657527-47e291cde3c7"
+                },
+                {
+                  "id": "item_nurse_callout_backup",
+                  "name": "One nurse called out — use Maria to float and Jordan to cover Aisha’s 10:15 break",
+                  "binId": "bin_staffing_risk",
+                  "image": "https://images.unsplash.com/photo-1556157382-97eda2d62296"
+                },
+                {
+                  "id": "item_post_plan_front_desk",
+                  "name": "Post one-page plan with peak hour, rooms, triage, breaks, backups, and 12:00 PM check-in",
+                  "binId": "bin_low_risk",
+                  "image": "https://images.unsplash.com/photo-1580281657527-47e291cde3c7"
+                },
+                {
+                  "id": "item_midday_check_noon",
+                  "name": "Hold the 12:00 PM check-in to adjust for delays and walk-ins (6/hour PM)",
+                  "binId": "bin_low_risk",
+                  "image": "https://images.unsplash.com/photo-1580281657527-47e291cde3c7"
+                },
+                {
+                  "id": "item_stagger_appts",
+                  "name": "Stagger starts: new patients on the half-hour; follow-ups on the hour",
+                  "binId": "bin_peak_hour",
+                  "image": "https://images.unsplash.com/photo-1556157382-97eda2d62296"
+                },
+                {
+                  "id": "item_vaccine_fridge_temp",
+                  "name": "Keep vaccine fridge at 2°C–4°C and note low stock before 2:00 PM",
+                  "binId": "bin_low_risk",
+                  "image": "https://images.unsplash.com/photo-1580281657527-47e291cde3c7"
+                },
+                {
+                  "id": "task-1-item-8",
+                  "name": "Forecast busy hours and slow hours",
+                  "binId": "bin_low_risk",
+                  "image": "staff schedule spreadsheet health clinic"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit Your Choices",
+                "itemsHeading": "Plan Items to Sort",
+                "emptyStateMessage": "No items to sort yet. Read the plan and try again."
+              },
+              "helpTip": "Think about the Monday peak at 10–11 AM, two rooms closed until noon, one nurse out, and the 12:00 PM check-in. Protect triage, keep breaks staggered, and post the plan at the front desk."
+            },
+            "description": "Sort parts of today’s one-page plan into clear bins. Purpose: see risks, match staff to peak times, and post a simple plan. Steps: read each item, choose the best bin, and think why it fits. Goal: open ready with the rig"
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Run a Clinic: Health Services Manager — Interaction Scene",
+            "content": {
+              "limits": {
+                "maxTurns": 8,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "busy_hour_triage",
+                  "weight": 1,
+                  "description": "Learner identifies 10–11 AM as peak and states triage must stay covered."
+                },
+                {
+                  "id": "r2",
+                  "key": "capacity_rooms",
+                  "weight": 1,
+                  "description": "Learner explains that two rooms closed until noon reduce capacity and require adjusted assignments."
+                },
+                {
+                  "id": "r3",
+                  "key": "backup_coverage",
+                  "weight": 1,
+                  "description": "Learner picks a realistic backup (float or leader covering breaks) for the nurse call-out."
+                },
+                {
+                  "id": "r4",
+                  "key": "midday_checkin",
+                  "weight": 1,
+                  "description": "Learner names 12:00 PM and says it helps adjust for delays or walk-ins."
+                },
+                {
+                  "id": "r5",
+                  "key": "clear_plan_front_desk",
+                  "weight": 1,
+                  "description": "Learner includes peak hour, rooms, triage, breaks, backups, and check-in on the one-page plan."
+                }
+              ],
+              "persona": {
+                "name": "Clinic Manager",
+                "role": "Medical and Health Services Manager leading the 7:45 AM huddle",
+                "style": "Warm, calm, plain language. Short sentences. Support-first coaching: purpose, steps, goal.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Purpose: Set a simple, safe plan for today. We want smooth patient flow and clear roles.",
+                "setting": "You are guiding a 5-minute huddle at 7:45 AM in the break room. The clinic opens at 7:30 AM. You speak to the team and confirm assignments and backups.",
+                "summary": "It is Monday. Peak is 10–11 AM. Two rooms are closed until noon. One nurse called out. Walk-ins average 6 per hour after lunch. No-shows rise after 4 PM. We will protect triage, cover peak hours, and post a one-page plan at the front desk. We will check again at 12:00 PM."
+              },
+              "difficulty": "Beginner",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "Say today’s goal and busy time",
+                  "description": "State the day’s goal (smooth patient flow) and name the busiest hour (10–11 AM).",
+                  "completionSignal": "Learner states goal and busy hour correctly."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Confirm role coverage",
+                  "description": "Match people to triage, rooms, front desk, and breaks so peak hours stay covered.",
+                  "completionSignal": "Learner assigns triage and rooms and mentions break coverage."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Set a backup plan",
+                  "description": "Choose a short-term fix for the nurse call-out and name who can float or cover gaps.",
+                  "completionSignal": "Learner identifies a float/backup that keeps coverage safe."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Set the 12:00 PM check-in",
+                  "description": "Name the midday check-in time and the reason (adjust for delays and walk-ins).",
+                  "completionSignal": "Learner states 12:00 PM check-in and the purpose."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "Grade 4"
+            },
+            "description": "Task-1: Plan the Day and Staff Schedule — Lead a 5-minute morning huddle to set roles, protect peak coverage, and post a one-page plan."
+          }
+        ],
+        "description": "Set the clinic schedule for today. Match staff to shifts, rooms, and patient demand. Spot risks early and make a simple plan."
+      },
+      {
+        "goal": "Have enough supplies and ready rooms so care does not stop.",
+        "name": "Keep Supplies and Rooms Ready",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Run a Clinic: Health Services Manager — Task 2: Keep Supplies and Rooms Ready",
+            "markdown": "## Run a Clinic: Health Services Manager — Task 2: Keep Supplies and Rooms Ready\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Medical and Health Services Manager\" purpose=\"Prevent delays by keeping supplies and rooms ready. Order what is needed and clear blockers fast.\" %}\nMeet Maria Santos, Medical and Health Services Manager at Sunrise Medical Centre.\n\nYour purpose today is simple: keep care moving. You make sure rooms are clean and stocked. You order items before they run out.\n{% /role_snapshot %}\n\n> \"Full rooms and full bins mean faster care.\"\n\n**Medical and Health Services Managers** lead the daily flow. This means you watch supply counts, room status, and staff needs. You choose the next best step.\n\n![Clinic supply closet with labeled bins](https://images.unsplash.com/photo-1584982751601-97dcc096659c)\n\n![Exam room checklist on a clipboard](https://images.unsplash.com/photo-1582719478250-c89cae4dc85b)\n\n---\n\n## Explain: What this task covers\n\nThe goal: have enough supplies and ready rooms so care does not stop.\n\nYou track **par level** (the set amount to keep on hand). You watch the **reorder point** (when to buy more). You time **turnover time** (minutes to clean and reset a room). You check for **backorder** risk (vendor cannot ship now) and ask for the **ETA** (when items will arrive). You prevent a **stockout** (when an item hits zero). You set **priority** (what to do first).\n\n{% callout type=\"info\" title=\"Tip: Start with the goal\" %}\nPurpose: keep care moving.\n\nSteps: check counts, compare to par, order if low, ready rooms, share updates.\n\nGoal: no delays.\n{% /callout %}\n\nOutside the tags, here is a simple ordered list you can follow today:\n\n1. List top 10 high-use items.\n2. Check par levels and current counts.\n3. Mark items below par and compute reorder quantity.\n4. Check each room’s status and turnover time.\n5. Assign a helper to restock high-use rooms.\n6. Submit a purchase request and note the ETA.\n7. Share a short update with your team.\n\n## Example: A real clinic moment\n\nAt 1:30 PM at Sunrise Medical Centre, glove stock is low after a late delivery last week. Two flu test kits are near zero. Room turnover rose from 12 to 18 minutes after lunch because trash pickup is slow.\n\nHere is a short table to guide what to do first:\n\n| Item | Status | Action |\n| --- | --- | --- |\n| Nitrile gloves (M) | 3 boxes; par 8 | Reorder 6; add rush note |\n| Flu test kits | 2 left; below reorder point | Reorder 20; set workaround |\n| 3mL syringes | 5 sleeves; par 10 | Reorder 6; confirm ETA |\n| Alcohol swabs | At par | Monitor only |\n\n{% day_flow title=\"A Typical Morning and Midday Flow\" %}\n1. **7:30 AM** — Clock in, scan supply closet, check labeled bins and counts.\n2. **9:00 AM** — Walk rooms 1-6. Log turnover time for each room.\n3. **11:30 AM** — Talk with Nurse Lead Carlos Rivera about any shortages.\n4. **1:00 PM** — Place quick reorders. Note ETA from vendor portal.\n5. **3:30 PM** — Re-check rooms. Assign helper to restock high-use rooms.\n6. **4:45 PM** — Send a 3-line update to the team before handoff.\n{% /day_flow %}\n\n{% scenario_walkthrough title=\"Handle a Low-Stock and Slow Turnover\" scenario=\"Late delivery cut glove stock. Two test kits are near zero. Turnover time rose to 18 minutes after lunch due to trash delays.\" %}\n1. **Priority** — Put gloves and test kits first. They touch most patient visits.\n2. **Counts vs. par** — Check bins and the sheet. If below par or at reorder point, mark it.\n3. **Order** — Submit purchase request: gloves 6 boxes (rush), test kits 20. Get ETA.\n4. **Workaround** — Until items arrive, move one box of gloves to Rooms 1-3, and keep one kit at Nurse Station for urgent tests only.\n5. **Turnover fix** — Call Facilities. Ask for trash pickup at 1:15 PM and 2:30 PM. Place a red “Trash First” sign on the cart.\n6. **Share** — Send update: counts, orders placed, ETA, and workaround.\n{% /scenario_walkthrough %}\n\n{% term_cards title=\"Key Clinic Terms\" %}\n- **Par level** — The target number to keep on hand so you do not run out.\n- **Reorder point** — The level that tells you to buy more now.\n- **Turnover time** — Minutes to clean and reset a room between patients.\n- **Backorder** — When the vendor cannot ship an item yet.\n- **ETA** — Estimated time of arrival. When items should arrive.\n- **Stockout** — When an item hits zero.\n- **Priority** — What you do first because it matters most.\n- **Medical and Health Services Managers** — People who run health services and keep care moving.\n{% /term_cards %}\n\nUnordered tips you can use now:\n\n- Label each bin with item name, par level, and reorder point.\n- Use a simple two-bin system: front bin in use, back bin as backup.\n- Keep a daily log with time, counts, and orders.\n\n{% do_dont title=\"Ordering and Room Readiness\" %}\n**Do:**\n- Check counts against par before you order.\n- Fix room blockers first to cut turnover time.\n- Write clear, short updates with counts and ETAs.\n\n**Don't:**\n- Wait until a stockout to order.\n- Leave rooms half-restocked.\n- Guess an ETA. Always confirm.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"If test kits are below the reorder point and trash pickup slows rooms, what should you do first?\" %}\nThink about priority and the goal to keep care moving.\n{% /checkpoint %}",
+            "description": "First-day orientation guide for Medical and Health Services Managers managing supplies and room readiness in a small outpatient clinic. Plain language, step-by-step, with examples and checks."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Run a Clinic: Health Services Manager — Task 2 Choices",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "multi",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://images.unsplash.com/photo-1584982751601-97dcc096659c",
+                      "label": "Gloves (M) 6 boxes — rush"
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+                      "label": "Flu test kits 20 — set workaround"
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+                      "label": "3mL syringes 6 sleeves — confirm ETA"
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://images.unsplash.com/photo-1584982751601-97dcc096659c",
+                      "label": "Alcohol swabs — monitor only"
+                    }
+                  ],
+                  "question": "Pick the critical items and amounts to reorder now. Compare counts to par and the reorder point.",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "multi",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+                      "label": "Ask Facilities for 1:15 and 2:30 trash pickup"
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://images.unsplash.com/photo-1584982751601-97dcc096659c",
+                      "label": "Assign helper to restock Rooms 1–3 now"
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+                      "label": "Place red “Trash First” sign on the cart"
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://images.unsplash.com/photo-1584982751601-97dcc096659c",
+                      "label": "Skip room checks until tomorrow"
+                    }
+                  ],
+                  "question": "Assign a helper and rooms to cut turnover time. Keep high-use rooms ready first.",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "multi",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+                      "label": "Keep one kit at Nurse Station for urgent tests only"
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://images.unsplash.com/photo-1584982751601-97dcc096659c",
+                      "label": "Move one glove box to Rooms 1–3"
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+                      "label": "Send 3-line update: counts, orders, ETAs, workaround"
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://images.unsplash.com/photo-1584982751601-97dcc096659c",
+                      "label": "Wait for delivery without a plan"
+                    }
+                  ],
+                  "question": "Choose a safe workaround and a clear update if test kits are backordered.",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Purpose: keep care moving. Steps: check counts, compare to par, order if low, ready rooms, share updates. Goal: no delays."
+            },
+            "description": "Make smart, simple choices to keep supplies and rooms ready today. Purpose first, then steps, then goal."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Classify: Keep Supplies and Rooms Ready",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-critical-supply",
+                  "name": "Critical supply — act now",
+                  "color": "#B00020",
+                  "bgColor": "#FFEDEE",
+                  "borderColor": "#F3B8BE",
+                  "description": "Below par or at/below reorder point; risk of stockout; needs order or workaround now."
+                },
+                {
+                  "id": "bin-noncritical-supply",
+                  "name": "Non-critical supply — monitor",
+                  "color": "#1E88E5",
+                  "bgColor": "#E8F2FD",
+                  "borderColor": "#A9CEF6",
+                  "description": "At or above par; no rush order; just track in daily update."
+                },
+                {
+                  "id": "bin-room-status",
+                  "name": "Room status — needs attention",
+                  "color": "#E65100",
+                  "bgColor": "#FFF3E0",
+                  "borderColor": "#F7C089",
+                  "description": "Room turnover is slow or a blocker is present; fix to keep flow steady."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-gloves-low",
+                  "name": "Nitrile gloves (M) — 3 boxes; par 8",
+                  "binId": "bin-critical-supply",
+                  "image": "https://images.unsplash.com/photo-1584982751601-97dcc096659c"
+                },
+                {
+                  "id": "item-flu-kits-low",
+                  "name": "Flu test kits — 2 left; below reorder point",
+                  "binId": "bin-critical-supply",
+                  "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+                },
+                {
+                  "id": "item-syringes-mid",
+                  "name": "3mL syringes — 5 sleeves; par 10",
+                  "binId": "bin-critical-supply",
+                  "image": "https://images.unsplash.com/photo-1584982751601-97dcc096659c"
+                },
+                {
+                  "id": "item-swabs-par",
+                  "name": "Alcohol swabs — at par",
+                  "binId": "bin-noncritical-supply",
+                  "image": "https://images.unsplash.com/photo-1584982751601-97dcc096659c"
+                },
+                {
+                  "id": "item-turnover-slow",
+                  "name": "Room turnover — 18 minutes after lunch; trash pickup slow",
+                  "binId": "bin-room-status",
+                  "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+                },
+                {
+                  "id": "item-two-bin-label",
+                  "name": "Two-bin label update — add item name, par, reorder point",
+                  "binId": "bin-noncritical-supply",
+                  "image": "https://images.unsplash.com/photo-1584982751601-97dcc096659c"
+                },
+                {
+                  "id": "item-order-eta",
+                  "name": "Quick reorder note — submit request and record ETA",
+                  "binId": "bin-critical-supply",
+                  "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Track par levels and usage",
+                  "binId": "bin-noncritical-supply",
+                  "image": "exam room checklist clipboard"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit your sorting",
+                "itemsHeading": "Sort these clinic notes",
+                "emptyStateMessage": "No items to sort yet."
+              },
+              "helpTip": "Think goal first: no delays. Compare counts to par and reorder point. Fix room blockers that slow turnover time."
+            },
+            "description": "Purpose: Sort today’s notes so you act fast and keep care moving. Steps: place each item into the best-fit bin. Goal: spot what is critical now and what needs attention next."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Run a Clinic: Health Services Manager — Task 2 Interaction",
+            "content": {
+              "limits": {
+                "maxTurns": 8,
+                "maxDurationSec": 480
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "purpose_first",
+                  "weight": 1,
+                  "description": "Says goal is to keep care moving by keeping supplies and rooms ready."
+                },
+                {
+                  "id": "r2",
+                  "key": "par_reorder",
+                  "weight": 1,
+                  "description": "Compares current count to par and reorder point before deciding."
+                },
+                {
+                  "id": "r3",
+                  "key": "priority",
+                  "weight": 1,
+                  "description": "Puts high-use, near stockout items first (gloves, flu test kits)."
+                },
+                {
+                  "id": "r4",
+                  "key": "workaround",
+                  "weight": 1,
+                  "description": "Limits use, redistributes, and notes ETA until stock arrives."
+                },
+                {
+                  "id": "r5",
+                  "key": "handoff",
+                  "weight": 1,
+                  "description": "Shares counts, orders, ETAs, and workaround in simple wording."
+                }
+              ],
+              "persona": {
+                "name": "Clinic Manager Coach",
+                "role": "Clinic manager coordinating with supply tech and nurses",
+                "style": "Warm, plain language. Short lines. Explain -> Example -> Ask. Confidence-building.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Purpose: keep care moving. You will check key supplies and room readiness. You will make quick choices that prevent delays.",
+                "setting": "Small outpatient clinic. Afternoon check-in with a supply tech and a nurse. Glove stock is low from a late delivery. Flu test kits are near zero. Room turnover time rose from 12 to 18 minutes after lunch due to slow trash pickup.",
+                "summary": "You will confirm low stock, assign restocking, set a safe workaround if something is on backorder, and choose the best next step. Use par level, reorder point, and turnover time. Share short, clear updates."
+              },
+              "difficulty": "Beginner",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "Confirm critical low items",
+                  "description": "You can name which items are low and why they matter first.",
+                  "completionSignal": "Learner states gloves and flu test kits are priority because they touch most visits and are below reorder point."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Assign restocking tasks",
+                  "description": "You can tell the supply tech and nurse what to restock and where.",
+                  "completionSignal": "Learner assigns restock to high-use rooms first and uses clear labels."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Agree on a safe temporary workaround",
+                  "description": "You can set a simple, safe plan if an item is on backorder.",
+                  "completionSignal": "Learner limits use to urgent needs and redistributes stock until ETA."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Pick the best next step to keep supplies and rooms ready",
+                  "description": "You can choose one clear next action that reduces delays now.",
+                  "completionSignal": "Learner chooses to order now, confirm ETA, and fix the turnover blocker."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "Primary-school level"
+            },
+            "description": "Role-based Q&A to practice keeping supplies and rooms ready in a small outpatient clinic. Warm, simple steps. Clear purpose, steps, and goals."
+          }
+        ],
+        "description": "Check key supplies and room readiness. Place a quick order if stock is low. Remove blockers that slow care."
+      }
+    ],
+    "session": {
+      "goal": "Help a learner manage a small outpatient clinic day: plan schedules, keep supplies ready, monitor patient flow, and share a short report.",
+      "name": "Run a Clinic: Health Services Manager",
+      "role": "Medical and Health Services Managers",
+      "cluster": "Management & Business",
+      "description": "Practice running a small clinic: schedule staff, manage supplies, handle patient flow, and report results. Learn clear steps and make simple, smart choices."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-07T02:22:15.961Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Make a clear daily plan so the clinic opens ready, with the right people in the right places.",
+          "name": "Plan the Day and Staff Schedule",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Run a Clinic: Health Services Manager — First-Day Guide",
+              "markdown": "## Run a Clinic: Health Services Manager — First-Day Guide\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Medical and Health Services Manager\" purpose=\"Plan people, rooms, and timing so patients move with less waiting.\" %}\nYou make sure the clinic runs smoothly today. You set the plan, guide the team, and fix small problems fast.\n\nYou report to Clinic Director Maria Santos at Sunrise Medical Centre. You work with Dr. Marcus Lee, Nurse Lead Aisha Khan, and Front Desk Lead Carlos Rivera.\n{% /role_snapshot %}\n\n![Clinic reception with a visible schedule board](https://images.unsplash.com/photo-1576091160399-112ba8d25d1d)\n\n![Manager reviewing a schedule on a laptop](https://images.unsplash.com/photo-1551292831-023188e78222)\n\n> \"Short plan. Clear roles. Smooth day.\"\n\n{% callout type=\"info\" title=\"Purpose → Steps → Goal\" %}\nPurpose: Make a simple, clear daily plan.\n\nSteps: Count demand, match staff to rooms and tasks, set breaks, note risks, share the plan, and set a check-in.\n\nGoal: Open ready at 7:30 AM with the right people in the right places.\n{% /callout %}\n\n---\n\n## What This Job Does (Explain)\n\nYour job is to spot busy times and prepare the team. Morning peaks on Mondays are common. Two closed rooms lower **capacity** (the total number of patients you can see at once). One nurse out slows room turnover.\n\nYou read today’s **census** (the count of people booked to come). You watch **throughput** (how fast people move from check-in to check-out). You protect **coverage** (having the right people on each spot). You guide **triage** (a quick sort to see who needs care first). You track **no-show rate** (how many do not arrive). You set **priority** (what must happen first).\n\n- You serve booked visits and walk-ins.\n- You keep breaks and lunches without losing coverage.\n- You post a one-page plan where all can see.\n\n1. Open the appointment list and count visits by hour.\n2. Check staff on shift for nurses, providers, and front desk.\n3. Match staff to rooms and tasks based on skills.\n\n## Day Flow (Example)\n\n{% day_flow title=\"A Typical Monday at Sunrise Medical Centre\" %}\n1. **7:15 AM** — Arrive, log in, open the schedule, and print the check-in list.\n2. **7:30 AM** — Huddle by the whiteboard. Share the plan for rooms, triage, and breaks.\n3. **9:45 AM** — Check wait times. Shift one MA to triage if the line grows.\n4. **12:00 PM** — Rooms 3 and 4 reopen after maintenance. Update assignments.\n5. **1:00 PM** — Walk-ins pick up (about 6 per hour). Keep one room ready for triage.\n6. **4:00 PM** — No-shows rise. Offer same-day slots to waiting callers.\n{% /day_flow %}\n\n## Concrete Scenario (Example)\n\n{% scenario_walkthrough title=\"Match Staff to Demand When Things Change\" scenario=\"It is Monday. 62 appointments are booked with a peak at 10–11 AM. One nurse called out. Two rooms are closed until noon. Walk-ins average 6 per hour in the afternoon.\" %}\n1. Count demand by hour. Mark 10–11 AM as the peak.\n2. List who is here. One nurse is out; flag a gap in room turnover.\n3. Assign rooms to providers first. Keep one room for triage until noon since two rooms are closed.\n4. Stagger breaks between 9:30–11:30 AM so coverage stays steady during the peak.\n5. Call Float MA Jordan Wu to cover 10:00 AM–1:00 PM. Post the update.\n{% /scenario_walkthrough %}\n\n## Quick Reference Table\n\n| Item | Number/Time | Why it matters |\n|---|---|---|\n| Appointments today | 62 | Sets baseline **census** |\n| Peak hour | 10–11 AM | Needs extra **coverage** |\n| Rooms closed | 2 until 12:00 PM | Cuts **capacity** |\n| Walk-ins | 6/hour after 1:00 PM | Adds variable demand |\n\n{% term_cards title=\"Key Clinic Terms\" %}\n- **Census** — Total number of patients booked for the day.\n- **Throughput** — How fast patients move from check-in to check-out.\n- **Coverage** — Having the right people in the right places at the right times.\n- **Triage** — A quick sort to see who needs care first.\n- **Capacity** — The maximum number of patients the clinic can handle at once.\n- **No-show rate** — The share of patients who do not arrive for visits.\n- **Priority** — The task that should happen before others.\n- **Medical and Health Services Managers** — People who plan and run daily clinic operations.\n{% /term_cards %}\n\n## Do This, Not That\n\n{% do_dont title=\"Plan the Day and Staff Schedule\" %}\n**Do:**\n- Count visits by hour before assigning people.\n- Post a one-page plan at the front desk and nurse station.\n- Stagger breaks so coverage stays steady.\n- Set a 12:30 PM check-in to adjust.\n\n**Don't:**\n- Start breaks during the 10–11 AM peak.\n- Leave triage unmanned when walk-ins rise.\n- Move people without telling the team.\n{% /do_dont %}\n\n## Your Turn (Ask)\n\n- What is today’s peak hour?\n- Who covers triage before noon?\n- When is the team check-in?\n\n{% checkpoint title=\"Quick Check\" prompt=\"What should you do first before assigning staff to rooms?\" %}\nThink about the steps above. Pick the first one.\n{% /checkpoint %}",
+              "description": "Plan the Day and Staff Schedule at Sunrise Medical Centre. Learn to forecast busy hours, match staff to rooms and tasks, set breaks, post a short plan, and run a clear huddle."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Run a Clinic: Health Services Manager — Plan the Day and Staff Schedule",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s1o1",
+                        "image": "https://images.unsplash.com/photo-1576765608622-067973a79f29",
+                        "label": "10–11 AM. Add triage and keep rooms covered."
+                      },
+                      {
+                        "id": "s1o2",
+                        "image": "https://images.unsplash.com/photo-1584467735871-b0f2d3b26f86",
+                        "label": "1–2 PM. Send two people to lunch."
+                      },
+                      {
+                        "id": "s1o3",
+                        "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+                        "label": "4–5 PM. Cut staff early due to no-shows."
+                      },
+                      {
+                        "id": "s1o4",
+                        "image": "https://images.unsplash.com/photo-1512678080530-7760d81faba6",
+                        "label": "9–10 AM. Close triage to speed rooms."
+                      }
+                    ],
+                    "question": "Find the peak and set coverage. What is the busiest hour today, and what action should you take?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s1o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s2o1",
+                        "image": "https://images.unsplash.com/photo-1580281657527-47a4c1d0b4b8",
+                        "label": "Keep one room for triage; stagger breaks 9:30–11:30."
+                      },
+                      {
+                        "id": "s2o2",
+                        "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f",
+                        "label": "Book every room solid and start breaks at 10:00."
+                      },
+                      {
+                        "id": "s2o3",
+                        "image": "https://images.unsplash.com/photo-1526256262350-7da7584cf5eb",
+                        "label": "Hold all breaks until 12:30 and close triage."
+                      },
+                      {
+                        "id": "s2o4",
+                        "image": "https://images.unsplash.com/photo-1582750433449-648ed127bb54",
+                        "label": "Open walk-in slots in closed rooms."
+                      }
+                    ],
+                    "question": "Two rooms are closed until 12:00 PM. How do you adjust room use and breaks for the morning?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s2o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s3o1",
+                        "image": "https://images.unsplash.com/photo-1551076805-e1869033e561",
+                        "label": "Call Float MA Jordan Wu 10 AM–1 PM; post the one-page plan at front desk and nurse station."
+                      },
+                      {
+                        "id": "s3o2",
+                        "image": "https://images.unsplash.com/photo-1526256262350-7da7584cf5eb",
+                        "label": "Skip backup; ask the team to move faster."
+                      },
+                      {
+                        "id": "s3o3",
+                        "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+                        "label": "Delay openings until noon."
+                      },
+                      {
+                        "id": "s3o4",
+                        "image": "https://images.unsplash.com/photo-1532634726-8b9fb99825c7",
+                        "label": "Do a long meeting at 9:45 instead of a 7:30 huddle."
+                      }
+                    ],
+                    "question": "One nurse is out. What is your backup and communication plan?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s3o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Explain → Example → Ask. Use the facts: 62 appointments; 10–11 AM peak; 2 rooms closed until 12 PM; 1 nurse out; walk-ins ~6/hour after 1 PM; 7:30 AM huddle; 12:30 PM check-in; keep one room for triage during busy times; stagger breaks; post a one-page plan at front desk and nurse station."
+              },
+              "description": "Purpose: Make a simple, clear daily plan for today. Steps: Check the busiest hour, set room and triage coverage, stagger breaks, and set a backup for the missing nurse. Goal: Open ready at 7:30 AM with the right people i"
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Classify the Daily Plan: Plan the Day and Staff Schedule",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin1",
+                    "name": "Staffing risk",
+                    "color": "#B22222",
+                    "bgColor": "#FDECEC",
+                    "borderColor": "#F5A3A3",
+                    "description": "Items that could hurt coverage or slow room turnover."
+                  },
+                  {
+                    "id": "bin2",
+                    "name": "Peak hour",
+                    "color": "#D2691E",
+                    "bgColor": "#FFF2E6",
+                    "borderColor": "#F8C58A",
+                    "description": "Items set to protect the 10–11 AM rush and other busy times."
+                  },
+                  {
+                    "id": "bin3",
+                    "name": "Best fit",
+                    "color": "#2E8B57",
+                    "bgColor": "#E9F7F0",
+                    "borderColor": "#98D1B2",
+                    "description": "Simple choices that match people to rooms and tasks well."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item1",
+                    "name": "Mark 10–11 AM as peak and add triage coverage",
+                    "binId": "bin2",
+                    "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d"
+                  },
+                  {
+                    "id": "item2",
+                    "name": "Two rooms closed until 12:00 PM — cut capacity note",
+                    "binId": "bin1",
+                    "image": "https://images.unsplash.com/photo-1551292831-023188e78222"
+                  },
+                  {
+                    "id": "item3",
+                    "name": "One nurse out — slower room turnover risk",
+                    "binId": "bin1",
+                    "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d"
+                  },
+                  {
+                    "id": "item4",
+                    "name": "Keep one room for triage during busy times",
+                    "binId": "bin2",
+                    "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d"
+                  },
+                  {
+                    "id": "item5",
+                    "name": "Stagger breaks 9:30–11:30 AM to protect coverage",
+                    "binId": "bin3",
+                    "image": "https://images.unsplash.com/photo-1551292831-023188e78222"
+                  },
+                  {
+                    "id": "item6",
+                    "name": "Call Float MA Jordan Wu 10:00 AM–1:00 PM as backup",
+                    "binId": "bin3",
+                    "image": "https://images.unsplash.com/photo-1551292831-023188e78222"
+                  },
+                  {
+                    "id": "item7",
+                    "name": "7:30 AM huddle: share rooms, triage, breaks, risks",
+                    "binId": "bin3",
+                    "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d"
+                  },
+                  {
+                    "id": "item8",
+                    "name": "Post one-page plan at front desk and nurse station",
+                    "binId": "bin3",
+                    "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit Your Sort",
+                  "itemsHeading": "Plan Items to Classify",
+                  "emptyStateMessage": "No items yet. Review the daily plan steps first."
+                },
+                "helpTip": "Purpose: Sort the plan so the team opens ready. Steps: Read each item, choose the best bin, and think why. Goal: Spot risks, protect coverage, and keep flow steady."
+              },
+              "description": "Sort parts of today’s clinic plan into clear bins. This helps you see risks, peak times, and best-fit choices before the day starts."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Run a Clinic: Health Services Manager — Interaction Scene (Task 1)",
+              "content": {
+                "limits": {
+                  "maxTurns": 8,
+                  "maxDurationSec": 480
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "forecast_linked_to_action",
+                    "weight": 1,
+                    "description": "Identifies 10–11 AM as peak and adds a clear coverage action (e.g., keep triage room staffed, stagger breaks)."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "capacity_constraints",
+                    "weight": 1,
+                    "description": "States two rooms are closed until noon and adjusts assignments or throughput expectations."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "gap_coverage",
+                    "weight": 1,
+                    "description": "Names a float/backup for 10:00 AM–1:00 PM to offset one nurse out and later walk-ins."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "communication_cadence",
+                    "weight": 1,
+                    "description": "Confirms a 7:30 AM huddle with roles and risks, and a 12:30 PM check-in to adjust."
+                  }
+                ],
+                "persona": {
+                  "name": "Clinic Manager",
+                  "role": "Medical and Health Services Manager leading the morning huddle",
+                  "style": "Warm, plain, step-by-step coach. Short sentences. Support-first: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "steady, encouraging",
+                    "cadence": "even and calm",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Purpose: Set a simple plan so the clinic opens ready at 7:30 AM. Steps: Confirm peak hour, match staff to rooms and tasks, set breaks, pick a backup, and set a 12:30 PM check-in. Goal: Smooth patient flow all day.",
+                  "setting": "Scenario: You lead a short 7:30 AM huddle by the whiteboard to confirm roles and peak-hour coverage. You will explain, give a quick example, then ask a question the team can answer from today’s facts.",
+                  "summary": "It is Monday at Sunrise Medical Centre. There are 62 appointments with a 10–11 AM peak. Two rooms are closed until 12:00 PM. One nurse is out. Walk-ins average 6 per hour after 1:00 PM. No-shows are higher after 4:00 PM. We will keep one room for triage during busy times, stagger breaks, and post a one-page plan at the front desk and nurse station."
+                },
+                "difficulty": "Beginner-friendly, job-realistic Q&A with coaching pattern Explain → Example → Ask",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State today’s goal",
+                    "description": "Say the day’s goal: smooth patient flow with safe triage and clear roles.",
+                    "completionSignal": "Learner states: “Smooth patient flow with clear roles.”"
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Confirm role coverage",
+                    "description": "Confirm who covers triage and rooms during the 10–11 AM peak and before noon when two rooms are closed.",
+                    "completionSignal": "Learner names triage coverage and room assignments for peak and pre-noon."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Set a backup",
+                    "description": "Name a backup plan because one nurse is out and walk-ins rise later.",
+                    "completionSignal": "Learner identifies a float/backup to cover gaps 10:00 AM–1:00 PM."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Schedule a check-in",
+                    "description": "Set a midday 12:30 PM check-in to adjust the plan.",
+                    "completionSignal": "Learner confirms 12:30 PM team check-in."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "Primary-school level"
+              },
+              "description": "Practice a 5-minute morning huddle. Set clear roles, cover peak hours, pick a backup, and set a midday check-in using only the provided clinic facts."
+            }
+          ],
+          "description": "Set the clinic schedule for today. Match staff to shifts, rooms, and patient demand. Spot risks early and make a simple plan."
+        },
+        {
+          "goal": "Make a clear daily plan so the clinic opens ready, with the right people in the right places.",
+          "name": "Plan the Day and Staff Schedule",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Run a Clinic: Health Services Manager — First-Day Guide",
+              "markdown": "## Run a Clinic: Health Services Manager — First-Day Guide\n\n![Clinic front desk with schedule board](https://images.unsplash.com/photo-1580281657527-47e291cde3c7)\n\n![Manager reviewing a clinic schedule on laptop](https://images.unsplash.com/photo-1556157382-97eda2d62296)\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Medical and Health Services Manager at Sunrise Medical Centre\" purpose=\"Plan people, rooms, and timing so patients move with less waiting.\" %}\nYou are working with Team Lead Jordan Wu. Today, you help the clinic open ready at 7:30 AM. You guide the plan and keep it clear.\n\nYou will check today’s list, match staff to rooms, and share a short plan. You will adjust if things change.\n{% /role_snapshot %}\n\n> \"Simple plan. Right people. Right place. Right time.\"\n\n{% callout type=\"info\" title=\"Why this job matters\" %}\nYour plan keeps care moving. A clear plan protects safety, time, and mood. It lowers stress for patients and staff.\n{% /callout %}\n\n---\n\n## What the job does (Explain)\n\nAs a **Medical and Health Services Manager** (the person who guides daily clinic work), you look ahead and set the day. You watch the **census** (how many patients are here or booked) and the **capacity** (how much the clinic can handle at once).\n\nYou keep steady **coverage** (enough people in the right spots). You watch **throughput** (how fast patients move from check-in to check-out). You plan for **triage** (quick check to see who needs care first). You also track the **no-show rate** (how many do not arrive) so you can fill gaps.\n\nOutside the tags, here is a quick ordered list of your main actions:\n\n1. Review the appointment list and forecast walk-ins.\n2. Check who is on shift and who is out.\n3. Match rooms and staff, then set breaks and backups.\n\nAnd a short unordered list of what success looks like:\n\n- Wait times under 20 minutes by mid-morning.\n- Rooms used well with safe turnover.\n- Everyone knows their task and backup.\n\n{% day_flow title=\"A Typical Monday Flow at Sunrise Medical Centre\" %}\n1. **7:15 AM** — Arrive, open the appointment list, count visits by hour.\n2. **7:25 AM** — Check the staff roster: providers, nurses, front desk.\n3. **7:35 AM** — Assign rooms and tasks; set break times.\n4. **7:45 AM** — Share the plan in a 5-minute huddle in the break room.\n5. **12:00 PM** — Midday check-in; adjust for delays or walk-ins.\n6. **4:30 PM** — Review no-shows and close-out notes for tomorrow.\n{% /day_flow %}\n\n## Today’s task: Plan the Day and Staff Schedule (Example)\n\nIt is Monday. 62 appointments are booked. The busiest hour is 10:00–11:00 AM. One nurse called out. Two exam rooms are closed for maintenance until noon. Walk-ins average 6 per hour after lunch.\n\nAt Sunrise Medical Centre, here are the people on shift:\n\n- Dr. Marcus Lee (provider) — Room-ready at 8:00 AM.\n- Physician Assistant Maria Santos — Can float between Rooms 3 and 4.\n- Nurse Carlos Rivera — Lead triage from 7:30 AM.\n- Front Desk: Aisha Khan and Daniel Cho — Use the Clover POS system for copays and check-in.\n- Team Lead Jordan Wu — Supports the huddle and room assignments.\n\nHere is a small comparison table you can use while planning.\n\n| Item | Normal Day | Today (Monday) |\n| --- | --- | --- |\n| Booked visits | 48 | 62 |\n| Open rooms by 8:00 AM | 6 | 4 (2 closed until noon) |\n| Nurses available | 3 | 2 (1 called out) |\n| Walk-ins per hour (PM) | 3 | 6 |\n\n{% scenario_walkthrough title=\"Balance a Busy Hour\" scenario=\"10–11 AM peak with two rooms closed and one nurse out.\" %}\n1. Count demand: 62 booked; expect 5–7 walk-ins after lunch. Peak is 10–11 AM.\n2. Protect **triage**: Assign Carlos Rivera to triage full-time 9–11 AM to keep flow steady.\n3. Stagger starts: Put new patients on the half-hour; follow-ups on the hour to smooth **throughput**.\n4. Use a float: Ask Maria Santos to float and prep rooms so turnover stays safe and fast.\n5. Set a backup: Ask Team Lead Jordan Wu to cover front desk for Aisha’s 10:15 AM break so **coverage** stays even.\n{% /scenario_walkthrough %}\n\n{% term_cards title=\"Key Clinic Terms\" %}\n- **Census** — How many patients are scheduled or present now.\n- **Throughput** — How fast people move from check-in to check-out.\n- **Coverage** — Having enough staff in key spots at the same time.\n- **Triage** — A quick first look to sort who needs care first.\n- **Capacity** — The most patients the clinic can safely handle at once.\n- **No-show rate** — The share of patients who do not arrive for visits.\n- **Priority** — What task or patient type should be done first.\n{% /term_cards %}\n\n{% do_dont title=\"Plan Smart, Share Clear\" %}\n**Do:**\n- Post a one-page plan with times, rooms, and contacts.\n- Set breaks so only one key role is out at a time.\n- Confirm assignments out loud in the huddle.\n\n**Don't:**\n- Leave triage uncovered during peak.\n- Put all breaks in the same 30 minutes.\n- Hide the plan in a private email.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"It is 9:50 AM and the lobby fills. What is your FIRST step to protect flow?\" %}\nThink back to the walkthrough. Say the step in your own words.\n{% /checkpoint %}\n\n{% spotlight title=\"Keep it Short and Visible\" eyebrow=\"Tip\" %}\nYour plan should fit on one page. Include peak hour, room map, who covers triage, break times, backups, and a 12:00 PM check-in.\n{% /spotlight %}\n\n{% callout type=\"warning\" title=\"Room Safety First\" %}\nTwo rooms are closed until noon for maintenance. Do not open them early. Keep supplies between **2°C and 4°C** in the vaccine fridge. Note any low stock and reorder before 2:00 PM.\n{% /callout %}\n\nHere is the clear sequence you will use today:\n\n1. Open the appointment list; count visits by hour.\n2. Check staff on shift; note any call-outs.\n3. Match staff to rooms and tasks; set break times.\n4. Note gaps; arrange a short-term fix (float, overtime, or shift swap).\n5. Write a one-page plan; post it by the front desk.\n6. Huddle at 7:45 AM; set a 12:00 PM check-in.\n\n{% stat label=\"Today’s booked visits\" value=\"62\" trend=\"up\" /%}\n\n{% cta href=\"#start\" label=\"Start Planning Now\" /%}",
+              "description": "A warm, plain-language orientation for a neurodiverse high-school learner to plan the day and staff schedule at a small outpatient clinic. Includes role intro, day flow, concrete scenario, vocabulary, do/don’t, and a kno"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Run a Clinic: Health Services Manager — Choice Scene",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s1o1",
+                        "image": "https://images.unsplash.com/photo-1586773860418-d37222d8fce3",
+                        "label": "Keep triage covered full-time 9–11 AM"
+                      },
+                      {
+                        "id": "s1o2",
+                        "image": "https://images.unsplash.com/photo-1584988299603-5a420a6f8f37",
+                        "label": "Open the closed rooms early to add spots"
+                      },
+                      {
+                        "id": "s1o3",
+                        "image": "https://images.unsplash.com/photo-1580281657527-47e291cde3c7",
+                        "label": "Pause front desk check-ins to slow flow"
+                      },
+                      {
+                        "id": "s1o4",
+                        "image": "https://images.unsplash.com/photo-1518558408-3c6b0b3b2a0b",
+                        "label": "Move all breaks to 10:00 AM"
+                      }
+                    ],
+                    "question": "Explain → Example → Ask: It is Monday. Peak is 10–11 AM. Two rooms are closed until noon. One nurse called out. What should you protect first during 10–11 AM?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s1o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s2o1",
+                        "image": "https://images.unsplash.com/photo-1556157382-97eda2d62296",
+                        "label": "Use fewer rooms; stagger starts to smooth flow"
+                      },
+                      {
+                        "id": "s2o2",
+                        "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+                        "label": "Keep normal schedule; double-book the peak"
+                      },
+                      {
+                        "id": "s2o3",
+                        "image": "https://images.unsplash.com/photo-1584988299603-5a420a6f8f37",
+                        "label": "Send patients to closed rooms for quick vitals"
+                      },
+                      {
+                        "id": "s2o4",
+                        "image": "https://images.unsplash.com/photo-1582719478442-40ff3f2b23b4",
+                        "label": "Skip room turnover steps to go faster"
+                      }
+                    ],
+                    "question": "Explain → Example → Ask: Two exam rooms are closed until noon. How do you adjust capacity and assignments for the morning?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s2o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "s3o1",
+                        "image": "https://images.unsplash.com/photo-1580281657527-47e291cde3c7",
+                        "label": "Ask the PA to float and prep rooms"
+                      },
+                      {
+                        "id": "s3o2",
+                        "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+                        "label": "Leave triage empty and hope for fewer visits"
+                      },
+                      {
+                        "id": "s3o3",
+                        "image": "https://images.unsplash.com/photo-1556157382-97eda2d62296",
+                        "label": "Have Team Lead cover a front desk break"
+                      },
+                      {
+                        "id": "s3o4",
+                        "image": "https://images.unsplash.com/photo-1517487881594-2787fef5ebf7",
+                        "label": "Cancel the 12:00 PM check-in"
+                      }
+                    ],
+                    "question": "Explain → Example → Ask: One nurse called out. What is a short-term backup so coverage stays steady?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "s3o1"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use anchors: Monday peak 10–11 AM; two rooms closed until noon; one nurse called out; 12:00 PM check-in; protect triage during peak."
+              },
+              "description": "Plan the Day and Staff Schedule. Make smart picks for peak coverage, breaks, and a nurse backup. Purpose: Set a clear plan for a busy Monday. Steps: read each stage, pick one best option. Goal: open ready with the right"
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Classify: Plan the Day and Staff Schedule",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_staffing_risk",
+                    "name": "Staffing risk",
+                    "color": "#B00020",
+                    "bgColor": "#FDECEA",
+                    "borderColor": "#F5C6CB",
+                    "description": "Gaps that can slow throughput or reduce coverage today."
+                  },
+                  {
+                    "id": "bin_low_risk",
+                    "name": "Low risk",
+                    "color": "#0F5132",
+                    "bgColor": "#E9F7EF",
+                    "borderColor": "#BADBCC",
+                    "description": "Items that look covered and stable for today."
+                  },
+                  {
+                    "id": "bin_peak_hour",
+                    "name": "Peak hour",
+                    "color": "#664D03",
+                    "bgColor": "#FFF3CD",
+                    "borderColor": "#FFECB5",
+                    "description": "Items that protect flow from 10–11 AM."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_peak_triage_protect",
+                    "name": "Protect triage coverage 9–11 AM (Carlos stays in triage)",
+                    "binId": "bin_peak_hour",
+                    "image": "https://images.unsplash.com/photo-1556157382-97eda2d62296"
+                  },
+                  {
+                    "id": "item_rooms_closed_until_noon",
+                    "name": "Two exam rooms closed until noon for maintenance",
+                    "binId": "bin_staffing_risk",
+                    "image": "https://images.unsplash.com/photo-1580281657527-47e291cde3c7"
+                  },
+                  {
+                    "id": "item_nurse_callout_backup",
+                    "name": "One nurse called out — use Maria to float and Jordan to cover Aisha’s 10:15 break",
+                    "binId": "bin_staffing_risk",
+                    "image": "https://images.unsplash.com/photo-1556157382-97eda2d62296"
+                  },
+                  {
+                    "id": "item_post_plan_front_desk",
+                    "name": "Post one-page plan with peak hour, rooms, triage, breaks, backups, and 12:00 PM check-in",
+                    "binId": "bin_low_risk",
+                    "image": "https://images.unsplash.com/photo-1580281657527-47e291cde3c7"
+                  },
+                  {
+                    "id": "item_midday_check_noon",
+                    "name": "Hold the 12:00 PM check-in to adjust for delays and walk-ins (6/hour PM)",
+                    "binId": "bin_low_risk",
+                    "image": "https://images.unsplash.com/photo-1580281657527-47e291cde3c7"
+                  },
+                  {
+                    "id": "item_stagger_appts",
+                    "name": "Stagger starts: new patients on the half-hour; follow-ups on the hour",
+                    "binId": "bin_peak_hour",
+                    "image": "https://images.unsplash.com/photo-1556157382-97eda2d62296"
+                  },
+                  {
+                    "id": "item_vaccine_fridge_temp",
+                    "name": "Keep vaccine fridge at 2°C–4°C and note low stock before 2:00 PM",
+                    "binId": "bin_low_risk",
+                    "image": "https://images.unsplash.com/photo-1580281657527-47e291cde3c7"
+                  },
+                  {
+                    "id": "task-1-item-8",
+                    "name": "Forecast busy hours and slow hours",
+                    "binId": "bin_low_risk",
+                    "image": "staff schedule spreadsheet health clinic"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit Your Choices",
+                  "itemsHeading": "Plan Items to Sort",
+                  "emptyStateMessage": "No items to sort yet. Read the plan and try again."
+                },
+                "helpTip": "Think about the Monday peak at 10–11 AM, two rooms closed until noon, one nurse out, and the 12:00 PM check-in. Protect triage, keep breaks staggered, and post the plan at the front desk."
+              },
+              "description": "Sort parts of today’s one-page plan into clear bins. Purpose: see risks, match staff to peak times, and post a simple plan. Steps: read each item, choose the best bin, and think why it fits. Goal: open ready with the rig"
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Run a Clinic: Health Services Manager — Interaction Scene",
+              "content": {
+                "limits": {
+                  "maxTurns": 8,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "busy_hour_triage",
+                    "weight": 1,
+                    "description": "Learner identifies 10–11 AM as peak and states triage must stay covered."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "capacity_rooms",
+                    "weight": 1,
+                    "description": "Learner explains that two rooms closed until noon reduce capacity and require adjusted assignments."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "backup_coverage",
+                    "weight": 1,
+                    "description": "Learner picks a realistic backup (float or leader covering breaks) for the nurse call-out."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "midday_checkin",
+                    "weight": 1,
+                    "description": "Learner names 12:00 PM and says it helps adjust for delays or walk-ins."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "clear_plan_front_desk",
+                    "weight": 1,
+                    "description": "Learner includes peak hour, rooms, triage, breaks, backups, and check-in on the one-page plan."
+                  }
+                ],
+                "persona": {
+                  "name": "Clinic Manager",
+                  "role": "Medical and Health Services Manager leading the 7:45 AM huddle",
+                  "style": "Warm, calm, plain language. Short sentences. Support-first coaching: purpose, steps, goal.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Purpose: Set a simple, safe plan for today. We want smooth patient flow and clear roles.",
+                  "setting": "You are guiding a 5-minute huddle at 7:45 AM in the break room. The clinic opens at 7:30 AM. You speak to the team and confirm assignments and backups.",
+                  "summary": "It is Monday. Peak is 10–11 AM. Two rooms are closed until noon. One nurse called out. Walk-ins average 6 per hour after lunch. No-shows rise after 4 PM. We will protect triage, cover peak hours, and post a one-page plan at the front desk. We will check again at 12:00 PM."
+                },
+                "difficulty": "Beginner",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "Say today’s goal and busy time",
+                    "description": "State the day’s goal (smooth patient flow) and name the busiest hour (10–11 AM).",
+                    "completionSignal": "Learner states goal and busy hour correctly."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Confirm role coverage",
+                    "description": "Match people to triage, rooms, front desk, and breaks so peak hours stay covered.",
+                    "completionSignal": "Learner assigns triage and rooms and mentions break coverage."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Set a backup plan",
+                    "description": "Choose a short-term fix for the nurse call-out and name who can float or cover gaps.",
+                    "completionSignal": "Learner identifies a float/backup that keeps coverage safe."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Set the 12:00 PM check-in",
+                    "description": "Name the midday check-in time and the reason (adjust for delays and walk-ins).",
+                    "completionSignal": "Learner states 12:00 PM check-in and the purpose."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "Grade 4"
+              },
+              "description": "Task-1: Plan the Day and Staff Schedule — Lead a 5-minute morning huddle to set roles, protect peak coverage, and post a one-page plan."
+            }
+          ],
+          "description": "Set the clinic schedule for today. Match staff to shifts, rooms, and patient demand. Spot risks early and make a simple plan."
+        },
+        {
+          "goal": "Have enough supplies and ready rooms so care does not stop.",
+          "name": "Keep Supplies and Rooms Ready",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Run a Clinic: Health Services Manager — Task 2: Keep Supplies and Rooms Ready",
+              "markdown": "## Run a Clinic: Health Services Manager — Task 2: Keep Supplies and Rooms Ready\n\n{% role_snapshot title=\"Meet Your Role\" role=\"Medical and Health Services Manager\" purpose=\"Prevent delays by keeping supplies and rooms ready. Order what is needed and clear blockers fast.\" %}\nMeet Maria Santos, Medical and Health Services Manager at Sunrise Medical Centre.\n\nYour purpose today is simple: keep care moving. You make sure rooms are clean and stocked. You order items before they run out.\n{% /role_snapshot %}\n\n> \"Full rooms and full bins mean faster care.\"\n\n**Medical and Health Services Managers** lead the daily flow. This means you watch supply counts, room status, and staff needs. You choose the next best step.\n\n![Clinic supply closet with labeled bins](https://images.unsplash.com/photo-1584982751601-97dcc096659c)\n\n![Exam room checklist on a clipboard](https://images.unsplash.com/photo-1582719478250-c89cae4dc85b)\n\n---\n\n## Explain: What this task covers\n\nThe goal: have enough supplies and ready rooms so care does not stop.\n\nYou track **par level** (the set amount to keep on hand). You watch the **reorder point** (when to buy more). You time **turnover time** (minutes to clean and reset a room). You check for **backorder** risk (vendor cannot ship now) and ask for the **ETA** (when items will arrive). You prevent a **stockout** (when an item hits zero). You set **priority** (what to do first).\n\n{% callout type=\"info\" title=\"Tip: Start with the goal\" %}\nPurpose: keep care moving.\n\nSteps: check counts, compare to par, order if low, ready rooms, share updates.\n\nGoal: no delays.\n{% /callout %}\n\nOutside the tags, here is a simple ordered list you can follow today:\n\n1. List top 10 high-use items.\n2. Check par levels and current counts.\n3. Mark items below par and compute reorder quantity.\n4. Check each room’s status and turnover time.\n5. Assign a helper to restock high-use rooms.\n6. Submit a purchase request and note the ETA.\n7. Share a short update with your team.\n\n## Example: A real clinic moment\n\nAt 1:30 PM at Sunrise Medical Centre, glove stock is low after a late delivery last week. Two flu test kits are near zero. Room turnover rose from 12 to 18 minutes after lunch because trash pickup is slow.\n\nHere is a short table to guide what to do first:\n\n| Item | Status | Action |\n| --- | --- | --- |\n| Nitrile gloves (M) | 3 boxes; par 8 | Reorder 6; add rush note |\n| Flu test kits | 2 left; below reorder point | Reorder 20; set workaround |\n| 3mL syringes | 5 sleeves; par 10 | Reorder 6; confirm ETA |\n| Alcohol swabs | At par | Monitor only |\n\n{% day_flow title=\"A Typical Morning and Midday Flow\" %}\n1. **7:30 AM** — Clock in, scan supply closet, check labeled bins and counts.\n2. **9:00 AM** — Walk rooms 1-6. Log turnover time for each room.\n3. **11:30 AM** — Talk with Nurse Lead Carlos Rivera about any shortages.\n4. **1:00 PM** — Place quick reorders. Note ETA from vendor portal.\n5. **3:30 PM** — Re-check rooms. Assign helper to restock high-use rooms.\n6. **4:45 PM** — Send a 3-line update to the team before handoff.\n{% /day_flow %}\n\n{% scenario_walkthrough title=\"Handle a Low-Stock and Slow Turnover\" scenario=\"Late delivery cut glove stock. Two test kits are near zero. Turnover time rose to 18 minutes after lunch due to trash delays.\" %}\n1. **Priority** — Put gloves and test kits first. They touch most patient visits.\n2. **Counts vs. par** — Check bins and the sheet. If below par or at reorder point, mark it.\n3. **Order** — Submit purchase request: gloves 6 boxes (rush), test kits 20. Get ETA.\n4. **Workaround** — Until items arrive, move one box of gloves to Rooms 1-3, and keep one kit at Nurse Station for urgent tests only.\n5. **Turnover fix** — Call Facilities. Ask for trash pickup at 1:15 PM and 2:30 PM. Place a red “Trash First” sign on the cart.\n6. **Share** — Send update: counts, orders placed, ETA, and workaround.\n{% /scenario_walkthrough %}\n\n{% term_cards title=\"Key Clinic Terms\" %}\n- **Par level** — The target number to keep on hand so you do not run out.\n- **Reorder point** — The level that tells you to buy more now.\n- **Turnover time** — Minutes to clean and reset a room between patients.\n- **Backorder** — When the vendor cannot ship an item yet.\n- **ETA** — Estimated time of arrival. When items should arrive.\n- **Stockout** — When an item hits zero.\n- **Priority** — What you do first because it matters most.\n- **Medical and Health Services Managers** — People who run health services and keep care moving.\n{% /term_cards %}\n\nUnordered tips you can use now:\n\n- Label each bin with item name, par level, and reorder point.\n- Use a simple two-bin system: front bin in use, back bin as backup.\n- Keep a daily log with time, counts, and orders.\n\n{% do_dont title=\"Ordering and Room Readiness\" %}\n**Do:**\n- Check counts against par before you order.\n- Fix room blockers first to cut turnover time.\n- Write clear, short updates with counts and ETAs.\n\n**Don't:**\n- Wait until a stockout to order.\n- Leave rooms half-restocked.\n- Guess an ETA. Always confirm.\n{% /do_dont %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"If test kits are below the reorder point and trash pickup slows rooms, what should you do first?\" %}\nThink about priority and the goal to keep care moving.\n{% /checkpoint %}",
+              "description": "First-day orientation guide for Medical and Health Services Managers managing supplies and room readiness in a small outpatient clinic. Plain language, step-by-step, with examples and checks."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Run a Clinic: Health Services Manager — Task 2 Choices",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "multi",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://images.unsplash.com/photo-1584982751601-97dcc096659c",
+                        "label": "Gloves (M) 6 boxes — rush"
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+                        "label": "Flu test kits 20 — set workaround"
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+                        "label": "3mL syringes 6 sleeves — confirm ETA"
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://images.unsplash.com/photo-1584982751601-97dcc096659c",
+                        "label": "Alcohol swabs — monitor only"
+                      }
+                    ],
+                    "question": "Pick the critical items and amounts to reorder now. Compare counts to par and the reorder point.",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "multi",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+                        "label": "Ask Facilities for 1:15 and 2:30 trash pickup"
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://images.unsplash.com/photo-1584982751601-97dcc096659c",
+                        "label": "Assign helper to restock Rooms 1–3 now"
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+                        "label": "Place red “Trash First” sign on the cart"
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://images.unsplash.com/photo-1584982751601-97dcc096659c",
+                        "label": "Skip room checks until tomorrow"
+                      }
+                    ],
+                    "question": "Assign a helper and rooms to cut turnover time. Keep high-use rooms ready first.",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "multi",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+                        "label": "Keep one kit at Nurse Station for urgent tests only"
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://images.unsplash.com/photo-1584982751601-97dcc096659c",
+                        "label": "Move one glove box to Rooms 1–3"
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b",
+                        "label": "Send 3-line update: counts, orders, ETAs, workaround"
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://images.unsplash.com/photo-1584982751601-97dcc096659c",
+                        "label": "Wait for delivery without a plan"
+                      }
+                    ],
+                    "question": "Choose a safe workaround and a clear update if test kits are backordered.",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Purpose: keep care moving. Steps: check counts, compare to par, order if low, ready rooms, share updates. Goal: no delays."
+              },
+              "description": "Make smart, simple choices to keep supplies and rooms ready today. Purpose first, then steps, then goal."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Classify: Keep Supplies and Rooms Ready",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-critical-supply",
+                    "name": "Critical supply — act now",
+                    "color": "#B00020",
+                    "bgColor": "#FFEDEE",
+                    "borderColor": "#F3B8BE",
+                    "description": "Below par or at/below reorder point; risk of stockout; needs order or workaround now."
+                  },
+                  {
+                    "id": "bin-noncritical-supply",
+                    "name": "Non-critical supply — monitor",
+                    "color": "#1E88E5",
+                    "bgColor": "#E8F2FD",
+                    "borderColor": "#A9CEF6",
+                    "description": "At or above par; no rush order; just track in daily update."
+                  },
+                  {
+                    "id": "bin-room-status",
+                    "name": "Room status — needs attention",
+                    "color": "#E65100",
+                    "bgColor": "#FFF3E0",
+                    "borderColor": "#F7C089",
+                    "description": "Room turnover is slow or a blocker is present; fix to keep flow steady."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-gloves-low",
+                    "name": "Nitrile gloves (M) — 3 boxes; par 8",
+                    "binId": "bin-critical-supply",
+                    "image": "https://images.unsplash.com/photo-1584982751601-97dcc096659c"
+                  },
+                  {
+                    "id": "item-flu-kits-low",
+                    "name": "Flu test kits — 2 left; below reorder point",
+                    "binId": "bin-critical-supply",
+                    "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+                  },
+                  {
+                    "id": "item-syringes-mid",
+                    "name": "3mL syringes — 5 sleeves; par 10",
+                    "binId": "bin-critical-supply",
+                    "image": "https://images.unsplash.com/photo-1584982751601-97dcc096659c"
+                  },
+                  {
+                    "id": "item-swabs-par",
+                    "name": "Alcohol swabs — at par",
+                    "binId": "bin-noncritical-supply",
+                    "image": "https://images.unsplash.com/photo-1584982751601-97dcc096659c"
+                  },
+                  {
+                    "id": "item-turnover-slow",
+                    "name": "Room turnover — 18 minutes after lunch; trash pickup slow",
+                    "binId": "bin-room-status",
+                    "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+                  },
+                  {
+                    "id": "item-two-bin-label",
+                    "name": "Two-bin label update — add item name, par, reorder point",
+                    "binId": "bin-noncritical-supply",
+                    "image": "https://images.unsplash.com/photo-1584982751601-97dcc096659c"
+                  },
+                  {
+                    "id": "item-order-eta",
+                    "name": "Quick reorder note — submit request and record ETA",
+                    "binId": "bin-critical-supply",
+                    "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Track par levels and usage",
+                    "binId": "bin-noncritical-supply",
+                    "image": "exam room checklist clipboard"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit your sorting",
+                  "itemsHeading": "Sort these clinic notes",
+                  "emptyStateMessage": "No items to sort yet."
+                },
+                "helpTip": "Think goal first: no delays. Compare counts to par and reorder point. Fix room blockers that slow turnover time."
+              },
+              "description": "Purpose: Sort today’s notes so you act fast and keep care moving. Steps: place each item into the best-fit bin. Goal: spot what is critical now and what needs attention next."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Run a Clinic: Health Services Manager — Task 2 Interaction",
+              "content": {
+                "limits": {
+                  "maxTurns": 8,
+                  "maxDurationSec": 480
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "purpose_first",
+                    "weight": 1,
+                    "description": "Says goal is to keep care moving by keeping supplies and rooms ready."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "par_reorder",
+                    "weight": 1,
+                    "description": "Compares current count to par and reorder point before deciding."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "priority",
+                    "weight": 1,
+                    "description": "Puts high-use, near stockout items first (gloves, flu test kits)."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "workaround",
+                    "weight": 1,
+                    "description": "Limits use, redistributes, and notes ETA until stock arrives."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "handoff",
+                    "weight": 1,
+                    "description": "Shares counts, orders, ETAs, and workaround in simple wording."
+                  }
+                ],
+                "persona": {
+                  "name": "Clinic Manager Coach",
+                  "role": "Clinic manager coordinating with supply tech and nurses",
+                  "style": "Warm, plain language. Short lines. Explain -> Example -> Ask. Confidence-building.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Purpose: keep care moving. You will check key supplies and room readiness. You will make quick choices that prevent delays.",
+                  "setting": "Small outpatient clinic. Afternoon check-in with a supply tech and a nurse. Glove stock is low from a late delivery. Flu test kits are near zero. Room turnover time rose from 12 to 18 minutes after lunch due to slow trash pickup.",
+                  "summary": "You will confirm low stock, assign restocking, set a safe workaround if something is on backorder, and choose the best next step. Use par level, reorder point, and turnover time. Share short, clear updates."
+                },
+                "difficulty": "Beginner",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "Confirm critical low items",
+                    "description": "You can name which items are low and why they matter first.",
+                    "completionSignal": "Learner states gloves and flu test kits are priority because they touch most visits and are below reorder point."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Assign restocking tasks",
+                    "description": "You can tell the supply tech and nurse what to restock and where.",
+                    "completionSignal": "Learner assigns restock to high-use rooms first and uses clear labels."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Agree on a safe temporary workaround",
+                    "description": "You can set a simple, safe plan if an item is on backorder.",
+                    "completionSignal": "Learner limits use to urgent needs and redistributes stock until ETA."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Pick the best next step to keep supplies and rooms ready",
+                    "description": "You can choose one clear next action that reduces delays now.",
+                    "completionSignal": "Learner chooses to order now, confirm ETA, and fix the turnover blocker."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "Primary-school level"
+              },
+              "description": "Role-based Q&A to practice keeping supplies and rooms ready in a small outpatient clinic. Warm, simple steps. Clear purpose, steps, and goals."
+            }
+          ],
+          "description": "Check key supplies and room readiness. Place a quick order if stock is low. Remove blockers that slow care."
+        }
+      ],
+      "session": {
+        "goal": "Help a learner manage a small outpatient clinic day: plan schedules, keep supplies ready, monitor patient flow, and share a short report.",
+        "name": "Run a Clinic: Health Services Manager",
+        "role": "Medical and Health Services Managers",
+        "cluster": "Management & Business",
+        "description": "Practice running a small clinic: schedule staff, manage supplies, handle patient flow, and report results. Learn clear steps and make simple, smart choices."
+      }
+    }
+  }
+}

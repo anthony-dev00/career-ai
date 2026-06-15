@@ -1,0 +1,1442 @@
+{
+  "cluster": "Healthcare Practitioners & Support",
+  "role": "Emergency Medical Technician",
+  "variantIndex": 1,
+  "name": "EMT Shift: Assess, Treat, Transport",
+  "description": "Practice EMT basics: unit check, primary assessment, vital signs, and clear radio handoffs.",
+  "goal": "Help you follow EMT workflow from unit check to hospital handoff.",
+  "hasImage": true,
+  "imageUrl": "https://logrx.com/assets/optimized/2023-07-smiling-paramedics-standing-with-arms-crossed-scaled.webp?t=1772136478817",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T17:54:25.602Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "You complete a clear primary assessment using airway, breathing, and circulation steps.",
+        "name": "Primary Assessment: ABCs",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "EMT Shift: Assess, Treat, Transport — Primary Assessment: ABCs",
+            "markdown": "## Welcome to BlueStar EMS: Primary Assessment ABCs\n\n{% role_snapshot title=\"Your Role\" role=\"Emergency Medical Technicians\" purpose=\"Find and fix life threats fast using ABC\" %}\nYou work at BlueStar EMS with your partner.\nYour Team Lead, Jordan Wu, EMT-Paramedic, supports your decisions.\nYour Field Training Officer, Amina Okafor, EMT, coaches your skills today.\n{% /role_snapshot %}\n\nThis page helps you act with confidence.\nYou learn why the primary assessment matters.\nYou learn what to check and how to decide the next step.\n\n---\n\n## Why the Primary Assessment Comes First\n\nYou must find life threats in seconds.\n**ABC** means Airway, Breathing, Circulation.\n**ABC** guides your order so you fix the most dangerous problems first.\n\n{% stat label=\"Target time to start ABC\" value=\"60 seconds\" /%}\n\n**Emergency Medical Technicians** are licensed responders who assess, treat, and transport.\nYou follow local protocols and use basic life support.\nYou keep yourself safe before you touch the patient.\n\n{% callout type=\"warning\" title=\"Safety first\" %}\nYou begin with scene safety and **PPE**. **PPE** means gloves, eye protection, and masks.\nLook for hazards like traffic, glass, or unsafe people.\nIf the scene is not safe, you wait for help.\n{% /callout %}\n\n## Key Tools and Terms\n\nUse the right tools at the right time.\nYou do not guess. You check and act.\n\n{% term_cards title=\"Primary Assessment Terms\" %}\n- **ABC** — Airway, Breathing, Circulation. The order you follow to find life threats.\n- **PPE** — Personal Protective Equipment. Gloves, eye protection, and masks to keep you safe.\n- **BVM** — Bag Valve Mask. A hand-held bag that pushes air into the lungs.\n- **AED** — Automated External Defibrillator. A device that analyzes rhythm and can deliver a shock.\n- **priority** — How urgent transport is. High means go now with lights and siren.\n- **handoff** — Your clear report to hospital staff that transfers care.\n- **next step** — The very next action in the sequence you follow.\n{% /term_cards %}\n\n---\n\n## A Typical First 10 Minutes\n\n{% day_flow title=\"From arrival to transport decision\" %}\n1. 00:00 — Park safe, set brake, and don **PPE**.\n2. 00:30 — Form a general impression and check responsiveness.\n3. 01:00 — Start **ABC**. Open the airway.\n4. 02:00 — Check breathing. Start **BVM** if breathing is not adequate.\n5. 03:00 — Check circulation. Control bleeding fast.\n6. 05:00 — Check pulse and skin. Apply **AED** if no pulse and no breathing.\n7. 07:00 — Decide transport **priority** and call the hospital.\n8. 09:00 — Reassess after each action while moving to the ambulance.\n{% /day_flow %}\n\n## Step-by-Step: Primary Assessment Procedure\n\nFollow this clear sequence.\nSay each step out loud to your partner.\n\n{% scenario_walkthrough title=\"Primary Assessment: Adult on the floor\" scenario=\"Adult is silent and bleeding from forearm\" %}\n1. Ensure scene safety and **PPE** on.\n2. Check responsiveness and general impression.\n3. Open the airway with head tilt-chin lift, or jaw thrust if trauma suspected.\n4. Look, listen, and feel for breathing for up to 10 seconds.\n5. If not adequate, start **BVM** at 1 breath every 6 seconds.\n6. Scan for severe bleeding. Use direct pressure for 30 seconds.\n7. If bleeding continues or is life-threatening, apply a tourniquet 5 cm above the wound.\n8. Check pulse and skin signs. If no pulse and no breathing, apply **AED** and start CPR at 100–120/min.\n9. Decide transport **priority** and call the hospital within 2 minutes.\n10. Reassess **ABC** after each intervention.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Bleeding Control: Do and Don't\" %}\n**Do:**\n- Use firm direct pressure first.\n- Apply a tourniquet if pressure fails or bleeding is life-threatening.\n- Note the time of the tourniquet application.\n\n**Don't:**\n- Remove the tourniquet to check bleeding.\n- Delay **BVM** when breathing is not adequate.\n- Skip the pulse check before using the **AED**.\n{% /do_dont %}\n\n## Clear Communication\n\nSpeak in short, direct lines.\nHere is a sample **handoff**.\n\n\"Adult male, about 80 kg, found supine at 14:10. Airway open. **BVM** started for shallow breaths at 8 per minute. Severe forearm bleed controlled with tourniquet at 14:12, 5 cm above wound. Pulse 110, skin cool and pale. High **priority** transport. **AED** not indicated.\"\n\n{% checkpoint title=\"Quick Check\" prompt=\"What comes first: scene safety and **PPE**, or opening the airway?\" %}\nAnswer: Scene safety and **PPE** come first.\n{% /checkpoint %}\n\n{% spotlight title=\"You can do this\" eyebrow=\"Stay on sequence\" %}\nFocus on the **next step** in **ABC**.\nFix the life threat you see.\nThen reassess before moving on.\n{% /spotlight %}",
+            "description": "Day 1 Orientation Handbook page for Emergency Medical Technicians at BlueStar EMS focused on primary assessment using ABC order, BVM support, bleeding control, AED use, transport priority, and clear handoff communication"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Primary Assessment ABCs",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                      "label": "Start BVM at 1 breath every 6 seconds."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                      "label": "Start BVM only if breathing is normal."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                      "label": "Have the nurse start BVM in the ER."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                      "label": "Start BVM at 1 breath every 3 seconds."
+                    },
+                    {
+                      "id": "opt-e",
+                      "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                      "label": "Use oxygen tank alone for inadequate breathing."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel if you need it. Read each option fully."
+            },
+            "description": "You just read the handbook page. Answer one quick check to lock it in."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Primary Assessment Steps: Airway vs Breathing/Circulation",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_airway",
+                  "name": "Airway actions",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E8F5F1",
+                  "borderColor": "#0B6E4F",
+                  "description": "Steps that open or protect the airway only."
+                },
+                {
+                  "id": "bin_breath_circ",
+                  "name": "Breathing/Circulation actions",
+                  "color": "#1F509A",
+                  "bgColor": "#ECF2FF",
+                  "borderColor": "#1F509A",
+                  "description": "Steps that support breathing or manage circulation only."
+                },
+                {
+                  "id": "bin_bestfit",
+                  "name": "Best fit",
+                  "color": "#6B7280",
+                  "bgColor": "#F3F4F6",
+                  "borderColor": "#6B7280",
+                  "description": "Use when an item does not match the other bins."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_head_tilt",
+                  "name": "head tilt-chin lift",
+                  "binId": "bin_airway",
+                  "image": "https://logrx.com/assets/optimized/2024-12-68939.webp?t=1772136478563"
+                },
+                {
+                  "id": "item_jaw_thrust",
+                  "name": "jaw thrust",
+                  "binId": "bin_airway",
+                  "image": "https://advancedmedicalcertification.com/files/images/blogs/amc-blog/step-by-step-guide-to-master-the-jaw-thrust-maneuver/jaw-thrust-maneuver-1-510x287.jpg?w=300&h=168"
+                },
+                {
+                  "id": "item_bvm",
+                  "name": "BVM at 1 breath every 6 seconds",
+                  "binId": "bin_breath_circ",
+                  "image": "https://i0.wp.com/airwayjedi.com/wp-content/uploads/2018/07/KF3_8b.png?resize=720,438&ssl=1"
+                },
+                {
+                  "id": "item_direct_pressure",
+                  "name": "direct pressure for 30 seconds",
+                  "binId": "bin_breath_circ",
+                  "image": "https://openoregon.pressbooks.pub/app/uploads/sites/322/2023/05/image18-1.jpeg"
+                },
+                {
+                  "id": "item_tourniquet",
+                  "name": "tourniquet 5 cm above the wound",
+                  "binId": "bin_breath_circ",
+                  "image": "https://www.redcross.org/content/dam/redcross/training-services/content-hub/blog/articles/Blog-How-to-Apply-a-Tourniquet.jpg"
+                },
+                {
+                  "id": "item_aed_cpr",
+                  "name": "AED and start CPR at 100–120/min",
+                  "binId": "bin_breath_circ",
+                  "image": "https://cpr.heart.org/en/-/media/CPR-Images/CPR-Guidelines-2025/Algorithms/Figure-2-Adult-BLS-Algorithm-for-Lay-Rescuers.jpg?h=1789&iar=0&mw=1910&w=1200&sc_lang=en"
+                },
+                {
+                  "id": "item_open_airway_step",
+                  "name": "Open the airway",
+                  "binId": "bin_airway",
+                  "image": "https://logrx.com/assets/optimized/2024-10-paramedics-emts-outside-ambulance.webp?t=1772136478768"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Scene safety first.",
+                  "binId": "bin_breath_circ",
+                  "image": "EMT using BVM ventilation"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items yet. Your steps will appear here."
+              },
+              "helpTip": "Why: This keeps patients alive. What: Sort each step into the right bin. How: Use the description panel for clues."
+            },
+            "description": "You sort steps into the right **ABC** group. This builds speed. You follow the sequence and act fast. You reach life threats first."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "EMT Shift: Assess, Treat, Transport — Practice Chat: Primary Assessment ABCs",
+            "content": {
+              "limits": {
+                "maxTurns": 14,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner responds to each cue. Accept brief answers."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_core",
+                  "weight": 1,
+                  "description": "Learner recalls the exact fact for each objective."
+                },
+                {
+                  "id": "r3",
+                  "key": "specifics",
+                  "weight": 1,
+                  "description": "Learner uses terms like **PPE**, **BVM**, **ABC**, and numbers like 30 seconds."
+                },
+                {
+                  "id": "r4",
+                  "key": "clarity_short",
+                  "weight": 1,
+                  "description": "Simple sentences. One idea per answer."
+                }
+              ],
+              "persona": {
+                "name": "Jordan Wu, EMT-Paramedic",
+                "role": "EMT Lead",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Praise effort.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey partner. Quick primary check. What comes first before you touch the airway?",
+                "setting": "You are on scene beside an adult on the floor. You both wear uniforms and work as a team.",
+                "summary": "You and your EMT Lead run a rapid primary assessment. You say key steps out loud. You follow **ABC** to find and fix life threats fast."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State first step is scene safety with **PPE**.",
+                  "description": "You clearly say that scene safety and **PPE** come first.",
+                  "completionSignal": "Learner says scene safety and **PPE** come first."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State when you start **BVM** ventilations.",
+                  "description": "You say you start **BVM** when breathing is not adequate, at 1 breath every 6 seconds.",
+                  "completionSignal": "Learner states trigger and rate."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State that you control severe bleeding with direct pressure.",
+                  "description": "You say direct pressure first for 30 seconds before a tourniquet if needed.",
+                  "completionSignal": "Learner says direct pressure for 30 seconds."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for primary assessment: **ABC**s.",
+                  "description": "You say the next step is to start **ABC** in order: Airway, Breathing, Circulation.",
+                  "completionSignal": "Learner states ABC order or names the next ABC step."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short coaching chat to practice the primary assessment steps. You recall key facts from the description while talking with your EMT lead partner."
+          }
+        ],
+        "description": "You arrive on scene and do a primary assessment. You find and fix life threats first."
+      },
+      {
+        "goal": "You complete a clear primary assessment using airway, breathing, and circulation steps.",
+        "name": "Primary Assessment: ABCs",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "EMT Shift: Assess, Treat, Transport — Primary Assessment: ABCs",
+            "markdown": "## Welcome to BlueStar EMS: Primary Assessment ABCs\n\n{% role_snapshot title=\"Your Role\" role=\"Emergency Medical Technicians\" purpose=\"Find and fix life threats fast using ABC\" %}\nYou work at BlueStar EMS with your partner.\nYour Team Lead, Jordan Wu, EMT-Paramedic, supports your decisions.\nYour Field Training Officer, Amina Okafor, EMT, coaches your skills today.\n{% /role_snapshot %}\n\nThis page helps you act with confidence.\nYou learn why the primary assessment matters.\nYou learn what to check and how to decide the next step.\n\n---\n\n## Why the Primary Assessment Comes First\n\nYou must find life threats in seconds.\n**ABC** means Airway, Breathing, Circulation.\n**ABC** guides your order so you fix the most dangerous problems first.\n\n{% stat label=\"Target time to start ABC\" value=\"60 seconds\" /%}\n\n**Emergency Medical Technicians** are licensed responders who assess, treat, and transport.\nYou follow local protocols and use basic life support.\nYou keep yourself safe before you touch the patient.\n\n{% callout type=\"warning\" title=\"Safety first\" %}\nYou begin with scene safety and **PPE**. **PPE** means gloves, eye protection, and masks.\nLook for hazards like traffic, glass, or unsafe people.\nIf the scene is not safe, you wait for help.\n{% /callout %}\n\n## Key Tools and Terms\n\nUse the right tools at the right time.\nYou do not guess. You check and act.\n\n{% term_cards title=\"Primary Assessment Terms\" %}\n- **ABC** — Airway, Breathing, Circulation. The order you follow to find life threats.\n- **PPE** — Personal Protective Equipment. Gloves, eye protection, and masks to keep you safe.\n- **BVM** — Bag Valve Mask. A hand-held bag that pushes air into the lungs.\n- **AED** — Automated External Defibrillator. A device that analyzes rhythm and can deliver a shock.\n- **priority** — How urgent transport is. High means go now with lights and siren.\n- **handoff** — Your clear report to hospital staff that transfers care.\n- **next step** — The very next action in the sequence you follow.\n{% /term_cards %}\n\n---\n\n## A Typical First 10 Minutes\n\n{% day_flow title=\"From arrival to transport decision\" %}\n1. 00:00 — Park safe, set brake, and don **PPE**.\n2. 00:30 — Form a general impression and check responsiveness.\n3. 01:00 — Start **ABC**. Open the airway.\n4. 02:00 — Check breathing. Start **BVM** if breathing is not adequate.\n5. 03:00 — Check circulation. Control bleeding fast.\n6. 05:00 — Check pulse and skin. Apply **AED** if no pulse and no breathing.\n7. 07:00 — Decide transport **priority** and call the hospital.\n8. 09:00 — Reassess after each action while moving to the ambulance.\n{% /day_flow %}\n\n## Step-by-Step: Primary Assessment Procedure\n\nFollow this clear sequence.\nSay each step out loud to your partner.\n\n{% scenario_walkthrough title=\"Primary Assessment: Adult on the floor\" scenario=\"Adult is silent and bleeding from forearm\" %}\n1. Ensure scene safety and **PPE** on.\n2. Check responsiveness and general impression.\n3. Open the airway with head tilt-chin lift, or jaw thrust if trauma suspected.\n4. Look, listen, and feel for breathing for up to 10 seconds.\n5. If not adequate, start **BVM** at 1 breath every 6 seconds.\n6. Scan for severe bleeding. Use direct pressure for 30 seconds.\n7. If bleeding continues or is life-threatening, apply a tourniquet 5 cm above the wound.\n8. Check pulse and skin signs. If no pulse and no breathing, apply **AED** and start CPR at 100–120/min.\n9. Decide transport **priority** and call the hospital within 2 minutes.\n10. Reassess **ABC** after each intervention.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Bleeding Control: Do and Don't\" %}\n**Do:**\n- Use firm direct pressure first.\n- Apply a tourniquet if pressure fails or bleeding is life-threatening.\n- Note the time of the tourniquet application.\n\n**Don't:**\n- Remove the tourniquet to check bleeding.\n- Delay **BVM** when breathing is not adequate.\n- Skip the pulse check before using the **AED**.\n{% /do_dont %}\n\n## Clear Communication\n\nSpeak in short, direct lines.\nHere is a sample **handoff**.\n\n\"Adult male, about 80 kg, found supine at 14:10. Airway open. **BVM** started for shallow breaths at 8 per minute. Severe forearm bleed controlled with tourniquet at 14:12, 5 cm above wound. Pulse 110, skin cool and pale. High **priority** transport. **AED** not indicated.\"\n\n{% checkpoint title=\"Quick Check\" prompt=\"What comes first: scene safety and **PPE**, or opening the airway?\" %}\nAnswer: Scene safety and **PPE** come first.\n{% /checkpoint %}\n\n{% spotlight title=\"You can do this\" eyebrow=\"Stay on sequence\" %}\nFocus on the **next step** in **ABC**.\nFix the life threat you see.\nThen reassess before moving on.\n{% /spotlight %}",
+            "description": "Day 1 Orientation Handbook page for Emergency Medical Technicians at BlueStar EMS focused on primary assessment using ABC order, BVM support, bleeding control, AED use, transport priority, and clear handoff communication"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Primary Assessment ABCs",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                      "label": "Start BVM at 1 breath every 6 seconds."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                      "label": "Start BVM only if breathing is normal."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                      "label": "Have the nurse start BVM in the ER."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                      "label": "Start BVM at 1 breath every 3 seconds."
+                    },
+                    {
+                      "id": "opt-e",
+                      "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                      "label": "Use oxygen tank alone for inadequate breathing."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel if you need it. Read each option fully."
+            },
+            "description": "You just read the handbook page. Answer one quick check to lock it in."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Primary Assessment Steps: Airway vs Breathing/Circulation",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_airway",
+                  "name": "Airway actions",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E8F5F1",
+                  "borderColor": "#0B6E4F",
+                  "description": "Steps that open or protect the airway only."
+                },
+                {
+                  "id": "bin_breath_circ",
+                  "name": "Breathing/Circulation actions",
+                  "color": "#1F509A",
+                  "bgColor": "#ECF2FF",
+                  "borderColor": "#1F509A",
+                  "description": "Steps that support breathing or manage circulation only."
+                },
+                {
+                  "id": "bin_bestfit",
+                  "name": "Best fit",
+                  "color": "#6B7280",
+                  "bgColor": "#F3F4F6",
+                  "borderColor": "#6B7280",
+                  "description": "Use when an item does not match the other bins."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_head_tilt",
+                  "name": "head tilt-chin lift",
+                  "binId": "bin_airway",
+                  "image": "https://logrx.com/assets/optimized/2024-12-68939.webp?t=1772136478563"
+                },
+                {
+                  "id": "item_jaw_thrust",
+                  "name": "jaw thrust",
+                  "binId": "bin_airway",
+                  "image": "https://advancedmedicalcertification.com/files/images/blogs/amc-blog/step-by-step-guide-to-master-the-jaw-thrust-maneuver/jaw-thrust-maneuver-1-510x287.jpg?w=300&h=168"
+                },
+                {
+                  "id": "item_bvm",
+                  "name": "BVM at 1 breath every 6 seconds",
+                  "binId": "bin_breath_circ",
+                  "image": "https://i0.wp.com/airwayjedi.com/wp-content/uploads/2018/07/KF3_8b.png?resize=720,438&ssl=1"
+                },
+                {
+                  "id": "item_direct_pressure",
+                  "name": "direct pressure for 30 seconds",
+                  "binId": "bin_breath_circ",
+                  "image": "https://openoregon.pressbooks.pub/app/uploads/sites/322/2023/05/image18-1.jpeg"
+                },
+                {
+                  "id": "item_tourniquet",
+                  "name": "tourniquet 5 cm above the wound",
+                  "binId": "bin_breath_circ",
+                  "image": "https://www.redcross.org/content/dam/redcross/training-services/content-hub/blog/articles/Blog-How-to-Apply-a-Tourniquet.jpg"
+                },
+                {
+                  "id": "item_aed_cpr",
+                  "name": "AED and start CPR at 100–120/min",
+                  "binId": "bin_breath_circ",
+                  "image": "https://cpr.heart.org/en/-/media/CPR-Images/CPR-Guidelines-2025/Algorithms/Figure-2-Adult-BLS-Algorithm-for-Lay-Rescuers.jpg?h=1789&iar=0&mw=1910&w=1200&sc_lang=en"
+                },
+                {
+                  "id": "item_open_airway_step",
+                  "name": "Open the airway",
+                  "binId": "bin_airway",
+                  "image": "https://logrx.com/assets/optimized/2024-10-paramedics-emts-outside-ambulance.webp?t=1772136478768"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Scene safety first.",
+                  "binId": "bin_breath_circ",
+                  "image": "EMT using BVM ventilation"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items yet. Your steps will appear here."
+              },
+              "helpTip": "Why: This keeps patients alive. What: Sort each step into the right bin. How: Use the description panel for clues."
+            },
+            "description": "You sort steps into the right **ABC** group. This builds speed. You follow the sequence and act fast. You reach life threats first."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "EMT Shift: Assess, Treat, Transport — Practice Chat: Primary Assessment ABCs",
+            "content": {
+              "limits": {
+                "maxTurns": 14,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner responds to each cue. Accept brief answers."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_core",
+                  "weight": 1,
+                  "description": "Learner recalls the exact fact for each objective."
+                },
+                {
+                  "id": "r3",
+                  "key": "specifics",
+                  "weight": 1,
+                  "description": "Learner uses terms like **PPE**, **BVM**, **ABC**, and numbers like 30 seconds."
+                },
+                {
+                  "id": "r4",
+                  "key": "clarity_short",
+                  "weight": 1,
+                  "description": "Simple sentences. One idea per answer."
+                }
+              ],
+              "persona": {
+                "name": "Jordan Wu, EMT-Paramedic",
+                "role": "EMT Lead",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Praise effort.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey partner. Quick primary check. What comes first before you touch the airway?",
+                "setting": "You are on scene beside an adult on the floor. You both wear uniforms and work as a team.",
+                "summary": "You and your EMT Lead run a rapid primary assessment. You say key steps out loud. You follow **ABC** to find and fix life threats fast."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State first step is scene safety with **PPE**.",
+                  "description": "You clearly say that scene safety and **PPE** come first.",
+                  "completionSignal": "Learner says scene safety and **PPE** come first."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State when you start **BVM** ventilations.",
+                  "description": "You say you start **BVM** when breathing is not adequate, at 1 breath every 6 seconds.",
+                  "completionSignal": "Learner states trigger and rate."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State that you control severe bleeding with direct pressure.",
+                  "description": "You say direct pressure first for 30 seconds before a tourniquet if needed.",
+                  "completionSignal": "Learner says direct pressure for 30 seconds."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for primary assessment: **ABC**s.",
+                  "description": "You say the next step is to start **ABC** in order: Airway, Breathing, Circulation.",
+                  "completionSignal": "Learner states ABC order or names the next ABC step."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short coaching chat to practice the primary assessment steps. You recall key facts from the description while talking with your EMT lead partner."
+          }
+        ],
+        "description": "You arrive on scene and do a primary assessment. You find and fix life threats first."
+      },
+      {
+        "goal": "You complete a clear primary assessment using airway, breathing, and circulation steps.",
+        "name": "Primary Assessment: ABCs",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "EMT Shift: Assess, Treat, Transport — Primary Assessment: ABCs",
+            "markdown": "## Welcome to BlueStar EMS: Primary Assessment ABCs\n\n{% role_snapshot title=\"Your Role\" role=\"Emergency Medical Technicians\" purpose=\"Find and fix life threats fast using ABC\" %}\nYou work at BlueStar EMS with your partner.\nYour Team Lead, Jordan Wu, EMT-Paramedic, supports your decisions.\nYour Field Training Officer, Amina Okafor, EMT, coaches your skills today.\n{% /role_snapshot %}\n\nThis page helps you act with confidence.\nYou learn why the primary assessment matters.\nYou learn what to check and how to decide the next step.\n\n---\n\n## Why the Primary Assessment Comes First\n\nYou must find life threats in seconds.\n**ABC** means Airway, Breathing, Circulation.\n**ABC** guides your order so you fix the most dangerous problems first.\n\n{% stat label=\"Target time to start ABC\" value=\"60 seconds\" /%}\n\n**Emergency Medical Technicians** are licensed responders who assess, treat, and transport.\nYou follow local protocols and use basic life support.\nYou keep yourself safe before you touch the patient.\n\n{% callout type=\"warning\" title=\"Safety first\" %}\nYou begin with scene safety and **PPE**. **PPE** means gloves, eye protection, and masks.\nLook for hazards like traffic, glass, or unsafe people.\nIf the scene is not safe, you wait for help.\n{% /callout %}\n\n## Key Tools and Terms\n\nUse the right tools at the right time.\nYou do not guess. You check and act.\n\n{% term_cards title=\"Primary Assessment Terms\" %}\n- **ABC** — Airway, Breathing, Circulation. The order you follow to find life threats.\n- **PPE** — Personal Protective Equipment. Gloves, eye protection, and masks to keep you safe.\n- **BVM** — Bag Valve Mask. A hand-held bag that pushes air into the lungs.\n- **AED** — Automated External Defibrillator. A device that analyzes rhythm and can deliver a shock.\n- **priority** — How urgent transport is. High means go now with lights and siren.\n- **handoff** — Your clear report to hospital staff that transfers care.\n- **next step** — The very next action in the sequence you follow.\n{% /term_cards %}\n\n---\n\n## A Typical First 10 Minutes\n\n{% day_flow title=\"From arrival to transport decision\" %}\n1. 00:00 — Park safe, set brake, and don **PPE**.\n2. 00:30 — Form a general impression and check responsiveness.\n3. 01:00 — Start **ABC**. Open the airway.\n4. 02:00 — Check breathing. Start **BVM** if breathing is not adequate.\n5. 03:00 — Check circulation. Control bleeding fast.\n6. 05:00 — Check pulse and skin. Apply **AED** if no pulse and no breathing.\n7. 07:00 — Decide transport **priority** and call the hospital.\n8. 09:00 — Reassess after each action while moving to the ambulance.\n{% /day_flow %}\n\n## Step-by-Step: Primary Assessment Procedure\n\nFollow this clear sequence.\nSay each step out loud to your partner.\n\n{% scenario_walkthrough title=\"Primary Assessment: Adult on the floor\" scenario=\"Adult is silent and bleeding from forearm\" %}\n1. Ensure scene safety and **PPE** on.\n2. Check responsiveness and general impression.\n3. Open the airway with head tilt-chin lift, or jaw thrust if trauma suspected.\n4. Look, listen, and feel for breathing for up to 10 seconds.\n5. If not adequate, start **BVM** at 1 breath every 6 seconds.\n6. Scan for severe bleeding. Use direct pressure for 30 seconds.\n7. If bleeding continues or is life-threatening, apply a tourniquet 5 cm above the wound.\n8. Check pulse and skin signs. If no pulse and no breathing, apply **AED** and start CPR at 100–120/min.\n9. Decide transport **priority** and call the hospital within 2 minutes.\n10. Reassess **ABC** after each intervention.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Bleeding Control: Do and Don't\" %}\n**Do:**\n- Use firm direct pressure first.\n- Apply a tourniquet if pressure fails or bleeding is life-threatening.\n- Note the time of the tourniquet application.\n\n**Don't:**\n- Remove the tourniquet to check bleeding.\n- Delay **BVM** when breathing is not adequate.\n- Skip the pulse check before using the **AED**.\n{% /do_dont %}\n\n## Clear Communication\n\nSpeak in short, direct lines.\nHere is a sample **handoff**.\n\n\"Adult male, about 80 kg, found supine at 14:10. Airway open. **BVM** started for shallow breaths at 8 per minute. Severe forearm bleed controlled with tourniquet at 14:12, 5 cm above wound. Pulse 110, skin cool and pale. High **priority** transport. **AED** not indicated.\"\n\n{% checkpoint title=\"Quick Check\" prompt=\"What comes first: scene safety and **PPE**, or opening the airway?\" %}\nAnswer: Scene safety and **PPE** come first.\n{% /checkpoint %}\n\n{% spotlight title=\"You can do this\" eyebrow=\"Stay on sequence\" %}\nFocus on the **next step** in **ABC**.\nFix the life threat you see.\nThen reassess before moving on.\n{% /spotlight %}",
+            "description": "Day 1 Orientation Handbook page for Emergency Medical Technicians at BlueStar EMS focused on primary assessment using ABC order, BVM support, bleeding control, AED use, transport priority, and clear handoff communication"
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Primary Assessment ABCs",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                      "label": "Start BVM at 1 breath every 6 seconds."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                      "label": "Start BVM only if breathing is normal."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                      "label": "Have the nurse start BVM in the ER."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                      "label": "Start BVM at 1 breath every 3 seconds."
+                    },
+                    {
+                      "id": "opt-e",
+                      "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                      "label": "Use oxygen tank alone for inadequate breathing."
+                    }
+                  ],
+                  "question": "Based on what you just read, which of these is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel if you need it. Read each option fully."
+            },
+            "description": "You just read the handbook page. Answer one quick check to lock it in."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Primary Assessment Steps: Airway vs Breathing/Circulation",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_airway",
+                  "name": "Airway actions",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E8F5F1",
+                  "borderColor": "#0B6E4F",
+                  "description": "Steps that open or protect the airway only."
+                },
+                {
+                  "id": "bin_breath_circ",
+                  "name": "Breathing/Circulation actions",
+                  "color": "#1F509A",
+                  "bgColor": "#ECF2FF",
+                  "borderColor": "#1F509A",
+                  "description": "Steps that support breathing or manage circulation only."
+                },
+                {
+                  "id": "bin_bestfit",
+                  "name": "Best fit",
+                  "color": "#6B7280",
+                  "bgColor": "#F3F4F6",
+                  "borderColor": "#6B7280",
+                  "description": "Use when an item does not match the other bins."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_head_tilt",
+                  "name": "head tilt-chin lift",
+                  "binId": "bin_airway",
+                  "image": "https://logrx.com/assets/optimized/2024-12-68939.webp?t=1772136478563"
+                },
+                {
+                  "id": "item_jaw_thrust",
+                  "name": "jaw thrust",
+                  "binId": "bin_airway",
+                  "image": "https://advancedmedicalcertification.com/files/images/blogs/amc-blog/step-by-step-guide-to-master-the-jaw-thrust-maneuver/jaw-thrust-maneuver-1-510x287.jpg?w=300&h=168"
+                },
+                {
+                  "id": "item_bvm",
+                  "name": "BVM at 1 breath every 6 seconds",
+                  "binId": "bin_breath_circ",
+                  "image": "https://i0.wp.com/airwayjedi.com/wp-content/uploads/2018/07/KF3_8b.png?resize=720,438&ssl=1"
+                },
+                {
+                  "id": "item_direct_pressure",
+                  "name": "direct pressure for 30 seconds",
+                  "binId": "bin_breath_circ",
+                  "image": "https://openoregon.pressbooks.pub/app/uploads/sites/322/2023/05/image18-1.jpeg"
+                },
+                {
+                  "id": "item_tourniquet",
+                  "name": "tourniquet 5 cm above the wound",
+                  "binId": "bin_breath_circ",
+                  "image": "https://www.redcross.org/content/dam/redcross/training-services/content-hub/blog/articles/Blog-How-to-Apply-a-Tourniquet.jpg"
+                },
+                {
+                  "id": "item_aed_cpr",
+                  "name": "AED and start CPR at 100–120/min",
+                  "binId": "bin_breath_circ",
+                  "image": "https://cpr.heart.org/en/-/media/CPR-Images/CPR-Guidelines-2025/Algorithms/Figure-2-Adult-BLS-Algorithm-for-Lay-Rescuers.jpg?h=1789&iar=0&mw=1910&w=1200&sc_lang=en"
+                },
+                {
+                  "id": "item_open_airway_step",
+                  "name": "Open the airway",
+                  "binId": "bin_airway",
+                  "image": "https://logrx.com/assets/optimized/2024-10-paramedics-emts-outside-ambulance.webp?t=1772136478768"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Scene safety first.",
+                  "binId": "bin_breath_circ",
+                  "image": "EMT using BVM ventilation"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items yet. Your steps will appear here."
+              },
+              "helpTip": "Why: This keeps patients alive. What: Sort each step into the right bin. How: Use the description panel for clues."
+            },
+            "description": "You sort steps into the right **ABC** group. This builds speed. You follow the sequence and act fast. You reach life threats first."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "EMT Shift: Assess, Treat, Transport — Practice Chat: Primary Assessment ABCs",
+            "content": {
+              "limits": {
+                "maxTurns": 14,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner responds to each cue. Accept brief answers."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy_core",
+                  "weight": 1,
+                  "description": "Learner recalls the exact fact for each objective."
+                },
+                {
+                  "id": "r3",
+                  "key": "specifics",
+                  "weight": 1,
+                  "description": "Learner uses terms like **PPE**, **BVM**, **ABC**, and numbers like 30 seconds."
+                },
+                {
+                  "id": "r4",
+                  "key": "clarity_short",
+                  "weight": 1,
+                  "description": "Simple sentences. One idea per answer."
+                }
+              ],
+              "persona": {
+                "name": "Jordan Wu, EMT-Paramedic",
+                "role": "EMT Lead",
+                "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Praise effort.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey partner. Quick primary check. What comes first before you touch the airway?",
+                "setting": "You are on scene beside an adult on the floor. You both wear uniforms and work as a team.",
+                "summary": "You and your EMT Lead run a rapid primary assessment. You say key steps out loud. You follow **ABC** to find and fix life threats fast."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State first step is scene safety with **PPE**.",
+                  "description": "You clearly say that scene safety and **PPE** come first.",
+                  "completionSignal": "Learner says scene safety and **PPE** come first."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "State when you start **BVM** ventilations.",
+                  "description": "You say you start **BVM** when breathing is not adequate, at 1 breath every 6 seconds.",
+                  "completionSignal": "Learner states trigger and rate."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "State that you control severe bleeding with direct pressure.",
+                  "description": "You say direct pressure first for 30 seconds before a tourniquet if needed.",
+                  "completionSignal": "Learner says direct pressure for 30 seconds."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Best next step for primary assessment: **ABC**s.",
+                  "description": "You say the next step is to start **ABC** in order: Airway, Breathing, Circulation.",
+                  "completionSignal": "Learner states ABC order or names the next ABC step."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short coaching chat to practice the primary assessment steps. You recall key facts from the description while talking with your EMT lead partner."
+          }
+        ],
+        "description": "You arrive on scene and do a primary assessment. You find and fix life threats first."
+      }
+    ],
+    "session": {
+      "goal": "Help you follow EMT workflow from unit check to hospital handoff.",
+      "name": "EMT Shift: Assess, Treat, Transport",
+      "role": "Emergency Medical Technicians",
+      "cluster": "Healthcare Practitioners & Support",
+      "description": "Practice EMT basics: unit check, primary assessment, vital signs, and clear radio handoffs."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T17:54:25.602Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "You complete a clear primary assessment using airway, breathing, and circulation steps.",
+          "name": "Primary Assessment: ABCs",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "EMT Shift: Assess, Treat, Transport — Primary Assessment: ABCs",
+              "markdown": "## Welcome to BlueStar EMS: Primary Assessment ABCs\n\n{% role_snapshot title=\"Your Role\" role=\"Emergency Medical Technicians\" purpose=\"Find and fix life threats fast using ABC\" %}\nYou work at BlueStar EMS with your partner.\nYour Team Lead, Jordan Wu, EMT-Paramedic, supports your decisions.\nYour Field Training Officer, Amina Okafor, EMT, coaches your skills today.\n{% /role_snapshot %}\n\nThis page helps you act with confidence.\nYou learn why the primary assessment matters.\nYou learn what to check and how to decide the next step.\n\n---\n\n## Why the Primary Assessment Comes First\n\nYou must find life threats in seconds.\n**ABC** means Airway, Breathing, Circulation.\n**ABC** guides your order so you fix the most dangerous problems first.\n\n{% stat label=\"Target time to start ABC\" value=\"60 seconds\" /%}\n\n**Emergency Medical Technicians** are licensed responders who assess, treat, and transport.\nYou follow local protocols and use basic life support.\nYou keep yourself safe before you touch the patient.\n\n{% callout type=\"warning\" title=\"Safety first\" %}\nYou begin with scene safety and **PPE**. **PPE** means gloves, eye protection, and masks.\nLook for hazards like traffic, glass, or unsafe people.\nIf the scene is not safe, you wait for help.\n{% /callout %}\n\n## Key Tools and Terms\n\nUse the right tools at the right time.\nYou do not guess. You check and act.\n\n{% term_cards title=\"Primary Assessment Terms\" %}\n- **ABC** — Airway, Breathing, Circulation. The order you follow to find life threats.\n- **PPE** — Personal Protective Equipment. Gloves, eye protection, and masks to keep you safe.\n- **BVM** — Bag Valve Mask. A hand-held bag that pushes air into the lungs.\n- **AED** — Automated External Defibrillator. A device that analyzes rhythm and can deliver a shock.\n- **priority** — How urgent transport is. High means go now with lights and siren.\n- **handoff** — Your clear report to hospital staff that transfers care.\n- **next step** — The very next action in the sequence you follow.\n{% /term_cards %}\n\n---\n\n## A Typical First 10 Minutes\n\n{% day_flow title=\"From arrival to transport decision\" %}\n1. 00:00 — Park safe, set brake, and don **PPE**.\n2. 00:30 — Form a general impression and check responsiveness.\n3. 01:00 — Start **ABC**. Open the airway.\n4. 02:00 — Check breathing. Start **BVM** if breathing is not adequate.\n5. 03:00 — Check circulation. Control bleeding fast.\n6. 05:00 — Check pulse and skin. Apply **AED** if no pulse and no breathing.\n7. 07:00 — Decide transport **priority** and call the hospital.\n8. 09:00 — Reassess after each action while moving to the ambulance.\n{% /day_flow %}\n\n## Step-by-Step: Primary Assessment Procedure\n\nFollow this clear sequence.\nSay each step out loud to your partner.\n\n{% scenario_walkthrough title=\"Primary Assessment: Adult on the floor\" scenario=\"Adult is silent and bleeding from forearm\" %}\n1. Ensure scene safety and **PPE** on.\n2. Check responsiveness and general impression.\n3. Open the airway with head tilt-chin lift, or jaw thrust if trauma suspected.\n4. Look, listen, and feel for breathing for up to 10 seconds.\n5. If not adequate, start **BVM** at 1 breath every 6 seconds.\n6. Scan for severe bleeding. Use direct pressure for 30 seconds.\n7. If bleeding continues or is life-threatening, apply a tourniquet 5 cm above the wound.\n8. Check pulse and skin signs. If no pulse and no breathing, apply **AED** and start CPR at 100–120/min.\n9. Decide transport **priority** and call the hospital within 2 minutes.\n10. Reassess **ABC** after each intervention.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Bleeding Control: Do and Don't\" %}\n**Do:**\n- Use firm direct pressure first.\n- Apply a tourniquet if pressure fails or bleeding is life-threatening.\n- Note the time of the tourniquet application.\n\n**Don't:**\n- Remove the tourniquet to check bleeding.\n- Delay **BVM** when breathing is not adequate.\n- Skip the pulse check before using the **AED**.\n{% /do_dont %}\n\n## Clear Communication\n\nSpeak in short, direct lines.\nHere is a sample **handoff**.\n\n\"Adult male, about 80 kg, found supine at 14:10. Airway open. **BVM** started for shallow breaths at 8 per minute. Severe forearm bleed controlled with tourniquet at 14:12, 5 cm above wound. Pulse 110, skin cool and pale. High **priority** transport. **AED** not indicated.\"\n\n{% checkpoint title=\"Quick Check\" prompt=\"What comes first: scene safety and **PPE**, or opening the airway?\" %}\nAnswer: Scene safety and **PPE** come first.\n{% /checkpoint %}\n\n{% spotlight title=\"You can do this\" eyebrow=\"Stay on sequence\" %}\nFocus on the **next step** in **ABC**.\nFix the life threat you see.\nThen reassess before moving on.\n{% /spotlight %}",
+              "description": "Day 1 Orientation Handbook page for Emergency Medical Technicians at BlueStar EMS focused on primary assessment using ABC order, BVM support, bleeding control, AED use, transport priority, and clear handoff communication"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Primary Assessment ABCs",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                        "label": "Start BVM at 1 breath every 6 seconds."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                        "label": "Start BVM only if breathing is normal."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                        "label": "Have the nurse start BVM in the ER."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                        "label": "Start BVM at 1 breath every 3 seconds."
+                      },
+                      {
+                        "id": "opt-e",
+                        "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                        "label": "Use oxygen tank alone for inadequate breathing."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel if you need it. Read each option fully."
+              },
+              "description": "You just read the handbook page. Answer one quick check to lock it in."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Primary Assessment Steps: Airway vs Breathing/Circulation",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_airway",
+                    "name": "Airway actions",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E8F5F1",
+                    "borderColor": "#0B6E4F",
+                    "description": "Steps that open or protect the airway only."
+                  },
+                  {
+                    "id": "bin_breath_circ",
+                    "name": "Breathing/Circulation actions",
+                    "color": "#1F509A",
+                    "bgColor": "#ECF2FF",
+                    "borderColor": "#1F509A",
+                    "description": "Steps that support breathing or manage circulation only."
+                  },
+                  {
+                    "id": "bin_bestfit",
+                    "name": "Best fit",
+                    "color": "#6B7280",
+                    "bgColor": "#F3F4F6",
+                    "borderColor": "#6B7280",
+                    "description": "Use when an item does not match the other bins."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_head_tilt",
+                    "name": "head tilt-chin lift",
+                    "binId": "bin_airway",
+                    "image": "https://logrx.com/assets/optimized/2024-12-68939.webp?t=1772136478563"
+                  },
+                  {
+                    "id": "item_jaw_thrust",
+                    "name": "jaw thrust",
+                    "binId": "bin_airway",
+                    "image": "https://advancedmedicalcertification.com/files/images/blogs/amc-blog/step-by-step-guide-to-master-the-jaw-thrust-maneuver/jaw-thrust-maneuver-1-510x287.jpg?w=300&h=168"
+                  },
+                  {
+                    "id": "item_bvm",
+                    "name": "BVM at 1 breath every 6 seconds",
+                    "binId": "bin_breath_circ",
+                    "image": "https://i0.wp.com/airwayjedi.com/wp-content/uploads/2018/07/KF3_8b.png?resize=720,438&ssl=1"
+                  },
+                  {
+                    "id": "item_direct_pressure",
+                    "name": "direct pressure for 30 seconds",
+                    "binId": "bin_breath_circ",
+                    "image": "https://openoregon.pressbooks.pub/app/uploads/sites/322/2023/05/image18-1.jpeg"
+                  },
+                  {
+                    "id": "item_tourniquet",
+                    "name": "tourniquet 5 cm above the wound",
+                    "binId": "bin_breath_circ",
+                    "image": "https://www.redcross.org/content/dam/redcross/training-services/content-hub/blog/articles/Blog-How-to-Apply-a-Tourniquet.jpg"
+                  },
+                  {
+                    "id": "item_aed_cpr",
+                    "name": "AED and start CPR at 100–120/min",
+                    "binId": "bin_breath_circ",
+                    "image": "https://cpr.heart.org/en/-/media/CPR-Images/CPR-Guidelines-2025/Algorithms/Figure-2-Adult-BLS-Algorithm-for-Lay-Rescuers.jpg?h=1789&iar=0&mw=1910&w=1200&sc_lang=en"
+                  },
+                  {
+                    "id": "item_open_airway_step",
+                    "name": "Open the airway",
+                    "binId": "bin_airway",
+                    "image": "https://logrx.com/assets/optimized/2024-10-paramedics-emts-outside-ambulance.webp?t=1772136478768"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Scene safety first.",
+                    "binId": "bin_breath_circ",
+                    "image": "EMT using BVM ventilation"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items yet. Your steps will appear here."
+                },
+                "helpTip": "Why: This keeps patients alive. What: Sort each step into the right bin. How: Use the description panel for clues."
+              },
+              "description": "You sort steps into the right **ABC** group. This builds speed. You follow the sequence and act fast. You reach life threats first."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "EMT Shift: Assess, Treat, Transport — Practice Chat: Primary Assessment ABCs",
+              "content": {
+                "limits": {
+                  "maxTurns": 14,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner responds to each cue. Accept brief answers."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_core",
+                    "weight": 1,
+                    "description": "Learner recalls the exact fact for each objective."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "specifics",
+                    "weight": 1,
+                    "description": "Learner uses terms like **PPE**, **BVM**, **ABC**, and numbers like 30 seconds."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "clarity_short",
+                    "weight": 1,
+                    "description": "Simple sentences. One idea per answer."
+                  }
+                ],
+                "persona": {
+                  "name": "Jordan Wu, EMT-Paramedic",
+                  "role": "EMT Lead",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Praise effort.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey partner. Quick primary check. What comes first before you touch the airway?",
+                  "setting": "You are on scene beside an adult on the floor. You both wear uniforms and work as a team.",
+                  "summary": "You and your EMT Lead run a rapid primary assessment. You say key steps out loud. You follow **ABC** to find and fix life threats fast."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State first step is scene safety with **PPE**.",
+                    "description": "You clearly say that scene safety and **PPE** come first.",
+                    "completionSignal": "Learner says scene safety and **PPE** come first."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State when you start **BVM** ventilations.",
+                    "description": "You say you start **BVM** when breathing is not adequate, at 1 breath every 6 seconds.",
+                    "completionSignal": "Learner states trigger and rate."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State that you control severe bleeding with direct pressure.",
+                    "description": "You say direct pressure first for 30 seconds before a tourniquet if needed.",
+                    "completionSignal": "Learner says direct pressure for 30 seconds."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for primary assessment: **ABC**s.",
+                    "description": "You say the next step is to start **ABC** in order: Airway, Breathing, Circulation.",
+                    "completionSignal": "Learner states ABC order or names the next ABC step."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short coaching chat to practice the primary assessment steps. You recall key facts from the description while talking with your EMT lead partner."
+            }
+          ],
+          "description": "You arrive on scene and do a primary assessment. You find and fix life threats first."
+        },
+        {
+          "goal": "You complete a clear primary assessment using airway, breathing, and circulation steps.",
+          "name": "Primary Assessment: ABCs",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "EMT Shift: Assess, Treat, Transport — Primary Assessment: ABCs",
+              "markdown": "## Welcome to BlueStar EMS: Primary Assessment ABCs\n\n{% role_snapshot title=\"Your Role\" role=\"Emergency Medical Technicians\" purpose=\"Find and fix life threats fast using ABC\" %}\nYou work at BlueStar EMS with your partner.\nYour Team Lead, Jordan Wu, EMT-Paramedic, supports your decisions.\nYour Field Training Officer, Amina Okafor, EMT, coaches your skills today.\n{% /role_snapshot %}\n\nThis page helps you act with confidence.\nYou learn why the primary assessment matters.\nYou learn what to check and how to decide the next step.\n\n---\n\n## Why the Primary Assessment Comes First\n\nYou must find life threats in seconds.\n**ABC** means Airway, Breathing, Circulation.\n**ABC** guides your order so you fix the most dangerous problems first.\n\n{% stat label=\"Target time to start ABC\" value=\"60 seconds\" /%}\n\n**Emergency Medical Technicians** are licensed responders who assess, treat, and transport.\nYou follow local protocols and use basic life support.\nYou keep yourself safe before you touch the patient.\n\n{% callout type=\"warning\" title=\"Safety first\" %}\nYou begin with scene safety and **PPE**. **PPE** means gloves, eye protection, and masks.\nLook for hazards like traffic, glass, or unsafe people.\nIf the scene is not safe, you wait for help.\n{% /callout %}\n\n## Key Tools and Terms\n\nUse the right tools at the right time.\nYou do not guess. You check and act.\n\n{% term_cards title=\"Primary Assessment Terms\" %}\n- **ABC** — Airway, Breathing, Circulation. The order you follow to find life threats.\n- **PPE** — Personal Protective Equipment. Gloves, eye protection, and masks to keep you safe.\n- **BVM** — Bag Valve Mask. A hand-held bag that pushes air into the lungs.\n- **AED** — Automated External Defibrillator. A device that analyzes rhythm and can deliver a shock.\n- **priority** — How urgent transport is. High means go now with lights and siren.\n- **handoff** — Your clear report to hospital staff that transfers care.\n- **next step** — The very next action in the sequence you follow.\n{% /term_cards %}\n\n---\n\n## A Typical First 10 Minutes\n\n{% day_flow title=\"From arrival to transport decision\" %}\n1. 00:00 — Park safe, set brake, and don **PPE**.\n2. 00:30 — Form a general impression and check responsiveness.\n3. 01:00 — Start **ABC**. Open the airway.\n4. 02:00 — Check breathing. Start **BVM** if breathing is not adequate.\n5. 03:00 — Check circulation. Control bleeding fast.\n6. 05:00 — Check pulse and skin. Apply **AED** if no pulse and no breathing.\n7. 07:00 — Decide transport **priority** and call the hospital.\n8. 09:00 — Reassess after each action while moving to the ambulance.\n{% /day_flow %}\n\n## Step-by-Step: Primary Assessment Procedure\n\nFollow this clear sequence.\nSay each step out loud to your partner.\n\n{% scenario_walkthrough title=\"Primary Assessment: Adult on the floor\" scenario=\"Adult is silent and bleeding from forearm\" %}\n1. Ensure scene safety and **PPE** on.\n2. Check responsiveness and general impression.\n3. Open the airway with head tilt-chin lift, or jaw thrust if trauma suspected.\n4. Look, listen, and feel for breathing for up to 10 seconds.\n5. If not adequate, start **BVM** at 1 breath every 6 seconds.\n6. Scan for severe bleeding. Use direct pressure for 30 seconds.\n7. If bleeding continues or is life-threatening, apply a tourniquet 5 cm above the wound.\n8. Check pulse and skin signs. If no pulse and no breathing, apply **AED** and start CPR at 100–120/min.\n9. Decide transport **priority** and call the hospital within 2 minutes.\n10. Reassess **ABC** after each intervention.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Bleeding Control: Do and Don't\" %}\n**Do:**\n- Use firm direct pressure first.\n- Apply a tourniquet if pressure fails or bleeding is life-threatening.\n- Note the time of the tourniquet application.\n\n**Don't:**\n- Remove the tourniquet to check bleeding.\n- Delay **BVM** when breathing is not adequate.\n- Skip the pulse check before using the **AED**.\n{% /do_dont %}\n\n## Clear Communication\n\nSpeak in short, direct lines.\nHere is a sample **handoff**.\n\n\"Adult male, about 80 kg, found supine at 14:10. Airway open. **BVM** started for shallow breaths at 8 per minute. Severe forearm bleed controlled with tourniquet at 14:12, 5 cm above wound. Pulse 110, skin cool and pale. High **priority** transport. **AED** not indicated.\"\n\n{% checkpoint title=\"Quick Check\" prompt=\"What comes first: scene safety and **PPE**, or opening the airway?\" %}\nAnswer: Scene safety and **PPE** come first.\n{% /checkpoint %}\n\n{% spotlight title=\"You can do this\" eyebrow=\"Stay on sequence\" %}\nFocus on the **next step** in **ABC**.\nFix the life threat you see.\nThen reassess before moving on.\n{% /spotlight %}",
+              "description": "Day 1 Orientation Handbook page for Emergency Medical Technicians at BlueStar EMS focused on primary assessment using ABC order, BVM support, bleeding control, AED use, transport priority, and clear handoff communication"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Primary Assessment ABCs",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                        "label": "Start BVM at 1 breath every 6 seconds."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                        "label": "Start BVM only if breathing is normal."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                        "label": "Have the nurse start BVM in the ER."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                        "label": "Start BVM at 1 breath every 3 seconds."
+                      },
+                      {
+                        "id": "opt-e",
+                        "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                        "label": "Use oxygen tank alone for inadequate breathing."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel if you need it. Read each option fully."
+              },
+              "description": "You just read the handbook page. Answer one quick check to lock it in."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Primary Assessment Steps: Airway vs Breathing/Circulation",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_airway",
+                    "name": "Airway actions",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E8F5F1",
+                    "borderColor": "#0B6E4F",
+                    "description": "Steps that open or protect the airway only."
+                  },
+                  {
+                    "id": "bin_breath_circ",
+                    "name": "Breathing/Circulation actions",
+                    "color": "#1F509A",
+                    "bgColor": "#ECF2FF",
+                    "borderColor": "#1F509A",
+                    "description": "Steps that support breathing or manage circulation only."
+                  },
+                  {
+                    "id": "bin_bestfit",
+                    "name": "Best fit",
+                    "color": "#6B7280",
+                    "bgColor": "#F3F4F6",
+                    "borderColor": "#6B7280",
+                    "description": "Use when an item does not match the other bins."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_head_tilt",
+                    "name": "head tilt-chin lift",
+                    "binId": "bin_airway",
+                    "image": "https://logrx.com/assets/optimized/2024-12-68939.webp?t=1772136478563"
+                  },
+                  {
+                    "id": "item_jaw_thrust",
+                    "name": "jaw thrust",
+                    "binId": "bin_airway",
+                    "image": "https://advancedmedicalcertification.com/files/images/blogs/amc-blog/step-by-step-guide-to-master-the-jaw-thrust-maneuver/jaw-thrust-maneuver-1-510x287.jpg?w=300&h=168"
+                  },
+                  {
+                    "id": "item_bvm",
+                    "name": "BVM at 1 breath every 6 seconds",
+                    "binId": "bin_breath_circ",
+                    "image": "https://i0.wp.com/airwayjedi.com/wp-content/uploads/2018/07/KF3_8b.png?resize=720,438&ssl=1"
+                  },
+                  {
+                    "id": "item_direct_pressure",
+                    "name": "direct pressure for 30 seconds",
+                    "binId": "bin_breath_circ",
+                    "image": "https://openoregon.pressbooks.pub/app/uploads/sites/322/2023/05/image18-1.jpeg"
+                  },
+                  {
+                    "id": "item_tourniquet",
+                    "name": "tourniquet 5 cm above the wound",
+                    "binId": "bin_breath_circ",
+                    "image": "https://www.redcross.org/content/dam/redcross/training-services/content-hub/blog/articles/Blog-How-to-Apply-a-Tourniquet.jpg"
+                  },
+                  {
+                    "id": "item_aed_cpr",
+                    "name": "AED and start CPR at 100–120/min",
+                    "binId": "bin_breath_circ",
+                    "image": "https://cpr.heart.org/en/-/media/CPR-Images/CPR-Guidelines-2025/Algorithms/Figure-2-Adult-BLS-Algorithm-for-Lay-Rescuers.jpg?h=1789&iar=0&mw=1910&w=1200&sc_lang=en"
+                  },
+                  {
+                    "id": "item_open_airway_step",
+                    "name": "Open the airway",
+                    "binId": "bin_airway",
+                    "image": "https://logrx.com/assets/optimized/2024-10-paramedics-emts-outside-ambulance.webp?t=1772136478768"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Scene safety first.",
+                    "binId": "bin_breath_circ",
+                    "image": "EMT using BVM ventilation"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items yet. Your steps will appear here."
+                },
+                "helpTip": "Why: This keeps patients alive. What: Sort each step into the right bin. How: Use the description panel for clues."
+              },
+              "description": "You sort steps into the right **ABC** group. This builds speed. You follow the sequence and act fast. You reach life threats first."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "EMT Shift: Assess, Treat, Transport — Practice Chat: Primary Assessment ABCs",
+              "content": {
+                "limits": {
+                  "maxTurns": 14,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner responds to each cue. Accept brief answers."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_core",
+                    "weight": 1,
+                    "description": "Learner recalls the exact fact for each objective."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "specifics",
+                    "weight": 1,
+                    "description": "Learner uses terms like **PPE**, **BVM**, **ABC**, and numbers like 30 seconds."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "clarity_short",
+                    "weight": 1,
+                    "description": "Simple sentences. One idea per answer."
+                  }
+                ],
+                "persona": {
+                  "name": "Jordan Wu, EMT-Paramedic",
+                  "role": "EMT Lead",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Praise effort.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey partner. Quick primary check. What comes first before you touch the airway?",
+                  "setting": "You are on scene beside an adult on the floor. You both wear uniforms and work as a team.",
+                  "summary": "You and your EMT Lead run a rapid primary assessment. You say key steps out loud. You follow **ABC** to find and fix life threats fast."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State first step is scene safety with **PPE**.",
+                    "description": "You clearly say that scene safety and **PPE** come first.",
+                    "completionSignal": "Learner says scene safety and **PPE** come first."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State when you start **BVM** ventilations.",
+                    "description": "You say you start **BVM** when breathing is not adequate, at 1 breath every 6 seconds.",
+                    "completionSignal": "Learner states trigger and rate."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State that you control severe bleeding with direct pressure.",
+                    "description": "You say direct pressure first for 30 seconds before a tourniquet if needed.",
+                    "completionSignal": "Learner says direct pressure for 30 seconds."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for primary assessment: **ABC**s.",
+                    "description": "You say the next step is to start **ABC** in order: Airway, Breathing, Circulation.",
+                    "completionSignal": "Learner states ABC order or names the next ABC step."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short coaching chat to practice the primary assessment steps. You recall key facts from the description while talking with your EMT lead partner."
+            }
+          ],
+          "description": "You arrive on scene and do a primary assessment. You find and fix life threats first."
+        },
+        {
+          "goal": "You complete a clear primary assessment using airway, breathing, and circulation steps.",
+          "name": "Primary Assessment: ABCs",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "EMT Shift: Assess, Treat, Transport — Primary Assessment: ABCs",
+              "markdown": "## Welcome to BlueStar EMS: Primary Assessment ABCs\n\n{% role_snapshot title=\"Your Role\" role=\"Emergency Medical Technicians\" purpose=\"Find and fix life threats fast using ABC\" %}\nYou work at BlueStar EMS with your partner.\nYour Team Lead, Jordan Wu, EMT-Paramedic, supports your decisions.\nYour Field Training Officer, Amina Okafor, EMT, coaches your skills today.\n{% /role_snapshot %}\n\nThis page helps you act with confidence.\nYou learn why the primary assessment matters.\nYou learn what to check and how to decide the next step.\n\n---\n\n## Why the Primary Assessment Comes First\n\nYou must find life threats in seconds.\n**ABC** means Airway, Breathing, Circulation.\n**ABC** guides your order so you fix the most dangerous problems first.\n\n{% stat label=\"Target time to start ABC\" value=\"60 seconds\" /%}\n\n**Emergency Medical Technicians** are licensed responders who assess, treat, and transport.\nYou follow local protocols and use basic life support.\nYou keep yourself safe before you touch the patient.\n\n{% callout type=\"warning\" title=\"Safety first\" %}\nYou begin with scene safety and **PPE**. **PPE** means gloves, eye protection, and masks.\nLook for hazards like traffic, glass, or unsafe people.\nIf the scene is not safe, you wait for help.\n{% /callout %}\n\n## Key Tools and Terms\n\nUse the right tools at the right time.\nYou do not guess. You check and act.\n\n{% term_cards title=\"Primary Assessment Terms\" %}\n- **ABC** — Airway, Breathing, Circulation. The order you follow to find life threats.\n- **PPE** — Personal Protective Equipment. Gloves, eye protection, and masks to keep you safe.\n- **BVM** — Bag Valve Mask. A hand-held bag that pushes air into the lungs.\n- **AED** — Automated External Defibrillator. A device that analyzes rhythm and can deliver a shock.\n- **priority** — How urgent transport is. High means go now with lights and siren.\n- **handoff** — Your clear report to hospital staff that transfers care.\n- **next step** — The very next action in the sequence you follow.\n{% /term_cards %}\n\n---\n\n## A Typical First 10 Minutes\n\n{% day_flow title=\"From arrival to transport decision\" %}\n1. 00:00 — Park safe, set brake, and don **PPE**.\n2. 00:30 — Form a general impression and check responsiveness.\n3. 01:00 — Start **ABC**. Open the airway.\n4. 02:00 — Check breathing. Start **BVM** if breathing is not adequate.\n5. 03:00 — Check circulation. Control bleeding fast.\n6. 05:00 — Check pulse and skin. Apply **AED** if no pulse and no breathing.\n7. 07:00 — Decide transport **priority** and call the hospital.\n8. 09:00 — Reassess after each action while moving to the ambulance.\n{% /day_flow %}\n\n## Step-by-Step: Primary Assessment Procedure\n\nFollow this clear sequence.\nSay each step out loud to your partner.\n\n{% scenario_walkthrough title=\"Primary Assessment: Adult on the floor\" scenario=\"Adult is silent and bleeding from forearm\" %}\n1. Ensure scene safety and **PPE** on.\n2. Check responsiveness and general impression.\n3. Open the airway with head tilt-chin lift, or jaw thrust if trauma suspected.\n4. Look, listen, and feel for breathing for up to 10 seconds.\n5. If not adequate, start **BVM** at 1 breath every 6 seconds.\n6. Scan for severe bleeding. Use direct pressure for 30 seconds.\n7. If bleeding continues or is life-threatening, apply a tourniquet 5 cm above the wound.\n8. Check pulse and skin signs. If no pulse and no breathing, apply **AED** and start CPR at 100–120/min.\n9. Decide transport **priority** and call the hospital within 2 minutes.\n10. Reassess **ABC** after each intervention.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"Bleeding Control: Do and Don't\" %}\n**Do:**\n- Use firm direct pressure first.\n- Apply a tourniquet if pressure fails or bleeding is life-threatening.\n- Note the time of the tourniquet application.\n\n**Don't:**\n- Remove the tourniquet to check bleeding.\n- Delay **BVM** when breathing is not adequate.\n- Skip the pulse check before using the **AED**.\n{% /do_dont %}\n\n## Clear Communication\n\nSpeak in short, direct lines.\nHere is a sample **handoff**.\n\n\"Adult male, about 80 kg, found supine at 14:10. Airway open. **BVM** started for shallow breaths at 8 per minute. Severe forearm bleed controlled with tourniquet at 14:12, 5 cm above wound. Pulse 110, skin cool and pale. High **priority** transport. **AED** not indicated.\"\n\n{% checkpoint title=\"Quick Check\" prompt=\"What comes first: scene safety and **PPE**, or opening the airway?\" %}\nAnswer: Scene safety and **PPE** come first.\n{% /checkpoint %}\n\n{% spotlight title=\"You can do this\" eyebrow=\"Stay on sequence\" %}\nFocus on the **next step** in **ABC**.\nFix the life threat you see.\nThen reassess before moving on.\n{% /spotlight %}",
+              "description": "Day 1 Orientation Handbook page for Emergency Medical Technicians at BlueStar EMS focused on primary assessment using ABC order, BVM support, bleeding control, AED use, transport priority, and clear handoff communication"
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Primary Assessment ABCs",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                        "label": "Start BVM at 1 breath every 6 seconds."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                        "label": "Start BVM only if breathing is normal."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                        "label": "Have the nurse start BVM in the ER."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                        "label": "Start BVM at 1 breath every 3 seconds."
+                      },
+                      {
+                        "id": "opt-e",
+                        "image": "https://img.medscapestatic.com/pi/meds/ckb/74/23774tn.jpg",
+                        "label": "Use oxygen tank alone for inadequate breathing."
+                      }
+                    ],
+                    "question": "Based on what you just read, which of these is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel if you need it. Read each option fully."
+              },
+              "description": "You just read the handbook page. Answer one quick check to lock it in."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Primary Assessment Steps: Airway vs Breathing/Circulation",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_airway",
+                    "name": "Airway actions",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E8F5F1",
+                    "borderColor": "#0B6E4F",
+                    "description": "Steps that open or protect the airway only."
+                  },
+                  {
+                    "id": "bin_breath_circ",
+                    "name": "Breathing/Circulation actions",
+                    "color": "#1F509A",
+                    "bgColor": "#ECF2FF",
+                    "borderColor": "#1F509A",
+                    "description": "Steps that support breathing or manage circulation only."
+                  },
+                  {
+                    "id": "bin_bestfit",
+                    "name": "Best fit",
+                    "color": "#6B7280",
+                    "bgColor": "#F3F4F6",
+                    "borderColor": "#6B7280",
+                    "description": "Use when an item does not match the other bins."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_head_tilt",
+                    "name": "head tilt-chin lift",
+                    "binId": "bin_airway",
+                    "image": "https://logrx.com/assets/optimized/2024-12-68939.webp?t=1772136478563"
+                  },
+                  {
+                    "id": "item_jaw_thrust",
+                    "name": "jaw thrust",
+                    "binId": "bin_airway",
+                    "image": "https://advancedmedicalcertification.com/files/images/blogs/amc-blog/step-by-step-guide-to-master-the-jaw-thrust-maneuver/jaw-thrust-maneuver-1-510x287.jpg?w=300&h=168"
+                  },
+                  {
+                    "id": "item_bvm",
+                    "name": "BVM at 1 breath every 6 seconds",
+                    "binId": "bin_breath_circ",
+                    "image": "https://i0.wp.com/airwayjedi.com/wp-content/uploads/2018/07/KF3_8b.png?resize=720,438&ssl=1"
+                  },
+                  {
+                    "id": "item_direct_pressure",
+                    "name": "direct pressure for 30 seconds",
+                    "binId": "bin_breath_circ",
+                    "image": "https://openoregon.pressbooks.pub/app/uploads/sites/322/2023/05/image18-1.jpeg"
+                  },
+                  {
+                    "id": "item_tourniquet",
+                    "name": "tourniquet 5 cm above the wound",
+                    "binId": "bin_breath_circ",
+                    "image": "https://www.redcross.org/content/dam/redcross/training-services/content-hub/blog/articles/Blog-How-to-Apply-a-Tourniquet.jpg"
+                  },
+                  {
+                    "id": "item_aed_cpr",
+                    "name": "AED and start CPR at 100–120/min",
+                    "binId": "bin_breath_circ",
+                    "image": "https://cpr.heart.org/en/-/media/CPR-Images/CPR-Guidelines-2025/Algorithms/Figure-2-Adult-BLS-Algorithm-for-Lay-Rescuers.jpg?h=1789&iar=0&mw=1910&w=1200&sc_lang=en"
+                  },
+                  {
+                    "id": "item_open_airway_step",
+                    "name": "Open the airway",
+                    "binId": "bin_airway",
+                    "image": "https://logrx.com/assets/optimized/2024-10-paramedics-emts-outside-ambulance.webp?t=1772136478768"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Scene safety first.",
+                    "binId": "bin_breath_circ",
+                    "image": "EMT using BVM ventilation"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items yet. Your steps will appear here."
+                },
+                "helpTip": "Why: This keeps patients alive. What: Sort each step into the right bin. How: Use the description panel for clues."
+              },
+              "description": "You sort steps into the right **ABC** group. This builds speed. You follow the sequence and act fast. You reach life threats first."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "EMT Shift: Assess, Treat, Transport — Practice Chat: Primary Assessment ABCs",
+              "content": {
+                "limits": {
+                  "maxTurns": 14,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner responds to each cue. Accept brief answers."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy_core",
+                    "weight": 1,
+                    "description": "Learner recalls the exact fact for each objective."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "specifics",
+                    "weight": 1,
+                    "description": "Learner uses terms like **PPE**, **BVM**, **ABC**, and numbers like 30 seconds."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "clarity_short",
+                    "weight": 1,
+                    "description": "Simple sentences. One idea per answer."
+                  }
+                ],
+                "persona": {
+                  "name": "Jordan Wu, EMT-Paramedic",
+                  "role": "EMT Lead",
+                  "style": "Friendly coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Praise effort.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey partner. Quick primary check. What comes first before you touch the airway?",
+                  "setting": "You are on scene beside an adult on the floor. You both wear uniforms and work as a team.",
+                  "summary": "You and your EMT Lead run a rapid primary assessment. You say key steps out loud. You follow **ABC** to find and fix life threats fast."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State first step is scene safety with **PPE**.",
+                    "description": "You clearly say that scene safety and **PPE** come first.",
+                    "completionSignal": "Learner says scene safety and **PPE** come first."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "State when you start **BVM** ventilations.",
+                    "description": "You say you start **BVM** when breathing is not adequate, at 1 breath every 6 seconds.",
+                    "completionSignal": "Learner states trigger and rate."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "State that you control severe bleeding with direct pressure.",
+                    "description": "You say direct pressure first for 30 seconds before a tourniquet if needed.",
+                    "completionSignal": "Learner says direct pressure for 30 seconds."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Best next step for primary assessment: **ABC**s.",
+                    "description": "You say the next step is to start **ABC** in order: Airway, Breathing, Circulation.",
+                    "completionSignal": "Learner states ABC order or names the next ABC step."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short coaching chat to practice the primary assessment steps. You recall key facts from the description while talking with your EMT lead partner."
+            }
+          ],
+          "description": "You arrive on scene and do a primary assessment. You find and fix life threats first."
+        }
+      ],
+      "session": {
+        "goal": "Help you follow EMT workflow from unit check to hospital handoff.",
+        "name": "EMT Shift: Assess, Treat, Transport",
+        "role": "Emergency Medical Technicians",
+        "cluster": "Healthcare Practitioners & Support",
+        "description": "Practice EMT basics: unit check, primary assessment, vital signs, and clear radio handoffs."
+      }
+    }
+  }
+}

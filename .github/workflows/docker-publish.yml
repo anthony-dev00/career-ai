@@ -1,0 +1,331 @@
+name: Docker Build & Publish
+
+on:
+  push:
+    branches: [main, staging]
+    paths-ignore:
+      - "**.md"
+      - "docs/**"
+      - ".agents/**"
+      - "LICENSE"
+  workflow_dispatch:
+    inputs:
+      app:
+        description: "Force rebuild a single app (or 'all')"
+        required: false
+        default: "all"
+        type: choice
+        options: [all, web, auth, print, ai, service, voice, workers]
+
+concurrency:
+  group: docker-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  packages: write
+  pull-requests: read
+
+jobs:
+  detect-env:
+    name: Detect target environment
+    runs-on: ubuntu-latest
+    outputs:
+      environment: ${{ steps.resolve.outputs.environment }}
+      tag-suffix: ${{ steps.resolve.outputs.tag-suffix }}
+    steps:
+      - id: resolve
+        run: |
+          if [[ "${GITHUB_REF}" == "refs/heads/main" ]]; then
+            echo "environment=production" >> "$GITHUB_OUTPUT"
+            echo "tag-suffix=latest" >> "$GITHUB_OUTPUT"
+          else
+            echo "environment=staging" >> "$GITHUB_OUTPUT"
+            echo "tag-suffix=staging" >> "$GITHUB_OUTPUT"
+          fi
+
+  changes:
+    name: Detect changed apps
+    runs-on: ubuntu-latest
+    outputs:
+      web: ${{ steps.filter.outputs.web }}
+      auth: ${{ steps.filter.outputs.auth }}
+      print: ${{ steps.filter.outputs.print }}
+      ai: ${{ steps.filter.outputs.ai }}
+      service: ${{ steps.filter.outputs.service }}
+      voice: ${{ steps.filter.outputs.voice }}
+      workers: ${{ steps.filter.outputs.workers }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: dorny/paths-filter@v3
+        id: filter
+        with:
+          # Compare against the previous tip of the SAME branch, not the
+          # other branch. Without this, paths-filter's default heuristic on
+          # `push` events compares main↔staging — which produces an empty
+          # diff right after a staging→main merge (main IS staging + a
+          # merge commit). Result: zero apps detected as changed, every
+          # build skipped, no image pushed, Dokploy never redeploys.
+          #
+          # `github.event.before` is the previous SHA of this branch.
+          # First push after branch creation → zeroed SHA → action falls
+          # back to comparing against the repo default branch (acceptable).
+          base: ${{ github.event.before }}
+          filters: |
+            web:
+              - "apps/web/**"
+              - "packages/**"
+              - "pnpm-lock.yaml"
+              - "pnpm-workspace.yaml"
+              - "package.json"
+              - "turbo.json"
+              - "tsconfig.json"
+              - ".github/workflows/docker-publish.yml"
+              - ".github/actions/setup/**"
+
+            auth:
+              - "apps/auth/**"
+              - "packages/**"
+              - "pnpm-lock.yaml"
+              - "pnpm-workspace.yaml"
+              - "package.json"
+              - "turbo.json"
+              - "tsconfig.json"
+              - ".github/workflows/docker-publish.yml"
+              - ".github/actions/setup/**"
+
+            print:
+              - "apps/print/**"
+              - "packages/**"
+              - "pnpm-lock.yaml"
+              - "pnpm-workspace.yaml"
+              - "package.json"
+              - "turbo.json"
+              - "tsconfig.json"
+              - ".github/workflows/docker-publish.yml"
+              - ".github/actions/setup/**"
+
+            ai:
+              - "apps/ai/**"
+              - "packages/**"
+              - "pnpm-lock.yaml"
+              - "pnpm-workspace.yaml"
+              - "package.json"
+              - "turbo.json"
+              - "tsconfig.json"
+              - ".github/workflows/docker-publish.yml"
+              - ".github/actions/setup/**"
+
+            service:
+              - "apps/service/**"
+              - ".github/workflows/docker-publish.yml"
+
+            voice:
+              - "apps/service/**"
+              - ".github/workflows/docker-publish.yml"
+
+            workers:
+              - "apps/service/**"
+              - ".github/workflows/docker-publish.yml"
+
+  build:
+    name: Build ${{ matrix.app }}
+    needs: [detect-env, changes]
+    runs-on: blacksmith-4vcpu-ubuntu-2204
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - app: web
+            dockerfile: apps/web/Dockerfile
+            context: .
+          - app: auth
+            dockerfile: apps/auth/Dockerfile
+            context: .
+          - app: print
+            dockerfile: apps/print/Dockerfile
+            context: .
+          - app: ai
+            dockerfile: apps/ai/Dockerfile
+            context: .
+          - app: service
+            dockerfile: apps/service/Dockerfile
+            context: apps/service
+          - app: voice
+            dockerfile: apps/service/Dockerfile.voice
+            context: apps/service
+          - app: workers
+            dockerfile: apps/service/Dockerfile.workers
+            context: apps/service
+
+    steps:
+      - name: Decide whether to build
+        id: gate
+        env:
+          DISPATCH_APP: ${{ github.event.inputs.app }}
+          CHANGE_WEB: ${{ needs.changes.outputs.web }}
+          CHANGE_AUTH: ${{ needs.changes.outputs.auth }}
+          CHANGE_PRINT: ${{ needs.changes.outputs.print }}
+          CHANGE_AI: ${{ needs.changes.outputs.ai }}
+          CHANGE_SERVICE: ${{ needs.changes.outputs.service }}
+          CHANGE_VOICE: ${{ needs.changes.outputs.voice }}
+          CHANGE_WORKERS: ${{ needs.changes.outputs.workers }}
+          MATRIX_APP: ${{ matrix.app }}
+        run: |
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
+            if [[ "$DISPATCH_APP" == "all" || "$DISPATCH_APP" == "$MATRIX_APP" ]]; then
+              echo "build=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "build=false" >> "$GITHUB_OUTPUT"
+            fi
+            exit 0
+          fi
+
+          case "$MATRIX_APP" in
+            web)     changed="$CHANGE_WEB" ;;
+            auth)    changed="$CHANGE_AUTH" ;;
+            print)   changed="$CHANGE_PRINT" ;;
+            ai)      changed="$CHANGE_AI" ;;
+            service) changed="$CHANGE_SERVICE" ;;
+            voice)   changed="$CHANGE_VOICE" ;;
+            workers) changed="$CHANGE_WORKERS" ;;
+            *)       changed="false" ;;
+          esac
+
+          if [[ "$changed" == "true" ]]; then
+            echo "build=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "build=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout
+        if: steps.gate.outputs.build == 'true'
+        uses: actions/checkout@v4
+
+      - name: Set up Docker builder (Blacksmith)
+        if: steps.gate.outputs.build == 'true'
+        uses: useblacksmith/setup-docker-builder@v1
+
+      - name: Log in to GHCR
+        if: steps.gate.outputs.build == 'true'
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Compute image refs
+        if: steps.gate.outputs.build == 'true'
+        id: refs
+        run: |
+          owner_lc="${GITHUB_REPOSITORY_OWNER,,}"
+          image="ghcr.io/${owner_lc}/thorneai-${{ matrix.app }}"
+          echo "image=${image}" >> "$GITHUB_OUTPUT"
+
+      - name: Docker metadata
+        if: steps.gate.outputs.build == 'true'
+        id: meta
+        uses: docker/metadata-action@v5
+        with:
+          images: ${{ steps.refs.outputs.image }}
+          tags: |
+            type=raw,value=${{ needs.detect-env.outputs.tag-suffix }}
+            type=sha,prefix=sha-
+
+      - name: Build & Push
+        if: steps.gate.outputs.build == 'true'
+        uses: useblacksmith/build-push-action@v2
+        with:
+          context: ${{ matrix.context }}
+          file: ${{ matrix.dockerfile }}
+          push: true
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
+          provenance: false
+          # Sentry source-map upload during the web + print builds. Both
+          # Dockerfiles declare matching ARGs in their builder stage; other
+          # apps' Dockerfiles ignore unknown args. When secrets are unset
+          # (e.g. forks, PRs), the values default to empty strings and
+          # withSentryConfig silently skips source-map upload. Token is
+          # scoped per-stage and never copied into the final runner image.
+          #
+          # Per-app project slugs: SENTRY_PROJECT_WEB / SENTRY_PROJECT_PRINT
+          # avoid cross-uploading source maps into the wrong Sentry project.
+          # Falls back to the shared SENTRY_PROJECT secret if a per-app
+          # secret isn't set yet, so this change is backward-compatible.
+          build-args: |
+            NODE_VERSION=22.13.0
+            SENTRY_AUTH_TOKEN=${{ (matrix.app == 'web' || matrix.app == 'print') && secrets.SENTRY_AUTH_TOKEN || '' }}
+            SENTRY_ORG=${{ (matrix.app == 'web' || matrix.app == 'print') && secrets.SENTRY_ORG || '' }}
+            SENTRY_PROJECT=${{ matrix.app == 'web' && (secrets.SENTRY_PROJECT_WEB || secrets.SENTRY_PROJECT) || matrix.app == 'print' && (secrets.SENTRY_PROJECT_PRINT || secrets.SENTRY_PROJECT) || '' }}
+
+  deploy:
+    name: Deploy to Dokploy (${{ needs.detect-env.outputs.environment }})
+    needs: [detect-env, changes, build]
+    runs-on: ubuntu-latest
+    environment: ${{ needs.detect-env.outputs.environment }}
+    steps:
+      - name: Trigger Dokploy webhooks
+        env:
+          WEB: ${{ secrets.DOKPLOY_WEBHOOK_WEB }}
+          AUTH: ${{ secrets.DOKPLOY_WEBHOOK_AUTH }}
+          PRINT: ${{ secrets.DOKPLOY_WEBHOOK_PRINT }}
+          AI: ${{ secrets.DOKPLOY_WEBHOOK_AI }}
+          SERVICE: ${{ secrets.DOKPLOY_WEBHOOK_SERVICE }}
+          VOICE: ${{ secrets.DOKPLOY_WEBHOOK_VOICE }}
+          WORKERS: ${{ secrets.DOKPLOY_WEBHOOK_WORKERS }}
+          CHANGE_WEB: ${{ needs.changes.outputs.web }}
+          CHANGE_AUTH: ${{ needs.changes.outputs.auth }}
+          CHANGE_PRINT: ${{ needs.changes.outputs.print }}
+          CHANGE_AI: ${{ needs.changes.outputs.ai }}
+          CHANGE_SERVICE: ${{ needs.changes.outputs.service }}
+          CHANGE_VOICE: ${{ needs.changes.outputs.voice }}
+          CHANGE_WORKERS: ${{ needs.changes.outputs.workers }}
+          DISPATCH_APP: ${{ github.event.inputs.app }}
+          IS_DISPATCH: ${{ github.event_name == 'workflow_dispatch' }}
+        run: |
+          set +e
+          fail=0
+
+          should_deploy() {
+            local app="$1" changed="$2"
+            if [[ "$IS_DISPATCH" == "true" ]]; then
+              [[ "$DISPATCH_APP" == "all" || "$DISPATCH_APP" == "$app" ]] && return 0 || return 1
+            fi
+            [[ "$changed" == "true" ]] && return 0 || return 1
+          }
+
+          trigger() {
+            local name="$1" url="$2" changed="$3"
+            if ! should_deploy "$name" "$changed"; then
+              echo "→ $name: skipping"
+              return 0
+            fi
+            if [[ -z "$url" ]]; then
+              echo "→ $name: webhook not set, skipping"
+              return 0
+            fi
+            echo "→ $name: triggering"
+            http_code=$(curl -s -o /tmp/resp -w "%{http_code}" -X POST "$url" -H "Content-Type: application/json")
+            if [[ "$http_code" =~ ^2 ]]; then
+              echo "  ✓ $name $http_code"
+            else
+              echo "  ✗ $name failed ($http_code)"
+              cat /tmp/resp || true
+              fail=1
+            fi
+          }
+
+          trigger "web"     "$WEB"     "$CHANGE_WEB"
+          trigger "auth"    "$AUTH"    "$CHANGE_AUTH"
+          trigger "print"   "$PRINT"   "$CHANGE_PRINT"
+          trigger "ai"      "$AI"      "$CHANGE_AI"
+          trigger "service" "$SERVICE" "$CHANGE_SERVICE"
+          trigger "voice"   "$VOICE"   "$CHANGE_VOICE"
+          trigger "workers" "$WORKERS" "$CHANGE_WORKERS"
+
+          exit $fail

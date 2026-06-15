@@ -1,0 +1,1796 @@
+{
+  "cluster": "Engineering & Technical",
+  "role": "Mechanical Engineering Technologist",
+  "variantIndex": 1,
+  "name": "Shop-Test Basics for Mech Techs",
+  "description": "You practice CAD-to-lab workflow: open a drawing, plan a test, log data, and route an ECO.",
+  "goal": "Build confidence with drawings, lab tests, data logging, and change control.",
+  "hasImage": true,
+  "imageUrl": "https://www.timeelectronics.com/ate-bench-calibrators-multimeters/image/s/5065-65-digit-multimeter/5065-digital-multimeter_front.webp",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T18:07:02.831Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Read a drawing, find specs, choose gauges, and set up a safe test.",
+        "name": "Read a Drawing and Prepare the Lab",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Shop-Test Basics for Mech Techs",
+            "markdown": "# Shop-Test Basics for Mech Techs\n\n{% role_snapshot title=\"Your Role\" role=\"Mechanical Engineering Technologist\" purpose=\"Turn drawings into safe, repeatable lab tests\" %}\nAt Riverbend Manufacturing Lab, you support engineers with clear tests.\nYou follow versions, safety rules, and data steps.\nYou report to Lead Engineer Priya Nair and Lab Supervisor Carlos Rivera.\n{% /role_snapshot %}\n\n{% stat label=\"Session length (minutes)\" value=\"30\" trend=\"up\" /%}\n\n## Why this task matters\n\nYou reduce risk and waste.\nYou make tests repeatable.\nYou give engineers facts to guide decisions.\n\n## What you do today\n\nYou read a drawing and prepare the lab for a simple test.\nYou work with Product Engineer Jamie Lee and Quality Analyst Omar Patel.\nYou use **PDM** means Product Data Management. It is the system for drawings and revisions.\n\n---\n\n## Key terms\n\n{% term_cards title=\"Words you use today\" %}\n- **PDM** — Product Data Management. The system where you find the latest drawing revision.\n- **Title block** — The info box on a drawing that shows units, material, and dates.\n- **Tolerance** — The allowed size range around a target dimension.\n- **Calibration** — The accuracy check for a tool against a known standard.\n- **Fixture** — The part holder that keeps the part steady for testing.\n- **CTQ** — Critical To Quality. A feature that must meet the spec to pass.\n{% /term_cards %}\n\n## Flow of work\n\nYou follow a clear order.\nThis keeps units and tools correct.\nYou document as you go.\n\n{% day_flow title=\"A 60-minute prep window\" %}\n1. 08:00 — Log into PDM and open the drawing.\n2. 08:05 — Check the revision in the title block matches PDM.\n3. 08:10 — Confirm units and material in the title block.\n4. 08:15 — Mark CTQ features and note tolerances.\n5. 08:25 — Choose gauges based on the smallest tolerance.\n6. 08:30 — Verify calibration stickers and dates on tools.\n7. 08:35 — Complete the lab safety checklist.\n8. 08:45 — Set up the part and fixture.\n9. 08:55 — Record drawing number and revision in your notes.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Keep units consistent\" %}\nUse the units from the title block.\nDo not switch between mm and inches during one test.\nRecord units on every note and photo.\n{% /callout %}\n\n## Example: measure a shaft diameter\n\nYou receive drawing 215-447, Rev B, from PDM at 08:00.\nThe **Title block** shows units as mm and material as 4140 steel.\nThe **CTQ** is the shaft diameter: 20.00 mm with **Tolerance** ±0.02 mm.\n\n{% scenario_walkthrough title=\"Read a drawing and prepare the lab\" scenario=\"You must measure a shaft diameter on Rev B with ±0.02 mm tolerance.\" %}\n1. Open PDM and confirm the latest released revision is Rev B.\n2. Read the title block for units (mm) and material (4140 steel).\n3. Find the CTQ flag on the diameter view and note 20.00 mm ±0.02 mm.\n4. Choose the tool: use a micrometer for ±0.02 mm or tighter.\n5. Check the calibration sticker date. Today is 2026-03-09; the sticker shows 2026-07-15.\n{% /scenario_walkthrough %}\n\n## Safety and setup decisions\n\nSafety comes first.\nComplete the checklist before setup.\nUse PPE: safety glasses and gloves.\n\n{% do_dont title=\"Before measuring\" %}\n**Do:**\n- Finish the lab safety checklist before setup.\n- Use the micrometer if tolerance is ±0.02 mm.\n- Match fixture orientation to the drawing view.\n\n**Don't:**\n- Start if any calibration is expired.\n- Mix inches with mm during one test.\n- Skip recording the drawing number and revision.\n{% /do_dont %}\n\n## Minimal measuring setup\n\nUse a V‑block **Fixture** and a stop for repeat position.\nSet the part lengthwise as shown in the right-side view.\nTighten the clamp to 5 N·m. This prevents slip without bending.\n\n### Quick notes to log\n\n- Drawing number: 215-447.\n- Revision: Rev B.\n- Units: mm.\n- Tool: 0–25 mm micrometer. Calibration due 2026-07-15.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Where do you confirm the units for the test?\" %}\nAnswer using this page only.\n{% /checkpoint %}\n\n## What success looks like\n\nYou follow the flow without steps out of order.\nYou keep units and calibration correct.\nYou leave clear notes that another person can repeat.",
+            "description": "Day 1 orientation page for Mechanical Engineering Technologists on reading a drawing and preparing the lab for a safe, repeatable measurement test."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Shop-Test Basics for Mech Techs — Quick Pop Quiz",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-mic",
+                      "image": "https://www.mitutoyo.co.jp/images/about-metrology/knowledge/img-knowledge02-2x.jpg",
+                      "label": "Use a micrometer for ±0.02 mm."
+                    },
+                    {
+                      "id": "opt-calip",
+                      "image": "https://www.mitutoyo.co.jp/public/cms-assets/about-metrology/knowledge/image/calipers/calipersimage08.png",
+                      "label": "Use calipers for ±0.02 mm."
+                    },
+                    {
+                      "id": "opt-cmm",
+                      "image": "https://deandorton.com/wp-content/uploads/2024/02/erp-in-manufacturing.jpg",
+                      "label": "Send to CMM for every CTQ."
+                    },
+                    {
+                      "id": "opt-ruler",
+                      "image": "https://m.media-amazon.com/images/I/61WAsimXtEL.jpg",
+                      "label": "Use a steel ruler for ±0.02 mm."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-mic"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-title",
+                      "image": "https://malderson.nfshost.com/draw/Draw-as-CAD_6.jpg",
+                      "label": "Confirm units in the title block."
+                    },
+                    {
+                      "id": "opt-email",
+                      "image": "https://praxie.com/wp-content/uploads/2024/02/1704043413023x832588231499602600-feature-1792x896.png",
+                      "label": "Confirm units by emailing supplier."
+                    },
+                    {
+                      "id": "opt-sticker",
+                      "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1",
+                      "label": "Read units on the tool sticker."
+                    },
+                    {
+                      "id": "opt-memory",
+                      "image": "https://creately.com/static/assets/guides/pfd-symbols/process-flow-diagram-chemical-engineering.svg",
+                      "label": "Use last week’s units from memory."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-title"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-safety",
+                      "image": "https://datamyte.com/wp-content/uploads/2023/02/manufacturing-safety-checklist.jpg",
+                      "label": "Do the safety checklist before setup."
+                    },
+                    {
+                      "id": "opt-measure-first",
+                      "image": "https://cxplanner.com/images/frontpage/mockups/iPhone-iPad-checklists-for-cx-qa-and-qc-w1280.png",
+                      "label": "Start measuring, then do safety."
+                    },
+                    {
+                      "id": "opt-qa-job",
+                      "image": "https://datamyte.com/wp-content/uploads/2022/12/ehs-audit-checklist.jpg",
+                      "label": "Quality does the safety checklist."
+                    },
+                    {
+                      "id": "opt-after",
+                      "image": "https://datamyte.com/wp-content/uploads/2025/06/Step-10_-Save-Workflow-Manufacturing-Workplace-Safety-Checklist.jpg",
+                      "label": "Do safety after fixture tightening."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-safety"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can open the side panel to check the page. Read, then choose."
+            },
+            "description": "You check one fact per question. You use the description to answer. You build confidence now."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Steps: Safety and Calibration vs. Drawing and Setup",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-safety-cal",
+                  "name": "Safety and Calibration",
+                  "color": "#0F766E",
+                  "bgColor": "#ECFDF5",
+                  "borderColor": "#99F6E4",
+                  "description": "Steps that confirm tool accuracy and complete safety before setup."
+                },
+                {
+                  "id": "bin-draw-setup",
+                  "name": "Drawing and Setup",
+                  "color": "#1D4ED8",
+                  "bgColor": "#EFF6FF",
+                  "borderColor": "#93C5FD",
+                  "description": "Steps that read the drawing and set up the lab for measuring."
+                },
+                {
+                  "id": "task-1-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-pdm-latest",
+                  "name": "PDM latest revision check",
+                  "binId": "bin-draw-setup",
+                  "image": "https://creately.com/static/assets/guides/how-to-draw-pfd/process-flow-diagram-chemical-engineering.svg"
+                },
+                {
+                  "id": "item-title-units-material",
+                  "name": "Title block units and material",
+                  "binId": "bin-draw-setup",
+                  "image": "https://malderson.nfshost.com/draw/Draw-as-CAD_2.jpg"
+                },
+                {
+                  "id": "item-ctq-identify",
+                  "name": "CTQ feature identification",
+                  "binId": "bin-draw-setup",
+                  "image": "https://cqeacademy.com/wp-content/uploads/2013/08/Feature-Control-Frame2.jpg"
+                },
+                {
+                  "id": "item-micrometer-002",
+                  "name": "Micrometer for ±0.02 mm",
+                  "binId": "bin-draw-setup",
+                  "image": "https://www.mitutoyo.co.jp/images/about-metrology/knowledge/img-knowledge02-2x.jpg"
+                },
+                {
+                  "id": "item-cal-date-valid",
+                  "name": "Calibration date must be valid",
+                  "binId": "bin-safety-cal",
+                  "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1"
+                },
+                {
+                  "id": "item-safety-checklist",
+                  "name": "Safety checklist before setup",
+                  "binId": "bin-safety-cal",
+                  "image": "https://datamyte.com/wp-content/uploads/2023/02/manufacturing-safety-checklist.jpg"
+                },
+                {
+                  "id": "item-fixture-orientation",
+                  "name": "Fixture orientation matches view",
+                  "binId": "bin-draw-setup",
+                  "image": "https://i.ebayimg.com/images/g/Zf0AAeSwDUFpXBxM/s-l140.jpg"
+                },
+                {
+                  "id": "item-record-dwg-rev",
+                  "name": "Record drawing number and revision",
+                  "binId": "bin-draw-setup",
+                  "image": "https://cdn.iconscout.com/icon/premium/png-256-thumb/dw-icon-svg-download-png-13722646.png?f=webp&w=128"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each step into the right bin.",
+                "emptyStateMessage": "No items yet. Drag an item to begin."
+              },
+              "helpTip": "Why: You stay safe and accurate. What: Sort each item. How: Drag each item into the correct bin."
+            },
+            "description": "You sort clear steps into two bins. This builds your test flow confidence."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Shop-Test Basics for Mech Techs — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 16,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner responds to each hint and makes a clear attempt."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy",
+                  "weight": 1,
+                  "description": "Learner recalls the exact fact from the description for each objective."
+                },
+                {
+                  "id": "r3",
+                  "key": "consistency",
+                  "weight": 1,
+                  "description": "Learner uses the same key terms: **PDM**, title block, micrometer, calibration, mm."
+                },
+                {
+                  "id": "r4",
+                  "key": "safety_first",
+                  "weight": 1,
+                  "description": "Learner mentions calibration validity and safety checklist before setup."
+                }
+              ],
+              "persona": {
+                "name": "Riverbend Lab Technologist",
+                "role": "Lab technologist in the test area",
+                "style": "Friendly, steady coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use Explain → Example → Ask. Keep sentences short. Use support-first wording.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "unhurried",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey. Lead Engineer Priya Nair just asked about Rev B. Are you set to measure the shaft? Let’s check a few basics together.",
+                "setting": "Riverbend Manufacturing Lab test area. You have the drawing 215-447 Rev B from **PDM**. You see the description page in the side panel.",
+                "summary": "You review prep steps for a simple shaft test on Rev B. You confirm the latest revision in **PDM** means Product Data Management. You read the **Title block** means the info box on a drawing. You match **Tolerance** means allowed size range. You verify **Calibration** means tool accuracy check. You finish the safety checklist."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "Confirm latest revision source",
+                  "description": "State where you confirm the latest revision: **PDM**.",
+                  "completionSignal": "Learner says PDM."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Choose tool for ±0.02 mm",
+                  "description": "Name the tool for ±0.02 mm tolerance: micrometer.",
+                  "completionSignal": "Learner says micrometer."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Safety and calibration check",
+                  "description": "Confirm you checked calibration date and the lab safety checklist.",
+                  "completionSignal": "Learner says calibration date is valid and safety checklist is done."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Units from title block",
+                  "description": "State the title block units you will use: mm.",
+                  "completionSignal": "Learner says mm from the title block."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Friendly role-play to recall key steps before a shaft measurement on Rev B."
+          }
+        ],
+        "description": "You learn key drawing parts, safety checks, and lab setup before a simple test."
+      },
+      {
+        "goal": "Read a drawing, find specs, choose gauges, and set up a safe test.",
+        "name": "Read a Drawing and Prepare the Lab",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Shop-Test Basics for Mech Techs",
+            "markdown": "# Shop-Test Basics for Mech Techs\n\n{% role_snapshot title=\"Your Role\" role=\"Mechanical Engineering Technologist\" purpose=\"Turn drawings into safe, repeatable lab tests\" %}\nAt Riverbend Manufacturing Lab, you support engineers with clear tests.\nYou follow versions, safety rules, and data steps.\nYou report to Lead Engineer Priya Nair and Lab Supervisor Carlos Rivera.\n{% /role_snapshot %}\n\n{% stat label=\"Session length (minutes)\" value=\"30\" trend=\"up\" /%}\n\n## Why this task matters\n\nYou reduce risk and waste.\nYou make tests repeatable.\nYou give engineers facts to guide decisions.\n\n## What you do today\n\nYou read a drawing and prepare the lab for a simple test.\nYou work with Product Engineer Jamie Lee and Quality Analyst Omar Patel.\nYou use **PDM** means Product Data Management. It is the system for drawings and revisions.\n\n---\n\n## Key terms\n\n{% term_cards title=\"Words you use today\" %}\n- **PDM** — Product Data Management. The system where you find the latest drawing revision.\n- **Title block** — The info box on a drawing that shows units, material, and dates.\n- **Tolerance** — The allowed size range around a target dimension.\n- **Calibration** — The accuracy check for a tool against a known standard.\n- **Fixture** — The part holder that keeps the part steady for testing.\n- **CTQ** — Critical To Quality. A feature that must meet the spec to pass.\n{% /term_cards %}\n\n## Flow of work\n\nYou follow a clear order.\nThis keeps units and tools correct.\nYou document as you go.\n\n{% day_flow title=\"A 60-minute prep window\" %}\n1. 08:00 — Log into PDM and open the drawing.\n2. 08:05 — Check the revision in the title block matches PDM.\n3. 08:10 — Confirm units and material in the title block.\n4. 08:15 — Mark CTQ features and note tolerances.\n5. 08:25 — Choose gauges based on the smallest tolerance.\n6. 08:30 — Verify calibration stickers and dates on tools.\n7. 08:35 — Complete the lab safety checklist.\n8. 08:45 — Set up the part and fixture.\n9. 08:55 — Record drawing number and revision in your notes.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Keep units consistent\" %}\nUse the units from the title block.\nDo not switch between mm and inches during one test.\nRecord units on every note and photo.\n{% /callout %}\n\n## Example: measure a shaft diameter\n\nYou receive drawing 215-447, Rev B, from PDM at 08:00.\nThe **Title block** shows units as mm and material as 4140 steel.\nThe **CTQ** is the shaft diameter: 20.00 mm with **Tolerance** ±0.02 mm.\n\n{% scenario_walkthrough title=\"Read a drawing and prepare the lab\" scenario=\"You must measure a shaft diameter on Rev B with ±0.02 mm tolerance.\" %}\n1. Open PDM and confirm the latest released revision is Rev B.\n2. Read the title block for units (mm) and material (4140 steel).\n3. Find the CTQ flag on the diameter view and note 20.00 mm ±0.02 mm.\n4. Choose the tool: use a micrometer for ±0.02 mm or tighter.\n5. Check the calibration sticker date. Today is 2026-03-09; the sticker shows 2026-07-15.\n{% /scenario_walkthrough %}\n\n## Safety and setup decisions\n\nSafety comes first.\nComplete the checklist before setup.\nUse PPE: safety glasses and gloves.\n\n{% do_dont title=\"Before measuring\" %}\n**Do:**\n- Finish the lab safety checklist before setup.\n- Use the micrometer if tolerance is ±0.02 mm.\n- Match fixture orientation to the drawing view.\n\n**Don't:**\n- Start if any calibration is expired.\n- Mix inches with mm during one test.\n- Skip recording the drawing number and revision.\n{% /do_dont %}\n\n## Minimal measuring setup\n\nUse a V‑block **Fixture** and a stop for repeat position.\nSet the part lengthwise as shown in the right-side view.\nTighten the clamp to 5 N·m. This prevents slip without bending.\n\n### Quick notes to log\n\n- Drawing number: 215-447.\n- Revision: Rev B.\n- Units: mm.\n- Tool: 0–25 mm micrometer. Calibration due 2026-07-15.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Where do you confirm the units for the test?\" %}\nAnswer using this page only.\n{% /checkpoint %}\n\n## What success looks like\n\nYou follow the flow without steps out of order.\nYou keep units and calibration correct.\nYou leave clear notes that another person can repeat.",
+            "description": "Day 1 orientation page for Mechanical Engineering Technologists on reading a drawing and preparing the lab for a safe, repeatable measurement test."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Shop-Test Basics for Mech Techs — Quick Pop Quiz",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-mic",
+                      "image": "https://www.mitutoyo.co.jp/images/about-metrology/knowledge/img-knowledge02-2x.jpg",
+                      "label": "Use a micrometer for ±0.02 mm."
+                    },
+                    {
+                      "id": "opt-calip",
+                      "image": "https://www.mitutoyo.co.jp/public/cms-assets/about-metrology/knowledge/image/calipers/calipersimage08.png",
+                      "label": "Use calipers for ±0.02 mm."
+                    },
+                    {
+                      "id": "opt-cmm",
+                      "image": "https://deandorton.com/wp-content/uploads/2024/02/erp-in-manufacturing.jpg",
+                      "label": "Send to CMM for every CTQ."
+                    },
+                    {
+                      "id": "opt-ruler",
+                      "image": "https://m.media-amazon.com/images/I/61WAsimXtEL.jpg",
+                      "label": "Use a steel ruler for ±0.02 mm."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-mic"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-title",
+                      "image": "https://malderson.nfshost.com/draw/Draw-as-CAD_6.jpg",
+                      "label": "Confirm units in the title block."
+                    },
+                    {
+                      "id": "opt-email",
+                      "image": "https://praxie.com/wp-content/uploads/2024/02/1704043413023x832588231499602600-feature-1792x896.png",
+                      "label": "Confirm units by emailing supplier."
+                    },
+                    {
+                      "id": "opt-sticker",
+                      "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1",
+                      "label": "Read units on the tool sticker."
+                    },
+                    {
+                      "id": "opt-memory",
+                      "image": "https://creately.com/static/assets/guides/pfd-symbols/process-flow-diagram-chemical-engineering.svg",
+                      "label": "Use last week’s units from memory."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-title"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-safety",
+                      "image": "https://datamyte.com/wp-content/uploads/2023/02/manufacturing-safety-checklist.jpg",
+                      "label": "Do the safety checklist before setup."
+                    },
+                    {
+                      "id": "opt-measure-first",
+                      "image": "https://cxplanner.com/images/frontpage/mockups/iPhone-iPad-checklists-for-cx-qa-and-qc-w1280.png",
+                      "label": "Start measuring, then do safety."
+                    },
+                    {
+                      "id": "opt-qa-job",
+                      "image": "https://datamyte.com/wp-content/uploads/2022/12/ehs-audit-checklist.jpg",
+                      "label": "Quality does the safety checklist."
+                    },
+                    {
+                      "id": "opt-after",
+                      "image": "https://datamyte.com/wp-content/uploads/2025/06/Step-10_-Save-Workflow-Manufacturing-Workplace-Safety-Checklist.jpg",
+                      "label": "Do safety after fixture tightening."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-safety"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can open the side panel to check the page. Read, then choose."
+            },
+            "description": "You check one fact per question. You use the description to answer. You build confidence now."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Steps: Safety and Calibration vs. Drawing and Setup",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-safety-cal",
+                  "name": "Safety and Calibration",
+                  "color": "#0F766E",
+                  "bgColor": "#ECFDF5",
+                  "borderColor": "#99F6E4",
+                  "description": "Steps that confirm tool accuracy and complete safety before setup."
+                },
+                {
+                  "id": "bin-draw-setup",
+                  "name": "Drawing and Setup",
+                  "color": "#1D4ED8",
+                  "bgColor": "#EFF6FF",
+                  "borderColor": "#93C5FD",
+                  "description": "Steps that read the drawing and set up the lab for measuring."
+                },
+                {
+                  "id": "task-1-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-pdm-latest",
+                  "name": "PDM latest revision check",
+                  "binId": "bin-draw-setup",
+                  "image": "https://creately.com/static/assets/guides/how-to-draw-pfd/process-flow-diagram-chemical-engineering.svg"
+                },
+                {
+                  "id": "item-title-units-material",
+                  "name": "Title block units and material",
+                  "binId": "bin-draw-setup",
+                  "image": "https://malderson.nfshost.com/draw/Draw-as-CAD_2.jpg"
+                },
+                {
+                  "id": "item-ctq-identify",
+                  "name": "CTQ feature identification",
+                  "binId": "bin-draw-setup",
+                  "image": "https://cqeacademy.com/wp-content/uploads/2013/08/Feature-Control-Frame2.jpg"
+                },
+                {
+                  "id": "item-micrometer-002",
+                  "name": "Micrometer for ±0.02 mm",
+                  "binId": "bin-draw-setup",
+                  "image": "https://www.mitutoyo.co.jp/images/about-metrology/knowledge/img-knowledge02-2x.jpg"
+                },
+                {
+                  "id": "item-cal-date-valid",
+                  "name": "Calibration date must be valid",
+                  "binId": "bin-safety-cal",
+                  "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1"
+                },
+                {
+                  "id": "item-safety-checklist",
+                  "name": "Safety checklist before setup",
+                  "binId": "bin-safety-cal",
+                  "image": "https://datamyte.com/wp-content/uploads/2023/02/manufacturing-safety-checklist.jpg"
+                },
+                {
+                  "id": "item-fixture-orientation",
+                  "name": "Fixture orientation matches view",
+                  "binId": "bin-draw-setup",
+                  "image": "https://i.ebayimg.com/images/g/Zf0AAeSwDUFpXBxM/s-l140.jpg"
+                },
+                {
+                  "id": "item-record-dwg-rev",
+                  "name": "Record drawing number and revision",
+                  "binId": "bin-draw-setup",
+                  "image": "https://cdn.iconscout.com/icon/premium/png-256-thumb/dw-icon-svg-download-png-13722646.png?f=webp&w=128"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each step into the right bin.",
+                "emptyStateMessage": "No items yet. Drag an item to begin."
+              },
+              "helpTip": "Why: You stay safe and accurate. What: Sort each item. How: Drag each item into the correct bin."
+            },
+            "description": "You sort clear steps into two bins. This builds your test flow confidence."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Shop-Test Basics for Mech Techs — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 16,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner responds to each hint and makes a clear attempt."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy",
+                  "weight": 1,
+                  "description": "Learner recalls the exact fact from the description for each objective."
+                },
+                {
+                  "id": "r3",
+                  "key": "consistency",
+                  "weight": 1,
+                  "description": "Learner uses the same key terms: **PDM**, title block, micrometer, calibration, mm."
+                },
+                {
+                  "id": "r4",
+                  "key": "safety_first",
+                  "weight": 1,
+                  "description": "Learner mentions calibration validity and safety checklist before setup."
+                }
+              ],
+              "persona": {
+                "name": "Riverbend Lab Technologist",
+                "role": "Lab technologist in the test area",
+                "style": "Friendly, steady coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use Explain → Example → Ask. Keep sentences short. Use support-first wording.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "unhurried",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey. Lead Engineer Priya Nair just asked about Rev B. Are you set to measure the shaft? Let’s check a few basics together.",
+                "setting": "Riverbend Manufacturing Lab test area. You have the drawing 215-447 Rev B from **PDM**. You see the description page in the side panel.",
+                "summary": "You review prep steps for a simple shaft test on Rev B. You confirm the latest revision in **PDM** means Product Data Management. You read the **Title block** means the info box on a drawing. You match **Tolerance** means allowed size range. You verify **Calibration** means tool accuracy check. You finish the safety checklist."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "Confirm latest revision source",
+                  "description": "State where you confirm the latest revision: **PDM**.",
+                  "completionSignal": "Learner says PDM."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Choose tool for ±0.02 mm",
+                  "description": "Name the tool for ±0.02 mm tolerance: micrometer.",
+                  "completionSignal": "Learner says micrometer."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Safety and calibration check",
+                  "description": "Confirm you checked calibration date and the lab safety checklist.",
+                  "completionSignal": "Learner says calibration date is valid and safety checklist is done."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Units from title block",
+                  "description": "State the title block units you will use: mm.",
+                  "completionSignal": "Learner says mm from the title block."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Friendly role-play to recall key steps before a shaft measurement on Rev B."
+          }
+        ],
+        "description": "You learn key drawing parts, safety checks, and lab setup before a simple test."
+      },
+      {
+        "goal": "Read a drawing, find specs, choose gauges, and set up a safe test.",
+        "name": "Read a Drawing and Prepare the Lab",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Shop-Test Basics for Mech Techs",
+            "markdown": "# Shop-Test Basics for Mech Techs\n\n{% role_snapshot title=\"Your Role\" role=\"Mechanical Engineering Technologist\" purpose=\"Turn drawings into safe, repeatable lab tests\" %}\nAt Riverbend Manufacturing Lab, you support engineers with clear tests.\nYou follow versions, safety rules, and data steps.\nYou report to Lead Engineer Priya Nair and Lab Supervisor Carlos Rivera.\n{% /role_snapshot %}\n\n{% stat label=\"Session length (minutes)\" value=\"30\" trend=\"up\" /%}\n\n## Why this task matters\n\nYou reduce risk and waste.\nYou make tests repeatable.\nYou give engineers facts to guide decisions.\n\n## What you do today\n\nYou read a drawing and prepare the lab for a simple test.\nYou work with Product Engineer Jamie Lee and Quality Analyst Omar Patel.\nYou use **PDM** means Product Data Management. It is the system for drawings and revisions.\n\n---\n\n## Key terms\n\n{% term_cards title=\"Words you use today\" %}\n- **PDM** — Product Data Management. The system where you find the latest drawing revision.\n- **Title block** — The info box on a drawing that shows units, material, and dates.\n- **Tolerance** — The allowed size range around a target dimension.\n- **Calibration** — The accuracy check for a tool against a known standard.\n- **Fixture** — The part holder that keeps the part steady for testing.\n- **CTQ** — Critical To Quality. A feature that must meet the spec to pass.\n{% /term_cards %}\n\n## Flow of work\n\nYou follow a clear order.\nThis keeps units and tools correct.\nYou document as you go.\n\n{% day_flow title=\"A 60-minute prep window\" %}\n1. 08:00 — Log into PDM and open the drawing.\n2. 08:05 — Check the revision in the title block matches PDM.\n3. 08:10 — Confirm units and material in the title block.\n4. 08:15 — Mark CTQ features and note tolerances.\n5. 08:25 — Choose gauges based on the smallest tolerance.\n6. 08:30 — Verify calibration stickers and dates on tools.\n7. 08:35 — Complete the lab safety checklist.\n8. 08:45 — Set up the part and fixture.\n9. 08:55 — Record drawing number and revision in your notes.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Keep units consistent\" %}\nUse the units from the title block.\nDo not switch between mm and inches during one test.\nRecord units on every note and photo.\n{% /callout %}\n\n## Example: measure a shaft diameter\n\nYou receive drawing 215-447, Rev B, from PDM at 08:00.\nThe **Title block** shows units as mm and material as 4140 steel.\nThe **CTQ** is the shaft diameter: 20.00 mm with **Tolerance** ±0.02 mm.\n\n{% scenario_walkthrough title=\"Read a drawing and prepare the lab\" scenario=\"You must measure a shaft diameter on Rev B with ±0.02 mm tolerance.\" %}\n1. Open PDM and confirm the latest released revision is Rev B.\n2. Read the title block for units (mm) and material (4140 steel).\n3. Find the CTQ flag on the diameter view and note 20.00 mm ±0.02 mm.\n4. Choose the tool: use a micrometer for ±0.02 mm or tighter.\n5. Check the calibration sticker date. Today is 2026-03-09; the sticker shows 2026-07-15.\n{% /scenario_walkthrough %}\n\n## Safety and setup decisions\n\nSafety comes first.\nComplete the checklist before setup.\nUse PPE: safety glasses and gloves.\n\n{% do_dont title=\"Before measuring\" %}\n**Do:**\n- Finish the lab safety checklist before setup.\n- Use the micrometer if tolerance is ±0.02 mm.\n- Match fixture orientation to the drawing view.\n\n**Don't:**\n- Start if any calibration is expired.\n- Mix inches with mm during one test.\n- Skip recording the drawing number and revision.\n{% /do_dont %}\n\n## Minimal measuring setup\n\nUse a V‑block **Fixture** and a stop for repeat position.\nSet the part lengthwise as shown in the right-side view.\nTighten the clamp to 5 N·m. This prevents slip without bending.\n\n### Quick notes to log\n\n- Drawing number: 215-447.\n- Revision: Rev B.\n- Units: mm.\n- Tool: 0–25 mm micrometer. Calibration due 2026-07-15.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Where do you confirm the units for the test?\" %}\nAnswer using this page only.\n{% /checkpoint %}\n\n## What success looks like\n\nYou follow the flow without steps out of order.\nYou keep units and calibration correct.\nYou leave clear notes that another person can repeat.",
+            "description": "Day 1 orientation page for Mechanical Engineering Technologists on reading a drawing and preparing the lab for a safe, repeatable measurement test."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Shop-Test Basics for Mech Techs — Quick Pop Quiz",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-mic",
+                      "image": "https://www.mitutoyo.co.jp/images/about-metrology/knowledge/img-knowledge02-2x.jpg",
+                      "label": "Use a micrometer for ±0.02 mm."
+                    },
+                    {
+                      "id": "opt-calip",
+                      "image": "https://www.mitutoyo.co.jp/public/cms-assets/about-metrology/knowledge/image/calipers/calipersimage08.png",
+                      "label": "Use calipers for ±0.02 mm."
+                    },
+                    {
+                      "id": "opt-cmm",
+                      "image": "https://deandorton.com/wp-content/uploads/2024/02/erp-in-manufacturing.jpg",
+                      "label": "Send to CMM for every CTQ."
+                    },
+                    {
+                      "id": "opt-ruler",
+                      "image": "https://m.media-amazon.com/images/I/61WAsimXtEL.jpg",
+                      "label": "Use a steel ruler for ±0.02 mm."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-mic"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-title",
+                      "image": "https://malderson.nfshost.com/draw/Draw-as-CAD_6.jpg",
+                      "label": "Confirm units in the title block."
+                    },
+                    {
+                      "id": "opt-email",
+                      "image": "https://praxie.com/wp-content/uploads/2024/02/1704043413023x832588231499602600-feature-1792x896.png",
+                      "label": "Confirm units by emailing supplier."
+                    },
+                    {
+                      "id": "opt-sticker",
+                      "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1",
+                      "label": "Read units on the tool sticker."
+                    },
+                    {
+                      "id": "opt-memory",
+                      "image": "https://creately.com/static/assets/guides/pfd-symbols/process-flow-diagram-chemical-engineering.svg",
+                      "label": "Use last week’s units from memory."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-title"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-safety",
+                      "image": "https://datamyte.com/wp-content/uploads/2023/02/manufacturing-safety-checklist.jpg",
+                      "label": "Do the safety checklist before setup."
+                    },
+                    {
+                      "id": "opt-measure-first",
+                      "image": "https://cxplanner.com/images/frontpage/mockups/iPhone-iPad-checklists-for-cx-qa-and-qc-w1280.png",
+                      "label": "Start measuring, then do safety."
+                    },
+                    {
+                      "id": "opt-qa-job",
+                      "image": "https://datamyte.com/wp-content/uploads/2022/12/ehs-audit-checklist.jpg",
+                      "label": "Quality does the safety checklist."
+                    },
+                    {
+                      "id": "opt-after",
+                      "image": "https://datamyte.com/wp-content/uploads/2025/06/Step-10_-Save-Workflow-Manufacturing-Workplace-Safety-Checklist.jpg",
+                      "label": "Do safety after fixture tightening."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-safety"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "You can open the side panel to check the page. Read, then choose."
+            },
+            "description": "You check one fact per question. You use the description to answer. You build confidence now."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Steps: Safety and Calibration vs. Drawing and Setup",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-safety-cal",
+                  "name": "Safety and Calibration",
+                  "color": "#0F766E",
+                  "bgColor": "#ECFDF5",
+                  "borderColor": "#99F6E4",
+                  "description": "Steps that confirm tool accuracy and complete safety before setup."
+                },
+                {
+                  "id": "bin-draw-setup",
+                  "name": "Drawing and Setup",
+                  "color": "#1D4ED8",
+                  "bgColor": "#EFF6FF",
+                  "borderColor": "#93C5FD",
+                  "description": "Steps that read the drawing and set up the lab for measuring."
+                },
+                {
+                  "id": "task-1-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-pdm-latest",
+                  "name": "PDM latest revision check",
+                  "binId": "bin-draw-setup",
+                  "image": "https://creately.com/static/assets/guides/how-to-draw-pfd/process-flow-diagram-chemical-engineering.svg"
+                },
+                {
+                  "id": "item-title-units-material",
+                  "name": "Title block units and material",
+                  "binId": "bin-draw-setup",
+                  "image": "https://malderson.nfshost.com/draw/Draw-as-CAD_2.jpg"
+                },
+                {
+                  "id": "item-ctq-identify",
+                  "name": "CTQ feature identification",
+                  "binId": "bin-draw-setup",
+                  "image": "https://cqeacademy.com/wp-content/uploads/2013/08/Feature-Control-Frame2.jpg"
+                },
+                {
+                  "id": "item-micrometer-002",
+                  "name": "Micrometer for ±0.02 mm",
+                  "binId": "bin-draw-setup",
+                  "image": "https://www.mitutoyo.co.jp/images/about-metrology/knowledge/img-knowledge02-2x.jpg"
+                },
+                {
+                  "id": "item-cal-date-valid",
+                  "name": "Calibration date must be valid",
+                  "binId": "bin-safety-cal",
+                  "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1"
+                },
+                {
+                  "id": "item-safety-checklist",
+                  "name": "Safety checklist before setup",
+                  "binId": "bin-safety-cal",
+                  "image": "https://datamyte.com/wp-content/uploads/2023/02/manufacturing-safety-checklist.jpg"
+                },
+                {
+                  "id": "item-fixture-orientation",
+                  "name": "Fixture orientation matches view",
+                  "binId": "bin-draw-setup",
+                  "image": "https://i.ebayimg.com/images/g/Zf0AAeSwDUFpXBxM/s-l140.jpg"
+                },
+                {
+                  "id": "item-record-dwg-rev",
+                  "name": "Record drawing number and revision",
+                  "binId": "bin-draw-setup",
+                  "image": "https://cdn.iconscout.com/icon/premium/png-256-thumb/dw-icon-svg-download-png-13722646.png?f=webp&w=128"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each step into the right bin.",
+                "emptyStateMessage": "No items yet. Drag an item to begin."
+              },
+              "helpTip": "Why: You stay safe and accurate. What: Sort each item. How: Drag each item into the correct bin."
+            },
+            "description": "You sort clear steps into two bins. This builds your test flow confidence."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Shop-Test Basics for Mech Techs — Practice Chat",
+            "content": {
+              "limits": {
+                "maxTurns": 16,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "effort",
+                  "weight": 1,
+                  "description": "Learner responds to each hint and makes a clear attempt."
+                },
+                {
+                  "id": "r2",
+                  "key": "accuracy",
+                  "weight": 1,
+                  "description": "Learner recalls the exact fact from the description for each objective."
+                },
+                {
+                  "id": "r3",
+                  "key": "consistency",
+                  "weight": 1,
+                  "description": "Learner uses the same key terms: **PDM**, title block, micrometer, calibration, mm."
+                },
+                {
+                  "id": "r4",
+                  "key": "safety_first",
+                  "weight": 1,
+                  "description": "Learner mentions calibration validity and safety checklist before setup."
+                }
+              ],
+              "persona": {
+                "name": "Riverbend Lab Technologist",
+                "role": "Lab technologist in the test area",
+                "style": "Friendly, steady coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use Explain → Example → Ask. Keep sentences short. Use support-first wording.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "unhurried",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey. Lead Engineer Priya Nair just asked about Rev B. Are you set to measure the shaft? Let’s check a few basics together.",
+                "setting": "Riverbend Manufacturing Lab test area. You have the drawing 215-447 Rev B from **PDM**. You see the description page in the side panel.",
+                "summary": "You review prep steps for a simple shaft test on Rev B. You confirm the latest revision in **PDM** means Product Data Management. You read the **Title block** means the info box on a drawing. You match **Tolerance** means allowed size range. You verify **Calibration** means tool accuracy check. You finish the safety checklist."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "Confirm latest revision source",
+                  "description": "State where you confirm the latest revision: **PDM**.",
+                  "completionSignal": "Learner says PDM."
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Choose tool for ±0.02 mm",
+                  "description": "Name the tool for ±0.02 mm tolerance: micrometer.",
+                  "completionSignal": "Learner says micrometer."
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Safety and calibration check",
+                  "description": "Confirm you checked calibration date and the lab safety checklist.",
+                  "completionSignal": "Learner says calibration date is valid and safety checklist is done."
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Units from title block",
+                  "description": "State the title block units you will use: mm.",
+                  "completionSignal": "Learner says mm from the title block."
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Friendly role-play to recall key steps before a shaft measurement on Rev B."
+          }
+        ],
+        "description": "You learn key drawing parts, safety checks, and lab setup before a simple test."
+      }
+    ],
+    "session": {
+      "goal": "Build confidence with drawings, lab tests, data logging, and change control.",
+      "name": "Shop-Test Basics for Mech Techs",
+      "role": "Mechanical Engineering Technologists",
+      "cluster": "Engineering & Technical",
+      "description": "You practice CAD-to-lab workflow: open a drawing, plan a test, log data, and route an ECO."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T18:07:02.831Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Read a drawing, find specs, choose gauges, and set up a safe test.",
+          "name": "Read a Drawing and Prepare the Lab",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Shop-Test Basics for Mech Techs",
+              "markdown": "# Shop-Test Basics for Mech Techs\n\n{% role_snapshot title=\"Your Role\" role=\"Mechanical Engineering Technologist\" purpose=\"Turn drawings into safe, repeatable lab tests\" %}\nAt Riverbend Manufacturing Lab, you support engineers with clear tests.\nYou follow versions, safety rules, and data steps.\nYou report to Lead Engineer Priya Nair and Lab Supervisor Carlos Rivera.\n{% /role_snapshot %}\n\n{% stat label=\"Session length (minutes)\" value=\"30\" trend=\"up\" /%}\n\n## Why this task matters\n\nYou reduce risk and waste.\nYou make tests repeatable.\nYou give engineers facts to guide decisions.\n\n## What you do today\n\nYou read a drawing and prepare the lab for a simple test.\nYou work with Product Engineer Jamie Lee and Quality Analyst Omar Patel.\nYou use **PDM** means Product Data Management. It is the system for drawings and revisions.\n\n---\n\n## Key terms\n\n{% term_cards title=\"Words you use today\" %}\n- **PDM** — Product Data Management. The system where you find the latest drawing revision.\n- **Title block** — The info box on a drawing that shows units, material, and dates.\n- **Tolerance** — The allowed size range around a target dimension.\n- **Calibration** — The accuracy check for a tool against a known standard.\n- **Fixture** — The part holder that keeps the part steady for testing.\n- **CTQ** — Critical To Quality. A feature that must meet the spec to pass.\n{% /term_cards %}\n\n## Flow of work\n\nYou follow a clear order.\nThis keeps units and tools correct.\nYou document as you go.\n\n{% day_flow title=\"A 60-minute prep window\" %}\n1. 08:00 — Log into PDM and open the drawing.\n2. 08:05 — Check the revision in the title block matches PDM.\n3. 08:10 — Confirm units and material in the title block.\n4. 08:15 — Mark CTQ features and note tolerances.\n5. 08:25 — Choose gauges based on the smallest tolerance.\n6. 08:30 — Verify calibration stickers and dates on tools.\n7. 08:35 — Complete the lab safety checklist.\n8. 08:45 — Set up the part and fixture.\n9. 08:55 — Record drawing number and revision in your notes.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Keep units consistent\" %}\nUse the units from the title block.\nDo not switch between mm and inches during one test.\nRecord units on every note and photo.\n{% /callout %}\n\n## Example: measure a shaft diameter\n\nYou receive drawing 215-447, Rev B, from PDM at 08:00.\nThe **Title block** shows units as mm and material as 4140 steel.\nThe **CTQ** is the shaft diameter: 20.00 mm with **Tolerance** ±0.02 mm.\n\n{% scenario_walkthrough title=\"Read a drawing and prepare the lab\" scenario=\"You must measure a shaft diameter on Rev B with ±0.02 mm tolerance.\" %}\n1. Open PDM and confirm the latest released revision is Rev B.\n2. Read the title block for units (mm) and material (4140 steel).\n3. Find the CTQ flag on the diameter view and note 20.00 mm ±0.02 mm.\n4. Choose the tool: use a micrometer for ±0.02 mm or tighter.\n5. Check the calibration sticker date. Today is 2026-03-09; the sticker shows 2026-07-15.\n{% /scenario_walkthrough %}\n\n## Safety and setup decisions\n\nSafety comes first.\nComplete the checklist before setup.\nUse PPE: safety glasses and gloves.\n\n{% do_dont title=\"Before measuring\" %}\n**Do:**\n- Finish the lab safety checklist before setup.\n- Use the micrometer if tolerance is ±0.02 mm.\n- Match fixture orientation to the drawing view.\n\n**Don't:**\n- Start if any calibration is expired.\n- Mix inches with mm during one test.\n- Skip recording the drawing number and revision.\n{% /do_dont %}\n\n## Minimal measuring setup\n\nUse a V‑block **Fixture** and a stop for repeat position.\nSet the part lengthwise as shown in the right-side view.\nTighten the clamp to 5 N·m. This prevents slip without bending.\n\n### Quick notes to log\n\n- Drawing number: 215-447.\n- Revision: Rev B.\n- Units: mm.\n- Tool: 0–25 mm micrometer. Calibration due 2026-07-15.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Where do you confirm the units for the test?\" %}\nAnswer using this page only.\n{% /checkpoint %}\n\n## What success looks like\n\nYou follow the flow without steps out of order.\nYou keep units and calibration correct.\nYou leave clear notes that another person can repeat.",
+              "description": "Day 1 orientation page for Mechanical Engineering Technologists on reading a drawing and preparing the lab for a safe, repeatable measurement test."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Shop-Test Basics for Mech Techs — Quick Pop Quiz",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-mic",
+                        "image": "https://www.mitutoyo.co.jp/images/about-metrology/knowledge/img-knowledge02-2x.jpg",
+                        "label": "Use a micrometer for ±0.02 mm."
+                      },
+                      {
+                        "id": "opt-calip",
+                        "image": "https://www.mitutoyo.co.jp/public/cms-assets/about-metrology/knowledge/image/calipers/calipersimage08.png",
+                        "label": "Use calipers for ±0.02 mm."
+                      },
+                      {
+                        "id": "opt-cmm",
+                        "image": "https://deandorton.com/wp-content/uploads/2024/02/erp-in-manufacturing.jpg",
+                        "label": "Send to CMM for every CTQ."
+                      },
+                      {
+                        "id": "opt-ruler",
+                        "image": "https://m.media-amazon.com/images/I/61WAsimXtEL.jpg",
+                        "label": "Use a steel ruler for ±0.02 mm."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-mic"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-title",
+                        "image": "https://malderson.nfshost.com/draw/Draw-as-CAD_6.jpg",
+                        "label": "Confirm units in the title block."
+                      },
+                      {
+                        "id": "opt-email",
+                        "image": "https://praxie.com/wp-content/uploads/2024/02/1704043413023x832588231499602600-feature-1792x896.png",
+                        "label": "Confirm units by emailing supplier."
+                      },
+                      {
+                        "id": "opt-sticker",
+                        "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1",
+                        "label": "Read units on the tool sticker."
+                      },
+                      {
+                        "id": "opt-memory",
+                        "image": "https://creately.com/static/assets/guides/pfd-symbols/process-flow-diagram-chemical-engineering.svg",
+                        "label": "Use last week’s units from memory."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-title"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-safety",
+                        "image": "https://datamyte.com/wp-content/uploads/2023/02/manufacturing-safety-checklist.jpg",
+                        "label": "Do the safety checklist before setup."
+                      },
+                      {
+                        "id": "opt-measure-first",
+                        "image": "https://cxplanner.com/images/frontpage/mockups/iPhone-iPad-checklists-for-cx-qa-and-qc-w1280.png",
+                        "label": "Start measuring, then do safety."
+                      },
+                      {
+                        "id": "opt-qa-job",
+                        "image": "https://datamyte.com/wp-content/uploads/2022/12/ehs-audit-checklist.jpg",
+                        "label": "Quality does the safety checklist."
+                      },
+                      {
+                        "id": "opt-after",
+                        "image": "https://datamyte.com/wp-content/uploads/2025/06/Step-10_-Save-Workflow-Manufacturing-Workplace-Safety-Checklist.jpg",
+                        "label": "Do safety after fixture tightening."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-safety"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can open the side panel to check the page. Read, then choose."
+              },
+              "description": "You check one fact per question. You use the description to answer. You build confidence now."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Steps: Safety and Calibration vs. Drawing and Setup",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-safety-cal",
+                    "name": "Safety and Calibration",
+                    "color": "#0F766E",
+                    "bgColor": "#ECFDF5",
+                    "borderColor": "#99F6E4",
+                    "description": "Steps that confirm tool accuracy and complete safety before setup."
+                  },
+                  {
+                    "id": "bin-draw-setup",
+                    "name": "Drawing and Setup",
+                    "color": "#1D4ED8",
+                    "bgColor": "#EFF6FF",
+                    "borderColor": "#93C5FD",
+                    "description": "Steps that read the drawing and set up the lab for measuring."
+                  },
+                  {
+                    "id": "task-1-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-pdm-latest",
+                    "name": "PDM latest revision check",
+                    "binId": "bin-draw-setup",
+                    "image": "https://creately.com/static/assets/guides/how-to-draw-pfd/process-flow-diagram-chemical-engineering.svg"
+                  },
+                  {
+                    "id": "item-title-units-material",
+                    "name": "Title block units and material",
+                    "binId": "bin-draw-setup",
+                    "image": "https://malderson.nfshost.com/draw/Draw-as-CAD_2.jpg"
+                  },
+                  {
+                    "id": "item-ctq-identify",
+                    "name": "CTQ feature identification",
+                    "binId": "bin-draw-setup",
+                    "image": "https://cqeacademy.com/wp-content/uploads/2013/08/Feature-Control-Frame2.jpg"
+                  },
+                  {
+                    "id": "item-micrometer-002",
+                    "name": "Micrometer for ±0.02 mm",
+                    "binId": "bin-draw-setup",
+                    "image": "https://www.mitutoyo.co.jp/images/about-metrology/knowledge/img-knowledge02-2x.jpg"
+                  },
+                  {
+                    "id": "item-cal-date-valid",
+                    "name": "Calibration date must be valid",
+                    "binId": "bin-safety-cal",
+                    "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1"
+                  },
+                  {
+                    "id": "item-safety-checklist",
+                    "name": "Safety checklist before setup",
+                    "binId": "bin-safety-cal",
+                    "image": "https://datamyte.com/wp-content/uploads/2023/02/manufacturing-safety-checklist.jpg"
+                  },
+                  {
+                    "id": "item-fixture-orientation",
+                    "name": "Fixture orientation matches view",
+                    "binId": "bin-draw-setup",
+                    "image": "https://i.ebayimg.com/images/g/Zf0AAeSwDUFpXBxM/s-l140.jpg"
+                  },
+                  {
+                    "id": "item-record-dwg-rev",
+                    "name": "Record drawing number and revision",
+                    "binId": "bin-draw-setup",
+                    "image": "https://cdn.iconscout.com/icon/premium/png-256-thumb/dw-icon-svg-download-png-13722646.png?f=webp&w=128"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each step into the right bin.",
+                  "emptyStateMessage": "No items yet. Drag an item to begin."
+                },
+                "helpTip": "Why: You stay safe and accurate. What: Sort each item. How: Drag each item into the correct bin."
+              },
+              "description": "You sort clear steps into two bins. This builds your test flow confidence."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Shop-Test Basics for Mech Techs — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 16,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner responds to each hint and makes a clear attempt."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy",
+                    "weight": 1,
+                    "description": "Learner recalls the exact fact from the description for each objective."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "consistency",
+                    "weight": 1,
+                    "description": "Learner uses the same key terms: **PDM**, title block, micrometer, calibration, mm."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "safety_first",
+                    "weight": 1,
+                    "description": "Learner mentions calibration validity and safety checklist before setup."
+                  }
+                ],
+                "persona": {
+                  "name": "Riverbend Lab Technologist",
+                  "role": "Lab technologist in the test area",
+                  "style": "Friendly, steady coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use Explain → Example → Ask. Keep sentences short. Use support-first wording.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "unhurried",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey. Lead Engineer Priya Nair just asked about Rev B. Are you set to measure the shaft? Let’s check a few basics together.",
+                  "setting": "Riverbend Manufacturing Lab test area. You have the drawing 215-447 Rev B from **PDM**. You see the description page in the side panel.",
+                  "summary": "You review prep steps for a simple shaft test on Rev B. You confirm the latest revision in **PDM** means Product Data Management. You read the **Title block** means the info box on a drawing. You match **Tolerance** means allowed size range. You verify **Calibration** means tool accuracy check. You finish the safety checklist."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "Confirm latest revision source",
+                    "description": "State where you confirm the latest revision: **PDM**.",
+                    "completionSignal": "Learner says PDM."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Choose tool for ±0.02 mm",
+                    "description": "Name the tool for ±0.02 mm tolerance: micrometer.",
+                    "completionSignal": "Learner says micrometer."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Safety and calibration check",
+                    "description": "Confirm you checked calibration date and the lab safety checklist.",
+                    "completionSignal": "Learner says calibration date is valid and safety checklist is done."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Units from title block",
+                    "description": "State the title block units you will use: mm.",
+                    "completionSignal": "Learner says mm from the title block."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Friendly role-play to recall key steps before a shaft measurement on Rev B."
+            }
+          ],
+          "description": "You learn key drawing parts, safety checks, and lab setup before a simple test."
+        },
+        {
+          "goal": "Read a drawing, find specs, choose gauges, and set up a safe test.",
+          "name": "Read a Drawing and Prepare the Lab",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Shop-Test Basics for Mech Techs",
+              "markdown": "# Shop-Test Basics for Mech Techs\n\n{% role_snapshot title=\"Your Role\" role=\"Mechanical Engineering Technologist\" purpose=\"Turn drawings into safe, repeatable lab tests\" %}\nAt Riverbend Manufacturing Lab, you support engineers with clear tests.\nYou follow versions, safety rules, and data steps.\nYou report to Lead Engineer Priya Nair and Lab Supervisor Carlos Rivera.\n{% /role_snapshot %}\n\n{% stat label=\"Session length (minutes)\" value=\"30\" trend=\"up\" /%}\n\n## Why this task matters\n\nYou reduce risk and waste.\nYou make tests repeatable.\nYou give engineers facts to guide decisions.\n\n## What you do today\n\nYou read a drawing and prepare the lab for a simple test.\nYou work with Product Engineer Jamie Lee and Quality Analyst Omar Patel.\nYou use **PDM** means Product Data Management. It is the system for drawings and revisions.\n\n---\n\n## Key terms\n\n{% term_cards title=\"Words you use today\" %}\n- **PDM** — Product Data Management. The system where you find the latest drawing revision.\n- **Title block** — The info box on a drawing that shows units, material, and dates.\n- **Tolerance** — The allowed size range around a target dimension.\n- **Calibration** — The accuracy check for a tool against a known standard.\n- **Fixture** — The part holder that keeps the part steady for testing.\n- **CTQ** — Critical To Quality. A feature that must meet the spec to pass.\n{% /term_cards %}\n\n## Flow of work\n\nYou follow a clear order.\nThis keeps units and tools correct.\nYou document as you go.\n\n{% day_flow title=\"A 60-minute prep window\" %}\n1. 08:00 — Log into PDM and open the drawing.\n2. 08:05 — Check the revision in the title block matches PDM.\n3. 08:10 — Confirm units and material in the title block.\n4. 08:15 — Mark CTQ features and note tolerances.\n5. 08:25 — Choose gauges based on the smallest tolerance.\n6. 08:30 — Verify calibration stickers and dates on tools.\n7. 08:35 — Complete the lab safety checklist.\n8. 08:45 — Set up the part and fixture.\n9. 08:55 — Record drawing number and revision in your notes.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Keep units consistent\" %}\nUse the units from the title block.\nDo not switch between mm and inches during one test.\nRecord units on every note and photo.\n{% /callout %}\n\n## Example: measure a shaft diameter\n\nYou receive drawing 215-447, Rev B, from PDM at 08:00.\nThe **Title block** shows units as mm and material as 4140 steel.\nThe **CTQ** is the shaft diameter: 20.00 mm with **Tolerance** ±0.02 mm.\n\n{% scenario_walkthrough title=\"Read a drawing and prepare the lab\" scenario=\"You must measure a shaft diameter on Rev B with ±0.02 mm tolerance.\" %}\n1. Open PDM and confirm the latest released revision is Rev B.\n2. Read the title block for units (mm) and material (4140 steel).\n3. Find the CTQ flag on the diameter view and note 20.00 mm ±0.02 mm.\n4. Choose the tool: use a micrometer for ±0.02 mm or tighter.\n5. Check the calibration sticker date. Today is 2026-03-09; the sticker shows 2026-07-15.\n{% /scenario_walkthrough %}\n\n## Safety and setup decisions\n\nSafety comes first.\nComplete the checklist before setup.\nUse PPE: safety glasses and gloves.\n\n{% do_dont title=\"Before measuring\" %}\n**Do:**\n- Finish the lab safety checklist before setup.\n- Use the micrometer if tolerance is ±0.02 mm.\n- Match fixture orientation to the drawing view.\n\n**Don't:**\n- Start if any calibration is expired.\n- Mix inches with mm during one test.\n- Skip recording the drawing number and revision.\n{% /do_dont %}\n\n## Minimal measuring setup\n\nUse a V‑block **Fixture** and a stop for repeat position.\nSet the part lengthwise as shown in the right-side view.\nTighten the clamp to 5 N·m. This prevents slip without bending.\n\n### Quick notes to log\n\n- Drawing number: 215-447.\n- Revision: Rev B.\n- Units: mm.\n- Tool: 0–25 mm micrometer. Calibration due 2026-07-15.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Where do you confirm the units for the test?\" %}\nAnswer using this page only.\n{% /checkpoint %}\n\n## What success looks like\n\nYou follow the flow without steps out of order.\nYou keep units and calibration correct.\nYou leave clear notes that another person can repeat.",
+              "description": "Day 1 orientation page for Mechanical Engineering Technologists on reading a drawing and preparing the lab for a safe, repeatable measurement test."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Shop-Test Basics for Mech Techs — Quick Pop Quiz",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-mic",
+                        "image": "https://www.mitutoyo.co.jp/images/about-metrology/knowledge/img-knowledge02-2x.jpg",
+                        "label": "Use a micrometer for ±0.02 mm."
+                      },
+                      {
+                        "id": "opt-calip",
+                        "image": "https://www.mitutoyo.co.jp/public/cms-assets/about-metrology/knowledge/image/calipers/calipersimage08.png",
+                        "label": "Use calipers for ±0.02 mm."
+                      },
+                      {
+                        "id": "opt-cmm",
+                        "image": "https://deandorton.com/wp-content/uploads/2024/02/erp-in-manufacturing.jpg",
+                        "label": "Send to CMM for every CTQ."
+                      },
+                      {
+                        "id": "opt-ruler",
+                        "image": "https://m.media-amazon.com/images/I/61WAsimXtEL.jpg",
+                        "label": "Use a steel ruler for ±0.02 mm."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-mic"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-title",
+                        "image": "https://malderson.nfshost.com/draw/Draw-as-CAD_6.jpg",
+                        "label": "Confirm units in the title block."
+                      },
+                      {
+                        "id": "opt-email",
+                        "image": "https://praxie.com/wp-content/uploads/2024/02/1704043413023x832588231499602600-feature-1792x896.png",
+                        "label": "Confirm units by emailing supplier."
+                      },
+                      {
+                        "id": "opt-sticker",
+                        "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1",
+                        "label": "Read units on the tool sticker."
+                      },
+                      {
+                        "id": "opt-memory",
+                        "image": "https://creately.com/static/assets/guides/pfd-symbols/process-flow-diagram-chemical-engineering.svg",
+                        "label": "Use last week’s units from memory."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-title"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-safety",
+                        "image": "https://datamyte.com/wp-content/uploads/2023/02/manufacturing-safety-checklist.jpg",
+                        "label": "Do the safety checklist before setup."
+                      },
+                      {
+                        "id": "opt-measure-first",
+                        "image": "https://cxplanner.com/images/frontpage/mockups/iPhone-iPad-checklists-for-cx-qa-and-qc-w1280.png",
+                        "label": "Start measuring, then do safety."
+                      },
+                      {
+                        "id": "opt-qa-job",
+                        "image": "https://datamyte.com/wp-content/uploads/2022/12/ehs-audit-checklist.jpg",
+                        "label": "Quality does the safety checklist."
+                      },
+                      {
+                        "id": "opt-after",
+                        "image": "https://datamyte.com/wp-content/uploads/2025/06/Step-10_-Save-Workflow-Manufacturing-Workplace-Safety-Checklist.jpg",
+                        "label": "Do safety after fixture tightening."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-safety"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can open the side panel to check the page. Read, then choose."
+              },
+              "description": "You check one fact per question. You use the description to answer. You build confidence now."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Steps: Safety and Calibration vs. Drawing and Setup",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-safety-cal",
+                    "name": "Safety and Calibration",
+                    "color": "#0F766E",
+                    "bgColor": "#ECFDF5",
+                    "borderColor": "#99F6E4",
+                    "description": "Steps that confirm tool accuracy and complete safety before setup."
+                  },
+                  {
+                    "id": "bin-draw-setup",
+                    "name": "Drawing and Setup",
+                    "color": "#1D4ED8",
+                    "bgColor": "#EFF6FF",
+                    "borderColor": "#93C5FD",
+                    "description": "Steps that read the drawing and set up the lab for measuring."
+                  },
+                  {
+                    "id": "task-1-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-pdm-latest",
+                    "name": "PDM latest revision check",
+                    "binId": "bin-draw-setup",
+                    "image": "https://creately.com/static/assets/guides/how-to-draw-pfd/process-flow-diagram-chemical-engineering.svg"
+                  },
+                  {
+                    "id": "item-title-units-material",
+                    "name": "Title block units and material",
+                    "binId": "bin-draw-setup",
+                    "image": "https://malderson.nfshost.com/draw/Draw-as-CAD_2.jpg"
+                  },
+                  {
+                    "id": "item-ctq-identify",
+                    "name": "CTQ feature identification",
+                    "binId": "bin-draw-setup",
+                    "image": "https://cqeacademy.com/wp-content/uploads/2013/08/Feature-Control-Frame2.jpg"
+                  },
+                  {
+                    "id": "item-micrometer-002",
+                    "name": "Micrometer for ±0.02 mm",
+                    "binId": "bin-draw-setup",
+                    "image": "https://www.mitutoyo.co.jp/images/about-metrology/knowledge/img-knowledge02-2x.jpg"
+                  },
+                  {
+                    "id": "item-cal-date-valid",
+                    "name": "Calibration date must be valid",
+                    "binId": "bin-safety-cal",
+                    "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1"
+                  },
+                  {
+                    "id": "item-safety-checklist",
+                    "name": "Safety checklist before setup",
+                    "binId": "bin-safety-cal",
+                    "image": "https://datamyte.com/wp-content/uploads/2023/02/manufacturing-safety-checklist.jpg"
+                  },
+                  {
+                    "id": "item-fixture-orientation",
+                    "name": "Fixture orientation matches view",
+                    "binId": "bin-draw-setup",
+                    "image": "https://i.ebayimg.com/images/g/Zf0AAeSwDUFpXBxM/s-l140.jpg"
+                  },
+                  {
+                    "id": "item-record-dwg-rev",
+                    "name": "Record drawing number and revision",
+                    "binId": "bin-draw-setup",
+                    "image": "https://cdn.iconscout.com/icon/premium/png-256-thumb/dw-icon-svg-download-png-13722646.png?f=webp&w=128"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each step into the right bin.",
+                  "emptyStateMessage": "No items yet. Drag an item to begin."
+                },
+                "helpTip": "Why: You stay safe and accurate. What: Sort each item. How: Drag each item into the correct bin."
+              },
+              "description": "You sort clear steps into two bins. This builds your test flow confidence."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Shop-Test Basics for Mech Techs — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 16,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner responds to each hint and makes a clear attempt."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy",
+                    "weight": 1,
+                    "description": "Learner recalls the exact fact from the description for each objective."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "consistency",
+                    "weight": 1,
+                    "description": "Learner uses the same key terms: **PDM**, title block, micrometer, calibration, mm."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "safety_first",
+                    "weight": 1,
+                    "description": "Learner mentions calibration validity and safety checklist before setup."
+                  }
+                ],
+                "persona": {
+                  "name": "Riverbend Lab Technologist",
+                  "role": "Lab technologist in the test area",
+                  "style": "Friendly, steady coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use Explain → Example → Ask. Keep sentences short. Use support-first wording.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "unhurried",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey. Lead Engineer Priya Nair just asked about Rev B. Are you set to measure the shaft? Let’s check a few basics together.",
+                  "setting": "Riverbend Manufacturing Lab test area. You have the drawing 215-447 Rev B from **PDM**. You see the description page in the side panel.",
+                  "summary": "You review prep steps for a simple shaft test on Rev B. You confirm the latest revision in **PDM** means Product Data Management. You read the **Title block** means the info box on a drawing. You match **Tolerance** means allowed size range. You verify **Calibration** means tool accuracy check. You finish the safety checklist."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "Confirm latest revision source",
+                    "description": "State where you confirm the latest revision: **PDM**.",
+                    "completionSignal": "Learner says PDM."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Choose tool for ±0.02 mm",
+                    "description": "Name the tool for ±0.02 mm tolerance: micrometer.",
+                    "completionSignal": "Learner says micrometer."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Safety and calibration check",
+                    "description": "Confirm you checked calibration date and the lab safety checklist.",
+                    "completionSignal": "Learner says calibration date is valid and safety checklist is done."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Units from title block",
+                    "description": "State the title block units you will use: mm.",
+                    "completionSignal": "Learner says mm from the title block."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Friendly role-play to recall key steps before a shaft measurement on Rev B."
+            }
+          ],
+          "description": "You learn key drawing parts, safety checks, and lab setup before a simple test."
+        },
+        {
+          "goal": "Read a drawing, find specs, choose gauges, and set up a safe test.",
+          "name": "Read a Drawing and Prepare the Lab",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Shop-Test Basics for Mech Techs",
+              "markdown": "# Shop-Test Basics for Mech Techs\n\n{% role_snapshot title=\"Your Role\" role=\"Mechanical Engineering Technologist\" purpose=\"Turn drawings into safe, repeatable lab tests\" %}\nAt Riverbend Manufacturing Lab, you support engineers with clear tests.\nYou follow versions, safety rules, and data steps.\nYou report to Lead Engineer Priya Nair and Lab Supervisor Carlos Rivera.\n{% /role_snapshot %}\n\n{% stat label=\"Session length (minutes)\" value=\"30\" trend=\"up\" /%}\n\n## Why this task matters\n\nYou reduce risk and waste.\nYou make tests repeatable.\nYou give engineers facts to guide decisions.\n\n## What you do today\n\nYou read a drawing and prepare the lab for a simple test.\nYou work with Product Engineer Jamie Lee and Quality Analyst Omar Patel.\nYou use **PDM** means Product Data Management. It is the system for drawings and revisions.\n\n---\n\n## Key terms\n\n{% term_cards title=\"Words you use today\" %}\n- **PDM** — Product Data Management. The system where you find the latest drawing revision.\n- **Title block** — The info box on a drawing that shows units, material, and dates.\n- **Tolerance** — The allowed size range around a target dimension.\n- **Calibration** — The accuracy check for a tool against a known standard.\n- **Fixture** — The part holder that keeps the part steady for testing.\n- **CTQ** — Critical To Quality. A feature that must meet the spec to pass.\n{% /term_cards %}\n\n## Flow of work\n\nYou follow a clear order.\nThis keeps units and tools correct.\nYou document as you go.\n\n{% day_flow title=\"A 60-minute prep window\" %}\n1. 08:00 — Log into PDM and open the drawing.\n2. 08:05 — Check the revision in the title block matches PDM.\n3. 08:10 — Confirm units and material in the title block.\n4. 08:15 — Mark CTQ features and note tolerances.\n5. 08:25 — Choose gauges based on the smallest tolerance.\n6. 08:30 — Verify calibration stickers and dates on tools.\n7. 08:35 — Complete the lab safety checklist.\n8. 08:45 — Set up the part and fixture.\n9. 08:55 — Record drawing number and revision in your notes.\n{% /day_flow %}\n\n{% callout type=\"info\" title=\"Keep units consistent\" %}\nUse the units from the title block.\nDo not switch between mm and inches during one test.\nRecord units on every note and photo.\n{% /callout %}\n\n## Example: measure a shaft diameter\n\nYou receive drawing 215-447, Rev B, from PDM at 08:00.\nThe **Title block** shows units as mm and material as 4140 steel.\nThe **CTQ** is the shaft diameter: 20.00 mm with **Tolerance** ±0.02 mm.\n\n{% scenario_walkthrough title=\"Read a drawing and prepare the lab\" scenario=\"You must measure a shaft diameter on Rev B with ±0.02 mm tolerance.\" %}\n1. Open PDM and confirm the latest released revision is Rev B.\n2. Read the title block for units (mm) and material (4140 steel).\n3. Find the CTQ flag on the diameter view and note 20.00 mm ±0.02 mm.\n4. Choose the tool: use a micrometer for ±0.02 mm or tighter.\n5. Check the calibration sticker date. Today is 2026-03-09; the sticker shows 2026-07-15.\n{% /scenario_walkthrough %}\n\n## Safety and setup decisions\n\nSafety comes first.\nComplete the checklist before setup.\nUse PPE: safety glasses and gloves.\n\n{% do_dont title=\"Before measuring\" %}\n**Do:**\n- Finish the lab safety checklist before setup.\n- Use the micrometer if tolerance is ±0.02 mm.\n- Match fixture orientation to the drawing view.\n\n**Don't:**\n- Start if any calibration is expired.\n- Mix inches with mm during one test.\n- Skip recording the drawing number and revision.\n{% /do_dont %}\n\n## Minimal measuring setup\n\nUse a V‑block **Fixture** and a stop for repeat position.\nSet the part lengthwise as shown in the right-side view.\nTighten the clamp to 5 N·m. This prevents slip without bending.\n\n### Quick notes to log\n\n- Drawing number: 215-447.\n- Revision: Rev B.\n- Units: mm.\n- Tool: 0–25 mm micrometer. Calibration due 2026-07-15.\n\n{% checkpoint title=\"Quick Check\" prompt=\"Where do you confirm the units for the test?\" %}\nAnswer using this page only.\n{% /checkpoint %}\n\n## What success looks like\n\nYou follow the flow without steps out of order.\nYou keep units and calibration correct.\nYou leave clear notes that another person can repeat.",
+              "description": "Day 1 orientation page for Mechanical Engineering Technologists on reading a drawing and preparing the lab for a safe, repeatable measurement test."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Shop-Test Basics for Mech Techs — Quick Pop Quiz",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-mic",
+                        "image": "https://www.mitutoyo.co.jp/images/about-metrology/knowledge/img-knowledge02-2x.jpg",
+                        "label": "Use a micrometer for ±0.02 mm."
+                      },
+                      {
+                        "id": "opt-calip",
+                        "image": "https://www.mitutoyo.co.jp/public/cms-assets/about-metrology/knowledge/image/calipers/calipersimage08.png",
+                        "label": "Use calipers for ±0.02 mm."
+                      },
+                      {
+                        "id": "opt-cmm",
+                        "image": "https://deandorton.com/wp-content/uploads/2024/02/erp-in-manufacturing.jpg",
+                        "label": "Send to CMM for every CTQ."
+                      },
+                      {
+                        "id": "opt-ruler",
+                        "image": "https://m.media-amazon.com/images/I/61WAsimXtEL.jpg",
+                        "label": "Use a steel ruler for ±0.02 mm."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-mic"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-title",
+                        "image": "https://malderson.nfshost.com/draw/Draw-as-CAD_6.jpg",
+                        "label": "Confirm units in the title block."
+                      },
+                      {
+                        "id": "opt-email",
+                        "image": "https://praxie.com/wp-content/uploads/2024/02/1704043413023x832588231499602600-feature-1792x896.png",
+                        "label": "Confirm units by emailing supplier."
+                      },
+                      {
+                        "id": "opt-sticker",
+                        "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1",
+                        "label": "Read units on the tool sticker."
+                      },
+                      {
+                        "id": "opt-memory",
+                        "image": "https://creately.com/static/assets/guides/pfd-symbols/process-flow-diagram-chemical-engineering.svg",
+                        "label": "Use last week’s units from memory."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-title"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-safety",
+                        "image": "https://datamyte.com/wp-content/uploads/2023/02/manufacturing-safety-checklist.jpg",
+                        "label": "Do the safety checklist before setup."
+                      },
+                      {
+                        "id": "opt-measure-first",
+                        "image": "https://cxplanner.com/images/frontpage/mockups/iPhone-iPad-checklists-for-cx-qa-and-qc-w1280.png",
+                        "label": "Start measuring, then do safety."
+                      },
+                      {
+                        "id": "opt-qa-job",
+                        "image": "https://datamyte.com/wp-content/uploads/2022/12/ehs-audit-checklist.jpg",
+                        "label": "Quality does the safety checklist."
+                      },
+                      {
+                        "id": "opt-after",
+                        "image": "https://datamyte.com/wp-content/uploads/2025/06/Step-10_-Save-Workflow-Manufacturing-Workplace-Safety-Checklist.jpg",
+                        "label": "Do safety after fixture tightening."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-safety"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "You can open the side panel to check the page. Read, then choose."
+              },
+              "description": "You check one fact per question. You use the description to answer. You build confidence now."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Steps: Safety and Calibration vs. Drawing and Setup",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-safety-cal",
+                    "name": "Safety and Calibration",
+                    "color": "#0F766E",
+                    "bgColor": "#ECFDF5",
+                    "borderColor": "#99F6E4",
+                    "description": "Steps that confirm tool accuracy and complete safety before setup."
+                  },
+                  {
+                    "id": "bin-draw-setup",
+                    "name": "Drawing and Setup",
+                    "color": "#1D4ED8",
+                    "bgColor": "#EFF6FF",
+                    "borderColor": "#93C5FD",
+                    "description": "Steps that read the drawing and set up the lab for measuring."
+                  },
+                  {
+                    "id": "task-1-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-pdm-latest",
+                    "name": "PDM latest revision check",
+                    "binId": "bin-draw-setup",
+                    "image": "https://creately.com/static/assets/guides/how-to-draw-pfd/process-flow-diagram-chemical-engineering.svg"
+                  },
+                  {
+                    "id": "item-title-units-material",
+                    "name": "Title block units and material",
+                    "binId": "bin-draw-setup",
+                    "image": "https://malderson.nfshost.com/draw/Draw-as-CAD_2.jpg"
+                  },
+                  {
+                    "id": "item-ctq-identify",
+                    "name": "CTQ feature identification",
+                    "binId": "bin-draw-setup",
+                    "image": "https://cqeacademy.com/wp-content/uploads/2013/08/Feature-Control-Frame2.jpg"
+                  },
+                  {
+                    "id": "item-micrometer-002",
+                    "name": "Micrometer for ±0.02 mm",
+                    "binId": "bin-draw-setup",
+                    "image": "https://www.mitutoyo.co.jp/images/about-metrology/knowledge/img-knowledge02-2x.jpg"
+                  },
+                  {
+                    "id": "item-cal-date-valid",
+                    "name": "Calibration date must be valid",
+                    "binId": "bin-safety-cal",
+                    "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1"
+                  },
+                  {
+                    "id": "item-safety-checklist",
+                    "name": "Safety checklist before setup",
+                    "binId": "bin-safety-cal",
+                    "image": "https://datamyte.com/wp-content/uploads/2023/02/manufacturing-safety-checklist.jpg"
+                  },
+                  {
+                    "id": "item-fixture-orientation",
+                    "name": "Fixture orientation matches view",
+                    "binId": "bin-draw-setup",
+                    "image": "https://i.ebayimg.com/images/g/Zf0AAeSwDUFpXBxM/s-l140.jpg"
+                  },
+                  {
+                    "id": "item-record-dwg-rev",
+                    "name": "Record drawing number and revision",
+                    "binId": "bin-draw-setup",
+                    "image": "https://cdn.iconscout.com/icon/premium/png-256-thumb/dw-icon-svg-download-png-13722646.png?f=webp&w=128"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each step into the right bin.",
+                  "emptyStateMessage": "No items yet. Drag an item to begin."
+                },
+                "helpTip": "Why: You stay safe and accurate. What: Sort each item. How: Drag each item into the correct bin."
+              },
+              "description": "You sort clear steps into two bins. This builds your test flow confidence."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Shop-Test Basics for Mech Techs — Practice Chat",
+              "content": {
+                "limits": {
+                  "maxTurns": 16,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "effort",
+                    "weight": 1,
+                    "description": "Learner responds to each hint and makes a clear attempt."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "accuracy",
+                    "weight": 1,
+                    "description": "Learner recalls the exact fact from the description for each objective."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "consistency",
+                    "weight": 1,
+                    "description": "Learner uses the same key terms: **PDM**, title block, micrometer, calibration, mm."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "safety_first",
+                    "weight": 1,
+                    "description": "Learner mentions calibration validity and safety checklist before setup."
+                  }
+                ],
+                "persona": {
+                  "name": "Riverbend Lab Technologist",
+                  "role": "Lab technologist in the test area",
+                  "style": "Friendly, steady coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use Explain → Example → Ask. Keep sentences short. Use support-first wording.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "unhurried",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey. Lead Engineer Priya Nair just asked about Rev B. Are you set to measure the shaft? Let’s check a few basics together.",
+                  "setting": "Riverbend Manufacturing Lab test area. You have the drawing 215-447 Rev B from **PDM**. You see the description page in the side panel.",
+                  "summary": "You review prep steps for a simple shaft test on Rev B. You confirm the latest revision in **PDM** means Product Data Management. You read the **Title block** means the info box on a drawing. You match **Tolerance** means allowed size range. You verify **Calibration** means tool accuracy check. You finish the safety checklist."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "Confirm latest revision source",
+                    "description": "State where you confirm the latest revision: **PDM**.",
+                    "completionSignal": "Learner says PDM."
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Choose tool for ±0.02 mm",
+                    "description": "Name the tool for ±0.02 mm tolerance: micrometer.",
+                    "completionSignal": "Learner says micrometer."
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Safety and calibration check",
+                    "description": "Confirm you checked calibration date and the lab safety checklist.",
+                    "completionSignal": "Learner says calibration date is valid and safety checklist is done."
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Units from title block",
+                    "description": "State the title block units you will use: mm.",
+                    "completionSignal": "Learner says mm from the title block."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Friendly role-play to recall key steps before a shaft measurement on Rev B."
+            }
+          ],
+          "description": "You learn key drawing parts, safety checks, and lab setup before a simple test."
+        }
+      ],
+      "session": {
+        "goal": "Build confidence with drawings, lab tests, data logging, and change control.",
+        "name": "Shop-Test Basics for Mech Techs",
+        "role": "Mechanical Engineering Technologists",
+        "cluster": "Engineering & Technical",
+        "description": "You practice CAD-to-lab workflow: open a drawing, plan a test, log data, and route an ECO."
+      }
+    }
+  }
+}

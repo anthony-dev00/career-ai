@@ -1,0 +1,1838 @@
+{
+  "cluster": "Production & Manufacturing",
+  "role": "Semiconductor Processing Technician",
+  "variantIndex": 1,
+  "name": "Wafer Fab: Safe, Clean, Accurate",
+  "description": "Practice cleanroom basics, MES logging, and stop-and-escalate choices for wafer processing.",
+  "goal": "Build confidence running wafer lots safely, cleanly, and by the SOP.",
+  "hasImage": true,
+  "imageUrl": "https://www.wiptrac.com/images/mfg-snip1.jpg",
+  "version": 1,
+  "status": "ACTIVE",
+  "visibilityMode": "ALL_ORGS",
+  "sourceModel": "gpt-5",
+  "generatedAt": "2026-03-09T18:56:30.275Z",
+  "blueprint": {
+    "tasks": [
+      {
+        "goal": "Set up a tool safely and correctly before running wafers.",
+        "name": "Tool Setup: Recipe and Pre-Checks",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Wafer Fab: Safe, Clean, Accurate — Tool Setup: Recipe and Pre-Checks",
+            "markdown": "# Wafer Fab: Safe, Clean, Accurate — Tool Setup: Recipe and Pre-Checks\n\n{% stat label=\"Session Length (minutes)\" value=\"12\" trend=\"up\" /%}\n\n## Where You Work and Why This Task Matters\n\nYou work at Bayview MicroFab, a wafer factory cleanroom.\n\nYour job protects yield. You set tools right so wafers run the right **recipe**.\n\n**Semiconductor Processing Technicians** means trained operators who run and check wafer tools.\n\nYou support the team goal. You keep lots moving safely, cleanly, and by the **SOP**.\n\n---\n\n{% role_snapshot title=\"Your Role\" role=\"Semiconductor Processing Technician\" purpose=\"Prepare and qualify tools before running wafers\" %}\nYou report to Shift Supervisor Priya Nair.\n\nYou partner with Process Engineer David Chen.\n\nYou follow the **SOP** to set the tool and confirm readiness in **MES**.\n{% /role_snapshot %}\n\n## Key Terms You Use Today\n\n{% term_cards title=\"Tool Setup Vocabulary\" %}\n- **Recipe** — The saved process program used by the tool to run a lot.\n- **HMI** — Human-Machine Interface screen where you view and set tool controls.\n- **PM** — Preventive Maintenance done on a schedule to keep the tool healthy.\n- **Setpoint** — The target value for a control like pressure or gas flow.\n- **SOP** — Standard Operating Procedure that lists steps and correct values.\n- **MES** — Manufacturing Execution System that records work, results, and status.\n- **Interlock** — A safety limit that stops unsafe actions or runs.\n- **Priority** — The order that tells you which lot or task goes first.\n- **Handoff** — A clear status update you give to the next shift.\n- **Next step** — The very next action you take after a check.\n{% /term_cards %}\n\n## A Typical Setup Moment\n\nYour etch tool just finished **PM** at 06:00.\n\nYou must qualify it before 06:30.\n\nYou plan for 1 control wafer and 24 production wafers today.\n\n{% day_flow title=\"Setup Flow for One Tool\" %}\n1. 06:00 — Read tool log for last **PM** and current status.\n2. 06:05 — Check calibration stickers. Make sure dates are valid.\n3. 06:10 — Open the **HMI**. Confirm **recipe** name and version.\n4. 06:15 — Compare key **setpoints** to the **SOP** values.\n5. 06:20 — Verify gases and chemicals are in range and enabled.\n6. 06:25 — Run the control wafer if the **SOP** requires it.\n7. 06:28 — Record results and readiness in **MES**.\n8. 06:30 — Stage the lot only after all checks pass.\n{% /day_flow %}\n\n---\n\n## Explain → Example → Ask: The Core Procedure\n\nYou do this to prevent scrap and protect safety.\n\nYou confirm the exact **recipe** and safe conditions before any wafer runs.\n\nFollow this short procedure.\n\n{% scenario_walkthrough title=\"Tool Setup: Recipe and Pre-Checks\" scenario=\"Etch tool completed PM. You must qualify it and confirm the recipe version.\" %}\n1. Check the tool log. Note the last **PM** time and open issues.\n2. Verify calibration stickers. Dates must be current and not expired.\n3. On the **HMI**, confirm the **recipe** name and version match the **SOP**.\n4. Compare key **setpoints** to the **SOP** list. Do not change values.\n5. Confirm gases and chemicals are available, in range, and interlocks enabled.\n{% /scenario_walkthrough %}\n\nExample: The **recipe** should be \"Oxide_Etch_V3.4\" on the **HMI**.\n\nThe chamber pressure **setpoint** is 45 mTorr per the **SOP**.\n\nThe CF4 gas flow **setpoint** is 60 sccm per the **SOP**.\n\nAsk: What is your next step if the **recipe** shows V3.3?\n\nYou stop, place the tool on hold in **MES**, and call David Chen.\n\n{% do_dont title=\"Safety and Interlocks\" %}\n**Do:**\n- Keep interlocks enabled at all times.\n- Use the exact **recipe** name and version.\n- Record every qual result in **MES** within 5 minutes.\n\n**Don't:**\n- Do not bypass interlocks or alarms.\n- Do not load production wafers before all checks pass.\n- Do not guess values or change **setpoints**.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Chemical and Gas Check\" %}\nYou must verify cylinder pressures and cabinet indicators are normal.\n\nExamples: CF4 600 psi, O2 800 psi, scrubber online, and no yellow alarms.\n\nIf any light is red or an alarm sounds, stop and escalate.\n{% /callout %}\n\n## Recording and Handoff\n\nYou record the setup in **MES** with time, tool ID, and results.\n\nYou attach the control wafer data and any screenshots.\n\nYou write a short **handoff** for the next shift.\n\nExample handoff: \"ETCH-07 qualified at 06:28. **Recipe** V3.4. Pressure 45 mTorr. CF4 60 sccm. Lot ABC123 staged at 06:30.\"\n\n{% checkpoint title=\"Quick Check\" prompt=\"What should you do if the recipe version on the HMI is wrong?\" %}\nStop the run, place the tool on hold in **MES**, and call Process Engineer David Chen.\n{% /checkpoint %}\n\n{% spotlight title=\"Main Goal\" eyebrow=\"Stay focused\" %}\nYour goal is safe, clean, accurate setup.\n\nYou do not load production wafers until all checks pass.\n\nYou record clear results before any **next step**.\n{% /spotlight %}\n\n{% cta href=\"#practice\" label=\"Continue to practice decisions\" /%}",
+            "description": "Day 1 Orientation Handbook page for Semiconductor Processing Technicians: cleanroom tool setup with recipe verification, pre-checks, control wafer, MES logging, and safe decisions."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Tool Setup — Recipe and Pre-Checks",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://limble.com/wp-content/uploads/Screenshot-2024-08-29-at-21.13.49.png",
+                      "label": "PM finished at 06:00."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://www.media4math.com/sites/default/files/library_asset/images/MathClipArt--ClockFace--920.png",
+                      "label": "PM finishes at 06:45."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://www.okonrecycling.com/wp-content/uploads/2025/07/refurbished-semiconductor-machinery-inspection.png",
+                      "label": "IT sets PM times, not you."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://i0.wp.com/maximosecrets.com/wp-content/uploads/2022/12/PMTime-31.png?resize=3356,1884&ssl=1",
+                      "label": "PM happened yesterday night."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "http://polarsemi.com/wp-content/uploads/2023/09/IMG_0062-scaled.jpg",
+                      "label": "Call David Chen for wrong recipe version."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://www.cncsparetools.com/Uploads/5acecdf70c1cd3536.jpg",
+                      "label": "Fix the version yourself."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://www.cleanzones.com/assets/images/_industries/Semiconductor%20Cleanroom%20Equipment-340.jpg",
+                      "label": "Email Facilities team."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://www.aiche.org/sites/default/files/images/cep/inline/2025-07-01-Department/2025-07-01-Process-Safety-Beacon-An-Interlock-Bypass-Bites-Again/images/fig_02.png",
+                      "label": "Keep running production wafers."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://www.wiptrac.com/images/mfg-snip1.jpg",
+                      "label": "Pressure setpoint is 45 mTorr."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://figures.academia-assets.com/91935541/figure_022.jpg",
+                      "label": "Pressure setpoint is 30 mTorr."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://www.okonrecycling.com/wp-content/uploads/2025/07/refurbished-semiconductor-machinery-inspection.png",
+                      "label": "Facilities sets pressure daily."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://eazyworks.com/sites/default/files/inline-images/Electronic-Traveler-Active.gif",
+                      "label": "Use O2 to adjust pressure."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Read each item. Pick the one correct answer."
+            },
+            "description": "Quick check on key facts. You can use the reference panel."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort: Safe Setup vs Run Actions",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_safety_qual",
+                  "name": "Safety and Qualification Checks",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E7F6EF",
+                  "borderColor": "#0B6E4F",
+                  "description": "Pre-run checks you complete before any wafer runs."
+                },
+                {
+                  "id": "bin_prod_ready",
+                  "name": "Production-Ready Actions",
+                  "color": "#1F4B99",
+                  "bgColor": "#E8F0FF",
+                  "borderColor": "#1F4B99",
+                  "description": "Actions you take only after all checks pass."
+                },
+                {
+                  "id": "task-2-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_hmi_recipe_v34",
+                  "name": "Verify recipe name and version on the HMI: Oxide_Etch_V3.4",
+                  "binId": "bin_safety_qual",
+                  "image": "https://www.wiptrac.com/images/mfg-snip1.jpg"
+                },
+                {
+                  "id": "item_setpoints_compare",
+                  "name": "Compare setpoints to the SOP: Pressure 45 mTorr, CF4 60 sccm",
+                  "binId": "bin_safety_qual",
+                  "image": "https://wiki.nanofab.ucsb.edu/w/images/thumb/9/95/Surfscan_G4_before_example_-_P1_230317E7G4_before.jpg/381px-Surfscan_G4_before_example_-_P1_230317E7G4_before.jpg"
+                },
+                {
+                  "id": "item_cal_stickers",
+                  "name": "Check calibration stickers and ensure dates are valid",
+                  "binId": "bin_safety_qual",
+                  "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1"
+                },
+                {
+                  "id": "item_gases_verify",
+                  "name": "Verify gases and chemicals are in range and enabled",
+                  "binId": "bin_safety_qual",
+                  "image": "https://7solutions.eu/images/2020/02/17/Calibration_in%20_gas_detection.jpg"
+                },
+                {
+                  "id": "item_control_wafer",
+                  "name": "Run the control wafer if the SOP requires it",
+                  "binId": "bin_safety_qual",
+                  "image": "https://www.semidice.com/uploads/53f3d0be-71c9-471a-bd1f-f24ec24cdecb/LAT-Page.jpg"
+                },
+                {
+                  "id": "item_record_mes",
+                  "name": "Record results and readiness in MES",
+                  "binId": "bin_prod_ready",
+                  "image": "https://eazyworks.com/sites/default/files/inline-images/Electronic-Traveler-Active.gif"
+                },
+                {
+                  "id": "item_stage_lot",
+                  "name": "Stage the lot only after all checks pass",
+                  "binId": "bin_prod_ready",
+                  "image": "https://www.3ds.com/assets/invest/styles/banner_small/public/2025-07/mes-virtual-twin-delmia-980x720.jpeg.webp?itok=OMqUK7T1"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Use the exact **recipe** version.",
+                  "binId": "bin_prod_ready",
+                  "image": "wafer processing recipe screen"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "Why: You keep wafers safe. What: Sort actions by timing. How: Drag each item into the right bin."
+            },
+            "description": "You sort steps for tool setup. This builds safe, accurate habits."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Wafer Fab: Safe, Clean, Accurate — Practice Chat: Tool Setup: Recipe and Pre-Checks",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 300
+              },
+              "rubric": [
+                {
+                  "id": "r-1",
+                  "key": "accuracy_recipe",
+                  "weight": 1,
+                  "description": "Full credit for exact version string. Partial if close but corrected with prompt."
+                },
+                {
+                  "id": "r-2",
+                  "key": "pm_cal",
+                  "weight": 1,
+                  "description": "Credit for PM time and noting calibration stickers are valid."
+                },
+                {
+                  "id": "r-3",
+                  "key": "control_wafer",
+                  "weight": 1,
+                  "description": "Credit for confirming the control wafer run timing requirement."
+                },
+                {
+                  "id": "r-4",
+                  "key": "mes_entry",
+                  "weight": 1,
+                  "description": "Credit for confirming MES record of readiness before staging."
+                }
+              ],
+              "persona": {
+                "name": "David Chen",
+                "role": "Process Engineer on call",
+                "style": "Friendly, patient coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Keep confidence high.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "moderate",
+                  "modelId": "eleven_turbo_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, I am on call. You want to release the etch tool. I need four quick checks from you.",
+                "setting": "You are in Bayview MicroFab cleanroom. You just finished setup checks. You speak to David Chen for approval before running production wafers.",
+                "summary": "Why: This keeps wafers safe and accurate. What: Share the exact recipe version, PM and calibration status, control wafer status, and MES record. How: Answer in short lines. I will guide you if needed."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the exact recipe version you verified.",
+                  "description": "Say the exact recipe you saw on the HMI: Oxide_Etch_V3.4.",
+                  "completionSignal": "Learner says: Oxide_Etch_V3.4"
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Report PM time and calibration status are valid.",
+                  "description": "Say PM finished at 06:00 and calibration stickers are in date.",
+                  "completionSignal": "Learner mentions PM 06:00 and calibration in date"
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Confirm control wafer step.",
+                  "description": "Say you ran the control wafer if required before 06:30.",
+                  "completionSignal": "Learner confirms control wafer run per SOP timing"
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Confirm MES logging.",
+                  "description": "Say you recorded results and readiness in MES.",
+                  "completionSignal": "Learner states results recorded in MES"
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short coaching chat with the Process Engineer on call to release an etch tool. Practice recalling cleanroom setup facts: recipe version, PM and calibration status, control wafer, and MES logging."
+          }
+        ],
+        "description": "You prepare a process tool. You confirm recipe, consumables, and safety interlocks."
+      },
+      {
+        "goal": "Set up a tool safely and correctly before running wafers.",
+        "name": "Tool Setup: Recipe and Pre-Checks",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Wafer Fab: Safe, Clean, Accurate — Tool Setup: Recipe and Pre-Checks",
+            "markdown": "# Wafer Fab: Safe, Clean, Accurate — Tool Setup: Recipe and Pre-Checks\n\n{% stat label=\"Session Length (minutes)\" value=\"12\" trend=\"up\" /%}\n\n## Where You Work and Why This Task Matters\n\nYou work at Bayview MicroFab, a wafer factory cleanroom.\n\nYour job protects yield. You set tools right so wafers run the right **recipe**.\n\n**Semiconductor Processing Technicians** means trained operators who run and check wafer tools.\n\nYou support the team goal. You keep lots moving safely, cleanly, and by the **SOP**.\n\n---\n\n{% role_snapshot title=\"Your Role\" role=\"Semiconductor Processing Technician\" purpose=\"Prepare and qualify tools before running wafers\" %}\nYou report to Shift Supervisor Priya Nair.\n\nYou partner with Process Engineer David Chen.\n\nYou follow the **SOP** to set the tool and confirm readiness in **MES**.\n{% /role_snapshot %}\n\n## Key Terms You Use Today\n\n{% term_cards title=\"Tool Setup Vocabulary\" %}\n- **Recipe** — The saved process program used by the tool to run a lot.\n- **HMI** — Human-Machine Interface screen where you view and set tool controls.\n- **PM** — Preventive Maintenance done on a schedule to keep the tool healthy.\n- **Setpoint** — The target value for a control like pressure or gas flow.\n- **SOP** — Standard Operating Procedure that lists steps and correct values.\n- **MES** — Manufacturing Execution System that records work, results, and status.\n- **Interlock** — A safety limit that stops unsafe actions or runs.\n- **Priority** — The order that tells you which lot or task goes first.\n- **Handoff** — A clear status update you give to the next shift.\n- **Next step** — The very next action you take after a check.\n{% /term_cards %}\n\n## A Typical Setup Moment\n\nYour etch tool just finished **PM** at 06:00.\n\nYou must qualify it before 06:30.\n\nYou plan for 1 control wafer and 24 production wafers today.\n\n{% day_flow title=\"Setup Flow for One Tool\" %}\n1. 06:00 — Read tool log for last **PM** and current status.\n2. 06:05 — Check calibration stickers. Make sure dates are valid.\n3. 06:10 — Open the **HMI**. Confirm **recipe** name and version.\n4. 06:15 — Compare key **setpoints** to the **SOP** values.\n5. 06:20 — Verify gases and chemicals are in range and enabled.\n6. 06:25 — Run the control wafer if the **SOP** requires it.\n7. 06:28 — Record results and readiness in **MES**.\n8. 06:30 — Stage the lot only after all checks pass.\n{% /day_flow %}\n\n---\n\n## Explain → Example → Ask: The Core Procedure\n\nYou do this to prevent scrap and protect safety.\n\nYou confirm the exact **recipe** and safe conditions before any wafer runs.\n\nFollow this short procedure.\n\n{% scenario_walkthrough title=\"Tool Setup: Recipe and Pre-Checks\" scenario=\"Etch tool completed PM. You must qualify it and confirm the recipe version.\" %}\n1. Check the tool log. Note the last **PM** time and open issues.\n2. Verify calibration stickers. Dates must be current and not expired.\n3. On the **HMI**, confirm the **recipe** name and version match the **SOP**.\n4. Compare key **setpoints** to the **SOP** list. Do not change values.\n5. Confirm gases and chemicals are available, in range, and interlocks enabled.\n{% /scenario_walkthrough %}\n\nExample: The **recipe** should be \"Oxide_Etch_V3.4\" on the **HMI**.\n\nThe chamber pressure **setpoint** is 45 mTorr per the **SOP**.\n\nThe CF4 gas flow **setpoint** is 60 sccm per the **SOP**.\n\nAsk: What is your next step if the **recipe** shows V3.3?\n\nYou stop, place the tool on hold in **MES**, and call David Chen.\n\n{% do_dont title=\"Safety and Interlocks\" %}\n**Do:**\n- Keep interlocks enabled at all times.\n- Use the exact **recipe** name and version.\n- Record every qual result in **MES** within 5 minutes.\n\n**Don't:**\n- Do not bypass interlocks or alarms.\n- Do not load production wafers before all checks pass.\n- Do not guess values or change **setpoints**.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Chemical and Gas Check\" %}\nYou must verify cylinder pressures and cabinet indicators are normal.\n\nExamples: CF4 600 psi, O2 800 psi, scrubber online, and no yellow alarms.\n\nIf any light is red or an alarm sounds, stop and escalate.\n{% /callout %}\n\n## Recording and Handoff\n\nYou record the setup in **MES** with time, tool ID, and results.\n\nYou attach the control wafer data and any screenshots.\n\nYou write a short **handoff** for the next shift.\n\nExample handoff: \"ETCH-07 qualified at 06:28. **Recipe** V3.4. Pressure 45 mTorr. CF4 60 sccm. Lot ABC123 staged at 06:30.\"\n\n{% checkpoint title=\"Quick Check\" prompt=\"What should you do if the recipe version on the HMI is wrong?\" %}\nStop the run, place the tool on hold in **MES**, and call Process Engineer David Chen.\n{% /checkpoint %}\n\n{% spotlight title=\"Main Goal\" eyebrow=\"Stay focused\" %}\nYour goal is safe, clean, accurate setup.\n\nYou do not load production wafers until all checks pass.\n\nYou record clear results before any **next step**.\n{% /spotlight %}\n\n{% cta href=\"#practice\" label=\"Continue to practice decisions\" /%}",
+            "description": "Day 1 Orientation Handbook page for Semiconductor Processing Technicians: cleanroom tool setup with recipe verification, pre-checks, control wafer, MES logging, and safe decisions."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Tool Setup — Recipe and Pre-Checks",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-1a",
+                      "image": "https://limble.com/wp-content/uploads/Screenshot-2024-08-29-at-21.13.49.png",
+                      "label": "PM finished at 06:00."
+                    },
+                    {
+                      "id": "opt-1b",
+                      "image": "https://www.media4math.com/sites/default/files/library_asset/images/MathClipArt--ClockFace--920.png",
+                      "label": "PM finishes at 06:45."
+                    },
+                    {
+                      "id": "opt-1c",
+                      "image": "https://www.okonrecycling.com/wp-content/uploads/2025/07/refurbished-semiconductor-machinery-inspection.png",
+                      "label": "IT sets PM times, not you."
+                    },
+                    {
+                      "id": "opt-1d",
+                      "image": "https://i0.wp.com/maximosecrets.com/wp-content/uploads/2022/12/PMTime-31.png?resize=3356,1884&ssl=1",
+                      "label": "PM happened yesterday night."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-1a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-2a",
+                      "image": "http://polarsemi.com/wp-content/uploads/2023/09/IMG_0062-scaled.jpg",
+                      "label": "Call David Chen for wrong recipe version."
+                    },
+                    {
+                      "id": "opt-2b",
+                      "image": "https://www.cncsparetools.com/Uploads/5acecdf70c1cd3536.jpg",
+                      "label": "Fix the version yourself."
+                    },
+                    {
+                      "id": "opt-2c",
+                      "image": "https://www.cleanzones.com/assets/images/_industries/Semiconductor%20Cleanroom%20Equipment-340.jpg",
+                      "label": "Email Facilities team."
+                    },
+                    {
+                      "id": "opt-2d",
+                      "image": "https://www.aiche.org/sites/default/files/images/cep/inline/2025-07-01-Department/2025-07-01-Process-Safety-Beacon-An-Interlock-Bypass-Bites-Again/images/fig_02.png",
+                      "label": "Keep running production wafers."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-2a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-3a",
+                      "image": "https://www.wiptrac.com/images/mfg-snip1.jpg",
+                      "label": "Pressure setpoint is 45 mTorr."
+                    },
+                    {
+                      "id": "opt-3b",
+                      "image": "https://figures.academia-assets.com/91935541/figure_022.jpg",
+                      "label": "Pressure setpoint is 30 mTorr."
+                    },
+                    {
+                      "id": "opt-3c",
+                      "image": "https://www.okonrecycling.com/wp-content/uploads/2025/07/refurbished-semiconductor-machinery-inspection.png",
+                      "label": "Facilities sets pressure daily."
+                    },
+                    {
+                      "id": "opt-3d",
+                      "image": "https://eazyworks.com/sites/default/files/inline-images/Electronic-Traveler-Active.gif",
+                      "label": "Use O2 to adjust pressure."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-3a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Read each item. Pick the one correct answer."
+            },
+            "description": "Quick check on key facts. You can use the reference panel."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort: Safe Setup vs Run Actions",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin_safety_qual",
+                  "name": "Safety and Qualification Checks",
+                  "color": "#0B6E4F",
+                  "bgColor": "#E7F6EF",
+                  "borderColor": "#0B6E4F",
+                  "description": "Pre-run checks you complete before any wafer runs."
+                },
+                {
+                  "id": "bin_prod_ready",
+                  "name": "Production-Ready Actions",
+                  "color": "#1F4B99",
+                  "bgColor": "#E8F0FF",
+                  "borderColor": "#1F4B99",
+                  "description": "Actions you take only after all checks pass."
+                },
+                {
+                  "id": "task-2-bin-3",
+                  "name": "Best fit",
+                  "color": null,
+                  "bgColor": null,
+                  "borderColor": null,
+                  "description": "Use this bin for items that best match best fit."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item_hmi_recipe_v34",
+                  "name": "Verify recipe name and version on the HMI: Oxide_Etch_V3.4",
+                  "binId": "bin_safety_qual",
+                  "image": "https://www.wiptrac.com/images/mfg-snip1.jpg"
+                },
+                {
+                  "id": "item_setpoints_compare",
+                  "name": "Compare setpoints to the SOP: Pressure 45 mTorr, CF4 60 sccm",
+                  "binId": "bin_safety_qual",
+                  "image": "https://wiki.nanofab.ucsb.edu/w/images/thumb/9/95/Surfscan_G4_before_example_-_P1_230317E7G4_before.jpg/381px-Surfscan_G4_before_example_-_P1_230317E7G4_before.jpg"
+                },
+                {
+                  "id": "item_cal_stickers",
+                  "name": "Check calibration stickers and ensure dates are valid",
+                  "binId": "bin_safety_qual",
+                  "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1"
+                },
+                {
+                  "id": "item_gases_verify",
+                  "name": "Verify gases and chemicals are in range and enabled",
+                  "binId": "bin_safety_qual",
+                  "image": "https://7solutions.eu/images/2020/02/17/Calibration_in%20_gas_detection.jpg"
+                },
+                {
+                  "id": "item_control_wafer",
+                  "name": "Run the control wafer if the SOP requires it",
+                  "binId": "bin_safety_qual",
+                  "image": "https://www.semidice.com/uploads/53f3d0be-71c9-471a-bd1f-f24ec24cdecb/LAT-Page.jpg"
+                },
+                {
+                  "id": "item_record_mes",
+                  "name": "Record results and readiness in MES",
+                  "binId": "bin_prod_ready",
+                  "image": "https://eazyworks.com/sites/default/files/inline-images/Electronic-Traveler-Active.gif"
+                },
+                {
+                  "id": "item_stage_lot",
+                  "name": "Stage the lot only after all checks pass",
+                  "binId": "bin_prod_ready",
+                  "image": "https://www.3ds.com/assets/invest/styles/banner_small/public/2025-07/mes-virtual-twin-delmia-980x720.jpeg.webp?itok=OMqUK7T1"
+                },
+                {
+                  "id": "task-2-item-8",
+                  "name": "Use the exact **recipe** version.",
+                  "binId": "bin_prod_ready",
+                  "image": "wafer processing recipe screen"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Check my sorting",
+                "itemsHeading": "Drag each item into the correct bin.",
+                "emptyStateMessage": "No items yet. Start sorting."
+              },
+              "helpTip": "Why: You keep wafers safe. What: Sort actions by timing. How: Drag each item into the right bin."
+            },
+            "description": "You sort steps for tool setup. This builds safe, accurate habits."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Wafer Fab: Safe, Clean, Accurate — Practice Chat: Tool Setup: Recipe and Pre-Checks",
+            "content": {
+              "limits": {
+                "maxTurns": 12,
+                "maxDurationSec": 300
+              },
+              "rubric": [
+                {
+                  "id": "r-1",
+                  "key": "accuracy_recipe",
+                  "weight": 1,
+                  "description": "Full credit for exact version string. Partial if close but corrected with prompt."
+                },
+                {
+                  "id": "r-2",
+                  "key": "pm_cal",
+                  "weight": 1,
+                  "description": "Credit for PM time and noting calibration stickers are valid."
+                },
+                {
+                  "id": "r-3",
+                  "key": "control_wafer",
+                  "weight": 1,
+                  "description": "Credit for confirming the control wafer run timing requirement."
+                },
+                {
+                  "id": "r-4",
+                  "key": "mes_entry",
+                  "weight": 1,
+                  "description": "Credit for confirming MES record of readiness before staging."
+                }
+              ],
+              "persona": {
+                "name": "David Chen",
+                "role": "Process Engineer on call",
+                "style": "Friendly, patient coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Keep confidence high.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "moderate",
+                  "modelId": "eleven_turbo_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, I am on call. You want to release the etch tool. I need four quick checks from you.",
+                "setting": "You are in Bayview MicroFab cleanroom. You just finished setup checks. You speak to David Chen for approval before running production wafers.",
+                "summary": "Why: This keeps wafers safe and accurate. What: Share the exact recipe version, PM and calibration status, control wafer status, and MES record. How: Answer in short lines. I will guide you if needed."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj-1",
+                  "label": "State the exact recipe version you verified.",
+                  "description": "Say the exact recipe you saw on the HMI: Oxide_Etch_V3.4.",
+                  "completionSignal": "Learner says: Oxide_Etch_V3.4"
+                },
+                {
+                  "id": "obj-2",
+                  "label": "Report PM time and calibration status are valid.",
+                  "description": "Say PM finished at 06:00 and calibration stickers are in date.",
+                  "completionSignal": "Learner mentions PM 06:00 and calibration in date"
+                },
+                {
+                  "id": "obj-3",
+                  "label": "Confirm control wafer step.",
+                  "description": "Say you ran the control wafer if required before 06:30.",
+                  "completionSignal": "Learner confirms control wafer run per SOP timing"
+                },
+                {
+                  "id": "obj-4",
+                  "label": "Confirm MES logging.",
+                  "description": "Say you recorded results and readiness in MES.",
+                  "completionSignal": "Learner states results recorded in MES"
+                }
+              ],
+              "rubricMeta": {
+                "count": 4
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "Short coaching chat with the Process Engineer on call to release an etch tool. Practice recalling cleanroom setup facts: recipe version, PM and calibration status, control wafer, and MES logging."
+          }
+        ],
+        "description": "You prepare a process tool. You confirm recipe, consumables, and safety interlocks."
+      },
+      {
+        "goal": "Monitor results and stop the line safely when needed.",
+        "name": "Run, Monitor, and Escalate",
+        "scenes": [
+          {
+            "type": "DESCRIPTION",
+            "title": "Wafer Fab: Safe, Clean, Accurate — Run, Monitor, and Escalate",
+            "markdown": "## Wafer Fab: Safe, Clean, Accurate\n\n{% stat label=\"Session Length (reading)\" value=\"3–5 minutes\" trend=\"up\" /%}\n\nYou work at SilverPeak Wafer Fab in Bay 3 Etch.\n\nYou are a **Semiconductor Processing Technicians**. You protect product and data.\n\nYour goal today is simple. Run, monitor, and escalate with confidence.\n\n---\n\n{% role_snapshot title=\"Your Role\" role=\"Semiconductor Processing Technician\" purpose=\"Run wafer lots by the SOP and stop when limits fail\" %}\nYou report to Shift Supervisor Maria Chen.\n\nYou partner with Process Engineer David Ortiz.\n\nYou use the Clover **MES** to track lots and record results.\n{% /role_snapshot %}\n\n## Why this task matters\n\nBad runs waste wafers and time. Fast, accurate action prevents loss.\n\nYou keep yield stable by following the **SOP** and limits.\n\nYou stop the line when data is out of limits.\n\n{% spotlight title=\"Main Goal\" eyebrow=\"Stay in control\" %}\nKeep each lot in control. If results go **OOC** or **OOS**, place a **Hold** and notify.\n{% /spotlight %}\n\n{% term_cards title=\"Key Fab Terms\" %}\n- **SOP** — Standard Operating Procedure. The official step-by-step instructions you must follow.\n- **MES** — Manufacturing Execution System. The system where you log work and results.\n- **SPC** — Statistical Process Control. The chart that shows control limits and trends.\n- **OOC** — Out of Control. Points break control rules on the **SPC** chart.\n- **OOS** — Out of Spec. Measurements miss the product target or tolerance.\n- **Hold** — A stop in **MES** that prevents lot movement.\n- **Recipe** — A saved set of tool settings for a process step.\n- **Handoff** — A clear, short status update to the next person.\n- **Priority** — The set order that tells which lot runs first.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Cleanroom rules\" %}\nGown before entry. Wear gloves and hood.\n\nKeep tools at 21°C to 23°C and humidity at 40% to 50%.\n\nUse only approved cleanroom markers and wipes.\n{% /callout %}\n\n## What you do on this task\n\nYou start only the traveler step listed. Check the step name matches.\n\nYou monitor key limits per **SOP** during the run.\n\nYou send wafers to the planned metrology step after unload.\n\n{% day_flow title=\"A Typical 4-hour Etch Window\" %}\n1. 06:00 — Review queue, traveler, and **priority** for 10 minutes.\n2. 06:15 — Load 25 wafers. Confirm the **recipe** and tool ID.\n3. 06:20 to 07:10 — Monitor pressure, temperature, and endpoint.\n4. 07:15 — Unload. Send wafers to CD metrology.\n5. 07:30 — Enter results in **MES** and check **SPC** charts.\n{% /day_flow %}\n\n---\n\n## How to run, monitor, and escalate\n\nFollow this sequence every time.\n\n{% scenario_walkthrough title=\"Main Procedure\" scenario=\"Etch a lot, read metrology, and decide next step\" %}\n1. Verify traveler step and start the **recipe**. Confirm lot and 25-wafer count.\n2. Watch pressure, temperature, and endpoint per **SOP**. Respond to alarms by pausing.\n3. If an alarm repeats 3 times, capture the alarm code and time. Do not guess.\n4. Unload and send wafers to the planned metrology step.\n5. Enter measurements in **MES**. Review **SPC** for **OOC** or **OOS**.\n6. Place a **Hold** in **MES** if results are **OOC** or **OOS**.\n7. Notify the right person. Call Maintenance for hardware faults. Call Engineering for yield shifts.\n8. Document lot number, tool ID, time, alarm code, and next action.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"When results fail\" %}\n**Do:**\n- Place a **Hold** in **MES** immediately.\n- Record the alarm code and the timestamp, like 07:42.\n- Notify Maria Chen or David Ortiz per the matrix.\n\n**Don't:**\n- Keep running the next step.\n- Change the **recipe** without approval.\n- Guess the cause or edit data.\n{% /do_dont %}\n\n## Example: Etch alarm and OOC CD\n\nAn etch alarm repeats 3 times during a 45-minute run.\n\nCD metrology shows **OOC** on the **SPC** chart at 2 points.\n\nYou must place a **Hold**, document, and notify.\n\n{% callout type=\"warning\" title=\"Traceability matters\" %}\nWrite exact facts. Example: Lot SP-1042 on Tool ET-7 at 07:42 with Alarm A123.\n\nDo not continue until the **Hold** clears in **MES**.\n{% /callout %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"When do you place a Hold?\" %}\nYou place a **Hold** when results are **OOC** or **OOS**.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"I am ready to practice\" /%}",
+            "description": "Day 1 orientation for Semiconductor Processing Technicians on running lots, watching SPC limits, using MES Hold, and escalating with clear documentation."
+          },
+          {
+            "type": "CHOICE",
+            "title": "Pop Quiz: Run, Monitor, and Escalate",
+            "content": {
+              "stages": [
+                {
+                  "id": "stage-1",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://www.wiptrac.com/images/trav-snip2.jpg",
+                      "label": "Load 25 wafers at 06:15."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://www.wiptrac.com/images/mfg-snip1.jpg",
+                      "label": "Load 25 wafers at 07:30."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://polarsemi.com/wp-content/uploads/2023/09/Equipment-Maintenance-Technician-Full.png",
+                      "label": "A Shift Supervisor approves recipes."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://eazyworks.com/sites/default/files/inline-images/Electronic-Traveler-Active.gif",
+                      "label": "You skip metrology after unload."
+                    },
+                    {
+                      "id": "opt-e",
+                      "image": "https://www.cleanzones.com/assets/images/_industries/Semiconductor%20Cleanroom%20Equipment-340.jpg",
+                      "label": "You start any traveler step shown."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-2",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "https://www.itecerp.com/upload-files/202411/MGTaMJPdV_tH9WKVPOF1Md_rRvzqnndC.png",
+                      "label": "Place an MES Hold for OOC or OOS."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://www.northwindts.com/wp-content/uploads/2023/10/MES-Bakery-Dashboard-Mixer.png",
+                      "label": "Keep running the next step."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://plantstar.com/hubfs/AI-Generated%20Media/Images/new%20manufacturing%20execution%20systems.jpeg",
+                      "label": "Only engineering can place Holds."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://www.semidice.com/uploads/53f3d0be-71c9-471a-bd1f-f24ec24cdecb/LAT-Page.jpg",
+                      "label": "Place Hold only for broken tools."
+                    },
+                    {
+                      "id": "opt-e",
+                      "image": "https://www.wiptrac.com/images/trav-snip2.jpg",
+                      "label": "Place Hold for late shipments."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                },
+                {
+                  "id": "stage-3",
+                  "mode": "single",
+                  "options": [
+                    {
+                      "id": "opt-a",
+                      "image": "http://polarsemi.com/wp-content/uploads/2023/09/IMG_0062-scaled.jpg",
+                      "label": "Notify Maintenance for hardware faults."
+                    },
+                    {
+                      "id": "opt-b",
+                      "image": "https://www.shiftforce.com/hs-fs/hubfs/ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg?width=1200&height=800&name=ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg",
+                      "label": "Notify HR for yield shifts."
+                    },
+                    {
+                      "id": "opt-c",
+                      "image": "https://www.sandiegosecurityguards.com/wp-content/uploads/2025/11/soc-Security-Operations-Center.webp",
+                      "label": "Notify Security for OOC charts."
+                    },
+                    {
+                      "id": "opt-d",
+                      "image": "https://resources.duralabel.com/hubfs/Imported_Blog_Media/machine-safety-problem-article-header-1-1-1-1-1.jpg",
+                      "label": "Notify Facilities for alarm repeats."
+                    },
+                    {
+                      "id": "opt-e",
+                      "image": "https://trybulk.app/images/templates/shift_handover_report.png",
+                      "label": "Notify Purchasing for tool errors."
+                    }
+                  ],
+                  "question": "Based on what you just read, which is correct?",
+                  "allowUnsure": false,
+                  "correctOptionIds": [
+                    "opt-a"
+                  ],
+                  "initialSelectedOptionIds": []
+                }
+              ],
+              "helpTip": "Use the side panel. Read each option. Pick the one that matches the description exactly."
+            },
+            "description": "You check key facts. You choose the one correct answer. You use what you just read. You build confidence."
+          },
+          {
+            "type": "CLASSIFY",
+            "title": "Sort Issues: Who You Notify",
+            "content": {
+              "bins": [
+                {
+                  "id": "bin-maintenance",
+                  "name": "Notify Maintenance",
+                  "color": "#ffffff",
+                  "bgColor": "#E6F4EA",
+                  "borderColor": "#34A853",
+                  "description": "You use this bin for hardware faults and tool problems."
+                },
+                {
+                  "id": "bin-engineering",
+                  "name": "Notify Engineering",
+                  "color": "#ffffff",
+                  "bgColor": "#E8F0FE",
+                  "borderColor": "#4285F4",
+                  "description": "You use this bin for yield or parametric shifts in results."
+                },
+                {
+                  "id": "bin-bestfit",
+                  "name": "Best fit",
+                  "color": "#ffffff",
+                  "bgColor": "#F1F3F4",
+                  "borderColor": "#5F6368",
+                  "description": "Use this bin only if the issue does not clearly match the other bins."
+                }
+              ],
+              "items": [
+                {
+                  "id": "item-alarm-repeats-3-times",
+                  "name": "Alarm repeats 3 times",
+                  "binId": "bin-maintenance",
+                  "image": "https://gqele.com/wp-content/uploads/2025/07/andon-light-implementation-factory-steps.jpg"
+                },
+                {
+                  "id": "item-hardware-fault",
+                  "name": "Hardware fault",
+                  "binId": "bin-maintenance",
+                  "image": "https://easy-peasy.ai/cdn-cgi/image/quality=80,format=auto,width=700/https://media.easy-peasy.ai/c640c915-7183-4509-b112-6585d497ce32/d0815ea0-264c-4c0b-8e50-efdeb5889a19.png"
+                },
+                {
+                  "id": "item-etch-tool-problem",
+                  "name": "Tool problem in Bay 3 Etch",
+                  "binId": "bin-maintenance",
+                  "image": "http://polarsemi.com/wp-content/uploads/2023/09/IMG_0062-scaled.jpg"
+                },
+                {
+                  "id": "item-yield-shift",
+                  "name": "Yield shift",
+                  "binId": "bin-engineering",
+                  "image": "https://flowfuse.com/img/spc-visual-alert2-qBe75xoQ0Q-1920.jpeg"
+                },
+                {
+                  "id": "item-ooc-on-spc",
+                  "name": "OOC on SPC chart",
+                  "binId": "bin-engineering",
+                  "image": "https://www.quality-assurance-solutions.com/images/xcontrol-chart-SPC-1.png.pagespeed.ic.HpoMjttgIL.png"
+                },
+                {
+                  "id": "item-oos-measurement",
+                  "name": "OOS measurement",
+                  "binId": "bin-engineering",
+                  "image": "https://community.jmp.com/t5/image/serverpage/image-id/8886i507E40E2E72522DE/image-size/large?v=v2&px=999"
+                },
+                {
+                  "id": "item-mes-hold-placed",
+                  "name": "MES Hold placed for OOC or OOS",
+                  "binId": "bin-bestfit",
+                  "image": "https://ueeshop.ly200-cdn.com/u_file/UPBB/UPBB277/2508/05/photo/sop.jpg"
+                },
+                {
+                  "id": "task-3-item-8",
+                  "name": "Follow **SPC** limits.",
+                  "binId": "bin-engineering",
+                  "image": "tool alarm message code"
+                }
+              ],
+              "labels": {
+                "submitTitle": "Submit Sorting",
+                "itemsHeading": "Drag each issue into the correct team bin.",
+                "emptyStateMessage": "No items left to sort."
+              },
+              "helpTip": "You sort each issue. You choose who you notify. You use the description panel for help."
+            },
+            "description": "You route issues to the right team. You keep the lot safe. You follow the SOP and stop when limits fail."
+          },
+          {
+            "type": "INTERACTION",
+            "title": "Wafer Fab: Safe, Clean, Accurate — Practice Call",
+            "content": {
+              "limits": {
+                "maxTurns": 10,
+                "maxDurationSec": 420
+              },
+              "rubric": [
+                {
+                  "id": "r1",
+                  "key": "clarity",
+                  "weight": 1,
+                  "description": "Uses the exact key terms as written. Defines none beyond what is needed."
+                },
+                {
+                  "id": "r2",
+                  "key": "ooc",
+                  "weight": 1,
+                  "description": "Says the CD is **OOC** on the **SPC** chart."
+                },
+                {
+                  "id": "r3",
+                  "key": "mes_hold",
+                  "weight": 1,
+                  "description": "Says they placed a **Hold** in **MES** for **OOC**."
+                },
+                {
+                  "id": "r4",
+                  "key": "traceability",
+                  "weight": 1,
+                  "description": "Provides all four items with no extras needed."
+                },
+                {
+                  "id": "r5",
+                  "key": "stop_rule",
+                  "weight": 1,
+                  "description": "States they will not continue until the **Hold** clears in **MES**."
+                }
+              ],
+              "persona": {
+                "name": "Process Engineer David Ortiz",
+                "role": "Process Engineer",
+                "style": "Friendly teammate. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use Explain → Example → Ask. Keep sentences short. Keep paragraphs short.",
+                "voice": {
+                  "energy": "calm",
+                  "cadence": "steady",
+                  "modelId": "eleven_multilingual_v2",
+                  "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                }
+              },
+              "briefing": {
+                "opening": "Hey, I got your message about the CD result. Let’s walk it together.",
+                "setting": "Phone call from the tool area to Process Engineer David Ortiz. You have the description open in a side panel.",
+                "summary": "You just ran an etch lot in Bay 3 Etch. You entered measurements in **MES** and checked **SPC**. You saw **OOC**. You need to place a **Hold**, document key details, and not continue."
+              },
+              "difficulty": "introductory",
+              "objectives": [
+                {
+                  "id": "obj1",
+                  "label": "Report SPC status",
+                  "description": "Report CD result is **OOC** from **SPC**.",
+                  "completionSignal": "Learner says the CD is **OOC** on **SPC**."
+                },
+                {
+                  "id": "obj2",
+                  "label": "State the MES action",
+                  "description": "State that you placed a **Hold** in **MES**.",
+                  "completionSignal": "Learner says they placed a **Hold** in **MES**."
+                },
+                {
+                  "id": "obj3",
+                  "label": "Provide traceability details",
+                  "description": "Provide lot number, tool ID, time, and alarm code.",
+                  "completionSignal": "Learner states all four: lot, tool ID, time, alarm code."
+                },
+                {
+                  "id": "obj4",
+                  "label": "Confirm stop until clear",
+                  "description": "State you will not continue until the **Hold** clears.",
+                  "completionSignal": "Learner says they will not continue until the **Hold** clears in **MES**."
+                }
+              ],
+              "rubricMeta": {
+                "count": 5
+              },
+              "readingLevel": "grade-5"
+            },
+            "description": "You report an OOC result and ask the process engineer for next steps. You practice cleanroom basics, MES logging, SPC reading, and stop-and-escalate choices."
+          }
+        ],
+        "description": "You run a lot, watch limits, and place a hold when results are out of control."
+      }
+    ],
+    "session": {
+      "goal": "Build confidence running wafer lots safely, cleanly, and by the SOP.",
+      "name": "Wafer Fab: Safe, Clean, Accurate",
+      "role": "Semiconductor Processing Technicians",
+      "cluster": "Production & Manufacturing",
+      "description": "Practice cleanroom basics, MES logging, and stop-and-escalate choices for wafer processing."
+    }
+  },
+  "currentVersion": {
+    "version": 1,
+    "schemaVersion": 1,
+    "checksum": null,
+    "sourceModel": "gpt-5",
+    "generatedAt": "2026-03-09T18:56:30.275Z",
+    "payload": {
+      "tasks": [
+        {
+          "goal": "Set up a tool safely and correctly before running wafers.",
+          "name": "Tool Setup: Recipe and Pre-Checks",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Wafer Fab: Safe, Clean, Accurate — Tool Setup: Recipe and Pre-Checks",
+              "markdown": "# Wafer Fab: Safe, Clean, Accurate — Tool Setup: Recipe and Pre-Checks\n\n{% stat label=\"Session Length (minutes)\" value=\"12\" trend=\"up\" /%}\n\n## Where You Work and Why This Task Matters\n\nYou work at Bayview MicroFab, a wafer factory cleanroom.\n\nYour job protects yield. You set tools right so wafers run the right **recipe**.\n\n**Semiconductor Processing Technicians** means trained operators who run and check wafer tools.\n\nYou support the team goal. You keep lots moving safely, cleanly, and by the **SOP**.\n\n---\n\n{% role_snapshot title=\"Your Role\" role=\"Semiconductor Processing Technician\" purpose=\"Prepare and qualify tools before running wafers\" %}\nYou report to Shift Supervisor Priya Nair.\n\nYou partner with Process Engineer David Chen.\n\nYou follow the **SOP** to set the tool and confirm readiness in **MES**.\n{% /role_snapshot %}\n\n## Key Terms You Use Today\n\n{% term_cards title=\"Tool Setup Vocabulary\" %}\n- **Recipe** — The saved process program used by the tool to run a lot.\n- **HMI** — Human-Machine Interface screen where you view and set tool controls.\n- **PM** — Preventive Maintenance done on a schedule to keep the tool healthy.\n- **Setpoint** — The target value for a control like pressure or gas flow.\n- **SOP** — Standard Operating Procedure that lists steps and correct values.\n- **MES** — Manufacturing Execution System that records work, results, and status.\n- **Interlock** — A safety limit that stops unsafe actions or runs.\n- **Priority** — The order that tells you which lot or task goes first.\n- **Handoff** — A clear status update you give to the next shift.\n- **Next step** — The very next action you take after a check.\n{% /term_cards %}\n\n## A Typical Setup Moment\n\nYour etch tool just finished **PM** at 06:00.\n\nYou must qualify it before 06:30.\n\nYou plan for 1 control wafer and 24 production wafers today.\n\n{% day_flow title=\"Setup Flow for One Tool\" %}\n1. 06:00 — Read tool log for last **PM** and current status.\n2. 06:05 — Check calibration stickers. Make sure dates are valid.\n3. 06:10 — Open the **HMI**. Confirm **recipe** name and version.\n4. 06:15 — Compare key **setpoints** to the **SOP** values.\n5. 06:20 — Verify gases and chemicals are in range and enabled.\n6. 06:25 — Run the control wafer if the **SOP** requires it.\n7. 06:28 — Record results and readiness in **MES**.\n8. 06:30 — Stage the lot only after all checks pass.\n{% /day_flow %}\n\n---\n\n## Explain → Example → Ask: The Core Procedure\n\nYou do this to prevent scrap and protect safety.\n\nYou confirm the exact **recipe** and safe conditions before any wafer runs.\n\nFollow this short procedure.\n\n{% scenario_walkthrough title=\"Tool Setup: Recipe and Pre-Checks\" scenario=\"Etch tool completed PM. You must qualify it and confirm the recipe version.\" %}\n1. Check the tool log. Note the last **PM** time and open issues.\n2. Verify calibration stickers. Dates must be current and not expired.\n3. On the **HMI**, confirm the **recipe** name and version match the **SOP**.\n4. Compare key **setpoints** to the **SOP** list. Do not change values.\n5. Confirm gases and chemicals are available, in range, and interlocks enabled.\n{% /scenario_walkthrough %}\n\nExample: The **recipe** should be \"Oxide_Etch_V3.4\" on the **HMI**.\n\nThe chamber pressure **setpoint** is 45 mTorr per the **SOP**.\n\nThe CF4 gas flow **setpoint** is 60 sccm per the **SOP**.\n\nAsk: What is your next step if the **recipe** shows V3.3?\n\nYou stop, place the tool on hold in **MES**, and call David Chen.\n\n{% do_dont title=\"Safety and Interlocks\" %}\n**Do:**\n- Keep interlocks enabled at all times.\n- Use the exact **recipe** name and version.\n- Record every qual result in **MES** within 5 minutes.\n\n**Don't:**\n- Do not bypass interlocks or alarms.\n- Do not load production wafers before all checks pass.\n- Do not guess values or change **setpoints**.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Chemical and Gas Check\" %}\nYou must verify cylinder pressures and cabinet indicators are normal.\n\nExamples: CF4 600 psi, O2 800 psi, scrubber online, and no yellow alarms.\n\nIf any light is red or an alarm sounds, stop and escalate.\n{% /callout %}\n\n## Recording and Handoff\n\nYou record the setup in **MES** with time, tool ID, and results.\n\nYou attach the control wafer data and any screenshots.\n\nYou write a short **handoff** for the next shift.\n\nExample handoff: \"ETCH-07 qualified at 06:28. **Recipe** V3.4. Pressure 45 mTorr. CF4 60 sccm. Lot ABC123 staged at 06:30.\"\n\n{% checkpoint title=\"Quick Check\" prompt=\"What should you do if the recipe version on the HMI is wrong?\" %}\nStop the run, place the tool on hold in **MES**, and call Process Engineer David Chen.\n{% /checkpoint %}\n\n{% spotlight title=\"Main Goal\" eyebrow=\"Stay focused\" %}\nYour goal is safe, clean, accurate setup.\n\nYou do not load production wafers until all checks pass.\n\nYou record clear results before any **next step**.\n{% /spotlight %}\n\n{% cta href=\"#practice\" label=\"Continue to practice decisions\" /%}",
+              "description": "Day 1 Orientation Handbook page for Semiconductor Processing Technicians: cleanroom tool setup with recipe verification, pre-checks, control wafer, MES logging, and safe decisions."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Tool Setup — Recipe and Pre-Checks",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://limble.com/wp-content/uploads/Screenshot-2024-08-29-at-21.13.49.png",
+                        "label": "PM finished at 06:00."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://www.media4math.com/sites/default/files/library_asset/images/MathClipArt--ClockFace--920.png",
+                        "label": "PM finishes at 06:45."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://www.okonrecycling.com/wp-content/uploads/2025/07/refurbished-semiconductor-machinery-inspection.png",
+                        "label": "IT sets PM times, not you."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://i0.wp.com/maximosecrets.com/wp-content/uploads/2022/12/PMTime-31.png?resize=3356,1884&ssl=1",
+                        "label": "PM happened yesterday night."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "http://polarsemi.com/wp-content/uploads/2023/09/IMG_0062-scaled.jpg",
+                        "label": "Call David Chen for wrong recipe version."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://www.cncsparetools.com/Uploads/5acecdf70c1cd3536.jpg",
+                        "label": "Fix the version yourself."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://www.cleanzones.com/assets/images/_industries/Semiconductor%20Cleanroom%20Equipment-340.jpg",
+                        "label": "Email Facilities team."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://www.aiche.org/sites/default/files/images/cep/inline/2025-07-01-Department/2025-07-01-Process-Safety-Beacon-An-Interlock-Bypass-Bites-Again/images/fig_02.png",
+                        "label": "Keep running production wafers."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://www.wiptrac.com/images/mfg-snip1.jpg",
+                        "label": "Pressure setpoint is 45 mTorr."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://figures.academia-assets.com/91935541/figure_022.jpg",
+                        "label": "Pressure setpoint is 30 mTorr."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://www.okonrecycling.com/wp-content/uploads/2025/07/refurbished-semiconductor-machinery-inspection.png",
+                        "label": "Facilities sets pressure daily."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://eazyworks.com/sites/default/files/inline-images/Electronic-Traveler-Active.gif",
+                        "label": "Use O2 to adjust pressure."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Read each item. Pick the one correct answer."
+              },
+              "description": "Quick check on key facts. You can use the reference panel."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort: Safe Setup vs Run Actions",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_safety_qual",
+                    "name": "Safety and Qualification Checks",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E7F6EF",
+                    "borderColor": "#0B6E4F",
+                    "description": "Pre-run checks you complete before any wafer runs."
+                  },
+                  {
+                    "id": "bin_prod_ready",
+                    "name": "Production-Ready Actions",
+                    "color": "#1F4B99",
+                    "bgColor": "#E8F0FF",
+                    "borderColor": "#1F4B99",
+                    "description": "Actions you take only after all checks pass."
+                  },
+                  {
+                    "id": "task-2-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_hmi_recipe_v34",
+                    "name": "Verify recipe name and version on the HMI: Oxide_Etch_V3.4",
+                    "binId": "bin_safety_qual",
+                    "image": "https://www.wiptrac.com/images/mfg-snip1.jpg"
+                  },
+                  {
+                    "id": "item_setpoints_compare",
+                    "name": "Compare setpoints to the SOP: Pressure 45 mTorr, CF4 60 sccm",
+                    "binId": "bin_safety_qual",
+                    "image": "https://wiki.nanofab.ucsb.edu/w/images/thumb/9/95/Surfscan_G4_before_example_-_P1_230317E7G4_before.jpg/381px-Surfscan_G4_before_example_-_P1_230317E7G4_before.jpg"
+                  },
+                  {
+                    "id": "item_cal_stickers",
+                    "name": "Check calibration stickers and ensure dates are valid",
+                    "binId": "bin_safety_qual",
+                    "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1"
+                  },
+                  {
+                    "id": "item_gases_verify",
+                    "name": "Verify gases and chemicals are in range and enabled",
+                    "binId": "bin_safety_qual",
+                    "image": "https://7solutions.eu/images/2020/02/17/Calibration_in%20_gas_detection.jpg"
+                  },
+                  {
+                    "id": "item_control_wafer",
+                    "name": "Run the control wafer if the SOP requires it",
+                    "binId": "bin_safety_qual",
+                    "image": "https://www.semidice.com/uploads/53f3d0be-71c9-471a-bd1f-f24ec24cdecb/LAT-Page.jpg"
+                  },
+                  {
+                    "id": "item_record_mes",
+                    "name": "Record results and readiness in MES",
+                    "binId": "bin_prod_ready",
+                    "image": "https://eazyworks.com/sites/default/files/inline-images/Electronic-Traveler-Active.gif"
+                  },
+                  {
+                    "id": "item_stage_lot",
+                    "name": "Stage the lot only after all checks pass",
+                    "binId": "bin_prod_ready",
+                    "image": "https://www.3ds.com/assets/invest/styles/banner_small/public/2025-07/mes-virtual-twin-delmia-980x720.jpeg.webp?itok=OMqUK7T1"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Use the exact **recipe** version.",
+                    "binId": "bin_prod_ready",
+                    "image": "wafer processing recipe screen"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "Why: You keep wafers safe. What: Sort actions by timing. How: Drag each item into the right bin."
+              },
+              "description": "You sort steps for tool setup. This builds safe, accurate habits."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Wafer Fab: Safe, Clean, Accurate — Practice Chat: Tool Setup: Recipe and Pre-Checks",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 300
+                },
+                "rubric": [
+                  {
+                    "id": "r-1",
+                    "key": "accuracy_recipe",
+                    "weight": 1,
+                    "description": "Full credit for exact version string. Partial if close but corrected with prompt."
+                  },
+                  {
+                    "id": "r-2",
+                    "key": "pm_cal",
+                    "weight": 1,
+                    "description": "Credit for PM time and noting calibration stickers are valid."
+                  },
+                  {
+                    "id": "r-3",
+                    "key": "control_wafer",
+                    "weight": 1,
+                    "description": "Credit for confirming the control wafer run timing requirement."
+                  },
+                  {
+                    "id": "r-4",
+                    "key": "mes_entry",
+                    "weight": 1,
+                    "description": "Credit for confirming MES record of readiness before staging."
+                  }
+                ],
+                "persona": {
+                  "name": "David Chen",
+                  "role": "Process Engineer on call",
+                  "style": "Friendly, patient coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Keep confidence high.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "moderate",
+                    "modelId": "eleven_turbo_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, I am on call. You want to release the etch tool. I need four quick checks from you.",
+                  "setting": "You are in Bayview MicroFab cleanroom. You just finished setup checks. You speak to David Chen for approval before running production wafers.",
+                  "summary": "Why: This keeps wafers safe and accurate. What: Share the exact recipe version, PM and calibration status, control wafer status, and MES record. How: Answer in short lines. I will guide you if needed."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the exact recipe version you verified.",
+                    "description": "Say the exact recipe you saw on the HMI: Oxide_Etch_V3.4.",
+                    "completionSignal": "Learner says: Oxide_Etch_V3.4"
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Report PM time and calibration status are valid.",
+                    "description": "Say PM finished at 06:00 and calibration stickers are in date.",
+                    "completionSignal": "Learner mentions PM 06:00 and calibration in date"
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Confirm control wafer step.",
+                    "description": "Say you ran the control wafer if required before 06:30.",
+                    "completionSignal": "Learner confirms control wafer run per SOP timing"
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Confirm MES logging.",
+                    "description": "Say you recorded results and readiness in MES.",
+                    "completionSignal": "Learner states results recorded in MES"
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short coaching chat with the Process Engineer on call to release an etch tool. Practice recalling cleanroom setup facts: recipe version, PM and calibration status, control wafer, and MES logging."
+            }
+          ],
+          "description": "You prepare a process tool. You confirm recipe, consumables, and safety interlocks."
+        },
+        {
+          "goal": "Set up a tool safely and correctly before running wafers.",
+          "name": "Tool Setup: Recipe and Pre-Checks",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Wafer Fab: Safe, Clean, Accurate — Tool Setup: Recipe and Pre-Checks",
+              "markdown": "# Wafer Fab: Safe, Clean, Accurate — Tool Setup: Recipe and Pre-Checks\n\n{% stat label=\"Session Length (minutes)\" value=\"12\" trend=\"up\" /%}\n\n## Where You Work and Why This Task Matters\n\nYou work at Bayview MicroFab, a wafer factory cleanroom.\n\nYour job protects yield. You set tools right so wafers run the right **recipe**.\n\n**Semiconductor Processing Technicians** means trained operators who run and check wafer tools.\n\nYou support the team goal. You keep lots moving safely, cleanly, and by the **SOP**.\n\n---\n\n{% role_snapshot title=\"Your Role\" role=\"Semiconductor Processing Technician\" purpose=\"Prepare and qualify tools before running wafers\" %}\nYou report to Shift Supervisor Priya Nair.\n\nYou partner with Process Engineer David Chen.\n\nYou follow the **SOP** to set the tool and confirm readiness in **MES**.\n{% /role_snapshot %}\n\n## Key Terms You Use Today\n\n{% term_cards title=\"Tool Setup Vocabulary\" %}\n- **Recipe** — The saved process program used by the tool to run a lot.\n- **HMI** — Human-Machine Interface screen where you view and set tool controls.\n- **PM** — Preventive Maintenance done on a schedule to keep the tool healthy.\n- **Setpoint** — The target value for a control like pressure or gas flow.\n- **SOP** — Standard Operating Procedure that lists steps and correct values.\n- **MES** — Manufacturing Execution System that records work, results, and status.\n- **Interlock** — A safety limit that stops unsafe actions or runs.\n- **Priority** — The order that tells you which lot or task goes first.\n- **Handoff** — A clear status update you give to the next shift.\n- **Next step** — The very next action you take after a check.\n{% /term_cards %}\n\n## A Typical Setup Moment\n\nYour etch tool just finished **PM** at 06:00.\n\nYou must qualify it before 06:30.\n\nYou plan for 1 control wafer and 24 production wafers today.\n\n{% day_flow title=\"Setup Flow for One Tool\" %}\n1. 06:00 — Read tool log for last **PM** and current status.\n2. 06:05 — Check calibration stickers. Make sure dates are valid.\n3. 06:10 — Open the **HMI**. Confirm **recipe** name and version.\n4. 06:15 — Compare key **setpoints** to the **SOP** values.\n5. 06:20 — Verify gases and chemicals are in range and enabled.\n6. 06:25 — Run the control wafer if the **SOP** requires it.\n7. 06:28 — Record results and readiness in **MES**.\n8. 06:30 — Stage the lot only after all checks pass.\n{% /day_flow %}\n\n---\n\n## Explain → Example → Ask: The Core Procedure\n\nYou do this to prevent scrap and protect safety.\n\nYou confirm the exact **recipe** and safe conditions before any wafer runs.\n\nFollow this short procedure.\n\n{% scenario_walkthrough title=\"Tool Setup: Recipe and Pre-Checks\" scenario=\"Etch tool completed PM. You must qualify it and confirm the recipe version.\" %}\n1. Check the tool log. Note the last **PM** time and open issues.\n2. Verify calibration stickers. Dates must be current and not expired.\n3. On the **HMI**, confirm the **recipe** name and version match the **SOP**.\n4. Compare key **setpoints** to the **SOP** list. Do not change values.\n5. Confirm gases and chemicals are available, in range, and interlocks enabled.\n{% /scenario_walkthrough %}\n\nExample: The **recipe** should be \"Oxide_Etch_V3.4\" on the **HMI**.\n\nThe chamber pressure **setpoint** is 45 mTorr per the **SOP**.\n\nThe CF4 gas flow **setpoint** is 60 sccm per the **SOP**.\n\nAsk: What is your next step if the **recipe** shows V3.3?\n\nYou stop, place the tool on hold in **MES**, and call David Chen.\n\n{% do_dont title=\"Safety and Interlocks\" %}\n**Do:**\n- Keep interlocks enabled at all times.\n- Use the exact **recipe** name and version.\n- Record every qual result in **MES** within 5 minutes.\n\n**Don't:**\n- Do not bypass interlocks or alarms.\n- Do not load production wafers before all checks pass.\n- Do not guess values or change **setpoints**.\n{% /do_dont %}\n\n{% callout type=\"warning\" title=\"Chemical and Gas Check\" %}\nYou must verify cylinder pressures and cabinet indicators are normal.\n\nExamples: CF4 600 psi, O2 800 psi, scrubber online, and no yellow alarms.\n\nIf any light is red or an alarm sounds, stop and escalate.\n{% /callout %}\n\n## Recording and Handoff\n\nYou record the setup in **MES** with time, tool ID, and results.\n\nYou attach the control wafer data and any screenshots.\n\nYou write a short **handoff** for the next shift.\n\nExample handoff: \"ETCH-07 qualified at 06:28. **Recipe** V3.4. Pressure 45 mTorr. CF4 60 sccm. Lot ABC123 staged at 06:30.\"\n\n{% checkpoint title=\"Quick Check\" prompt=\"What should you do if the recipe version on the HMI is wrong?\" %}\nStop the run, place the tool on hold in **MES**, and call Process Engineer David Chen.\n{% /checkpoint %}\n\n{% spotlight title=\"Main Goal\" eyebrow=\"Stay focused\" %}\nYour goal is safe, clean, accurate setup.\n\nYou do not load production wafers until all checks pass.\n\nYou record clear results before any **next step**.\n{% /spotlight %}\n\n{% cta href=\"#practice\" label=\"Continue to practice decisions\" /%}",
+              "description": "Day 1 Orientation Handbook page for Semiconductor Processing Technicians: cleanroom tool setup with recipe verification, pre-checks, control wafer, MES logging, and safe decisions."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Tool Setup — Recipe and Pre-Checks",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-1a",
+                        "image": "https://limble.com/wp-content/uploads/Screenshot-2024-08-29-at-21.13.49.png",
+                        "label": "PM finished at 06:00."
+                      },
+                      {
+                        "id": "opt-1b",
+                        "image": "https://www.media4math.com/sites/default/files/library_asset/images/MathClipArt--ClockFace--920.png",
+                        "label": "PM finishes at 06:45."
+                      },
+                      {
+                        "id": "opt-1c",
+                        "image": "https://www.okonrecycling.com/wp-content/uploads/2025/07/refurbished-semiconductor-machinery-inspection.png",
+                        "label": "IT sets PM times, not you."
+                      },
+                      {
+                        "id": "opt-1d",
+                        "image": "https://i0.wp.com/maximosecrets.com/wp-content/uploads/2022/12/PMTime-31.png?resize=3356,1884&ssl=1",
+                        "label": "PM happened yesterday night."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-1a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-2a",
+                        "image": "http://polarsemi.com/wp-content/uploads/2023/09/IMG_0062-scaled.jpg",
+                        "label": "Call David Chen for wrong recipe version."
+                      },
+                      {
+                        "id": "opt-2b",
+                        "image": "https://www.cncsparetools.com/Uploads/5acecdf70c1cd3536.jpg",
+                        "label": "Fix the version yourself."
+                      },
+                      {
+                        "id": "opt-2c",
+                        "image": "https://www.cleanzones.com/assets/images/_industries/Semiconductor%20Cleanroom%20Equipment-340.jpg",
+                        "label": "Email Facilities team."
+                      },
+                      {
+                        "id": "opt-2d",
+                        "image": "https://www.aiche.org/sites/default/files/images/cep/inline/2025-07-01-Department/2025-07-01-Process-Safety-Beacon-An-Interlock-Bypass-Bites-Again/images/fig_02.png",
+                        "label": "Keep running production wafers."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-2a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-3a",
+                        "image": "https://www.wiptrac.com/images/mfg-snip1.jpg",
+                        "label": "Pressure setpoint is 45 mTorr."
+                      },
+                      {
+                        "id": "opt-3b",
+                        "image": "https://figures.academia-assets.com/91935541/figure_022.jpg",
+                        "label": "Pressure setpoint is 30 mTorr."
+                      },
+                      {
+                        "id": "opt-3c",
+                        "image": "https://www.okonrecycling.com/wp-content/uploads/2025/07/refurbished-semiconductor-machinery-inspection.png",
+                        "label": "Facilities sets pressure daily."
+                      },
+                      {
+                        "id": "opt-3d",
+                        "image": "https://eazyworks.com/sites/default/files/inline-images/Electronic-Traveler-Active.gif",
+                        "label": "Use O2 to adjust pressure."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-3a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Read each item. Pick the one correct answer."
+              },
+              "description": "Quick check on key facts. You can use the reference panel."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort: Safe Setup vs Run Actions",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin_safety_qual",
+                    "name": "Safety and Qualification Checks",
+                    "color": "#0B6E4F",
+                    "bgColor": "#E7F6EF",
+                    "borderColor": "#0B6E4F",
+                    "description": "Pre-run checks you complete before any wafer runs."
+                  },
+                  {
+                    "id": "bin_prod_ready",
+                    "name": "Production-Ready Actions",
+                    "color": "#1F4B99",
+                    "bgColor": "#E8F0FF",
+                    "borderColor": "#1F4B99",
+                    "description": "Actions you take only after all checks pass."
+                  },
+                  {
+                    "id": "task-2-bin-3",
+                    "name": "Best fit",
+                    "color": null,
+                    "bgColor": null,
+                    "borderColor": null,
+                    "description": "Use this bin for items that best match best fit."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item_hmi_recipe_v34",
+                    "name": "Verify recipe name and version on the HMI: Oxide_Etch_V3.4",
+                    "binId": "bin_safety_qual",
+                    "image": "https://www.wiptrac.com/images/mfg-snip1.jpg"
+                  },
+                  {
+                    "id": "item_setpoints_compare",
+                    "name": "Compare setpoints to the SOP: Pressure 45 mTorr, CF4 60 sccm",
+                    "binId": "bin_safety_qual",
+                    "image": "https://wiki.nanofab.ucsb.edu/w/images/thumb/9/95/Surfscan_G4_before_example_-_P1_230317E7G4_before.jpg/381px-Surfscan_G4_before_example_-_P1_230317E7G4_before.jpg"
+                  },
+                  {
+                    "id": "item_cal_stickers",
+                    "name": "Check calibration stickers and ensure dates are valid",
+                    "binId": "bin_safety_qual",
+                    "image": "https://cdn11.bigcommerce.com/s-ur73dgttco/images/stencil/600x600/products/609/1168/Write-On-Calibration-Label-QC-122-WO150__26262.1654705108.gif?c=1"
+                  },
+                  {
+                    "id": "item_gases_verify",
+                    "name": "Verify gases and chemicals are in range and enabled",
+                    "binId": "bin_safety_qual",
+                    "image": "https://7solutions.eu/images/2020/02/17/Calibration_in%20_gas_detection.jpg"
+                  },
+                  {
+                    "id": "item_control_wafer",
+                    "name": "Run the control wafer if the SOP requires it",
+                    "binId": "bin_safety_qual",
+                    "image": "https://www.semidice.com/uploads/53f3d0be-71c9-471a-bd1f-f24ec24cdecb/LAT-Page.jpg"
+                  },
+                  {
+                    "id": "item_record_mes",
+                    "name": "Record results and readiness in MES",
+                    "binId": "bin_prod_ready",
+                    "image": "https://eazyworks.com/sites/default/files/inline-images/Electronic-Traveler-Active.gif"
+                  },
+                  {
+                    "id": "item_stage_lot",
+                    "name": "Stage the lot only after all checks pass",
+                    "binId": "bin_prod_ready",
+                    "image": "https://www.3ds.com/assets/invest/styles/banner_small/public/2025-07/mes-virtual-twin-delmia-980x720.jpeg.webp?itok=OMqUK7T1"
+                  },
+                  {
+                    "id": "task-2-item-8",
+                    "name": "Use the exact **recipe** version.",
+                    "binId": "bin_prod_ready",
+                    "image": "wafer processing recipe screen"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Check my sorting",
+                  "itemsHeading": "Drag each item into the correct bin.",
+                  "emptyStateMessage": "No items yet. Start sorting."
+                },
+                "helpTip": "Why: You keep wafers safe. What: Sort actions by timing. How: Drag each item into the right bin."
+              },
+              "description": "You sort steps for tool setup. This builds safe, accurate habits."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Wafer Fab: Safe, Clean, Accurate — Practice Chat: Tool Setup: Recipe and Pre-Checks",
+              "content": {
+                "limits": {
+                  "maxTurns": 12,
+                  "maxDurationSec": 300
+                },
+                "rubric": [
+                  {
+                    "id": "r-1",
+                    "key": "accuracy_recipe",
+                    "weight": 1,
+                    "description": "Full credit for exact version string. Partial if close but corrected with prompt."
+                  },
+                  {
+                    "id": "r-2",
+                    "key": "pm_cal",
+                    "weight": 1,
+                    "description": "Credit for PM time and noting calibration stickers are valid."
+                  },
+                  {
+                    "id": "r-3",
+                    "key": "control_wafer",
+                    "weight": 1,
+                    "description": "Credit for confirming the control wafer run timing requirement."
+                  },
+                  {
+                    "id": "r-4",
+                    "key": "mes_entry",
+                    "weight": 1,
+                    "description": "Credit for confirming MES record of readiness before staging."
+                  }
+                ],
+                "persona": {
+                  "name": "David Chen",
+                  "role": "Process Engineer on call",
+                  "style": "Friendly, patient coach. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use short steps. Keep confidence high.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "moderate",
+                    "modelId": "eleven_turbo_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, I am on call. You want to release the etch tool. I need four quick checks from you.",
+                  "setting": "You are in Bayview MicroFab cleanroom. You just finished setup checks. You speak to David Chen for approval before running production wafers.",
+                  "summary": "Why: This keeps wafers safe and accurate. What: Share the exact recipe version, PM and calibration status, control wafer status, and MES record. How: Answer in short lines. I will guide you if needed."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj-1",
+                    "label": "State the exact recipe version you verified.",
+                    "description": "Say the exact recipe you saw on the HMI: Oxide_Etch_V3.4.",
+                    "completionSignal": "Learner says: Oxide_Etch_V3.4"
+                  },
+                  {
+                    "id": "obj-2",
+                    "label": "Report PM time and calibration status are valid.",
+                    "description": "Say PM finished at 06:00 and calibration stickers are in date.",
+                    "completionSignal": "Learner mentions PM 06:00 and calibration in date"
+                  },
+                  {
+                    "id": "obj-3",
+                    "label": "Confirm control wafer step.",
+                    "description": "Say you ran the control wafer if required before 06:30.",
+                    "completionSignal": "Learner confirms control wafer run per SOP timing"
+                  },
+                  {
+                    "id": "obj-4",
+                    "label": "Confirm MES logging.",
+                    "description": "Say you recorded results and readiness in MES.",
+                    "completionSignal": "Learner states results recorded in MES"
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 4
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "Short coaching chat with the Process Engineer on call to release an etch tool. Practice recalling cleanroom setup facts: recipe version, PM and calibration status, control wafer, and MES logging."
+            }
+          ],
+          "description": "You prepare a process tool. You confirm recipe, consumables, and safety interlocks."
+        },
+        {
+          "goal": "Monitor results and stop the line safely when needed.",
+          "name": "Run, Monitor, and Escalate",
+          "scenes": [
+            {
+              "type": "DESCRIPTION",
+              "title": "Wafer Fab: Safe, Clean, Accurate — Run, Monitor, and Escalate",
+              "markdown": "## Wafer Fab: Safe, Clean, Accurate\n\n{% stat label=\"Session Length (reading)\" value=\"3–5 minutes\" trend=\"up\" /%}\n\nYou work at SilverPeak Wafer Fab in Bay 3 Etch.\n\nYou are a **Semiconductor Processing Technicians**. You protect product and data.\n\nYour goal today is simple. Run, monitor, and escalate with confidence.\n\n---\n\n{% role_snapshot title=\"Your Role\" role=\"Semiconductor Processing Technician\" purpose=\"Run wafer lots by the SOP and stop when limits fail\" %}\nYou report to Shift Supervisor Maria Chen.\n\nYou partner with Process Engineer David Ortiz.\n\nYou use the Clover **MES** to track lots and record results.\n{% /role_snapshot %}\n\n## Why this task matters\n\nBad runs waste wafers and time. Fast, accurate action prevents loss.\n\nYou keep yield stable by following the **SOP** and limits.\n\nYou stop the line when data is out of limits.\n\n{% spotlight title=\"Main Goal\" eyebrow=\"Stay in control\" %}\nKeep each lot in control. If results go **OOC** or **OOS**, place a **Hold** and notify.\n{% /spotlight %}\n\n{% term_cards title=\"Key Fab Terms\" %}\n- **SOP** — Standard Operating Procedure. The official step-by-step instructions you must follow.\n- **MES** — Manufacturing Execution System. The system where you log work and results.\n- **SPC** — Statistical Process Control. The chart that shows control limits and trends.\n- **OOC** — Out of Control. Points break control rules on the **SPC** chart.\n- **OOS** — Out of Spec. Measurements miss the product target or tolerance.\n- **Hold** — A stop in **MES** that prevents lot movement.\n- **Recipe** — A saved set of tool settings for a process step.\n- **Handoff** — A clear, short status update to the next person.\n- **Priority** — The set order that tells which lot runs first.\n{% /term_cards %}\n\n{% callout type=\"info\" title=\"Cleanroom rules\" %}\nGown before entry. Wear gloves and hood.\n\nKeep tools at 21°C to 23°C and humidity at 40% to 50%.\n\nUse only approved cleanroom markers and wipes.\n{% /callout %}\n\n## What you do on this task\n\nYou start only the traveler step listed. Check the step name matches.\n\nYou monitor key limits per **SOP** during the run.\n\nYou send wafers to the planned metrology step after unload.\n\n{% day_flow title=\"A Typical 4-hour Etch Window\" %}\n1. 06:00 — Review queue, traveler, and **priority** for 10 minutes.\n2. 06:15 — Load 25 wafers. Confirm the **recipe** and tool ID.\n3. 06:20 to 07:10 — Monitor pressure, temperature, and endpoint.\n4. 07:15 — Unload. Send wafers to CD metrology.\n5. 07:30 — Enter results in **MES** and check **SPC** charts.\n{% /day_flow %}\n\n---\n\n## How to run, monitor, and escalate\n\nFollow this sequence every time.\n\n{% scenario_walkthrough title=\"Main Procedure\" scenario=\"Etch a lot, read metrology, and decide next step\" %}\n1. Verify traveler step and start the **recipe**. Confirm lot and 25-wafer count.\n2. Watch pressure, temperature, and endpoint per **SOP**. Respond to alarms by pausing.\n3. If an alarm repeats 3 times, capture the alarm code and time. Do not guess.\n4. Unload and send wafers to the planned metrology step.\n5. Enter measurements in **MES**. Review **SPC** for **OOC** or **OOS**.\n6. Place a **Hold** in **MES** if results are **OOC** or **OOS**.\n7. Notify the right person. Call Maintenance for hardware faults. Call Engineering for yield shifts.\n8. Document lot number, tool ID, time, alarm code, and next action.\n{% /scenario_walkthrough %}\n\n{% do_dont title=\"When results fail\" %}\n**Do:**\n- Place a **Hold** in **MES** immediately.\n- Record the alarm code and the timestamp, like 07:42.\n- Notify Maria Chen or David Ortiz per the matrix.\n\n**Don't:**\n- Keep running the next step.\n- Change the **recipe** without approval.\n- Guess the cause or edit data.\n{% /do_dont %}\n\n## Example: Etch alarm and OOC CD\n\nAn etch alarm repeats 3 times during a 45-minute run.\n\nCD metrology shows **OOC** on the **SPC** chart at 2 points.\n\nYou must place a **Hold**, document, and notify.\n\n{% callout type=\"warning\" title=\"Traceability matters\" %}\nWrite exact facts. Example: Lot SP-1042 on Tool ET-7 at 07:42 with Alarm A123.\n\nDo not continue until the **Hold** clears in **MES**.\n{% /callout %}\n\n{% checkpoint title=\"Quick Check\" prompt=\"When do you place a Hold?\" %}\nYou place a **Hold** when results are **OOC** or **OOS**.\n{% /checkpoint %}\n\n{% cta href=\"#next\" label=\"I am ready to practice\" /%}",
+              "description": "Day 1 orientation for Semiconductor Processing Technicians on running lots, watching SPC limits, using MES Hold, and escalating with clear documentation."
+            },
+            {
+              "type": "CHOICE",
+              "title": "Pop Quiz: Run, Monitor, and Escalate",
+              "content": {
+                "stages": [
+                  {
+                    "id": "stage-1",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://www.wiptrac.com/images/trav-snip2.jpg",
+                        "label": "Load 25 wafers at 06:15."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://www.wiptrac.com/images/mfg-snip1.jpg",
+                        "label": "Load 25 wafers at 07:30."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://polarsemi.com/wp-content/uploads/2023/09/Equipment-Maintenance-Technician-Full.png",
+                        "label": "A Shift Supervisor approves recipes."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://eazyworks.com/sites/default/files/inline-images/Electronic-Traveler-Active.gif",
+                        "label": "You skip metrology after unload."
+                      },
+                      {
+                        "id": "opt-e",
+                        "image": "https://www.cleanzones.com/assets/images/_industries/Semiconductor%20Cleanroom%20Equipment-340.jpg",
+                        "label": "You start any traveler step shown."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-2",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "https://www.itecerp.com/upload-files/202411/MGTaMJPdV_tH9WKVPOF1Md_rRvzqnndC.png",
+                        "label": "Place an MES Hold for OOC or OOS."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://www.northwindts.com/wp-content/uploads/2023/10/MES-Bakery-Dashboard-Mixer.png",
+                        "label": "Keep running the next step."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://plantstar.com/hubfs/AI-Generated%20Media/Images/new%20manufacturing%20execution%20systems.jpeg",
+                        "label": "Only engineering can place Holds."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://www.semidice.com/uploads/53f3d0be-71c9-471a-bd1f-f24ec24cdecb/LAT-Page.jpg",
+                        "label": "Place Hold only for broken tools."
+                      },
+                      {
+                        "id": "opt-e",
+                        "image": "https://www.wiptrac.com/images/trav-snip2.jpg",
+                        "label": "Place Hold for late shipments."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  },
+                  {
+                    "id": "stage-3",
+                    "mode": "single",
+                    "options": [
+                      {
+                        "id": "opt-a",
+                        "image": "http://polarsemi.com/wp-content/uploads/2023/09/IMG_0062-scaled.jpg",
+                        "label": "Notify Maintenance for hardware faults."
+                      },
+                      {
+                        "id": "opt-b",
+                        "image": "https://www.shiftforce.com/hs-fs/hubfs/ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg?width=1200&height=800&name=ShiftNote_Macbook_Manager_Reviewing_Daily_Log.jpg",
+                        "label": "Notify HR for yield shifts."
+                      },
+                      {
+                        "id": "opt-c",
+                        "image": "https://www.sandiegosecurityguards.com/wp-content/uploads/2025/11/soc-Security-Operations-Center.webp",
+                        "label": "Notify Security for OOC charts."
+                      },
+                      {
+                        "id": "opt-d",
+                        "image": "https://resources.duralabel.com/hubfs/Imported_Blog_Media/machine-safety-problem-article-header-1-1-1-1-1.jpg",
+                        "label": "Notify Facilities for alarm repeats."
+                      },
+                      {
+                        "id": "opt-e",
+                        "image": "https://trybulk.app/images/templates/shift_handover_report.png",
+                        "label": "Notify Purchasing for tool errors."
+                      }
+                    ],
+                    "question": "Based on what you just read, which is correct?",
+                    "allowUnsure": false,
+                    "correctOptionIds": [
+                      "opt-a"
+                    ],
+                    "initialSelectedOptionIds": []
+                  }
+                ],
+                "helpTip": "Use the side panel. Read each option. Pick the one that matches the description exactly."
+              },
+              "description": "You check key facts. You choose the one correct answer. You use what you just read. You build confidence."
+            },
+            {
+              "type": "CLASSIFY",
+              "title": "Sort Issues: Who You Notify",
+              "content": {
+                "bins": [
+                  {
+                    "id": "bin-maintenance",
+                    "name": "Notify Maintenance",
+                    "color": "#ffffff",
+                    "bgColor": "#E6F4EA",
+                    "borderColor": "#34A853",
+                    "description": "You use this bin for hardware faults and tool problems."
+                  },
+                  {
+                    "id": "bin-engineering",
+                    "name": "Notify Engineering",
+                    "color": "#ffffff",
+                    "bgColor": "#E8F0FE",
+                    "borderColor": "#4285F4",
+                    "description": "You use this bin for yield or parametric shifts in results."
+                  },
+                  {
+                    "id": "bin-bestfit",
+                    "name": "Best fit",
+                    "color": "#ffffff",
+                    "bgColor": "#F1F3F4",
+                    "borderColor": "#5F6368",
+                    "description": "Use this bin only if the issue does not clearly match the other bins."
+                  }
+                ],
+                "items": [
+                  {
+                    "id": "item-alarm-repeats-3-times",
+                    "name": "Alarm repeats 3 times",
+                    "binId": "bin-maintenance",
+                    "image": "https://gqele.com/wp-content/uploads/2025/07/andon-light-implementation-factory-steps.jpg"
+                  },
+                  {
+                    "id": "item-hardware-fault",
+                    "name": "Hardware fault",
+                    "binId": "bin-maintenance",
+                    "image": "https://easy-peasy.ai/cdn-cgi/image/quality=80,format=auto,width=700/https://media.easy-peasy.ai/c640c915-7183-4509-b112-6585d497ce32/d0815ea0-264c-4c0b-8e50-efdeb5889a19.png"
+                  },
+                  {
+                    "id": "item-etch-tool-problem",
+                    "name": "Tool problem in Bay 3 Etch",
+                    "binId": "bin-maintenance",
+                    "image": "http://polarsemi.com/wp-content/uploads/2023/09/IMG_0062-scaled.jpg"
+                  },
+                  {
+                    "id": "item-yield-shift",
+                    "name": "Yield shift",
+                    "binId": "bin-engineering",
+                    "image": "https://flowfuse.com/img/spc-visual-alert2-qBe75xoQ0Q-1920.jpeg"
+                  },
+                  {
+                    "id": "item-ooc-on-spc",
+                    "name": "OOC on SPC chart",
+                    "binId": "bin-engineering",
+                    "image": "https://www.quality-assurance-solutions.com/images/xcontrol-chart-SPC-1.png.pagespeed.ic.HpoMjttgIL.png"
+                  },
+                  {
+                    "id": "item-oos-measurement",
+                    "name": "OOS measurement",
+                    "binId": "bin-engineering",
+                    "image": "https://community.jmp.com/t5/image/serverpage/image-id/8886i507E40E2E72522DE/image-size/large?v=v2&px=999"
+                  },
+                  {
+                    "id": "item-mes-hold-placed",
+                    "name": "MES Hold placed for OOC or OOS",
+                    "binId": "bin-bestfit",
+                    "image": "https://ueeshop.ly200-cdn.com/u_file/UPBB/UPBB277/2508/05/photo/sop.jpg"
+                  },
+                  {
+                    "id": "task-3-item-8",
+                    "name": "Follow **SPC** limits.",
+                    "binId": "bin-engineering",
+                    "image": "tool alarm message code"
+                  }
+                ],
+                "labels": {
+                  "submitTitle": "Submit Sorting",
+                  "itemsHeading": "Drag each issue into the correct team bin.",
+                  "emptyStateMessage": "No items left to sort."
+                },
+                "helpTip": "You sort each issue. You choose who you notify. You use the description panel for help."
+              },
+              "description": "You route issues to the right team. You keep the lot safe. You follow the SOP and stop when limits fail."
+            },
+            {
+              "type": "INTERACTION",
+              "title": "Wafer Fab: Safe, Clean, Accurate — Practice Call",
+              "content": {
+                "limits": {
+                  "maxTurns": 10,
+                  "maxDurationSec": 420
+                },
+                "rubric": [
+                  {
+                    "id": "r1",
+                    "key": "clarity",
+                    "weight": 1,
+                    "description": "Uses the exact key terms as written. Defines none beyond what is needed."
+                  },
+                  {
+                    "id": "r2",
+                    "key": "ooc",
+                    "weight": 1,
+                    "description": "Says the CD is **OOC** on the **SPC** chart."
+                  },
+                  {
+                    "id": "r3",
+                    "key": "mes_hold",
+                    "weight": 1,
+                    "description": "Says they placed a **Hold** in **MES** for **OOC**."
+                  },
+                  {
+                    "id": "r4",
+                    "key": "traceability",
+                    "weight": 1,
+                    "description": "Provides all four items with no extras needed."
+                  },
+                  {
+                    "id": "r5",
+                    "key": "stop_rule",
+                    "weight": 1,
+                    "description": "States they will not continue until the **Hold** clears in **MES**."
+                  }
+                ],
+                "persona": {
+                  "name": "Process Engineer David Ortiz",
+                  "role": "Process Engineer",
+                  "style": "Friendly teammate. Speak simply. Give the learner time. If they struggle, gently guide them toward the answer. Use Explain → Example → Ask. Keep sentences short. Keep paragraphs short.",
+                  "voice": {
+                    "energy": "calm",
+                    "cadence": "steady",
+                    "modelId": "eleven_multilingual_v2",
+                    "voiceId": "Xb7hH8MSUJpSbSDYk0k2"
+                  }
+                },
+                "briefing": {
+                  "opening": "Hey, I got your message about the CD result. Let’s walk it together.",
+                  "setting": "Phone call from the tool area to Process Engineer David Ortiz. You have the description open in a side panel.",
+                  "summary": "You just ran an etch lot in Bay 3 Etch. You entered measurements in **MES** and checked **SPC**. You saw **OOC**. You need to place a **Hold**, document key details, and not continue."
+                },
+                "difficulty": "introductory",
+                "objectives": [
+                  {
+                    "id": "obj1",
+                    "label": "Report SPC status",
+                    "description": "Report CD result is **OOC** from **SPC**.",
+                    "completionSignal": "Learner says the CD is **OOC** on **SPC**."
+                  },
+                  {
+                    "id": "obj2",
+                    "label": "State the MES action",
+                    "description": "State that you placed a **Hold** in **MES**.",
+                    "completionSignal": "Learner says they placed a **Hold** in **MES**."
+                  },
+                  {
+                    "id": "obj3",
+                    "label": "Provide traceability details",
+                    "description": "Provide lot number, tool ID, time, and alarm code.",
+                    "completionSignal": "Learner states all four: lot, tool ID, time, alarm code."
+                  },
+                  {
+                    "id": "obj4",
+                    "label": "Confirm stop until clear",
+                    "description": "State you will not continue until the **Hold** clears.",
+                    "completionSignal": "Learner says they will not continue until the **Hold** clears in **MES**."
+                  }
+                ],
+                "rubricMeta": {
+                  "count": 5
+                },
+                "readingLevel": "grade-5"
+              },
+              "description": "You report an OOC result and ask the process engineer for next steps. You practice cleanroom basics, MES logging, SPC reading, and stop-and-escalate choices."
+            }
+          ],
+          "description": "You run a lot, watch limits, and place a hold when results are out of control."
+        }
+      ],
+      "session": {
+        "goal": "Build confidence running wafer lots safely, cleanly, and by the SOP.",
+        "name": "Wafer Fab: Safe, Clean, Accurate",
+        "role": "Semiconductor Processing Technicians",
+        "cluster": "Production & Manufacturing",
+        "description": "Practice cleanroom basics, MES logging, and stop-and-escalate choices for wafer processing."
+      }
+    }
+  }
+}
